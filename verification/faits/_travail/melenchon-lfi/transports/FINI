@@ -1,0 +1,11 @@
+Les deux éléments sont vérifiés et jugés `exact`. Le validateur donne zéro erreur et signale 1 incohérence, qui est en fait une omission.
+
+- **a058 (lignes fermées depuis 1970) :** `exact` pour les lignes. Le total voyageurs 1970-2009 est d'environ 4 500 km, et le plan Chaban-Delmas de 1969-1972 est cité pour 6 700 km. Je n'ai trouvé aucun chiffre sur les gares fermées, donc cette moitié de la phrase n'est pas vérifiée. Je n'ai trouvé aucune source officielle (SNCF Réseau, ministère) donnant un total depuis 1970. J'ai utilisé Wikipédia et Géoconfluences. Le validateur a accepté ces sources pour un verdict `exact`.
+- **a220 (carburant, ruraux et urbains) :** `exact`. L'Insee (Insee Première n° 2125, septembre 2026, données 2021) donne 13,5 % des ménages motorisés des intercommunalités rurales, contre 9,0 % en urbain. La nuance est que l'unité est le ménage motorisé, et que les données datent de 2021.
+- **Omission :** le document de chiffrage d'ensemble (a009 et a010) ne contient aucune occurrence de « SNCF », « ferroviaire », « train » ni « transports scolaires ». Le plan « ruralités » prévoit pourtant la renationalisation de la SNCF, la réouverture de lignes et la gratuité des transports scolaires, sans coût associé. Le calcul interne du budget tient : 106,4 − 81,7 = 24,7 Md€.
+
+Les fichiers sont `f01.jsonl` et `f02.jsonl` dans `verification/faits/_travail/melenchon-lfi/transports/`.
+
+TERMINÉ 2 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/melenchon-lfi/transports: 2/2 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

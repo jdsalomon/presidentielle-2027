@@ -1,0 +1,25 @@
+{
+ "unite": "markovic-parti-animaliste/famille-enfance",
+ "a_examiner": [
+  {
+   "ref": "famille-enfance/fiscalite-familles",
+   "position": "Intègre dans le calcul du quotient familial les animaux de compagnie identifiés, avec un nombre maximum et un barème à fixer."
+  },
+  {
+   "ref": "famille-enfance/prevention-violences-enfants",
+   "position": "Forme enseignants et professionnels au repérage des mauvais traitements et des parents à risque, y compris le lien avec la violence envers les animaux. Crée un guichet unique pour les violences intrafamiliales et une base de données commune avec la protection animale."
+  },
+  {
+   "ref": "famille-enfance/pedocriminalite-penal",
+   "position": "Instaure l'imprescriptibilité des crimes et délits sexuels et soutient un centre européen contre les abus sexuels sur enfants."
+  },
+  {
+   "ref": "famille-enfance/separation-justice-familiale",
+   "position": "Donne compétence au juge aux affaires familiales pour statuer sur la garde des animaux de compagnie en cas de divorce ou séparation, avec maintien du lien et contribution aux frais."
+  },
+  {
+   "ref": "famille-enfance/animaux-compagnie",
+   "position": "Intègre les animaux de compagnie dans le quotient familial, confie au juge aux affaires familiales leur garde en cas de séparation et crée un mandat de protection future. Propose une mutuelle animale à coût réduit et une base de données commune protection de l'enfance/protection animale."
+  }
+ ]
+}

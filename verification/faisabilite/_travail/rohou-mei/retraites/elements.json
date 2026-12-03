@@ -1,0 +1,29 @@
+{
+ "unite": "rohou-mei/retraites",
+ "a_examiner": [
+  {
+   "ref": "retraites/age-legal",
+   "position": "Laisser le choix de partir avant l'échéance du taux plein avec un revenu proportionnellement réduit, ou de travailler au-delà en cumulant salaire et retraite."
+  },
+  {
+   "ref": "retraites/financement",
+   "position": "Ajuster le nombre d'annuités pour l'équilibre de l'assurance vieillesse, en gardant la répartition, et refuser l'importation de main-d'œuvre pour l'équilibrer."
+  },
+  {
+   "ref": "retraites/emploi-seniors-cumul",
+   "position": "Laisser le choix de partir avant le taux plein avec revenu réduit, ou de travailler au-delà en cumulant salaire et retraite, ce qui accroît la base contributive."
+  },
+  {
+   "ref": "retraites/duree-cotisation",
+   "position": "Ajuster le nombre d'annuités nécessaires au taux plein pour garantir l'équilibre financier de l'assurance vieillesse."
+  },
+  {
+   "ref": "retraites/hautes-pensions-fiscalite",
+   "position": "Plafonner le niveau des retraites, plafond défini par les partenaires sociaux."
+  },
+  {
+   "ref": "retraites/systeme-points-repartition",
+   "position": "Préserver le système par répartition, par solidarité entre générations."
+  }
+ ]
+}

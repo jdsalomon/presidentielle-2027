@@ -1,0 +1,15 @@
+La mesure zemmour-reconquete-035 (supprimer la CSG sur les revenus du travail) est chiffrée : une perte de recettes de **103 à 111 Md€ par an**, en régime de croisière. Le validateur indique 1/1 mesure chiffrée et 0 erreur, en mode partiel comme en mode final.
+
+- **Haut de fourchette (111 Md€)** : le rendement 2025 de la CSG sur les revenus d'activité est de 110 670 M€. Cette donnée vient du tableau de la page Wikipédia, qui l'attribue au rapport de mai 2026 de la Commission des comptes de la Sécurité sociale (CCSS).
+- **Recoupement** : le Sénat (rapport de septembre 2025) estime qu'un point de CSG sur les revenus d'activité rapporte environ 12 Md€. Cela donne 9,2 × 12 ≈ 110 Md€.
+- **Bas de fourchette (103 Md€)** : j'ai retranché 5 à 8 Md€ de gain d'impôt sur le revenu. Sans CSG, la part déductible disparaît et l'assiette de l'impôt augmente. Cette correction est un ordre de grandeur de ma part, sans source directe.
+- **Hypothèses** : seule la CSG sur les revenus d'activité est supprimée. Le candidat ne prévoit aucune compensation, donc la perte est comptée entière. Aucun de ses chiffrages ne couvre cette mesure.
+- **Méthode et confiance** : méthode « calcul », confiance « moyenne ».
+
+Je n'ai pas pu lire le PDF de la CCSS : l'extraction a échoué. Les extraits de la CCSS et du Sénat viennent donc des résumés de recherche, pas d'une lecture directe de leurs pages. Le seul extrait confirmé en ouvrant une page est celui de Wikipédia.
+
+Le fichier est `verification/chiffrage/_travail/zemmour-reconquete/travail-salaires/e01.jsonl`.
+
+TERMINÉ 1 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/zemmour-reconquete/travail-salaires: 1/1 mesures chiffrées, 0 erreur(s)

@@ -1,0 +1,12 @@
+Je termine : la validation finale passe avec zéro erreur. Je n'ai pas créé de fichier d'incohérences. L'unique élément de ma liste (a004) n'en montre aucune, et les autres propositions de la page ne font pas partie de ma liste.
+
+Verdict sur a004 : `approximatif`.
+- **Ce qui est étayé :** la productivité du travail française progresse moins vite que celle de la zone euro et des États-Unis. L'OFCE relève aussi un déficit d'investissement privé, surtout immatériel.
+- **Ce qui ne l'est pas :** la cause avancée par le candidat (un « choix de la rareté ») est une interprétation que les sources ne tranchent pas. La R&D française est à 2,22 % du PIB en 2022, contre 2,11 % pour l'UE27 (Insee), donc proche de la moyenne européenne.
+- **Limite de la vérification :** les pages du CAE et de l'OFCE n'ont pas pu être ouvertes (accès refusé, PDF illisible). Leurs chiffres viennent de résumés de recherche. Seul l'extrait Insee a été lu directement. Cela figure dans l'explication de la ligne.
+
+Fichier écrit : `verification/faits/_travail/villepin-la-france-humaniste-NON-DECLARE/entreprises-industrie/f01.jsonl`.
+
+TERMINÉ 1 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste-NON-DECLARE/entreprises-industrie: 1/1 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

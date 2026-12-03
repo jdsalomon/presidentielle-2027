@@ -1,0 +1,19 @@
+J'ai chiffré la mesure transports de David Lisnard à **1,6 à 3,4 Md€ de dépense en plus par an**, avec une confiance faible. La validation passe avec 0 erreur.
+
+| Composante | Bas (Md€/an) | Haut (Md€/an) | Base |
+|---|---|---|---|
+| Routes et rail | 1,5 | 3 | Conférence [Ambition France Transports](https://www.banquedesterritoires.fr/financement-des-infrastructures-de-transport-vers-une-loi-cadre-en-deux-volets) de 2025. Le bas reprend l'objectif ferroviaire cité par le [ministre des Transports](https://www.ecologie.gouv.fr/presse/discours-philippe-tabarot-conclusions-conference-ambition-france-transports-du-9-juillet). |
+| Fibre | 0,12 | 0,4 | 0,6 à 2 Md€ pour achever la couverture, lissés sur 5 ans (évaluations rappelées par la Cour des comptes, [rapportées par la Banque des Territoires](https://www.banquedesterritoires.fr/fibre-les-reponses-de-larcep-lanct-et-la-dge-sur-lachevement-du-chantier)). |
+
+Les limites à garder en tête :
+
+- **Mesure vague :** le programme ne donne ni montant, ni durée, ni projets. J'ai supposé un plan de l'ampleur des besoins identifiés en 2025, qui portent surtout sur la remise à niveau des réseaux existants et non sur le désenclavement.
+- **Financeurs :** tout l'effort est supposé public. Le coût budgétaire serait plus faible si la SNCF ou le privé en finançaient une partie. Les recettes des futures concessions autoroutières ne sont pas déduites.
+- **Satellite :** je ne l'ai pas chiffré à part.
+- **Sources :** les PDF des rapports que j'ai ouverts étaient illisibles. Les extraits viennent donc de pages web, et la fourchette sur la fibre n'est pas vérifiée dans le rapport de la Cour lui-même.
+
+La ligne est dans `verification/chiffrage/_travail/lisnard-nouvelle-energie/transports/e01.jsonl`.
+
+TERMINÉ 1 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/lisnard-nouvelle-energie/transports: 1/1 mesures chiffrées, 0 erreur(s)

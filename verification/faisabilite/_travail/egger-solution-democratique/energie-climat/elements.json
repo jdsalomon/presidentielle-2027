@@ -1,0 +1,21 @@
+{
+ "unite": "egger-solution-democratique/energie-climat",
+ "a_examiner": [
+  {
+   "ref": "energie-climat/mix-sortie-fossiles",
+   "position": "Une commission d'experts étudie plusieurs stratégies d'approvisionnement pour les cinquante ans à venir, une fois la place du nucléaire clarifiée."
+  },
+  {
+   "ref": "energie-climat/nucleaire-nouveau",
+   "position": "Soumettre à référendum une loi d'orientation clarifiant la place du nucléaire (investir à long terme ou préparer une transition), sans que le président prenne position."
+  },
+  {
+   "ref": "energie-climat/planification-trajectoire",
+   "position": "Dresser un bilan de leur efficacité, de qui en supporte les coûts et de leur compatibilité avec la croissance, et demander à des spécialistes plusieurs voies de développement durable."
+  },
+  {
+   "ref": "energie-climat/democratie-referendum",
+   "position": "Référendum systématique sur les principales politiques environnementales et traités, référendum sur la place du nucléaire et sur les grandes décisions énergétiques, commission d'experts sur les stratégies d'approvisionnement."
+  }
+ ]
+}

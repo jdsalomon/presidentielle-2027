@@ -1,0 +1,10 @@
+La mesure de la liste (411, IA médicales françaises) est chiffrée dans `e01.jsonl`, et le validateur ne signale aucune erreur, en mode partiel comme en mode final.
+
+- **Estimation :** 0,1 à 0,3 Md€ par an en coût, sur le quinquennat.
+- **Méthode :** calcul par analogie, avec une confiance faible. Aucune estimation officielle ni indépendante de cette mesure n'existe. Je me suis appuyé sur la stratégie « Santé numérique » de France 2030, dotée de 650 M€ (environ 0,13 Md€ par an sur cinq ans) ; page de l'Agence du numérique en santé citée dans la ligne. Le bas de la fourchette reconduit ce rythme et le haut le double.
+- **Doublons évités :** les Data Spaces (0,8 Md€), EuroDatas (0,3 Md€) et la migration SecNumCloud (0,4 Md€), déjà chiffrés par le candidat, ne sont pas recomptés.
+- **Gain non compté :** les « deux heures de soin par jour » ne sont pas converties en économie, faute de source officielle.
+
+TERMINÉ 1 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/retailleau-les-republicains/sante: 1/1 mesures chiffrées, 0 erreur(s)

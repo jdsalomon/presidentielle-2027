@@ -1,0 +1,141 @@
+{
+ "unite": "retailleau-les-republicains/immigration",
+ "a_examiner": [
+  {
+   "ref": "immigration/eloignement",
+   "position": "Fait du départ forcé et immédiat la règle (règlement européen retour appliqué intégralement), lève les verrous à l'éloignement, porte les moyens de 1,6 à environ 4 Md€ par an, instaure perquisitions administratives et fouille des téléphones, et porte l'interdiction de retour à dix ou vingt ans."
+  },
+  {
+   "ref": "immigration/volume-flux",
+   "position": "Veut rendre à la France la maîtrise de son immigration, fixer des quotas migratoires par la loi (visas réduits pour les États refusant de reprendre leurs ressortissants) et organiser un référendum législatif à l'été 2028 sur les quotas de visas et de titres de séjour."
+  },
+  {
+   "ref": "immigration/asile-criteres",
+   "position": "Accélère les procédures, instaure un réexamen permanent des protections, resserre la protection subsidiaire, rend payants les réexamens, place l'asile sous l'autorité du ministre et supprime la venue des familles pour la protection subsidiaire."
+  },
+  {
+   "ref": "immigration/immigration-travail",
+   "position": "Limite strictement l'immigration de travail aux talents et saisonniers avec système à points, aucun visa sans offre préalable aux jeunes présents, suspension des accords bilatéraux avec les États défaillants et sanctions aggravées contre les employeurs de clandestins."
+  },
+  {
+   "ref": "immigration/integration",
+   "position": "Exige le passeport républicain pour tout membre de famille."
+  },
+  {
+   "ref": "immigration/schengen-ue",
+   "position": "Contrôles aux frontières intérieures illimités dans la Constitution, application immédiate du règlement retour, montée en puissance de Frontex et Schengen réservé à ceux qui y ont droit avec visas multi-pays à QR code."
+  },
+  {
+   "ref": "immigration/regularisation",
+   "position": "Supprime l'admission exceptionnelle au séjour, le mécanisme des métiers en tension et les régularisations par le travail, interdit les régularisations automatiques, réserve la décision au ministre de l'Intérieur et ne garde qu'une voie très étroite pour les victimes d'exploitation."
+  },
+  {
+   "ref": "immigration/regroupement-familial",
+   "position": "Divise par deux le regroupement familial dès 2027, exige deux ans de présence, des ressources relevées sans prestations, un logement vérifié et le passeport républicain, aligne conjoints de Français et familles de réfugiés ; durcissement aussi par référendum en été 2028."
+  },
+  {
+   "ref": "immigration/controle-frontieres",
+   "position": "Contrôles aux frontières intérieures sans limitation de temps inscrits dans la Constitution, Force frontière, frontière technologique (drones, scanners, IA, EES/ETIAS), appui des Armées, police aux frontières étendue, refoulement garanti et visas multi-pays à QR code."
+  },
+  {
+   "ref": "immigration/droit-sol",
+   "position": "Supprime le droit du sol et revient à l'assimilation ; réforme aussi prévue par référendum législatif à l'été 2028."
+  },
+  {
+   "ref": "immigration/naturalisation",
+   "position": "Procédure unique par décret sous l'autorité du ministre de l'Intérieur : dix ans de vie en France (contre cinq), casier vierge, autonomie financière, assimilation vérifiée ; taxe de 1000 euros ; déchéance étendue ; suppression du droit du sol."
+  },
+  {
+   "ref": "immigration/etudiants",
+   "position": "Divise par deux le flux d'étudiants étrangers (443 500 inscrits en 2024-2025), met fin au visa quasi automatique, relève les droits, exige ressources, caution et assurance privée, supprime les APL des non-boursiers hors UE et éteint le titre au premier redoublement."
+  },
+  {
+   "ref": "immigration/asile-lieu-procedure",
+   "position": "Examine l'asile hors des frontières après révision constitutionnelle par référendum (transfert vers un pays tiers sûr) et retient les demandeurs aux frontières plutôt qu'à l'hôtel."
+  },
+  {
+   "ref": "immigration/asile-accueil-droits",
+   "position": "Héberge là où l'État le décide, accélère les procédures, met fin au visa asile et fait de la protection temporaire le régime par défaut (0,9 Md€ d'économies par an en 2032)."
+  },
+  {
+   "ref": "immigration/titres-sejour",
+   "position": "Délivre des titres temporaires sans droit à l'installation, porte la résidence effective à neuf mois, restreint le titre étranger malade et fusionne carte Vitale biométrique et titre de séjour."
+  },
+  {
+   "ref": "immigration/retention",
+   "position": "Maintient en rétention jusqu'à 24 mois renouvelables les sortants de prison et profils dangereux, étend la rétention des étrangers dangereux par référendum (printemps 2028), construit des CRA en projet d'intérêt national et étend la police aux frontières."
+  },
+  {
+   "ref": "immigration/etrangers-delinquants",
+   "position": "Rend obligatoire l'expulsion de tout étranger condamné ou menaçant l'ordre public sans norme y faisant obstacle, prolonge la rétention jusqu'à 24 mois des profils dangereux et soumet l'expulsion des condamnés à un référendum législatif (été 2028)."
+  },
+  {
+   "ref": "immigration/pays-origine-pression",
+   "position": "Indexe les visas sur les retours exécutés, suspend l'aide au développement, les avantages douaniers et les accords d'immigration professionnelle des États défaillants, réexamine les accords bilatéraux et engage un rapport de force."
+  },
+  {
+   "ref": "immigration/prestations-sociales",
+   "position": "Exige cinq ans de séjour régulier et de travail pour les prestations de solidarité (3,6 Md€), y compris le Revenu familial, par référendum ; minimum vieillesse maintenu à dix ans de carence ; mariage et aide sociale subordonnés à la régularité."
+  },
+  {
+   "ref": "immigration/ame-sante",
+   "position": "Réduit l'AME aux soins essentiels et aux mineurs (0,7 Md€ d'économies dès 2027), la réforme par référendum à l'été 2028 ; une mesure prévoit aussi de la supprimer ; restreint le titre étranger malade et resserre la PUMa."
+  },
+  {
+   "ref": "immigration/cadre-juridique",
+   "position": "Ouvre le référendum à toute la matière législative, protège les lois des interprétations non acceptées par la France, soumet à référendum (été 2028) expulsions, regroupement familial, prestations, asile hors des frontières, et renégocie la directive étudiants."
+  },
+  {
+   "ref": "immigration/talents",
+   "position": "Crée un visa Talents Tech délivré en quelques semaines pour ingénieurs, chercheurs et entrepreneurs, avec administration simplifiée, conditions d'installation compétitives et régime fiscal attractif."
+  },
+  {
+   "ref": "immigration/contentieux-admin",
+   "position": "Simplifie le contentieux dès 2027 et l'unifie devant un juge administratif unique, appel supprimé."
+  },
+  {
+   "ref": "immigration/centres-retour",
+   "position": "Négocie dans les cent premiers jours un centre de retour en Afrique de l'Est pour Mayotte et un pour la Guyane, avec trois publics prioritaires, puis monte en charge vers l'Hexagone."
+  },
+  {
+   "ref": "immigration/passeurs",
+   "position": "Punit les passeurs en bande organisée jusqu'à quinze ans de réclusion et un million d'euros d'amende avec saisies, frappe les filières dans les pays de départ et retire les annonces en ligne sous 24h."
+  },
+  {
+   "ref": "immigration/hebergement-logement",
+   "position": "Ferme l'hébergement d'urgence aux personnes sous OQTF et aux étrangers en situation irrégulière (0,5 Md€ d'économies), démantèle les campements en six mois et supprime progressivement le DALO."
+  },
+  {
+   "ref": "immigration/couts-taxes",
+   "position": "Titres de séjour et naturalisations au coût complet (0,5 Md€), coût du titre doublé, taxe de naturalisation à 1000 euros, réexamens d'asile payants, transferts d'argent réservés aux réguliers, et moyens de lutte contre l'immigration irrégulière portés de 1,6 à environ 4 Md€."
+  },
+  {
+   "ref": "immigration/algerie",
+   "position": "Dénonce l'accord de 1968 ou le met en renégociation, avec les accords de gestion concertée, dès les cent premiers jours."
+  },
+  {
+   "ref": "immigration/mna",
+   "position": "Vérifie la minorité, confie l'évaluation de l'âge à l'État et négocie des accords de raccompagnement."
+  },
+  {
+   "ref": "immigration/sauvetage-mer",
+   "position": "Ne plus ouvrir de droit d'entrée par le repêchage en mer et retenir les demandeurs d'asile aux frontières."
+  },
+  {
+   "ref": "immigration/priorite-nationale",
+   "position": "Aucun visa de travail sans que le poste ait d'abord été proposé aux jeunes présents sur le territoire."
+  },
+  {
+   "ref": "immigration/outre-mer",
+   "position": "Négocie dans les cent premiers jours un centre de retour en Afrique de l'Est pour Mayotte et un second pour la Guyane, puis monte en charge vers l'Hexagone."
+  },
+  {
+   "ref": "immigration/mariage-etat-civil",
+   "position": "Subordonne le mariage à la régularité du séjour, impose la transcription du mariage avant visa pour les conjoints de Français et renverse la présomption de validité des actes d'état civil de certains pays, avec suspension des mariages suspects."
+  },
+  {
+   "ref": "immigration/retraites-etranger",
+   "position": "Généralise la condition de quinze ans de cotisation pour les retraités à l'étranger, ferme les droits au départ durable et vérifie biométriquement les certificats d'existence."
+  }
+ ]
+}

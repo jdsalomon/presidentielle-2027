@@ -1,0 +1,49 @@
+{
+ "unite": "roussel-pcf/enseignement-superieur-recherche",
+ "a_examiner": [
+  {
+   "ref": "enseignement-superieur-recherche/selection-parcoursup",
+   "position": "Supprimer Parcoursup et MonMaster, remplacés par une plateforme publique d'orientation qui inscrit chacun dans la formation de son choix; chaque bachelier a une place, sans réduire les places au prétexte de la démographie."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/budget-esr",
+   "position": "Garantir des moyens pérennes à la recherche publique et valoriser les statuts des personnels."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/bourses-revenu",
+   "position": "Garantir à chaque jeune un emploi, un vrai salaire et une allocation d'autonomie pendant les études."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/valorisation",
+   "position": "Conditionner strictement les crédits publics de R&D à des investissements réels en local, avec critères environnementaux et sociétaux."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/carrieres-personnels",
+   "position": "Valoriser les statuts des chercheurs, doctorants et personnels d'appui et ouvrir ces métiers en supprimant les barrières sociales."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/recherche-thematique",
+   "position": "Faire de la dualité civil-militaire la règle, avec transparence et contrôle démocratique du financement de la R&D."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/formation-continue",
+   "position": "Sécurité-Emploi-Formation alternant emploi et formation avec continuité de revenus et de droits."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/logement-etudiant",
+   "position": "Porter le parc CROUS à au moins 700 000 places (174 077 aujourd'hui), avec foncier de l'État et transformation de bureaux vides."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/recherche-agri-env",
+   "position": "Renforcer la recherche agronomique publique et l'enseignement agricole public."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/enseignement-agricole",
+   "position": "Renforcer la recherche agronomique publique et l'enseignement agricole public."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/sante-handicap-etudiants",
+   "position": "Garantir un accompagnement financé des étudiants handicapés dans tous les aspects de la vie étudiante."
+  }
+ ]
+}

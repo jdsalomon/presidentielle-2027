@@ -1,0 +1,22 @@
+Les 14 éléments sont vérifiés et le validateur donne zéro erreur. Neuf éléments seulement ont une source ouverte et citée. Les cinq autres sont « invérifiables », faute de pouvoir ouvrir leurs sources.
+
+- **Exacts (2)** : le colloque « Une seule violence » du 17 mars 2023 (a043) et la loi du 30 novembre 2021 (c016).
+- **Approximatifs (7)** :
+  - OMS (a035) : le 1,6 million est confirmé, mais il date de 2000 et les 14 % et 7 % semblent concerner les 15-44 ans.
+  - PubMed (a038) : plus de 350 études, la requête du candidat n'étant pas donnée.
+  - FBI (a040) : la décision de 2014 est confirmée, mais son motif n'a pas pu l'être.
+  - Jenny Edwards (a041) : l'étude de 2019 existe, mais elle ne montre pas de corrélation zoophilie-pédophilie.
+  - Armes (a113) : « plusieurs milliers de personnes » est très inférieur aux environ 920 000 chasseurs.
+  - ANSES (c023) : le fond est conforme, mais le chiffre de 94 % est introuvable.
+  - Le septième approximatif est a113, déjà compté ci-dessus avec les armes.
+- **Invérifiables (5)** : a036, a037, a042, a110, a111, a112. Les pages de ScienceDirect, Brill, SAGE, ResearchGate et fbi.gov ont renvoyé une erreur 403, et deux PDF étaient illisibles. Pour a111, l'étude de Jacques (2015) existe, mais ses chiffres ne viennent que de sources secondaires.
+
+Les sources de a113 (armes) sont des sites secondaires, pas la Cour des comptes elle-même.
+
+J'ai ajouté deux entrées à la fin : une incohérence entre les programmes de 2022 et 2024 sur l'interdiction des armes à feu (les clubs de tir sont exemptés en 2024 seulement), et une omission (aucun chiffrage du coût des mesures sur les armes et les chiens).
+
+Les fichiers sont `f01.jsonl` (10 éléments), `f02.jsonl` (4 éléments) et `f03.jsonl` (incohérences), dans `verification/faits/_travail/markovic-parti-animaliste/securite-justice/`.
+
+TERMINÉ 14 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/markovic-parti-animaliste/securite-justice: 14/14 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

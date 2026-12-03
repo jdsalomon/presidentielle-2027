@@ -1,0 +1,11 @@
+L'affirmation a009 est jugée `exact` : le nombre de personnes très âgées va bien augmenter. Le validateur ne signale aucune erreur.
+
+- **Affirmation :** « nous serons de plus en plus nombreux à connaître la grande vieillesse » (manifeste, p. 3). Le candidat ne cite aucune source et ne définit pas « grande vieillesse ».
+- **Données :** selon les projections Insee 2026, les 80 ans ou plus passeraient de 4,3 millions en 2026 à près de 9 millions en 2070. Le tableau de la même publication donne environ 7,6 millions en 2050.
+- **Réserve :** ce sont des projections (scénario central), pas des observations. L'Insee juge le vieillissement certain à moyen terme.
+- **Incohérences :** je n'en ai trouvé aucune. Avec un seul élément, il n'y avait rien à comparer, donc je n'ai pas créé de fichier d'incohérences.
+- **Fichier écrit :** `verification/faits/_travail/bouamrane-ps-dissident/protection-sociale/f01.jsonl`.
+
+TERMINÉ 1 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/bouamrane-ps-dissident/protection-sociale: 1/1 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

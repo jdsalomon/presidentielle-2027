@@ -1,0 +1,29 @@
+Les 12 éléments sont vérifiés et le validateur ne signale aucune erreur. Les lignes sont dans `f01.jsonl` et `f02.jsonl`, les deux incohérences dans `f03.jsonl`.
+
+**Verdicts**
+- **Approximatifs (6)** :
+  - a069 : 70,4 Md$ (près de 61 Md€) de dividendes au T2 2026, 2e rang mondial, d'après Janus Henderson. C'est un seul trimestre, gonflé par un versement exceptionnel de Bolloré.
+  - a126 : 17 mois en France contre 9 en Allemagne pour implanter un site industriel (rapport Guillot).
+  - a127 : la part de marché en biens est passée de 3,1 % à 2,6 % entre 2014-2016 et 2025, mais elle est stable depuis 2022.
+  - a129 : l'effet négatif de l'incertitude sur l'investissement est documenté, mais il est modéré (−0,45 point).
+  - a131 : le comité a été créé en 1959, son rapport date de 1960.
+- **Invérifiables (6)** :
+  - a003 : prévision sans chiffrage. La croissance potentielle est estimée entre 0,9 et 1,2 % pour 2026-2028.
+  - a004 : seul l'indicateur de recherche a été consulté (2,18 % du PIB en 2023).
+  - a037 : aucune série longue des délais de permis trouvée. La Cour des comptes dit les délais « majoritairement respectés ».
+  - c033, c034 et c035 : aucun chiffrage indépendant, ou aucun montant dans le texte du candidat.
+  - c036 : les impôts de production ont rapporté 92,7 Md€ en 2023 (DGFiP) et 104 Md€ en 2024 (Institut Montaigne), mais le programme ne chiffre rien.
+- **Aucun verdict faux, sous-estimé ou surestimé.**
+
+**Limites**
+- Sur a004, je n'ai pas trouvé de donnée sur le capital et le travail.
+- Sur c033, le seul repère de prix est celui d'un terrain de maison individuelle (102 €/m²), pas celui du foncier industriel.
+- Pour a131, la source consultée ne confirme pas que de Gaulle ait mobilisé le comité. Elle indique seulement qu'il était placé auprès du Premier ministre.
+
+**Incohérences et omissions**
+- Le Fonds France est chiffré à « 1 200 à 1 500 Md€ » d'actifs dans le document économique et à « 1 200 à 1 600 Md€ » dans le chapitre 19.
+- La suppression des impôts de production n'est accompagnée d'aucun coût ni d'aucun taux d'impôt sur les sociétés (omission).
+
+TERMINÉ 12 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste/entreprises-industrie: 12/12 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

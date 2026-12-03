@@ -1,0 +1,24 @@
+Les 8 éléments du thème « travail-salaires » sont vérifiés et le validateur ne signale aucune erreur. Les lignes sont dans `f01.jsonl`, et les 3 incohérences ou omissions dans `f02.jsonl`.
+
+Verdicts :
+- **a003** (classe ouvrière majoritaire) : trompeur. En 2023, 18,6 % des emplois sont ouvriers et 25,2 % employés (43,8 % au total, Insee). La majorité n'existe qu'avec une définition très large, que le candidat ne donne pas.
+- **a004** (principale force d'opposition) : invérifiable, car aucune donnée de référence ne permet de trancher.
+- **a009** (salaires qui stagnent, inflation qui étrangle) : approximatif. Le salaire net moyen en euros constants a baissé en 2022 et 2023, puis progressé de 0,8 % en 2024 et de 1,5 % en 2025. L'inflation est de 0,9 % en 2025. L'affirmation sur les services publics n'est pas mesurable.
+- **a012** (part du travail de 75 % à 68 %) : trompeur. Je n'ai pas retrouvé de publication de la Banque de France avec ces chiffres. L'Insee place le maximum d'environ 75 % en 1982-1983, soit près du point de départ choisi. Il décrit une part peu modifiée entre 1990 et 2007 et quasi stable depuis 2015.
+- **a017** (salaires à +0,6 %) : faux. L'année n'est pas précisée, et le contexte renvoie plutôt à 2021. Pour cette année-là, l'Insee projetait un salaire moyen par tête à +6,7 %, contre une inflation de 1,6 %. Le +0,6 % correspond à une variation trimestrielle de 2022.
+- **a020** (inflation de 1,9 % annoncée par l'Insee) : trompeur. Je n'ai pas retrouvé cette annonce, et l'Insee a mesuré 1,6 % en 2021. L'idée d'une sous-estimation est donc contredite pour 2021, mais elle devient vraie pour 2022 (5,2 %).
+- **c002** (financement du SMIC à 2000 € net et de +500 €) : invérifiable. Le programme ne donne ni coût ni rendement des prélèvements.
+- **c003** (même source Insee, à l'appui du gel des prix) : trompeur, pour les mêmes raisons que a020.
+
+Deux limites à connaître :
+- **SMIC :** je n'ai pas pu ouvrir de page officielle (écran de vérification anti-robot, puis erreurs 403). Le SMIC net de 1 443 € au 1er janvier 2026 ne vient que de résultats de recherche. Je l'ai signalé comme non confirmé dans c002.
+- **Année des chiffres de 2022 :** elle n'est pas précisée dans le programme. Mes verdicts sur a017, a020 et c003 reposent donc sur l'hypothèse de 2021, avec 2022 examinée en parallèle.
+
+Les trois entrées de `f02.jsonl` :
+- Des chiffres de 2022 sont utilisés pour appuyer un constat présenté comme actuel en 2027.
+- L'inflation de 1,9 % et les salaires à +0,6 % ne sont rattachables à aucune année précise.
+- Aucun coût n'est chiffré pour le SMIC à 2000 € net et les +500 €, alors que le programme 2022 visait 1800 € et +300 €.
+
+TERMINÉ 8 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/kazib-revolution-permanente/travail-salaires: 8/8 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

@@ -1,0 +1,29 @@
+{
+ "unite": "collovati-le-peuple-francais/defense",
+ "a_examiner": [
+  {
+   "ref": "defense/dissuasion-maintien",
+   "position": "Conforter la dissuasion en suivant de près les dépenses et en demandant des comptes aux responsables du programme."
+  },
+  {
+   "ref": "defense/drones-robotique-ia-militaire",
+   "position": "Programme de construction de drones tactiques et d'attaque en nombre, équipés d'IA."
+  },
+  {
+   "ref": "defense/condition-militaire",
+   "position": "Mettre en place un hommage aux chiens de policiers, gendarmes et militaires morts lors d'actions d'éclat."
+  },
+  {
+   "ref": "defense/armee-securite-interieure",
+   "position": "Contrôles aux frontières terrestres, aériennes et maritimes avec l'appui de formations militaires auprès des douaniers."
+  },
+  {
+   "ref": "defense/resilience-nationale",
+   "position": "Augmenter les capacités de protection des sites sensibles, matérielles et humaines."
+  },
+  {
+   "ref": "defense/flotte-bombardiers-eau",
+   "position": "Fabriquer des avions de type Canadair en France."
+  }
+ ]
+}

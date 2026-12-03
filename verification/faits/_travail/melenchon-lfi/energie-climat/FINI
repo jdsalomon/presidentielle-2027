@@ -1,0 +1,27 @@
+Les 13 éléments sont vérifiés et le validateur final ne signale aucune erreur. Les lignes sont dans `f01.jsonl` (10 éléments) et `f02.jsonl` (3 éléments, plus les incohérences et l'omission).
+
+**Verdicts**
+- **Exact :** a044 (échéance du pic des émissions dépassée), a200 (34 % des foyers, 55 % des moins de 35 ans), a205 (1,2 million d'interventions pour impayés).
+- **Approximatif :**
+  - a007 : les 16 Md€ viennent d'une estimation provisoire d'un député de LFI, avec risque de double comptage.
+  - a008 : la baisse ne vaut que pour certaines lignes budgétaires.
+  - a028 : le chiffre de 37 Md€ n'a pas été retrouvé, les synthèses donnent environ 34 Md€ par an pour la part publique.
+  - a043 : 2025 n'est que la 3ᵉ année la plus chaude au niveau mondial. Les trois canicules de l'été 2026 sont exactes.
+  - a056 : la fourchette officielle va de 150 000 à 550 000 emplois, et rien n'étaye une baisse massive du chômage.
+  - a062 : la part des fossiles recule (58 % de l'énergie finale en 2025), la durée « dix ans » n'est pas mesurable.
+  - a201 : le multiplicateur va de ×4 en avril à ×7-8 en septembre selon l'indicateur.
+  - c007 et c035 (la source SAMU-Urgences est conforme, mais c'est une enquête déclarative de 143 répondants).
+- **Sous-estime :** 027. L'addition du document est juste (81,7 Md€), mais 10 Md€ représentent peu face aux besoins publics estimés par I4CE pour 2030 (18 à 52 Md€ par an).
+
+**Incohérences et omission**
+- Les 10 Md€ de planification écologique et les 100 Md€ du pôle public bancaire sont présentés de façon ambiguë d'une page à l'autre (p. 11, 12 et 14).
+- Le texte dit que les budgets écologie auraient dû augmenter « par dizaines de milliards », mais ne prévoit que 10 Md€ dans le budget de l'État.
+- Le plafonnement des marges des raffineurs n'apparaît dans aucune ligne du chiffrage d'ensemble.
+
+**Limites**
+- Le PDF du rapport Pisani-Ferry–Mahfouz n'a pas pu être lu en texte : la part publique est citée d'après des synthèses.
+- Le chiffre DGEC sur les marges des raffineurs vient d'une source secondaire.
+
+TERMINÉ 13 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/melenchon-lfi/energie-climat: 13/13 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

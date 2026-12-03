@@ -1,0 +1,12 @@
+Les deux éléments sont vérifiés, et la validation finale passe sans erreur.
+
+- **SRU (a014) : `faux`.** La loi ne s'applique pas à « toutes les communes ». Elle vise les communes d'au moins 3 500 habitants (1 500 en Île-de-France) situées dans une agglomération ou un EPCI de plus de 50 000 habitants, avec des exemptions. La contrainte budgétaire existe pour les communes déficitaires, sous forme d'un prélèvement. Je n'ai trouvé aucune obligation « sécuritaire » dans la loi.
+- **ANAH (117) : `surestime`.** L'Anah a distribué 4,39 Md€ d'aides en 2025 et dispose de 4,3 Md€ d'intervention en 2026, donc moins que les 6 Md€ annoncés. Ses crédits budgétaires étaient de 2 Md€ en 2025, et le PLF 2026 en prévoyait 1,5 Md€. L'économie nette pour l'État serait donc encore plus faible. Le chiffre de 1,5 Md€ vient d'un article de presse spécialisée qui reprend l'annexe du PLF. Je n'ai pas retrouvé l'annexe elle-même.
+- **Incohérence :** seuls l'impôt sur le revenu (90 Mds) et l'impôt sur les sociétés (62 Mds) sont chiffrés, soit 152 Mds de recettes. Le budget par administrations totalise 570 Mds, et les autres recettes ne sont pas chiffrées.
+- **Omission :** la suppression de l'ANAH et de la loi SRU n'est accompagnée d'aucun chiffrage de remplacement des aides à la rénovation ni d'effet sur le logement social.
+
+Les fichiers sont `f01.jsonl` (les deux éléments) et `f02.jsonl` (incohérence et omission), dans `verification/faits/_travail/collovati-le-peuple-francais/logement/`. Le validateur compte l'omission parmi les 2 incohérences.
+
+TERMINÉ 2 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/collovati-le-peuple-francais/logement: 2/2 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

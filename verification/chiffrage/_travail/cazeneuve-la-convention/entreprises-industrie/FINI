@@ -1,0 +1,21 @@
+Les six mesures sont écrites dans `e01.jsonl` et la validation finale passe sans erreur. Seules trois ont un montant. Les trois autres sont `inestimable`.
+
+| Mesure | Résultat | Méthode |
+|---|---|---|
+| 059, plan de réindustrialisation sur dix ans | 3,3 à 5,4 Md€ par an | Calcul à partir de France 2030, pris comme plan de même ampleur. Bas : 3,3 Md€ de crédits de paiement exécutés en 2025. Haut : 54 Md€ divisés par dix ans. |
+| 060, filières stratégiques | `inestimable`, doublon de 059 | Elle est un volet du plan de réindustrialisation. |
+| 062, incitations fiscales recherche et investissement | 0,5 à 2 Md€ par an de perte de recettes | Calcul sur le crédit d'impôt recherche, qui coûte plus de 8 Md€ en 2025 et 2026. J'ai supposé un renforcement de 6 % à 25 %. |
+| 068, territoires productifs | `inestimable`, doublon de 059 | Il n'y a ni nombre d'équipements ni clé de financement avec les collectivités. |
+| 080, bâtiment écologique | 5 à 19 Md€ par an | Estimation indépendante de France Stratégie, soit 19 Md€ par an de transferts publics pour le bâtiment et le transport routier. Le bas est un quart de ce chiffre, par hypothèse. |
+| 131, vaste relance | `inestimable`, doublon de 080, marquée objectif global | Elle recoupe 059 et 080, et le candidat ne donne ni enveloppe ni périmètre. |
+
+Les points faibles de ces chiffrages :
+- **Confiance faible partout :** le candidat ne donne ni montant ni calendrier sur ces mesures, donc les fourchettes reposent sur mes hypothèses. Elles sont écrites dans le champ `hypotheses` de chaque ligne.
+- **Extraits des PDF du Sénat :** je n'ai pas pu lire les deux PDF (mission France 2030, synthèse sur le crédit d'impôt recherche). J'ai recopié les extraits depuis les résumés de recherche, sans les relire dans les documents. Le montant de 54 Md€ vient d'un article d'Economie Matin qui cite le Sénat.
+- **Source de la mesure 080 :** le premier essai a été refusé, car la source était un article de la Banque des Territoires. J'ai ajouté la page de France Stratégie (7 octobre 2024), qui donne la même phrase.
+- **Mesure 080, part du bâtiment :** France Stratégie ne dit pas quelle part des 19 Md€ revient au bâtiment, donc le haut de la fourchette est un plafond.
+- **Mesure 059, effet net :** si le plan ne fait que prolonger France 2030, son effet net par rapport à aujourd'hui serait proche de zéro.
+
+TERMINÉ 3 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/cazeneuve-la-convention/entreprises-industrie: 6/6 mesures chiffrées, 0 erreur(s)

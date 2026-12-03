@@ -1,0 +1,29 @@
+Les 16 mesures ont une ligne dans `e01.jsonl` (10 mesures) et `e02.jsonl` (6 mesures). La validation finale passe sans erreur. Mais seules 9 mesures ont un montant chiffré, et ces chiffres restent fragiles.
+
+Plusieurs extraits viennent de pages relayant une source officielle (presse, France Renouvelables, Batirama), et non de la page officielle elle-même. J'ai noté ces cas dans les lignes concernées. Les PDF de la Cour des comptes, de la CRE et d'I4CE n'étaient pas lisibles par WebFetch. Pour la Cour des comptes et I4CE, j'ai lu quelques pages du PDF à l'image. Pour la CRE, je n'ai pu ouvrir que sa page d'actualité.
+
+**Mesures chiffrées (9) :**
+
+| Mesure | Fourchette | Base du chiffre |
+|---|---|---|
+| 157, arrêt des subventions fossiles | 2,4 à 10,5 Md€ d'économie par an | Cour des comptes (2,4 Md€ de soutien aux centrales fossiles) et budget vert (8,1 Md€ défavorables à l'environnement). La partie fiscale peut recouper les 22 Md€ de niches déjà chiffrés par le candidat. |
+| 159, arrêt des EPR2 | 0,1 à 4,3 Md€ d'économie par an pour l'État | Le coût des EPR2 est porté par EDF, hors budget de l'État. Le bas correspond à la bonification du prêt, le haut à un scénario de dividendes d'EDF abandonnés. Ces deux chiffres viennent de la presse. |
+| 163, tarifs réglementés et gratuité | 3,8 à 7,7 Md€ par an | 19,2 millions de foyers au tarif réglementé (CRE) × 1 000 à 2 000 kWh × 0,2001 €/kWh. La franchise gratuite est mon hypothèse. |
+| 164, renationalisation d'Engie | 27 à 49 Md€, en une fois | Le bas vient d'une réponse ministérielle de 2023. Le haut vient de la capitalisation d'août 2026 (64,4 Md€), sans prime de rachat. Le coût annuel dépend du financement et n'est pas calculé. |
+| 166, défusion ASN-IRSN | 0,01 à 0,03 Md€ par an | Budget de l'ASNR (Sénat). |
+| 170, fin des chauffages fioul et gaz | 1,8 à 3,0 Md€ d'aides par an | 14,5 millions de logements (Insee, SDES) remplacés sur 25 ans, avec 3 000 à 5 000 € d'aide par logement. Ces montants d'aide viennent de comparateurs. |
+| 701, éolien en mer (45 GW) | 0,7 à 3,3 Md€ par an de soutien de l'État | Soutien actuel de 0,7 Md€ (Cour des comptes), puis 45 GW × 40 % × 8 760 h × 21 €/MWh d'écart (haut de la fourchette 50-80 €/MWh de RTE, moins 59 €/MWh de prix de gros moyen). Le raccordement par RTE n'est pas compté, car RTE est hors administrations publiques. |
+| 875, adaptation (désimperméabilisation, îlots de fraîcheur) | 1,7 à 3,4 Md€ par an | 1,7 Md€ déjà dédiés à l'adaptation (I4CE), multipliés par 2 ou 3. Ce coefficient est mon hypothèse. |
+| 898, fonds de relocalisation | 0,2 à 1,0 Md€ par an | Fonds Barnier (300 M€ en autorisations d'engagement, 228,8 M€ en crédits de paiement) pris comme référence. Le haut est mon hypothèse. |
+
+Toutes ces lignes sont en confiance « faible ».
+
+**Mesures laissées inestimables (7) :**
+- **065, 127, 156 et 162** sont des orientations sans montant, sans cible ou sans financement public précisé. Pour 065 et 127, je renvoie à 701 pour ne pas compter deux fois. 156 est marquée comme objectif d'ensemble.
+- **111 (observation spatiale)** : je n'ai pas pu ouvrir de source officielle sur le budget du CNES.
+- **128 (réseau haute tension)** : les 100 Md€ d'investissement de RTE d'ici 2040 sont donnés comme repère. Ils sont financés par le tarif d'acheminement, et le surcoût de l'enfouissement n'est chiffré nulle part.
+- **703 (GE Vernova)** : aucune valorisation publiée.
+
+TERMINÉ 16 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/melenchon-lfi/energie-climat: 16/16 mesures chiffrées, 0 erreur(s)

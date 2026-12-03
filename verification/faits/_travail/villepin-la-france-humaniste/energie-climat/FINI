@@ -1,0 +1,15 @@
+Les 13 éléments sont vérifiés et le validateur donne 0 erreur (f01.jsonl et f02.jsonl).
+
+- **Sources manquantes :** plusieurs rapports officiels (CRE, PNUE) étaient illisibles ou inaccessibles. Les éléments a002 et a074 sont donc `invérifiable`, sans extrait recopié.
+- **Extrait PNUE (a115) :** il vient de la citation reprise dans un résultat de recherche, car la page du rapport était en erreur 403.
+- **Source du 256 € (a018, c003) :** ce chiffre vient de France Stratégie (commission Quinet, 2025), pas de la Banque de France. J'ai donc mis `source_candidat: introuvable`. L'extrait vient d'un article de presse (ID, l'Info Durable), pas du rapport lui-même.
+- **Valeur à 200 € (a019, c004) :** le texte retient environ 200 € alors que la valeur officielle 2025 est de 256 €.
+
+Les trois incohérences ou omissions relevées :
+- **Valeur du carbone :** 256 € cité, puis 200 € utilisé pour le calcul.
+- **Facture d'électricité :** la baisse de 15 % est annoncée sans chiffrage.
+- **Budget carbone :** aucun lien explicité entre l'écart de 430 Mt et les 4,5 Md€ par an.
+
+TERMINÉ 13 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste/energie-climat: 13/13 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

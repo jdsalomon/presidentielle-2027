@@ -1,0 +1,24 @@
+TERMINÉ 134 mesures
+
+Les quatre fichiers (`01.jsonl` à `04.jsonl`, dans `mesures/_travail/6-divers/collovati-le-peuple-francais/p1/`) passent le validateur avec 0 erreur. Il reste un avertissement : l'id 080 est classé `chiffree` alors que son seul chiffre (3,7 Md€) est une référence. Je l'ai laissé tel quel.
+
+La page n'a pas de numérotation officielle, donc `numero_officiel` vaut `null` partout. Toutes les sources sont `page: null`.
+
+Doutes et choix d'extraction :
+- **Doublons fusionnés :**
+  - peine de mort, ASE, travail dissimulé, « fabriqué en France » et hommage aux chiens de police : une ligne chacun ;
+  - suspension du droit d'asile et fin du droit d'asile, idem pour le regroupement familial : une ligne chacun ;
+  - économie de 500 Ms sur le nombre de parlementaires : ajoutée à la mesure 007 ;
+  - subventions à la presse (200 Ms) : ajoutées à la mesure 081 ;
+  - non-remplacement des départs à la retraite (10 à 40 Mds) : ajouté à la mesure 107.
+- **Lignes séparées malgré une proximité :** les lignes du budget « Suppression AME » et « Suppression AFD » sont distinctes des lignes « Réduire l'AME » et « Réduire l'AFD » de la section constat, car elles disent des choses différentes. Même choix pour les économies sur les étudiants étrangers (14 Mds) et sur l'immigration illégale (40 Mds), qui restent à part des mesures de suspension et d'expulsion correspondantes.
+- **Passages ambigus :**
+  - Dans la rubrique « Recettes », les lignes « Collectivités locales 150 Mds », « Sécurité sociale 120 Mds » et « État 300 Mds » ne sont pas expliquées dans la source. J'en ai fait une seule ligne (134) avec type `montant`.
+  - Les mesures 111 et 112 sont des positions plus que des engagements : pas de taxe sur l'IA, et compagnons IA pour mineurs jugés non nécessaires.
+  - Les mesures 046 et 070 sont des intentions : fabriquer des avions de type Canadair, et réflexion sur l'enseignement supérieur.
+- **Passages non extraits :** biographie, valeurs, constat chiffré (dette, taux de 47 %), slogans (« Liberté défendue »…), « Respect… bon sens » et les rubriques vidéos et cookies.
+- **Outils :** j'ai dû écrire les fichiers JSONL à la main avec l'outil d'écriture (le Bash était refusé pour les scripts). Le validateur, lui, a pu être lancé.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/collovati-le-peuple-francais/p1: 134 mesures, 0 erreur(s), 1 avertissement(s)
+   catégories : immigration 18, ecole 12, finances-publiques-fiscalite 11, institutions-democratie 11, securite-justice 8, numerique-ia 8, protection-sociale 6, europe-international 6, energie-climat 6, environnement-biodiversite 6, retraites 6, logement 6, entreprises-industrie 5, defense 5, etat-services-publics 4, culture-medias-sport 3, territoires-ruralite 2, famille-enfance 2, travail-salaires 2, sante 2, agriculture-alimentation 2, transports 1, egalite-droits-libertes 1, enseignement-superieur-recherche 1
+   avert. 03.jsonl ligne 8 (collovati-le-peuple-francais-080): precision 'chiffree' mais 1 chiffre(s)

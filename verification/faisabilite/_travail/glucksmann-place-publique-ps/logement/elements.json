@@ -1,0 +1,77 @@
+{
+ "unite": "glucksmann-place-publique-ps/logement",
+ "a_examiner": [
+  {
+   "ref": "logement/renovation-energetique-aides",
+   "position": "Relancer et simplifier MaPrimeRénov', soutenir l'efficacité énergétique des familles et collectivités, simplifier les normes et favoriser les biosourcés."
+  },
+  {
+   "ref": "logement/logement-social-production",
+   "position": "Accélérer la construction de logements sociaux en rehaussant les objectifs nationaux annuels, via des contrats territoriaux adaptés aux besoins et à la mixité sociale."
+  },
+  {
+   "ref": "logement/logements-vacants",
+   "position": "Barèmes progressifs et dissuasifs sur la vacance longue, accompagnement des petits propriétaires et droit de préemption élargi des collectivités."
+  },
+  {
+   "ref": "logement/sans-abrisme-hebergement",
+   "position": "Programme « logement d'abord » sur le modèle finlandais pour mettre fin au sans-abrisme."
+  },
+  {
+   "ref": "logement/encadrement-loyers",
+   "position": "Encadrer les loyers dans les zones de grande tension."
+  },
+  {
+   "ref": "logement/normes-materiaux-filiere",
+   "position": "Simplifier et refondre les normes pour faciliter les travaux et l'usage des matériaux biosourcés."
+  },
+  {
+   "ref": "logement/foncier",
+   "position": "Créer un fonds national d'aide aux collectivités pour acquérir du foncier et développer le logement abordable."
+  },
+  {
+   "ref": "logement/sru",
+   "position": "Rehausser les objectifs nationaux annuels de logements sociaux via des contrats territoriaux adaptés aux besoins et à la mixité sociale."
+  },
+  {
+   "ref": "logement/expulsions-squat-impayes",
+   "position": "Abroger la loi Kasbarian au profit d'un dispositif combinant indemnisation rapide des bailleurs et accompagnement des locataires."
+  },
+  {
+   "ref": "logement/zan-etalement-densification",
+   "position": "Défendre le ZAN avec une meilleure évaluation des impacts en amont et une approche démocratique avec les territoires, et inciter à la densification des zones périurbaines."
+  },
+  {
+   "ref": "logement/meubles-touristiques",
+   "position": "Réguler davantage les meublés touristiques, comme au Pays basque et en Suisse, pour limiter les plateformes."
+  },
+  {
+   "ref": "logement/adaptation-chaleur",
+   "position": "1 million de pompes à chaleur à 1 € par jour, réversibles avec climatisation si pertinent, en priorité pour logements au fioul ou gaz ou exposés."
+  },
+  {
+   "ref": "logement/passoires-dpe",
+   "position": "Accélérer la rénovation des passoires thermiques et simplifier les normes pour faciliter les travaux et les matériaux biosourcés."
+  },
+  {
+   "ref": "logement/logement-seniors",
+   "position": "Diversifier : résidences autonomie, maisons de retraite ouvertes, structures intergénérationnelles, béguinage, colocation médicalisée."
+  },
+  {
+   "ref": "logement/accession-propriete",
+   "position": "Développer le bail réel solidaire pour en faire une offre de masse."
+  },
+  {
+   "ref": "logement/chauffage-energies",
+   "position": "Déployer 1 million de pompes à chaleur à 1 € par jour, réversibles quand pertinent."
+  },
+  {
+   "ref": "logement/accessibilite-handicap",
+   "position": "Rétablir l'obligation d'accessibilité universelle pour tous les nouveaux logements."
+  },
+  {
+   "ref": "logement/garantie-loyers",
+   "position": "Étendre Visale en élargissant les publics éligibles et sa durée."
+  }
+ ]
+}

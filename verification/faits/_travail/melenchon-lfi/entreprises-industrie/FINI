@@ -1,0 +1,30 @@
+Le travail est fini et le validateur ne signale aucune erreur. Il reste deux limites à connaître.
+
+- **c009 (37 Md€) :** je n'ai pas pu lire le texte du rapport Pisani-Ferry–Mahfouz, dont le PDF était illisible. Le chiffre de 37 Md€ n'est donc pas retrouvé. La page de France Stratégie parle de 70 Md€ d'investissement total, et des résumés de recherche donnent 25 à 34 Md€ de dépense publique.
+- **a054 (plans sociaux) :** la page de la Dares était bloquée. Le chiffre de 52 259 postes concernés en 2025 vient d'un résumé de recherche, et l'extrait recopié vient de la Banque des Territoires (1er trimestre 2025).
+
+Verdicts :
+
+| Élément | Verdict |
+|---|---|
+| a045 | trompeur |
+| a053 | approximatif |
+| a054 | approximatif |
+| a064 | invérifiable |
+| a065 | approximatif |
+| a072 | approximatif |
+| a218 | approximatif |
+| a258 | exact |
+| c009 | approximatif, source citée « introuvable » |
+
+- **a045 :** le déficit commercial de 69,2 Md€ est réel. En revanche, le Trésor ne présente ni l'automobile ni la pharmacie comme des postes déficitaires.
+- **a053 :** la production manufacturière est à 3,2 % sous son niveau de 2019 en 2024, mais selon l'indicateur retenu l'écart peut disparaître.
+- **a065 :** les 2,7 millions de salariés confirment « des millions d'emplois ». Les entreprises employeuses sont 147 000, donc pas « des centaines de milliers ».
+- **a218 :** 68 602 défaillances en 2025 correspond bien à « près de 70 000 ». La Banque de France ne cite pas l'énergie comme cause.
+- **a258 :** tous les chiffres concordent : 4 772 M€ de dividendes, 5 Md€ de rachats d'actions, et Bpifrance à 1,8 %.
+
+J'ai relevé une omission : le bilan chiffré ne fait pas apparaître le coût budgétaire des investissements publics annoncés (c009 et a010). Les fichiers sont `f01.jsonl` (9 lignes) et `f02.jsonl` (l'omission), dans `verification/faits/_travail/melenchon-lfi/entreprises-industrie/`.
+
+TERMINÉ 9 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/melenchon-lfi/entreprises-industrie: 9/9 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

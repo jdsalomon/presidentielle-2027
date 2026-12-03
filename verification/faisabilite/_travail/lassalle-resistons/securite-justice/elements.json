@@ -1,0 +1,53 @@
+{
+ "unite": "lassalle-resistons/securite-justice",
+ "a_examiner": [
+  {
+   "ref": "securite-justice/pol-effectifs",
+   "position": "Recruter 6 000 gendarmes et policiers."
+  },
+  {
+   "ref": "securite-justice/justice-moyens",
+   "position": "Augmenter le nombre de magistrats par un autre recrutement : un tiers par concours et deux tiers par passerelle de praticiens ayant quinze ans de pratique."
+  },
+  {
+   "ref": "securite-justice/pol-proximite",
+   "position": "Ouvrir sur de larges horaires 2 000 bureaux de police et gendarmerie dans quartiers et bourgs, recréer les conseils de quartier et ouvrir les veilles de nuit."
+  },
+  {
+   "ref": "securite-justice/independance-justice",
+   "position": "Abolir la Cour de justice de la République et placer les ministres sous la justice ordinaire."
+  },
+  {
+   "ref": "securite-justice/securite-civile-resilience",
+   "position": "Unité de gestion des crises sanitaires, Unité de Réserve Communale de Sûreté pour aider la police municipale, prévention des ouragans et tempêtes outre-mer."
+  },
+  {
+   "ref": "securite-justice/drogues-politique",
+   "position": "Légaliser le cannabis avec vente strictement encadrée et une grande part des recettes dédiée à la lutte contre l'addiction."
+  },
+  {
+   "ref": "securite-justice/places-prison",
+   "position": "Plan de construction de prisons à taille humaine pour appliquer les peines courtes dans de bonnes conditions d'hygiène et de sécurité."
+  },
+  {
+   "ref": "securite-justice/detention-conditions",
+   "position": "Développer les partenariats avec le monde professionnel pour former les détenus et préparer leur reconversion."
+  },
+  {
+   "ref": "securite-justice/acces-justice",
+   "position": "Renforcer la médiation et les modes alternatifs de règlement des différends et améliorer l'aide juridictionnelle."
+  },
+  {
+   "ref": "securite-justice/magistrats-formation",
+   "position": "Un tiers des promotions par concours et deux tiers par passerelle réservée à des praticiens ayant au moins quinze ans de pratique."
+  },
+  {
+   "ref": "securite-justice/frontieres",
+   "position": "Renforcer les effectifs des douanes et les forces frontière où se concentre l'immigration illégale."
+  },
+  {
+   "ref": "securite-justice/renseignement",
+   "position": "Remettre des officiers traitants sur le terrain pour faire remonter et traiter les informations."
+  }
+ ]
+}

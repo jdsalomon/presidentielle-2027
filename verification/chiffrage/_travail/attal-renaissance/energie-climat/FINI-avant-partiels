@@ -1,0 +1,26 @@
+Le validateur ne remonte aucune erreur sur les 12 mesures (`e01.jsonl` et `e02.jsonl`). Voici un état des lieux, avec les points faibles.
+
+| Réf. | Résultat |
+|---|---|
+| 074 | 0,5 à 2 Md€ par an, d'après le plan « clim » du RN (10 Md€ sur 5 ans). La borne basse est mon hypothèse. |
+| 092 | 0 à 0,08 Md€ par an. Le Fonds chaleur versait 85 M€ à la géothermie en 2025. Le redéploiement annoncé par le candidat ramène l'effet net vers zéro. |
+| 093 | Inestimable : ni effectifs à former ni coût unitaire. |
+| 096 | Même ordre de grandeur que 074, et marquée comme doublon de 074. |
+| 110 | 0,2 à 0,4 Md€ par an. Le Sénat chiffre la part française d'ITER à 3,7 Md€ sur 2006-2025. |
+| 140 | 10 à 34 Md€ par an, objectif d'ensemble donné pour information et non additionné. France Stratégie / Pisani-Ferry. |
+| 142 | 57,5 à 117,6 Md€ de prêts d'État en une fois, comptés comme opération financière (dette, pas déficit). Source : Cour des comptes. |
+| 143 | Inestimable : aucun objectif de puissance ni mécanisme de soutien. |
+| 144 | Inestimable : ni volumes ni mécanisme. |
+| 149 | 0,2 à 0,8 Md€ par an, en partant du Fonds chaleur de 800 M€ en 2026. |
+| 160 | 0,1 à 0,4 Md€ par an, hors les 160 M€ déjà comptés en 092. |
+| 175 | Inestimable : ni prix garanti ni mécanisme. |
+
+Limites à garder en tête :
+- **Cour des comptes injoignable** : les deux rapports sur les EPR2 (115 Md€ pour 14 EPR2, 72,8 Md€ de 2020 soit 84 Md€ de 2025 pour six) n'ont pas pu être ouverts. Leurs extraits viennent des résultats de recherche, pas d'une lecture de la page. Les pages de Reporterre et de World Nuclear News, que j'ai lues, confirment le chiffre de 84 Md€ et le prêt à 60 %.
+- **France Stratégie** : le PDF était illisible. L'extrait cité (« plus de deux points de PIB en 2030 ») vient de la page de présentation du rapport. Les 66 Md€ et les 34 Md€ de part publique viennent de Mister Prépa, pas de France Stratégie.
+- **ADEME** : sa page est restée en erreur 403. Les chiffres du Fonds chaleur reposent sur Geothermies.fr, plus le budget prévisionnel 2026 du Sénat (800 M€).
+- **Fiabilité** : la plupart des lignes sont en confiance « faible », car elles reposent sur des hypothèses de ma part.
+
+TERMINÉ 9 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/attal-renaissance/energie-climat: 12/12 mesures chiffrées, 0 erreur(s)

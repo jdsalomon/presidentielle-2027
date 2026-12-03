@@ -1,0 +1,37 @@
+{
+ "unite": "rohou-mei/transports",
+ "a_examiner": [
+  {
+   "ref": "transports/reseau-ferroviaire",
+   "position": "Investir d'importants moyens dans le rail du quotidien, rouvrir des lignes fermées et en créer de nouvelles (TER, tram), desservir les zones d'activités et orienter le développement vers les localités avec gare."
+  },
+  {
+   "ref": "transports/fret-report-modal",
+   "position": "Redévelopper le fret ferroviaire et fluvial comme alternatives crédibles à la route, desservir les zones d'activités par le rail et recourir à la voie d'eau et au cabotage."
+  },
+  {
+   "ref": "transports/transports-locaux",
+   "position": "Donner beaucoup plus de place aux tramways, transports publics locaux, vélo et marche dans les villes, freiner l'étalement urbain et prévoir des stationnements périphériques gratuits."
+  },
+  {
+   "ref": "transports/amenagement",
+   "position": "Orienter le développement vers les localités avec gare, stopper les centres commerciaux périphériques, freiner l'étalement urbain et réduire les mobilités imposées dans la planification (PLU, Scot)."
+  },
+  {
+   "ref": "transports/velo",
+   "position": "Donner une place beaucoup plus importante au vélo, au tramway et à la marche dans l'aménagement des villes."
+  },
+  {
+   "ref": "transports/routes-projets",
+   "position": "Ne plus déclarer d'utilité publique aucun projet routier hors sécurité et entretien, et investir dans l'entretien du réseau routier en plus du rail du quotidien."
+  },
+  {
+   "ref": "transports/vols-interieurs",
+   "position": "Supprimer les subventions au transport aérien hexagonal sur toutes les destinations desservies par TGV."
+  },
+  {
+   "ref": "transports/stationnement",
+   "position": "Stimuler par la loi des stationnements périphériques gratuits, avec tramway et vélo."
+  }
+ ]
+}

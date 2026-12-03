@@ -1,0 +1,101 @@
+{
+ "unite": "dupont-aignan-debout-la-france/defense",
+ "a_chiffrer": [
+  {
+   "ref": "dupont-aignan-debout-la-france-061",
+   "texte": "[dupont-aignan-debout-la-france-061] Fidéliser les militaires et revaloriser leur condition militaire (formation, solde, hébergement) | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/2026-11-cahier-rouge-financement.md, p. 9 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/2026-11-programme-et-plan-de-financement-economique.md, p. 14 (https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-062",
+   "texte": "[dupont-aignan-debout-la-france-062] Rétablir un service civique de 3 mois obligatoire au cours duquel les jeunes auront droit à 1 passage du permis de conduire — Le livret Défense nationale parle d’un service national civique obligatoire de trois mois pour tous les jeunes de 18 ans (missions de service public, permis de conduire gratuit), avec option militaire d’une année suivie de la réserve opérationnelle. | chiffres donnés : 3 mois durée du service civique (duree) ; 1 an durée du service militaire (duree) | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2026-01-famille.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2026/01/Famille-2026_01-02_Livret.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-04-defense-nationale.md, p. 6 (https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-063",
+   "texte": "[dupont-aignan-debout-la-france-063] Doubler le budget dédié au renseignement | chiffres donnés : 2 multiplication du budget (cible) | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/2026-11-cahier-rouge-financement.md, p. 9 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/2026-11-programme-et-plan-de-financement-economique.md, p. 14 (https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-064",
+   "texte": "[dupont-aignan-debout-la-france-064] Construire un deuxième porte-avions sur la durée du quinquennat et moderniser les équipements des forces françaises (drones, frégates…) | chiffres donnés : 2 porte-avions (cible) | échéance : sur la durée du quinquennat | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-04-defense-nationale.md, p. 5 (https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/2026-11-cahier-rouge-financement.md, p. 9 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-161",
+   "texte": "[dupont-aignan-debout-la-france-161] Poursuivre l’effort de recherche nécessaire à la crédibilité de la dissuasion nucléaire | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-04-defense-nationale.md, p. 5 (https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-162",
+   "texte": "[dupont-aignan-debout-la-france-162] Renforcer les capacités de veille et de surveillance des évolutions technologiques et des capacités des pays étrangers (défense antimissiles, déni d’accès, cyberdéfense, espace extra-atmosphérique) — Pour réduire les risques de « surprise technologique ». | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-04-defense-nationale.md, p. 5 (https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-163",
+   "texte": "[dupont-aignan-debout-la-france-163] Doter la France de missiles hypersoniques opérationnels | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-04-defense-nationale.md, p. 5 (https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-164",
+   "texte": "[dupont-aignan-debout-la-france-164] Poursuivre le programme d’équipement permettant la simulation des essais des armes nucléaires | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-04-defense-nationale.md, p. 5 (https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-165",
+   "texte": "[dupont-aignan-debout-la-france-165] Passer de 15 à 20 frégates de premier rang pour protéger les territoires ultra-marins et les Zones d’Exclusivité Économique et garantir les flux d’approvisionnement stratégiques | chiffres donnés : 20 frégates de premier rang (cible) ; 15 frégates de premier rang (reference) | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-04-defense-nationale.md, p. 5 (https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-166",
+   "texte": "[dupont-aignan-debout-la-france-166] Programme de rééquipement de la marine sur cinq années : renouvellement des patrouilleurs, remontée en puissance de la capacité amphibie, moyens de reconnaissance et de patrouille maritime | chiffres donnés : cinq années durée du programme (duree) | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-04-defense-nationale.md, p. 5 (https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-167",
+   "texte": "[dupont-aignan-debout-la-france-167] Augmenter la flotte de Rafale à 250 en 2030 | chiffres donnés : 250 Rafale (cible) | échéance : en 2030 | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-04-defense-nationale.md, p. 5 (https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-168",
+   "texte": "[dupont-aignan-debout-la-france-168] Poursuivre la montée en puissance de la capacité de nos forces dans le domaine spatial : augmenter le nombre de lanceurs et de satellites de renseignement et développer des moyens de défense et de riposte contre tout acte hostile visant ces moyens | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-04-defense-nationale.md, p. 5 (https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-169",
+   "texte": "[dupont-aignan-debout-la-france-169] Améliorer le maintien en condition opérationnelle (MCO) pour rompre avec le manque de disponibilité chronique de certains matériels et multiplier les entraînements | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-04-defense-nationale.md, p. 5 (https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-170",
+   "texte": "[dupont-aignan-debout-la-france-170] Développer nos capacités de projection cyber et considérer l’arme cyber comme une arme opérationnelle, en développant les capacités offensives | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-04-defense-nationale.md, p. 6 (https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-171",
+   "texte": "[dupont-aignan-debout-la-france-171] Maintenir l’excellence française en capacité défensive cyber, articulée autour de l’ANSSI et du Centre d’analyse de lutte informatique regroupés au sein d’un Ministère de l’intelligence économique — S’ajoutent les moyens des services de renseignement et des armées. | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-04-defense-nationale.md, p. 6 (https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-172",
+   "texte": "[dupont-aignan-debout-la-france-172] Renforcer les moyens humains consacrés au cyber via une politique de recrutement attractive pour faire face à la concurrence du privé | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-04-defense-nationale.md, p. 6 (https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-173",
+   "texte": "[dupont-aignan-debout-la-france-173] Renforcer la prime de lien au service pour les spécialités connaissant les plus fortes tensions | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-04-defense-nationale.md, p. 6 (https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-174",
+   "texte": "[dupont-aignan-debout-la-france-174] Augmenter le parc de logements du ministère des armées, notamment à Paris, pour mieux compenser les difficultés de logement qu’implique la mobilité des militaires | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-04-defense-nationale.md, p. 6 (https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-175",
+   "texte": "[dupont-aignan-debout-la-france-175] Garantir une juste prise en charge des anciens combattants et de leurs familles : revalorisation des pensions, indexation des pensions d’invalidité sur le coût de la vie, niveau de vie décent de ressources pour les conjoints | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-04-defense-nationale.md, p. 6 (https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-176",
+   "texte": "[dupont-aignan-debout-la-france-176] Transformer la réserve opérationnelle en une véritable garde nationale de 100 000 réservistes | chiffres donnés : 100 000 réservistes (cible) | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-04-defense-nationale.md, p. 6 (https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-177",
+   "texte": "[dupont-aignan-debout-la-france-177] Être à nouveau en capacité de produire de façon autonome l’ensemble de nos armements, du fusil d’assaut au missile, en appuyant et soutenant l’excellence des industries de recherche et d’armement | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-04-defense-nationale.md, p. 7 (https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-183",
+   "texte": "[dupont-aignan-debout-la-france-183] Augmenter les moyens et les effectifs du renseignement extérieur comme intérieur et leur fixer des missions claires (lutte à haute intensité contre terroristes et narcotrafiquants, contre-espionnage, protection des intérêts économiques) | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-04-defense-nationale.md, p. 7 (https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-184",
+   "texte": "[dupont-aignan-debout-la-france-184] Améliorer les capacités de renseignement technique (imagerie, interceptions, cyber) et le traitement des données de masse (Big Data, IA) | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-04-defense-nationale.md, p. 7 (https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-060",
+   "texte": "[dupont-aignan-debout-la-france-060] Augmenter et sanctuariser le budget de la Défense à 2,3 % du PIB (équipements, second porte-avions, service national) — Soit environ 7 milliards d’euros supplémentaires à l’horizon 2032. Le livret Défense nationale (avril 2025) vise pour sa part 2,5 % du PIB. | chiffres donnés : 2,3 % du PIB budget de la Défense (cible) ; 2,5 % du PIB budget de la Défense (cible) ; 7 milliards d’euros coût (cout) | échéance : à l’horizon 2032 | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-04-defense-nationale.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2025/04/Defense-Nationale-2025_04-15-Livret.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/2026-11-cahier-rouge-financement.md, p. 9 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf) | CHIFFRAGE PARTIEL du candidat : Le chiffrage c021 couvre environ 7 milliards d'euros supplémentaires à l'horizon 2032 pour sanctuariser le budget de la Défense à 2,3 % du PIB. — À CHIFFRER ICI, SEULEMENT CETTE PARTIE : Le chiffrage ne détaille pas la part des équipements, du second porte-avions et du service national. Il ne dit pas si ces 7 milliards les couvrent entièrement. L'écart avec la cible de 2,5 % du PIB du livret Défense nationale (avril 2025) n'est pas chiffré."
+  }
+ ]
+}

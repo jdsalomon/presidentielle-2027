@@ -1,0 +1,31 @@
+Les 25 éléments sont vérifiés et le validateur passe sans erreur (4 incohérences ou omissions relevées). Les lignes sont dans `f01.jsonl`, `f02.jsonl` et `f03.jsonl`. Les incohérences sont à la fin de `f03.jsonl`, avec les 5 derniers éléments.
+
+**Verdicts :**
+- **Exact (2) :** dette de 3 600 Md€ (a007), déficit 2026 supérieur à 150 Md€ et dette à 120 % du PIB (a021).
+- **Approximatif (15) :** a009, a010, a017, a023, a025, a037, a076, a077, c005, c009, c012, 019, 043, 046 et 100.
+- **Trompeur (3) :** subventions aux associations à 23 Md€ (a019), fourchette « plutôt basse » de 20 Md€ de fraude sociale (a022) et cartes Vitale excédentaires (a036).
+- **Surestimé (3) :** 20 Md€ de recettes sur la fraude fiscale (c008 et 042), 10 Md€ d’économies sur les subventions aux associations (041).
+- **Invérifiable (2) :** 40 à 60 Md€ qui échappent au fisc (a020) et « cercle vertueux » (a030).
+
+**Écarts les plus nets avec les sources officielles :**
+- **Fraude sociale :** le HCFiPS l’estime à 14 Md€ en 2025, donc moins que les 20 Md€ présentés comme le bas de la fourchette.
+- **Fraude fiscale :** le contrôle fiscal a encaissé 11,4 Md€ en 2024. Récupérer 20 Md€ de plus reviendrait à presque doubler ce montant.
+- **Cartes Vitale :** le Gouvernement indique qu’il n’y en a plus d’excédentaires depuis avril 2024.
+- **Prêt à taux zéro de la Banque de France :** l’article 123 du traité sur le fonctionnement de l’UE l’interdit sans révision du traité.
+
+**Incohérences et omissions :**
+- Les 10 Md€ sur les multinationales sont annoncés « au bout de 5 ans » dans le livret, mais le tableau du cahier rouge les inscrit dès 2028-29.
+- Le point de départ du chiffrage (dette de 3 600 Md€, déficit de 5,5 %) diffère légèrement de la trajectoire officielle.
+- La dépense reste quasi stable alors que la charge de la dette augmente. Le document ne montre pas comment les 100 Md€ d’économies sont comptés.
+- Omission : le coût d’un changement des traités européens n’apparaît pas dans le budget d’ensemble.
+
+**Limites de la vérification :**
+- Les PDF de l’IGF et de la Cour des comptes n’ont pas pu être ouverts. Pour a019, 041 et 042, les montants viennent de synthèses lues dans les résultats de recherche, et l’extrait de l’IGF est le titre du rapport. Je l’ai écrit dans les explications correspondantes.
+- Pour c009 (accord OCDE), l’extrait recopié est celui d’un blog d’avocats (Deloitte), car la page de l’OCDE a renvoyé une erreur 403.
+- Pour c012, l’extrait sur l’impôt sur les sociétés vient d’un résultat de recherche. Je n’ai pas ouvert la page.
+- Le taux de 1,5 % de surtaxe (a076) n’est confirmé par aucune source officielle.
+- Les retraites payées à des morts à l’étranger (a036) n’ont pas pu être vérifiées.
+
+TERMINÉ 25 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/dupont-aignan-debout-la-france/finances-publiques-fiscalite: 25/25 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

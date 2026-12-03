@@ -1,0 +1,57 @@
+{
+ "unite": "glucksmann-place-publique-ps/defense",
+ "a_examiner": [
+  {
+   "ref": "defense/budget-defense",
+   "position": "Œuvrer à un fonds européen de défense de 500 milliards d'euros via un emprunt commun, investissant dans les capacités industrielles et réservé aux productions européennes (EDIP)."
+  },
+  {
+   "ref": "defense/production-armement-souverain",
+   "position": "Accélérer la production industrielle de défense par des contrats moyen et long terme mobilisant tout le tissu industriel."
+  },
+  {
+   "ref": "defense/service-national",
+   "position": "Recréer un rite de passage républicain universel autour de la majorité pour remplacer le service militaire."
+  },
+  {
+   "ref": "defense/defense-europeenne",
+   "position": "Fonds européen de défense de 500 Md€ par emprunt commun, réservé aux productions européennes."
+  },
+  {
+   "ref": "defense/drones-robotique-ia-militaire",
+   "position": "Grands programmes de production de drones, modernisation spatiale et intégration de l'IA dans l'outil de défense."
+  },
+  {
+   "ref": "defense/ukraine",
+   "position": "Augmenter drastiquement l'aide militaire à l'Ukraine et le soutien à la Moldavie et l'Arménie."
+  },
+  {
+   "ref": "defense/reserve-garde-nationale",
+   "position": "Augmenter drastiquement la réserve opérationnelle, au cœur de la défense nationale."
+  },
+  {
+   "ref": "defense/armee-securite-interieure",
+   "position": "Renforcer la lutte contre le terrorisme : juger en France les djihadistes rapatriés et empêcher la reformation de sanctuaires à l'étranger."
+  },
+  {
+   "ref": "defense/dissuasion-europe",
+   "position": "Proposer d'étendre la dissuasion française aux autres pays de l'UE, en gardant la souveraineté sur la décision d'emploi, pilier d'un pacte de sécurité européen."
+  },
+  {
+   "ref": "defense/cyberdefense",
+   "position": "Programme « cyber sentinelle » : brigades anti-cybercriminalité, centres régionaux, renforcement de l'ANSSI et formation."
+  },
+  {
+   "ref": "defense/espace-souverainete",
+   "position": "Grands programmes de modernisation des capacités spatiales."
+  },
+  {
+   "ref": "defense/resilience-nationale",
+   "position": "Investir dans le réseau électrique et le stockage pour faire face aux menaces climatiques ou aux attaques (sabotages, cyberattaques)."
+  },
+  {
+   "ref": "defense/exportations-armes",
+   "position": "Piloter politiquement la production comme les exportations d'équipements militaires."
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "unite": "tinland-republique-citoyenne/protection-sociale",
+ "a_examiner": [
+  {
+   "ref": "protection-sociale/remboursement-soins",
+   "position": "Santé totalement gratuite pour les patients, accès aux soins gratuit pour sans-emploi, personnes âgées et fragiles, droit inaliénable à la santé, gratuité des soins liés à la maladie de Lyme."
+  },
+  {
+   "ref": "protection-sociale/fraude",
+   "position": "Développer le contrôle des entreprises par les Urssaf."
+  },
+  {
+   "ref": "protection-sociale/garantie-emploi",
+   "position": "Garantie à l'emploi pour tous inscrite dans la Constitution, formation permanente et politique d'emploi avec accès facilité à la reconversion."
+  },
+  {
+   "ref": "protection-sociale/handicap-droits",
+   "position": "Sauver les MDPH (dossiers dans les temps), PCH prise en charge par l'État, maisons d'accueil pour autistes."
+  },
+  {
+   "ref": "protection-sociale/acces-droits",
+   "position": "Augmenter et développer les aides aux associations d'aide et secours aux plus précaires."
+  },
+  {
+   "ref": "protection-sociale/financement-secu",
+   "position": "Fiscaliser les cotisations salariales, élargir l'assiette patronale, assujettir intéressement et stock-options, rétablir l'IFS pour dépenses sociales, restituer 14,1 Md€, apurer la dette de l'État, régime universel."
+  },
+  {
+   "ref": "protection-sociale/politique-familiale",
+   "position": "Relever les prestations familiales."
+  },
+  {
+   "ref": "protection-sociale/logement-aides",
+   "position": "Interdire les coupures d'eau et d'électricité pour les familles fragiles ainsi que les expulsions pour loyers impayés."
+  },
+  {
+   "ref": "protection-sociale/hebergement-urgence",
+   "position": "Débloquer de suite 390 000 logements (mis gratuitement à disposition des personnes en précarité) et 350 000 logements inoccupés pour que plus personne ne dorme dans la rue."
+  },
+  {
+   "ref": "protection-sociale/scolarite-handicap",
+   "position": "Permettre simplement la présence d'enfants et d'adultes en situation de handicap dans les classes de tout niveau."
+  },
+  {
+   "ref": "protection-sociale/minima-sociaux",
+   "position": "Revenu universel de 1 800 €/adulte et 900 €/mineur sans contrepartie, remplaçant les aides ; relèvement immédiat des minima sociaux (pas de retraite sous 1 500 € net) et plan d'urgence contre la pauvreté."
+  },
+  {
+   "ref": "protection-sociale/energie-eau",
+   "position": "Interdire totalement les coupures d'eau et d'électricité pour les familles les plus fragiles."
+  },
+  {
+   "ref": "protection-sociale/hebergement-aines",
+   "position": "Développer des maisons de retraite dignes et humaines, accessibles à tous sur l'ensemble du territoire."
+  },
+  {
+   "ref": "protection-sociale/jeunes-revenu",
+   "position": "Maintenir et développer missions locales, MJC et centres sociaux pour l'insertion des jeunes."
+  },
+  {
+   "ref": "protection-sociale/alimentation",
+   "position": "Obliger les commerces alimentaires à livrer les surplus consommables aux associations caritatives."
+  },
+  {
+   "ref": "protection-sociale/aah",
+   "position": "Porter l'AAH à 1 600 € net et relever grandement les allocations pour qu'aucune personne handicapée ne soit sous le seuil de pauvreté."
+  },
+  {
+   "ref": "protection-sociale/accessibilite",
+   "position": "France accessible à tous (travail, infrastructures publiques ou privées) et mise aux normes des infrastructures sur l'ensemble du territoire."
+  },
+  {
+   "ref": "protection-sociale/statuts-protection",
+   "position": "Refonte totale du RSI pour améliorer la compétitivité des entreprises."
+  },
+  {
+   "ref": "protection-sociale/simplification-aides",
+   "position": "Modifier le principe d'attribution des prestations, dont 50 % sont versées sans condition de ressources."
+  },
+  {
+   "ref": "protection-sociale/minimum-vieillesse",
+   "position": "Relever de suite les minima sociaux : pas de retraite à moins de 1 500 € net."
+  },
+  {
+   "ref": "protection-sociale/gouvernance-secu",
+   "position": "Permettre de quitter à tout instant la Sécurité sociale, l'Urssaf et la CSG et choisir son assurance santé ; nouveau mode de financement et régime universel."
+  },
+  {
+   "ref": "protection-sociale/dependance-organisation",
+   "position": "Augmenter le budget départemental et national destiné aux personnes âgées."
+  },
+  {
+   "ref": "protection-sociale/emploi-handicap",
+   "position": "Faire respecter l'emploi des personnes handicapées et taxer très fortement les entreprises qui ne le font pas ; accessibilité du travail."
+  },
+  {
+   "ref": "protection-sociale/modele-social",
+   "position": "Grand plan d'urgence nationale pour éradiquer la pauvreté dès avril 2027."
+  },
+  {
+   "ref": "protection-sociale/salaires",
+   "position": "Porter le SMIC à 1 600 € net par mois (au moins 3,6 millions de personnes concernées)."
+  },
+  {
+   "ref": "protection-sociale/services-essentiels",
+   "position": "TVA d'au plus 5 % sur les biens de première nécessité et d'au plus 50 % sur le luxe."
+  },
+  {
+   "ref": "protection-sociale/banque-dette",
+   "position": "Mettre fin aux « frais bancaires de la honte » (plus de 10 Md€ par an)."
+  }
+ ]
+}

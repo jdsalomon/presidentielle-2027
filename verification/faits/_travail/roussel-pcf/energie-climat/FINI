@@ -1,0 +1,24 @@
+Les 23 éléments sont vérifiés et le validateur final passe sans erreur. Les fichiers sont `f01.jsonl`, `f02.jsonl` et `f03.jsonl` dans `verification/faits/_travail/roussel-pcf/energie-climat/`.
+
+**Verdicts (21 éléments, hors les deux chiffrages exacts)**
+- **Exacts :** a033, la part de 50 % des émissions importées (52 % selon l'Insee en 2025), et les deux chiffrages sur le plan climat (c003, c011).
+- **Trompeur :** a030. Le Brent « à 71 $ » correspond à une séance isolée du début juillet 2026. La moyenne mensuelle est de 84,5 $ en juin et 83,7 $ en juillet 2026.
+- **Approximatifs :**
+  - a021, a031, a032, a043, a060, a271, a272, a273, a287, a288, a291, a293, c004.
+  - Exemples : le réchauffement de 1,36 °C date de l'édition 2024 de l'IGCC (1,37 °C pour 2025) ; l'écart entre hausse et baisse des prix à la pompe se mesure en jours, pas en mois ; les profits de Total sont en dollars, pas en euros (6,0 Md$ au 2ᵉ trimestre 2026).
+- **Invérifiables :** a012, a037, a277, a286, a289, a290. Les multiplicateurs de minerais (×3, ×5, ×17) et les +331 % / +103 % n'ont été rattachés à aucune étude.
+
+**Deux inversions de sources.** Pour a272, le CICR dit « sur les 20 pays les plus vulnérables au climat, 12 sont en guerre », ce qui n'est pas la formulation du candidat. Pour a277, l'AIE dit que 80 % du pétrole d'Ormuz va vers l'Asie, ce qui n'équivaut pas à « 80 % des importations asiatiques passent par Ormuz ».
+
+**Incohérences et omissions**
+- **Incohérence :** a286 et a290. Le lithium est multiplié par 17 dans l'un, par 30 à 37 dans l'autre (23 000 t vers 700 000-860 000 t).
+- **Omission :** le plan climat chiffre environ 180 Md€ par an, absents du seul chiffrage d'ensemble fourni (a072).
+
+**Limites de la vérification**
+- Plusieurs PDF n'ont pas pu être lus : USGS (403), JRC, OCDE, Groundswell. Les extraits correspondants viennent des résumés de recherche web, pas d'une lecture directe. C'est dit dans `explication` pour a287. Pour a271 (OCDE), a273 (Groundswell) et a293 (page BRICS), c'est seulement le cas de l'extrait.
+- Pour a030, a043, a060, c003, c004 et c011, certains extraits sont des titres de page ou viennent des résumés de recherche. Le validateur les accepte, mais aucun n'est une phrase lue sur la page.
+- La source CGT Énergie (c004) est introuvable en ligne.
+
+TERMINÉ 23 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/roussel-pcf/energie-climat: 23/23 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

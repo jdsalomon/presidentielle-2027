@@ -1,0 +1,28 @@
+J'ai vérifié les 10 éléments et trouvé 3 incohérences ou omissions. Le validateur final passe sans erreur. Les lignes sont dans `f01.jsonl` (les 10 éléments) et `f02.jsonl` (les incohérences).
+
+| Élément | Verdict | Écart principal |
+|---|---|---|
+| a001 | approximatif | Dette de 3 595,5 Md€ fin T2 2026 (Insee), contre 3 500 annoncés. Le rythme de 5 000 €/s est inférieur à celui du premier semestre 2026, environ 8 700 €/s selon mon calcul. |
+| a004 | approximatif | Le taux de prélèvements obligatoires est de 43,6 % en 2025 (Insee), contre 47 % annoncé. Eurostat donne 46,0 % pour la France en 2025, d'après une recherche dont je n'ai pas pu ouvrir la page. |
+| a008 | approximatif | Des hausses de recettes ont bien eu lieu en 2025, mais « la seule solution » et le lien avec un « diktat européen » ne sont pas établis par les données. |
+| a013 | approximatif | Les réductions d'impôt pour dons coûtent environ 3,9 à 4 Md€, mais pour tous les organismes d'intérêt général, pas seulement les associations subventionnées. |
+| a016 | invérifiable | Affirmation normative, aucun indicateur ne permet de trancher. |
+| a021 | exact | La description correspond au document. J'ai calculé que les économies listées totalisent environ 343 Md€ (jusqu'à 373), sans que le candidat en donne le total. |
+| c001 | invérifiable | La baisse d'impôts n'a ni montant ni calendrier. |
+| 081 | approximatif | Les aides à la presse écrite sont de 178,29 M€ en 2026 (Sénat). Je n'ai trouvé aucune subvention budgétaire au MEDEF. |
+| 124 | invérifiable | La subvention de l'État aux syndicats est d'environ 35 M€, contre 100 M€ annoncés, mais je n'ai qu'une source de presse. Sans source officielle, je ne peux pas conclure à une surestimation. |
+| 133 | approximatif | Impôt sur le revenu : 90 Md€ annoncés contre 96,8 Md€ prévus en fin de gestion 2026. Impôt sur les sociétés : 62 Md€ annoncés contre 59,7 Md€. |
+
+Les trois incohérences ou omissions :
+- **Économies et budget d'ensemble :** les économies listées (environ 343 Md€) dépassent le budget de l'État annoncé (300 Md€). Elles représentent 60 % du budget d'ensemble annoncé de 570 Md€.
+- **Dépenses et recettes :** ce budget de 570 Md€ est très inférieur aux dépenses publiques de 2025 (1 714,2 Md€). Côté recettes, seuls l'impôt sur le revenu et l'impôt sur les sociétés sont chiffrés, donc il n'y a pas de solde.
+- **Omission :** la baisse d'impôts « pour tous » n'est chiffrée nulle part dans les recettes annoncées.
+
+Limites de la vérification :
+- Plusieurs PDF officiels (Cour des comptes, annexe Voies et moyens) n'étaient pas lisibles par WebFetch. Pour a013, l'extrait vient du résultat de recherche, pas d'une page ouverte.
+- L'extrait de a133 vient de Daf-Mag, qui relaie le projet de loi de finances de fin de gestion.
+- L'extrait de a124 vient d'un article de presse.
+
+TERMINÉ 10 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/collovati-le-peuple-francais/finances-publiques-fiscalite: 10/10 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

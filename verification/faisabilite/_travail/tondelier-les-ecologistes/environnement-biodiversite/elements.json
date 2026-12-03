@@ -1,0 +1,209 @@
+{
+ "unite": "tondelier-les-ecologistes/environnement-biodiversite",
+ "a_examiner": [
+  {
+   "ref": "environnement-biodiversite/agriculture-modele",
+   "position": "Objectif de 21 % de bio en 2030, 25 % en 2032 et 100 % à la fin du siècle, PSE par redéploiement de 15 % des aides, loi d'orientation agricole réduisant les intrants, soutien au pastoralisme et plafond environnemental dans la PAC."
+  },
+  {
+   "ref": "environnement-biodiversite/biodiversite-protection",
+   "position": "Stratégie de restauration de la biodiversité, plantation nette de 60 000 km de haies d'ici 2030, parcs nationaux et réserves étendus sans éolien ni solaire, protection des zones humides et des Terres australes."
+  },
+  {
+   "ref": "environnement-biodiversite/pesticides",
+   "position": "Sortie progressive des pesticides de synthèse et engrais azotés à l'horizon 2050, interdiction immédiate des CMR et du prosulfocarbe, refus des néonicotinoïdes, rétablissement d'Ecophyto, protection des captages, interdiction du Fipronil à La Réunion et des exports de pesticides interdits en Europe."
+  },
+  {
+   "ref": "environnement-biodiversite/zan",
+   "position": "Renforcer la trajectoire ZAN avec un objectif maximal d'artificialisation pour 2031-2041 et des sanctions en cas de non-respect, en tenant compte de l'équité territoriale."
+  },
+  {
+   "ref": "environnement-biodiversite/constitution-principes",
+   "position": "Inscrire le principe d'habitabilité (limites planétaires, biens communs, droit à un environnement de qualité, non-régression, droit à une alimentation saine) dans la Constitution."
+  },
+  {
+   "ref": "environnement-biodiversite/eau-prelevements-stockage",
+   "position": "Moratoire sur tous les projets de méga-bassines, soutien à l'infiltration dans les sols, désimperméabilisation, récupérateurs d'eau et réduction des canons à neige."
+  },
+  {
+   "ref": "environnement-biodiversite/eau-gouvernance",
+   "position": "Imposer des régies publiques de l'eau, réviser les autorisations de l'eau en bouteille et réformer la nomination des comités de bassin et commissions locales pour supprimer la mainmise du préfet."
+  },
+  {
+   "ref": "environnement-biodiversite/condition-elevage",
+   "position": "Interdire fermes usines, mégafermes, élevage en cage, mutilations, gavage, broyage des poussins, fourrure et trophées, corrida, étourdissement des porcs au CO2, avec abattoirs de proximité, et transformer les fermes usines de La Réunion en agriculture extensive."
+  },
+  {
+   "ref": "environnement-biodiversite/nature-en-ville",
+   "position": "Soutenir financièrement la désimperméabilisation des sols, les récupérateurs d'eau dans les bâtiments publics et réduire la consommation des canons à neige, sans nouvelle retenue pour eux."
+  },
+  {
+   "ref": "environnement-biodiversite/commerce-international",
+   "position": "Interdire en Europe les importations issues de pêches destructrices et les exportations de déchets toxiques et pesticides interdits, appliquer le règlement contre la déforestation et conditionner les partenariats sur les matières premières."
+  },
+  {
+   "ref": "environnement-biodiversite/institutions-controle",
+   "position": "Prioriser le mandat biodiversité de l'ONF, rétablir les milliers de postes supprimés, lui donner un statut d'EPA et renforcer le CNPF."
+  },
+  {
+   "ref": "environnement-biodiversite/friches-urbanisme",
+   "position": "Diagnostic des ressources naturelles avant implantation industrielle, priorité à la production plutôt qu'aux entrepôts géants et plan de remise en état des friches industrielles."
+  },
+  {
+   "ref": "environnement-biodiversite/forets",
+   "position": "Renforcer l'ONF, diversifier le couvert, prioriser bois d'œuvre, interdire les coupes rases dans les vieilles forêts et les limiter à un hectare dans les plantations, créer un « commun forestier », appliquer le règlement contre la déforestation et protéger la Guyane."
+  },
+  {
+   "ref": "environnement-biodiversite/ocean-protection",
+   "position": "Protection stricte de 10 % des zones maritimes et renforcée de 30 % d'ici 2030, moratoire sur l'exploitation minière des fonds marins, plan Méditerranée sans forages, plan sargasses et soutien à la recherche (IFREMER, IRD)."
+  },
+  {
+   "ref": "environnement-biodiversite/eau-reseaux-qualite",
+   "position": "Très bon état des cours d'eau et nappes via sortie des pesticides et dépollution (redevance pollution diffuse +20 %), protection des captages, rénovation des canalisations et réduction de moitié des rejets d'antibiotiques."
+  },
+  {
+   "ref": "environnement-biodiversite/plastique-consigne",
+   "position": "Taxe sur les bouteilles en plastique, consigne obligatoire pour aluminium et verre, plastique à usage unique interdit lors des événements sportifs en 2030 et sortie européenne du plastique à usage unique en 2040."
+  },
+  {
+   "ref": "environnement-biodiversite/reemploi-reparation",
+   "position": "Étendre les indices de durabilité avec note minimale de mise sur le marché, augmenter le bonus réparation, labellisation gratuite des réparateurs et pré-tri réemploi en déchetteries."
+  },
+  {
+   "ref": "environnement-biodiversite/eolien",
+   "position": "Interdire les parcs éoliens ou solaires dans les parcs nationaux et réserves naturelles régionales."
+  },
+  {
+   "ref": "environnement-biodiversite/mines",
+   "position": "Moratoire sur l'exploitation minière des fonds marins, stratégie européenne de sobriété métallique, droit minier modernisé sans dérogation aux énergies fossiles avec labellisation des mines durables et partenariats conditionnés au partage de valeur."
+  },
+  {
+   "ref": "environnement-biodiversite/justice-ecocide",
+   "position": "Pollueur-payeur systématique, référé environnemental unique, pôles régionaux renforcés, transposition de la directive sur la criminalité environnementale, suppression de la CJIP, Cour pénale internationale de l'environnement incluant l'écocide, et abrogation des mesures administratives visant les défenseurs de l'environnement."
+  },
+  {
+   "ref": "environnement-biodiversite/peche",
+   "position": "Plan de transition vers les arts dormants, interdiction des navires-usines et bateaux de plus de 25 mètres dans les 12 milles, subventions fléchées vers pêcheries durables, et interdiction européenne des pêches destructrices et des importations non conformes."
+  },
+  {
+   "ref": "environnement-biodiversite/pfas-chimiques",
+   "position": "Interdire PFAS et perturbateurs endocriniens (immédiat pour nourriture, textile, cosmétiques, 18 mois pour les autres), dépolluer les sites PFAS, interdire plomb laminé et CVM, réviser REACH et interdire les polymères halogénés dès 2028."
+  },
+  {
+   "ref": "environnement-biodiversite/rep-ecoconception",
+   "position": "Réglementer l'écoconception (objets démontables et réparables), indices de durabilité avec note minimale, pièces détachées de batteries 20 ans, réforme de la REP avec sanctions automatiques, loi anti fast fashion (seuil de 5 000 modèles) et écoconception européenne."
+  },
+  {
+   "ref": "environnement-biodiversite/zfe-air",
+   "position": "Modifier les conditions des ZFE (dérogations, aides au changement de véhicule), développer zones à trafic limité et transports collectifs, intégrer le poids dans Crit'Air et détecteurs de qualité de l'air intérieur dans les bâtiments publics."
+  },
+  {
+   "ref": "environnement-biodiversite/animaux-compagnie",
+   "position": "Campagnes de sensibilisation et de stérilisation, extension du permis de détention à tous les animaux de compagnie, accès au vétérinaire pour les personnes modestes, présence autorisée dans hébergements d'urgence, transports et EHPAD."
+  },
+  {
+   "ref": "environnement-biodiversite/chasse",
+   "position": "Un jour sans chasse par semaine, pendant fériés et vacances, interdiction de la chasse à courre, chasse close, piège à colle, déterrage et chasse d'espèces de la liste rouge, rééquilibrage des instances de chasse, fin de la corrida et des trophées."
+  },
+  {
+   "ref": "environnement-biodiversite/statut-institutions-animaux",
+   "position": "Définir une personnalité juridique pour les animaux avec des droits différenciés (domestiques ou sauvages) et créer un secrétariat d'État à la condition animale."
+  },
+  {
+   "ref": "environnement-biodiversite/reduction-produits-animaux",
+   "position": "Plan de réduction de 50 % de la consommation de protéines animales issues de l'agro-industrie en 2050 et plan de transition de l'élevage avec réduction planifiée des cheptels bovins et reconversion accompagnée des éleveurs."
+  },
+  {
+   "ref": "environnement-biodiversite/eau-tarif-acces",
+   "position": "Régies publiques, gratuité des premiers mètres cubes, tarification progressive et différenciée selon les usages, avec aide aux collectivités."
+  },
+  {
+   "ref": "environnement-biodiversite/dechets-traitement",
+   "position": "Généraliser le tri à la source des biodéchets, fermer progressivement incinérateurs et décharges avec meilleur captage du méthane et autoriser l'humusation."
+  },
+  {
+   "ref": "environnement-biodiversite/fiscalite-finance",
+   "position": "TVA verte différenciée selon l'impact environnemental et sanitaire : taux baissés pour biens de première nécessité et produits respectueux, relevés pour luxe et produits nocifs."
+  },
+  {
+   "ref": "environnement-biodiversite/experimentation-animale",
+   "position": "Développer les alternatives à l'expérimentation animale : transparence, réforme des comités d'éthique, rapport annuel public et financement des méthodes alternatives."
+  },
+  {
+   "ref": "environnement-biodiversite/captivite-faune-sauvage",
+   "position": "Appliquer la loi de 2021 sur la fin des animaux sauvages dans les cirques itinérants en 2028 et interdire fourrures et trophées de chasse."
+  },
+  {
+   "ref": "environnement-biodiversite/international-env",
+   "position": "Cour pénale internationale de l'environnement incluant l'écocide et défense du traité sur l'Antarctique avec modernisation des six bases scientifiques."
+  },
+  {
+   "ref": "environnement-biodiversite/planification-climat",
+   "position": "Adopter une SNBC-4 sur la trajectoire de l'accord de Paris et une stratégie basse empreinte matières, avec moyens pour OFB, ONF, Ademe, Météo-France et Cerema et mandat du Haut Conseil pour le Climat élargi à la biodiversité."
+  },
+  {
+   "ref": "environnement-biodiversite/education-env",
+   "position": "Intégrer l'enjeu écologique dans les programmes de la maternelle au lycée, dans une approche globale de l'enfance."
+  },
+  {
+   "ref": "environnement-biodiversite/risques-industriels-icpe",
+   "position": "Créer une autorité de sécurité industrielle écologique et sociale, augmenter les inspecteurs et porter l'amende maximale ICPE à 500 000 € (contre 15 000 €)."
+  },
+  {
+   "ref": "environnement-biodiversite/eau-outre-mer",
+   "position": "Rénover les canalisations outre-mer, plan quinquennal d'investissement (eau potable, assainissement, écoles, transports) et plan eau de long terme à Mayotte."
+  },
+  {
+   "ref": "environnement-biodiversite/eaux-usees-reutilisation",
+   "position": "Réduire de moitié les rejets d'antibiotiques en modernisant les stations d'épuration et interdire les rejets non traités d'effluents hospitaliers et pharmaceutiques."
+  },
+  {
+   "ref": "environnement-biodiversite/depollution-victimes",
+   "position": "Pollueur-payeur pour la dépollution, plan de désintoxication des territoires exposés, dépollution des sites PFAS, plans de dépollution et d'indemnisation aux Antilles, en Polynésie et en Guyane (mercure)."
+  },
+  {
+   "ref": "environnement-biodiversite/bruit-lumiere",
+   "position": "Un observatoire du bruit par région, accompagnement des collectivités pour les plans de prévention du bruit et zones de calme."
+  },
+  {
+   "ref": "environnement-biodiversite/abattage",
+   "position": "Maillage renforcé d'abattoirs de proximité, meilleures conditions d'abattage et contrôles, interdiction de l'étourdissement des porcs au CO2 et du broyage des poussins."
+  },
+  {
+   "ref": "environnement-biodiversite/dechets-nucleaires",
+   "position": "Moratoire sur le projet Cigéo, étude du stockage en subsurface, retour sur la fusion IRSN-ASN et sécurisation des stocks."
+  },
+  {
+   "ref": "environnement-biodiversite/gaspillage-alimentaire",
+   "position": "Généraliser et améliorer le tri à la source des déchets alimentaires."
+  },
+  {
+   "ref": "environnement-biodiversite/numerique-datacenters",
+   "position": "Supprimer leur label « projet d'intérêt national majeur » et les remettre dans le champ de la CNDP, planifier leur consommation électrique, écoconception de service numérique obligatoire et interdiction de l'obsolescence logicielle."
+  },
+  {
+   "ref": "environnement-biodiversite/grands-projets",
+   "position": "Moratoire sur les grands projets inutiles (canal Seine-Nord, A69, TGV Lyon-Turin, extensions d'aéroport) et sur la création de capacités routières nouvelles."
+  },
+  {
+   "ref": "environnement-biodiversite/transport-animaux-vivants",
+   "position": "Durée limitée à huit heures et interdiction des exportations d'animaux d'élevage vivants hors de l'UE, avec interdiction pour animaux vulnérables et conditions climatiques inadéquates."
+  },
+  {
+   "ref": "environnement-biodiversite/risques-climat",
+   "position": "Adapter les PLU au trait de côte, protéger les dunes, restaurer les zones humides et réviser la loi Littoral pour des règles de construction plus exigeantes."
+  },
+  {
+   "ref": "environnement-biodiversite/sante-environnement",
+   "position": "Mission interministérielle « One Health » et nouveau Plan National Santé Environnement doté pour les ARS, droits d'alerte et d'expertise indépendante pour riverains et soignants et réduction de 30 % des antibiotiques critiques."
+  },
+  {
+   "ref": "environnement-biodiversite/aquaculture-poissons",
+   "position": "Sortir de l'aquaculture non durable : règles de bien-être, moratoire sur les fermes de saumons en circuit fermé, seuls projets d'algoculture et de coquillages autorisés sur les littoraux."
+  },
+  {
+   "ref": "environnement-biodiversite/cohabitation-faune",
+   "position": "Soutenir les systèmes pastoraux extensifs et la cohabitation avec les grands prédateurs comme le loup par un accompagnement humain et financier des éleveurs."
+  }
+ ]
+}

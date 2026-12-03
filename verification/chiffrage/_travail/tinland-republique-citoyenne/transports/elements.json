@@ -1,0 +1,57 @@
+{
+ "unite": "tinland-republique-citoyenne/transports",
+ "a_chiffrer": [
+  {
+   "ref": "tinland-republique-citoyenne-105",
+   "texte": "[tinland-republique-citoyenne-105] Annuler totalement le contrat de privatisation des autoroutes françaises, l'État reprenant ses droits et devoirs | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/economie.md (https://www.sergetinland2027.fr/economie/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-156",
+   "texte": "[tinland-republique-citoyenne-156] Développer les transports publics sur l'ensemble du territoire afin de limiter très fortement la pollution en ville | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/environnement.md (https://www.sergetinland2027.fr/environnement/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-157",
+   "texte": "[tinland-republique-citoyenne-157] Développer par les aides publiques la voiture électrique puis, le plus rapidement possible, la voiture à hydrogène accessible à tous — Dans le grand plan national : voiture propre à combustible à bas coût, d'une autonomie minimum de 800 km, accessible à tous. | chiffres donnés : 800 km d'autonomie minimum (cible) | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/environnement.md (https://www.sergetinland2027.fr/environnement/) ; corpus/6-divers/tinland-republique-citoyenne/pages/grands-plans-nationaux.md (https://www.sergetinland2027.fr/grands-plans-nationaux/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-158",
+   "texte": "[tinland-republique-citoyenne-158] Développer fortement le ferroutage tout en préservant les surfaces agricoles | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/environnement.md (https://www.sergetinland2027.fr/environnement/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-393",
+   "texte": "[tinland-republique-citoyenne-393] Développer sur l'ensemble du territoire des moyens de déplacement efficaces et respectueux de l'environnement (lutte contre la pollution aux particules fines notamment) | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/transport.md (https://www.sergetinland2027.fr/transport/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-394",
+   "texte": "[tinland-republique-citoyenne-394] Mettre en avant les transports collectifs modernes et adaptés en intensifiant la mise en place de lignes de bus et de réseaux de tramways | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/transport.md (https://www.sergetinland2027.fr/transport/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-395",
+   "texte": "[tinland-republique-citoyenne-395] Gratuité des transports publics en bus et en tramways | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/transport.md (https://www.sergetinland2027.fr/transport/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-397",
+   "texte": "[tinland-republique-citoyenne-397] Développer les parkings en périphérie des villes tout en limitant, voire interdisant, aux voitures l'accès au centre-ville | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/transport.md (https://www.sergetinland2027.fr/transport/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-398",
+   "texte": "[tinland-republique-citoyenne-398] Développer les bus hybrides | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/transport.md (https://www.sergetinland2027.fr/transport/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-399",
+   "texte": "[tinland-republique-citoyenne-399] Développer avec force les voitures hybrides et électriques accessibles à tous | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/transport.md (https://www.sergetinland2027.fr/transport/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-400",
+   "texte": "[tinland-republique-citoyenne-400] Développer avec force et conviction le fret ferroviaire — Constat cité : plus de 90 % des marchandises passent par la route ; depuis une quinzaine d'années, le transport de voyageurs a été privilégié sur le rail au détriment des marchandises. | chiffres donnés : 90 % des marchandises (reference) | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/transport.md (https://www.sergetinland2027.fr/transport/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-402",
+   "texte": "[tinland-republique-citoyenne-402] Plan national de prévention : une heure par mois d'éducation routière de la maternelle au lycée | chiffres donnés : une heure par mois (cible) | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/securite-routiere.md (https://www.sergetinland2027.fr/securite-routiere/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-413",
+   "texte": "[tinland-republique-citoyenne-413] Harmonisation de la signalisation et des infrastructures | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/securite-routiere.md (https://www.sergetinland2027.fr/securite-routiere/)"
+  }
+ ]
+}

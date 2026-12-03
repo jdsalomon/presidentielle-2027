@@ -1,0 +1,69 @@
+{
+ "unite": "tinland-republique-citoyenne/energie-climat",
+ "a_examiner": [
+  {
+   "ref": "energie-climat/eolien-solaire",
+   "position": "Mettre fin aux implantations éoliennes et démanteler les parcs existants ; centrales solaires thermiques à haut rendement sur 70 000 hectares pour remplacer le parc nucléaire."
+  },
+  {
+   "ref": "energie-climat/mix-sortie-fossiles",
+   "position": "Atteindre l'autonomie énergétique à l'horizon 2037 et interdire totalement l'exploitation du gaz de schiste."
+  },
+  {
+   "ref": "energie-climat/prix-electricite-gaz",
+   "position": "Taxer l'énergie à 5,5 % de TVA au maximum et redistribuer à coût raisonnable la part d'énergie nucléaire revendue à l'extérieur."
+  },
+  {
+   "ref": "energie-climat/hydro-geo-autres-enr",
+   "position": "Augmenter très fortement la part de l'hydroélectricité, de la géothermie, du biogaz et de la biomasse."
+  },
+  {
+   "ref": "energie-climat/controle-public-energie",
+   "position": "Mettre fin à l'ouverture à la concurrence de l'énergie dès 2027, reprise du contrôle de l'énergie par l'État et fin des privatisations des services publics."
+  },
+  {
+   "ref": "energie-climat/vehicules-electriques",
+   "position": "Développer par les aides publiques la voiture électrique puis la voiture à hydrogène accessible à tous, et les hybrides et électriques accessibles."
+  },
+  {
+   "ref": "energie-climat/fiscalite-carbone-fossiles",
+   "position": "Taxer l'énergie à 5,5 % de TVA au maximum au lieu de 20 %."
+  },
+  {
+   "ref": "energie-climat/marche-europeen-energie",
+   "position": "Mettre fin à l'ARENH et à l'ouverture à la concurrence de l'énergie dès 2027 et redistribuer la part de nucléaire revendue à l'extérieur."
+  },
+  {
+   "ref": "energie-climat/nucleaire-existant",
+   "position": "Arrêter totalement la filière avec fermeture programmée de toutes les centrales à court et moyen terme (58 réacteurs)."
+  },
+  {
+   "ref": "energie-climat/precarite-energetique",
+   "position": "Interdire totalement les coupures d'eau et d'électricité pour les familles les plus fragiles, ainsi que les expulsions pour loyers impayés."
+  },
+  {
+   "ref": "energie-climat/fret-rail-mobilites",
+   "position": "Taxer la marine marchande et touristique, présentée comme parmi les plus polluantes."
+  },
+  {
+   "ref": "energie-climat/reseau-stockage",
+   "position": "Enfouir la totalité des lignes électriques sur l'ensemble du territoire."
+  },
+  {
+   "ref": "energie-climat/aerien",
+   "position": "Taxer le secteur de l'aviation commerciale, présenté comme parmi les plus polluants."
+  },
+  {
+   "ref": "energie-climat/hydrogene-captage",
+   "position": "Développer la voiture électrique puis, le plus rapidement possible, la voiture à hydrogène accessible à tous."
+  },
+  {
+   "ref": "energie-climat/recherche-energies-futur",
+   "position": "Centres de recherche modernes pour trouver une nouvelle source d'énergie alternative aux fossiles et au nucléaire, horizon 2050."
+  },
+  {
+   "ref": "energie-climat/consommation-publicite",
+   "position": "Protection totale de la nuit (fin de l'éclairage disproportionné) et extinction des enseignes commerciales de 1 h à 6 h."
+  }
+ ]
+}

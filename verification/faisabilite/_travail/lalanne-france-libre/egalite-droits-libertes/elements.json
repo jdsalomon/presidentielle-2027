@@ -1,0 +1,21 @@
+{
+ "unite": "lalanne-france-libre/egalite-droits-libertes",
+ "a_examiner": [
+  {
+   "ref": "egalite-droits-libertes/expression-presse",
+   "position": "Liberté d'expression totale par l'abrogation des lois liberticides."
+  },
+  {
+   "ref": "egalite-droits-libertes/donnees-numerique",
+   "position": "Refus du contrôle social par la facturation électronique, les obligations médicales et le flicage des citoyens."
+  },
+  {
+   "ref": "egalite-droits-libertes/instruction-ecole-liberte",
+   "position": "Les enfants doivent être éduqués par leur famille, l'État n'étant là que pour les instruire ; stop à l'intrusion de l'État dans la sphère privée."
+  },
+  {
+   "ref": "egalite-droits-libertes/libertes-medicales",
+   "position": "Fin du pass et des obligations médicales, interdiction constitutionnelle de toute discrimination fondée sur le statut médical, refus du contrôle social."
+  }
+ ]
+}

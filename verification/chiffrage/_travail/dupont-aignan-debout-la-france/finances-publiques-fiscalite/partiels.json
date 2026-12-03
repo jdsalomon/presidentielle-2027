@@ -1,0 +1,24 @@
+{
+ "examinees": [
+  "dupont-aignan-debout-la-france-019",
+  "dupont-aignan-debout-la-france-026",
+  "dupont-aignan-debout-la-france-041",
+  "dupont-aignan-debout-la-france-042",
+  "dupont-aignan-debout-la-france-043",
+  "dupont-aignan-debout-la-france-046"
+ ],
+ "partiels": [
+  {
+   "ref": "dupont-aignan-debout-la-france-026",
+   "couverture": "partielle",
+   "couvert": "Enveloppe de 9 milliards d'euros immédiatement et 12,5 milliards à l'issue du quinquennat pour l'allègement des impôts des particuliers. Elle inclut les droits de succession sur la résidence principale, avec les carburants, les droits de mutation des primo-accédants et le matraquage fiscal des anciens.",
+   "non_couvert": "L'exonération des droits de succession sur les 100 premiers hectares de terres agricoles n'apparaît pas dans les lignes de l'enveloppe. Le coût propre de la suppression des droits sur la résidence principale n'est pas isolé non plus."
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-046",
+   "couverture": "partielle",
+   "couvert": "Économie de 10 milliards d'euros par an à terme sur les intérêts, grâce à des emprunts à 0 % auprès de la Banque de France pour financer les investissements de l'État.",
+   "non_couvert": "Le grand emprunt national avec avantage fiscal pour les Français n'est pas chiffré. Le coût de ce dispositif et les effets du rapatriement monétaire, bancaire et financier (révision des lois de 1973 et 1984, des traités) ne le sont pas non plus."
+  }
+ ]
+}

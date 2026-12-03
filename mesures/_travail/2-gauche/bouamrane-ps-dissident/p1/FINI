@@ -1,0 +1,21 @@
+Je n'ai pas pu lancer le validateur : Bash est refusé dans cet environnement (mode « don't ask »). Le fichier n'a donc jamais été contrôlé, et il reste peut-être des erreurs de format ou de citation.
+
+Pour le valider, lance : `python3 -I outils/valider_mesures.py mesures/_travail/2-gauche/bouamrane-ps-dissident/p1`
+
+Si tu m'autorises Bash, je le fais moi-même et je corrige.
+
+J'ai écrit `mesures/_travail/2-gauche/bouamrane-ps-dissident/p1/01.jsonl`, avec 31 mesures (ids 001 à 031). Les citations ont été copiées à la main depuis le corpus. Le manifeste ne numérote pas ses mesures, donc `numero_officiel` vaut `null` partout.
+
+TERMINÉ 31 mesures
+
+- **Mesures peu concrètes :** le manifeste est surtout un texte de vision. Presque toutes les mesures sont donc classées `intention`. Seules les suivantes sont `precise` :
+  - l'augmentation de l'effort de défense ;
+  - la simplification de l'action publique ;
+  - l'allègement des normes ;
+  - la rénovation des logements dans la transition juste.
+- **Aucune mesure chiffrée, aucune échéance, aucun instrument :** les deux chiffres cités (160 000 enfants victimes de violences, plus de 3 millions de binationaux) sont des références, pas des cibles.
+- **Citation n°016 tronquée :** elle s'arrête à « …agressions et les », parce que la phrase est coupée par un saut de ligne dans le corpus.
+- **Section « Je sais ce que c'est » (p. 6) :** c'est de la biographie, je ne l'ai pas extraite.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/bouamrane-ps-dissident/p1: 31 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : egalite-droits-libertes 4, immigration 4, securite-justice 3, sante 2, agriculture-alimentation 2, protection-sociale 2, entreprises-industrie 2, numerique-ia 2, europe-international 2, ecole 1, enseignement-superieur-recherche 1, energie-climat 1, famille-enfance 1, territoires-ruralite 1, travail-salaires 1, etat-services-publics 1, defense 1

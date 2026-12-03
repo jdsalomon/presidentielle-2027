@@ -1,0 +1,61 @@
+{
+ "unite": "rohou-mei/institutions-democratie",
+ "a_examiner": [
+  {
+   "ref": "institutions-democratie/ric",
+   "position": "Référendum d'initiative populaire avec 10 % des inscrits ; le résultat s'impose si la moitié des électeurs vote et si le oui atteint 60 % + une voix ; exclut les traités internationaux."
+  },
+  {
+   "ref": "institutions-democratie/referendum-usage",
+   "position": "Appelle les Français à dire par référendum s'ils souhaitent entrer dans l'union politique européenne."
+  },
+  {
+   "ref": "institutions-democratie/participation",
+   "position": "Mieux associer les habitants aux décisions locales (urbanisme, environnement, équipements, grands projets) et renforcer leur participation à l'élaboration des documents d'urbanisme."
+  },
+  {
+   "ref": "institutions-democratie/pouvoirs-parlement",
+   "position": "Donne à l'exécutif l'initiative des lois et du budget, adoptés lorsque tous les amendements ont été votés ; amendements budgétaires équilibrés en recettes et dépenses."
+  },
+  {
+   "ref": "institutions-democratie/reforme-ue",
+   "position": "Relance la construction politique : les pays ayant approuvé le traité constitutionnel désignent un Président et un ministre des Affaires étrangères de l'Union ; référendum sur l'entrée dans l'union politique."
+  },
+  {
+   "ref": "institutions-democratie/transparence",
+   "position": "Rend consultables sur Internet les revenus imposables, à commencer par ceux des élus, et renforce la transparence de la vie publique."
+  },
+  {
+   "ref": "institutions-democratie/social-entreprise",
+   "position": "Introduit les usagers (associations de chômeurs, de patients) dans les conseils d'administration des assurances sociales."
+  },
+  {
+   "ref": "institutions-democratie/scrutin-legislatives",
+   "position": "Élit toutes les assemblées, Parlement compris, à la proportionnelle au seuil de 5 %."
+  },
+  {
+   "ref": "institutions-democratie/president-pouvoirs",
+   "position": "Rétablit le septennat ; le Président nomme le Premier ministre, ne peut être destitué et assure la pérennité des institutions, le respect de la Constitution et la représentation du pays."
+  },
+  {
+   "ref": "institutions-democratie/modalites-scrutin",
+   "position": "Assemblées élues à la proportionnelle au seuil de 5 % ; exécutifs (maire, présidents de département et région, Président) au scrutin direct majoritaire à deux tours."
+  },
+  {
+   "ref": "institutions-democratie/nature-regime",
+   "position": "Élit les exécutifs (maire, présidents de département et région, Président) au scrutin direct majoritaire à deux tours."
+  },
+  {
+   "ref": "institutions-democratie/mandat-presidentiel",
+   "position": "Rétablit le septennat de sept ans."
+  },
+  {
+   "ref": "institutions-democratie/defenseurs",
+   "position": "Crée un Défenseur de l'Environnement indépendant chargé d'alerter, conseiller et intervenir face aux décisions menaçant gravement l'environnement."
+  },
+  {
+   "ref": "institutions-democratie/gouvernance-ecologique",
+   "position": "Mieux coordonner les règles environnementales, renforcer l'indépendance des autorités de contrôle et protéger l'accès au recours environnemental des citoyens et associations."
+  }
+ ]
+}

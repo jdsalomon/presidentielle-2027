@@ -1,0 +1,13 @@
+L'élément a046 (budget d'ensemble) est vérifié, avec le verdict `surestime`. Les 11 incohérences et omissions sont écrites dans `f02.jsonl`, et le validateur passe sans erreur.
+
+- **Totaux :** les sommes tiennent, 15+30+10+5 = 60 Md€ et 3,5+7+30+5+4,3+20+5 = 74,8 Md€. Deux lignes de recettes ont un calcul faux : « 60 à 80 Md€ × 40 % » donne 24 à 32 Md€ et non 20, et « 1 % × 60 Md€ » donne 0,6 Md€ et non 4,3 (lecture du tableau incertaine).
+- **Surestimations :** la contribution nette à l'UE est retenue à 15 Md€, contre -7,9 Md€ pour 2024 selon le Sénat. Les 30 Md€ de doublons territoriaux représentent environ 37 % de la masse salariale des collectivités (81,4 Md€, Fipeco). Les 10 Md€ sur l'immigration se comparent à une contribution budgétaire nette entre -1 % et +1 % du PIB (OCDE, via la Fondation Jean-Jaurès). La Cour des comptes, citée par dettedelafrance.fr, dit qu'aucun chiffrage officiel de la fraude fiscale n'existe.
+- **Hypothèse de croissance :** les 30 Md€ supposent 3 % de croissance, alors que le programme cite 0,5 % en 2026.
+- **Incohérences internes :** le document donne 20 Md€ de contribution nette en pages 8 et 16 et 15 Md€ dans le tableau. Les droits de douane sont possiblement comptés deux fois. L'économie de 10 Md€ sur l'Ukraine est absente du tableau.
+- **Omissions :** aucune dépense n'est chiffrée, dont la retraite, les autoroutes et la Caisse nationale pour l'équipement et la réindustrialisation. Ces 55 mesures et les baisses d'impôt n'ont aucun coût dans le budget d'ensemble.
+
+Je n'ai pas pu lire la note HCFiPS de 2026 sur la fraude sociale (PDF illisible). Ses chiffres (13 puis 14 Md€) viennent d'une recherche web et ne sont pas recopiés en extrait.
+
+TERMINÉ 1 éléments vérifiés, 11 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/philippot-les-patriotes/budget: 1/1 éléments vérifiés, 11 incohérence(s), 0 erreur(s)

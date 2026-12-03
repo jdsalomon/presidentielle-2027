@@ -1,0 +1,21 @@
+J'ai vérifié les 6 éléments et trouvé 5 incohérences ou omissions. La validation finale passe sans erreur.
+
+**Verdicts**
+- **a004** (« ne supprime pas un seul poste ») : `approximatif`. Le PLF 2027 prévoit 812 suppressions en administration centrale et 1 209 chez les opérateurs, mais une création nette de 8 025 ETP pour l'État. Je n'ai trouvé que de la presse (Acteurs Publics) sur ce point, d'où l'absence de verdict plus tranché.
+- **a005** (enveloppe des agences) : `invérifiable`. Je n'ai trouvé aucun document officiel sur l'enveloppe globale des agences dans le PLF 2027.
+- **a006** (800 000 postes supprimés) : `approximatif`. Le chiffre vient de la mesure 1 du plan, qui est un non-remplacement de départs étalé sur le quinquennat, et non une suppression immédiate. Il représente environ 13,6 % des 5,9 millions d'agents de fin 2024 (Insee).
+- **a008** et **001** (40 Md€ par an) : `approximatif` pour les deux. La rémunération des administrations publiques est de 362 Md€ pour environ 5,85 millions d'agents, soit environ 62 000 € par agent. Cela donne environ 49 Md€ pour 800 000 agents en année pleine. Les 40 Md€ ne sont atteints qu'en fin de quinquennat, pas en moyenne annuelle. Je n'ai pas retrouvé le chiffre de 2,3 millions de départs naturels dans une source officielle.
+- **012** (1 Md€ pour Arcom et autres structures) : `surestime`. Le seul budget officiel trouvé parmi les structures nommées est celui de l'Arcom, 51,2 M€ en 2025 (Sénat). Je n'ai pas trouvé de budget officiel pour les quatre autres. Le milliard supposerait des structures non nommées (le « … » de la citation).
+
+**Incohérences et omissions**
+- Les 24 lignes de budget2027.fr totalisent entre 138,4 et 145,4 Md€. Le minimum réel est donc inférieur aux « 140 Md€ au minimum » annoncés.
+- Le tract (80 Md€) et le site ne chiffrent pas les mêmes lignes de la même façon : subventions 16 Md€ contre 1,3 à 2,3 Md€, aide au développement 15 contre 14 Md€, AME 1 contre 1,3 Md€.
+- Le tract chiffre la suppression des ARS, de l'Ademe, de l'ANAH, du CESE, de l'Arcom et de France Travail à 8 à 12 Md€. Les lignes correspondantes du site en totalisent environ 15,5 Md€.
+- Le site est intitulé « Budget 2026 » alors que le plan porte sur 2027, et le document ne précise pas l'année de base des comparaisons.
+- Omission : les 40 Md€ du non-remplacement figurent dans les 140 Md€ du site mais pas dans les 80 Md€ du tract, qui n'ont donc pas le même périmètre.
+
+Fichiers : `f01.jsonl` (6 éléments) et `f02.jsonl` (incohérences et omissions), dans `verification/faits/_travail/zemmour-reconquete/etat-services-publics/`.
+
+TERMINÉ 6 éléments vérifiés, 5 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/zemmour-reconquete/etat-services-publics: 6/6 éléments vérifiés, 5 incohérence(s), 0 erreur(s)

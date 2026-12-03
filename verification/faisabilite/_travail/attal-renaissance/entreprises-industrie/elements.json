@@ -1,0 +1,89 @@
+{
+ "unite": "attal-renaissance/entreprises-industrie",
+ "a_examiner": [
+  {
+   "ref": "entreprises-industrie/reindustrialisation",
+   "position": "Développe une industrie décarbonée et réduit la dépendance aux approvisionnements chinois dans les domaines critiques (matières rares, composants, médicaments)."
+  },
+  {
+   "ref": "entreprises-industrie/tpe-pme-commerce",
+   "position": "Statut Auto-TPE pour embaucher le premier salarié et « test PME » obligatoire avant chaque loi."
+  },
+  {
+   "ref": "entreprises-industrie/protectionnisme-douanes",
+   "position": "Taxes à l'importation ciblées sur les produits chinois vendus à perte (acier, voitures électriques, panneaux solaires) et exclusion européenne automatique des entreprises chinoises interdites de marchés publics."
+  },
+  {
+   "ref": "entreprises-industrie/normes-simplification",
+   "position": "Inscrit dans la Constitution un délai maximal de deux mois pour répondre aux porteurs de projets (silence vaut accord), rend obligatoire un « test PME » avant chaque loi et prévoit une loi de programmation décennale des règles économiques, fiscales et énergétiques dès 2027."
+  },
+  {
+   "ref": "entreprises-industrie/financement-epargne",
+   "position": "Crée des fonds d'investissement pour renforcer les fonds propres des entreprises de défense."
+  },
+  {
+   "ref": "entreprises-industrie/fiscalite-societes",
+   "position": "Maintient le taux de l'impôt sur les sociétés à 25 %."
+  },
+  {
+   "ref": "entreprises-industrie/cir-recherche",
+   "position": "Garantit la pérennité du CIR dans une loi de programmation de dix ans votée dès 2027."
+  },
+  {
+   "ref": "entreprises-industrie/investissements-etrangers",
+   "position": "Contrôle strictement les investissements chinois dans les infrastructures sensibles (ports, télécoms, centres de données)."
+  },
+  {
+   "ref": "entreprises-industrie/souverainete-numerique",
+   "position": "Porte l'effort IA à 200 Md€ à parité public-privé d'ici dix ans, soutient Mistral, Sipearl et Arago, crée un crédit d'impôt productivité IA, demande une révision de l'AI Act et forme 20 millions de salariés d'ici 2030."
+  },
+  {
+   "ref": "entreprises-industrie/industrie-defense",
+   "position": "Simplifie la commande publique pour les TPE-PME de défense, divise par deux la dépendance logistique extra-européenne, fonds d'investissement et part européenne des achats accrue."
+  },
+  {
+   "ref": "entreprises-industrie/commande-publique",
+   "position": "Simplifie la commande publique pour les TPE-PME de la défense et augmente la part européenne des achats de défense dès le premier budget."
+  },
+  {
+   "ref": "entreprises-industrie/formation-industrie",
+   "position": "Valorise les métiers manuels, techniques et industriels et forme 20 millions de salariés à l'IA d'ici 2030."
+  },
+  {
+   "ref": "entreprises-industrie/gouvernance-salaries",
+   "position": "Étend l'intéressement aux petites structures."
+  },
+  {
+   "ref": "entreprises-industrie/prix-energie-industrie",
+   "position": "Vise moins de 50 €/MWh pour les industriels exposés (75 € pour le nouveau nucléaire) et s'engage sur la stabilité des prix pour cinq ans."
+  },
+  {
+   "ref": "entreprises-industrie/transmission-entreprises",
+   "position": "Garantit la pérennité du pacte Dutreil dans une loi de programmation de dix ans."
+  },
+  {
+   "ref": "entreprises-industrie/foncier-projets",
+   "position": "Un seul recours par projet portant sur sa globalité, décision définitive sous dix-huit mois maximum."
+  },
+  {
+   "ref": "entreprises-industrie/economie-circulaire",
+   "position": "Vise 30 % des besoins en matières premières couverts par réutilisation et recyclage."
+  },
+  {
+   "ref": "entreprises-industrie/decarbonation-rse",
+   "position": "Développer une industrie décarbonée créatrice d'emplois sur le territoire."
+  },
+  {
+   "ref": "entreprises-industrie/impots-production",
+   "position": "Poursuit la baisse des impôts de production et mène à terme la suppression de la CVAE."
+  },
+  {
+   "ref": "entreprises-industrie/matieres-premieres",
+   "position": "Rouvre le dossier minier en France et en Europe et vise 30 % des besoins couverts par réutilisation et recyclage."
+  },
+  {
+   "ref": "entreprises-industrie/investissement-productif",
+   "position": "Créer un crédit d'impôt productivité pour aider les PME et ETI à adopter l'IA."
+  }
+ ]
+}

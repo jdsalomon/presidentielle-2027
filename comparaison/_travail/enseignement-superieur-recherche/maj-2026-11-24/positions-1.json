@@ -1,0 +1,233 @@
+{
+ "positions": [
+  {
+   "sujet": "selection-parcoursup",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Amélioration de Parcoursup",
+   "position": "Propose d'améliorer l'outil Parcoursup, sans détailler les modalités.",
+   "mesures": [
+    "collovati-le-peuple-francais-138"
+   ]
+  },
+  {
+   "sujet": "selection-parcoursup",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Parcoursup recalibrée en aide à la décision",
+   "position": "Recalibrer Parcoursup en instrument d'aide à la décision des conseillers d'orientation, avec des parcours précoces de découverte des métiers et des études pour les élèves qui en ont le plus besoin.",
+   "mesures": [
+    "villepin-la-france-humaniste-264"
+   ]
+  },
+  {
+   "sujet": "orientation",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Service public de l'orientation",
+   "position": "Créer partout en France un service d'orientation, d'accompagnement vers l'emploi et de mentorat pour lycéens et étudiants, et offrir un accompagnement personnalisé d'orientation et des parcours précoces de découverte aux élèves qui en ont le plus besoin.",
+   "mesures": [
+    "villepin-la-france-humaniste-214",
+    "villepin-la-france-humaniste-264"
+   ]
+  },
+  {
+   "sujet": "budget-esr",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "R&D à 3 % du PIB",
+   "position": "Porter la dépense de R&D à 3 % du PIB en fin de quinquennat, par des ressources propres et des crédits pluriannuels (5 milliards d'euros de crédits annuels).",
+   "mesures": [
+    "villepin-la-france-humaniste-239"
+   ]
+  },
+  {
+   "sujet": "cir",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Incitations fiscales ciblées",
+   "position": "Mettre en place des incitations fiscales ciblées sur la recherche et les investissements productifs.",
+   "mesures": [
+    "cazeneuve-la-convention-062"
+   ]
+  },
+  {
+   "sujet": "cir",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Recentrage du CIR",
+   "position": "Réserver le CIR à la France et le recentrer sur la recherche deeptech et l'innovation de rupture, avec le choix pour les entreprises entre un taux d'aide nettement plus élevé avec contrôle approfondi, ou un abattement général plus faible mais semi-automatique.",
+   "mesures": [
+    "villepin-la-france-humaniste-240",
+    "villepin-la-france-humaniste-284"
+   ]
+  },
+  {
+   "sujet": "pilotage-recherche",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "DARPA européenne et Centre de la recherche appliquée",
+   "position": "Déployer une DARPA européenne à pilotage pluriannuel autonome pour l'innovation duale (IA, drones, quantique, spatial, biotech, nanotech) et créer aux côtés du CNRS un Centre National de la Recherche Appliquée, à gouvernance désignée par décret du Président.",
+   "mesures": [
+    "villepin-la-france-humaniste-098",
+    "villepin-la-france-humaniste-281"
+   ]
+  },
+  {
+   "sujet": "carrieres-personnels",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Chaires jeunes professeurs et statut d'attaché permanent",
+   "position": "Créer des chaires « jeunes professeurs » de trois ans renouvelables une fois, sur appel à projets, et un statut d'attaché permanent d'enseignement pour faire reculer la précarité en licence. Développer jusqu'à 2 500 contrats CIFRE.",
+   "mesures": [
+    "villepin-la-france-humaniste-277",
+    "villepin-la-france-humaniste-280",
+    "villepin-la-france-humaniste-282"
+   ]
+  },
+  {
+   "sujet": "apprentissage-stages",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Apprentissage dès le premier cycle et stages encadrés",
+   "position": "Généraliser l'apprentissage dès le premier cycle universitaire et encadrer le recours abusif aux stages.",
+   "mesures": [
+    "cazeneuve-la-convention-098",
+    "cazeneuve-la-convention-099"
+   ]
+  },
+  {
+   "sujet": "droits-inscription",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Hausse des frais avec paiement différé",
+   "position": "Permettre aux établissements, sur projet, de relever les frais d'inscription avec un paiement différé, échelonné et conditionnel sur l'impôt sur le revenu ultérieur de l'étudiant.",
+   "mesures": [
+    "villepin-la-france-humaniste-276"
+   ]
+  },
+  {
+   "sujet": "bourses-revenu",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Hausse des bourses",
+   "position": "Accorder au moins 2 000 € d'aide supplémentaire à chaque étudiant boursier durant ses deux premières années, là où le décrochage est le plus fort.",
+   "mesures": [
+    "cazeneuve-la-convention-094"
+   ]
+  },
+  {
+   "sujet": "bourses-revenu",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Bourses d'autonomie remboursables",
+   "position": "Financer des bourses d'autonomie-jeunesse pluriannuelles de 400 € par mois pour les 18-25 ans, sur projet d'études ou d'entreprise, remboursables à taux zéro sous condition de revenus. Prévoit aussi des bourses renforcées pour les cursus de présélection des enseignants réservés aux boursiers.",
+   "mesures": [
+    "villepin-la-france-humaniste-169",
+    "villepin-la-france-humaniste-265"
+   ]
+  },
+  {
+   "sujet": "recherche-sante",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Institut de Santé Environnementale",
+   "position": "Créer un Institut de Santé Environnementale produisant des études sur l'impact avéré des pollutions et produits phytosanitaires sur la santé, avec libre accès aux données et publication obligatoire des liens entre laboratoires et entreprises privées quand des fonds publics sont impliqués.",
+   "mesures": [
+    "villepin-la-france-humaniste-289"
+   ]
+  },
+  {
+   "sujet": "ia-numerique",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Quantique et filles dans le numérique",
+   "position": "Faire du quantique un axe majeur de souveraineté (infrastructures, algorithmes, applications, achats mutualisés de semiconducteurs, marché européen) et viser 50 % de filles dans les nouvelles formations d'ingénieurs et du numérique d'ici 2035.",
+   "mesures": [
+    "villepin-la-france-humaniste-042",
+    "villepin-la-france-humaniste-250"
+   ]
+  },
+  {
+   "sujet": "energie-nucleaire",
+   "candidat": "attal-renaissance",
+   "valeur": "Fusion et fermeture du cycle nucléaire",
+   "position": "Réunir les meilleurs ingénieurs européens autour de la fusion nucléaire et lancer un grand programme de recherche sur la fermeture du cycle nucléaire, dans le plan Messmer II, pour valoriser les déchets et réduire la dépendance à l'uranium importé.",
+   "mesures": [
+    "attal-renaissance-110",
+    "attal-renaissance-194"
+   ]
+  },
+  {
+   "sujet": "ingenieurs-filieres",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "50 % de filles en ingénieurs et numérique",
+   "position": "Viser 50 % de filles dans les nouvelles formations d'ingénieurs et du numérique ouvertes d'ici 2035.",
+   "mesures": [
+    "villepin-la-france-humaniste-250"
+   ]
+  },
+  {
+   "sujet": "formation-continue",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Universités opérateurs de la formation continue",
+   "position": "Faire des universités les opérateurs centraux de la formation continue diplômante et certifiante, et assurer la gratuité de la VAE au bout de dix ans.",
+   "mesures": [
+    "villepin-la-france-humaniste-278",
+    "villepin-la-france-humaniste-279"
+   ]
+  },
+  {
+   "sujet": "voie-pro-cursus-courts",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Écoles de métiers dans les territoires",
+   "position": "Développer des territoires productifs avec écoles de métiers, centres de recherche appliquée et zones d'activité décarbonées et connectées, dans les villes moyennes, régions ouvrières sinistrées et campagnes.",
+   "mesures": [
+    "cazeneuve-la-convention-068"
+   ]
+  },
+  {
+   "sujet": "maillage-territorial",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Développer l'offre dans les territoires",
+   "position": "Développer des territoires productifs avec écoles de métiers et centres de recherche appliquée dans les villes moyennes, régions ouvrières sinistrées et campagnes.",
+   "mesures": [
+    "cazeneuve-la-convention-068"
+   ]
+  },
+  {
+   "sujet": "formation-enseignants",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Présélection des enseignants dès le bac",
+   "position": "Ouvrir des cursus de présélection des enseignants au niveau du bac, réservés aux étudiants boursiers, avec bourses renforcées, dans des licences professionnalisantes d'enseignement.",
+   "mesures": [
+    "villepin-la-france-humaniste-265"
+   ]
+  },
+  {
+   "sujet": "recherche-agri-env",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Institut de Santé Environnementale",
+   "position": "Créer un Institut de Santé Environnementale étudiant l'impact des pollutions et produits phytosanitaires sur la santé humaine, avec libre accès aux données et transparence sur les liens entre laboratoires et entreprises privées.",
+   "mesures": [
+    "villepin-la-france-humaniste-289"
+   ]
+  },
+  {
+   "sujet": "recherche-thematique",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Laboratoires sciences et humanités",
+   "position": "Ouvrir des laboratoires où sciences et humanités se parlent.",
+   "mesures": [
+    "cazeneuve-la-convention-089"
+   ]
+  },
+  {
+   "sujet": "valorisation",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Centres de recherche appliquée dans les territoires",
+   "position": "Développer des territoires productifs avec écoles de métiers et centres de recherche appliquée dans les villes moyennes, régions ouvrières sinistrées et campagnes.",
+   "mesures": [
+    "cazeneuve-la-convention-068"
+   ]
+  },
+  {
+   "sujet": "valorisation",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Transfert vers l'industrie",
+   "position": "Réformer les SATT pour renforcer les ressources propres des universités et permettre l'intrapreneuriat universitaire, créer un Centre National de la Recherche Appliquée, développer jusqu'à 2 500 contrats CIFRE et assouplir le statut de Jeune Entreprise Innovante avec un accompagnement de l'industrialisation innovante.",
+   "mesures": [
+    "villepin-la-france-humaniste-275",
+    "villepin-la-france-humaniste-281",
+    "villepin-la-france-humaniste-282",
+    "villepin-la-france-humaniste-283"
+   ]
+  }
+ ]
+}

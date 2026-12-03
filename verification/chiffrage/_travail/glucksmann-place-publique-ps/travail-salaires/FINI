@@ -1,0 +1,18 @@
+Les 6 mesures sont dans `e01.jsonl` et le validateur passe sans erreur (6/6). Sur les 6, deux sont chiffrées et quatre restent inestimables.
+
+| Mesure | Résultat | Méthode |
+|---|---|---|
+| **SMIC à 1 600 € net** | Coût de 10 à 19 Md€ par an | Estimation indépendante |
+| **Agence de financement de l'ESS** | Inestimable | Pas de dotation ni de nombre d'emplois visés |
+| **Centrales villageoises, épiceries coopératives (SCIC)** | Inestimable | Pas d'objectif ni d'aide unitaire |
+| **Chèque syndical** | Inestimable | Ni montant, ni financeur |
+| **Garantie à l'emploi (TZCLD généralisé)** | Coût net de 0,6 à 2,7 Md€ par an | Calcul, confiance faible |
+| **CDI d'insertion harmonisé** | Inestimable | Public et niveau d'aide non précisés |
+
+- **SMIC :** les deux estimations sont celles de l'Institut Montaigne (19 Md€) et de Clément Carbonnier (environ 10 Md€). Elles datent de 2024 et portaient sur le programme du Nouveau Front Populaire, avec un SMIC net de départ plus bas qu'aujourd'hui (1 398,70 € contre 1 443,11 € au 1er janvier 2026). L'écart à combler est donc plus faible, et 19 Md€ est plutôt un plafond.
+- **TZCLD :** le coût net par emploi vient du rapport du comité scientifique de septembre 2025 : 11 300 à 13 700 € par équivalent temps plein. Je l'ai multiplié par 50 000 à 200 000 emplois. Cette fourchette d'emplois est mon hypothèse, le programme n'en donne pas. Les PDF de France Stratégie, de la DARES et de la Cour des comptes n'étaient pas lisibles par l'outil. L'extrait cité pour la source France Stratégie vient d'un résumé de recherche web et non d'une lecture du PDF. Le coût de 11 300 à 13 700 € est aussi repris dans l'article de Localtis (Banque des Territoires), que j'ai lu, daté du 23 septembre 2025.
+- **Chèque syndical :** seul le nombre de salariés du privé (environ 21 millions) est connu, via l'Insee. Si l'État finançait le chèque, ce serait environ 0,2 Md€ par tranche de 10 € par salarié. Mais si l'employeur le finance, le coût budgétaire direct est nul.
+
+TERMINÉ 2 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/glucksmann-place-publique-ps/travail-salaires: 6/6 mesures chiffrées, 0 erreur(s)

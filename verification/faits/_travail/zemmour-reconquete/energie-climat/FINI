@@ -1,0 +1,19 @@
+Les deux éléments sont vérifiés et le validateur final ne signale aucune erreur. J'ai écrit `f01.jsonl` (les 2 éléments) et `f02.jsonl` (4 incohérences) dans `verification/faits/_travail/zemmour-reconquete/energie-climat/`.
+
+**Verdicts**
+- **006 (fin du soutien aux renouvelables intermittentes, 8 Md€/an) : approximatif.** La Commission de régulation de l'énergie (CRE) estime le soutien aux renouvelables électriques et à la cogénération gaz à 8,3 Md€ en 2026. Le PLF 2026 en inscrit 7,25 Md€ au budget de l'État, et la CRE chiffre l'ensemble à 7,7 Md€. Le candidat ne cite aucune source. Il ne dit pas non plus ce qu'il advient des contrats d'achat déjà signés.
+- **009 (suppression de l'Ademe, 3,4 Md€/an) : surestime.** La subvention de l'État à l'Ademe est de 2,09 Md€ en autorisations d'engagement et 1,06 Md€ en crédits de paiement (PLF 2026, rapport du Sénat). Le chiffre de 3,4 Md€ dépasse ces deux montants, alors que la ligne exclut déjà les soutiens aux renouvelables.
+
+**Incohérences relevées**
+- Le tract chiffre « ARS, Ademe, Anah, CESE, Arcom, France Travail » à 8 à 12 Md€, alors que les lignes du site totalisent environ 14,5 Md€.
+- Le tract chiffre les subventions aux syndicats, à la presse et aux associations à 16 Md€, contre 1,3 à 2,3 Md€ sur le site.
+- Le tract dit « tous les soutiens publics aux énergies renouvelables » et le site « intermittentes », pour le même montant de 8 Md€. L'aide au développement vaut 15 Md€ dans le tract et 14 Md€ sur le site.
+- Les 24 lignes du site totalisent environ 138,4 à 145,4 Md€. Le « minimum de 140 Md€ » annoncé est donc supérieur à la somme basse des lignes.
+
+**Limites**
+- Le PDF de la délibération CRE 2026-149 (juillet 2026) était illisible. J'ai utilisé l'évaluation CRE de juillet 2025 et le rapport du Sénat sur le PLF 2026.
+- Je n'ai pas pu vérifier si l'Ademe gère d'autres crédits, par exemple ceux de France 2030, qui expliqueraient les 3,4 Md€. Je l'ai signalé dans la ligne 009.
+
+TERMINÉ 2 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/zemmour-reconquete/energie-climat: 2/2 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

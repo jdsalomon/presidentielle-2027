@@ -1,0 +1,97 @@
+{
+ "unite": "branco-les-ruches/protection-sociale",
+ "a_examiner": [
+  {
+   "ref": "protection-sociale/remboursement-soins",
+   "position": "Abolir les complémentaires et les absorber dans une sécurité sociale intégrale, dispositif universel remplaçant franchises et tickets modérateurs avec plafond annuel selon revenu et patrimoine, suivi psychothérapeutique gratuit pour affection sévère."
+  },
+  {
+   "ref": "protection-sociale/fraude",
+   "position": "Double vérification (confirmation au médecin et au patient) pour empêcher la facturation de séances non réalisées."
+  },
+  {
+   "ref": "protection-sociale/assurance-chomage",
+   "position": "Allocations dégressives dès la première année et caisse de sécurité professionnelle remplaçant Unédic/France Travail ; droits de trois mois en cas de démission ; statut social unique incluant les indépendants."
+  },
+  {
+   "ref": "protection-sociale/handicap-droits",
+   "position": "Recentraliser la politique du handicap avec guichet unique, étatiser EHPAD, IME et structures, simplification bureaucratique, contrôle quinquennal par commission citoyenne, financements des CRA, encadrement des tarifs du matériel."
+  },
+  {
+   "ref": "protection-sociale/acces-droits",
+   "position": "Déconditionnaliser le RSA et attribuer automatiquement les minima, intégrer déclarations fiscales et sociales, réduire les délais, commissions citoyennes tirées au sort pour les aides en cas d'accident de la vie."
+  },
+  {
+   "ref": "protection-sociale/financement-secu",
+   "position": "Fusionner les fonds nationaux, remplacer les cotisations par une TVA intracommunautaire différenciée et l'État (1 Md€ d'économies de gestion), séparer recettes assurantielles et de solidarité."
+  },
+  {
+   "ref": "protection-sociale/logement-aides",
+   "position": "Supprimer APL, ALF, ALS, Visale, Loca-Pass et autres aides, créer une garantie universelle des loyers, étatiser et restreindre le logement social."
+  },
+  {
+   "ref": "protection-sociale/scolarite-handicap",
+   "position": "Formation continue et concours de titularisation des AESH, fusion des cursus AESH/éducateurs, nationalisation des IME, dépistage des troubles dys, classes délocalisées, notifications provisoires."
+  },
+  {
+   "ref": "protection-sociale/minima-sociaux",
+   "position": "Fusionner les prestations en un système universel de revenu minimal modulé, déconditionnaliser le RSA et attribuer automatiquement les minima ; supprimer la prime d'activité."
+  },
+  {
+   "ref": "protection-sociale/energie-eau",
+   "position": "Supprimer le chèque énergie et les allocations scolaires (3 Md€ d'économies), moduler les tarifs selon la consommation avec un minimum vital forfaitaire."
+  },
+  {
+   "ref": "protection-sociale/hebergement-aines",
+   "position": "Étatiser progressivement les EHPAD, MAS et FAM sous une tutelle unique, réseau public de maisons de retraite couplé à des garderies, fin progressive des financements privés."
+  },
+  {
+   "ref": "protection-sociale/jeunes-revenu",
+   "position": "Étendre le RSA dès 18 ans sans condition de ressources, à condition de dissocier du foyer fiscal familial."
+  },
+  {
+   "ref": "protection-sociale/maintien-domicile",
+   "position": "Créer un corps de médecine ambulatoire incluant infirmiers et aides à domicile dans la fonction publique hospitalière."
+  },
+  {
+   "ref": "protection-sociale/aidants",
+   "position": "Statut de l'aidant avec contrôle quinquennal par commission citoyenne tirée au sort."
+  },
+  {
+   "ref": "protection-sociale/statuts-protection",
+   "position": "Unifier les statuts d'indépendants et salariés, rattacher les droits à la personne, aligner les droits assurantiels agricoles sur le régime général, minimum vital pour toute fonction agricole non industrielle."
+  },
+  {
+   "ref": "protection-sociale/simplification-aides",
+   "position": "Fusionner les prestations (RSA, AAH, AF, ASS…) en un revenu minimal universel modulé ; supprimer la prime d'activité."
+  },
+  {
+   "ref": "protection-sociale/gouvernance-secu",
+   "position": "Fusionner CNSA, CNAV, CNAF, CPAM, MSA et autres, fusionner les branches dépendance, caisse de sécurité professionnelle, renforcer l'IGAS."
+  },
+  {
+   "ref": "protection-sociale/dependance-organisation",
+   "position": "Fusionner les branches dépendance et barèmes, plan vieillesse nationalisant la politique de dépendance et incitant au logement transgénérationnel."
+  },
+  {
+   "ref": "protection-sociale/arrets-maladie",
+   "position": "Renforcer les contrôles relatifs aux arrêts maladie."
+  },
+  {
+   "ref": "protection-sociale/depenses-sociales",
+   "position": "Supprimer les allocations scolaires et le chèque énergie (3 Md€ d'économies annuelles)."
+  },
+  {
+   "ref": "protection-sociale/protection-enfance",
+   "position": "Contrôler l'interdiction du placement à l'hôtel et obliger la prise en charge socio-économique jusqu'à 25 ans, notamment par des contrats jeune majeur."
+  },
+  {
+   "ref": "protection-sociale/banque-dette",
+   "position": "Renforcer les services bancaires de base gratuits et le contrôle des frais bancaires et de leurs plafonds."
+  },
+  {
+   "ref": "protection-sociale/victimes",
+   "position": "Étatiser les foyers associatifs d'accompagnement des femmes victimes de violences, avec séjours prolongés et suivi socio-éducatif renforcé."
+  }
+ ]
+}

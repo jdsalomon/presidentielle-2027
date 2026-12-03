@@ -1,0 +1,85 @@
+{
+ "unite": "ruffin-debout/travail-salaires",
+ "a_examiner": [
+  {
+   "ref": "travail-salaires/emplois",
+   "position": "Généraliser Territoires zéro chômeur de longue durée, garantie d'emploi civique pour les jeunes au Smic, 60 000 contrats aidés pour les associations, financement d'animateurs, Maisons de la Réparation (environ 50 000 emplois), comités régionaux pour l'emploi, France Travail renforcé pour la transition écologique."
+  },
+  {
+   "ref": "travail-salaires/apprentissage-jeunes",
+   "position": "Stages systématiquement rémunérés et alignés sur l'apprentissage, garantie jeune universelle (RSA sans conditions), solution sous 3 à 4 mois, garantie d'emploi civique au Smic, aides à l'apprentissage recentrées sur ouvriers qualifiés, techniciens et reconstruction écologique, moyens des missions locales."
+  },
+  {
+   "ref": "travail-salaires/cotisations",
+   "position": "Lisser les réductions de cotisations : un peu moins fortes près du Smic et plus progressives, pour « désmicardiser » les salaires (5 Md€, dès 2027)."
+  },
+  {
+   "ref": "travail-salaires/formation",
+   "position": "Plan de formation des travailleurs essentiels, droit opposable à se former avec maintien du salaire, objectif annuel de formation fixé par branches via les OPCO, doublement des reconversions financées, droit au retour aux études, mobilisation de l'AFPA, formation de réparateurs."
+  },
+  {
+   "ref": "travail-salaires/fp-salaires",
+   "position": "Hausse pérenne de la grille indiciaire des enseignants, sans contreparties, ciblée sur le milieu de carrière ; +10 % pour les sapeurs-pompiers professionnels."
+  },
+  {
+   "ref": "travail-salaires/hausse-salaires",
+   "position": "Créer un statut des travailleurs essentiels avec un revenu digne (7 millions de personnes) et revaloriser les grilles de classification pour qu'aucun minimum ne soit sous le SMIC et que la progression de carrière soit meilleure."
+  },
+  {
+   "ref": "travail-salaires/duree",
+   "position": "Protéger le temps libéré des travailleurs et assurer une stabilité du temps de travail."
+  },
+  {
+   "ref": "travail-salaires/smic",
+   "position": "Porter le SMIC à 1 600 € (net ou brut non précisé), dans la continuité du Nouveau Front Populaire."
+  },
+  {
+   "ref": "travail-salaires/code-travail",
+   "position": "Faire tenir tous les 3 ans aux branches des négociations pour accélérer la transformation écologique de leur secteur."
+  },
+  {
+   "ref": "travail-salaires/conges",
+   "position": "Créer un congé bénévole ouvert à tous (une demi-journée par mois, sans perte de revenus) et un congé citoyen avec maintien du salaire, remboursé à l'employeur, pour les États généraux."
+  },
+  {
+   "ref": "travail-salaires/precarite",
+   "position": "Portabilité des droits des sous-traitants (régime le plus favorable), contrôle de l'abus d'intérim, limiter la sous-traitance dans le nucléaire, CDI comme règle pour les jeunes, prêt public aux ménages exclus du crédit par un contrat précaire."
+  },
+  {
+   "ref": "travail-salaires/democratie-entreprise",
+   "position": "Un tiers de salariés au conseil d'administration, une demi-journée par mois pour discuter du travail sans hiérarchie, CSE élargi à l'écologie, codécision sur le numérique."
+  },
+  {
+   "ref": "travail-salaires/sante-securite",
+   "position": "« Broyeur-payeur » pour les employeurs, loi sur l'adaptation du travail aux vagues de chaleur avant l'été 2027 avec seuils d'arrêt obligatoire et chômage technique, rétablir les CHSCT, contrôles de sécurité des jeunes, abroger le décret Rebsamen, renforcer l'inspection du travail."
+  },
+  {
+   "ref": "travail-salaires/penibilite-retraite",
+   "position": "Un trimestre supplémentaire de retraite pour quatre trimestres cotisés dans un métier exposé, octroi automatique en remplacement du C3P (4,4 millions de salariés concernés)."
+  },
+  {
+   "ref": "travail-salaires/licenciements",
+   "position": "Conditionner l'argent public au maintien des emplois, à l'investissement, à la formation et au respect des sous-traitants, sinon remboursement."
+  },
+  {
+   "ref": "travail-salaires/indexation",
+   "position": "Indexer les salaires sur l'inflation, comme jusqu'en 1982 ; concerne 1,4 million de salariés à bas salaires."
+  },
+  {
+   "ref": "travail-salaires/ecart-max",
+   "position": "Rendre obligatoire la cohérence du salaire du Président et des ministres avec l'échelle des salaires ; les successeurs ne le fixeront plus librement."
+  },
+  {
+   "ref": "travail-salaires/numerique-ia",
+   "position": "Négociation préalable et codécision pour tout nouvel outil numérique, algorithmes de planification intégrant pénibilité et santé et soumis à négociation, liste de métiers sanctuarisés face à l'IA (professeur reste humain)."
+  },
+  {
+   "ref": "travail-salaires/horaires",
+   "position": "Rémunérer double les heures avant 8 h et après 18 h, forfait pour coupures de plus de 2 h, durée de service minimale, temps de transport compté comme travail, plancher de 24 h hebdomadaires pour le temps partiel avec sanctions."
+  },
+  {
+   "ref": "travail-salaires/revenus-sociaux",
+   "position": "Garantie jeune universelle et sans conditions : un RSA mensuel couplé à un accompagnement intensif pour les jeunes ni en emploi ni en formation."
+  }
+ ]
+}

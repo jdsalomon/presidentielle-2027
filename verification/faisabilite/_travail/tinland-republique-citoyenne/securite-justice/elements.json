@@ -1,0 +1,89 @@
+{
+ "unite": "tinland-republique-citoyenne/securite-justice",
+ "a_examiner": [
+  {
+   "ref": "securite-justice/pol-effectifs",
+   "position": "Permettre un renforcement des forces de l'ordre, formées et motivées par une vie au sein des DOM-TOM."
+  },
+  {
+   "ref": "securite-justice/justice-moyens",
+   "position": "Dégager des moyens humains et financiers très importants et augmenter fortement le personnel pour traiter les dossiers dans les délais les plus courts."
+  },
+  {
+   "ref": "securite-justice/protection-enfance",
+   "position": "Lutte contre toutes les formes de violence et création d'une cellule spéciale et indépendante contre la pédocriminalité, avec réouverture du dossier Zandvoort."
+  },
+  {
+   "ref": "securite-justice/violences-femmes",
+   "position": "Éloigner immédiatement les hommes violents du domicile conjugal, statut de victime, lutte contre toutes les formes de violence."
+  },
+  {
+   "ref": "securite-justice/independance-justice",
+   "position": "Garantir l'indépendance totale et réelle de la justice, juges et procureurs, face à l'exécutif."
+  },
+  {
+   "ref": "securite-justice/narco-enquetes",
+   "position": "Utilisation sociale de la totalité des biens confisqués à la criminalité organisée, confiscation obligatoire et publication de la liste."
+  },
+  {
+   "ref": "securite-justice/probite-elus",
+   "position": "Interdire à vie, avec effet rétroactif, à toute personne politique condamnée de se représenter."
+  },
+  {
+   "ref": "securite-justice/drogues-politique",
+   "position": "Dépénaliser le cannabis thérapeutique et légaliser dans une économie régulée, avec fin programmée des politiques répressives et plus de 2 Md€ de rentrées par an."
+  },
+  {
+   "ref": "securite-justice/places-prison",
+   "position": "Mettre en place des secteurs spéciaux adaptés pour les courtes peines."
+  },
+  {
+   "ref": "securite-justice/detention-conditions",
+   "position": "Gestion humaine des prisonniers pour la réinsertion, plan de rénovation intensif et lutte contre la récidive pour désengorger voire fermer les prisons à moyen terme, secteurs spéciaux psychiatriques, rapprochement des détenus corses."
+  },
+  {
+   "ref": "securite-justice/acces-justice",
+   "position": "Plan de rénovation des antennes de justice dans toute la France avec un budget conséquent."
+  },
+  {
+   "ref": "securite-justice/fraude",
+   "position": "Augmenter fortement les moyens contre les criminels en cols blancs et utiliser socialement les biens confisqués."
+  },
+  {
+   "ref": "securite-justice/pol-deontologie",
+   "position": "Réforme totale de la police et de la gendarmerie, avec renvoi sans indemnités et poursuites des auteurs d'abus ou violences, et sélection des candidats pour leur empathie."
+  },
+  {
+   "ref": "securite-justice/surveillance-techno",
+   "position": "Réglementation stricte sur la vidéosurveillance pour garantir les libertés individuelles."
+  },
+  {
+   "ref": "securite-justice/alternatives-peines",
+   "position": "Mettre en place des secteurs spéciaux adaptés pour les courtes peines."
+  },
+  {
+   "ref": "securite-justice/discriminations-haine",
+   "position": "Informer les plus jeunes de penser par soi-même, de tendre la main à l'autre et d'éteindre la télévision, sans croire les médias officiels."
+  },
+  {
+   "ref": "securite-justice/prostitution",
+   "position": "Dépénalisation totale de la prostitution volontaire avec création de maisons closes."
+  },
+  {
+   "ref": "securite-justice/securite-routiere",
+   "position": "Zéro amnistie des infractions routières, alcool toléré limité à 0,2 g, interdiction totale du téléphone au volant, éthylotest antidémarrage en cas d'alcoolémie délictuelle."
+  },
+  {
+   "ref": "securite-justice/lois-liberticides",
+   "position": "Retrait immédiat de la loi sur le renseignement du 5 mai 2015 et accès total et immédiat aux dossiers des renseignements généraux."
+  },
+  {
+   "ref": "securite-justice/maltraitance-animale",
+   "position": "Sanctions très dures pour les maltraitances d'animaux domestiques ou en abattoirs, interdiction d'abattre les espèces réintroduites, lutte contre toutes formes de violence dont celles faites aux animaux."
+  },
+  {
+   "ref": "securite-justice/amnistie-militants",
+   "position": "Reconnaître le statut de prisonnier politique des détenus liés au mouvement des libertés du peuple corse."
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+Les 4 éléments ont chacun leur ligne de vérification, et le validateur final ne signale aucune erreur.
+
+- **c035** (crédit d'impôt productivité, déjà en f01) : `invérifiable`, car le programme ne donne ni taux, ni assiette, ni coût.
+- **a174** : `approximatif`, source déformée. France Assureurs donne 63 % de l'encours d'assurance-vie investi dans les entreprises (bilan du 27 janvier 2026). Le chiffre de 64 % correspond à l'ensemble des placements des assureurs.
+- **a175** : `approximatif`, sans source citée. La direction générale des Entreprises (DGE) évoque près de 500 000 entreprises transmissibles en dix ans, mais de toutes tailles et surtout des très petites. L'étude Bpifrance compte 58 000 PME à l'horizon 2030.
+- **c036** : `approximatif`, source déformée, pour la même raison que a174. La source ne dit pas non plus quelle part va aux PME.
+- **Omission** : le coût du crédit d'impôt productivité et de la formation de 20 millions de salariés n'apparaît dans aucun chiffrage d'ensemble. Elle est en f03.
+
+À la reprise, f01 ne contenait que c035 et f02 une omission. J'ai réécrit f02 avec a174, a175 et c036, et déplacé l'omission dans f03. Les lignes ne suivent donc pas l'ordre de la liste : c035 vient avant a174.
+
+Les extraits recopiés pour a174 et c036 viennent d'un tableau de diapositives du PDF, que j'ai lu en image. Ils sont donc transcrits à la main : « 63% Actions 25% Obligations 33% Immobilier 5% ».
+
+TERMINÉ 4 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/entreprises-industrie: 4/4 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

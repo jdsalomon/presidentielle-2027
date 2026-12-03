@@ -1,0 +1,21 @@
+Les 44 positions sont examinées et le validateur ne signale plus aucune erreur (`p01.jsonl` à `p06.jsonl`). Une partie des extraits de sources n'est pas recopiée mot pour mot (détails ci-dessous).
+
+**Limites de sources**
+- **EUR-Lex** et plusieurs pages de la Commission (403) ne se sont pas chargés. Pour les traités, j'ai utilisé le miroir `legislation.gov.uk` (art. 48 et 50 TUE seulement) ou les résumés renvoyés par la recherche.
+- **Extraits** : beaucoup sont des formulations rapportées par la recherche ou par l'outil de lecture, et non des copies littérales. Je l'ai indiqué dans le champ « extrait » (« rapporté par la recherche »).
+- **Articles du TFUE** (art. 3, 123, 207, 311 et 63) : je les cite dans le raisonnement sans en avoir ouvert le texte.
+- **Faits datés** (Mercosur, accord d'association UE-Israël, directive plateformes, budget 2028-2034) : ils viennent de recherches web. Ils devront être revérifiés sur les sources primaires avant publication.
+
+**Résultats**
+- **Verdicts juridiques « bloque-en-l'état »** :
+  - **Mesures concernées** : protection commerciale, libre-échange, primauté du droit européen, sortie de l'UE et de l'euro, budget de l'UE, énergie, BCE, services publics, règles budgétaires.
+  - **Sources invoquées** : la jurisprudence de la CJUE (avis 2/15, C-448/23 contre la Pologne du 18 décembre 2025, C-493/17 Weiss) et celle du Conseil constitutionnel (2004-496 DC, 2006-543 DC).
+- **Seuls verdicts politiques « opposition-declaree »** :
+  - **BCE** : opposition de la Cour constitutionnelle allemande, 5 mai 2020.
+  - **Israël** : refus de l'Allemagne et réserve de l'Italie, 21 avril 2026.
+- **Positions d'intention** : sans-objet, sans précédent, conformément à la règle 2 des consignes.
+- **Précédents évalués** : droits de douane américains de 2018 (NBER), Islande (FMI), PSPP de la BCE, Pologne, Grèce, Fret SNCF, Chagos, retrait français de l'OTAN. Plusieurs sont marqués « pas d'évaluation trouvée » faute de source officielle ou de recherche publiée.
+
+TERMINÉ 44 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/melenchon-lfi/europe-international: 44/44 positions examinées, 0 erreur(s)

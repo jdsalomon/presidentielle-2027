@@ -1,0 +1,12 @@
+La mesure 026 (recensement de tous les citoyens dans chaque commune) est chiffrée à 0,08–0,17 Md€ par an. La validation finale passe sans erreur.
+
+- **Méthode :** calcul à partir du recensement exhaustif de Mayotte (fin 2025), qui coûte près de 4 M€ pour 329 000 habitants, soit environ 12 € par habitant. Cette référence vient d'un article de presse, pas d'une source officielle.
+- **Dépense en une fois :** appliqué aux 69,1 millions d'habitants (Insee, 1er janvier 2026), cela donne environ 0,84 Md€. En divisant le coût unitaire par deux (économies d'échelle, collecte par internet), on obtient environ 0,41 Md€.
+- **Lissage :** la consigne demande de ramener une dépense ponctuelle à un coût annuel. J'ai divisé par 5 (quinquennat), d'où 0,08 à 0,17 Md€ par an.
+- **Confiance :** faible. Le coût unitaire de Mayotte est une extrapolation fragile. Je n'ai pas déduit le coût du recensement rotatif actuel, ce qui surestime un peu l'effet net. Les travaux de construction ou de rénovation évoqués par le candidat ne sont pas comptés.
+
+Le fichier est `verification/chiffrage/_travail/collovati-le-peuple-francais/territoires-ruralite/e01.jsonl`.
+
+TERMINÉ 1 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/collovati-le-peuple-francais/territoires-ruralite: 1/1 mesures chiffrées, 0 erreur(s)

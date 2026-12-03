@@ -1,0 +1,10 @@
+Les deux mesures sont chiffrées et le validateur ne signale aucune erreur, en mode partiel comme en mode complet. Les lignes sont dans `e01.jsonl`.
+
+- **attal-renaissance-005 (rénovation thermique massive) :** 4 à 5 Md€ par an de dépense supplémentaire, confiance faible. Le calcul vient d'I4CE (avril 2024) : 9 Md€ par an de subventions pour rénover les passoires thermiques en dix ans, moins les 4 à 5 Md€ versés aujourd'hui. Le périmètre est probablement sous-estimé si « chaque foyer » est visé, et une partie des CEE n'est pas une dépense publique stricte.
+- **attal-renaissance-192 (loi de programmation logement sur cinq ans) :** même fourchette de 4 à 5 Md€ par an, marquée comme doublon de la mesure 005 pour ne pas la compter deux fois. Le programme ne donne aucun budget pour la construction ni pour la formation des artisans, donc ces deux volets ne sont pas chiffrés ici.
+
+Je n'ai pas pu lire le rapport Pisani-Ferry/Mahfouz : le PDF était illisible, donc je ne l'ai pas utilisé. L'estimation repose sur une seule source, I4CE.
+
+TERMINÉ 2 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/attal-renaissance/logement: 2/2 mesures chiffrées, 0 erreur(s)

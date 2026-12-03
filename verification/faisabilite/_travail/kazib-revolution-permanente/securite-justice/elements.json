@@ -1,0 +1,41 @@
+{
+ "unite": "kazib-revolution-permanente/securite-justice",
+ "a_examiner": [
+  {
+   "ref": "securite-justice/justice-moyens",
+   "position": "Salaire équivalent au salaire médian pour magistrats et fonctionnaires du ministère de la Justice."
+  },
+  {
+   "ref": "securite-justice/violences-femmes",
+   "position": "Budgets conséquents pour ouvrir des refuges pour les victimes, avec personnels qualifiés."
+  },
+  {
+   "ref": "securite-justice/etrangers-delinquants",
+   "position": "Fermeture des centres de rétention."
+  },
+  {
+   "ref": "securite-justice/drogues-politique",
+   "position": "Légaliser sous contrôle de l'État l'ensemble des substances stupéfiantes et addictives, à commencer par le cannabis, avec prévention renforcée."
+  },
+  {
+   "ref": "securite-justice/prostitution",
+   "position": "Abrogation de la loi de pénalisation des clients."
+  },
+  {
+   "ref": "securite-justice/maintien-ordre",
+   "position": "Interdire toutes les armes dites non létales contre les manifestations et dissoudre les corps spéciaux de police."
+  },
+  {
+   "ref": "securite-justice/lois-liberticides",
+   "position": "Abrogation de toutes les lois sécuritaires, racistes et islamophobes, à commencer par la loi de 2004."
+  },
+  {
+   "ref": "securite-justice/jures-citoyens",
+   "position": "Généraliser les procès avec jurés populaires aptes à rendre des verdicts et élire directement les juges."
+  },
+  {
+   "ref": "securite-justice/amnistie-militants",
+   "position": "Amnistie de tous les manifestants, jeunes de quartiers populaires et syndicalistes réprimés, et libération immédiate de Georges Ibrahim Abdallah."
+  }
+ ]
+}

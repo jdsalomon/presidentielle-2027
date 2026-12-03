@@ -1,0 +1,24 @@
+J'ai écrit les 11 lignes dans `e01.jsonl` (10 mesures) et `e02.jsonl` (1 mesure). Le validateur final passe sans erreur.
+
+Dix mesures ont une fourchette chiffrée et une, la 227, est marquée `inestimable`. Une seule estimation vient directement d'une institution publique. Les neuf autres reposent sur mes propres hypothèses (confiance « faible » pour toutes sauf la 224, « moyenne »).
+
+| Mesure | Fourchette (Md€) | Remarque |
+|---|---|---|
+| 072 Volet environnemental du service national | 0,1 – 0,5 | Calcul à partir du coût par jeune retenu par la Cour des comptes (2 900 €). La cohorte (800 000 jeunes) et la part affectée à l'environnement (5 à 20 %) sont mes hypothèses. |
+| 224 Huit réacteurs de plus | 1,5 – 2,7 par an | Charge de l'État pour le prêt bonifié. L'investissement total est d'environ 112 Md€ de 2025, mais EDF est hors administrations publiques, donc il n'est pas compté. |
+| 226 Plan « énergies de la Terre » | 1,0 – 3,0 | Ordre de grandeur à partir du soutien actuel au biogaz (environ 1,15 Md€), faute de volume ou de calendrier dans le programme. |
+| 227 Électrification des usages | non chiffrée | Aucun barème ni volume dans le programme, donc inestimable. |
+| 228 MaPrimeRénov' recentrée sur le chauffage | économie de 0,5 – 1,5 | La dotation de 3,6 Md€ vient de l'Anah. Je n'ai pas pu en relever l'extrait, car le PDF était illisible. |
+| 232 Opérateur unique de l'adaptation | économie de 0,02 – 0,1 | Seules les données du Cerema sont sourcées ; les trois autres agences sont supposées de taille comparable. |
+| 237 Climatisation des lieux fragiles | 1,0 – 3,0 | Possible recouvrement avec le fonds d'adaptation de 2 Md€ par an que le candidat chiffre déjà. Je ne l'ai pas déduit, faute de périmètre précis du fonds. |
+| 238 Fonds chaleur étendu au froid | 0,05 – 0,3 | À partir des 298 M€ versés aux réseaux de chaleur en 2025. Le fonds est suspendu aux nouvelles demandes depuis le 3 novembre 2026. |
+| 241 Plantations d'arbres | 0,2 – 1,7 | Coût unitaire d'un chiffrage de campagne de l'Institut Montaigne (Toulon). Le volume annuel est mon hypothèse. |
+| 242 Plan baignade | 0,6 – 1,5 | Calcul à partir d'un amendement sénatorial sur environ 2 900 piscines à 4 M€ pièce, plus un volet rivières supposé. |
+| 249 Capture de carbone | 0,5 – 1,4 | Besoin d'investissement de 11 à 14 Md€ repris par le Sénat, étalé sur dix ans avec une part publique de 50 à 100 %. |
+
+- **Sources illisibles :** plusieurs PDF officiels (Ademe, note de la Cour des comptes de novembre 2026, guide de l'Anah) étaient illisibles ou en accès refusé. Pour la note de novembre 2026, je cite donc des articles qui la reprennent (Reporterre, Contrepoints), et pour le fonds chaleur 2025, un passage de l'Ademe relevé via la recherche, pas sur la page.
+- **Extrait non recopié :** pour la 228, l'extrait de l'Anah est le texte relevé par la recherche, pas recopié depuis le PDF.
+
+TERMINÉ 11 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/philippe-horizons/energie-climat: 11/11 mesures chiffrées, 0 erreur(s)

@@ -1,0 +1,73 @@
+{
+ "unite": "becht-sans-etiquette/numerique-ia",
+ "a_examiner": [
+  {
+   "ref": "numerique-ia/ia-strategie",
+   "position": "Fait de la France un leader du quantique et de l'IA de nouvelle génération avec des « Airbus du numérique »."
+  },
+  {
+   "ref": "numerique-ia/education-numerique",
+   "position": "Crée un service public numérique de l'éducation offrant une leçon type pour chaque cours."
+  },
+  {
+   "ref": "numerique-ia/industrie-numerique",
+   "position": "Fait de la France un leader de l'ordinateur quantique et de l'IA, avec des « Airbus du numérique », et une politique technologique et spatiale au niveau de la Confédération."
+  },
+  {
+   "ref": "numerique-ia/taxation-numerique",
+   "position": "Crée une taxe data sur tout acteur étranger utilisant une donnée européenne pour financer la Confédération et harmonise l'impôt de production pour taxer les géants du numérique."
+  },
+  {
+   "ref": "numerique-ia/dematerialisation",
+   "position": "Démarches en ligne en 15 minutes avec guichet papier maintenu, et généralisation du « dites-le-nous une fois »."
+  },
+  {
+   "ref": "numerique-ia/defense-numerique",
+   "position": "Poursuit la modernisation technologique des armées (hypersonique, espace, cyber) et favorise une industrie de drones, anti-drones et robots avec cloud de combat."
+  },
+  {
+   "ref": "numerique-ia/sante-numerique",
+   "position": "Développe la téléconsultation, généralise un dossier médical partagé intégré à la carte d'identité numérique et prévoit des drones pour acheminer des traitements d'urgence."
+  },
+  {
+   "ref": "numerique-ia/criminalite-en-ligne",
+   "position": "Développe une police spécialisée contre la radicalisation sur internet et les chaînes satellitaires."
+  },
+  {
+   "ref": "numerique-ia/ia-education",
+   "position": "Fait de l'IA un outil quotidien de l'élève et du professeur, qui doit aussi en maîtriser les dangers."
+  },
+  {
+   "ref": "numerique-ia/reg-plateformes",
+   "position": "Crée une agence de vérification de l'information indépendante, financée par un euro par an et par abonné et contrôlée par des citoyens tirés au sort."
+  },
+  {
+   "ref": "numerique-ia/democratie-numerique",
+   "position": "Organise des consultations locales numériques continues et soumet chaque grande réforme à une consultation en ligne ou en mairie."
+  },
+  {
+   "ref": "numerique-ia/open-data",
+   "position": "Met en ligne les factures publiques par souci de transparence."
+  },
+  {
+   "ref": "numerique-ia/donnees-perso",
+   "position": "Introduit dans la Constitution une Haute Autorité pour la transparence publique et la vie privée, fusion de la CNIL, de la HATVP et de la CADA."
+  },
+  {
+   "ref": "numerique-ia/plateformes-commerce",
+   "position": "Crée une chambre dédiée aux litiges du commerce électronique et interdit la vente d'animaux en ligne sans contact direct avec l'éleveur."
+  },
+  {
+   "ref": "numerique-ia/europe-numerique",
+   "position": "Confédération compétente pour l'innovation et un marché unifié de l'IA, avec budget propre alimenté par une taxe data et politique technologique et spatiale commune."
+  },
+  {
+   "ref": "numerique-ia/ia-droit-auteur",
+   "position": "Oblige les plateformes à rémunérer les contenus en renforçant le droit d'auteur, y compris face à l'IA."
+  },
+  {
+   "ref": "numerique-ia/culture-numerique",
+   "position": "Renforce l'audiovisuel public pour une plateforme francophone de streaming, soutient jeu vidéo, presse, droit d'auteur, prix unique du livre numérique et musées numériques."
+  }
+ ]
+}

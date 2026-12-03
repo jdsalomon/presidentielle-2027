@@ -1,0 +1,85 @@
+{
+ "unite": "mikolajczak-equinoxe/institutions-democratie",
+ "a_examiner": [
+  {
+   "ref": "institutions-democratie/ric",
+   "position": "Met en place des dispositifs de démocratie directe : RIC, conventions citoyennes délibératives ou renforcement du RIP."
+  },
+  {
+   "ref": "institutions-democratie/participation",
+   "position": "Chambre citoyenne permanente pour l'écologie de 150 citoyens tirés au sort avec droit de veto, six conventions sectorielles, Assise des territoires, conventions citoyennes délibératives, et part des sièges de l'Assemblée tirée au sort selon le vote blanc."
+  },
+  {
+   "ref": "institutions-democratie/constitution-droits",
+   "position": "Inscrit l'alimentation durable comme droit structurant dans la Constitution."
+  },
+  {
+   "ref": "institutions-democratie/probite",
+   "position": "Sanctionne lourdement, notamment par l'inéligibilité définitive, les atteintes graves à la probité ; renforce la HATVP et crée des juridictions spécialisées."
+  },
+  {
+   "ref": "institutions-democratie/echelons",
+   "position": "Crée 350 pays remplaçant départements et intercommunalités, dirigés par une assemblée élue, dessinés par une Assise des territoires sur trois ans."
+  },
+  {
+   "ref": "institutions-democratie/justice-independance",
+   "position": "Rend les magistrats du parquet complètement indépendants du ministère de la Justice."
+  },
+  {
+   "ref": "institutions-democratie/competences-locales",
+   "position": "Chaque compétence relève d'un seul échelon responsable : à la commune le quotidien, au pays la proximité (collèges, lycées, santé, aide sociale, urbanisme, logement, économie) ; projet de loi parallèle à l'Assise."
+  },
+  {
+   "ref": "institutions-democratie/scrutin-legislatives",
+   "position": "Deux voix par électeur : 350 députés de circonscription et 227 sièges à la proportionnelle nationale."
+  },
+  {
+   "ref": "institutions-democratie/president-pouvoirs",
+   "position": "Élit le président au jugement majoritaire ; il se concentre sur la représentation et la garantie du bon fonctionnement des institutions."
+  },
+  {
+   "ref": "institutions-democratie/vote-blanc",
+   "position": "Une part des sièges de l'Assemblée proportionnelle aux votes blancs est attribuée à des citoyens tirés au sort (5 % de blancs = 5 % des sièges) ; même principe pour l'assemblée de pays."
+  },
+  {
+   "ref": "institutions-democratie/modalites-scrutin",
+   "position": "Élit le président au jugement majoritaire (mentions de « à rejeter » à « excellent ») et l'assemblée de pays à la proportionnelle sur liste paritaire."
+  },
+  {
+   "ref": "institutions-democratie/communes-epci",
+   "position": "Intercommunalité non imposée : les communes s'associent par convention, pour une durée fixe renouvelable, autour d'un projet ; chambre des élus dans chaque pays."
+  },
+  {
+   "ref": "institutions-democratie/executif-parlement",
+   "position": "Entrée en fonction du gouvernement conditionnée à un vote de confiance sur programme pré-publié, et motion de censure constructive."
+  },
+  {
+   "ref": "institutions-democratie/senat-parlementaires",
+   "position": "Compose le Sénat de représentants tirés au sort parmi les élus locaux, avec parité et équilibre des territoires."
+  },
+  {
+   "ref": "institutions-democratie/cumul-mandats",
+   "position": "Limite à deux mandats pour une même fonction, sauf maires des petites communes."
+  },
+  {
+   "ref": "institutions-democratie/mandat-presidentiel",
+   "position": "Mandat unique de sept ans pour la présidence."
+  },
+  {
+   "ref": "institutions-democratie/defenseurs",
+   "position": "Nomme un Défenseur de la santé pour prendre en compte la santé globale dans toutes les lois, avec pouvoir de suspendre des projets aux répercussions sanitaires insuffisamment évaluées."
+  },
+  {
+   "ref": "institutions-democratie/gouvernance-ecologique",
+   "position": "Chambre citoyenne permanente de 150 citoyens tirés au sort organisée par le CESE, avec droit de veto, et six conventions sectorielles."
+  },
+  {
+   "ref": "institutions-democratie/parite",
+   "position": "Élit l'assemblée de pays à la proportionnelle sans prime majoritaire, sur liste paritaire."
+  },
+  {
+   "ref": "institutions-democratie/simplification",
+   "position": "Simplifie les codes juridiques en supprimant dispositions inutiles, redondantes ou contradictoires, à partir des difficultés remontées par France Simplification."
+  }
+ ]
+}

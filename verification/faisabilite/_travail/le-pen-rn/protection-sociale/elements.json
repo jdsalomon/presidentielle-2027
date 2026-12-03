@@ -1,0 +1,49 @@
+{
+ "unite": "le-pen-rn/protection-sociale",
+ "a_examiner": [
+  {
+   "ref": "protection-sociale/remboursement-soins",
+   "position": "Supprimer la taxe sur les OCAM (1,02 Md€) et mettre en place dès 2026 la protection sociale complémentaire des agents hospitaliers (0,46 Md€)."
+  },
+  {
+   "ref": "protection-sociale/fraude",
+   "position": "Plan de lutte contre les fraudes (3,5 Md€), accès des organismes aux fichiers, contrôle d'existence des bénéficiaires à l'étranger, carte Vitale biométrique, contrôle de l'éligibilité à l'ALD."
+  },
+  {
+   "ref": "protection-sociale/assurance-chomage",
+   "position": "Annuler la réforme de l'assurance chômage de juillet 2024."
+  },
+  {
+   "ref": "protection-sociale/financement-secu",
+   "position": "Conférence sociale sous un an pour un nouveau modèle de cotisations évitant les effets de seuil ; préserver certaines niches (ALD, apprentis, Madelin) ; supprimer la taxe sur les OCAM (1,02 Md€)."
+  },
+  {
+   "ref": "protection-sociale/politique-familiale",
+   "position": "Réserver les prestations familiales aux familles dont au moins un parent est français."
+  },
+  {
+   "ref": "protection-sociale/minima-sociaux",
+   "position": "Conditionner les prestations non contributives comme le RSA à cinq ans d'activité à temps plein (6,1 Md€)."
+  },
+  {
+   "ref": "protection-sociale/etrangers",
+   "position": "Réserver les prestations familiales aux familles dont un parent au moins est français, et renvoyer les étrangers sans emploi depuis un an qui ne subviennent pas à leurs besoins (1,11 Md€)."
+  },
+  {
+   "ref": "protection-sociale/indexation",
+   "position": "Indexer les retraites et dégeler les prestations (3,61 Md€, 2026)."
+  },
+  {
+   "ref": "protection-sociale/aidants",
+   "position": "Renforcer le soutien aux proches-aidants."
+  },
+  {
+   "ref": "protection-sociale/contreparties-activite",
+   "position": "Conditionner les prestations non contributives (RSA) à cinq ans d'activité à temps plein (6,1 Md€), au nom de la priorité nationale."
+  },
+  {
+   "ref": "protection-sociale/suspension-comportement",
+   "position": "Suspendre les allocations familiales des parents de mineurs criminels ou délinquants récidivistes défaillants."
+  }
+ ]
+}

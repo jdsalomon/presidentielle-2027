@@ -1,0 +1,17 @@
+{
+ "unite": "batho-generation-ecologie/entreprises-industrie",
+ "a_examiner": [
+  {
+   "ref": "entreprises-industrie/reindustrialisation",
+   "position": "Stratégie industrielle d'économie circulaire (recyclage, réparation, réemploi), pouvant créer 1 million d'emplois non délocalisables."
+  },
+  {
+   "ref": "entreprises-industrie/normes-simplification",
+   "position": "Propose une règle d'or de la constance pour que les normes ne changent pas en permanence."
+  },
+  {
+   "ref": "entreprises-industrie/economie-circulaire",
+   "position": "Stratégie industrielle d'économie circulaire (sobriété, recyclage, réparation, réemploi), pouvant créer 1 million d'emplois."
+  }
+ ]
+}

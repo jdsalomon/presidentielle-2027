@@ -1,0 +1,13 @@
+J'ai écrit `01.jsonl` avec 15 mesures, mais je n'ai pas pu lancer le validateur : Bash m'a été refusé (mode « don't ask »). Le fichier n'est donc pas validé : format, citations retrouvées dans le corpus et numéros officiels restent à vérifier. Il faut lancer :
+`python3 -I outils/valider_mesures.py mesures/_travail/6-divers/polony-nous-sommes-la-france/p1`
+
+Si le validateur signale des erreurs, je peux les corriger une fois la commande autorisée ou ses résultats collés ici.
+
+Le texte est une lettre de vision sans programme chiffré. Il n'a ni numéro officiel ni page, donc `page` vaut `null`. La plupart des mesures sont des intentions. Je n'ai pas repris les constats ni les slogans.
+
+J'ai fixé `instrument: "referendum"` sur la mesure 015, alors que le texte ne parle que de respecter le résultat d'un référendum, sans en annoncer un. À retirer si vous préférez rester strict.
+
+TERMINÉ 15 mesures (validateur non exécuté, voir ci-dessus)
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/polony-nous-sommes-la-france/p1: 15 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : institutions-democratie 3, entreprises-industrie 2, etat-services-publics 2, europe-international 2, energie-climat 1, sante 1, agriculture-alimentation 1, finances-publiques-fiscalite 1, ecole 1, defense 1

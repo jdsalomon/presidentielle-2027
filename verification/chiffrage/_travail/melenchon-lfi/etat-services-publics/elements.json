@@ -1,0 +1,53 @@
+{
+ "unite": "melenchon-lfi/etat-services-publics",
+ "a_chiffrer": [
+  {
+   "ref": "melenchon-lfi-077",
+   "texte": "[melenchon-lfi-077] Donner les moyens humains et financiers à l’État et à ses opérateurs publics (Cerema, ONF, OFB, Météo-France) de mener à bien la planification | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/1-pour-une-bifurcation-ecologique-et-sociale-chapitre1.md (https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1)"
+  },
+  {
+   "ref": "melenchon-lfi-129",
+   "texte": "[melenchon-lfi-129] Réaliser un diagnostic national des ouvrages d’art (ponts, viaducs, digues, barrages) et les consolider | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/1-pour-une-bifurcation-ecologique-et-sociale-chapitre3.md (https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3)"
+  },
+  {
+   "ref": "melenchon-lfi-306",
+   "texte": "[melenchon-lfi-306] Titulariser les précaires des trois fonctions publiques | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/3-mettre-en-securite-sociale-chapitre1.md (https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1)"
+  },
+  {
+   "ref": "melenchon-lfi-521",
+   "texte": "[melenchon-lfi-521] Créer un service public de lutte contre l’illettrisme et l’illectronisme et soutenir les programmes associatifs d’accompagnement | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre2.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2)"
+  },
+  {
+   "ref": "melenchon-lfi-523",
+   "texte": "[melenchon-lfi-523] Mener chaque année de grandes campagnes d’information et de sensibilisation à l’illettrisme et former les agents des services publics à sa détection | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre2.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2)"
+  },
+  {
+   "ref": "melenchon-lfi-799",
+   "texte": "[melenchon-lfi-799] Interdire la sous-traitance de la mise en œuvre et de l'évaluation des politiques publiques à des cabinets de conseils privés ainsi que la surfacturation de leurs prestations | incidence estimée : economie | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/5-fonder-la-6e-republique-chapitre1.md (https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1)"
+  },
+  {
+   "ref": "melenchon-lfi-877",
+   "texte": "[melenchon-lfi-877] Reconstruire un maillage dense et accessible de transports en commun et de services publics, notamment dans les départements ruraux, quartiers populaires et Outre-mer, garantissant une distance maximale de 15 à 30 minutes entre tout lieu d'habitation et les services publics essentiels — Services essentiels : école, gare, hôpital, bureau de poste ; en voiture ou en transport collectif. | chiffres donnés : 15 à 30 minutes distance maximale (cible) | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/5-fonder-la-6e-republique-chapitre3.md (https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3)"
+  },
+  {
+   "ref": "melenchon-lfi-880",
+   "texte": "[melenchon-lfi-880] Renforcer et réouvrir des accueils physiques dans les services publics | chiffres donnés : 15 minutes en transports (cible) | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/5-fonder-la-6e-republique-chapitre3.md (https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3) ; corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/pauvrete.md (https://melenchon2027.fr/plans-thematiques/pauvrete/)"
+  },
+  {
+   "ref": "melenchon-lfi-881",
+   "texte": "[melenchon-lfi-881] Développer des services publics itinérants (santé, administrations, culture) pour desservir les communes les plus isolées, en complément des structures fixes | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/5-fonder-la-6e-republique-chapitre3.md (https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3) ; corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/ruralite.md (https://melenchon2027.fr/programme/plans-thematiques/ruralite/)"
+  },
+  {
+   "ref": "melenchon-lfi-884",
+   "texte": "[melenchon-lfi-884] Garantir une présence postale et des services bancaires accessibles dans toutes les collectivités | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/5-fonder-la-6e-republique-chapitre3.md (https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3)"
+  },
+  {
+   "ref": "melenchon-lfi-1109",
+   "texte": "[melenchon-lfi-1109] Mettre en place un plan de développement de permanences d'accès aux droits et à l'accompagnement social avec les départements et les communes | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/pauvrete.md (https://melenchon2027.fr/plans-thematiques/pauvrete/)"
+  },
+  {
+   "ref": "melenchon-lfi-1111",
+   "texte": "[melenchon-lfi-1111] Développer des partenariats avec les écoles, hôpitaux et structures d'accueil et d'hébergement pour y tenir des permanences régulières, et déployer des dispositifs mobiles pour desservir les populations les plus isolées | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/pauvrete.md (https://melenchon2027.fr/plans-thematiques/pauvrete/)"
+  }
+ ]
+}

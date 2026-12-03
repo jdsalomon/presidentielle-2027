@@ -1,0 +1,29 @@
+{
+ "unite": "tondelier-les-ecologistes/numerique-ia",
+ "a_chiffrer": [
+  {
+   "ref": "tondelier-les-ecologistes-171",
+   "texte": "[tondelier-les-ecologistes-171] Relever la taxe sur les services numériques (TSN) de 3 à 5 % et abaisser le seuil d'assujettissement à 5 milliards de chiffre d'affaires pour intégrer les plateformes d'e-commerce et les entreprises gérant des data centers | chiffres donnés : 3 à 5 % (taux) ; 5 milliards de chiffre d'affaires (cible) | incidence estimée : hausse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 66"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-221",
+   "texte": "[tondelier-les-ecologistes-221] Développer un numérique low tech et sobre en énergie : investir dans la R&D low tech, soutenir le réemploi et la mutualisation d'équipements, étendre la garantie à 10 ans, généraliser le Passeport Numérique des Produits — Interdire effectivement la sérialisation (part-pairing) qui réserve la réparation aux producteurs. | chiffres donnés : 10 ans (duree) | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 73"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-256",
+   "texte": "[tondelier-les-ecologistes-256] Développer un réseau d'infrastructures publiques décentralisées : héberger les données sensibles sur des data centers situés en France, détenus et gérés par des acteurs européens, et créer des clouds industriels sécurisés — Clarifier la propriété publique et le contrôle démocratique des programmes EuroHPC ; soutenir un réseau de câbles souverains. | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 81"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-259",
+   "texte": "[tondelier-les-ecologistes-259] [Europe] Quadrupler les moyens de la Commission européenne pour appliquer les règlements existants sur le numérique (DSA, DMA, AVMSD, RGPD) et soutenir un CHIPS Act 2 pour la production de semi-conducteurs en Europe, avec une puce AI européenne | chiffres donnés : quadrupler (cible) | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 82"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-469",
+   "texte": "[tondelier-les-ecologistes-469] Assurer l'accès de toutes et tous au numérique : fournir aux personnes en grande précarité un accès gratuit ou très abordable à Internet et le matériel nécessaire, développer des formations à l'inclusion numérique et financer les feuilles de route locales pour les 16 millions de personnes éloignées du numérique — Mise à disposition d'ordinateurs reconditionnés collectés auprès des entreprises et administrations. | chiffres donnés : 16 millions de personnes (reference) | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 120"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-705",
+   "texte": "[tondelier-les-ecologistes-705] Augmenter les moyens pour lutter contre la cybercriminalité afin de protéger les entreprises, les collectivités et les administrations et doter l'ANSSI de moyens suffisants pour prévenir les cyberattaques | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 165"
+  }
+ ]
+}

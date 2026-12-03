@@ -1,0 +1,4086 @@
+{
+ "positions": [
+  {
+   "sujet": "trajectoire",
+   "candidat": "melenchon-lfi",
+   "valeur": "Recettes nouvelles sur les plus riches, pas de coupes",
+   "position": "Loi de finances 2027 : plus de 100 Md€ de recettes fiscales sur les plus riches (106,4 Md€) pour plus de 80 Md€ de dépenses d'urgence, ajustement de 24,7 Md€ en 2027 et dette stabilisée en un quinquennat. Refuse les coupes dans les dépenses publiques et sociales.",
+   "mesures": [
+    "melenchon-lfi-001",
+    "melenchon-lfi-054"
+   ]
+  },
+  {
+   "sujet": "trajectoire",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Dette stabilisée à l'horizon 2032",
+   "position": "Trajectoire crédible de désendettement pour emprunter à de meilleures conditions, avec stabilisation de la dette à l'horizon 2032 et neutralité carbone en 2050, chaque engagement étant financé.",
+   "mesures": [
+    "glucksmann-place-publique-ps-345",
+    "glucksmann-place-publique-ps-349"
+   ]
+  },
+  {
+   "sujet": "trajectoire",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Recettes publiques relevées à 53 % du PIB",
+   "position": "Reprend 6,9 Md€ d'économies du PLF 2027 (hors 0,4 Md€ non repris) et ramène les recettes publiques de 51 % à 53 % du PIB, soit 59 Md€ de recettes supplémentaires, en préservant ménages modestes et petites entreprises.",
+   "mesures": [
+    "mikolajczak-equinoxe-005",
+    "mikolajczak-equinoxe-025"
+   ]
+  },
+  {
+   "sujet": "trajectoire",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Dette stabilisée, pacte fiscal vert 2027-2032",
+   "position": "Loi de programmation 2027-2032 conciliant transition, engagements européens et services publics, avec renégociation de la trajectoire de déficit et recettes complémentaires possibles ; dette stabilisée grâce à un impôt plus progressif.",
+   "mesures": [
+    "tondelier-les-ecologistes-172",
+    "tondelier-les-ecologistes-198"
+   ]
+  },
+  {
+   "sujet": "trajectoire",
+   "candidat": "attal-renaissance",
+   "valeur": "Déficit sous 3 % avant 2032",
+   "position": "Déficit sous 3 % du PIB avant 2032 (5,4 % en 2026), zéro déficit en 10 ans maximum, 150 Md€ d'économies sur le mandat dont deux tiers sur le modèle social, frein d'urgence de 20 Md€ dès 2027, Sécurité sociale à l'équilibre en 2032.",
+   "mesures": [
+    "attal-renaissance-001",
+    "attal-renaissance-055",
+    "attal-renaissance-081",
+    "attal-renaissance-082",
+    "attal-renaissance-103"
+   ]
+  },
+  {
+   "sujet": "trajectoire",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Équilibre des comptes en moins de 7 ans",
+   "position": "Rabot de 3 % sur les dépenses (~50 Md€), croissance d'environ 3 % (~50 Md€), au moins 15 Md€ de réformes structurelles et près de 20 Md€ du nouveau modèle social ; équilibre en moins de 7 ans, 45 Md€/an d'investissements et dette sous 85 % du PIB en moins de 10 ans.",
+   "mesures": [
+    "becht-sans-etiquette-357",
+    "becht-sans-etiquette-358",
+    "becht-sans-etiquette-359",
+    "becht-sans-etiquette-360",
+    "becht-sans-etiquette-362",
+    "becht-sans-etiquette-363"
+   ]
+  },
+  {
+   "sujet": "trajectoire",
+   "candidat": "philippe-horizons",
+   "valeur": "Déficit sous 2,5 % en 2032",
+   "position": "Déficit sous 2,5 % du PIB fin de quinquennat, soit près de 150 Md€ d'économies : moitié sur les dépenses sociales, un quart sur l'État et les collectivités, un quart sur la croissance et l'emploi, sans prélèvements supplémentaires.",
+   "mesures": [
+    "philippe-horizons-082"
+   ]
+  },
+  {
+   "sujet": "trajectoire",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Déficit à 2 % du PIB en 2032",
+   "position": "Réduire le déficit de 50 Md€ hors croissance, sous 100 Md€, avec 100 Md€ d'économies et 40 Md€ de recettes nouvelles pour 90 Md€ de baisses d'impôt et dépenses nouvelles ; déficit à -2,0 % en 2032, dette stabilisée puis décroissante. Prévoit 9 Md€ d'allègements d'impôts des particuliers.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-100",
+    "dupont-aignan-debout-la-france-059"
+   ]
+  },
+  {
+   "sujet": "trajectoire",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Dépenses publiques réduites de 8 points de PIB",
+   "position": "Baisser la dépense publique de 8 points de PIB en 10 ans, sous 50 % du PIB, par la réforme de l'État, des retraites, de la santé et la décentralisation ; plan anti-gaspillage 5 ans, équilibre structurel puis reflux de la dette, sans annulation.",
+   "mesures": [
+    "lisnard-nouvelle-energie-086",
+    "lisnard-nouvelle-energie-088"
+   ]
+  },
+  {
+   "sujet": "trajectoire",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Déficit sous 3 % en 2031",
+   "position": "197 Md€ d'économies en 2032 dont 146 Md€ pour le déficit : sous 3 % en 2031 (2,8 %), 2,2 % en 2032, excédent primaire dès 2030 ; 51 Md€ rendus aux ménages et entreprises ; dette au plus haut en 2030 (123,8 %) puis en baisse ; 15 Md€/an via l'IA.",
+   "mesures": [
+    "retailleau-les-republicains-001",
+    "retailleau-les-republicains-379",
+    "retailleau-les-republicains-560",
+    "retailleau-les-republicains-584",
+    "retailleau-les-republicains-616",
+    "retailleau-les-republicains-670",
+    "retailleau-les-republicains-672"
+   ]
+  },
+  {
+   "sujet": "trajectoire",
+   "candidat": "le-pen-rn",
+   "valeur": "Baisse de la dépense, prélèvements de 46 à 40 % du PIB",
+   "position": "Grand plan de réduction de la dépense publique pour ramener les prélèvements obligatoires de 46 à 40 % du PIB à moyen terme : un tiers des économies aux déficits, un tiers aux baisses d'impôts des ménages, un tiers aux entreprises.",
+   "mesures": [
+    "le-pen-rn-114"
+   ]
+  },
+  {
+   "sujet": "trajectoire",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Redressement sans hausse d'impôts",
+   "position": "Redresser les finances publiques sans augmenter l'imposition, en sortant de l'austérité de Maastricht et en retrouvant une croissance supérieure à 2 % (60 Md€ de richesses nouvelles).",
+   "mesures": [
+    "philippot-les-patriotes-033",
+    "philippot-les-patriotes-097",
+    "philippot-les-patriotes-108"
+   ]
+  },
+  {
+   "sujet": "trajectoire",
+   "candidat": "asselineau-upr",
+   "valeur": "27 Md€ d'économies par an",
+   "position": "Plus grand plan d'économies en 50 ans : 27 Md€ par an sans toucher aux prestations ni aux droits sociaux, puis baisse de la fiscalité.",
+   "mesures": [
+    "asselineau-upr-015"
+   ]
+  },
+  {
+   "sujet": "trajectoire",
+   "candidat": "branco-les-ruches",
+   "valeur": "Excédent et baisse des prélèvements",
+   "position": "Objectif d'excédent, baisse des dépenses et des prélèvements moyens sauf le dernier décile, inflation contrôlée et purge partielle des dettes d'État.",
+   "mesures": [
+    "branco-les-ruches-273"
+   ]
+  },
+  {
+   "sujet": "trajectoire",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Freiner la dépense, baisser les impôts",
+   "position": "Freiner la dépense sociale et l'endettement, réduire les impôts selon les résultats sur les dépenses, et rembourser la dette dans la mesure du possible.",
+   "mesures": [
+    "collovati-le-peuple-francais-001",
+    "collovati-le-peuple-francais-075",
+    "collovati-le-peuple-francais-132"
+   ]
+  },
+  {
+   "sujet": "trajectoire",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Budgets à l'équilibre sans nouvelles taxes",
+   "position": "Budgets au minimum à l'équilibre (Sécurité sociale, retraites, État), plus de dette de fonctionnement, pas de taxe nouvelle : efforts via réduction des versements de l'État.",
+   "mesures": [
+    "legendre-a-nous-maintenant-007",
+    "legendre-a-nous-maintenant-008",
+    "legendre-a-nous-maintenant-009"
+   ]
+  },
+  {
+   "sujet": "trajectoire",
+   "candidat": "rohou-mei",
+   "valeur": "Retour à un endettement maîtrisé",
+   "position": "Faire de la politique budgétaire une priorité pour revenir à un niveau d'endettement qui préserve l'avenir.",
+   "mesures": [
+    "rohou-mei-007"
+   ]
+  },
+  {
+   "sujet": "trajectoire",
+   "candidat": "villepin-la-france-humaniste-NON-DECLARE",
+   "valeur": "Déficit sous 3 % en 2031",
+   "position": "Une loi de finances pour cinq ans avec déficit sous 3 % en 2031, trajectoire opposable à chaque budget annuel.",
+   "mesures": [
+    "villepin-la-france-humaniste-NON-DECLARE-084"
+   ]
+  },
+  {
+   "sujet": "cadre",
+   "candidat": "melenchon-lfi",
+   "valeur": "Nouveaux indicateurs et budgétisation transparente",
+   "position": "Établir de nouveaux indicateurs de progrès humain et garantir une budgétisation transparente tenant compte du genre.",
+   "mesures": [
+    "melenchon-lfi-271",
+    "melenchon-lfi-427"
+   ]
+  },
+  {
+   "sujet": "cadre",
+   "candidat": "batho-generation-ecologie",
+   "valeur": "Pluriannualité écologique et nouveaux indicateurs",
+   "position": "Remplacer l'objectif de croissance du PIB par l'empreinte écologique et un indice de santé sociale, et instaurer une pluriannualité budgétaire pour la sortie des fossiles et l'adaptation, sur le modèle de la défense.",
+   "mesures": [
+    "batho-generation-ecologie-019",
+    "batho-generation-ecologie-020"
+   ]
+  },
+  {
+   "sujet": "cadre",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Lois de programmation pluriannuelles",
+   "position": "Loi de programmation écologique s'imposant aux lois de finances, loi pluriannuelle des finances locales, et audit de non-gaspillage pour chaque investissement supplémentaire.",
+   "mesures": [
+    "glucksmann-place-publique-ps-169",
+    "glucksmann-place-publique-ps-344",
+    "glucksmann-place-publique-ps-347"
+   ]
+  },
+  {
+   "sujet": "cadre",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Cadre pluriannuel sur la fiscalité des immobilisations",
+   "position": "Définir dans un cadre pluriannuel les impôts, taxes et normes sur les immobilisations pour donner de la visibilité tout en permettant des adaptations.",
+   "mesures": [
+    "mikolajczak-equinoxe-145"
+   ]
+  },
+  {
+   "sujet": "cadre",
+   "candidat": "ruffin-debout",
+   "valeur": "Loi de programmation écologique et États généraux de la fiscalité",
+   "position": "Loi de programmation de la reconstruction écologique, États généraux de la fiscalité dès l'arrivée au pouvoir, et catégorie comptable des Matières Premières Pérennes inscrites au bilan sans amortissement.",
+   "mesures": [
+    "ruffin-debout-150",
+    "ruffin-debout-220",
+    "ruffin-debout-408"
+   ]
+  },
+  {
+   "sujet": "cadre",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Lois de programmation et indicateurs de prospérité",
+   "position": "Loi de programmation climatique, pacte fiscal vert 2027-2032, politique économique pilotée par des indicateurs de prospérité écologique (PIB comme outil technique), assouplissement de l'article 40.",
+   "mesures": [
+    "tondelier-les-ecologistes-001",
+    "tondelier-les-ecologistes-157",
+    "tondelier-les-ecologistes-172",
+    "tondelier-les-ecologistes-670"
+   ]
+  },
+  {
+   "sujet": "cadre",
+   "candidat": "attal-renaissance",
+   "valeur": "Aucun impôt nouveau et loi de programmation sur dix ans",
+   "position": "Aucune hausse d'impôt pendant le quinquennat, retour sur des taxes post-dissolution, loi de programmation de dix ans dès 2027 (CIR, Dutreil, énergie) et loi de programmation pour l'École.",
+   "mesures": [
+    "attal-renaissance-050",
+    "attal-renaissance-051",
+    "attal-renaissance-122",
+    "attal-renaissance-185"
+   ]
+  },
+  {
+   "sujet": "cadre",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Impôts stables et contrôle citoyen",
+   "position": "Taux d'impôts ni en hausse ni en baisse, récapitulatif annuel des prélèvements et prestations par foyer, et commission de contrôle de 50 citoyens tirés au sort avec la Cour des comptes.",
+   "mesures": [
+    "becht-sans-etiquette-259",
+    "becht-sans-etiquette-262",
+    "becht-sans-etiquette-356"
+   ]
+  },
+  {
+   "sujet": "cadre",
+   "candidat": "philippe-horizons",
+   "valeur": "Règle d'or constitutionnelle par référendum",
+   "position": "Règle d'or budgétaire inscrite dans la Constitution par référendum dès le début du quinquennat, aucun nouvel impôt ni nouvelle norme pendant cinq ans.",
+   "mesures": [
+    "philippe-horizons-081",
+    "philippe-horizons-083",
+    "philippe-horizons-138"
+   ]
+  },
+  {
+   "sujet": "cadre",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Règle d'or sur le fonctionnement",
+   "position": "Règle d'or limitant les déficits de fonctionnement (pas l'investissement), loi pluriannuelle de santé et intérêts moratoires automatiques de l'État aligné sur la loi LME.",
+   "mesures": [
+    "lisnard-nouvelle-energie-036",
+    "lisnard-nouvelle-energie-085",
+    "lisnard-nouvelle-energie-286"
+   ]
+  },
+  {
+   "sujet": "cadre",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Règle d'or par référendum et lois-cadres",
+   "position": "Référendum sous cent jours sur la règle d'or de 2011, lois-cadres sur au moins trois ans avec plafond de dépenses (« pas de loi-cadre, pas de budget »), budgets base zéro, stabilité fiscale sur 5 ans.",
+   "mesures": [
+    "retailleau-les-republicains-006",
+    "retailleau-les-republicains-073",
+    "retailleau-les-republicains-128",
+    "retailleau-les-republicains-583"
+   ]
+  },
+  {
+   "sujet": "cadre",
+   "candidat": "le-pen-rn",
+   "valeur": "Audit des comptes et nomenclature européenne",
+   "position": "Commission d'audit des comptes de la Nation (programme 2024) et alignement de la nomenclature des comptes publics sur les partenaires européens, réduisant l'écart avec l'Allemagne de 1,1 point de PIB.",
+   "mesures": [
+    "le-pen-rn-001",
+    "le-pen-rn-075"
+   ]
+  },
+  {
+   "sujet": "cadre",
+   "candidat": "branco-les-ruches",
+   "valeur": "Refonte institutionnelle du contrôle budgétaire et transparence",
+   "position": "Budget quinquennal piloté par un Commissaire du Plan, contrôle par le défenseur des peuples, corps de contrôle, transparence à l'euro près par blockchain, publication des revenus fiscaux, suppression de 267 taxes et du HCFP.",
+   "mesures": [
+    "branco-les-ruches-018",
+    "branco-les-ruches-064",
+    "branco-les-ruches-099",
+    "branco-les-ruches-260",
+    "branco-les-ruches-261",
+    "branco-les-ruches-262",
+    "branco-les-ruches-267",
+    "branco-les-ruches-269",
+    "branco-les-ruches-272",
+    "branco-les-ruches-276",
+    "branco-les-ruches-280",
+    "branco-les-ruches-292"
+   ]
+  },
+  {
+   "sujet": "cadre",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Présentation des recettes et budgets par administration",
+   "position": "Détaille recettes attendues (IR 90 Mds, IS 62 Mds) et budgets par administration, et propose d'inclure la rénovation du bâti ancien dans le PIB.",
+   "mesures": [
+    "collovati-le-peuple-francais-078",
+    "collovati-le-peuple-francais-133",
+    "collovati-le-peuple-francais-134"
+   ]
+  },
+  {
+   "sujet": "cadre",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Référendum annuel sur la loi de finances",
+   "position": "Loi de finances soumise chaque année à référendum, dépôt début septembre, vote mi-décembre, loi spéciale en cas de rejet, budget citoyen par initiative populaire, aucun déficit sans consentement des électeurs.",
+   "mesures": [
+    "egger-solution-democratique-014",
+    "egger-solution-democratique-015",
+    "egger-solution-democratique-016",
+    "egger-solution-democratique-017",
+    "egger-solution-democratique-018",
+    "egger-solution-democratique-021"
+   ]
+  },
+  {
+   "sujet": "cadre",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Efforts proposés par assemblée citoyenne et référendum",
+   "position": "Pas de taxe supplémentaire ; les efforts budgétaires sont proposés par une Assemblée citoyenne hors partis puis soumis à référendum.",
+   "mesures": [
+    "legendre-a-nous-maintenant-009",
+    "legendre-a-nous-maintenant-021"
+   ]
+  },
+  {
+   "sujet": "cadre",
+   "candidat": "mathieu-sans-etiquette",
+   "valeur": "Budget détaillé et évaluation indépendante",
+   "position": "Publier un budget détaillé et des rapports réguliers, avec contrôle financier et évaluation indépendante ; chiffrage de 167 à 253 M€ (convention et référendum).",
+   "mesures": [
+    "mathieu-sans-etiquette-011"
+   ]
+  },
+  {
+   "sujet": "cadre",
+   "candidat": "rohou-mei",
+   "valeur": "Exécutif maître du budget, amendements équilibrés",
+   "position": "Initiative des lois et du budget à l'exécutif, budget réputé adopté quand tous les amendements sont votés, amendements budgétaires équilibrés en recettes et dépenses.",
+   "mesures": [
+    "rohou-mei-066",
+    "rohou-mei-067"
+   ]
+  },
+  {
+   "sujet": "cadre",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Cinq impôts, audit et transparence totale",
+   "position": "Ne garder que cinq impôts, audit comptable exhaustif des ministères et transparence totale des comptes publics.",
+   "mesures": [
+    "tinland-republique-citoyenne-048",
+    "tinland-republique-citoyenne-182",
+    "tinland-republique-citoyenne-185"
+   ]
+  },
+  {
+   "sujet": "cadre",
+   "candidat": "villepin-la-france-humaniste-NON-DECLARE",
+   "valeur": "Loi de finances quinquennale et impôts verrouillés",
+   "position": "Loi de finances de cinq ans (déficit sous 3 % en 2031), neuf impôts dans un code de quarante pages, majorité des trois cinquièmes pour créer impôt ou niche.",
+   "mesures": [
+    "villepin-la-france-humaniste-NON-DECLARE-066",
+    "villepin-la-france-humaniste-NON-DECLARE-067",
+    "villepin-la-france-humaniste-NON-DECLARE-084"
+   ]
+  },
+  {
+   "sujet": "effectifs",
+   "candidat": "melenchon-lfi",
+   "valeur": "Hausse du point d'indice, fin des cabinets de conseil",
+   "position": "Augmenter de 10 % le point d'indice (17 Md€) avec compensation aux collectivités et interdire la sous-traitance aux cabinets de conseil privés.",
+   "mesures": [
+    "melenchon-lfi-002",
+    "melenchon-lfi-799"
+   ]
+  },
+  {
+   "sujet": "effectifs",
+   "candidat": "bouamrane-ps-dissident",
+   "valeur": "Simplifier et supprimer les doublons",
+   "position": "Simplifier l'action publique, réduire les doublons administratifs et les superpositions inutiles.",
+   "mesures": [
+    "bouamrane-ps-dissident-024"
+   ]
+  },
+  {
+   "sujet": "effectifs",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Encadrer le recours aux cabinets de conseil",
+   "position": "Mettre fin à la dépendance de l'État aux cabinets de conseil en encadrant strictement l'externalisation des missions stratégiques.",
+   "mesures": [
+    "glucksmann-place-publique-ps-179"
+   ]
+  },
+  {
+   "sujet": "effectifs",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Économies ciblées sur opérateurs et conseil",
+   "position": "Reprend les économies du PLF 2027 (France Compétences 2,5 Md€, opérateurs 1,3 Md€), réduit de moitié le conseil, mutualise les fonctions support (0,5 Md€) et réduit les dépenses des chambres de commerce (0,4 Md€).",
+   "mesures": [
+    "mikolajczak-equinoxe-005",
+    "mikolajczak-equinoxe-006",
+    "mikolajczak-equinoxe-007",
+    "mikolajczak-equinoxe-010"
+   ]
+  },
+  {
+   "sujet": "effectifs",
+   "candidat": "ruffin-debout",
+   "valeur": "Fin des privilèges et des cabinets de conseil",
+   "position": "Supprimer les avantages des présidents et ministres et la rente post-mandat, 20 M€ d'économies sur l'Élysée, recours aux cabinets privés seulement en l'absence de compétence interne.",
+   "mesures": [
+    "ruffin-debout-023",
+    "ruffin-debout-025",
+    "ruffin-debout-026",
+    "ruffin-debout-043"
+   ]
+  },
+  {
+   "sujet": "effectifs",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Fin des cabinets de conseil",
+   "position": "En finir avec la dépendance aux cabinets de conseil.",
+   "mesures": [
+    "tondelier-les-ecologistes-268"
+   ]
+  },
+  {
+   "sujet": "effectifs",
+   "candidat": "attal-renaissance",
+   "valeur": "Suppression de 100 000 postes",
+   "position": "Supprimer 100 000 postes dans l'État et les collectivités sans licenciement (départs volontaires, non-remplacement ; Éducation, Armées, Justice, Intérieur épargnés) et un échelon de collectivité.",
+   "mesures": [
+    "attal-renaissance-061",
+    "attal-renaissance-070"
+   ]
+  },
+  {
+   "sujet": "effectifs",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Suppression d'une strate territoriale",
+   "position": "Permettre aux territoires volontaires de supprimer une strate (Provinces), pour 15 Md€ d'économies.",
+   "mesures": [
+    "becht-sans-etiquette-236"
+   ]
+  },
+  {
+   "sujet": "effectifs",
+   "candidat": "philippe-horizons",
+   "valeur": "Suppression de 250 000 postes",
+   "position": "Réduire de 250 000 postes de fonctionnaires (un départ sur trois non remplacé dans les fonctions de bureau, grâce à l'IA, sans licenciement) et fusionner, supprimer ou privatiser une trentaine d'agences.",
+   "mesures": [
+    "philippe-horizons-096",
+    "philippe-horizons-097"
+   ]
+  },
+  {
+   "sujet": "effectifs",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Suppression d'agences et de l'échelon régional",
+   "position": "Supprimer progressivement des agences (ADEME, ARS…, 20 Md€/an à 3 ans) et l'échelon régional, CESE inclus (10 Md€/an), baisse de 25 % des indemnités des parlementaires et fin des privilèges et cumuls d'élus.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-039",
+    "dupont-aignan-debout-la-france-040",
+    "dupont-aignan-debout-la-france-436",
+    "dupont-aignan-debout-la-france-439",
+    "dupont-aignan-debout-la-france-441",
+    "dupont-aignan-debout-la-france-442"
+   ]
+  },
+  {
+   "sujet": "effectifs",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Suppression de la moitié des agences et redéploiement des administratifs",
+   "position": "Supprimer la moitié des 1 200 agences et opérateurs (480 000 agents), basculer 450 000 fonctionnaires des bureaux vers le terrain (tâches administratives de 33 à 25 %), revue fonctionnelle en 45 jours, moins de contrôleurs.",
+   "mesures": [
+    "lisnard-nouvelle-energie-095",
+    "lisnard-nouvelle-energie-217",
+    "lisnard-nouvelle-energie-231",
+    "lisnard-nouvelle-energie-235"
+   ]
+  },
+  {
+   "sujet": "effectifs",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Non-remplacement de 400 000 départs en retraite",
+   "position": "Ne pas remplacer 400 000 départs sur le quinquennat sans licenciement (25 Md€), supprimer ou rapatrier 1 153 agences (7,5 Md€), IA équivalent de 250 000 emplois, audit des agences, 56 Md€ d'économies sur le fonctionnement de l'État.",
+   "mesures": [
+    "retailleau-les-republicains-002",
+    "retailleau-les-republicains-004",
+    "retailleau-les-republicains-005",
+    "retailleau-les-republicains-009",
+    "retailleau-les-republicains-176",
+    "retailleau-les-republicains-377",
+    "retailleau-les-republicains-378",
+    "retailleau-les-republicains-379",
+    "retailleau-les-republicains-652",
+    "retailleau-les-republicains-671"
+   ]
+  },
+  {
+   "sujet": "effectifs",
+   "candidat": "le-pen-rn",
+   "valeur": "Réduction des agences et du train de vie",
+   "position": "Réduire fortement les agences et autorités (réinternalisation), baisser de 20 % leurs subventions (7,7 Md€), baisser le train de vie de l'État (0,513 Md€), supprimer les CESER et simplifier le millefeuille territorial.",
+   "mesures": [
+    "le-pen-rn-052",
+    "le-pen-rn-113",
+    "le-pen-rn-140",
+    "le-pen-rn-153",
+    "le-pen-rn-157"
+   ]
+  },
+  {
+   "sujet": "effectifs",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Réduction du train de vie et des structures inutiles",
+   "position": "Réduire le train de vie des ministères non régaliens, les régimes spéciaux d'élus, les dépenses inutiles, les structures inutiles (Arcom) et les doublons territoriaux (30 Md€/an visés).",
+   "mesures": [
+    "philippot-les-patriotes-093",
+    "philippot-les-patriotes-094",
+    "philippot-les-patriotes-095",
+    "philippot-les-patriotes-096",
+    "philippot-les-patriotes-099"
+   ]
+  },
+  {
+   "sujet": "effectifs",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Non-remplacement de 800 000 départs",
+   "position": "Ne pas remplacer 800 000 départs administratifs sur le quinquennat (40 Md€), gains de l'IA (5 Md€) et lutte contre les gabegies.",
+   "mesures": [
+    "zemmour-reconquete-001",
+    "zemmour-reconquete-002",
+    "zemmour-reconquete-045"
+   ]
+  },
+  {
+   "sujet": "effectifs",
+   "candidat": "asselineau-upr",
+   "valeur": "Réduction du nombre d'élus et des dépenses somptuaires",
+   "position": "Supprimer les conseils régionaux (5 Md€), réduire de 35 % les parlementaires, de 50 % les conseillers départementaux, de 30 % les frais du président et du gouvernement, interdire les sociétés de conseil privées.",
+   "mesures": [
+    "asselineau-upr-017",
+    "asselineau-upr-019",
+    "asselineau-upr-020",
+    "asselineau-upr-022",
+    "asselineau-upr-023",
+    "asselineau-upr-102"
+   ]
+  },
+  {
+   "sujet": "effectifs",
+   "candidat": "branco-les-ruches",
+   "valeur": "Fusion des organismes et réinternalisation",
+   "position": "Fusionner plus de 100 organismes et 500 opérateurs, réinternaliser les missions externalisées, réformer ou abolir les centrales d'achat, réduire l'encadrement administratif hospitalier et abroger les régimes dérogatoires.",
+   "mesures": [
+    "branco-les-ruches-270",
+    "branco-les-ruches-271",
+    "branco-les-ruches-468",
+    "branco-les-ruches-718",
+    "branco-les-ruches-733"
+   ]
+  },
+  {
+   "sujet": "effectifs",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Baisse des agences, effectifs et indemnités",
+   "position": "Réduire fortement les agences (ADEME, ARS, CESE, France Travail), les indemnités des parlementaires, plafonner les hauts salaires à 10 000 € et ne pas remplacer certains départs (10 à 40 Mds).",
+   "mesures": [
+    "collovati-le-peuple-francais-004",
+    "collovati-le-peuple-francais-005",
+    "collovati-le-peuple-francais-008",
+    "collovati-le-peuple-francais-012",
+    "collovati-le-peuple-francais-036",
+    "collovati-le-peuple-francais-107",
+    "collovati-le-peuple-francais-118",
+    "collovati-le-peuple-francais-119",
+    "collovati-le-peuple-francais-120",
+    "collovati-le-peuple-francais-126",
+    "collovati-le-peuple-francais-131"
+   ]
+  },
+  {
+   "sujet": "effectifs",
+   "candidat": "lalanne-france-libre",
+   "valeur": "Baisse des salaires des élus et hauts fonctionnaires",
+   "position": "Aligner le salaire des élus sur le salaire moyen et réduire celui des hauts fonctionnaires, au titre de la chasse au gaspillage.",
+   "mesures": [
+    "lalanne-france-libre-019",
+    "lalanne-france-libre-020"
+   ]
+  },
+  {
+   "sujet": "effectifs",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Suppression d'institutions et d'avantages",
+   "position": "Aligner les salaires publics sur le privé, supprimer les avantages annexes et retraites dorées des anciens présidents et élus, fermer le Sénat et le CESE.",
+   "mesures": [
+    "tinland-republique-citoyenne-183",
+    "tinland-republique-citoyenne-184",
+    "tinland-republique-citoyenne-187",
+    "tinland-republique-citoyenne-188",
+    "tinland-republique-citoyenne-189",
+    "tinland-republique-citoyenne-194"
+   ]
+  },
+  {
+   "sujet": "prestations",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Prestations ciblées et revalorisées",
+   "position": "Supprimer les scores de risque ciblant les pauvres, remplacer les chèques énergie par un crédit d'impôt automatique et augmenter l'AAH de 250 €.",
+   "mesures": [
+    "tondelier-les-ecologistes-185",
+    "tondelier-les-ecologistes-461",
+    "tondelier-les-ecologistes-578"
+   ]
+  },
+  {
+   "sujet": "prestations",
+   "candidat": "attal-renaissance",
+   "valeur": "Réforme du modèle social et gel des prestations",
+   "position": "Réformer le modèle social (deux tiers des 150 Md€ d'économies), année blanche, plan contre les arrêts maladie, gel des prestations, assurance chômage (5 Md€).",
+   "mesures": [
+    "attal-renaissance-002",
+    "attal-renaissance-055",
+    "attal-renaissance-056",
+    "attal-renaissance-058",
+    "attal-renaissance-139",
+    "attal-renaissance-163"
+   ]
+  },
+  {
+   "sujet": "prestations",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Nouveau modèle social, 20 Md€ d'économies",
+   "position": "Près de 20 Md€ d'économies grâce à un nouveau modèle social fondé sur la réimplication de chacun.",
+   "mesures": [
+    "becht-sans-etiquette-360"
+   ]
+  },
+  {
+   "sujet": "prestations",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Conditionner à 5 ans de résidence et supprimer l'AME",
+   "position": "Aides non contributives conditionnées à 5 ans de résidence pour les étrangers, suppression de l'AME (5 Md€/an) et lutte contre la fraude sociale (20 Md€/an).",
+   "mesures": [
+    "dupont-aignan-debout-la-france-036",
+    "dupont-aignan-debout-la-france-037"
+   ]
+  },
+  {
+   "sujet": "prestations",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Supprimer l'AME",
+   "position": "Remplacer l'AME par une aide d'urgence limitée aux soins vitaux, 700 M€ d'économies réaffectés aux déserts médicaux.",
+   "mesures": [
+    "lisnard-nouvelle-energie-207"
+   ]
+  },
+  {
+   "sujet": "prestations",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Plafonnement des aides et revenu d'incitation à l'activité",
+   "position": "Compte social unique plafonnant les aides non contributives à 70 % du SMIC net (10 Md€), RIA fusionnant RSA, prime d'activité et ASS avec 15 heures d'activité, sécurisation des aides, titres de séjour au coût complet.",
+   "mesures": [
+    "retailleau-les-republicains-020",
+    "retailleau-les-republicains-038",
+    "retailleau-les-republicains-039",
+    "retailleau-les-republicains-048",
+    "retailleau-les-republicains-605",
+    "retailleau-les-republicains-606"
+   ]
+  },
+  {
+   "sujet": "prestations",
+   "candidat": "le-pen-rn",
+   "valeur": "Priorité nationale : prestations conditionnées à 5 ans de travail",
+   "position": "Prestations non contributives conditionnées à cinq ans d'activité à temps plein (6,1 Md€), AME remplacée par une aide d'urgence vitale (1,3 Md€), fin du visa pour soins (1 Md€), contrôle des bénéficiaires vivants, dégel des prestations et indexation des retraites.",
+   "mesures": [
+    "le-pen-rn-031",
+    "le-pen-rn-116",
+    "le-pen-rn-148",
+    "le-pen-rn-149",
+    "le-pen-rn-204"
+   ]
+  },
+  {
+   "sujet": "prestations",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Réduire le coût de l'immigration",
+   "position": "Viser 10 Md€ d'économies annuelles sur le coût lié à l'immigration.",
+   "mesures": [
+    "philippot-les-patriotes-100"
+   ]
+  },
+  {
+   "sujet": "prestations",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Prestations non contributives réservées aux Français",
+   "position": "Réserver RSA, APL et allocations familiales aux citoyens français (15 à 20 Md€/an) et limiter le RSA à trois ans pour les personnes aptes au travail (4,8 Md€/an).",
+   "mesures": [
+    "zemmour-reconquete-003",
+    "zemmour-reconquete-004"
+   ]
+  },
+  {
+   "sujet": "prestations",
+   "candidat": "asselineau-upr",
+   "valeur": "Répression de la fraude aux prestations",
+   "position": "Plan de contrôles rigoureux contre la fraude aux prestations sociales, estimée de 14 à 45 Md€ par an.",
+   "mesures": [
+    "asselineau-upr-029"
+   ]
+  },
+  {
+   "sujet": "prestations",
+   "candidat": "branco-les-ruches",
+   "valeur": "Suppression d'aides et prise en compte du patrimoine",
+   "position": "Supprimer allocations scolaires, chèque énergie (3 Md€), PPV (5 Md€) et prime d'activité, et tenir compte du patrimoine et des conditions de vie dans l'attribution des aides.",
+   "mesures": [
+    "branco-les-ruches-282",
+    "branco-les-ruches-285",
+    "branco-les-ruches-328",
+    "branco-les-ruches-370"
+   ]
+  },
+  {
+   "sujet": "prestations",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Prestations réservées aux Français et suppression de l'AME",
+   "position": "Réserver RSA, APL et allocations aux Français (15 Mds), supprimer l'AME et l'hébergement des clandestins, facturer les accouchements de non-Français, gel d'un mois des versements pour contrôle, freiner la dépense sociale.",
+   "mesures": [
+    "collovati-le-peuple-francais-001",
+    "collovati-le-peuple-francais-002",
+    "collovati-le-peuple-francais-013",
+    "collovati-le-peuple-francais-023",
+    "collovati-le-peuple-francais-114",
+    "collovati-le-peuple-francais-116",
+    "collovati-le-peuple-francais-128",
+    "collovati-le-peuple-francais-129"
+   ]
+  },
+  {
+   "sujet": "prestations",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Réduire les prestations",
+   "position": "Réduire les prestations chômage et sociales, étudier la pertinence d'environ mille dispositifs d'assistance et ajuster prestations, prélèvements ou retraites, par référendum.",
+   "mesures": [
+    "legendre-a-nous-maintenant-011",
+    "legendre-a-nous-maintenant-012",
+    "legendre-a-nous-maintenant-018",
+    "legendre-a-nous-maintenant-044"
+   ]
+  },
+  {
+   "sujet": "prestations",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Revenu universel remplaçant les aides",
+   "position": "Revenu universel inconditionnel de 1 800 € par adulte et 900 € par mineur, remplaçant aides sociales, chômage et aides au logement, financé par la TVA.",
+   "mesures": [
+    "tinland-republique-citoyenne-019"
+   ]
+  },
+  {
+   "sujet": "subventions",
+   "candidat": "melenchon-lfi",
+   "valeur": "Soutenir associations, audiovisuel public et presse",
+   "position": "Protéger et financer le secteur associatif (conventions pluriannuelles), financement universel et progressif de l'audiovisuel public, refonte des aides à la presse, taxes pour le sport amateur et la création.",
+   "mesures": [
+    "melenchon-lfi-226",
+    "melenchon-lfi-229",
+    "melenchon-lfi-607",
+    "melenchon-lfi-612",
+    "melenchon-lfi-809",
+    "melenchon-lfi-814"
+   ]
+  },
+  {
+   "sujet": "subventions",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Soutenir associations, médias et audiovisuel public",
+   "position": "Fonds pérenne pour éducation populaire et vie associative, financement stable de la presse par taxe sur le numérique, « bon pour la démocratie » pour les partis, contribution sur les transferts sportifs.",
+   "mesures": [
+    "glucksmann-place-publique-ps-165",
+    "glucksmann-place-publique-ps-173",
+    "glucksmann-place-publique-ps-289",
+    "glucksmann-place-publique-ps-294"
+   ]
+  },
+  {
+   "sujet": "subventions",
+   "candidat": "roussel-pcf",
+   "valeur": "Défendre les subventions aux associations",
+   "position": "Combattre toute baisse des ressources associatives, défendre le subventionnement et éteindre progressivement le Concordat d'Alsace-Moselle.",
+   "mesures": [
+    "roussel-pcf-066",
+    "roussel-pcf-361"
+   ]
+  },
+  {
+   "sujet": "subventions",
+   "candidat": "ruffin-debout",
+   "valeur": "Subvention pour les associations, appels à projets exception",
+   "position": "Inscrire dans la loi que la subvention est la règle pour les associations d'intérêt général et généraliser les conventions pluriannuelles de 3 à 5 ans.",
+   "mesures": [
+    "ruffin-debout-085",
+    "ruffin-debout-086"
+   ]
+  },
+  {
+   "sujet": "subventions",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Soutenir associations, culture et médias indépendants",
+   "position": "Subventions encadrées par conventions pour les associations, soutien au cinéma, à la musique, au sport amateur et aux médias indépendants, audiovisuel public à financement pérenne, bon public pour les partis.",
+   "mesures": [
+    "tondelier-les-ecologistes-359",
+    "tondelier-les-ecologistes-363",
+    "tondelier-les-ecologistes-364",
+    "tondelier-les-ecologistes-372",
+    "tondelier-les-ecologistes-652",
+    "tondelier-les-ecologistes-685",
+    "tondelier-les-ecologistes-686",
+    "tondelier-les-ecologistes-743",
+    "tondelier-les-ecologistes-748",
+    "tondelier-les-ecologistes-749"
+   ]
+  },
+  {
+   "sujet": "subventions",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Culte financé par les fidèles",
+   "position": "Financer ministres du culte et lieux de culte par une contribution des fidèles, déductible sous plafond.",
+   "mesures": [
+    "becht-sans-etiquette-211"
+   ]
+  },
+  {
+   "sujet": "subventions",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Supprimer les subventions aux associations clientélistes",
+   "position": "Supprimer les subventions aux associations clientélistes et immigrationnistes, objectif de 10 Md€ en 3 ans (sur 23 Md€ de subventions).",
+   "mesures": [
+    "dupont-aignan-debout-la-france-041"
+   ]
+  },
+  {
+   "sujet": "subventions",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Réduire les dépenses culture-médias et les abus associatifs",
+   "position": "Réduire la culture et les médias (2,6 Md€, audiovisuel public, Pass Culture), retirer les subventions aux associations abusives (3 Md€) ou agribashing ; 8 Md€ avec la lutte contre la fraude.",
+   "mesures": [
+    "retailleau-les-republicains-013",
+    "retailleau-les-republicains-021",
+    "retailleau-les-republicains-205",
+    "retailleau-les-republicains-668",
+    "retailleau-les-republicains-673"
+   ]
+  },
+  {
+   "sujet": "subventions",
+   "candidat": "le-pen-rn",
+   "valeur": "Réduire ou supprimer les subventions, audiovisuel public",
+   "position": "Privatisation de l'audiovisuel public (programme 2024) ou baisse de sa dotation (0,154 Md€), baisse des subventions associatives hors intérêt général (3,2 Md€), suppression des aides à la presse (0,177 Md€) et de la taxe streaming.",
+   "mesures": [
+    "le-pen-rn-051",
+    "le-pen-rn-154",
+    "le-pen-rn-155",
+    "le-pen-rn-156",
+    "le-pen-rn-177"
+   ]
+  },
+  {
+   "sujet": "subventions",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Privatiser l'audiovisuel public, supprimer les subventions",
+   "position": "Privatiser l'audiovisuel public (4 Md€), supprimer les subventions aux associations politisées (1 à 2 Md€), à la presse (0,2 Md€) et aux syndicats (0,1 Md€).",
+   "mesures": [
+    "zemmour-reconquete-021",
+    "zemmour-reconquete-022",
+    "zemmour-reconquete-023",
+    "zemmour-reconquete-024"
+   ]
+  },
+  {
+   "sujet": "subventions",
+   "candidat": "asselineau-upr",
+   "valeur": "Supprimer les financements des partis et les subventions non d'intérêt public",
+   "position": "Abolir le financement public des partis (70 M€), réexaminer les subventions et supprimer celles non d'intérêt public ou aux groupes communautaristes.",
+   "mesures": [
+    "asselineau-upr-021",
+    "asselineau-upr-024",
+    "asselineau-upr-124"
+   ]
+  },
+  {
+   "sujet": "subventions",
+   "candidat": "branco-les-ruches",
+   "valeur": "Supprimer les aides à la presse et réformer les financements",
+   "position": "Supprimer les aides à la presse existantes, réduire les financements des médias d'État, financements citoyens par taxe sur les FAI ou feuille d'impôts, banque publique du financement politique, taxes affectées pour le livre.",
+   "mesures": [
+    "branco-les-ruches-022",
+    "branco-les-ruches-627",
+    "branco-les-ruches-628",
+    "branco-les-ruches-630",
+    "branco-les-ruches-640",
+    "branco-les-ruches-648"
+   ]
+  },
+  {
+   "sujet": "subventions",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Supprimer les subventions aux associations, presse, sport pro et syndicats",
+   "position": "Supprimer les associations subventionnées avec crédits d'impôt sur dons, les subventions à la presse et au MEDEF (200 Ms), aux clubs pros et aux syndicats (100 Ms).",
+   "mesures": [
+    "collovati-le-peuple-francais-080",
+    "collovati-le-peuple-francais-081",
+    "collovati-le-peuple-francais-099",
+    "collovati-le-peuple-francais-124"
+   ]
+  },
+  {
+   "sujet": "subventions",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Abaisser le seuil de remboursement des campagnes",
+   "position": "Abaisser à 2 % des suffrages le seuil de remboursement des frais de campagne pour les européennes.",
+   "mesures": [
+    "markovic-parti-animaliste-401"
+   ]
+  },
+  {
+   "sujet": "subventions",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Supprimer subventions presse, partis, cultes et redevance",
+   "position": "Aucun culte subventionné, arrêt des subventions à la presse et à l'audiovisuel, interdiction du financement public des partis, suppression de la redevance audiovisuelle.",
+   "mesures": [
+    "tinland-republique-citoyenne-028",
+    "tinland-republique-citoyenne-104",
+    "tinland-republique-citoyenne-195",
+    "tinland-republique-citoyenne-266"
+   ]
+  },
+  {
+   "sujet": "aides-ent",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Supprimer les aides aux grandes entreprises",
+   "position": "Supprimer les aides aux grandes entreprises, récupérer l'argent public des entreprises qui licencient et privilégier petits producteurs, artisans et commerçants.",
+   "mesures": [
+    "kazib-revolution-permanente-013",
+    "kazib-revolution-permanente-064",
+    "kazib-revolution-permanente-070"
+   ]
+  },
+  {
+   "sujet": "aides-ent",
+   "candidat": "melenchon-lfi",
+   "valeur": "Conditionner les aides avec remboursement",
+   "position": "Aides conditionnées à des contreparties écologiques et sociales avec remboursement en cas de non-respect, publication des aides, commission d'enquête, priorité aux PME et à l'ESS.",
+   "mesures": [
+    "melenchon-lfi-057",
+    "melenchon-lfi-245",
+    "melenchon-lfi-283"
+   ]
+  },
+  {
+   "sujet": "aides-ent",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Supprimer les niches fiscales inefficaces",
+   "position": "Supprimer les avantages fiscaux inefficaces ou injustifiés, notamment ceux des grandes entreprises et ultra-riches.",
+   "mesures": [
+    "glucksmann-place-publique-ps-340"
+   ]
+  },
+  {
+   "sujet": "aides-ent",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Conditionner les aides et suramortir l'investissement",
+   "position": "Conditions ex ante et ex post à l'octroi des aides, suramortissement de 40 % des investissements productifs des PME (0,2 Md€).",
+   "mesures": [
+    "mikolajczak-equinoxe-108",
+    "mikolajczak-equinoxe-159"
+   ]
+  },
+  {
+   "sujet": "aides-ent",
+   "candidat": "roussel-pcf",
+   "valeur": "Supprimer les exonérations des grandes entreprises",
+   "position": "Supprimer les exonérations fiscales des grandes entreprises, réorienter 5 Md€ par an des 211 Md€ d'aides vers le bâti scolaire, conditionner les aides à l'accessibilité.",
+   "mesures": [
+    "roussel-pcf-090",
+    "roussel-pcf-154",
+    "roussel-pcf-169"
+   ]
+  },
+  {
+   "sujet": "aides-ent",
+   "candidat": "ruffin-debout",
+   "valeur": "Conditionner et recentrer sur PME et ETI industrielles",
+   "position": "Aides conditionnées à l'emploi et à l'investissement avec remboursement, recentrées sur PME et ETI industrielles, aides ciblées sur les secteurs en difficulté, rationalisation des niches (10 Md€ dès 2027).",
+   "mesures": [
+    "ruffin-debout-277",
+    "ruffin-debout-282",
+    "ruffin-debout-301",
+    "ruffin-debout-302",
+    "ruffin-debout-500"
+   ]
+  },
+  {
+   "sujet": "aides-ent",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Conditionner les aides avec remboursement",
+   "position": "Aides conditionnées à des critères environnementaux et sociaux avec sanctions et remboursement, plans de transition pour les entreprises de plus de 250 salariés, conditions pour l'industrie de défense.",
+   "mesures": [
+    "tondelier-les-ecologistes-154",
+    "tondelier-les-ecologistes-177",
+    "tondelier-les-ecologistes-841"
+   ]
+  },
+  {
+   "sujet": "aides-ent",
+   "candidat": "attal-renaissance",
+   "valeur": "Crédit d'impôt productivité IA pour PME et ETI",
+   "position": "Créer un crédit d'impôt productivité pour aider PME et ETI à adopter l'IA.",
+   "mesures": [
+    "attal-renaissance-138"
+   ]
+  },
+  {
+   "sujet": "aides-ent",
+   "candidat": "philippe-horizons",
+   "valeur": "Supprimer 50 Md€ d'aides pour baisser les impôts de production",
+   "position": "Baisser de 50 Md€ les impôts de production en supprimant 50 Md€ d'aides publiques sur le quinquennat.",
+   "mesures": [
+    "philippe-horizons-136"
+   ]
+  },
+  {
+   "sujet": "aides-ent",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Recentrer sur la production en France",
+   "position": "Crédit d'impôt production (4 Md€/an), fin des aides aux éoliennes et solaire (10 Md€), audit de France 2030 et French Tech, aides à l'aménagement du territoire et fonds pour les territoires oubliés.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-009",
+    "dupont-aignan-debout-la-france-038",
+    "dupont-aignan-debout-la-france-078",
+    "dupont-aignan-debout-la-france-197",
+    "dupont-aignan-debout-la-france-471"
+   ]
+  },
+  {
+   "sujet": "aides-ent",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Supprimer le régime dérogatoire des renouvelables",
+   "position": "Faire entrer les énergies renouvelables dans le droit commun et réinvestir les économies dans le nucléaire.",
+   "mesures": [
+    "lisnard-nouvelle-energie-128"
+   ]
+  },
+  {
+   "sujet": "aides-ent",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Fin des aides aux renouvelables, sanctuariser CIR et sur-amortissement",
+   "position": "Réduire les subventions aux énergies intermittentes (4 Md€) et fin des soutiens aux nouvelles capacités solaires et éoliennes, sanctuariser le CIR, sur-amortissement de 100 % sur trois ans des investissements productifs.",
+   "mesures": [
+    "retailleau-les-republicains-011",
+    "retailleau-les-republicains-129",
+    "retailleau-les-republicains-134",
+    "retailleau-les-republicains-145",
+    "retailleau-les-republicains-157",
+    "retailleau-les-republicains-375",
+    "retailleau-les-republicains-653"
+   ]
+  },
+  {
+   "sujet": "aides-ent",
+   "candidat": "le-pen-rn",
+   "valeur": "Suramortissement robotique et golden shares",
+   "position": "Élargir le suramortissement pour la robotisation aux ETI (+10 points) et acheter des golden shares dans ATOS, Arcelor et Opella (0,496 Md€).",
+   "mesures": [
+    "le-pen-rn-084",
+    "le-pen-rn-201"
+   ]
+  },
+  {
+   "sujet": "aides-ent",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Supprimer les aides mal ciblées",
+   "position": "Supprimer les dépenses inutiles et les aides mal employées ou mal ciblées.",
+   "mesures": [
+    "philippot-les-patriotes-095"
+   ]
+  },
+  {
+   "sujet": "aides-ent",
+   "candidat": "asselineau-upr",
+   "valeur": "Supprimer le CICE des très grandes entreprises",
+   "position": "Supprimer le CICE pour les très grandes entreprises, 10 Md€ d'économies.",
+   "mesures": [
+    "asselineau-upr-008"
+   ]
+  },
+  {
+   "sujet": "aides-ent",
+   "candidat": "branco-les-ruches",
+   "valeur": "Enquêtes et poursuites sur les aides distribuées",
+   "position": "Lancer des enquêtes et poursuites sur les aides publiques (FSE, PGE), les dispositifs d'exception (CICE, CIR) et le mésusage de fonds publics (BPI, Business France).",
+   "mesures": [
+    "branco-les-ruches-050",
+    "branco-les-ruches-055",
+    "branco-les-ruches-057"
+   ]
+  },
+  {
+   "sujet": "aides-ent",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Supprimer les subventions aux entreprises",
+   "position": "Supprimer les subventions aux entreprises, notamment du CAC40 (200 Mds), et aux éoliennes (10 Mds).",
+   "mesures": [
+    "collovati-le-peuple-francais-125",
+    "collovati-le-peuple-francais-130"
+   ]
+  },
+  {
+   "sujet": "aides-ent",
+   "candidat": "lassalle-resistons",
+   "valeur": "Défiscaliser l'embauche d'apprentis",
+   "position": "Inciter les grandes entreprises à embaucher des apprentis par la défiscalisation.",
+   "mesures": [
+    "lassalle-resistons-040"
+   ]
+  },
+  {
+   "sujet": "aides-ent",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Réduire et contrôler les aides",
+   "position": "Réduire les aides aux entreprises et renforcer les contrôles de leur efficacité, aujourd'hui sans étude d'impact.",
+   "mesures": [
+    "legendre-a-nous-maintenant-014",
+    "legendre-a-nous-maintenant-017"
+   ]
+  },
+  {
+   "sujet": "aides-ent",
+   "candidat": "polony-nous-sommes-la-france",
+   "valeur": "Orienter l'argent public vers ceux qui produisent en France",
+   "position": "Orienter l'argent public vers ceux qui investissent, forment et produisent en France.",
+   "mesures": [
+    "polony-nous-sommes-la-france-007"
+   ]
+  },
+  {
+   "sujet": "aides-ent",
+   "candidat": "rohou-mei",
+   "valeur": "Supprimer des subventions sectorielles",
+   "position": "Supprimer les subventions à l'éolien et au transport aérien intérieur sur les destinations desservies par TGV.",
+   "mesures": [
+    "rohou-mei-036",
+    "rohou-mei-042"
+   ]
+  },
+  {
+   "sujet": "aides-ent",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Pas de CIR ni CICE aux entreprises qui licencient",
+   "position": "Ne pas attribuer le CIR et le CICE aux entreprises qui suppriment des emplois en France.",
+   "mesures": [
+    "tinland-republique-citoyenne-098"
+   ]
+  },
+  {
+   "sujet": "cir",
+   "candidat": "melenchon-lfi",
+   "valeur": "Supprimer le CIR",
+   "position": "Supprimer le CIR (8 Md€) au profit de dotations récurrentes aux universités et instituts de recherche.",
+   "mesures": [
+    "melenchon-lfi-577"
+   ]
+  },
+  {
+   "sujet": "cir",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Recentrer et plafonner le CIR",
+   "position": "Plafonner le CIR pour les grands groupes et le recentrer sur PME, ETI industrielles et jeunes entreprises innovantes.",
+   "mesures": [
+    "glucksmann-place-publique-ps-052"
+   ]
+  },
+  {
+   "sujet": "cir",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Recentrer et plafonner le CIR",
+   "position": "Barème progressif : 30 % jusqu'à 2 M€, 20 % de 2 à 10 M€, 5 % de 10 à 100 M€, rien au-delà ; 3 Md€ de recettes, PME inchangées.",
+   "mesures": [
+    "mikolajczak-equinoxe-029"
+   ]
+  },
+  {
+   "sujet": "cir",
+   "candidat": "ruffin-debout",
+   "valeur": "Recentrer et plafonner le CIR",
+   "position": "Recentrer le CIR sur PME et ETI industrielles et le conditionner à la localisation des emplois (3 Md€), et conditionner CIR et CII du conseil informatique aux communs numériques.",
+   "mesures": [
+    "ruffin-debout-304",
+    "ruffin-debout-423"
+   ]
+  },
+  {
+   "sujet": "cir",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Recentrer et plafonner le CIR",
+   "position": "Recentrer et verdir le CIR sur les PME et ETI.",
+   "mesures": [
+    "tondelier-les-ecologistes-180"
+   ]
+  },
+  {
+   "sujet": "cir",
+   "candidat": "attal-renaissance",
+   "valeur": "Maintenir le CIR",
+   "position": "Garantir la pérennité du CIR et du pacte Dutreil par une loi de programmation de dix ans dès 2027.",
+   "mesures": [
+    "attal-renaissance-122"
+   ]
+  },
+  {
+   "sujet": "cir",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Maintenir le CIR",
+   "position": "Sanctuariser intégralement le CIR tout en luttant contre ses dérives par des contrôles et un recentrage sur l'innovation réelle.",
+   "mesures": [
+    "retailleau-les-republicains-129",
+    "retailleau-les-republicains-159"
+   ]
+  },
+  {
+   "sujet": "cir",
+   "candidat": "le-pen-rn",
+   "valeur": "Maintenir le CIR",
+   "position": "Pérenniser et simplifier le CIR et le crédit d'impôt innovation, en évitant le détournement par les entreprises qui délocalisent.",
+   "mesures": [
+    "le-pen-rn-086"
+   ]
+  },
+  {
+   "sujet": "cir",
+   "candidat": "branco-les-ruches",
+   "valeur": "Supprimer le CIR",
+   "position": "Supprimer le CIR pour financer +30 % de budgets de recherche publique et le doublement du budget du CNRS ; enquêtes sur les dispositifs d'exception dont le CIR.",
+   "mesures": [
+    "branco-les-ruches-055",
+    "branco-les-ruches-377"
+   ]
+  },
+  {
+   "sujet": "cir",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Conditionner le CIR à l'emploi",
+   "position": "Ne pas attribuer le CIR aux entreprises qui suppriment des emplois en France.",
+   "mesures": [
+    "tinland-republique-citoyenne-098"
+   ]
+  },
+  {
+   "sujet": "cir",
+   "candidat": "villepin-la-france-humaniste-NON-DECLARE",
+   "valeur": "Recentrer et plafonner le CIR",
+   "position": "Réserver le crédit d'impôt recherche à la France.",
+   "mesures": [
+    "villepin-la-france-humaniste-NON-DECLARE-077"
+   ]
+  },
+  {
+   "sujet": "impots-production",
+   "candidat": "melenchon-lfi",
+   "valeur": "Rétablir la CVAE",
+   "position": "Rétablir la CVAE sur les plus grandes entreprises (3 Md€) ou la remplacer par un impôt progressif selon chiffre d'affaires et empreinte écologique.",
+   "mesures": [
+    "melenchon-lfi-036",
+    "melenchon-lfi-247"
+   ]
+  },
+  {
+   "sujet": "impots-production",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Baisse de la C3S",
+   "position": "Baisser la C3S de 0,16 % à 0,13 % du chiffre d'affaires, soit 1 Md€ de baisse d'impôt.",
+   "mesures": [
+    "mikolajczak-equinoxe-111"
+   ]
+  },
+  {
+   "sujet": "impots-production",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Rétablir la CVAE",
+   "position": "Rétablir la CVAE pour un financement autonome des collectivités et augmenter le pouvoir de taux de la TASCOM.",
+   "mesures": [
+    "tondelier-les-ecologistes-203"
+   ]
+  },
+  {
+   "sujet": "impots-production",
+   "candidat": "attal-renaissance",
+   "valeur": "Poursuivre la baisse, supprimer la CVAE",
+   "position": "Poursuivre la baisse des impôts de production et mener à terme la suppression de la CVAE.",
+   "mesures": [
+    "attal-renaissance-052",
+    "attal-renaissance-123"
+   ]
+  },
+  {
+   "sujet": "impots-production",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Harmoniser l'impôt de production européen",
+   "position": "Harmoniser l'impôt de production à l'échelle de la Confédération pour taxer les géants du numérique.",
+   "mesures": [
+    "becht-sans-etiquette-350"
+   ]
+  },
+  {
+   "sujet": "impots-production",
+   "candidat": "philippe-horizons",
+   "valeur": "Baisser fortement les impôts de production",
+   "position": "Baisser de 50 Md€ les impôts de production sur le quinquennat en supprimant 50 Md€ d'aides.",
+   "mesures": [
+    "philippe-horizons-136"
+   ]
+  },
+  {
+   "sujet": "impots-production",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Baisser fortement les impôts de production",
+   "position": "Baisser les impôts de production (3,2 % du PIB, près du double de la médiane européenne), pour 5 Md€ par an.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-007"
+   ]
+  },
+  {
+   "sujet": "impots-production",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Supprimer la C3S et la CVAE",
+   "position": "Supprimer C3S et, le cas échéant, CVAE (11,5 Md€) pour diviser par deux les impôts de production (2 % à 1 % du PIB) et supprimer ceux de l'agriculture.",
+   "mesures": [
+    "lisnard-nouvelle-energie-062",
+    "lisnard-nouvelle-energie-137"
+   ]
+  },
+  {
+   "sujet": "impots-production",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Supprimer les impôts de production",
+   "position": "Supprimer C3S (5,3 Md€) et CVAE (4,3 Md€), exonérer la part industrielle de la CFE (1,9 Md€) et refonder le forfait social : près de 15 Md€ d'allègement, dans 40 Md€ de baisse du handicap fiscal.",
+   "mesures": [
+    "retailleau-les-republicains-070",
+    "retailleau-les-republicains-122",
+    "retailleau-les-republicains-123",
+    "retailleau-les-republicains-124",
+    "retailleau-les-republicains-126",
+    "retailleau-les-republicains-127",
+    "retailleau-les-republicains-217",
+    "retailleau-les-republicains-698",
+    "retailleau-les-republicains-699"
+   ]
+  },
+  {
+   "sujet": "impots-production",
+   "candidat": "le-pen-rn",
+   "valeur": "Supprimer la CFE et la CVAE",
+   "position": "Supprimer la CFE (8,8 Md€) et la CVAE (2,6 Md€), C3S supprimée dans des zones de revitalisation (4,8 Md€), impôts de production au niveau moyen européen.",
+   "mesures": [
+    "le-pen-rn-074",
+    "le-pen-rn-076",
+    "le-pen-rn-123",
+    "le-pen-rn-199"
+   ]
+  },
+  {
+   "sujet": "impots-production",
+   "candidat": "villepin-la-france-humaniste-NON-DECLARE",
+   "valeur": "Abolir les impôts de production",
+   "position": "Abolition des impôts de production.",
+   "mesures": [
+    "villepin-la-france-humaniste-NON-DECLARE-056"
+   ]
+  },
+  {
+   "sujet": "is",
+   "candidat": "arthaud-lutte-ouvriere",
+   "valeur": "Confisquer les profits",
+   "position": "Confisquer les bénéfices des profiteurs de guerre au profit des hôpitaux et des écoles.",
+   "mesures": [
+    "arthaud-lutte-ouvriere-009"
+   ]
+  },
+  {
+   "sujet": "is",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "IS majoré à 50 % minimum",
+   "position": "Majoration de l'impôt sur les sociétés à 50 % minimum.",
+   "mesures": [
+    "kazib-revolution-permanente-068"
+   ]
+  },
+  {
+   "sujet": "is",
+   "candidat": "labib-npa-revolutionnaires",
+   "valeur": "S'en prendre aux profits des multinationales",
+   "position": "S'en prendre aux profits des multinationales pour imposer ses mesures.",
+   "mesures": [
+    "labib-npa-revolutionnaires-009"
+   ]
+  },
+  {
+   "sujet": "is",
+   "candidat": "melenchon-lfi",
+   "valeur": "Taxer davantage entreprises, superprofits et dividendes",
+   "position": "IS progressif, taxe universelle sur multinationales (5 Md€), taxe Gafam renforcée (3,9 Md€), taxe superprofits (5 Md€), rachats d'actions (2,5 Md€), dividendes limités aux bénéfices, lutte contre les manipulations intragroupes.",
+   "mesures": [
+    "melenchon-lfi-039",
+    "melenchon-lfi-040",
+    "melenchon-lfi-041",
+    "melenchon-lfi-042",
+    "melenchon-lfi-044",
+    "melenchon-lfi-262",
+    "melenchon-lfi-272",
+    "melenchon-lfi-707"
+   ]
+  },
+  {
+   "sujet": "is",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Taxer davantage entreprises, superprofits et dividendes",
+   "position": "Effort fiscal sur les grands groupes, taxation automatique des superprofits, taxe superprofits pétroliers européenne, taxe Amazon et hausse ciblée de la taxe GAFAM.",
+   "mesures": [
+    "glucksmann-place-publique-ps-040",
+    "glucksmann-place-publique-ps-142",
+    "glucksmann-place-publique-ps-341",
+    "glucksmann-place-publique-ps-342",
+    "glucksmann-place-publique-ps-353"
+   ]
+  },
+  {
+   "sujet": "is",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Taxer davantage entreprises, superprofits et dividendes",
+   "position": "Lutte contre l'évasion des multinationales (2,6 Md€), prolongation de la contribution sur les armateurs (0,3 Md€) et contribution de 25 % sur la marge des raffineurs (0,7 Md€).",
+   "mesures": [
+    "mikolajczak-equinoxe-028",
+    "mikolajczak-equinoxe-031",
+    "mikolajczak-equinoxe-033"
+   ]
+  },
+  {
+   "sujet": "is",
+   "candidat": "roussel-pcf",
+   "valeur": "Taxer davantage entreprises, superprofits et dividendes",
+   "position": "Taxer les profits, tout en notant que cela ne suffira pas si les marchés financiers décident de l'investissement.",
+   "mesures": [
+    "roussel-pcf-091"
+   ]
+  },
+  {
+   "sujet": "is",
+   "candidat": "ruffin-debout",
+   "valeur": "Taxer davantage entreprises, superprofits et dividendes",
+   "position": "Taxe de 4 % (2 % sous 10 M€) sur les dividendes soumise à référendum, contribution sur surprofits pétroliers (~2 Md€) et contribution sur l'usage des algorithmes.",
+   "mesures": [
+    "ruffin-debout-155",
+    "ruffin-debout-450",
+    "ruffin-debout-507"
+   ]
+  },
+  {
+   "sujet": "is",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Taxer davantage entreprises, superprofits et dividendes",
+   "position": "Impôt minimal sur les sociétés de plus d'un milliard de CA, taux modulé selon l'usage des bénéfices contre les rachats d'actions, TSN de 3 à 5 %, taxe sur superprofits pétrogaziers et maritimes, taux minimum de 25 %, IS réduit pour TPE-PME.",
+   "mesures": [
+    "tondelier-les-ecologistes-124",
+    "tondelier-les-ecologistes-169",
+    "tondelier-les-ecologistes-170",
+    "tondelier-les-ecologistes-171",
+    "tondelier-les-ecologistes-174",
+    "tondelier-les-ecologistes-184"
+   ]
+  },
+  {
+   "sujet": "is",
+   "candidat": "attal-renaissance",
+   "valeur": "Maintenir l'IS à 25 %",
+   "position": "Maintenir le taux de l'impôt sur les sociétés à 25 %.",
+   "mesures": [
+    "attal-renaissance-124"
+   ]
+  },
+  {
+   "sujet": "is",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Taxer les géants du numérique",
+   "position": "Harmoniser l'impôt de production à l'échelle de la Confédération pour taxer les géants du numérique.",
+   "mesures": [
+    "becht-sans-etiquette-350"
+   ]
+  },
+  {
+   "sujet": "is",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Alléger l'IS pour la production et taxer multinationales et numérique",
+   "position": "Crédit d'impôt production, baisse d'IS via participation et cogestion, bénéfice consolidé des multinationales imposé au prorata du CA (10 Md€), taxes sur les données (5 Md€), antidumping (5 Md€) et domiciliation fiscale du numérique.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-009",
+    "dupont-aignan-debout-la-france-029",
+    "dupont-aignan-debout-la-france-031",
+    "dupont-aignan-debout-la-france-043",
+    "dupont-aignan-debout-la-france-044",
+    "dupont-aignan-debout-la-france-045",
+    "dupont-aignan-debout-la-france-203"
+   ]
+  },
+  {
+   "sujet": "is",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Part nationale et locale de l'IS",
+   "position": "Concilier compétitivité fiscale nationale et autonomie du bloc communal, par exemple par une part nationale et locale de l'IS.",
+   "mesures": [
+    "lisnard-nouvelle-energie-139"
+   ]
+  },
+  {
+   "sujet": "is",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Supprimer l'exonération d'IS des HLM",
+   "position": "Supprimer progressivement sur cinq ans l'exonération d'IS des organismes HLM (350 M€ par an), redistribuée aux bailleurs qui construisent.",
+   "mesures": [
+    "retailleau-les-republicains-342"
+   ]
+  },
+  {
+   "sujet": "is",
+   "candidat": "le-pen-rn",
+   "valeur": "Taxer superprofits, rachats d'actions et numérique",
+   "position": "Taxe de 33 % sur les profits exceptionnels, taxes sur rachats d'actions (8,4 Md€), superdividendes et réseau des géants du numérique, IS minimal mondial de 25 %, exonération d'IS 5 ans pour jeunes créateurs, ETI exemptées du super-IS.",
+   "mesures": [
+    "le-pen-rn-094",
+    "le-pen-rn-127",
+    "le-pen-rn-137",
+    "le-pen-rn-164",
+    "le-pen-rn-165",
+    "le-pen-rn-170",
+    "le-pen-rn-197"
+   ]
+  },
+  {
+   "sujet": "is",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Lutter contre l'optimisation et favoriser la production nationale",
+   "position": "Lutter contre l'optimisation fiscale des grands groupes et taxer la concurrence internationale déloyale.",
+   "mesures": [
+    "philippot-les-patriotes-104",
+    "philippot-les-patriotes-106"
+   ]
+  },
+  {
+   "sujet": "is",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Baisser les impôts des entreprises",
+   "position": "Baisser les impôts et alléger les charges des entreprises pour rapprocher net et brut.",
+   "mesures": [
+    "zemmour-reconquete-039"
+   ]
+  },
+  {
+   "sujet": "is",
+   "candidat": "asselineau-upr",
+   "valeur": "Taxer les GAFAM",
+   "position": "Taxer les géants du net sur leurs profits réalisés sur le marché français, sous peine d'exclusion.",
+   "mesures": [
+    "asselineau-upr-198"
+   ]
+  },
+  {
+   "sujet": "is",
+   "candidat": "branco-les-ruches",
+   "valeur": "Fiscalité allégée pour les coopératives",
+   "position": "Loi programmatique sur les SCOP réduisant leur taux d'imposition relatif.",
+   "mesures": [
+    "branco-les-ruches-311"
+   ]
+  },
+  {
+   "sujet": "is",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Pas de taxe sur l'IA",
+   "position": "Ne pas instaurer de taxe sur l'usage de l'IA : l'abonnement est payé en usage professionnel.",
+   "mesures": [
+    "collovati-le-peuple-francais-111"
+   ]
+  },
+  {
+   "sujet": "is",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Taxer machines, dividendes et multinationales",
+   "position": "Taxe TAMIA sur machines et IA, dividendes fortement taxés et plafonnés à 25 % des bénéfices nets, taxation des grands groupes internationaux, allègement fiscal des entreprises.",
+   "mesures": [
+    "tinland-republique-citoyenne-051",
+    "tinland-republique-citoyenne-091",
+    "tinland-republique-citoyenne-099",
+    "tinland-republique-citoyenne-100",
+    "tinland-republique-citoyenne-364"
+   ]
+  },
+  {
+   "sujet": "fortune",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Rétablir l'impôt sur la fortune",
+   "position": "Rétablir l'impôt sur les grandes fortunes (5 Md€ par an).",
+   "mesures": [
+    "kazib-revolution-permanente-063"
+   ]
+  },
+  {
+   "sujet": "fortune",
+   "candidat": "labib-npa-revolutionnaires",
+   "valeur": "Exproprier les milliardaires",
+   "position": "Exproprier les milliardaires et faire payer actionnaires et milliardaires.",
+   "mesures": [
+    "labib-npa-revolutionnaires-001",
+    "labib-npa-revolutionnaires-011"
+   ]
+  },
+  {
+   "sujet": "fortune",
+   "candidat": "melenchon-lfi",
+   "valeur": "Rétablir un ISF renforcé",
+   "position": "ISF renforcé avec volet climatique, garantie d'impôt de 2 % sur le patrimoine des centimillionaires.",
+   "mesures": [
+    "melenchon-lfi-034"
+   ]
+  },
+  {
+   "sujet": "fortune",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Contribution sur les très hauts patrimoines",
+   "position": "Effort fiscal sur les très hauts patrimoines et contribution exceptionnelle climat de 50 Md€ sur une seule année.",
+   "mesures": [
+    "glucksmann-place-publique-ps-341",
+    "glucksmann-place-publique-ps-352"
+   ]
+  },
+  {
+   "sujet": "fortune",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Rétablir l'ISF",
+   "position": "Rétablir l'ISF sur le patrimoine non professionnel au barème d'avant 2018 (5 Md€) et contribution de 0,3 % sur le patrimoine professionnel des 500 premières fortunes (5 Md€).",
+   "mesures": [
+    "mikolajczak-equinoxe-046",
+    "mikolajczak-equinoxe-047"
+   ]
+  },
+  {
+   "sujet": "fortune",
+   "candidat": "roussel-pcf",
+   "valeur": "Taxer les grandes fortunes",
+   "position": "Faire payer les plus grandes fortunes et les ultra-riches pour financer les besoins du pays.",
+   "mesures": [
+    "roussel-pcf-024",
+    "roussel-pcf-025",
+    "roussel-pcf-089"
+   ]
+  },
+  {
+   "sujet": "fortune",
+   "candidat": "ruffin-debout",
+   "valeur": "Taxe Zucman",
+   "position": "Instaurer la taxe Zucman : 2 % par an au-delà de 100 M€ (18,5 Md€).",
+   "mesures": [
+    "ruffin-debout-494"
+   ]
+  },
+  {
+   "sujet": "fortune",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Taxe Zucman et ISF climatique",
+   "position": "Taxe Zucman de 2 % au-delà de 100 M€ de patrimoine et rétablissement de l'ISF avec composante climatique.",
+   "mesures": [
+    "tondelier-les-ecologistes-164",
+    "tondelier-les-ecologistes-166"
+   ]
+  },
+  {
+   "sujet": "fortune",
+   "candidat": "philippe-horizons",
+   "valeur": "Alléger l'IFI",
+   "position": "Supprimer l'IFI pour les logements loués en longue durée.",
+   "mesures": [
+    "philippe-horizons-164"
+   ]
+  },
+  {
+   "sujet": "fortune",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Alléger l'IFI",
+   "position": "Exclure la résidence principale de l'IFI.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-451"
+   ]
+  },
+  {
+   "sujet": "fortune",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Supprimer l'IFI",
+   "position": "Supprimer l'IFI pour le remplacer par une fiscalité foncière sur valeurs vénales actualisées et rétablir l'imposition de l'usufruitier sur la valeur de l'usufruit.",
+   "mesures": [
+    "lisnard-nouvelle-energie-251"
+   ]
+  },
+  {
+   "sujet": "fortune",
+   "candidat": "le-pen-rn",
+   "valeur": "Transformer l'IFI en impôt sur la fortune financière",
+   "position": "Remplacer l'IFI par un impôt sur la fortune financière (4 Md€), excluant résidence principale, biens professionnels et œuvres d'art détenues depuis 10 ans.",
+   "mesures": [
+    "le-pen-rn-092"
+   ]
+  },
+  {
+   "sujet": "fortune",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Supprimer l'impôt sur la fortune",
+   "position": "Fin de l'impôt sur la fortune.",
+   "mesures": [
+    "zemmour-reconquete-038"
+   ]
+  },
+  {
+   "sujet": "fortune",
+   "candidat": "asselineau-upr",
+   "valeur": "Impôt exceptionnel sur les très grandes fortunes",
+   "position": "Créer un impôt exceptionnel de solidarité sur les très grandes fortunes accrues pendant la crise Covid.",
+   "mesures": [
+    "asselineau-upr-035"
+   ]
+  },
+  {
+   "sujet": "fortune",
+   "candidat": "branco-les-ruches",
+   "valeur": "Rétablir l'ISF",
+   "position": "Rétablir l'ISF avec un mécanisme de précompte sur les droits de succession.",
+   "mesures": [
+    "branco-les-ruches-299"
+   ]
+  },
+  {
+   "sujet": "fortune",
+   "candidat": "lassalle-resistons",
+   "valeur": "Rétablir l'ISF",
+   "position": "Rétablir l'ISF et supprimer l'IFI.",
+   "mesures": [
+    "lassalle-resistons-068",
+    "lassalle-resistons-069"
+   ]
+  },
+  {
+   "sujet": "fortune",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Rétablir l'ISF",
+   "position": "Rétablir immédiatement l'IFS à recettes affectées aux dépenses sociales, taxe des millionnaires et contribution équitable des plus riches.",
+   "mesures": [
+    "tinland-republique-citoyenne-087",
+    "tinland-republique-citoyenne-089",
+    "tinland-republique-citoyenne-363"
+   ]
+  },
+  {
+   "sujet": "fortune",
+   "candidat": "villepin-la-france-humaniste-NON-DECLARE",
+   "valeur": "Impôt unique sur le patrimoine des 1 %",
+   "position": "Impôt unique, fortement progressif, sur le patrimoine des 1 % dès 2,2 M€.",
+   "mesures": [
+    "villepin-la-france-humaniste-NON-DECLARE-068"
+   ]
+  },
+  {
+   "sujet": "successions",
+   "candidat": "melenchon-lfi",
+   "valeur": "Alourdir les plus hauts héritages, exonérer les petits",
+   "position": "Droits accrus sur les plus hauts patrimoines avec héritage maximal de 12 M€ (20 Md€), exonération sous 150 000 €, plafond de 5 logements transmissibles par héritage.",
+   "mesures": [
+    "melenchon-lfi-037",
+    "melenchon-lfi-238",
+    "melenchon-lfi-895"
+   ]
+  },
+  {
+   "sujet": "successions",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Rééquilibrer la fiscalité vers l'héritage",
+   "position": "Grand chantier fiscal rééquilibrant la taxation entre travail, capital, héritage et retraites.",
+   "mesures": [
+    "glucksmann-place-publique-ps-131"
+   ]
+  },
+  {
+   "sujet": "successions",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Alourdir la fiscalité des transmissions",
+   "position": "Recentrer le Dutreil (75 % jusqu'à 2 M€, 50 % de 2 à 10 M€), assurance-vie au droit commun au-delà de 152 500 €, fin de l'effacement des plus-values latentes, démembrement réduit de moitié.",
+   "mesures": [
+    "mikolajczak-equinoxe-035",
+    "mikolajczak-equinoxe-036",
+    "mikolajczak-equinoxe-037",
+    "mikolajczak-equinoxe-038"
+   ]
+  },
+  {
+   "sujet": "successions",
+   "candidat": "ruffin-debout",
+   "valeur": "Alourdir les grandes successions",
+   "position": "Imposer les grandes successions (20 Md€) et taxer au PFU les plus-values latentes du top 1 % des successions (au-delà de 4 M€).",
+   "mesures": [
+    "ruffin-debout-495",
+    "ruffin-debout-506"
+   ]
+  },
+  {
+   "sujet": "successions",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Barème progressif et fin des niches",
+   "position": "Barème progressif unique avec tranches au-delà de 4 M€ et 13 M€, suppression de l'abattement assurance-vie et niche Copé, Dutreil plafonné à 50 % au-delà de 50 M€, part des droits à la branche autonomie.",
+   "mesures": [
+    "tondelier-les-ecologistes-167",
+    "tondelier-les-ecologistes-168",
+    "tondelier-les-ecologistes-190"
+   ]
+  },
+  {
+   "sujet": "successions",
+   "candidat": "attal-renaissance",
+   "valeur": "Ne pas alourdir, faciliter la transmission",
+   "position": "Pas de hausse des droits de succession ni de l'assurance-vie, transmission grands-parents–petits-enfants facilitée, pérennité du Dutreil.",
+   "mesures": [
+    "attal-renaissance-053",
+    "attal-renaissance-054",
+    "attal-renaissance-122"
+   ]
+  },
+  {
+   "sujet": "successions",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Exonération via le Fonds Marianne",
+   "position": "Exonérer de droits de succession le capital placé au Fonds Marianne s'il y reste 7 ans après la succession.",
+   "mesures": [
+    "becht-sans-etiquette-061"
+   ]
+  },
+  {
+   "sujet": "successions",
+   "candidat": "philippe-horizons",
+   "valeur": "Alléger donations et transmission d'entreprise",
+   "position": "Maintenir le Dutreil, « super Dutreil agricole », doubler les plafonds de donation pendant trois ans, aligner enfants et petits-enfants, pérenniser la défiscalisation des donations pour un premier achat.",
+   "mesures": [
+    "philippe-horizons-147",
+    "philippe-horizons-153",
+    "philippe-horizons-161",
+    "philippe-horizons-190",
+    "philippe-horizons-191"
+   ]
+  },
+  {
+   "sujet": "successions",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Alléger fortement successions et donations",
+   "position": "Supprimer les droits sur la résidence principale et 100 hectares agricoles, doubler les plafonds de donation, exonérer 90 % des titres d'entreprise transmise, indexer l'abattement de 100 000 €.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-026",
+    "dupont-aignan-debout-la-france-027",
+    "dupont-aignan-debout-la-france-028",
+    "dupont-aignan-debout-la-france-340",
+    "dupont-aignan-debout-la-france-341",
+    "dupont-aignan-debout-la-france-450"
+   ]
+  },
+  {
+   "sujet": "successions",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Réformer les droits sur les entreprises",
+   "position": "Réformer les droits de succession sur les entreprises.",
+   "mesures": [
+    "lisnard-nouvelle-energie-138"
+   ]
+  },
+  {
+   "sujet": "successions",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Alléger la transmission, différer l'impôt",
+   "position": "Différer les droits sur entreprises et exploitations jusqu'à la cession, choc de transmission de trois ans (dons exonérés à 150 000 € pour les moins de 30 ans, 100 000 € pour les moins de 40 ans), 3 Md€ d'allègements familles et transmission.",
+   "mesures": [
+    "retailleau-les-republicains-067",
+    "retailleau-les-republicains-165",
+    "retailleau-les-republicains-194",
+    "retailleau-les-republicains-283"
+   ]
+  },
+  {
+   "sujet": "successions",
+   "candidat": "le-pen-rn",
+   "valeur": "Alléger successions et transmissions d'entreprise",
+   "position": "Supprimer les droits sur l'héritage direct des familles modestes et classes moyennes, donations exonérées jusqu'à 100 000 € par descendant tous les 10 ans, fin de la fiscalité sur transmissions de TPE/PME/ETI après 10 ans de détention.",
+   "mesures": [
+    "le-pen-rn-055",
+    "le-pen-rn-056",
+    "le-pen-rn-095",
+    "le-pen-rn-195"
+   ]
+  },
+  {
+   "sujet": "successions",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Moins taxer les petits héritages",
+   "position": "Moins taxer les petits héritages.",
+   "mesures": [
+    "philippot-les-patriotes-105"
+   ]
+  },
+  {
+   "sujet": "successions",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Supprimer les droits de succession",
+   "position": "Fin des droits de succession pour faciliter la transmission des entreprises familiales.",
+   "mesures": [
+    "zemmour-reconquete-037"
+   ]
+  },
+  {
+   "sujet": "successions",
+   "candidat": "asselineau-upr",
+   "valeur": "Baisser les droits sous 300 000 €",
+   "position": "Diminuer de 5 points les droits de succession en dessous de 300 000 € par héritier.",
+   "mesures": [
+    "asselineau-upr-038"
+   ]
+  },
+  {
+   "sujet": "successions",
+   "candidat": "branco-les-ruches",
+   "valeur": "Fin des droits pour 90 % des foyers, taxation confiscatoire des grandes successions",
+   "position": "Fin des DMTG pour 90 % des foyers, seuils relevés au-delà de 40 M€ (confiscatoire dès 100 M€, 5 Md€), assurance-vie au droit commun, réforme du Dutreil, taxation des grandes exploitations.",
+   "mesures": [
+    "branco-les-ruches-298",
+    "branco-les-ruches-300",
+    "branco-les-ruches-301",
+    "branco-les-ruches-302",
+    "branco-les-ruches-303",
+    "branco-les-ruches-581"
+   ]
+  },
+  {
+   "sujet": "successions",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Alléger les droits de succession",
+   "position": "Augmenter le plancher et baisser les droits à acquitter.",
+   "mesures": [
+    "collovati-le-peuple-francais-077"
+   ]
+  },
+  {
+   "sujet": "successions",
+   "candidat": "lassalle-resistons",
+   "valeur": "Exonérer les héritages agricoles",
+   "position": "Exonérer de taxes les héritages agricoles.",
+   "mesures": [
+    "lassalle-resistons-089"
+   ]
+  },
+  {
+   "sujet": "successions",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Exonérer les legs aux associations animales",
+   "position": "Exonérer totalement de droits de mutation les legs aux associations de protection animale.",
+   "mesures": [
+    "markovic-parti-animaliste-413"
+   ]
+  },
+  {
+   "sujet": "successions",
+   "candidat": "villepin-la-france-humaniste-NON-DECLARE",
+   "valeur": "Alléger la transmission de son vivant",
+   "position": "Transmission d'entreprise sans droits tant qu'il n'y a pas de revente, aucun droit sous 1 M€ transmis de son vivant (progressifs au-delà), redistribution aux enfants nés dans l'année.",
+   "mesures": [
+    "villepin-la-france-humaniste-NON-DECLARE-054",
+    "villepin-la-france-humaniste-NON-DECLARE-069",
+    "villepin-la-france-humaniste-NON-DECLARE-070"
+   ]
+  },
+  {
+   "sujet": "ir",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Impôt beaucoup plus progressif",
+   "position": "Forte hausse de la progressivité, jusqu'à 100 % sur les revenus du capital au-dessus de 260 000 €.",
+   "mesures": [
+    "kazib-revolution-permanente-067"
+   ]
+  },
+  {
+   "sujet": "ir",
+   "candidat": "melenchon-lfi",
+   "valeur": "Impôt beaucoup plus progressif",
+   "position": "Barème à 14 tranches (contre 5) au cours du mandat et fin des privilèges fiscaux.",
+   "mesures": [
+    "melenchon-lfi-038",
+    "melenchon-lfi-1113"
+   ]
+  },
+  {
+   "sujet": "ir",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Rééquilibrer la fiscalité travail-capital-retraites",
+   "position": "Grand chantier fiscal rééquilibrant travail, capital, héritage et retraites.",
+   "mesures": [
+    "glucksmann-place-publique-ps-131"
+   ]
+  },
+  {
+   "sujet": "ir",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Mettre à contribution retraités et ménages imposables",
+   "position": "Supprimer l'abattement de 10 % des retraités (4,7 Md€), aligner la CSG des pensions sur 9,2 % (1,2 Md€) et ne pas indexer le barème en 2027 (4 Md€).",
+   "mesures": [
+    "mikolajczak-equinoxe-003",
+    "mikolajczak-equinoxe-004",
+    "mikolajczak-equinoxe-045"
+   ]
+  },
+  {
+   "sujet": "ir",
+   "candidat": "ruffin-debout",
+   "valeur": "Crédit d'impôt domicile-travail",
+   "position": "Remplacer les avantages fiscaux sur véhicules par un crédit d'impôt couvrant environ 30 % des trajets domicile-travail, coût net sous 500 M€ par an.",
+   "mesures": [
+    "ruffin-debout-523"
+   ]
+  },
+  {
+   "sujet": "ir",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Impôt plus progressif avec tranche à 60 %",
+   "position": "Baisser l'impôt des tranches basses, créer une tranche à 60 % au-delà de 250 000 € et supprimer l'abattement de 10 % des retraités.",
+   "mesures": [
+    "tondelier-les-ecologistes-182",
+    "tondelier-les-ecologistes-195"
+   ]
+  },
+  {
+   "sujet": "ir",
+   "candidat": "philippe-horizons",
+   "valeur": "Exonérations ciblées sur le travail et la famille",
+   "position": "Exonérer d'impôt et cotisations les heures au-delà de 35 h, supprimer l'IR des classes moyennes les trois premières années de l'enfant, réduction de 3 000 € par an pour familles plus aisées.",
+   "mesures": [
+    "philippe-horizons-130",
+    "philippe-horizons-186",
+    "philippe-horizons-187"
+   ]
+  },
+  {
+   "sujet": "ir",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Allègements ciblés",
+   "position": "Défiscaliser les heures supplémentaires (jusqu'à 300 h/an), revenir sur le matraquage fiscal des anciens (9 Md€ d'allègements), alléger la CSG des Français de l'étranger, rétablir l'exonération des compléments de retraite pour parents de trois enfants.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-025",
+    "dupont-aignan-debout-la-france-059",
+    "dupont-aignan-debout-la-france-082",
+    "dupont-aignan-debout-la-france-338"
+   ]
+  },
+  {
+   "sujet": "ir",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Incitations fiscales ciblées",
+   "position": "Déduction d'intérêts d'emprunt pour familles, exonération 5 ans pour talents de la tech, déduction PER à 50 000 € avec crédit d'impôt de 30 % pour les non-imposables.",
+   "mesures": [
+    "retailleau-les-republicains-281",
+    "retailleau-les-republicains-360",
+    "retailleau-les-republicains-607",
+    "retailleau-les-republicains-709"
+   ]
+  },
+  {
+   "sujet": "ir",
+   "candidat": "le-pen-rn",
+   "valeur": "Supprimer l'IR des moins de 30 ans, indexer le barème",
+   "position": "Supprimer l'IR des moins de 30 ans, indexer barème et CSG sur l'inflation (1,9 Md€), supprimer l'impôt des médecins et infirmiers retraités reprenant du service, supprimer l'abattement forfaitaire retraités tout en gardant l'abattement de 10 %.",
+   "mesures": [
+    "le-pen-rn-005",
+    "le-pen-rn-091",
+    "le-pen-rn-171",
+    "le-pen-rn-175"
+   ]
+  },
+  {
+   "sujet": "ir",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Justice fiscale pour les classes moyennes",
+   "position": "Rétablir la justice fiscale pour soulager les classes moyennes.",
+   "mesures": [
+    "philippot-les-patriotes-102"
+   ]
+  },
+  {
+   "sujet": "ir",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Supprimer la CSG sur le travail",
+   "position": "Supprimer la CSG sur les revenus du travail pour une hausse de revenus de 10 % des actifs.",
+   "mesures": [
+    "zemmour-reconquete-035"
+   ]
+  },
+  {
+   "sujet": "ir",
+   "candidat": "asselineau-upr",
+   "valeur": "Universaliser l'IR, nouvelles tranches hautes, baisse des tranches moyennes",
+   "position": "Contribution symbolique de chaque ménage, deux nouvelles tranches au-dessus de 250 000 € et 500 000 €, baisse des tranches moyennes au fil du mandat, annulation de la hausse de CSG.",
+   "mesures": [
+    "asselineau-upr-033",
+    "asselineau-upr-034",
+    "asselineau-upr-037",
+    "asselineau-upr-039"
+   ]
+  },
+  {
+   "sujet": "ir",
+   "candidat": "branco-les-ruches",
+   "valeur": "Baisser la charge sauf le dernier décile",
+   "position": "Baisse des prélèvements moyens sauf le dernier décile, intégration des déclarations fiscales et sociales, taxation universelle à l'américaine, suppression de l'abattement de 10 % des retraités.",
+   "mesures": [
+    "branco-les-ruches-273",
+    "branco-les-ruches-275",
+    "branco-les-ruches-297",
+    "branco-les-ruches-323"
+   ]
+  },
+  {
+   "sujet": "ir",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Réduire les impôts et imposer tout le monde",
+   "position": "Réduire les impôts pour tous selon les résultats sur les dépenses et imposer chacun selon ses rentrées, allocataires compris.",
+   "mesures": [
+    "collovati-le-peuple-francais-075",
+    "collovati-le-peuple-francais-076"
+   ]
+  },
+  {
+   "sujet": "ir",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Hausse réservée aux hauts revenus",
+   "position": "Réserver les hausses d'impôts aux seuls hauts revenus et prendre en compte la contribution sociale, comme le bénévolat, dans l'impôt.",
+   "mesures": [
+    "legendre-a-nous-maintenant-015",
+    "legendre-a-nous-maintenant-042"
+   ]
+  },
+  {
+   "sujet": "ir",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Impôt proportionnel et progressif de 3 à 50 %",
+   "position": "IR proportionnel et progressif de 3 % du revenu universel annuel à 50 % du revenu, baisse significative financée par l'annulation des intérêts de la dette, suppression de 1,86 % de CSG sur les pensions.",
+   "mesures": [
+    "tinland-republique-citoyenne-048",
+    "tinland-republique-citoyenne-049",
+    "tinland-republique-citoyenne-363",
+    "tinland-republique-citoyenne-371",
+    "tinland-republique-citoyenne-375"
+   ]
+  },
+  {
+   "sujet": "capital",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Taxer fortement les revenus du capital",
+   "position": "Progressivité jusqu'à 100 % sur les revenus du capital au-dessus de 260 000 €.",
+   "mesures": [
+    "kazib-revolution-permanente-067"
+   ]
+  },
+  {
+   "sujet": "capital",
+   "candidat": "melenchon-lfi",
+   "valeur": "Supprimer la flat tax et taxer davantage la finance",
+   "position": "Supprimer la flat tax (9 Md€), taxe sur les transactions financières (5 Md€), crypto-actifs (1 Md€), fin des avantages sur l'épargne à l'étranger et encadrement des LBO.",
+   "mesures": [
+    "melenchon-lfi-033",
+    "melenchon-lfi-043",
+    "melenchon-lfi-045",
+    "melenchon-lfi-120",
+    "melenchon-lfi-261"
+   ]
+  },
+  {
+   "sujet": "capital",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Rééquilibrer la fiscalité vers le capital",
+   "position": "Grand chantier fiscal rééquilibrant travail, capital, héritage et retraites.",
+   "mesures": [
+    "glucksmann-place-publique-ps-131"
+   ]
+  },
+  {
+   "sujet": "capital",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Taxer davantage le capital",
+   "position": "Assurance-vie au droit commun au-delà de 152 500 € (4 Md€), TTF de 0,4 à 0,5 %, PFU de 35 % sur dividendes exceptionnels, exit tax rétablie.",
+   "mesures": [
+    "mikolajczak-equinoxe-036",
+    "mikolajczak-equinoxe-040",
+    "mikolajczak-equinoxe-043",
+    "mikolajczak-equinoxe-044"
+   ]
+  },
+  {
+   "sujet": "capital",
+   "candidat": "roussel-pcf",
+   "valeur": "Cotisations sociales sur le capital",
+   "position": "Étendre les cotisations sociales au capital et aux dividendes, contribution de 30,95 % sur les revenus financiers des entreprises (183 Md€, 59 Md€ à 10 %).",
+   "mesures": [
+    "roussel-pcf-002",
+    "roussel-pcf-348"
+   ]
+  },
+  {
+   "sujet": "capital",
+   "candidat": "ruffin-debout",
+   "valeur": "Orienter l'assurance-vie vers l'industrie",
+   "position": "Conditionner les avantages de l'assurance-vie à au moins 5 % de placements en fonds propres d'industries non cotées (70 Md€).",
+   "mesures": [
+    "ruffin-debout-312"
+   ]
+  },
+  {
+   "sujet": "capital",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Taxer davantage le capital",
+   "position": "Exit tax étendue, fin de l'abattement assurance-vie, TTF à 0,7 %, CSG capital +3 points, flat tax +3 points avec plus-values progressives selon la durée.",
+   "mesures": [
+    "tondelier-les-ecologistes-165",
+    "tondelier-les-ecologistes-168",
+    "tondelier-les-ecologistes-192",
+    "tondelier-les-ecologistes-193",
+    "tondelier-les-ecologistes-194",
+    "tondelier-les-ecologistes-895"
+   ]
+  },
+  {
+   "sujet": "capital",
+   "candidat": "attal-renaissance",
+   "valeur": "Ne pas alourdir l'assurance-vie",
+   "position": "Ne pas augmenter la fiscalité de l'assurance-vie.",
+   "mesures": [
+    "attal-renaissance-053"
+   ]
+  },
+  {
+   "sujet": "capital",
+   "candidat": "philippe-horizons",
+   "valeur": "Flat tax sur les revenus locatifs",
+   "position": "Appliquer la flat tax aux revenus locatifs.",
+   "mesures": [
+    "philippe-horizons-163"
+   ]
+  },
+  {
+   "sujet": "capital",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Favoriser l'investissement en capital",
+   "position": "Favoriser l'investissement en capital dans les entreprises et relever à 50 € le seuil de déclaration des intérêts.",
+   "mesures": [
+    "lisnard-nouvelle-energie-140",
+    "lisnard-nouvelle-energie-252"
+   ]
+  },
+  {
+   "sujet": "capital",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Sécuriser la fiscalité du capital-risque",
+   "position": "Imposer en plus-value les gains des salariés et dirigeants prenant un risque réel, avec rescrit, et plafonner les intérêts d'emprunt déductibles.",
+   "mesures": [
+    "retailleau-les-republicains-363",
+    "retailleau-les-republicains-615"
+   ]
+  },
+  {
+   "sujet": "capital",
+   "candidat": "le-pen-rn",
+   "valeur": "Taxe sur les transactions intra-journalières",
+   "position": "Créer une taxe sur les transactions financières intra-journalières (3 Md€).",
+   "mesures": [
+    "le-pen-rn-163"
+   ]
+  },
+  {
+   "sujet": "capital",
+   "candidat": "asselineau-upr",
+   "valeur": "Réformer la taxe sur les transactions financières",
+   "position": "Soumettre toutes les transactions spéculatives en France à la TTF, quelle que soit la nationalité de l'opérateur.",
+   "mesures": [
+    "asselineau-upr-036"
+   ]
+  },
+  {
+   "sujet": "capital",
+   "candidat": "branco-les-ruches",
+   "valeur": "Taxer davantage le capital",
+   "position": "Taux de conversion plus élevé pour les bourgeoisies, assurance-vie au droit commun pour les 10 % les plus aisés, taxe sur les transactions financières.",
+   "mesures": [
+    "branco-les-ruches-274",
+    "branco-les-ruches-300",
+    "branco-les-ruches-360"
+   ]
+  },
+  {
+   "sujet": "capital",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Taxer la finance internationale",
+   "position": "Taxer la finance internationale et limiter les montants disparaissant dans les paradis fiscaux.",
+   "mesures": [
+    "legendre-a-nous-maintenant-057"
+   ]
+  },
+  {
+   "sujet": "capital",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Taxer fortement les transactions et le capital",
+   "position": "TTF de 1 % sur toutes les transactions, taxe des millionnaires, plus-values taxées pour les seuls particuliers, dividendes et marchés spéculatifs fortement taxés.",
+   "mesures": [
+    "tinland-republique-citoyenne-048",
+    "tinland-republique-citoyenne-052",
+    "tinland-republique-citoyenne-087",
+    "tinland-republique-citoyenne-088",
+    "tinland-republique-citoyenne-099"
+   ]
+  },
+  {
+   "sujet": "tva",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Supprimer la TVA",
+   "position": "Suppression immédiate de la TVA, jugée l'impôt indirect le plus injuste.",
+   "mesures": [
+    "kazib-revolution-permanente-066"
+   ]
+  },
+  {
+   "sujet": "tva",
+   "candidat": "melenchon-lfi",
+   "valeur": "TVA grand luxe",
+   "position": "Instaurer une TVA « grand luxe » sur les produits ostentatoires (yachts, jets privés, palaces).",
+   "mesures": [
+    "melenchon-lfi-239"
+   ]
+  },
+  {
+   "sujet": "tva",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Supprimer les exonérations sur le kérosène",
+   "position": "Supprimer les exonérations de TVA et de taxe sur le kérosène dès les 100 premiers jours.",
+   "mesures": [
+    "glucksmann-place-publique-ps-081"
+   ]
+  },
+  {
+   "sujet": "tva",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Hausses ciblées de TVA",
+   "position": "Taux normal sur billets d'avion (0,3 Md€), TVA de 10 à 12 % sur restauration, hôtellerie, campings et travaux hors rénovation énergétique (2,2 Md€), taux normal sur autres taux réduits injustifiés (0,5 Md€).",
+   "mesures": [
+    "mikolajczak-equinoxe-050",
+    "mikolajczak-equinoxe-053",
+    "mikolajczak-equinoxe-054"
+   ]
+  },
+  {
+   "sujet": "tva",
+   "candidat": "roussel-pcf",
+   "valeur": "TVA à 5,5 % pour le logement social",
+   "position": "TVA à 5,5 % pour les HLM sur investissement et entretien et taux réduit pour production et rénovation du parc social.",
+   "mesures": [
+    "roussel-pcf-188"
+   ]
+  },
+  {
+   "sujet": "tva",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "TVA verte différenciée",
+   "position": "TVA verte selon l'impact environnemental (baisse sur première nécessité, bio, réparation, transports ; hausse sur luxe et produits nocifs), baisse sur abonnement électrique et construction sociale, lutte contre le contournement par l'e-commerce.",
+   "mesures": [
+    "tondelier-les-ecologistes-004",
+    "tondelier-les-ecologistes-016",
+    "tondelier-les-ecologistes-158",
+    "tondelier-les-ecologistes-178"
+   ]
+  },
+  {
+   "sujet": "tva",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "TVA zéro sur produits de première nécessité",
+   "position": "TVA à zéro sur une liste de 50 produits de première nécessité (3,5 Md€) et baisse sur travaux d'aménagement pour personnes âgées.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-019",
+    "dupont-aignan-debout-la-france-098"
+   ]
+  },
+  {
+   "sujet": "tva",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Étudier une TVA compétitivité",
+   "position": "Étudier une TVA « compétitivité / relocalisation » pour baisser les charges sur les salaires, question non tranchée.",
+   "mesures": [
+    "lisnard-nouvelle-energie-141"
+   ]
+  },
+  {
+   "sujet": "tva",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Retour à 20 % pour le photovoltaïque",
+   "position": "Retour à la TVA à 20 % pour les nouvelles installations photovoltaïques ; relais de MaPrimeRénov' et TVA sur les certificats (3 Md€ rendus aux ménages).",
+   "mesures": [
+    "retailleau-les-republicains-068",
+    "retailleau-les-republicains-246"
+   ]
+  },
+  {
+   "sujet": "tva",
+   "candidat": "le-pen-rn",
+   "valeur": "Baisser la TVA sur l'énergie et les produits de première nécessité",
+   "position": "TVA supprimée sur 100 produits de première nécessité (3,5 Md€), baisse sur les énergies (10,96 Md€), suppression de la taxe petit colis, contrôle de la baisse de TVA énergie.",
+   "mesures": [
+    "le-pen-rn-002",
+    "le-pen-rn-174",
+    "le-pen-rn-176",
+    "le-pen-rn-185"
+   ]
+  },
+  {
+   "sujet": "tva",
+   "candidat": "asselineau-upr",
+   "valeur": "Baisser la TVA sur les produits courants, hausse sur le luxe",
+   "position": "Baisser la TVA sur les produits de consommation courante, mettre fin à la double taxation des carburants, hausser sur le très grand luxe, exempter circuits courts et bio.",
+   "mesures": [
+    "asselineau-upr-030",
+    "asselineau-upr-031",
+    "asselineau-upr-032",
+    "asselineau-upr-105"
+   ]
+  },
+  {
+   "sujet": "tva",
+   "candidat": "branco-les-ruches",
+   "valeur": "TVA sociale et hausse sur le luxe",
+   "position": "TVA sociale sur biens non essentiels pour financer la baisse des cotisations, +10 points sur luxe et produits très transformés, circuits courts défiscalisés, TVA intracommunautaire différenciée pour fonds nationaux.",
+   "mesures": [
+    "branco-les-ruches-287",
+    "branco-les-ruches-294",
+    "branco-les-ruches-295",
+    "branco-les-ruches-296",
+    "branco-les-ruches-576"
+   ]
+  },
+  {
+   "sujet": "tva",
+   "candidat": "lassalle-resistons",
+   "valeur": "Baisser la TVA sur les carburants",
+   "position": "Baisser la TVA sur les hydrocarbures de 20 % à 5,5 %.",
+   "mesures": [
+    "lassalle-resistons-056"
+   ]
+  },
+  {
+   "sujet": "tva",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "TVA différenciée selon l'impact animal et écologique",
+   "position": "TVA à 0 % pour produits végétaux, éthiques et recyclés, taux réduit sur alimentation et soins animaliers, TVA de 20 à 30 % sur produits d'origine animale.",
+   "mesures": [
+    "markovic-parti-animaliste-031",
+    "markovic-parti-animaliste-240",
+    "markovic-parti-animaliste-241",
+    "markovic-parti-animaliste-457",
+    "markovic-parti-animaliste-524",
+    "markovic-parti-animaliste-525",
+    "markovic-parti-animaliste-542",
+    "markovic-parti-animaliste-547",
+    "markovic-parti-animaliste-548",
+    "markovic-parti-animaliste-549",
+    "markovic-parti-animaliste-550"
+   ]
+  },
+  {
+   "sujet": "tva",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "TVA différenciée, faible sur le nécessaire, élevée sur le luxe",
+   "position": "TVA de 0 à 5 % sur produits de première nécessité, énergie à 5,5 % au maximum, jusqu'à 50 % sur le luxe, plus de TVA sur les taxes.",
+   "mesures": [
+    "tinland-republique-citoyenne-048",
+    "tinland-republique-citoyenne-050",
+    "tinland-republique-citoyenne-096",
+    "tinland-republique-citoyenne-347",
+    "tinland-republique-citoyenne-348"
+   ]
+  },
+  {
+   "sujet": "energie",
+   "candidat": "melenchon-lfi",
+   "valeur": "Arrêter les subventions aux fossiles",
+   "position": "Arrêter les subventions aux énergies fossiles, y compris à l'étranger.",
+   "mesures": [
+    "melenchon-lfi-157"
+   ]
+  },
+  {
+   "sujet": "energie",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Annuler la hausse de taxe sur l'électricité",
+   "position": "Annuler la hausse de taxe sur l'électricité de 2024 et moratoire sur toute nouvelle hausse.",
+   "mesures": [
+    "glucksmann-place-publique-ps-036",
+    "glucksmann-place-publique-ps-366"
+   ]
+  },
+  {
+   "sujet": "energie",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Baisser l'accise sur l'électricité, taxer les fossiles",
+   "position": "Accise baissée de 18 €/MWh pour les ménages et 10 €/MWh pour les entreprises (4,6 Md€ chacun), fin progressive des tarifs réduits du gazole non routier (0,3 Md€), taxe sur les fossiles selon les émissions.",
+   "mesures": [
+    "mikolajczak-equinoxe-034",
+    "mikolajczak-equinoxe-116",
+    "mikolajczak-equinoxe-117",
+    "mikolajczak-equinoxe-175"
+   ]
+  },
+  {
+   "sujet": "energie",
+   "candidat": "ruffin-debout",
+   "valeur": "Alléger la fiscalité sur l'électricité, taxe flottante sur carburants",
+   "position": "Supprimer la niche des data centers non souverains, utiliser la baisse des CEE (3 Md€) pour alléger la fiscalité électrique, taxe flottante sur les carburants (2 à 2,2 €/litre).",
+   "mesures": [
+    "ruffin-debout-435",
+    "ruffin-debout-513",
+    "ruffin-debout-522"
+   ]
+  },
+  {
+   "sujet": "energie",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Découpler électricité et fossiles",
+   "position": "Unifier l'accise gaz-électricité, baisser la TVA sur l'abonnement électrique et supprimer progressivement les niches fiscales fossiles.",
+   "mesures": [
+    "tondelier-les-ecologistes-004"
+   ]
+  },
+  {
+   "sujet": "energie",
+   "candidat": "attal-renaissance",
+   "valeur": "Soutiens directs ciblés plutôt que baisse de taxe",
+   "position": "Privilégier des soutiens directs ciblés pour ceux qui travaillent et ont besoin de leur voiture plutôt qu'une baisse générale de taxe.",
+   "mesures": [
+    "attal-renaissance-039"
+   ]
+  },
+  {
+   "sujet": "energie",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Baisser le prix des carburants et fin des aides aux renouvelables",
+   "position": "Baisser de 40 centimes les carburants (fin des CEE, TVA sur taxe, plafonnement des marges), supprimer les aides à l'éolien et au solaire (10 Md€), rétablir les avantages du gazole non routier.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-002",
+    "dupont-aignan-debout-la-france-038",
+    "dupont-aignan-debout-la-france-308"
+   ]
+  },
+  {
+   "sujet": "energie",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Fin du régime dérogatoire des renouvelables",
+   "position": "Faire entrer les renouvelables dans le droit commun et réinvestir les économies dans le nucléaire.",
+   "mesures": [
+    "lisnard-nouvelle-energie-128"
+   ]
+  },
+  {
+   "sujet": "energie",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Fin des subventions aux renouvelables et aux CEE",
+   "position": "Fin des soutiens aux nouvelles capacités solaires et éoliennes (4 Md€), abrogation du volet électricité de la PPE 3, fin des CEE (4 Md€), électricité sortie des CEE (−5 % sur les factures), réseaux ramenés aux besoins réels.",
+   "mesures": [
+    "retailleau-les-republicains-011",
+    "retailleau-les-republicains-072",
+    "retailleau-les-republicains-134",
+    "retailleau-les-republicains-243",
+    "retailleau-les-republicains-244",
+    "retailleau-les-republicains-245",
+    "retailleau-les-republicains-246",
+    "retailleau-les-republicains-247",
+    "retailleau-les-republicains-250",
+    "retailleau-les-republicains-257",
+    "retailleau-les-republicains-653",
+    "retailleau-les-republicains-677",
+    "retailleau-les-republicains-679"
+   ]
+  },
+  {
+   "sujet": "energie",
+   "candidat": "le-pen-rn",
+   "valeur": "Baisser la TVA énergie et supprimer les tarifs de rachat",
+   "position": "TVA réduite sur les énergies (10,96 Md€), fin des tarifs de rachat des énergies intermittentes (7,2 Md€), rebudgétisation des CEE (6 Md€), redevance d'accès au marché historique, niche biocarburant préservée.",
+   "mesures": [
+    "le-pen-rn-002",
+    "le-pen-rn-141",
+    "le-pen-rn-168",
+    "le-pen-rn-169",
+    "le-pen-rn-184",
+    "le-pen-rn-185"
+   ]
+  },
+  {
+   "sujet": "energie",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Économiser 5 Md€ sur les aides énergétiques",
+   "position": "5 Md€ d'économies par an sur le soutien aux énergies électriques alternatives et le bouclier énergétique.",
+   "mesures": [
+    "philippot-les-patriotes-101"
+   ]
+  },
+  {
+   "sujet": "energie",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Fin des soutiens aux renouvelables, baisse des taxes carburants",
+   "position": "Fin du soutien public aux renouvelables intermittentes (8 Md€/an) et baisse de 40 centimes des taxes sur les carburants.",
+   "mesures": [
+    "zemmour-reconquete-006",
+    "zemmour-reconquete-036"
+   ]
+  },
+  {
+   "sujet": "energie",
+   "candidat": "asselineau-upr",
+   "valeur": "Gel des tarifs et fin de la double taxation",
+   "position": "Fin de la double taxation des carburants et gel des tarifs d'électricité et de gaz les deux premières années.",
+   "mesures": [
+    "asselineau-upr-031",
+    "asselineau-upr-045"
+   ]
+  },
+  {
+   "sujet": "energie",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Supprimer les subventions aux éoliennes",
+   "position": "Supprimer les subventions aux éoliennes (10 Mds).",
+   "mesures": [
+    "collovati-le-peuple-francais-130"
+   ]
+  },
+  {
+   "sujet": "energie",
+   "candidat": "lalanne-france-libre",
+   "valeur": "Baisser les taxes sur les carburants",
+   "position": "Baisse radicale des impôts et surtout des taxes sur les carburants.",
+   "mesures": [
+    "lalanne-france-libre-014"
+   ]
+  },
+  {
+   "sujet": "energie",
+   "candidat": "lassalle-resistons",
+   "valeur": "Baisser la TVA sur les hydrocarbures",
+   "position": "Baisser la TVA sur les hydrocarbures de 20 % à 5,5 %.",
+   "mesures": [
+    "lassalle-resistons-056"
+   ]
+  },
+  {
+   "sujet": "energie",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Fin des subventions au carburant de la pêche",
+   "position": "Interdire les subventions et avantages fiscaux au carburant des activités de pêche.",
+   "mesures": [
+    "markovic-parti-animaliste-043",
+    "markovic-parti-animaliste-044"
+   ]
+  },
+  {
+   "sujet": "energie",
+   "candidat": "rohou-mei",
+   "valeur": "Supprimer les subventions à l'éolien",
+   "position": "Supprimer les subventions à l'éolien et explorer des pistes de financement de la transition (prêt à taux zéro, arbitrage de crédits, taxe sur la consommation d'énergie excessive).",
+   "mesures": [
+    "rohou-mei-036",
+    "rohou-mei-038"
+   ]
+  },
+  {
+   "sujet": "energie",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "TVA énergie à 5,5 % maximum",
+   "position": "Taxer l'énergie à 5,5 % de TVA au maximum plutôt que 20 %.",
+   "mesures": [
+    "tinland-republique-citoyenne-347"
+   ]
+  },
+  {
+   "sujet": "energie",
+   "candidat": "villepin-la-france-humaniste-NON-DECLARE",
+   "valeur": "Baisser la facture d'électricité",
+   "position": "Contrats d'électricité universels au coût réel de production pour −15 % sur la facture et fin des quasi-taxes.",
+   "mesures": [
+    "villepin-la-france-humaniste-NON-DECLARE-057",
+    "villepin-la-france-humaniste-NON-DECLARE-058"
+   ]
+  },
+  {
+   "sujet": "ecotaxe",
+   "candidat": "melenchon-lfi",
+   "valeur": "Fin des niches sur le kérosène",
+   "position": "Mettre fin aux niches fiscales sur le kérosène.",
+   "mesures": [
+    "melenchon-lfi-117"
+   ]
+  },
+  {
+   "sujet": "ecotaxe",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Taxer aérien, gros pollueurs et camions",
+   "position": "Fin des exonérations sur le kérosène, hausse de la taxe sur les billets d'avion, taxe sur jets, yachts et SUV, taxe sur les camions européens en transit, suppression des niches polluantes.",
+   "mesures": [
+    "glucksmann-place-publique-ps-081",
+    "glucksmann-place-publique-ps-083",
+    "glucksmann-place-publique-ps-086",
+    "glucksmann-place-publique-ps-343",
+    "glucksmann-place-publique-ps-354"
+   ]
+  },
+  {
+   "sujet": "ecotaxe",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Taxe carbone redistribuée et taxes sur l'aérien",
+   "position": "Taxe sur billets d'avion selon la CCC (3 Md€), TVA normale sur billets, malus poids à 1 400 kg, taxe sur publicité polluante, carbone à 100 €/tCO2e en 2030 redistribué à 80 % aux ménages et 20 % à une caisse de la transition.",
+   "mesures": [
+    "mikolajczak-equinoxe-049",
+    "mikolajczak-equinoxe-050",
+    "mikolajczak-equinoxe-051",
+    "mikolajczak-equinoxe-052",
+    "mikolajczak-equinoxe-175",
+    "mikolajczak-equinoxe-176",
+    "mikolajczak-equinoxe-179",
+    "mikolajczak-equinoxe-181"
+   ]
+  },
+  {
+   "sujet": "ecotaxe",
+   "candidat": "roussel-pcf",
+   "valeur": "Taxer l'aérien et durcir le malus",
+   "position": "Recettes dédiées aux transports (8 Md€ par an), taxes progressives sur l'aérien, fin de l'avantage kérosène, malus plus sévère pour les très gros véhicules, bonus recalibré.",
+   "mesures": [
+    "roussel-pcf-276",
+    "roussel-pcf-302",
+    "roussel-pcf-305",
+    "roussel-pcf-306",
+    "roussel-pcf-315",
+    "roussel-pcf-317"
+   ]
+  },
+  {
+   "sujet": "ecotaxe",
+   "candidat": "ruffin-debout",
+   "valeur": "Dividende climatique et taxe balai",
+   "position": "Dividende climatique (6 Md€), taxe « balai » sur les produits hors filières REP, crédit d'impôt domicile-travail.",
+   "mesures": [
+    "ruffin-debout-214",
+    "ruffin-debout-496",
+    "ruffin-debout-523"
+   ]
+  },
+  {
+   "sujet": "ecotaxe",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Verdir la fiscalité et taxer l'aérien",
+   "position": "Hausse de la taxe sur billets d'avion, fin des niches fossiles, malus poids à 1 300 kg (thermique) et 1 600 kg (électrique), taxe sur bouteilles plastique, pollueur-payeur et redevances de dépollution.",
+   "mesures": [
+    "tondelier-les-ecologistes-037",
+    "tondelier-les-ecologistes-175",
+    "tondelier-les-ecologistes-176",
+    "tondelier-les-ecologistes-177",
+    "tondelier-les-ecologistes-178",
+    "tondelier-les-ecologistes-181",
+    "tondelier-les-ecologistes-275",
+    "tondelier-les-ecologistes-391"
+   ]
+  },
+  {
+   "sujet": "ecotaxe",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Alléger la fiscalité des véhicules de société français",
+   "position": "Supprimer la taxe sur les véhicules de société produits en France.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-334"
+   ]
+  },
+  {
+   "sujet": "ecotaxe",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Prix du carbone à taxation constante",
+   "position": "Prix du carbone et fiscalité verte selon le pollueur-payeur, à taxation totale constante, avec redistribution aux perdants.",
+   "mesures": [
+    "lisnard-nouvelle-energie-133"
+   ]
+  },
+  {
+   "sujet": "ecotaxe",
+   "candidat": "le-pen-rn",
+   "valeur": "Annuler les hausses de taxes automobile et aérienne",
+   "position": "Supprimer la hausse du malus auto, la hausse 2025 des taxes aériennes (0,72 Md€) et créer un crédit d'impôt péages pour transporteurs routiers (0,15 Md€).",
+   "mesures": [
+    "le-pen-rn-181",
+    "le-pen-rn-183",
+    "le-pen-rn-198"
+   ]
+  },
+  {
+   "sujet": "ecotaxe",
+   "candidat": "asselineau-upr",
+   "valeur": "Écotaxe sur les poids lourds étrangers",
+   "position": "Écotaxe sur les poids lourds étrangers, présentée comme impossible dans l'Union européenne.",
+   "mesures": [
+    "asselineau-upr-109"
+   ]
+  },
+  {
+   "sujet": "ecotaxe",
+   "candidat": "branco-les-ruches",
+   "valeur": "Taxes aux frontières et fin de l'exemption TICPE aérienne",
+   "position": "Taxe sur le charbon à l'importation (80 Md€), taxe kilométrique aux frontières, fin de l'exemption de TICPE sur les vols intérieurs, redevance poids lourds internationaux.",
+   "mesures": [
+    "branco-les-ruches-343",
+    "branco-les-ruches-346",
+    "branco-les-ruches-700",
+    "branco-les-ruches-701"
+   ]
+  },
+  {
+   "sujet": "ecotaxe",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Taxes sur le plastique, redevances et droits de douane",
+   "position": "Taxe sur le plastique vierge, redevances aéroportuaires environnementales et droits de douane sur produits d'élevage intensif ou de déforestation.",
+   "mesures": [
+    "markovic-parti-animaliste-140",
+    "markovic-parti-animaliste-147",
+    "markovic-parti-animaliste-226"
+   ]
+  },
+  {
+   "sujet": "ecotaxe",
+   "candidat": "rohou-mei",
+   "valeur": "Règlements et taxes, fin des subventions aériennes",
+   "position": "Orienter les comportements par règlements, taxes et sensibilisation et supprimer les subventions aériennes sur destinations desservies par TGV.",
+   "mesures": [
+    "rohou-mei-034",
+    "rohou-mei-042"
+   ]
+  },
+  {
+   "sujet": "ecotaxe",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Taxer transports et secteurs polluants",
+   "position": "Taxer le transport de marchandises selon la distance, l'aviation commerciale et le secteur maritime.",
+   "mesures": [
+    "tinland-republique-citoyenne-061",
+    "tinland-republique-citoyenne-108",
+    "tinland-republique-citoyenne-109"
+   ]
+  },
+  {
+   "sujet": "ecotaxe",
+   "candidat": "villepin-la-france-humaniste-NON-DECLARE",
+   "valeur": "Dividende climatique",
+   "position": "Instaurer un dividende climatique.",
+   "mesures": [
+    "villepin-la-france-humaniste-NON-DECLARE-083"
+   ]
+  },
+  {
+   "sujet": "immo",
+   "candidat": "melenchon-lfi",
+   "valeur": "Taxes progressives sur le logement et la vacance",
+   "position": "Taxe d'habitation progressive (80 % exonérés), taxe sur logements vacants, meublés touristiques limités à 60 jours et leur niche supprimée, taxe foncière progressive.",
+   "mesures": [
+    "melenchon-lfi-868",
+    "melenchon-lfi-893",
+    "melenchon-lfi-894",
+    "melenchon-lfi-896"
+   ]
+  },
+  {
+   "sujet": "immo",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Taxer la vacance longue",
+   "position": "Barèmes progressifs et dissuasifs sur la vacance longue.",
+   "mesures": [
+    "glucksmann-place-publique-ps-244"
+   ]
+  },
+  {
+   "sujet": "immo",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Taxe d'habitation pour les 20 % aisés, taxe Territoire",
+   "position": "Rétablir la taxe d'habitation pour les 20 % de ménages les plus aisés (9,3 Md€), fin de l'amortissement des meublés non professionnels, plus-values immobilières corrigées de l'inflation, taxe Territoire unique et progressive.",
+   "mesures": [
+    "mikolajczak-equinoxe-039",
+    "mikolajczak-equinoxe-041",
+    "mikolajczak-equinoxe-042",
+    "mikolajczak-equinoxe-141",
+    "mikolajczak-equinoxe-145"
+   ]
+  },
+  {
+   "sujet": "immo",
+   "candidat": "roussel-pcf",
+   "valeur": "Taxer vacance, résidences secondaires et meublés",
+   "position": "Fiscalité dissuasive sur logements vacants et résidences secondaires avec liberté de taux pour les collectivités, hausse sur meublés touristiques, taxe bureaux premium doublée.",
+   "mesures": [
+    "roussel-pcf-232",
+    "roussel-pcf-235",
+    "roussel-pcf-291"
+   ]
+  },
+  {
+   "sujet": "immo",
+   "candidat": "ruffin-debout",
+   "valeur": "Taxer plus les multipropriétaires et meublés touristiques",
+   "position": "Fin de l'abattement sur plus-values immobilières (3 Md€), meublés touristiques imposés au moins deux fois plus, fin des abattements des multipropriétaires, TH résidences secondaires progressive, exonération de taxe foncière pour les OFS.",
+   "mesures": [
+    "ruffin-debout-238",
+    "ruffin-debout-239",
+    "ruffin-debout-242",
+    "ruffin-debout-243",
+    "ruffin-debout-245"
+   ]
+  },
+  {
+   "sujet": "immo",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Taxer la vacance et soutenir les collectivités",
+   "position": "Surtaxe modulée sur les logements vacants, réquisition, THRS majorée jusqu'à +25 %, plus-values de terrains nus plus taxées, taxe foncière sur patrimoine net d'emprunt, extension de la Tascom.",
+   "mesures": [
+    "tondelier-les-ecologistes-020",
+    "tondelier-les-ecologistes-093",
+    "tondelier-les-ecologistes-197",
+    "tondelier-les-ecologistes-473"
+   ]
+  },
+  {
+   "sujet": "immo",
+   "candidat": "philippe-horizons",
+   "valeur": "Alléger l'accession et la rénovation de bureaux",
+   "position": "Supprimer les frais de notaire pour le premier achat des moins de 35 ans, flat tax sur revenus locatifs, défiscaliser trois ans la transformation de bureaux vacants, taxer plus ceux qui restent vacants.",
+   "mesures": [
+    "philippe-horizons-159",
+    "philippe-horizons-163",
+    "philippe-horizons-171",
+    "philippe-horizons-172"
+   ]
+  },
+  {
+   "sujet": "immo",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Alléger la fiscalité immobilière des familles et primo-accédants",
+   "position": "Supprimer les droits de mutation pour primo-accédants, exonération de plus-values après 10 ans, exonération temporaire de taxe foncière pour familles nombreuses, avantage pour la transformation de logements vacants, régulation de type Airbnb.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-057",
+    "dupont-aignan-debout-la-france-058",
+    "dupont-aignan-debout-la-france-238",
+    "dupont-aignan-debout-la-france-360",
+    "dupont-aignan-debout-la-france-361",
+    "dupont-aignan-debout-la-france-455",
+    "dupont-aignan-debout-la-france-458"
+   ]
+  },
+  {
+   "sujet": "immo",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Exonérer la taxe sur les locaux vacants pendant travaux",
+   "position": "Exonération de plein droit de la taxe sur les locaux vacants pendant les travaux autorisés.",
+   "mesures": [
+    "lisnard-nouvelle-energie-253"
+   ]
+  },
+  {
+   "sujet": "immo",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Statut du bailleur privé avec amortissement",
+   "position": "Statut du bailleur privé avec amortissement de 4 % par an du bâti, bonifié pour loyers modérés, option PFU à 30 %, cadre stable dix ans (gain net estimé 1,9 Md€).",
+   "mesures": [
+    "retailleau-les-republicains-317",
+    "retailleau-les-republicains-318",
+    "retailleau-les-republicains-319",
+    "retailleau-les-republicains-320",
+    "retailleau-les-republicains-715"
+   ]
+  },
+  {
+   "sujet": "immo",
+   "candidat": "branco-les-ruches",
+   "valeur": "Taxer la spéculation et l'accaparement immobiliers",
+   "position": "Surtaxe sur les 3 % de polypropriétaires, taxe foncière modulée selon le nombre de propriétés, cadastre actualisé tous les trois ans, déclaration des logements inoccupés, plan anti-spéculation.",
+   "mesures": [
+    "branco-les-ruches-283",
+    "branco-les-ruches-284",
+    "branco-les-ruches-303",
+    "branco-les-ruches-596",
+    "branco-les-ruches-676",
+    "branco-les-ruches-682",
+    "branco-les-ruches-686",
+    "branco-les-ruches-687",
+    "branco-les-ruches-688"
+   ]
+  },
+  {
+   "sujet": "immo",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Taxe foncière proportionnelle, fin de la taxe d'habitation",
+   "position": "Interdire taxe d'habitation et de séjour, taxe foncière proportionnelle à la superficie revenant à la commune, forte hausse de la taxe sur logements vides.",
+   "mesures": [
+    "tinland-republique-citoyenne-047",
+    "tinland-republique-citoyenne-048",
+    "tinland-republique-citoyenne-053",
+    "tinland-republique-citoyenne-232"
+   ]
+  },
+  {
+   "sujet": "immo",
+   "candidat": "villepin-la-france-humaniste-NON-DECLARE",
+   "valeur": "Taxe locale sur le foncier nu",
+   "position": "Taxe locale sur le foncier nu : bâtir et rénover ne coûtent plus d'impôt.",
+   "mesures": [
+    "villepin-la-france-humaniste-NON-DECLARE-071"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Amendes et moyens contre l'évasion fiscale",
+   "position": "Augmenter les amendes des grands fraudeurs et les moyens contre l'évasion fiscale (100 Md€ par an).",
+   "mesures": [
+    "kazib-revolution-permanente-065"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "melenchon-lfi",
+   "valeur": "Renforcer les moyens et durcir les sanctions",
+   "position": "Reconstruire les effectifs de contrôle fiscal (2 Md€), exit tax renforcée, fin de la CJIP et du verrou de Bercy, effectifs financiers doublés, sanctions durcies pour les cols blancs.",
+   "mesures": [
+    "melenchon-lfi-046",
+    "melenchon-lfi-237",
+    "melenchon-lfi-242",
+    "melenchon-lfi-243",
+    "melenchon-lfi-244",
+    "melenchon-lfi-262",
+    "melenchon-lfi-797",
+    "melenchon-lfi-822",
+    "melenchon-lfi-850"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Frapper le blanchiment du narcotrafic",
+   "position": "Renforcer TRACFIN, créer un office national de lutte contre le blanchiment et un parquet financier européen.",
+   "mesures": [
+    "glucksmann-place-publique-ps-227"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Contrôles ciblés et recouvrement accru",
+   "position": "Lutte contre les prix de transfert abusifs (2,6 Md€), 2,2 Md€ de fraude fiscale recouvrés en plus, exit tax rétablie (0,07 Md€).",
+   "mesures": [
+    "mikolajczak-equinoxe-028",
+    "mikolajczak-equinoxe-044",
+    "mikolajczak-equinoxe-048"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "roussel-pcf",
+   "valeur": "Lutter contre l'évasion et les cols blancs",
+   "position": "Lutter contre l'évasion fiscale et les délinquants en col blanc, faire revenir l'argent à l'étranger et combattre l'optimisation des groupes de défense.",
+   "mesures": [
+    "roussel-pcf-023",
+    "roussel-pcf-430"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "ruffin-debout",
+   "valeur": "Renforcer moyens et outils",
+   "position": "Renforcer la lutte contre la fraude fiscale (7 Md€ par an à terme), clarifier la position sur les montages CumCum (3 Md€) et lutter contre la fraude aux cotisations (1 Md€ par an).",
+   "mesures": [
+    "ruffin-debout-508",
+    "ruffin-debout-509",
+    "ruffin-debout-510"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Renforcer moyens et coopération internationale",
+   "position": "Lutte renforcée contre fraude et paradis fiscaux, exit tax étendue, réexamen de 125 conventions fiscales, fin de la CJIP, lutte contre blanchiment, narcotrafic et circuits clandestins.",
+   "mesures": [
+    "tondelier-les-ecologistes-158",
+    "tondelier-les-ecologistes-165",
+    "tondelier-les-ecologistes-184",
+    "tondelier-les-ecologistes-186",
+    "tondelier-les-ecologistes-721",
+    "tondelier-les-ecologistes-778",
+    "tondelier-les-ecologistes-786",
+    "tondelier-les-ecologistes-787",
+    "tondelier-les-ecologistes-791",
+    "tondelier-les-ecologistes-797"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Récupérer 25 Md€ de fraude",
+   "position": "Récupérer le quart de la fraude fiscale et sociale (25 Md€ sur plus de 100 Md€) par une nouvelle organisation contre la criminalité économique, avoirs criminels affectés aux services d'enquête.",
+   "mesures": [
+    "becht-sans-etiquette-160",
+    "becht-sans-etiquette-361"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "philippe-horizons",
+   "valeur": "Renseignement financier et saisie des avoirs",
+   "position": "Service de renseignement économique et financier à Bercy et « fiche S financière » pour saisir biens et avoirs des trafiquants.",
+   "mesures": [
+    "philippe-horizons-010",
+    "philippe-horizons-011"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Fraude sociale 20 Md€ et fraude fiscale 20 Md€",
+   "position": "Économiser 20 Md€ par an sur la fraude sociale, renforcer le pôle financier de Bercy contre les carrousels de TVA (20 Md€ de recettes) et lutter contre le blanchiment.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-036",
+    "dupont-aignan-debout-la-france-042",
+    "dupont-aignan-debout-la-france-289"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "IA anti-fraude et gel des avoirs, 8 Md€",
+   "position": "Gel administratif des avoirs étendu au fiscal, programme IA anti-fraude, amendes indexées sur le profit, aides sécurisées dès la conception, créances de fraude compensées ; 5 à 8 Md€ visés.",
+   "mesures": [
+    "retailleau-les-republicains-017",
+    "retailleau-les-republicains-018",
+    "retailleau-les-republicains-019",
+    "retailleau-les-republicains-020",
+    "retailleau-les-republicains-054",
+    "retailleau-les-republicains-055",
+    "retailleau-les-republicains-056",
+    "retailleau-les-republicains-057",
+    "retailleau-les-republicains-380",
+    "retailleau-les-republicains-548",
+    "retailleau-les-republicains-673"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "le-pen-rn",
+   "valeur": "Ministère dédié et plan anti-fraude",
+   "position": "Ministère dédié à la lutte contre les fraudes, plan de lutte (3,5 Md€), accès des organismes sociaux aux fichiers, contrôle des bénéficiaires vivants.",
+   "mesures": [
+    "le-pen-rn-030",
+    "le-pen-rn-031",
+    "le-pen-rn-120",
+    "le-pen-rn-166"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Lutter contre la fraude fiscale et sociale",
+   "position": "Lutter contre la fraude fiscale (20 Md€/an) et sociale (5 Md€/an).",
+   "mesures": [
+    "philippot-les-patriotes-109"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "asselineau-upr",
+   "valeur": "Plan contre la fraude fiscale et sociale",
+   "position": "Grand plan contre la fraude et l'optimisation fiscales (60 à 80 Md€ par an) via le contrôle des capitaux, et répression de la fraude aux prestations (14 à 45 Md€).",
+   "mesures": [
+    "asselineau-upr-028",
+    "asselineau-upr-029"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "branco-les-ruches",
+   "valeur": "Transparence, sanctions et moyens judiciaires renforcés",
+   "position": "Parquets financiers, délit de non-déclaration de comptes étrangers, programme de dénonciation, seuil de signalement à 50 000 €, doublement des douaniers, accès au registre des bénéficiaires effectifs, taxation d'office.",
+   "mesures": [
+    "branco-les-ruches-109",
+    "branco-les-ruches-142",
+    "branco-les-ruches-196",
+    "branco-les-ruches-212",
+    "branco-les-ruches-277",
+    "branco-les-ruches-293",
+    "branco-les-ruches-304",
+    "branco-les-ruches-353",
+    "branco-les-ruches-361"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Lutter contre la fraude sociale",
+   "position": "Lutter contre la fraude sociale (2 Mds).",
+   "mesures": [
+    "collovati-le-peuple-francais-115"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Réduire l'optimisation et l'évasion",
+   "position": "Réduire fortement l'optimisation fiscale et l'évasion vers les paradis fiscaux et taxer la finance internationale.",
+   "mesures": [
+    "legendre-a-nous-maintenant-016",
+    "legendre-a-nous-maintenant-057"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Lutte systématique contre la fraude fiscale et les cols blancs",
+   "position": "Chasse systématique à la fraude fiscale, moyens accrus contre cols blancs, utilisation sociale des biens confisqués.",
+   "mesures": [
+    "tinland-republique-citoyenne-090",
+    "tinland-republique-citoyenne-220",
+    "tinland-republique-citoyenne-370"
+   ]
+  },
+  {
+   "sujet": "cotis",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Financer les retraites par un impôt sur le patronat",
+   "position": "Remplacer le financement des retraites par cotisations par un impôt sur le grand patronat.",
+   "mesures": [
+    "kazib-revolution-permanente-051"
+   ]
+  },
+  {
+   "sujet": "cotis",
+   "candidat": "melenchon-lfi",
+   "valeur": "Cotisation élargie, fin des exonérations au-dessus de 2 SMIC",
+   "position": "Cotisation sociale universelle incluant le capital, fin des exonérations au-dessus de 2 SMIC, suppression des niches sociales injustes (22 Md€), réforme de la Cades, fin des avantages de la capitalisation.",
+   "mesures": [
+    "melenchon-lfi-035",
+    "melenchon-lfi-047",
+    "melenchon-lfi-059",
+    "melenchon-lfi-278",
+    "melenchon-lfi-322",
+    "melenchon-lfi-337",
+    "melenchon-lfi-338"
+   ]
+  },
+  {
+   "sujet": "cotis",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Simplifier les régimes de retraite",
+   "position": "Converger vers une simplification des régimes de retraite et un meilleur équilibre budgétaire.",
+   "mesures": [
+    "glucksmann-place-publique-ps-151"
+   ]
+  },
+  {
+   "sujet": "cotis",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Réduire exonérations et hautes pensions",
+   "position": "Baisse progressive des pensions au-delà de 1 650 € net (25 Md€), intéressement dans la réduction générale (3,7 Md€), gel des allègements (2,8 Md€), plafond d'exonération des indemnités de rupture à 48 000 €.",
+   "mesures": [
+    "mikolajczak-equinoxe-001",
+    "mikolajczak-equinoxe-026",
+    "mikolajczak-equinoxe-027",
+    "mikolajczak-equinoxe-032"
+   ]
+  },
+  {
+   "sujet": "cotis",
+   "candidat": "roussel-pcf",
+   "valeur": "Cotisations sur le capital, supprimer les exonérations",
+   "position": "Étendre les cotisations aux dividendes, contribution de 30,95 % sur revenus financiers, développer les cotisations contre la CSG, supprimer progressivement les exonérations patronales et moduler les taux selon l'emploi.",
+   "mesures": [
+    "roussel-pcf-002",
+    "roussel-pcf-348",
+    "roussel-pcf-349",
+    "roussel-pcf-350",
+    "roussel-pcf-352"
+   ]
+  },
+  {
+   "sujet": "cotis",
+   "candidat": "ruffin-debout",
+   "valeur": "Lisser les exonérations près du Smic",
+   "position": "Lisser les réductions de cotisations, moins fortes près du Smic et plus progressives (5 Md€ dès 2027).",
+   "mesures": [
+    "ruffin-debout-303"
+   ]
+  },
+  {
+   "sujet": "cotis",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Conditionner les exonérations, hausse des cotisations et CSG",
+   "position": "Exonérations conditionnées et supprimées au-dessus de 1,6 smic, CSG progressive et +1 point pour la CNAM, hausses de cotisations vieillesse, refus de la capitalisation, bonus-malus sur contrats courts.",
+   "mesures": [
+    "tondelier-les-ecologistes-126",
+    "tondelier-les-ecologistes-146",
+    "tondelier-les-ecologistes-187",
+    "tondelier-les-ecologistes-191",
+    "tondelier-les-ecologistes-442",
+    "tondelier-les-ecologistes-446",
+    "tondelier-les-ecologistes-447",
+    "tondelier-les-ecologistes-448",
+    "tondelier-les-ecologistes-450"
+   ]
+  },
+  {
+   "sujet": "cotis",
+   "candidat": "attal-renaissance",
+   "valeur": "Droit au brut et pilier de capitalisation",
+   "position": "Droit au brut (+250 € nets au salaire médian) financé par économies sociales, nouvelle réforme des retraites avec pilier de capitalisation, Sécurité sociale équilibrée en 2032.",
+   "mesures": [
+    "attal-renaissance-057",
+    "attal-renaissance-067",
+    "attal-renaissance-097",
+    "attal-renaissance-103"
+   ]
+  },
+  {
+   "sujet": "cotis",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Bouclier travail et capitalisation",
+   "position": "Primes de partage fusionnées, bouclier travail (60 % du gain net au salarié), pension complétée par capitalisation, dotation pour la dépendance.",
+   "mesures": [
+    "becht-sans-etiquette-035",
+    "becht-sans-etiquette-037",
+    "becht-sans-etiquette-094",
+    "becht-sans-etiquette-100"
+   ]
+  },
+  {
+   "sujet": "cotis",
+   "candidat": "philippe-horizons",
+   "valeur": "Épargne retraite et heures au-delà de 35 h",
+   "position": "PER individuel abondé de 500 € dès le premier emploi et exonération d'impôt et cotisations des heures au-delà de 35 h.",
+   "mesures": [
+    "philippe-horizons-089",
+    "philippe-horizons-130"
+   ]
+  },
+  {
+   "sujet": "cotis",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Capital retraite à la naissance, baisse ciblée des cotisations",
+   "position": "Capital de 10 000 € par nouveau-né en fonds public, SMIC à 1 600 € net par baisse de cotisations, heures supplémentaires défiscalisées, dépendance financée par la CRDS (4 Md€), allègements ciblés.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-017",
+    "dupont-aignan-debout-la-france-018",
+    "dupont-aignan-debout-la-france-025",
+    "dupont-aignan-debout-la-france-095",
+    "dupont-aignan-debout-la-france-249",
+    "dupont-aignan-debout-la-france-262",
+    "dupont-aignan-debout-la-france-346"
+   ]
+  },
+  {
+   "sujet": "cotis",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Capitalisation et transfert vers la valeur ajoutée",
+   "position": "Faire évoluer les autres régimes vers la capitalisation (116 Md€ capitalisés), transférer les charges non contributives vers la valeur ajoutée, heures supplémentaires des soignants exonérées.",
+   "mesures": [
+    "lisnard-nouvelle-energie-018",
+    "lisnard-nouvelle-energie-063",
+    "lisnard-nouvelle-energie-152"
+   ]
+  },
+  {
+   "sujet": "cotis",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Baisse des cotisations et capitalisation",
+   "position": "Baisse de 15 Md€ des cotisations salariales et 15 Md€ des patronales, seuil « zéro cotisation » à 1 623 h, capitalisation avec cotisation de 1 %, forfait social allégé, déduction PER à 50 000 €.",
+   "mesures": [
+    "retailleau-les-republicains-024",
+    "retailleau-les-republicains-026",
+    "retailleau-les-republicains-041",
+    "retailleau-les-republicains-066",
+    "retailleau-les-republicains-069",
+    "retailleau-les-republicains-071",
+    "retailleau-les-republicains-121",
+    "retailleau-les-republicains-125",
+    "retailleau-les-republicains-127",
+    "retailleau-les-republicains-167",
+    "retailleau-les-republicains-545",
+    "retailleau-les-republicains-607",
+    "retailleau-les-republicains-630",
+    "retailleau-les-republicains-698",
+    "retailleau-les-republicains-718"
+   ]
+  },
+  {
+   "sujet": "cotis",
+   "candidat": "le-pen-rn",
+   "valeur": "Exonérations pour hausses de salaires et fin de taxes sociales",
+   "position": "Exonération de la hausse de cotisations pendant 3 à 5 ans pour des augmentations de salaire de 10 %, suppression de la taxe sur les avantages sociaux (0,95 Md€) et de la hausse de taxe sur les ruptures conventionnelles.",
+   "mesures": [
+    "le-pen-rn-099",
+    "le-pen-rn-187",
+    "le-pen-rn-192"
+   ]
+  },
+  {
+   "sujet": "cotis",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Supprimer la CSG sur le travail",
+   "position": "Supprimer la CSG sur le travail (+10 % de revenus) et alléger les charges des entreprises.",
+   "mesures": [
+    "zemmour-reconquete-035",
+    "zemmour-reconquete-039"
+   ]
+  },
+  {
+   "sujet": "cotis",
+   "candidat": "asselineau-upr",
+   "valeur": "Baisser les charges patronales des PME",
+   "position": "Baisse de 50 % des charges patronales des PME et garantie d'État du pouvoir d'achat des retraités.",
+   "mesures": [
+    "asselineau-upr-006",
+    "asselineau-upr-140"
+   ]
+  },
+  {
+   "sujet": "cotis",
+   "candidat": "branco-les-ruches",
+   "valeur": "Supprimer cotisations et niches, TVA sociale",
+   "position": "Supprimer trente cotisations et vingt impôts à faible rendement, cotisations de formation (15 Md€), fonds fusionnés, niches du travail (5 Md€) et exonérations issues du CICE ; baisse des cotisations financée par TVA sociale.",
+   "mesures": [
+    "branco-les-ruches-281",
+    "branco-les-ruches-286",
+    "branco-les-ruches-287",
+    "branco-les-ruches-294",
+    "branco-les-ruches-322",
+    "branco-les-ruches-336",
+    "branco-les-ruches-371"
+   ]
+  },
+  {
+   "sujet": "cotis",
+   "candidat": "lassalle-resistons",
+   "valeur": "Exonérer les TPE et protéger le pouvoir d'achat des retraités",
+   "position": "Exonération de charges pour les deux premiers salariés des TPE-PMI et garantie constitutionnelle du pouvoir d'achat des retraités.",
+   "mesures": [
+    "lassalle-resistons-066",
+    "lassalle-resistons-113"
+   ]
+  },
+  {
+   "sujet": "cotis",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Ajuster prestations, prélèvements ou retraites par référendum",
+   "position": "Ajuster équitablement prestations, prélèvements ou montant des retraites, le peuple décidant par référendum.",
+   "mesures": [
+    "legendre-a-nous-maintenant-044"
+   ]
+  },
+  {
+   "sujet": "cotis",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Abolir les cotisations et refonder le financement",
+   "position": "Abolir toutes les cotisations sur le travail, fiscaliser les cotisations salariales, élargir l'assiette patronale, créer un régime universel, restituer 14,1 Md€ à la Sécurité sociale et rembourser sa dette.",
+   "mesures": [
+    "tinland-republique-citoyenne-046",
+    "tinland-republique-citoyenne-086",
+    "tinland-republique-citoyenne-317",
+    "tinland-republique-citoyenne-349",
+    "tinland-republique-citoyenne-351",
+    "tinland-republique-citoyenne-352",
+    "tinland-republique-citoyenne-353",
+    "tinland-republique-citoyenne-354",
+    "tinland-republique-citoyenne-355",
+    "tinland-republique-citoyenne-356",
+    "tinland-republique-citoyenne-357",
+    "tinland-republique-citoyenne-358",
+    "tinland-republique-citoyenne-362"
+   ]
+  },
+  {
+   "sujet": "cotis",
+   "candidat": "villepin-la-france-humaniste-NON-DECLARE",
+   "valeur": "Basculer les cotisations vers une CSG universelle",
+   "position": "Basculer plus de 200 Md€ de cotisations vers une CSG universelle (+200 € nets par mois en moyenne), pilier de capitalisation publique, CSG sur les dépenses d'IA, exonérations liées à la qualité au travail.",
+   "mesures": [
+    "villepin-la-france-humaniste-NON-DECLARE-011",
+    "villepin-la-france-humaniste-NON-DECLARE-013",
+    "villepin-la-france-humaniste-NON-DECLARE-022",
+    "villepin-la-france-humaniste-NON-DECLARE-053"
+   ]
+  },
+  {
+   "sujet": "local",
+   "candidat": "melenchon-lfi",
+   "valeur": "Renforcer les dotations aux collectivités",
+   "position": "Rééquilibrer et indexer la DGF sur l'inflation, fonds de soutien communal, dotation d'équipement rurale, dotations tenant compte des inégalités.",
+   "mesures": [
+    "melenchon-lfi-1115",
+    "melenchon-lfi-862",
+    "melenchon-lfi-863",
+    "melenchon-lfi-882"
+   ]
+  },
+  {
+   "sujet": "local",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Loi pluriannuelle et pouvoir d'imposition accru",
+   "position": "Loi pluriannuelle des finances locales et renforcement du pouvoir d'imposition des collectivités.",
+   "mesures": [
+    "glucksmann-place-publique-ps-169",
+    "glucksmann-place-publique-ps-170"
+   ]
+  },
+  {
+   "sujet": "local",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Gel des dotations, péréquation et taxe Territoire",
+   "position": "Gel exceptionnel des dotations de fonctionnement (5,6 Md€), péréquation renforcée, dotation unique libre d'emploi, taxe Territoire unique et progressive.",
+   "mesures": [
+    "mikolajczak-equinoxe-008",
+    "mikolajczak-equinoxe-139",
+    "mikolajczak-equinoxe-140",
+    "mikolajczak-equinoxe-141"
+   ]
+  },
+  {
+   "sujet": "local",
+   "candidat": "roussel-pcf",
+   "valeur": "Renforcer fortement les moyens des collectivités",
+   "position": "Doter les collectivités de 50 Md€, prêts à taux zéro de 25 Md€ pour collèges et lycées, compensation indexée de l'autonomie aux départements et arrêt des baisses de dotations.",
+   "mesures": [
+    "roussel-pcf-014",
+    "roussel-pcf-139",
+    "roussel-pcf-345"
+   ]
+  },
+  {
+   "sujet": "local",
+   "candidat": "ruffin-debout",
+   "valeur": "Dotations écologiques pour les collectivités",
+   "position": "Dotation « reconstruction écologique » (1,5 Md€ par an), nouveaux leviers de financement des SDIS et dotation « transition écologique » remplaçant les appels à projets.",
+   "mesures": [
+    "ruffin-debout-172",
+    "ruffin-debout-225",
+    "ruffin-debout-269"
+   ]
+  },
+  {
+   "sujet": "local",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Sécuriser ressources et pouvoir de taux",
+   "position": "Loi organique garantissant la compensation des transferts, DGF transparente, pouvoir de taux accru, CVAE rétablie, TVA et IS pour les régions, nationalisation du RSA, fédéralisme différencié.",
+   "mesures": [
+    "tondelier-les-ecologistes-200",
+    "tondelier-les-ecologistes-201",
+    "tondelier-les-ecologistes-202",
+    "tondelier-les-ecologistes-203",
+    "tondelier-les-ecologistes-274",
+    "tondelier-les-ecologistes-275",
+    "tondelier-les-ecologistes-668"
+   ]
+  },
+  {
+   "sujet": "local",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Dotations communales et suppression d'une strate",
+   "position": "Suppression volontaire d'une strate (15 Md€), dotations communales de sécurité et de vie locale (plus de 4 Md€), dotation d'investissement de 30 € par habitant.",
+   "mesures": [
+    "becht-sans-etiquette-236",
+    "becht-sans-etiquette-237",
+    "becht-sans-etiquette-238"
+   ]
+  },
+  {
+   "sujet": "local",
+   "candidat": "philippe-horizons",
+   "valeur": "Part de TVA sur le neuf pour les maires",
+   "position": "Attribuer aux maires une partie de la TVA sur les logements neufs.",
+   "mesures": [
+    "philippe-horizons-176"
+   ]
+  },
+  {
+   "sujet": "local",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Supprimer les régions, renforcer communes et départements",
+   "position": "Supprimer l'échelon régional (10 Md€ par an), hausser les dotations des petites communes, fusions volontaires, refonte de la fiscalité locale et hausse de la TASCOM.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-040",
+    "dupont-aignan-debout-la-france-079",
+    "dupont-aignan-debout-la-france-108",
+    "dupont-aignan-debout-la-france-114",
+    "dupont-aignan-debout-la-france-115",
+    "dupont-aignan-debout-la-france-116"
+   ]
+  },
+  {
+   "sujet": "local",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Partage de recettes nationales et autonomie fiscale",
+   "position": "Étudier un partage de recettes nationales pour financer les compétences transférées et une part nationale et locale de l'IS.",
+   "mesures": [
+    "lisnard-nouvelle-energie-127",
+    "lisnard-nouvelle-energie-139"
+   ]
+  },
+  {
+   "sujet": "local",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Maîtriser les dépenses de fonctionnement locales",
+   "position": "Maîtrise des dépenses de fonctionnement hors personnel (10 Md€) avec coût standard, certification des comptes, 9 000 € de TVA par logement neuf reversés à la commune.",
+   "mesures": [
+    "retailleau-les-republicains-063",
+    "retailleau-les-republicains-065",
+    "retailleau-les-republicains-299"
+   ]
+  },
+  {
+   "sujet": "local",
+   "candidat": "le-pen-rn",
+   "valeur": "Baisser la DGF des régions et EPCI",
+   "position": "Baisser la DGF pour les régions et EPCI (5 Md€).",
+   "mesures": [
+    "le-pen-rn-159"
+   ]
+  },
+  {
+   "sujet": "local",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Supprimer les doublons territoriaux",
+   "position": "Supprimer les doublons dans la fonction publique territoriale (30 Md€/an visés sur 60 Md€).",
+   "mesures": [
+    "philippot-les-patriotes-099"
+   ]
+  },
+  {
+   "sujet": "local",
+   "candidat": "asselineau-upr",
+   "valeur": "Supprimer les régions, rehausser la DGF des petites communes",
+   "position": "Supprimer les conseils régionaux (5 Md€) et rehausser la DGF des communes de moins de 5 000 habitants à son niveau de 2014.",
+   "mesures": [
+    "asselineau-upr-017",
+    "asselineau-upr-044"
+   ]
+  },
+  {
+   "sujet": "local",
+   "candidat": "branco-les-ruches",
+   "valeur": "Péréquation tenant compte du foncier",
+   "position": "Prendre en compte les changements d'affectation des sols dans la péréquation.",
+   "mesures": [
+    "branco-les-ruches-597"
+   ]
+  },
+  {
+   "sujet": "local",
+   "candidat": "lassalle-resistons",
+   "valeur": "Restaurer l'autonomie financière des communes",
+   "position": "Restaurer les compétences des communes ainsi que leur autonomie financière et fiscale.",
+   "mesures": [
+    "lassalle-resistons-076"
+   ]
+  },
+  {
+   "sujet": "local",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Aides de l'État et annulation des emprunts toxiques",
+   "position": "Annuler les emprunts toxiques, redonner aux communes au moins 4 Md€ par an d'aides, plus d'autonomie aux maires.",
+   "mesures": [
+    "tinland-republique-citoyenne-002",
+    "tinland-republique-citoyenne-003",
+    "tinland-republique-citoyenne-193"
+   ]
+  },
+  {
+   "sujet": "local",
+   "candidat": "villepin-la-france-humaniste-NON-DECLARE",
+   "valeur": "Une compétence, une collectivité, un impôt local",
+   "position": "Une compétence, une collectivité, un impôt voté localement, les maires en première ligne.",
+   "mesures": [
+    "villepin-la-france-humaniste-NON-DECLARE-087"
+   ]
+  },
+  {
+   "sujet": "ue",
+   "candidat": "melenchon-lfi",
+   "valeur": "Désobéir aux règles budgétaires européennes",
+   "position": "Moratoire sur le semestre européen, suspension de la règle des 3 %, utilisation des leviers du Conseil (veto, contribution conditionnée, désobéissance), nouveaux traités et harmonisation fiscale et sociale par le haut.",
+   "mesures": [
+    "melenchon-lfi-913",
+    "melenchon-lfi-918",
+    "melenchon-lfi-919",
+    "melenchon-lfi-920",
+    "melenchon-lfi-922",
+    "melenchon-lfi-925",
+    "melenchon-lfi-927"
+   ]
+  },
+  {
+   "sujet": "ue",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Budget européen accru, ressources propres et emprunt commun",
+   "position": "Augmenter massivement le budget de l'UE, lui donner des ressources propres, emprunt commun pour la transition écologique, doubler Europe Créative.",
+   "mesures": [
+    "glucksmann-place-publique-ps-009",
+    "glucksmann-place-publique-ps-010",
+    "glucksmann-place-publique-ps-284",
+    "glucksmann-place-publique-ps-356"
+   ]
+  },
+  {
+   "sujet": "ue",
+   "candidat": "roussel-pcf",
+   "valeur": "Fonds européen pour les services publics",
+   "position": "Créer un Fonds européen pour le développement solidaire des services publics.",
+   "mesures": [
+    "roussel-pcf-410"
+   ]
+  },
+  {
+   "sujet": "ue",
+   "candidat": "ruffin-debout",
+   "valeur": "Relancer la demande des pays excédentaires",
+   "position": "Négocier une application plus stricte des règles macroéconomiques pour stimuler la demande intérieure des États à fort excédent courant.",
+   "mesures": [
+    "ruffin-debout-501"
+   ]
+  },
+  {
+   "sujet": "ue",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Budget européen accru, ressources propres et emprunt commun",
+   "position": "Supprimer les contraintes du Pacte de stabilité, exclure les investissements de transition du déficit, budget de l'UE à 2 % du PIB européen en 2035 et 5 % en 2050, ressources propres, emprunt commun, réforme de la PAC.",
+   "mesures": [
+    "tondelier-les-ecologistes-121",
+    "tondelier-les-ecologistes-162",
+    "tondelier-les-ecologistes-319",
+    "tondelier-les-ecologistes-337",
+    "tondelier-les-ecologistes-437",
+    "tondelier-les-ecologistes-817",
+    "tondelier-les-ecologistes-818",
+    "tondelier-les-ecologistes-819",
+    "tondelier-les-ecologistes-821"
+   ]
+  },
+  {
+   "sujet": "ue",
+   "candidat": "attal-renaissance",
+   "valeur": "Politique IA commune financée par endettement commun",
+   "position": "Créer une politique IA commune financée par le budget européen et un endettement commun, pour porter la part européenne de la puissance de calcul de 3 % à 20 %.",
+   "mesures": [
+    "attal-renaissance-153"
+   ]
+  },
+  {
+   "sujet": "ue",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Budget propre de la Confédération",
+   "position": "Budget propre alimenté par une taxe data et financement confédéral des grands projets (défense, frontières), énergies nouvelles par un fonds souverain.",
+   "mesures": [
+    "becht-sans-etiquette-343",
+    "becht-sans-etiquette-364"
+   ]
+  },
+  {
+   "sujet": "ue",
+   "candidat": "philippe-horizons",
+   "valeur": "Union des marchés de capitaux et BEI",
+   "position": "Achever l'Union des marchés de capitaux et mobiliser la BEI pour le nucléaire et les interconnexions.",
+   "mesures": [
+    "philippe-horizons-151",
+    "philippe-horizons-248"
+   ]
+  },
+  {
+   "sujet": "ue",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Sortie de l'UE",
+   "position": "Sortir de l'UE après un moratoire d'un an et un référendum, économiser 15 Md€ de solde contributeur, sortir de la PAC (9 Md€ redistribués), fin de l'aide multilatérale gérée par l'UE.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-034",
+    "dupont-aignan-debout-la-france-130",
+    "dupont-aignan-debout-la-france-150",
+    "dupont-aignan-debout-la-france-305"
+   ]
+  },
+  {
+   "sujet": "ue",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Harmonisation et conditionnalité des fonds",
+   "position": "Harmoniser les règles fiscales et sociales agricoles et conditionner les transferts de cohésion à l'État de droit.",
+   "mesures": [
+    "lisnard-nouvelle-energie-078",
+    "lisnard-nouvelle-energie-105"
+   ]
+  },
+  {
+   "sujet": "ue",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Défendre une PAC européenne",
+   "position": "S'opposer à toute renationalisation de la PAC 2028, avec des moyens à la hauteur et des garanties sur sept ans.",
+   "mesures": [
+    "retailleau-les-republicains-218"
+   ]
+  },
+  {
+   "sujet": "ue",
+   "candidat": "le-pen-rn",
+   "valeur": "Baisser la contribution française à l'UE",
+   "position": "Baisser la contribution de la France à l'UE (8,7 Md€) et plaider pour un taux minimal d'IS de 25 %.",
+   "mesures": [
+    "le-pen-rn-137",
+    "le-pen-rn-139"
+   ]
+  },
+  {
+   "sujet": "ue",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Sortie de l'UE",
+   "position": "Frexit : 20 Md€ par an économisés, fin des plans d'austérité de Maastricht, PAC remplacée par une PAF (9 Md€), droits de douane récupérés (3,5 à 7 Md€), fin des salaires européens.",
+   "mesures": [
+    "philippot-les-patriotes-030",
+    "philippot-les-patriotes-033",
+    "philippot-les-patriotes-090",
+    "philippot-les-patriotes-092",
+    "philippot-les-patriotes-107"
+   ]
+  },
+  {
+   "sujet": "ue",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Baisser la contribution française à l'UE",
+   "position": "Retour au budget de l'UE pré-Covid et économies sur la dotation française (14 Md€ par an).",
+   "mesures": [
+    "zemmour-reconquete-015"
+   ]
+  },
+  {
+   "sujet": "ue",
+   "candidat": "asselineau-upr",
+   "valeur": "Sortie de l'UE",
+   "position": "Sortir de l'UE, de l'euro et de l'OTAN, supprimant les coûts budgétaires de l'appartenance (12 Md€ par an).",
+   "mesures": [
+    "asselineau-upr-001",
+    "asselineau-upr-016"
+   ]
+  },
+  {
+   "sujet": "ue",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Baisser la contribution française à l'UE",
+   "position": "Économiser sur la dotation française vers l'UE (13 Mds).",
+   "mesures": [
+    "collovati-le-peuple-francais-123"
+   ]
+  },
+  {
+   "sujet": "ue",
+   "candidat": "lassalle-resistons",
+   "valeur": "Baisser la contribution française à l'UE",
+   "position": "Revoir la participation financière de la France au budget européen.",
+   "mesures": [
+    "lassalle-resistons-139"
+   ]
+  },
+  {
+   "sujet": "ue",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Budget européen pour la protection animale",
+   "position": "Ajouter un budget spécifique à la protection animale à la Commission européenne.",
+   "mesures": [
+    "markovic-parti-animaliste-396"
+   ]
+  },
+  {
+   "sujet": "ue",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Sortie de l'UE",
+   "position": "Si le peuple vote oui, sortie immédiate de l'Europe et de l'euro par l'article 50.",
+   "mesures": [
+    "tinland-republique-citoyenne-282"
+   ]
+  },
+  {
+   "sujet": "bce",
+   "candidat": "melenchon-lfi",
+   "valeur": "Financement monétaire de la dette publique",
+   "position": "BCE reprenant les rachats de dettes, gelant ou annulant la dette détenue, modification du statut avec découvert des États, circuit du Trésor modernisé, BCE sous contrôle démocratique.",
+   "mesures": [
+    "melenchon-lfi-051",
+    "melenchon-lfi-052",
+    "melenchon-lfi-053",
+    "melenchon-lfi-275",
+    "melenchon-lfi-276",
+    "melenchon-lfi-919",
+    "melenchon-lfi-926"
+   ]
+  },
+  {
+   "sujet": "bce",
+   "candidat": "roussel-pcf",
+   "valeur": "Création monétaire orientée vers le social et l'écologie",
+   "position": "Rediriger la création monétaire de la BCE vers des fonds européens, critères sociaux et écologiques, pôle public bancaire, crédits BCE à taux zéro pour le logement social, monnaie commune mondiale.",
+   "mesures": [
+    "roussel-pcf-041",
+    "roussel-pcf-063",
+    "roussel-pcf-104",
+    "roussel-pcf-192",
+    "roussel-pcf-195",
+    "roussel-pcf-411",
+    "roussel-pcf-412"
+   ]
+  },
+  {
+   "sujet": "bce",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "BCE plus verte et plus démocratique",
+   "position": "Contrôle parlementaire, climat dans la politique monétaire, exclusion des projets fossiles des garanties.",
+   "mesures": [
+    "tondelier-les-ecologistes-213"
+   ]
+  },
+  {
+   "sujet": "bce",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Emprunt direct à la Banque de France",
+   "position": "Rapatrier le pouvoir monétaire et permettre à l'État d'emprunter à taux zéro auprès de la Banque de France (10 Md€ d'intérêts économisés par an).",
+   "mesures": [
+    "dupont-aignan-debout-la-france-046"
+   ]
+  },
+  {
+   "sujet": "bce",
+   "candidat": "le-pen-rn",
+   "valeur": "Réformer le mandat de la BCE",
+   "position": "Négocier un mandat de la BCE tourné vers l'emploi, la productivité et les projets de long terme, et améliorer l'efficience de ses outils pour les investissements structurants.",
+   "mesures": [
+    "le-pen-rn-135",
+    "le-pen-rn-136"
+   ]
+  },
+  {
+   "sujet": "bce",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Sortie de l'euro et emprunt à la Banque de France",
+   "position": "Retour au nouveau franc (1 NF = 1 €), abrogation de la loi de 1973 pour emprunter à la Banque de France, conversion des dettes de droit français, flottement contrôlé, interdiction de la monnaie numérique de banque centrale.",
+   "mesures": [
+    "philippot-les-patriotes-015",
+    "philippot-les-patriotes-016",
+    "philippot-les-patriotes-017",
+    "philippot-les-patriotes-019",
+    "philippot-les-patriotes-021",
+    "philippot-les-patriotes-162"
+   ]
+  },
+  {
+   "sujet": "bce",
+   "candidat": "asselineau-upr",
+   "valeur": "Sortie de l'euro et nouveau franc",
+   "position": "Sortir de l'UE, de l'euro et de l'OTAN, adopter un nouveau franc et une politique de crédit public soutenue par la Banque de France.",
+   "mesures": [
+    "asselineau-upr-001",
+    "asselineau-upr-010",
+    "asselineau-upr-048"
+   ]
+  },
+  {
+   "sujet": "bce",
+   "candidat": "branco-les-ruches",
+   "valeur": "Circuit du Trésor et contrôle de la monnaie",
+   "position": "Gouverneur de la Banque de France élu, circuit du Trésor avec droits de tirage directs, contrôle des changes et capitaux, notation écologique du refinancement, taux d'intérêt différenciés.",
+   "mesures": [
+    "branco-les-ruches-259",
+    "branco-les-ruches-265",
+    "branco-les-ruches-702",
+    "branco-les-ruches-703"
+   ]
+  },
+  {
+   "sujet": "bce",
+   "candidat": "lalanne-france-libre",
+   "valeur": "Retour au franc",
+   "position": "Retour au franc et reprise en main de la Banque de France.",
+   "mesures": [
+    "lalanne-france-libre-002",
+    "lalanne-france-libre-003"
+   ]
+  },
+  {
+   "sujet": "bce",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Sortie de l'euro et emprunt à la Banque de France",
+   "position": "Trois monnaies complémentaires, abrogation des lois de 1973, 1993 et 1998, fin de la réserve fractionnaire, retour à l'emprunt auprès de la Banque de France, retour au franc avec dévaluation contrôlée de 20 %, sortie de l'UE si le peuple vote oui.",
+   "mesures": [
+    "tinland-republique-citoyenne-068",
+    "tinland-republique-citoyenne-078",
+    "tinland-republique-citoyenne-079",
+    "tinland-republique-citoyenne-080",
+    "tinland-republique-citoyenne-081",
+    "tinland-republique-citoyenne-084",
+    "tinland-republique-citoyenne-282",
+    "tinland-republique-citoyenne-283",
+    "tinland-republique-citoyenne-286"
+   ]
+  }
+ ]
+}

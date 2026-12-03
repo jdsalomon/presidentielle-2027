@@ -1,0 +1,53 @@
+{
+ "unite": "lassalle-resistons/protection-sociale",
+ "a_examiner": [
+  {
+   "ref": "protection-sociale/remboursement-soins",
+   "position": "Faire couvrir toutes les dépenses de santé par la Sécurité sociale en généralisant le système d'Alsace-Moselle."
+  },
+  {
+   "ref": "protection-sociale/handicap-droits",
+   "position": "Restructurer les MDPH pour réduire les délais, supprimer les seuils d'âge de la PCH, définir une politique des handicaps y compris non visibles."
+  },
+  {
+   "ref": "protection-sociale/logement-aides",
+   "position": "Augmenter les APL, notamment pour les jeunes, et revenir sur la réforme de 2020."
+  },
+  {
+   "ref": "protection-sociale/hebergement-urgence",
+   "position": "Assurer un toit à chaque sans-abri : prévention, maraudes, bénévolat, logements sociaux à bas loyer, accès aux soins et démarches."
+  },
+  {
+   "ref": "protection-sociale/scolarite-handicap",
+   "position": "Former et revaloriser les AESH (temps pleins à 24 h, 1 700 € net), formation des enseignants, renforcer RASED et classes ULIS."
+  },
+  {
+   "ref": "protection-sociale/jeunes-revenu",
+   "position": "Étendre le RSA aux jeunes sur critères de revenus et/ou sous condition de formation."
+  },
+  {
+   "ref": "protection-sociale/maintien-domicile",
+   "position": "Revaloriser le statut et le salaire des aides à domicile."
+  },
+  {
+   "ref": "protection-sociale/aidants",
+   "position": "Revaloriser le statut et le salaire des aidants de personnes handicapées."
+  },
+  {
+   "ref": "protection-sociale/aah",
+   "position": "Déconjugaliser l'AAH, quel que soit le revenu du conjoint."
+  },
+  {
+   "ref": "protection-sociale/accessibilite",
+   "position": "Adapter logements, centres de loisirs et équipements urbains aux personnes à mobilité réduite."
+  },
+  {
+   "ref": "protection-sociale/modele-social",
+   "position": "Convoquer un Conseil national de la résistance pour élaborer un nouveau contrat social."
+  },
+  {
+   "ref": "protection-sociale/aide-juridictionnelle",
+   "position": "Améliorer le dispositif de l'aide juridictionnelle."
+  }
+ ]
+}

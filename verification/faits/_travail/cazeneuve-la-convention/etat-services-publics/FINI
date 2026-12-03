@@ -1,0 +1,13 @@
+L'affirmation a025 est jugée fausse à la lettre. Le validateur indique 0 erreur.
+
+- **Ce que dit la réalité :** la France se situe dans le haut du classement, mais pas au premier rang. D'après France Stratégie (données de 2015), elle compte 89 agents publics pour 1 000 habitants. La Suède et le Danemark, tous deux dans l'UE, en comptent environ 140 chacun, comme la Norvège. Sa masse salariale publique, rapportée au PIB, n'est dépassée que par la Finlande, la Norvège et le Danemark. Pour la part dans l'emploi total, la Fondation iFRAP (d'après Eurostat et l'OCDE) classe la France 7e en Europe, avec 21,13 % en 2021.
+- **Limite de l'analyse :** la phrase ne tient que si l'on exclut les pays nordiques des États « comparables », ce que le texte ne précise pas.
+- **Données :** les pages OCDE *Government at a Glance* 2023 et 2025 ont renvoyé une erreur 403. Les données trouvées sont donc plus anciennes (2015) ou de seconde main (iFRAP, 2021). L'extrait recopié vient de France Stratégie.
+- **Normes :** la partie sur la production de normes « à cadence soutenue » est qualitative. Je ne l'ai pas chiffrée, et la ligne le dit.
+- **Incohérences :** je n'en ai trouvé aucune, puisqu'un seul élément était à vérifier. Je n'ai donc pas créé de dernier fichier.
+
+Fichier écrit : `verification/faits/_travail/cazeneuve-la-convention/etat-services-publics/f01.jsonl`.
+
+TERMINÉ 1 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/cazeneuve-la-convention/etat-services-publics: 1/1 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

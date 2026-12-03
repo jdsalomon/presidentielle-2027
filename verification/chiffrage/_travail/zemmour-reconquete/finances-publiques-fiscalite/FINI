@@ -1,0 +1,19 @@
+Les cinq mesures sont écrites dans `e01.jsonl`. Le validateur, en mode partiel puis en mode complet, affiche « 5/5 mesures chiffrées, 0 erreur(s) ». Trois ont une estimation chiffrée et deux sont `inestimable`.
+
+| Mesure | Montant (Md€/an) | Méthode et confiance |
+|---|---|---|
+| 036, carburants | 9 à 18, perte de recette | calcul, faible |
+| 037, droits de succession | 16,5 à 21,2, perte de recette | calcul, moyenne |
+| 038, impôt sur la fortune | 2,3, perte de recette | estimation officielle, haute |
+| 039, salaire net proche du brut | non chiffré | inestimable |
+| 045, gabegies de l'État | non chiffré | inestimable |
+
+- **036 :** les deux formulations du candidat ne sont pas équivalentes. Un tiers de l'accise fait environ 20 à 22 centimes le litre, pas 40. La fourchette couvre les deux. Le calcul part du produit brut de la TICPE (31,2 Md€ en 2025, d'après le Sénat) et des taux d'accise par litre. Il suppose que les carburants font environ 90 % de ce produit, et cette part ne vient d'aucune source. Je n'ai pas retrouvé de volumes vendus lisibles dans les PDF que j'ai ouverts, d'où la confiance « faible ».
+- **037 :** la borne basse, 16,5 Md€, correspond aux seules successions. Elle repose sur la part d'environ 80 % donnée par le Sénat, appliquée aux 21,2 Md€ de droits de mutation à titre gratuit en 2025 (DGFiP). La borne haute, 21,2 Md€, ajoute les donations.
+- **038 :** l'ISF a été supprimé en 2018, donc j'ai lu la mesure comme la suppression de l'IFI. Son montant d'imposition en 2025 est de 2,3 Md€ (DGFiP). Si la mesure visait un impôt déjà supprimé, son coût serait nul.
+- **039 :** le tract ne dit ni quels impôts ou cotisations sont visés, ni de combien. Je n'ai pas posé d'hypothèse.
+- **045 :** formule générale sans dépense désignée. Les économies précises du candidat sont déjà dans ses propres lignes, donc les compter ici ferait un doublon.
+
+TERMINÉ 3 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/zemmour-reconquete/finances-publiques-fiscalite: 5/5 mesures chiffrées, 0 erreur(s)

@@ -1,0 +1,61 @@
+{
+ "unite": "lassalle-resistons/logement",
+ "a_examiner": [
+  {
+   "ref": "logement/fiscalite-immobiliere",
+   "position": "Supprimer l'impôt sur la fortune immobilière."
+  },
+  {
+   "ref": "logement/logements-vacants",
+   "position": "Transformer les granges et fermes abandonnées en logements, industries adaptées ou lieux culturels."
+  },
+  {
+   "ref": "logement/sans-abrisme-hebergement",
+   "position": "Assurer un toit à chaque sans-abri : information et prévention (Samu social, maraudes), bénévolat, plus de logements sociaux à bas loyer et accompagnement vers la santé et les démarches."
+  },
+  {
+   "ref": "logement/encadrement-loyers",
+   "position": "Encadrer les loyers avec un meilleur contrôle."
+  },
+  {
+   "ref": "logement/sru",
+   "position": "Faire respecter la loi SRU (20 à 25 % de logements sociaux dans les communes de plus de 3 500 habitants)."
+  },
+  {
+   "ref": "logement/logement-jeunes-etudiants",
+   "position": "Développer les logements intergénérationnels : heures auprès de personnes âgées contre loyers préférentiels."
+  },
+  {
+   "ref": "logement/meubles-touristiques",
+   "position": "Favoriser l'accès au logement des primo-accédants et locaux avant les logements touristiques et résidences secondaires."
+  },
+  {
+   "ref": "logement/aides-personnelles-logement",
+   "position": "Augmenter les APL, notamment pour les jeunes, et revenir sur la réforme de 2020."
+  },
+  {
+   "ref": "logement/urbanisme-procedures",
+   "position": "Faciliter le changement d'usage agricole à usage d'habitation."
+  },
+  {
+   "ref": "logement/logement-seniors",
+   "position": "Développer les logements intergénérationnels."
+  },
+  {
+   "ref": "logement/accession-propriete",
+   "position": "Favoriser l'accès au logement des primo-accédants et locaux avant le tourisme et les résidences secondaires, et développer la location-accession."
+  },
+  {
+   "ref": "logement/reconversion-friches-bureaux",
+   "position": "Transformer granges et fermes abandonnées en logements, industries adaptées ou lieux culturels."
+  },
+  {
+   "ref": "logement/accessibilite-handicap",
+   "position": "Adapter logements, centres de loisirs et équipements urbains aux personnes à mobilité réduite."
+  },
+  {
+   "ref": "logement/renovation-urbaine-quartiers",
+   "position": "Ouvrir des états généraux pour la banlieue et coconstruire la politique de la ville avec citoyens, élus et associations."
+  }
+ ]
+}

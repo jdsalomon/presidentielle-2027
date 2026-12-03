@@ -1,0 +1,15 @@
+{
+ "examinees": [
+  "tinland-republique-citoyenne-183",
+  "tinland-republique-citoyenne-184",
+  "tinland-republique-citoyenne-365"
+ ],
+ "partiels": [
+  {
+   "ref": "tinland-republique-citoyenne-365",
+   "couverture": "partielle",
+   "couvert": "Chiffrage c023 (non chiffré en montant) : création de plus de 120 000 lits sur un an et doublement des salaires minimums des personnels hospitaliers, soit le volet hôpitaux.",
+   "non_couvert": "Le doublement des salaires et la relance des services publics dans la recherche, l'éducation, l'énergie, etc. : le chiffrage ne porte que sur les hôpitaux."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+TERMINÉ 242 mesures
+
+Le validateur donne 0 erreur et 0 avertissement sur les 8 fichiers `01.jsonl` à `08.jsonl`. Il ne signale aucun numéro officiel manquant.
+
+- **Manifeste (2023, daté 2026-08 dans le dossier)** : 0 mesure. C'est un texte de principes sans engagement ferme. Les « tournants difficiles » de la page 22 (alimentation, décarbonation, accueil des migrants…) sont des perspectives, pas des promesses. Il porte lui-même la mention « Novembre 2023 » et parle des européennes de juin 2024.
+- **Contre-budget 2027** : 122 mesures, dans `01` à `04`.
+  - Les montants du contre-budget (économies, recettes, investissements) sont repris tels quels.
+  - Les chiffres de l'annexe, souvent mal ordonnés par l'extraction à cause des colonnes, m'ont servi à la recoupe. Je les ai mis dans `detail` ou `chiffres`.
+- **Programme synthétique** : 120 mesures, dans `05` à `08`, soit les 12 mesures phares (3 chapitres × 4), découpées en actions séparables.
+
+Les points suivants relèvent de mon jugement:
+- **`numero_officiel`** : ces mesures sont numérotées 1 à 4 dans chaque chapitre. Pour éviter les collisions, j'ai écrit « Décider collectivement n°1 », « Produire en France n°3 », « Vivre en bonne santé n°2 », etc. Les mesures du contre-budget n'ont pas de numéro.
+- **`instrument` et `echeance`** : j'ai mis `"budget"` et `"2027"` sur les mesures du contre-budget, car le document est un budget borné à 2027. C'est une lecture du document, pas toujours une mention explicite mesure par mesure.
+- **Doublons fusionnés** : l'éco-score apparaît dans « Produire n°3 » et « Vivre n°2 », avec les deux sources. L'ISF et le plafonnement des indemnités de rupture ne se recoupent pas avec le programme.
+- **Doublon possible, non fusionné** : « sites industriels sur friches » (contre-budget, id 107) et « implantations industrielles en priorité sur friches » (programme, id 160) sont voisines. Je les ai gardées séparées, l'une budgétaire et l'autre sur la coordination avec les élus.
+- **Montants cumulés** : certains montants valent pour plusieurs mesures et sont rappelés dans chacune avec leur objet. C'est le cas du total de 0,7 Md€ pour le déremboursement des médicaments à service médical rendu (SMR) faible ou modéré et des cures thermales, ou de 0,9 Md€ pour les personnes vulnérables en canicule.
+- **Écart de montant** : l'exit tax est citée à 0,4 dans le corps du texte, mais l'annexe donne 0,07. J'ai retenu 0,07 pour la mesure seule.
+- **Citation avec coupure** : l'id 165 contient « libreéchange », une coupure de ligne de l'OCR que j'ai conservée telle quelle (règle 7).
+- **Mesures non extraites** :
+  - la baisse de la charge d'intérêts de 0,8 Md€, qui est une conséquence et non une action ;
+  - l'annonce d'un futur chiffrage complet du programme ;
+  - les « Pour s'inspirer », qui renvoient à des sources externes.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/mikolajczak-equinoxe/p1: 242 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : sante 45, finances-publiques-fiscalite 35, energie-climat 22, entreprises-industrie 16, institutions-democratie 15, agriculture-alimentation 14, territoires-ruralite 11, etat-services-publics 10, ecole 9, protection-sociale 9, transports 8, travail-salaires 8, securite-justice 8, logement 7, numerique-ia 6, culture-medias-sport 4, europe-international 4, enseignement-superieur-recherche 4, retraites 2, environnement-biodiversite 2, famille-enfance 1, egalite-droits-libertes 1, defense 1

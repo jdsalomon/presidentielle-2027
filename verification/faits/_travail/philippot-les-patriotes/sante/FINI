@@ -1,0 +1,13 @@
+J'ai vérifié les 3 éléments et je n'ai trouvé aucune incohérence ni omission dans ce thème. Le validateur passe à zéro erreur. Je n'ai pas écrit de dernier fichier d'incohérences : il n'y avait rien à y mettre.
+
+- **a025, trompeur.** Selon la DREES (données 2023), le personnel médical représente 12 % des effectifs hospitaliers. Les personnels non médicaux sont donc environ 88 %, pas « près d'un tiers ». Le chiffre voisin est celui des seuls non-soignants, soit 26 %, environ un quart.
+- **a063, approximatif.** L'encouragement du pass par la Commission est avéré. Le réseau mondial Commission-OMS de juin 2023 l'est aussi. Je n'ai trouvé aucune demande de pass « permanent » : la prolongation européenne de 2022 était limitée dans le temps. Je n'ai pas pu ouvrir le texte du règlement de l'UE, donc ce dernier point reste non confirmé.
+- **a064, approximatif.** Le règlement sur les médicaments critiques élargit les achats conjoints. La Commission peut acheter pour le compte d'États membres qui le demandent (seuil abaissé de neuf à cinq États). Le stockage reste national, ce qui ne correspond pas à « au-dessus des gouvernements nationaux ». Les pages du Conseil et de la Commission étaient inaccessibles (erreur 403 ou contenu vide). Pour cet élément, l'extrait vient donc d'un média spécialisé (EU Perspectives), et non d'une source officielle.
+
+Pour a063, l'extrait de la Commission est seulement le titre de son communiqué, faute d'avoir pu ouvrir le texte. Le chiffrage d'ensemble a046 tient en interne : 15 + 30 + 10 + 5 = 60 Md€. Les 74,8 Md€ de recettes ne sont pas détaillés dans le passage fourni, donc je n'ai pas pu les comparer.
+
+Le fichier est `verification/faits/_travail/philippot-les-patriotes/sante/f01.jsonl`.
+
+TERMINÉ 3 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/philippot-les-patriotes/sante: 3/3 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

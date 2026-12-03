@@ -1,0 +1,73 @@
+{
+ "unite": "le-pen-rn/immigration",
+ "a_examiner": [
+  {
+   "ref": "immigration/eloignement",
+   "position": "Supprime toutes les dérogations empêchant les expulsions (mesure ancienne) et renvoie les étrangers sans emploi depuis 1 an et sans moyens de subsistance (1,11 Md€, 2026)."
+  },
+  {
+   "ref": "immigration/immigration-travail",
+   "position": "Poursuit systématiquement au pénal l'emploi de clandestins et garantit aux entreprises simplicité pour embaucher un étranger régulier aux compétences justifiées."
+  },
+  {
+   "ref": "immigration/schengen-ue",
+   "position": "Mesure ancienne : négocier avec les partenaires européens pour réserver la libre circulation Schengen aux seuls ressortissants européens."
+  },
+  {
+   "ref": "immigration/regularisation",
+   "position": "Veut suspendre les régularisations par les préfets (mesure ancienne, juillet 2024) et ne plus décider de régularisation de complaisance, tout en poursuivant au pénal l'emploi de clandestins."
+  },
+  {
+   "ref": "immigration/regroupement-familial",
+   "position": "Restreint le regroupement familial par des conditions plus dures (emploi stable, ressources définies) ; mesure ancienne (juillet 2024)."
+  },
+  {
+   "ref": "immigration/droit-sol",
+   "position": "Supprime le droit du sol (mesure ancienne, session extraordinaire 2024)."
+  },
+  {
+   "ref": "immigration/etudiants",
+   "position": "Augmente les frais de scolarité des étudiants étrangers, sauf conventions interétatiques (1,1 Md€, 2026)."
+  },
+  {
+   "ref": "immigration/asile-lieu-procedure",
+   "position": "Mesure ancienne : obligation de déposer les demandes d'asile dans les ambassades et consulats."
+  },
+  {
+   "ref": "immigration/titres-sejour",
+   "position": "Supprime le visa pour soins (1 Md€, 2026)."
+  },
+  {
+   "ref": "immigration/etrangers-delinquants",
+   "position": "Supprime toutes les dérogations empêchant les expulsions d'étrangers (mesure ancienne)."
+  },
+  {
+   "ref": "immigration/prestations-sociales",
+   "position": "Conditionne les prestations non contributives (RSA) à cinq ans d'activité à temps plein (6,1 Md€) et réserve les prestations familiales aux familles dont un parent est français."
+  },
+  {
+   "ref": "immigration/ame-sante",
+   "position": "Remplace l'AME par une Aide d'Urgence Vitale (1,3 Md€, 2026) et supprime le visa pour soins (1 Md€)."
+  },
+  {
+   "ref": "immigration/hebergement-logement",
+   "position": "Instaure la priorité nationale dans l'accès au logement social, avec un critère lié au métier exercé."
+  },
+  {
+   "ref": "immigration/couts-taxes",
+   "position": "Crée un timbre sur les visas touristiques (0,8 Md€, 2026)."
+  },
+  {
+   "ref": "immigration/delit-sejour",
+   "position": "Rétablit le délit de séjour irrégulier (mesure ancienne, session extraordinaire 2024)."
+  },
+  {
+   "ref": "immigration/algerie",
+   "position": "Met fin à l'accord de 1968 avec l'Algérie (1,3 Md€, 2026)."
+  },
+  {
+   "ref": "immigration/priorite-nationale",
+   "position": "Applique la priorité nationale à compétence égale pour l'emploi, l'attribue au logement social (avec critère de métier) et réserve les prestations familiales aux familles ayant un parent français."
+  }
+ ]
+}

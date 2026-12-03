@@ -1,0 +1,14 @@
+Une seule des 12 mesures a un montant : l'abrogation de la réforme de l'assurance chômage (200), estimée à environ 4,5 Md€ par an. Les 11 autres sont classées « inestimable ». Le validateur passe sans erreur sur les 12 lignes. Je l'ai lancé sur le dossier complet, sans le mode `--partiel` après chaque fichier.
+
+- **Mesure 200 :** l'Unédic estime les économies de la réforme de 2023 à environ 4,5 Md€ par an à l'horizon 2027, si la conjoncture reste stable (bilan du 18 décembre 2025). Abroger cette réforme ferait perdre ces économies au régime. Je l'ai classée `estimation-independante`, avec une confiance moyenne. Les réformes de 2019 ne sont pas chiffrées, donc le coût d'une abrogation complète est plus élevé.
+- **Mesures 147, 198, 199, 202 à 206 et 215** : le programme ne donne ni public visé, ni nombre de places ou de postes, ni montant unitaire. J'ai noté pour chacune ce qui manque. J'ai ajouté quelques ordres de grandeur sourcés en hypothèses, sans les retenir comme montant.
+- **Mesures 216 et 218 (accessibilité) :** je n'ai trouvé aucun chiffrage officiel pour les bureaux de vote et les documents électoraux. Pour l'accessibilité du bâti, des chiffres de 20 et 43 Md€ existent, mais je n'ai pas pu ouvrir les pages. Je n'ai donc pas pu recopier d'extrait et je ne les ai pas retenus.
+- **Doublons :** j'ai signalé 199 et 215 comme doublons de 198, 203 de 202, 206 de 204, et 216 de 218.
+
+Je n'ai pas pu lire plusieurs pages (rapport de la Cour des comptes sur la prestation de compensation du handicap, page de la CNSA, ADCF). Les ordres de grandeur cités viennent de résultats de recherche, pas d'extraits recopiés.
+
+Les fichiers sont dans `verification/chiffrage/_travail/glucksmann-place-publique-ps/protection-sociale/` : `e01.jsonl` (mesures 147 à 215) et `e02.jsonl` (216 et 218).
+
+TERMINÉ 1 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/glucksmann-place-publique-ps/protection-sociale: 12/12 mesures chiffrées, 0 erreur(s)

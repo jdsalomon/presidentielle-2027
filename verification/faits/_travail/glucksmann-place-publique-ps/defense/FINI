@@ -1,0 +1,13 @@
+Les deux éléments sont vérifiés, avec un verdict « approximatif » chacun. J'ai aussi relevé une omission. La validation finale passe sans erreur.
+
+- **a001 (guerre sur le sol de l'UE « probable d'ici 2029 ») : approximatif.** Des services de plusieurs pays alertent bien. Le chef du BND dit qu'une attaque russe n'aura pas lieu « avant 2029 au plus tôt », ce qui fixe une borne basse et non une échéance. Le renseignement danois parle d'un risque de conflit qui augmente dans les cinq prochaines années. Le candidat ne nomme aucun service, d'où `source_candidat: deformee`.
+- **c001 (fonds européen de défense de 500 Md€ par emprunt commun) : approximatif.** L'emprunt de l'UE pour la défense existe déjà avec SAFE, mais à 150 Md€ de prêts remboursés par les États bénéficiaires, soit 30 % des 500 Md€ proposés. Je n'ai trouvé aucun chiffrage indépendant de ce montant de 500 Md€.
+- **Omission signalée.** Le fonds de 500 Md€ n'apparaît ni dans la stratégie de financement en trois piliers, ni dans le plan écologique à 200 Md€. Le document ne dit pas si la part française entre dans la trajectoire de dette à l'horizon 2032.
+
+Pour a001, je n'ai pas ouvert le texte du renseignement danois, seulement la page RTBF sur le BND. L'extrait de c001 vient de la page SAFE de la Commission, sans autre source officielle complémentaire.
+
+Fichiers : `f01.jsonl` (les deux vérifications) et `f02.jsonl` (l'omission), dans `verification/faits/_travail/glucksmann-place-publique-ps/defense/`.
+
+TERMINÉ 2 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/glucksmann-place-publique-ps/defense: 2/2 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

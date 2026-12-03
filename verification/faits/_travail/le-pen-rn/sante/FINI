@@ -1,0 +1,22 @@
+Le travail est fini et le validateur indique zéro erreur. Les six éléments sont dans `f01.jsonl` et les deux incohérences dans `f02.jsonl`.
+
+| Réf. | Verdict | Remarque |
+|---|---|---|
+| 146 (médicaments à l'unité, 0,55 Md€) | invérifiable | Je n'ai trouvé aucun chiffrage public. L'article de LCP du 16 octobre 2026 n'en donne pas. |
+| 147 (contrôle des ALD, 0,45 Md€) | invérifiable | Je n'ai trouvé ni chiffrage officiel ni chiffrage indépendant. |
+| 179 (niche IJ ALD, 0,883 Md€) | exact | Le chiffre est celui de l'étude d'impact du PLF 2026, repris par Le Moniteur des pharmacies. Previssima donne près de 700 M€ pour le régime général, un autre périmètre. |
+| 180 (taxe vapotage, 0,024 Md€) | invérifiable | Un résumé de recherche attribue 24 M€ pour 2026 au rapport du Sénat. Je n'ai pas pu lire ce passage, donc je n'ai pas retenu le chiffre. |
+| 200 (taxe OCAM, 1,02 Md€) | exact | Acuité indique « près d'1 milliard d'euros en 2026 ». |
+| 205 (protection sociale complémentaire hospitalière, 0,46 Md€) | approximatif | Le chiffre est dans la fourchette de 400 à 489 M€ présentée en septembre 2026. L'échéance « dès 2026 » ne correspond pas à la loi, qui fixe le 1er janvier 2027. |
+
+Les deux incohérences relevées :
+- **Base du chiffrage :** trois mesures de santé (205, 200, 179) sont chiffrées par rapport au PLF/PLFSS initial. Les textes votés ensuite diffèrent sur ces trois points.
+- **Trois tiers :** le partage « un tiers chacun » du livret entreprise (a041) ne correspond pas à la répartition du contre-budget (a066 à a068).
+
+**Limites :**
+- **Statut de l'exonération ALD :** le maintien de l'exonération des IJ ALD dans la loi de finances 2026 vient d'un résumé de recherche, pas d'une page ouverte. Je l'ai mentionné comme tel dans la ligne 179 et dans la première incohérence.
+- **Vérification des totaux :** j'ai refait les totaux du tableau annexe du contre-budget (88,274 / 52,674 / -35,600) et ils sont justes. Je n'ai donc relevé aucune incohérence arithmétique, et je n'ai créé aucune ligne pour les éléments a066 à a073, que le sujet ne demandait pas de vérifier.
+
+TERMINÉ 6 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/le-pen-rn/sante: 6/6 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

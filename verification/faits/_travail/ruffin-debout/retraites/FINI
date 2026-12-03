@@ -1,0 +1,10 @@
+Les trois éléments sont vérifiés et le validateur final passe sans erreur. Les lignes sont dans `f01.jsonl` et l'incohérence dans `f02.jsonl`, sous `verification/faits/_travail/ruffin-debout/retraites/`.
+
+- **a027 (4,4 millions de salariés, C3P) : invérifiable.** La DARES (Sumer 2016-2017) donne un peu plus de 2,9 millions de salariés exposés à un facteur du C3P, pour 1,3 million de bénéficiaires en 2017. Je n'ai trouvé aucune source pour 4,4 millions. La page DARES de l'enquête Conditions de travail 2019 était bloquée par une vérification anti-robot, donc je n'ai pas pu la lire.
+- **a489 (14 journées, plus de 3 millions de manifestants) : approximatif.** Le 7 mars 2023, les syndicats ont annoncé 3,5 millions de manifestants et le ministère de l'Intérieur 1,28 million. Le chiffre du ministère ne vient que d'un article de presse, d'où un verdict prudent. Le recours au 49.3 n'a pas été vérifié.
+- **a506 (69 % des actifs opposés) : approximatif.** Elabe mesure 67 % d'actifs opposés le 11 janvier 2023 et 71 % le 8 février. Je n'ai trouvé aucun sondage à 69 % chez les actifs. Ce chiffre correspond à l'ensemble des Français chez Ifop après le 31 janvier, mais la page Ifop ne s'est pas ouverte (erreur de certificat), donc je ne l'ai pas relu.
+- **Incohérence : a675, a676 et a790.** Le plan annonce 48 à 62 Md€ de gain total, avec 22 Md€ d'économies et 26 à 44,5 Md€ de recettes. La somme des deux lignes va de 48 à 66,5 Md€. La borne basse tient, mais la haute a un écart de 4,5 Md€.
+
+TERMINÉ 3 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/ruffin-debout/retraites: 3/3 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

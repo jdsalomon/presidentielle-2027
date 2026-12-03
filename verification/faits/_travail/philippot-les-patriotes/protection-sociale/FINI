@@ -1,0 +1,18 @@
+Les quatre éléments sont vérifiés et le validateur final ne signale aucune erreur.
+
+| Réf. | Verdict | Ce que montrent les sources |
+|---|---|---|
+| a022 | trompeur | La recommandation du Conseil de juillet 2025 impose une trajectoire de dépenses et cite « une réforme de l'assurance chômage », comme engagement du plan français. Rien sur des fermetures de lits ni des arrêts de remboursement. Je n'ai pas pu lire le rapport pays complet de la Commission. |
+| a026 | approximatif | 48 726 élèves sans AESH à la rentrée 2025, soit 14,2 % des 352 000 notifiés. La saturation des établissements médico-sociaux est cohérente avec l'objectif ministériel de 50 000 solutions d'ici 2030. Les « files d'attente qui s'allongent » n'ont pas de série officielle. |
+| a027 | approximatif | La prévalence des TSA a bien augmenté dans les registres de Santé publique France (de 2,3 à 7,7 pour 1 000 en Haute-Garonne). « Premières victimes des déserts médicaux » n'est pas établi par une source officielle. |
+| a028 | approximatif | La Cour des comptes (septembre 2024) compte 7 000 adultes et 1 200 enfants accueillis en Belgique en 2022, en lien avec des carences de l'offre française. La part des personnes handicapées mentales vieillissantes n'est pas chiffrée. |
+
+Le chiffre sur les AESH et celui de la Cour des comptes passent par la Banque des Territoires, qui les relaie : je n'ai pas lu les publications officielles elles-mêmes.
+
+Dans le dernier fichier, j'ai relevé une omission (le programme ne chiffre pas les dépenses qu'il propose). Les additions du tableau d'ensemble (a046) tiennent : 60 Md€ d'économies et 74,8 Md€ de recettes.
+
+Fichiers : `verification/faits/_travail/philippot-les-patriotes/protection-sociale/f01.jsonl` et `f02.jsonl`.
+
+TERMINÉ 4 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/philippot-les-patriotes/protection-sociale: 4/4 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

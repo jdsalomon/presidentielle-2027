@@ -1,0 +1,435 @@
+{
+ "positions": [
+  {
+   "sujet": "petite-enfance",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Personnels revalorisés et prise en charge ambitieuse",
+   "position": "Veut des personnels en nombre suffisant et des rémunérations revalorisées dans la petite enfance, et une refonte de la politique familiale avec une prise en charge ambitieuse de la petite enfance.",
+   "mesures": [
+    "cazeneuve-la-convention-004",
+    "cazeneuve-la-convention-101"
+   ]
+  },
+  {
+   "sujet": "petite-enfance",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Service public territorial de la petite enfance",
+   "position": "Formaliser un service public territorial de la petite enfance, avec planification nationale et régionale des ouvertures et fermetures de places, et revalorisation et formation des assistantes maternelles.",
+   "mesures": [
+    "villepin-la-france-humaniste-162"
+   ]
+  },
+  {
+   "sujet": "monoparentalite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Statut du parent isolé renforcé",
+   "position": "Renforcer le statut du parent isolé pour lutter contre la vulnérabilisation du parent concerné et de l'enfant.",
+   "mesures": [
+    "villepin-la-france-humaniste-249"
+   ]
+  },
+  {
+   "sujet": "separation-justice-familiale",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Notification au juge des violences sur enfant",
+   "position": "Généraliser les dispositifs d'écoute et de repérage des violences sur les enfants, avec notification automatique au juge des affaires familiales de toute mise en cause ou condamnation pénale d'un parent pour violences sur son enfant.",
+   "mesures": [
+    "villepin-la-france-humaniste-163"
+   ]
+  },
+  {
+   "sujet": "pma-gpa-filiation",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Sécuriser l'adoption internationale et la recherche d'origines",
+   "position": "Reconnaître les responsabilités sur les dérives de l'adoption internationale, avec enquête indépendante, interlocuteur public unique, appui diplomatique et contrôle renforcé des intermédiaires pour les futurs adoptés.",
+   "mesures": [
+    "villepin-la-france-humaniste-157"
+   ]
+  },
+  {
+   "sujet": "gouvernance-protection-enfance",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Inspection régulière des établissements",
+   "position": "Inspecter régulièrement tout établissement accueillant des enfants, selon des critères publics tenant grand compte de la parole des familles.",
+   "mesures": [
+    "cazeneuve-la-convention-005"
+   ]
+  },
+  {
+   "sujet": "gouvernance-protection-enfance",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Parquet national et pôles protection famille",
+   "position": "Créer un Parquet National contre les violences faites aux femmes et aux enfants, des Pôles Protection Famille et un parcours multidisciplinaire d'accompagnement des victimes.",
+   "mesures": [
+    "villepin-la-france-humaniste-077"
+   ]
+  },
+  {
+   "sujet": "placement-ase",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Familles d'accueil formées et certifiées",
+   "position": "Plan de renforcement de l'ASE rénovant le recrutement des familles d'accueil, avec formation et certification obligatoires.",
+   "mesures": [
+    "villepin-la-france-humaniste-155"
+   ]
+  },
+  {
+   "sujet": "sortie-ase",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Allocation d'autonomie de 18 à 25 ans",
+   "position": "Créer une allocation d'autonomie pour les jeunes de l'ASE de 18 à 25 ans, fléchée vers le logement et la formation, avec un référent durable ; accompagnement jusqu'à 21 ans et soutien jusqu'à 25 ans.",
+   "mesures": [
+    "villepin-la-france-humaniste-156"
+   ]
+  },
+  {
+   "sujet": "prevention-violences-enfants",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Signalement national avec réponse obligatoire",
+   "position": "Créer un dispositif national de signalement avec réponse obligatoire sous délai fixe et traçabilité des suites, et garantir qu'aucune plainte pour violences sur enfant ne reste sans réponse.",
+   "mesures": [
+    "cazeneuve-la-convention-006",
+    "cazeneuve-la-convention-007"
+   ]
+  },
+  {
+   "sujet": "prevention-violences-enfants",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Plan de prévention, repérage et soins",
+   "position": "Loi de programmation de 3 Md€ par an jusqu'en 2032, parcours de prévention et détection, trois rendez-vous de parentalité en PMI, repérage et notification au juge, coordinateur de protection par établissement scolaire, et prise en charge intégrale du psychotraumatisme (20 à 33 séances annuelles).",
+   "mesures": [
+    "villepin-la-france-humaniste-073",
+    "villepin-la-france-humaniste-161",
+    "villepin-la-france-humaniste-163",
+    "villepin-la-france-humaniste-164",
+    "villepin-la-france-humaniste-217",
+    "villepin-la-france-humaniste-273"
+   ]
+  },
+  {
+   "sujet": "pedocriminalite-penal",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Moyens d'enquête et de justice renforcés",
+   "position": "Aucune plainte pour violences sur enfant sans réponse ; rappel de magistrats retraités volontaires pour les dossiers en souffrance ; restauration des capacités d'investigation (spécialisation, signaux faibles), la lettre citant 130 dossiers par enquêteur en 2024.",
+   "mesures": [
+    "cazeneuve-la-convention-007",
+    "cazeneuve-la-convention-008",
+    "cazeneuve-la-convention-009"
+   ]
+  },
+  {
+   "sujet": "pedocriminalite-penal",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Réforme du code pénal",
+   "position": "Lutter contre la pédocriminalité et les viols par des règles simples liées à une réforme du code pénal.",
+   "mesures": [
+    "collovati-le-peuple-francais-136"
+   ]
+  },
+  {
+   "sujet": "controle-honorabilite",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Cadre national et inspections",
+   "position": "Instaurer un cadre national unifié : nul au contact d'enfants sans compétences vérifiées, formation et suivi ; inspection régulière des établissements selon des critères publics tenant compte de la parole des familles.",
+   "mesures": [
+    "cazeneuve-la-convention-003",
+    "cazeneuve-la-convention-005"
+   ]
+  },
+  {
+   "sujet": "controle-honorabilite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Encadrement plancher et vérification des antécédents",
+   "position": "Fixer un taux d'encadrement plancher dans le périscolaire interdisant un adulte seul avec un enfant de moins de 12 ans, avec vérification systématique des antécédents judiciaires des intervenants.",
+   "mesures": [
+    "villepin-la-france-humaniste-165"
+   ]
+  },
+  {
+   "sujet": "justice-mineurs",
+   "candidat": "attal-renaissance",
+   "valeur": "Fermeté et rapidité de la réponse pénale",
+   "position": "Comparution immédiate des mineurs récidivistes, traitement en moins de trois mois, TIG et sanctions éducatives, atténuation de l'excuse de minorité pour les actes les plus graves et récidives ; prêt à modifier la Constitution si nécessaire.",
+   "mesures": [
+    "attal-renaissance-077",
+    "attal-renaissance-159",
+    "attal-renaissance-181",
+    "attal-renaissance-215"
+   ]
+  },
+  {
+   "sujet": "justice-mineurs",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Structures éducatives fermées",
+   "position": "Créer 15 000 places en structures éducatives fermées nouvelle génération pour les primo-délinquants, sous tutelle conjointe Justice-Éducation nationale.",
+   "mesures": [
+    "villepin-la-france-humaniste-080"
+   ]
+  },
+  {
+   "sujet": "responsabilite-parents",
+   "candidat": "attal-renaissance",
+   "valeur": "Parents responsables des actes de leurs enfants",
+   "position": "Faire assumer aux parents les dégradations commises par leurs enfants, y compris le parent sans la garde, et tenir les deux parents responsables en faisant évoluer le cadre constitutionnel.",
+   "mesures": [
+    "attal-renaissance-182",
+    "attal-renaissance-219"
+   ]
+  },
+  {
+   "sujet": "numerique-enfants",
+   "candidat": "attal-renaissance",
+   "valeur": "Interdire les réseaux sociaux aux moins de 15 ans",
+   "position": "Interdire les réseaux sociaux aux moins de 15 ans, par référendum après la censure du Conseil constitutionnel, avec vérification d'âge par des opérateurs tiers sécurisés sans accès de l'État ni des plateformes aux données d'identité.",
+   "mesures": [
+    "attal-renaissance-009",
+    "attal-renaissance-203",
+    "attal-renaissance-204"
+   ]
+  },
+  {
+   "sujet": "numerique-enfants",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Limiter publicité ciblée et défilement infini",
+   "position": "Interdire par la loi la publicité ciblant les enfants et les jeunes pour les aliments trop gras, salés ou sucrés, et interdire les algorithmes de défilement infini pour maîtriser le temps d'écran.",
+   "mesures": [
+    "villepin-la-france-humaniste-141",
+    "villepin-la-france-humaniste-312"
+   ]
+  },
+  {
+   "sujet": "sante-enfants-jeunes",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Santé mentale grande cause nationale",
+   "position": "Ériger la santé mentale de la jeunesse en grande cause nationale, la lettre citant plus d'un jeune sur cinq avec des symptômes dépressifs.",
+   "mesures": [
+    "cazeneuve-la-convention-015"
+   ]
+  },
+  {
+   "sujet": "sante-enfants-jeunes",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Plan santé mentale jeunesse et prévention",
+   "position": "Plan santé mentale jeunesse (rendez-vous annuel chez un psychologue, prescription sociale, pair-aidance), soins du psychotraumatisme pris en charge (20 à 33 séances), formation aux premiers secours, loi sport-santé 2028-2032, baisse d'un tiers de la mortalité infantile, restriction des publicités alimentaires ciblant les enfants et pacte pour les jeunes.",
+   "mesures": [
+    "villepin-la-france-humaniste-141",
+    "villepin-la-france-humaniste-164",
+    "villepin-la-france-humaniste-166",
+    "villepin-la-france-humaniste-168",
+    "villepin-la-france-humaniste-204",
+    "villepin-la-france-humaniste-213",
+    "villepin-la-france-humaniste-226"
+   ]
+  },
+  {
+   "sujet": "autonomie-financiere-jeunes",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Aides ciblées : boursiers et avance jeunesse",
+   "position": "Au moins 2 000 € d'aide supplémentaire aux boursiers sur leurs deux premières années, et avance jeunesse de 3 000 € aux 18-24 ans sans diplôme ni emploi, sous conditions de ressources.",
+   "mesures": [
+    "cazeneuve-la-convention-094",
+    "cazeneuve-la-convention-095"
+   ]
+  },
+  {
+   "sujet": "autonomie-financiere-jeunes",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Allocation d'autonomie pour les jeunes",
+   "position": "Bourses d'autonomie-jeunesse pluriannuelles de 400 € par mois pour les 18-25 ans, sur projet d'études ou d'entreprise, remboursables à taux zéro sous condition de revenus via l'impôt ultérieur.",
+   "mesures": [
+    "villepin-la-france-humaniste-169"
+   ]
+  },
+  {
+   "sujet": "logement-jeunes",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Pacte pluriannuel pour la jeunesse",
+   "position": "Conclure un pacte pluriannuel pour l'emploi, le logement, la santé mentale et les droits civiques des jeunes.",
+   "mesures": [
+    "villepin-la-france-humaniste-213"
+   ]
+  },
+  {
+   "sujet": "emploi-formation-jeunes",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "CDI norme pour les jeunes",
+   "position": "Faire du CDI de nouveau la norme pour les jeunes.",
+   "mesures": [
+    "cazeneuve-la-convention-100"
+   ]
+  },
+  {
+   "sujet": "emploi-formation-jeunes",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Emploi ou formation garantis pour les jeunes",
+   "position": "Garantir un emploi ou une formation à tous les jeunes de 18 à 25 ans ni en emploi, ni en formation, ni scolarisés ; 5 000 places supplémentaires en EPIDE, service d'orientation et mentorat, et pacte pluriannuel pour la jeunesse.",
+   "mesures": [
+    "villepin-la-france-humaniste-079",
+    "villepin-la-france-humaniste-170",
+    "villepin-la-france-humaniste-213",
+    "villepin-la-france-humaniste-214"
+   ]
+  },
+  {
+   "sujet": "service-national",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Service volontaire",
+   "position": "Développer les réserves et la Réserve Citoyenne Nationale, porter le service militaire volontaire de 1 600 à 5 000 places, proposer trois journées annuelles de découverte des réserves et promouvoir le « temps citoyen » avec un droit au service universel garanti.",
+   "mesures": [
+    "villepin-la-france-humaniste-054",
+    "villepin-la-france-humaniste-167",
+    "villepin-la-france-humaniste-192"
+   ]
+  },
+  {
+   "sujet": "citoyennete-jeunes",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Droit de vote à 16 ans",
+   "position": "Abaisser le droit de vote à 16 ans, avec modules civiques, vote dans l'établissement scolaire, et encouragement de l'engagement via la Réserve citoyenne (trois journées annuelles) et un plan « temps citoyen ».",
+   "mesures": [
+    "villepin-la-france-humaniste-083",
+    "villepin-la-france-humaniste-167",
+    "villepin-la-france-humaniste-192"
+   ]
+  },
+  {
+   "sujet": "pilotage-politique-jeunesse",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Simplifier les aides à la jeunesse",
+   "position": "Simplifier et rationaliser le labyrinthe des aides à la jeunesse (bourses, logement, contrat d'engagement, prestations familiales).",
+   "mesures": [
+    "cazeneuve-la-convention-093"
+   ]
+  },
+  {
+   "sujet": "pilotage-politique-jeunesse",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Référent personnel et pacte jeunesse",
+   "position": "Désigner un référent personnel permanent pour les personnes à besoins spécifiques, dont les jeunes vulnérables, et conclure un pacte pluriannuel pour l'emploi, le logement, la santé mentale et les droits civiques des jeunes.",
+   "mesures": [
+    "villepin-la-france-humaniste-149",
+    "villepin-la-france-humaniste-213"
+   ]
+  },
+  {
+   "sujet": "loisirs-vacances-sport-culture",
+   "candidat": "attal-renaissance",
+   "valeur": "Sport et culture après 15 heures",
+   "position": "Concertation sur une révolution du temps scolaire : fondamentaux le matin et début d'après-midi, sport, culture, arts plastiques et musique à partir de 15 heures.",
+   "mesures": [
+    "attal-renaissance-211"
+   ]
+  },
+  {
+   "sujet": "loisirs-vacances-sport-culture",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Droit à la pratique sportive et mobilité culturelle",
+   "position": "Loi de programmation 2028-2032 pour le droit à la pratique sportive (« savoir-bouger » en fin de CM2, plan adolescentes en mouvement) et « Erasmus mondial de la culture » de 10 000 mobilités par an d'ici 2030.",
+   "mesures": [
+    "villepin-la-france-humaniste-204",
+    "villepin-la-france-humaniste-112"
+   ]
+  },
+  {
+   "sujet": "ecole-scolarite",
+   "candidat": "attal-renaissance",
+   "valeur": "Rythmes scolaires adaptés à l'enfant",
+   "position": "Adapter les rythmes de l'école au rythme des jeunes et à leur santé mentale, avec une concertation sur le temps scolaire : fondamentaux le matin, sport et culture dès 15 heures.",
+   "mesures": [
+    "attal-renaissance-013",
+    "attal-renaissance-211"
+   ]
+  },
+  {
+   "sujet": "ecole-scolarite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Parcours humaniste et sécurité à l'école",
+   "position": "Créer un parcours humaniste de 3 à 18 ans d'éducation aux émotions, à l'altérité et à la coopération, et un coordinateur de bien-être et de protection indépendant dans chaque établissement, avec vérifications judiciaires et formations obligatoires.",
+   "mesures": [
+    "villepin-la-france-humaniste-222",
+    "villepin-la-france-humaniste-273"
+   ]
+  },
+  {
+   "sujet": "mobilite-jeunes",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Erasmus mondial de la culture",
+   "position": "Lancer un « Erasmus mondial de la culture » avec 10 000 mobilités par an d'ici 2030.",
+   "mesures": [
+    "villepin-la-france-humaniste-112"
+   ]
+  },
+  {
+   "sujet": "transmission-patrimoine",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Livret universel à la naissance et exonérations ciblées",
+   "position": "Livret universel à rendement garanti à la naissance, abondé par les droits de succession ; exonération jusqu'à 100 000 € par personne pour les successions à des proches hors famille ; transmission d'entreprise sans droits de son vivant sans revente ; protection du patrimoine des jeunes sportifs jusqu'à 18 ans.",
+   "mesures": [
+    "villepin-la-france-humaniste-202",
+    "villepin-la-france-humaniste-208",
+    "villepin-la-france-humaniste-229",
+    "villepin-la-france-humaniste-235"
+   ]
+  },
+  {
+   "sujet": "conciliation-aidants-deuil",
+   "candidat": "philippe-horizons",
+   "valeur": "Répit de 15 jours pour les aidants",
+   "position": "Garantie nationale de 15 jours de répit par an pour les proches aidants les plus mobilisés (relais à domicile, accueil temporaire, séjour de répit ou remplacement nuit et week-end).",
+   "mesures": [
+    "philippe-horizons-259"
+   ]
+  },
+  {
+   "sujet": "conciliation-aidants-deuil",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Statut des proches aidants",
+   "position": "Plan de reconnaissance des 11 millions d'aidants : définition dans le code du travail, case « aidant familial », reconnaissance de qualité de travailleur aidant (RQTA) et dispositif national pour le demi-million de jeunes aidants.",
+   "mesures": [
+    "villepin-la-france-humaniste-150"
+   ]
+  },
+  {
+   "sujet": "violences-femmes",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Loi intégrale",
+   "position": "Politique générale contre les violences faites aux femmes et aux enfants avec loi de programmation de 3 Md€ par an jusqu'en 2032, Parquet National, Pôles Protection Famille, parcours de prévention, rendez-vous de parentalité en PMI, notification au juge et formation des professionnels de santé au repérage du contrôle coercitif.",
+   "mesures": [
+    "villepin-la-france-humaniste-073",
+    "villepin-la-france-humaniste-077",
+    "villepin-la-france-humaniste-161",
+    "villepin-la-france-humaniste-163",
+    "villepin-la-france-humaniste-217",
+    "villepin-la-france-humaniste-248"
+   ]
+  },
+  {
+   "sujet": "accompagnement-parentalite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Renforcement de la PMI et des lieux ressources",
+   "position": "Revitaliser la PMI avec trois rendez-vous de parentalité (grossesse, naissance, 6 mois) et assurer une aide à la parentalité dans chaque Maison du Lien (accueil inconditionnel, activités parents/enfants, échange de services).",
+   "mesures": [
+    "villepin-la-france-humaniste-161",
+    "villepin-la-france-humaniste-171"
+   ]
+  },
+  {
+   "sujet": "cadre-politique-familiale",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Refondation de la politique familiale",
+   "position": "Refonder la politique familiale, avec une prise en charge ambitieuse de la petite enfance, pour qu'elle ne pénalise plus l'envie d'élever des enfants.",
+   "mesures": [
+    "cazeneuve-la-convention-101"
+   ]
+  },
+  {
+   "sujet": "handicap-enfants",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Prestation de compensation adaptée aux enfants",
+   "position": "Refondre la prestation de compensation du handicap en supprimant la barrière d'âge de 60 ans et en créant une prestation individuelle adaptée aux enfants.",
+   "mesures": [
+    "villepin-la-france-humaniste-158"
+   ]
+  }
+ ]
+}

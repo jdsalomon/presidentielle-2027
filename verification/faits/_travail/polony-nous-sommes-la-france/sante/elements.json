@@ -1,0 +1,48 @@
+{
+ "unite": "polony-nous-sommes-la-france/sante",
+ "a_verifier": [
+  {
+   "ref": "polony-nous-sommes-la-france-a007",
+   "texte": "[polony-nous-sommes-la-france-a007] AFFIRMATION (constat) : Lors de la crise sanitaire, les soignants ont bousculé les procédures bureaucratiques, se sont réorganisés et ont tenu l'hôpital | source citée par le candidat : aucune | citation : « lorsque l’hôpital a affronté la crise sanitaire, les soignants ont bousculé les procédures bureaucratiques, se sont réorganisés et ont tenu l’hôpital. » | où : corpus/6-divers/polony-nous-sommes-la-france/ma-vision-SANS-PROGRAMME.md (https://natachapolony2027.fr/natacha-polony/ma-vision)"
+  },
+  {
+   "ref": "polony-nous-sommes-la-france-a008",
+   "texte": "[polony-nous-sommes-la-france-a008] AFFIRMATION (constat) : Le système de santé craque | source citée par le candidat : aucune | citation : « Notre système de santé craque. » | où : corpus/6-divers/polony-nous-sommes-la-france/ma-vision-SANS-PROGRAMME.md (https://natachapolony2027.fr/natacha-polony/ma-vision)"
+  }
+ ],
+ "contexte": [],
+ "refs_contexte": [
+  "polony-nous-sommes-la-france-001",
+  "polony-nous-sommes-la-france-002",
+  "polony-nous-sommes-la-france-003",
+  "polony-nous-sommes-la-france-004",
+  "polony-nous-sommes-la-france-005",
+  "polony-nous-sommes-la-france-006",
+  "polony-nous-sommes-la-france-007",
+  "polony-nous-sommes-la-france-008",
+  "polony-nous-sommes-la-france-009",
+  "polony-nous-sommes-la-france-010",
+  "polony-nous-sommes-la-france-011",
+  "polony-nous-sommes-la-france-012",
+  "polony-nous-sommes-la-france-013",
+  "polony-nous-sommes-la-france-014",
+  "polony-nous-sommes-la-france-015",
+  "polony-nous-sommes-la-france-a001",
+  "polony-nous-sommes-la-france-a002",
+  "polony-nous-sommes-la-france-a003",
+  "polony-nous-sommes-la-france-a004",
+  "polony-nous-sommes-la-france-a005",
+  "polony-nous-sommes-la-france-a006",
+  "polony-nous-sommes-la-france-a007",
+  "polony-nous-sommes-la-france-a008",
+  "polony-nous-sommes-la-france-a009",
+  "polony-nous-sommes-la-france-a010",
+  "polony-nous-sommes-la-france-a011",
+  "polony-nous-sommes-la-france-a012",
+  "polony-nous-sommes-la-france-a013",
+  "polony-nous-sommes-la-france-a014",
+  "polony-nous-sommes-la-france-a015",
+  "polony-nous-sommes-la-france-a016",
+  "polony-nous-sommes-la-france-a017"
+ ]
+}

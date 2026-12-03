@@ -1,0 +1,133 @@
+{
+ "unite": "ruffin-debout/ecole",
+ "a_examiner": [
+  {
+   "ref": "ecole/enseignements-nouveaux",
+   "position": "Enseignement « Savoirs Techniques et Pratiques » au collège (réparer, jardiner, cuisiner), éducation à l'alimentation, agriculture paysanne dans les référentiels."
+  },
+  {
+   "ref": "ecole/numerique",
+   "position": "Enseigner l'usage critique de l'IA, sanctuariser le métier de professeur face à l'IA, ordinateur portable offert aux lycéens, module d'accès aux droits en SNT."
+  },
+  {
+   "ref": "ecole/salaires",
+   "position": "Grand plan de hausse pérenne de la grille indiciaire, sans contreparties, en ciblant en priorité le milieu de carrière (écarts de 20 à 30 % avec les pays comparables)."
+  },
+  {
+   "ref": "ecole/voie-pro",
+   "position": "CAP en trois ans et bac pro en quatre ans, moins de contractuels, accompagnement médico-social, places en STS, internats, formation agricole et aides à l'apprentissage vers la transition écologique."
+  },
+  {
+   "ref": "ecole/sante",
+   "position": "Un infirmier et un psychologue par établissement du second degré, services unifiés de santé scolaire par rectorat, médecine du travail, formation à la régulation émotionnelle."
+  },
+  {
+   "ref": "ecole/arts-sport",
+   "position": "Rétablir et augmenter la part collective du Pass Culture, ouvrir les écoles aux artistes et associations, maisons des pratiques culturelles, activités culturelles et sportives quasi gratuites selon le revenu."
+  },
+  {
+   "ref": "ecole/formation-ens",
+   "position": "Au moins 50 % du temps de formation à la pédagogie (contre 30 %), formation continue obligatoire concentrée (moins de 3 jours par an aujourd'hui), audit des besoins, groupes d'analyse de pratiques, formation initiale des AED/AESH/ATSEM allongée, formation à la régulation émotionnelle."
+  },
+  {
+   "ref": "ecole/pilotage",
+   "position": "Créer dès 2027 un Conseil de pilotage éducatif collégial et pérenne avec droit d'initiative législative, convoquer des États généraux, expérimenter les réformes à petite échelle et attendre deux ans avant de les généraliser."
+  },
+  {
+   "ref": "ecole/orientation",
+   "position": "Véritable service public de l'orientation avec droit opposable à des heures d'accompagnement, moments de découverte des métiers obligatoires, application des recommandations du Défenseur des droits, passerelles déstigmatisées."
+  },
+  {
+   "ref": "ecole/pedagogie-notes",
+   "position": "Réduire progressivement les notes sur 20 au profit de l'évaluation par compétences, par les pairs et l'auto-évaluation, plus de manipulations en sciences."
+  },
+  {
+   "ref": "ecole/handicap",
+   "position": "Statut d'AESH intégré à la fonction publique, fin des temps incomplets imposés, continuité école/médico-social."
+  },
+  {
+   "ref": "ecole/civique-laicite",
+   "position": "Reconstruire l'éducation civique et morale autour d'exercices de vote, de débat et de délibération."
+  },
+  {
+   "ref": "ecole/recrutement",
+   "position": "Augmenter significativement les postes aux concours, avec bourses dès la licence dans les disciplines en tension, valorisation des secondes carrières, logements conventionnés et aides à l'installation."
+  },
+  {
+   "ref": "ecole/prive",
+   "position": "Moduler les dotations aux établissements privés sous contrat selon la mixité sociale, avec transparence des admissions ; perte de financement en cas de refus des objectifs."
+  },
+  {
+   "ref": "ecole/carte-mixite",
+   "position": "Diagnostic mixité à chaque révision de la carte scolaire, objectif national fondé sur l'IPS décliné en plans territoriaux, dotations du privé modulées selon la mixité."
+  },
+  {
+   "ref": "ecole/lycee-bac",
+   "position": "Engager le chantier d'un lycée unique rapprochant voies générale et professionnelle, à horizon de 10 ans ou plus."
+  },
+  {
+   "ref": "ecole/autonomie-gouvernance",
+   "position": "Temps de concertation obligatoires en début d'année entre équipes éducatives et mairies, départements et régions pour clarifier les rôles."
+  },
+  {
+   "ref": "ecole/batiments",
+   "position": "Planifier la rénovation des bâtiments publics et climatiser écoles, hôpitaux et Ehpad (protections solaires, brasseurs d'air), environ 3 Md€ avec subvention de 40 % sur 2027-2028."
+  },
+  {
+   "ref": "ecole/superieur",
+   "position": "Remplacer Parcoursup, droit réel à la poursuite d'études avec nouvelles places en BTS et BUT, enquête sur l'orientation post-bac, harmonisation du contrôle continu, Bachelor professionnel expérimental."
+  },
+  {
+   "ref": "ecole/protection-enfance",
+   "position": "Renforcer l'encadrement des animateurs par les équipes pédagogiques pour prévenir les violences sexuelles."
+  },
+  {
+   "ref": "ecole/cantine",
+   "position": "Bio à 30 % en 2030 et 50 % en 2035 dans les cantines et hôpitaux, éducation à l'alimentation dès l'école."
+  },
+  {
+   "ref": "ecole/budget",
+   "position": "Ne pas réduire d'un centime le budget de l'école malgré la baisse d'élèves (−15 % en 10 ans) et l'augmenter au moins jusqu'au niveau des années 2000, pour réduire la taille des classes."
+  },
+  {
+   "ref": "ecole/taille-classes",
+   "position": "Réduire la taille des classes grâce au maintien du budget malgré la baisse du nombre d'élèves."
+  },
+  {
+   "ref": "ecole/rythmes",
+   "position": "Apprentissages fondamentaux le matin, activités pratiques, culturelles et sportives l'après-midi, quasi gratuites selon le revenu."
+  },
+  {
+   "ref": "ecole/soutien-periscolaire",
+   "position": "Tutorat intensif et par les pairs, RASED complets, professionnalisation de l'animation, encadrement à 1 animateur pour 10 enfants, PEDT renforcés, soutien gratuit en vacances, fin des niches fiscales sur les cours particuliers."
+  },
+  {
+   "ref": "ecole/metier-conditions",
+   "position": "Retirer les tâches administratives, recruter des personnels administratifs, inscrire concertation et lesson studies dans le temps de service, bouclier logistique pour les néotitulaires et campagne de restauration du prestige du métier."
+  },
+  {
+   "ref": "ecole/ecoles-proximite",
+   "position": "Ne fermer aucune école sans concertation avec parents et élus locaux."
+  },
+  {
+   "ref": "ecole/egalite-genre",
+   "position": "Intégrer l'EVARS aux cours de SVT."
+  },
+  {
+   "ref": "ecole/gratuite",
+   "position": "Financer le permis ou l'abonnement de transport des jeunes de la voie professionnelle, activités culturelles et sportives quasi gratuites selon le revenu."
+  },
+  {
+   "ref": "ecole/democratie-scolaire",
+   "position": "Démultiplier le nombre d'élèves élus aux conseils d'administration (aujourd'hui 2 sur 24 au collège, 5 sur 30 au lycée) et faire du CVL un organe décisionnaire avec budget propre."
+  },
+  {
+   "ref": "ecole/remplacement",
+   "position": "Assurer les remplacements grâce aux personnels libérés par la baisse du nombre d'élèves."
+  },
+  {
+   "ref": "ecole/personnels-ve",
+   "position": "Statut décent pour ATSEM et assistants d'éducation, formation initiale allongée des AED, AESH, ATSEM et animateurs, recrutement de personnels administratifs dans les écoles."
+  }
+ ]
+}

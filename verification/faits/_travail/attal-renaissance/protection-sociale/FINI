@@ -1,0 +1,20 @@
+Les 10 éléments sont vérifiés et le validateur final ne signale aucune erreur. Les lignes sont dans `f01.jsonl` et les incohérences dans `f02.jsonl`.
+
+- **Verdicts :** 8 éléments sont « approximatif » et 2 « invérifiable » (a009 et c028).
+- **Économies :** les « plus de 4 Md€ » (a006, c001) et les 5 Md€ (a162, c007, 163) ne correspondent à aucune estimation unique.
+  - Pour la réforme de 2024, l'Unédic estimait 3,2 à 4,4 Md€ en 2027 et 4 à 5,4 Md€ en régime de croisière, c'est-à-dire à pleine montée en charge, d'ici 4 à 5 ans.
+  - Le gouvernement visait 3,6 Md€.
+- **Emplois :** le gouvernement annonçait 90 000 emplois en mai 2024. Je n'ai trouvé aucune source pour les 100 000 du candidat.
+- **Demandeurs d'emploi (a056) :** les 5,7 millions correspondent aux inscrits en catégories A, B et C. La catégorie A seule compte 3 295 100 inscrits. Le chiffre A, B, C vient d'un article d'Aladom, que je n'ai pas relu sur une page officielle.
+- **Suspension (a161) :** la réforme n'est pas entrée en vigueur. C'est toutefois Gabriel Attal, alors Premier ministre, qui l'a suspendue le 30 juin 2024, après le premier tour des législatives. La dissolution n'est donc pas la cause directe.
+- **Incohérences :**
+  - Le programme donne deux montants différents pour la même réforme (4 et 5 Md€).
+  - Il écrit « 100 000 » ailleurs « au moins 100 000 » emplois.
+  - Les 150 Md€ d'économies annoncés (a071) sont très peu détaillés ligne par ligne.
+  - Les 5 Md€ d'économies sont comptés dans l'effort global mais aussi affectés à la baisse de cotisations. Le coût de cette baisse n'apparaît dans aucun chiffrage.
+
+Sources : [Franceinfo](https://www.franceinfo.fr/economie/emploi/chomage/reforme-de-l-assurance-chomage-le-gouvernement-mise-sur-3-6-milliards-d-euros-d-economies-et-la-creation-de-90-000-emplois_6559529.html), [AEF info](https://www.aefinfo.fr/depeche/713611-chomage-la-reforme-envisagee-par-lexecutif-nentrainerait-pas-36-md-mais-entre-4-et-54-md-deconomies-unedic), [France 24](https://www.france24.com/fr/france/20240630-france-le-gouvernement-met-en-pause-sa-r%C3%A9forme-controvers%C3%A9e-de-l-assurance-ch%C3%B4mage), [France Travail](https://www.francetravail.org/statistiques-analyses/breve-chiffres-stmt/inscrits-a-france-travail-au-1er-trimestre-2026.html?type=article), [Ligne par Ligne](https://ligneparligne.com/presidentielle-2027/attal).
+
+TERMINÉ 10 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/protection-sociale: 10/10 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

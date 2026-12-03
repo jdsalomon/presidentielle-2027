@@ -1,0 +1,22 @@
+Les 18 éléments sont vérifiés et le validateur donne zéro erreur. Les lignes sont dans `f01.jsonl` et `f02.jsonl`, et les 3 incohérences ou omissions dans `f03.jsonl`.
+
+**Verdicts**
+- **Exact (1)** : a067. Le chiffre de 48 726 élèves sans AESH à la rentrée 2025 vient de la Dgesco, via la commission d'enquête de l'Assemblée nationale.
+- **Approximatif (9)** : a061, a070, a074, a077, a094, c014, c016, c017 et 140. Les écarts portent sur le périmètre ou la date : a061 compte des bâtiments, avec des données de 2022. a077 donne 12,0 % ou 13,0 % selon que l'on compte les contractuels.
+- **Trompeur (1)** : a068. Le recul de la France à PISA est réel, mais il est commun à l'ensemble de l'OCDE, et la cause « le temps » n'est établie par aucune source.
+- **Faux (1)** : a095. En 2005-2006, 64 % des enfants handicapés scolarisés l'étaient déjà dans des structures de l'Éducation nationale, et 32 % en médico-éducatif ou à l'hôpital.
+- **Invérifiable (6)** : a062, a063, a064, a065, a076 et c015. Je n'ai pas pu ouvrir les séries ou les tableaux nécessaires.
+
+**Incohérences et omissions (3)**
+1. Le total de 8,5 Md€ par an ne chiffre ni les AESH, ni les médecins scolaires, ni le point d'indice, ni les 32 heures de cours, ni le bac pro en quatre ans.
+2. Les 25 Md€ de prêts remboursables sont additionnés comme une dépense. Les 211 Md€ d'aides sont décrits comme des prêts à taux zéro, alors que le rapport du Sénat ne le dit pas.
+3. Le redéploiement de 3,5 Md€ de la défense n'arrive qu'en 2032, mais le tableau chiffre un coût dès 2027. Le financement de 2027 à 2031 n'est pas précisé.
+
+**Limites à garder en tête**
+- Plusieurs PDF officiels (DEPP, Cour des comptes, CAE, IPP) étaient illisibles, et quelques pages ont répondu 403 ou 503. Les extraits de a070, a095, c014 et 140 viennent donc de résumés de recherche et non de la page ouverte. Ceux de a094, a077 et a062/a064 viennent de la presse ou d'une reprise partielle. J'ai signalé le cas dans les explications concernées.
+- Pour a076 et c017, les montants du PLF 2024 (38 116 € et 39 318 €) restent introuvables. La moyenne de 38 717 € est arithmétiquement juste.
+- J'ai classé c015 en invérifiable faute de source à joindre, alors que l'arithmétique du tableau est cohérente. Elle est détaillée dans `realite`.
+
+TERMINÉ 18 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/roussel-pcf/ecole: 18/18 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

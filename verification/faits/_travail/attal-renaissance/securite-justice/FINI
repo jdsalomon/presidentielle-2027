@@ -1,0 +1,17 @@
+Les 21 éléments sont vérifiés et la validation finale passe sans erreur. f03 contenait les incohérences au lieu des éléments restants. Je l'ai donc remplacé par les 6 éléments manquants (a187, a189, a194, a195, a203, a211), et les incohérences sont maintenant dans f04.
+
+Quatre éléments se distinguent :
+- **a194 (trompeur)** : Gabriel Attal a déposé la proposition de loi le 15 octobre 2024, comme député, après son passage à Matignon. La loi du 23 juin 2025 a surtout supprimé la condition de cohabitation, car le texte précédent visait déjà « le père et la mère ».
+- **a195 (trompeur)** : le Conseil constitutionnel a censuré les articles 4, 5, 6, 7, 12 et 15, surtout sur la justice pénale des mineurs, et jugé conforme l'article 1er sur les parents. Je n'ai pas lu le contenu des articles 12 et 15 ; une disposition annexe sur les parents a pu être censurée.
+- **a203 (approximatif)** : des aménagements automatiques existent, mais le juge décide dans la plupart des cas. Seule la libération sous contrainte de plein droit n'en passe pas par lui. Les seuils viennent de sources secondaires.
+- **a211 (approximatif)** : Cassiopée est qualifié d'obsolescent par le Sénat (2022). Aucune source trouvée ne dit la même chose des fichiers d'antécédents.
+
+Pour a187 et a189, le verdict est approximatif. Sur a189, les sources consultées montrent une information préalable de la commune d'arrivée, mais pas de transmission d'un département à l'autre. Sur a187, la surpopulation est documentée (135,8 % de densité globale selon le Sénat), mais le lien causal avec les aménagements de peine ne l'est pas.
+
+Pour a187, l'extrait officiel sur « une sortie de prison sur deux liée à un aménagement » n'a pas pu être lu : le PDF du ministère est illisible. Je n'ai relevé que son titre dans les résultats de recherche.
+
+Dans f04, les 4 lignes sont une omission (coût des 3 000 recrutements absent du chiffrage) et trois incohérences. Les deux premières existaient déjà dans l'ancien f03. J'ai ajouté la troisième : la page présente la loi comme faite quand Gabriel Attal était Premier ministre, tout en parlant de censure.
+
+TERMINÉ 21 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/securite-justice: 21/21 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

@@ -1,0 +1,14 @@
+Les trois éléments sont vérifiés et le validateur final ne renvoie aucune erreur. Les trois verdicts sont « invérifiable », faute de périmètre ou de chiffrage indépendant, et j'ai relevé une omission.
+
+- **a003, croissance potentielle ×2** : invérifiable. La Banque de France et d'autres institutions estiment cette croissance entre 0,9 % et 1,2 % par an sur 2026-2028. La doubler reviendrait à viser environ 1,8 à 2,4 %. Le programme ne chiffre pas l'effet de ses mesures et je n'ai trouvé aucune estimation indépendante.
+- **a005, impôt unique « rente qui dort, pas l'entrepreneur »** : invérifiable. Tout dépend de l'assiette du nouvel impôt, que le programme ne précise pas. À titre de comparaison, l'IFI actuel exclut déjà l'immobilier professionnel (seuil de 1,3 M€, d'après service-public.gouv.fr).
+- **a006, 1 200 à 1 500 Md€ d'actifs publics** : invérifiable. Fin 2024, les administrations publiques détiennent environ 4 447 Md€ d'actifs bruts et 633 Md€ de valeur nette (Fipeco). La fourchette du candidat ne correspond à aucun de ces agrégats. Elle pourrait viser un sous-ensemble, mais le programme ne le définit pas.
+- **Omission** : le document annonce un déficit inférieur à 3 % en 2031. Il ne chiffre ni le rendement de l'impôt sur le patrimoine, ni le coût de la franchise de 1 M€ sur les transmissions, du livret universel et du basculement de plus de 200 Md€ de cotisations vers la CSG.
+
+Deux limites sur les sources. La page economie.gouv.fr était bloquée (403) et le PDF d'impots.gouv.fr n'était pas lisible. Pour l'IFI, l'extrait vient donc de service-public.gouv.fr, dans sa version anglaise. Pour a006, la valeur nette de 690 Md€ de l'Insee vient d'un résumé de recherche, pas d'une page ouverte. Les deux extraits de a006 viennent de la page Fipeco, et je les ai tous deux attribués à cette source.
+
+Les lignes sont dans `f01.jsonl` (3 éléments) et `f02.jsonl` (l'omission), sous `verification/faits/_travail/villepin-la-france-humaniste-NON-DECLARE/finances-publiques-fiscalite/`.
+
+TERMINÉ 3 éléments vérifiés, 1 incohérence
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste-NON-DECLARE/finances-publiques-fiscalite: 3/3 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

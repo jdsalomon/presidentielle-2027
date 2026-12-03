@@ -1,0 +1,15 @@
+Les sept éléments « transports » de Gabriel Attal ont chacun leur ligne de vérification, et le validateur final donne zéro erreur. Les lignes de a060, a061, a062 et c012 étaient déjà dans f01.jsonl, et j'ai écrit celles de a176, a177 et a178 dans f03.jsonl. Les deux omissions sont dans f02.jsonl et f04.jsonl.
+
+- **a060 (baisse de taxe générale) :** approximatif. Le coût élevé est confirmé par la remise carburant de 2022, mais l'Insee y mesure une baisse effective du prix à la pompe, de 10,8 % en moyenne.
+- **a061 (ruralité et véhicule) :** approximatif. L'Insee confirme près de 90 % des actifs ruraux en voiture pour aller travailler. L'absence totale d'alternative et le véhicule « outil de travail indispensable » ne sont pas mesurés.
+- **a062 (baisse de taxe qui profite aux plus aisés) :** approximatif. En euros, la remise de 2022 profite davantage aux plus aisés, mais en part du revenu c'est l'inverse. Le « toujours payée plus tard » n'est pas démontrable.
+- **a176 (E85 deux fois moins cher) :** approximatif. Au 23 novembre 2026, l'E85 est à 0,890 €/L contre 1,965 €/L pour le SP95-E10, soit un rapport de 2,2 au litre. Avec la surconsommation de 28 à 33 % d'un essai IFPEN pour l'Ademe, l'écart au kilomètre est d'environ 40 %. Je n'ai pas pu vérifier ce chiffre sur le site de l'Ademe.
+- **a177 (boîtier de conversion) :** approximatif. Le besoin d'un boîtier et son coût (600 à 1 200 € posé) sont confirmés par un site de la filière. La part de ménages qui hésitent à avancer cette somme n'est pas mesurée. Je n'ai pas ouvert l'arrêté du 30 novembre 2017 sur l'homologation.
+- **a178 (Ormuz) :** approximatif. L'Insee confirme que les prix des carburants ont flambé après le blocage du détroit. Le statut actuel du détroit n'est pas établi, et la partie sur la voiture électrique neuve n'a pas été vérifiée.
+- **c012 (aide ciblée aux professionnels) :** invérifiable. Le candidat ne donne ni montant, ni nombre de bénéficiaires, ni durée.
+
+Les deux omissions relèvent du chiffrage d'ensemble (a071). L'une porte sur l'aide aux professionnels (c012), l'autre sur les mesures boîtiers E85 et bonus voiture électrique d'occasion (a177, a178). Aucune n'a de coût ni de place visible dans les 150 Md€ d'économies.
+
+TERMINÉ 7 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/transports: 7/7 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

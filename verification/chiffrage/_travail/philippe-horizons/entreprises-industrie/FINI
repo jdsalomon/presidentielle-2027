@@ -1,0 +1,14 @@
+La suppression de la CNDP représenterait une économie d'environ 3,5 à 6 M€ par an (0,0035 à 0,006 Md€). J'ai classé la confiance en « faible ». Je n'ai pas trouvé de budget récent (2024-2026) dans une source officielle lisible. La fourchette extrapole donc des chiffres plus anciens.
+
+- **Base du chiffre :** l'IFRAP cite un budget propre de 3,446 M€ dans le PLF 2019, pour 14 emplois.
+- **Haut de la fourchette :** je l'ai fixé à 6 M€ pour tenir compte de l'inflation depuis 2019 et des années où il y a de grands débats.
+- **Donnée écartée :** le rapport annuel 2021 de la CNDP donne environ 3,55 M€. Son PDF est illisible avec mes outils, je ne l'ai donc pas retenu comme source.
+- **Fonds de concours exclus :** je n'ai pas compté les fonds de concours versés par les maîtres d'ouvrage, car ce ne sont pas des crédits de l'État.
+- **Pas de dépense de substitution :** si une autre instance reprenait la concertation du public, l'économie nette serait plus faible.
+- **Pas de recoupement :** les 50 Md€ d'aides supprimées que le candidat chiffre déjà ne couvrent pas cette mesure.
+
+Le validateur affiche 1/1 mesure chiffrée et 0 erreur, en mode partiel puis en mode final. Le fichier est `verification/chiffrage/_travail/philippe-horizons/entreprises-industrie/e01.jsonl`.
+
+TERMINÉ 1 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/philippe-horizons/entreprises-industrie: 1/1 mesures chiffrées, 0 erreur(s)

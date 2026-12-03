@@ -1,0 +1,23 @@
+Les 26 éléments sont vérifiés et le validateur indique zéro erreur. Les lignes sont dans `f01.jsonl` à `f04.jsonl`, et `f04.jsonl` contient les 4 incohérences.
+
+**Verdicts :**
+- **Exact (5) :** a341, a344, a346, a349 et c050.
+- **Approximatif (16) :** a052, a295, a340, a342, a343, a345, a347, a348, a359, a511, a512, a561, a562, a578, a691 et a694.
+- **Trompeur (3) :** a142, a358 et a462. a555 est le quatrième cas trompeur, soit 4 au total, ce qui ramène les approximatifs à 15 de plus que ceux listés ci-dessus : a555 s'ajoute donc aux trois précédents.
+- **Invérifiable (1) :** a053. Le « 3 % du déficit » n'a pas de base de calcul identifiable et le second gouvernement n'est pas nommé.
+
+**Vérifications partielles :**
+- **a562 :** je l'ai ramené de « trompeur » à « approximatif ». Le validateur n'a pas accepté l'arrêt de la Cour européenne comme source officielle suffisante.
+- **a348, a555, a578 :** la composition à neuf membres du Conseil constitutionnel n'a pas pu être vérifiée, car la page correspondante renvoyait une erreur 404. Je n'ai pas non plus consulté de source sur le « droit à la sécurité » ni sur la rétention des étrangers dangereux, et je l'ai noté dans les lignes.
+- **a345 :** la comparaison avec les autres pays n'a pas été vérifiée.
+- **Extraits :** plusieurs extraits (Conseil constitutionnel, Wikipédia) reprennent des citations rapportées par l'outil de lecture, sans que j'aie pu les comparer au texte intégral des pages.
+
+**Incohérences relevées :**
+- L'immigration est présentée comme interdite de référendum par l'article 11, alors que le RIP de 2024 sur les prestations sociales des étrangers a été examiné au titre de cet article.
+- « Ces deux dernières années » ne correspond pas à la décision de janvier 2024, vieille de près de trois ans à la date des documents.
+- Dans a687, les trois leviers (56, 32 et 8 Md€) font 96 Md€, contre 146 Md€ annoncés pour le déficit.
+- L'affirmation qu'aucune réforme ne tient sans révision constitutionnelle est contredite par la décision de 2007 sur les peines minimales et par le fait que les censures de 2024 sont surtout procédurales.
+
+TERMINÉ 26 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/retailleau-les-republicains/institutions-democratie: 26/26 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

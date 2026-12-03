@@ -1,0 +1,455 @@
+{
+ "positions": [
+  {
+   "sujet": "ric",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Référendum citoyen sur pétition",
+   "position": "Créer un référendum citoyen sur pétition d'une proportion significative d'électeurs validée par le Conseil constitutionnel, dans le périmètre de l'article 11 et hors révision constitutionnelle, avec un processus de consentement éclairé d'au moins un an avant le scrutin.",
+   "mesures": [
+    "villepin-la-france-humaniste-082"
+   ]
+  },
+  {
+   "sujet": "referendum-usage",
+   "candidat": "attal-renaissance",
+   "valeur": "Journée référendaire annuelle",
+   "position": "Instaurer chaque année à date fixe une journée référendaire avec plusieurs questions à choix multiples sur les grands choix, alléger les seuils du référendum local, et soumettre à référendum une réforme institutionnelle et l'interdiction des réseaux sociaux aux moins de 15 ans.",
+   "mesures": [
+    "attal-renaissance-062",
+    "attal-renaissance-119",
+    "attal-renaissance-120",
+    "attal-renaissance-203"
+   ]
+  },
+  {
+   "sujet": "referendum-usage",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Référendums réguliers après débat éclairé",
+   "position": "Organiser des référendums réguliers précédés d'un débat éclairé d'une année complète (experts, convention citoyenne, conférence sociale, débat parlementaire), notamment pour la réforme des retraites avec référendum après avril 2028.",
+   "mesures": [
+    "villepin-la-france-humaniste-018",
+    "villepin-la-france-humaniste-185"
+   ]
+  },
+  {
+   "sujet": "participation",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Participation citoyenne à la loi",
+   "position": "Simplifier la fabrique de la loi, à commencer par les textes budgétaires, et l'enrichir par la participation des citoyens.",
+   "mesures": [
+    "cazeneuve-la-convention-042"
+   ]
+  },
+  {
+   "sujet": "participation",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Assemblées et conventions citoyennes",
+   "position": "Intégrer conventions citoyennes, conférences d'experts et conférences sociales sur un an dans les grandes décisions (référendums, retraites, Livre Blanc de l'immigration) avant débat parlementaire.",
+   "mesures": [
+    "villepin-la-france-humaniste-018",
+    "villepin-la-france-humaniste-058",
+    "villepin-la-france-humaniste-185"
+   ]
+  },
+  {
+   "sujet": "petition",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Pétition menant à un référendum",
+   "position": "Une pétition d'une proportion significative d'électeurs, validée par le Conseil constitutionnel, déclenche un référendum citoyen après un processus de consentement éclairé d'au moins un an.",
+   "mesures": [
+    "villepin-la-france-humaniste-082"
+   ]
+  },
+  {
+   "sujet": "president-pouvoirs",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Président impulseur via conseils et chantiers",
+   "position": "Créer quatre conseils réguliers, étendre le domaine réservé à l'Outre-mer, la culture et l'IA, installer cinq chantiers présidentiels pilotés à l'Élysée, et s'adresser au Congrès à Versailles pour fixer le cadre et la méthode.",
+   "mesures": [
+    "villepin-la-france-humaniste-013",
+    "villepin-la-france-humaniste-014",
+    "villepin-la-france-humaniste-015",
+    "villepin-la-france-humaniste-017"
+   ]
+  },
+  {
+   "sujet": "mandat-presidentiel",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Septennat",
+   "position": "Rétablir le septennat pour rendre au Président sa hauteur d'arbitre et son rôle de garant du pacte républicain.",
+   "mesures": [
+    "cazeneuve-la-convention-038"
+   ]
+  },
+  {
+   "sujet": "executif-parlement",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Discipline sur le 49.3 et responsabilité du Premier ministre",
+   "position": "Le Premier ministre engage systématiquement sa responsabilité devant le Parlement dès son entrée en fonction, et une discipline est instaurée sur le 49.3, les ordonnances et les procédures accélérées.",
+   "mesures": [
+    "cazeneuve-la-convention-039",
+    "cazeneuve-la-convention-040"
+   ]
+  },
+  {
+   "sujet": "executif-parlement",
+   "candidat": "attal-renaissance",
+   "valeur": "Démission automatique si dérive budgétaire",
+   "position": "Imposer la démission automatique du Premier ministre et de son gouvernement si la trajectoire budgétaire dérive trois années consécutives, hors crise majeure.",
+   "mesures": [
+    "attal-renaissance-191"
+   ]
+  },
+  {
+   "sujet": "executif-parlement",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Gouvernement de compromis par les groupes",
+   "position": "Après adresse au Congrès, le groupe ou l'intergroupe le plus important issu de 2024 a quinze jours pour former un gouvernement de compromis ; en cas d'échec, le deuxième groupe, puis retour aux urnes.",
+   "mesures": [
+    "villepin-la-france-humaniste-017"
+   ]
+  },
+  {
+   "sujet": "pouvoirs-parlement",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Discipline sur 49.3, ordonnances et procédures accélérées",
+   "position": "Instaurer une discipline sur le 49.3, les ordonnances et les procédures accélérées, employés au-delà de toute raison par les majorités successives.",
+   "mesures": [
+    "cazeneuve-la-convention-040"
+   ]
+  },
+  {
+   "sujet": "pouvoirs-parlement",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Commission d'enquête sur les comptes publics",
+   "position": "Constituer une commission d'enquête exceptionnelle sur la dégradation des comptes publics depuis dix ans pour élucider les responsabilités politiques.",
+   "mesures": [
+    "villepin-la-france-humaniste-003"
+   ]
+  },
+  {
+   "sujet": "scrutin-legislatives",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Proportionnelle partielle",
+   "position": "Introduire une dose de proportionnelle aux élections législatives.",
+   "mesures": [
+    "cazeneuve-la-convention-041"
+   ]
+  },
+  {
+   "sujet": "senat-parlementaires",
+   "candidat": "attal-renaissance",
+   "valeur": "Réduire le nombre de parlementaires",
+   "position": "Ramener les députés de 577 à 350 et les sénateurs de 348 à 200, pour plusieurs centaines de millions d'euros d'économies par an, dans une réforme soumise aux Français.",
+   "mesures": [
+    "attal-renaissance-222"
+   ]
+  },
+  {
+   "sujet": "cese-ceser",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "CESE transformé en Assemblée du Futur",
+   "position": "Transformer le CESE en Assemblée du Futur, représentant les intérêts de long terme et articulée avec le Haut-Commissariat au Plan et ses déclinaisons régionales.",
+   "mesures": [
+    "villepin-la-france-humaniste-253"
+   ]
+  },
+  {
+   "sujet": "vote-blanc",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Nouvelle élection si 50 % de votes blancs",
+   "position": "Comptabiliser le vote blanc ; à hauteur de 50 %, il oblige à organiser une nouvelle élection.",
+   "mesures": [
+    "villepin-la-france-humaniste-084"
+   ]
+  },
+  {
+   "sujet": "vote-16-ans",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Vote à 16 ans",
+   "position": "Abaisser le droit de vote à 16 ans, avec modules de formation civique et vote des 16-18 ans dans leur établissement scolaire.",
+   "mesures": [
+    "villepin-la-france-humaniste-083"
+   ]
+  },
+  {
+   "sujet": "vote-obligatoire",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Obligation de vote sans sanctions",
+   "position": "Formuler le principe de l'obligation de vote, sans sanctions, avec comptabilisation du vote blanc.",
+   "mesures": [
+    "villepin-la-france-humaniste-084"
+   ]
+  },
+  {
+   "sujet": "pantouflage",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Encadrer le pantouflage",
+   "position": "Créer un pouvoir autonome de sanction administrative de la HATVP pour certaines mobilités irrégulières.",
+   "mesures": [
+    "villepin-la-france-humaniste-069"
+   ]
+  },
+  {
+   "sujet": "justice-independance",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Indépendance de la justice",
+   "position": "Reconnaître l'indépendance de la justice et protéger les magistrats contre les intimidations.",
+   "mesures": [
+    "cazeneuve-la-convention-044"
+   ]
+  },
+  {
+   "sujet": "justice-independance",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Procureur général de la Nation élu",
+   "position": "Élire un Procureur Général de la Nation au suffrage universel indirect pour 6 ans, indépendant de l'exécutif et en charge de la politique pénale.",
+   "mesures": [
+    "villepin-la-france-humaniste-026"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Refonder la territorialité de la République",
+   "position": "Refonte majeure clarifiant qui fait quoi et confiant aux territoires une part significative des décisions qui les concernent.",
+   "mesures": [
+    "cazeneuve-la-convention-051"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Régions chargées de l'aménagement du territoire",
+   "position": "Confier l'aménagement du territoire, y compris les permis d'installation d'activités, aux régions appuyées par une DATAR régionale.",
+   "mesures": [
+    "villepin-la-france-humaniste-089"
+   ]
+  },
+  {
+   "sujet": "communes-epci",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Dialogue régulier avec les maires",
+   "position": "Créer un Conseil des communes mensuel par rotation départementale pour dialoguer avec l'Élysée, et une Assemblée générale annuelle des Maires consultée sur les enjeux législatifs et budgétaires.",
+   "mesures": [
+    "villepin-la-france-humaniste-088"
+   ]
+  },
+  {
+   "sujet": "competences-locales",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Plus de décentralisation",
+   "position": "Refondre la territorialité pour clarifier qui fait quoi et confier aux territoires une part significative des décisions qui les concernent.",
+   "mesures": [
+    "cazeneuve-la-convention-051"
+   ]
+  },
+  {
+   "sujet": "competences-locales",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Autonomie fiscale et régions renforcées",
+   "position": "Affecter entièrement aux collectivités la nouvelle taxe sur le foncier nu avec modulation des taux (une compétence, une collectivité, un impôt voté localement) et confier l'aménagement du territoire aux régions.",
+   "mesures": [
+    "villepin-la-france-humaniste-085",
+    "villepin-la-france-humaniste-089"
+   ]
+  },
+  {
+   "sujet": "outre-mer-corse",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Évolution institutionnelle jusqu'à l'autonomie si souhaitée",
+   "position": "Affirmer la possibilité d'évolution institutionnelle des outre-mer jusqu'à l'autonomie si les populations le souhaitent, nommer un secrétaire général aux outre-mer à l'Élysée et rétablir le consensus en Nouvelle-Calédonie avec un État facilitateur neutre.",
+   "mesures": [
+    "villepin-la-france-humaniste-092",
+    "villepin-la-france-humaniste-094",
+    "villepin-la-france-humaniste-095"
+   ]
+  },
+  {
+   "sujet": "reforme-ue",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Supprimer l'unanimité",
+   "position": "Mettre fin à la règle de l'unanimité au profit des décisions à la majorité.",
+   "mesures": [
+    "cazeneuve-la-convention-119"
+   ]
+  },
+  {
+   "sujet": "reforme-ue",
+   "candidat": "attal-renaissance",
+   "valeur": "États-Unis d'Europe avec noyau de pays volontaires",
+   "position": "Bâtir dès le premier jour les États-Unis d'Europe avec un noyau de pays volontaires, un Parlement des députés européens participants, un président élu au suffrage universel et une Europe des coalitions dépassant l'unanimité.",
+   "mesures": [
+    "attal-renaissance-223",
+    "attal-renaissance-228",
+    "attal-renaissance-229",
+    "attal-renaissance-231"
+   ]
+  },
+  {
+   "sujet": "reforme-ue",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Pacte de souveraineté européen",
+   "position": "Conclure un Pacte de souveraineté créant un conseil de sécurité européen avec cinq pays (dont Allemagne, Espagne, Italie, Pologne), votant en commun sur la souveraineté avec minorité de blocage si deux le demandent.",
+   "mesures": [
+    "villepin-la-france-humaniste-096"
+   ]
+  },
+  {
+   "sujet": "regle-or",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Règle d'or sociale",
+   "position": "Rapport du Gouvernement au Parlement dès dégradation des comptes avec avis du Haut Conseil des finances publiques, et loi annuelle d'approbation des comptes sociaux distincte du budget de l'État.",
+   "mesures": [
+    "cazeneuve-la-convention-036",
+    "cazeneuve-la-convention-037"
+   ]
+  },
+  {
+   "sujet": "regle-or",
+   "candidat": "attal-renaissance",
+   "valeur": "Règle d'or constitutionnelle",
+   "position": "Inscrire dans la Constitution, par référendum, une règle d'or : déficit sous 3 % avant 2032, Sécurité sociale à l'équilibre en 2032, zéro déficit public en 2037 ; démission automatique du gouvernement si dérive trois ans de suite.",
+   "mesures": [
+    "attal-renaissance-188",
+    "attal-renaissance-191"
+   ]
+  },
+  {
+   "sujet": "regle-or",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Loi organique pluriannuelle sur les déficits",
+   "position": "Fixer par loi organique une trajectoire de déficits sur cinq ans s'imposant aux lois de finances, dérogeable aux 3/5, et exiger les trois cinquièmes pour créer un impôt ou une niche.",
+   "mesures": [
+    "villepin-la-france-humaniste-001",
+    "villepin-la-france-humaniste-232"
+   ]
+  },
+  {
+   "sujet": "constitution-droits",
+   "candidat": "attal-renaissance",
+   "valeur": "Responsabilité des parents",
+   "position": "Faire évoluer le cadre constitutionnel pour tenir les deux parents responsables des actes de leurs enfants mineurs.",
+   "mesures": [
+    "attal-renaissance-219"
+   ]
+  },
+  {
+   "sujet": "constitution-droits",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Droits sociaux, écologiques et égalité",
+   "position": "Inscrire la neutralité carbone 2050 et 2 t éqCO2 par habitant, une Charte des droits sociaux et l'égalité réelle femmes-hommes à l'article 1er.",
+   "mesures": [
+    "villepin-la-france-humaniste-006",
+    "villepin-la-france-humaniste-175",
+    "villepin-la-france-humaniste-219",
+    "villepin-la-france-humaniste-246"
+   ]
+  },
+  {
+   "sujet": "immigration-constitution",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Loi de programmation après conférence de consentement",
+   "position": "Livre Blanc issu d'une conférence de consentement d'un an, puis loi de programmation pluriannuelle de l'immigration avec objectifs annuels glissants par catégorie.",
+   "mesures": [
+    "villepin-la-france-humaniste-058"
+   ]
+  },
+  {
+   "sujet": "social-entreprise",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Loi annuelle d'approbation des comptes sociaux",
+   "position": "Voter chaque année une loi d'approbation des comptes sociaux, distincte du budget de l'État.",
+   "mesures": [
+    "cazeneuve-la-convention-037"
+   ]
+  },
+  {
+   "sujet": "social-entreprise",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Rôle renforcé des partenaires sociaux",
+   "position": "Sanctuariser dans la Constitution un périmètre réservé aux partenaires sociaux (durée du travail, salaires, SMIC) et mener la réforme des retraites par un processus de consensus d'un an.",
+   "mesures": [
+    "villepin-la-france-humaniste-175",
+    "villepin-la-france-humaniste-176",
+    "villepin-la-france-humaniste-177",
+    "villepin-la-france-humaniste-185"
+   ]
+  },
+  {
+   "sujet": "transparence",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Commission d'enquête sur les comptes publics",
+   "position": "Constituer une commission d'enquête exceptionnelle sur la dégradation des comptes publics depuis dix ans et dresser un état des lieux réaliste des budgets effectifs.",
+   "mesures": [
+    "villepin-la-france-humaniste-003"
+   ]
+  },
+  {
+   "sujet": "gouvernance-ecologique",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Objectifs constitutionnels et défenseur des communs",
+   "position": "Inscrire dans la Constitution la neutralité carbone 2050 et 2 t éqCO2 par habitant, et nommer un défenseur des communs (eau, air, sol, sous-sol, mers).",
+   "mesures": [
+    "villepin-la-france-humaniste-006",
+    "villepin-la-france-humaniste-285"
+   ]
+  },
+  {
+   "sujet": "defenseurs",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Défenseur des biens communs",
+   "position": "Nommer un défenseur des communs et engager leur définition juridique et l'encadrement de l'activité économique et de la juridiction des communs.",
+   "mesures": [
+    "villepin-la-france-humaniste-285"
+   ]
+  },
+  {
+   "sujet": "simplification",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Simplifier la fabrique de la loi",
+   "position": "Simplifier la fabrique de la loi, à commencer par les textes budgétaires, et l'enrichir par la participation des citoyens.",
+   "mesures": [
+    "cazeneuve-la-convention-042"
+   ]
+  },
+  {
+   "sujet": "nominations",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Gouvernement provisoire de la République",
+   "position": "Nommer dès la passation de pouvoir un gouvernement provisoire resserré de personnalités expérimentées, et élire un Procureur Général de la Nation au suffrage indirect pour 6 ans.",
+   "mesures": [
+    "villepin-la-france-humaniste-016",
+    "villepin-la-france-humaniste-026"
+   ]
+  },
+  {
+   "sujet": "redevabilite",
+   "candidat": "attal-renaissance",
+   "valeur": "Démission automatique si dérive budgétaire",
+   "position": "Démission automatique du Premier ministre et du gouvernement si la trajectoire budgétaire dérive trois années consécutives, hors crise majeure.",
+   "mesures": [
+    "attal-renaissance-191"
+   ]
+  },
+  {
+   "sujet": "redevabilite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Chantiers présidentiels avec rapport annuel",
+   "position": "Installer cinq chantiers présidentiels pilotés à l'Élysée, soumis à un objectif de résultat et à un rapport annuel.",
+   "mesures": [
+    "villepin-la-france-humaniste-015"
+   ]
+  },
+  {
+   "sujet": "parite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Égalité réelle dans la Constitution",
+   "position": "Inscrire l'égalité réelle entre femmes et hommes et l'égalité salariale à l'article 1er de la Constitution, dans un plan « Sororité » de niveau présidentiel.",
+   "mesures": [
+    "villepin-la-france-humaniste-219",
+    "villepin-la-france-humaniste-246"
+   ]
+  }
+ ]
+}

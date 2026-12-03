@@ -1,0 +1,13 @@
+Les deux lignes sont écrites (`e01.jsonl` et `e02.jsonl`), et le validateur passe à zéro erreur. Seule la première mesure est chiffrée : la 091 est classée inestimable.
+
+- **084 (âge à 65 ans, durée à 45 ans) : économie de 8,4 à 12 Md€ par an, confiance faible.**
+  - La borne basse vient de la Cour des comptes (février 2025). Un an de recul de l'âge légal, de 64 à 65 ans, améliorerait le solde du système de retraites de 8,4 Md€ à l'horizon 2045. J'ai recopié la phrase depuis Public Sénat, faute d'avoir pu lire le PDF.
+  - La borne haute vient de Fipeco, qui cite la direction générale du Trésor : 0,4 point de PIB au bout de 5 ans pour l'ensemble des administrations publiques, soit environ 12 Md€. Ce passage en euros est mon ordre de grandeur, avec un PIB proche de 3 000 Md€ que je n'ai pas sourcé.
+  - L'effet propre de la durée de cotisation (de 43 à 45 ans) n'est pas chiffré à part. La fourchette est donc probablement basse. Une source (non ouverte) donne 5,2 Md€ en 2035 pour un an de durée en plus ; je ne l'ai pas citée.
+- **091 (emploi des seniors, retraite progressive, cumul emploi-retraite) : inestimable.** Le programme ne donne aucun dispositif, public visé, montant ni calendrier. J'ai noté dans le fichier ce qu'il faudrait préciser.
+
+Les objectifs d'ensemble a008, a009 et a010 n'ont pas été revérifiés, comme demandé.
+
+TERMINÉ 1 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/philippe-horizons/retraites: 2/2 mesures chiffrées, 0 erreur(s)

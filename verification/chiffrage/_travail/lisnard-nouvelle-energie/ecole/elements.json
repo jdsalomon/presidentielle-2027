@@ -1,0 +1,33 @@
+{
+ "unite": "lisnard-nouvelle-energie/ecole",
+ "a_chiffrer": [
+  {
+   "ref": "lisnard-nouvelle-energie-109",
+   "texte": "[lisnard-nouvelle-energie-109] Augmenter de 20 % les rémunérations des enseignants en cinq ans, conditionnée à une réorganisation profonde — Autonomie accrue, présence renforcée dans l'établissement, formation continue obligatoire, évaluation régulière. | chiffres donnés : 20 % % (cible) ; cinq ans ans (duree) | échéance : en cinq ans | incidence estimée : depense | où : corpus/4-droite/lisnard-nouvelle-energie/pages/education.md (https://www.unenouvelleenergie.fr/notre-programme/education/) ; corpus/4-droite/lisnard-nouvelle-energie/pages/generer-un-renouveau-civique.md (https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-112",
+   "texte": "[lisnard-nouvelle-energie-112] Développer les bourses sociales et au mérite pour garantir le libre choix de l'école | incidence estimée : depense | où : corpus/4-droite/lisnard-nouvelle-energie/pages/generer-un-renouveau-civique.md (https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-116",
+   "texte": "[lisnard-nouvelle-energie-116] Faire de l'Éducation Artistique et Culturelle une réalité tout au long de la scolarité, structurée autour d'un répertoire national de grandes œuvres de l'esprit | incidence estimée : depense | où : corpus/4-droite/lisnard-nouvelle-energie/pages/generer-un-renouveau-civique.md (https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-121",
+   "texte": "[lisnard-nouvelle-energie-121] Développer les internats d'excellence et créer des externats d'excellence — Les externats offriraient les mêmes conditions d'encadrement et d'infrastructures que les internats, pour des élèves qui rentrent chez eux le soir. Aujourd'hui : 307 établissements labellisés, environ 30 000 places. | chiffres donnés : 307 établissements labellisés (reference) ; 30 000 places (reference) | incidence estimée : depense | où : corpus/4-droite/lisnard-nouvelle-energie/pages/generer-un-renouveau-civique.md (https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-122",
+   "texte": "[lisnard-nouvelle-energie-122] Renforcer les lycées professionnels et les CFA, liés étroitement aux entreprises et aux besoins de l'économie locale, avec ouverture ou fermeture des formations décidée au niveau local — Développement massif de l'apprentissage ; lycées professionnels et CFA mis en cohérence. | incidence estimée : depense | où : corpus/4-droite/lisnard-nouvelle-energie/pages/education.md (https://www.unenouvelleenergie.fr/notre-programme/education/) ; corpus/4-droite/lisnard-nouvelle-energie/pages/generer-un-renouveau-civique.md (https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-123",
+   "texte": "[lisnard-nouvelle-energie-123] Créer des classes d'excellence en mathématiques et en sciences dans chaque académie | incidence estimée : depense | où : corpus/4-droite/lisnard-nouvelle-energie/pages/education.md (https://www.unenouvelleenergie.fr/notre-programme/education/)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-167",
+   "texte": "[lisnard-nouvelle-energie-167] Contrôler les écoles hors contrat | incidence estimée : depense | où : corpus/4-droite/lisnard-nouvelle-energie/pages/securite.md (https://www.unenouvelleenergie.fr/notre-programme/securite/)"
+  }
+ ]
+}

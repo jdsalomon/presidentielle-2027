@@ -1,0 +1,33 @@
+{
+ "unite": "legendre-a-nous-maintenant/institutions-democratie",
+ "a_examiner": [
+  {
+   "ref": "institutions-democratie/ric",
+   "position": "Permet au peuple de proposer des textes de référendum dont le résultat devient loi, sur signatures ; modifie la Constitution pour officialiser le RIC."
+  },
+  {
+   "ref": "institutions-democratie/referendum-usage",
+   "position": "Instaure le RIG à l'initiative du Président, sur trois niveaux (1 million tirés au sort, 10 millions tirés au sort, ou référendum général), sans limite annuelle, dont le résultat est intégré dans la loi."
+  },
+  {
+   "ref": "institutions-democratie/participation",
+   "position": "Une Assemblée citoyenne élue hors des partis propose les efforts budgétaires, soumis à référendum avant application."
+  },
+  {
+   "ref": "institutions-democratie/reforme-ue",
+   "position": "Supprime la règle de l'unanimité au sein de l'UE."
+  },
+  {
+   "ref": "institutions-democratie/executif-parlement",
+   "position": "Met fin au 49.3 et aux marchandages au sein des Assemblées."
+  },
+  {
+   "ref": "institutions-democratie/nature-regime",
+   "position": "Souhaite la disparition des partis politiques."
+  },
+  {
+   "ref": "institutions-democratie/regle-or",
+   "position": "Une Assemblée citoyenne élue hors des partis propose les efforts budgétaires, soumis à référendum avant application."
+  }
+ ]
+}

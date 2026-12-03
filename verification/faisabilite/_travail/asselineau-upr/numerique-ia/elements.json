@@ -1,0 +1,37 @@
+{
+ "unite": "asselineau-upr/numerique-ia",
+ "a_examiner": [
+  {
+   "ref": "numerique-ia/industrie-numerique",
+   "position": "Investit dans la production de composants électroniques de haut niveau en France."
+  },
+  {
+   "ref": "numerique-ia/taxation-numerique",
+   "position": "Taxe les GAFAM sur leurs profits réalisés sur le marché français, sous peine d'exclusion."
+  },
+  {
+   "ref": "numerique-ia/surveillance",
+   "position": "Propose l'interdiction constitutionnelle de toute surveillance généralisée (QR code, passe, Digital ID Wallet) et consacre la neutralité du net."
+  },
+  {
+   "ref": "numerique-ia/logiciels-libres",
+   "position": "Accompagne administrations et entreprises publiques vers des solutions informatiques françaises ou libres."
+  },
+  {
+   "ref": "numerique-ia/ecrans-mineurs",
+   "position": "Réduit très fortement le rôle des écrans à l'école et au collège, limités aux cours où ils sont strictement nécessaires."
+  },
+  {
+   "ref": "numerique-ia/dependance-gafam",
+   "position": "Investit dans l'éclosion d'acteurs numériques capables de casser le monopole des GAFAM."
+  },
+  {
+   "ref": "numerique-ia/democratie-numerique",
+   "position": "Interdit les machines à voter et tout logiciel étranger dans la centralisation des résultats, dès le début du mandat."
+  },
+  {
+   "ref": "numerique-ia/neutralite-net",
+   "position": "Consacre la neutralité du net par la loi, interdit la censure des plateformes hors cadre légal et fait reconnaître leur rôle de service public."
+  }
+ ]
+}

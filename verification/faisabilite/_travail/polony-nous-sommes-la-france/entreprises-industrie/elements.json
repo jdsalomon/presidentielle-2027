@@ -1,0 +1,21 @@
+{
+ "unite": "polony-nous-sommes-la-france/entreprises-industrie",
+ "a_examiner": [
+  {
+   "ref": "entreprises-industrie/reindustrialisation",
+   "position": "Redonne à la France sa puissance industrielle d'ici dix ans et produit les machines et technologies dont dépend sa souveraineté."
+  },
+  {
+   "ref": "entreprises-industrie/etat-strategue",
+   "position": "Fait de l'État un stratège qui planifie les investissements essentiels et protège infrastructures et filières vitales."
+  },
+  {
+   "ref": "entreprises-industrie/aides-publiques",
+   "position": "Oriente l'argent public vers ceux qui investissent, forment et produisent en France."
+  },
+  {
+   "ref": "entreprises-industrie/medicament",
+   "position": "Produit en France les médicaments essentiels d'ici dix ans."
+  }
+ ]
+}

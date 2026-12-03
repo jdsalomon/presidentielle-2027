@@ -1,0 +1,18 @@
+Les 6 éléments sont vérifiés et le validateur final ne signale aucune erreur. Les lignes sont dans `f01.jsonl` et les incohérences dans `f02.jsonl`.
+
+| Réf. | Verdict | Résumé |
+|---|---|---|
+| a011 | approximatif | En 2020, un professeur des écoles débutant touchait 1,5 SMIC contre 1,8 en 1990 (Sénat, données DEPP). Rien d'officiel trouvé pour les années 1970. Le chiffre de 1 500 € ne vaut que pour un débutant. |
+| a012 | approximatif | Selon l'Insee, sur le PIB par habitant en parité de pouvoir d'achat, la France est 8ᵉ sur 11 en 2021 et en 2025, et 9ᵉ seulement en 2022. Le candidat ne précise pas l'indicateur. |
+| a013 | approximatif | Eurydice 2024/25 donne 66 461 € en Allemagne et 34 945 € en France. L'OCDE 2023 donne 77 905 et 37 720 USD. Le rapport est d'environ 2,1 dans chaque source. |
+| a014 | exact | L'article L231-14 donne 3 députés, 3 sénateurs, 2 membres du CESE et 10 personnalités nommées par le ministre. Le président et le vice-président relèvent de la partie réglementaire, que je n'ai pas pu consulter. |
+| a017 | invérifiable | L'indicateur DEPP ne montre pas de hausse du harcèlement, mais les séries ne sont pas comparables après 2024. L'impuissance des adultes ne se mesure par aucun indicateur trouvé. |
+| c005 | approximatif | Environ 2,7 Md€ par an si tous les élèves de collège et de lycée en bénéficient (5,48 millions × 500 €). Le programme ne donne aucun coût total. |
+
+- **Limites des sources :** je n'ai pas pu ouvrir les PDF de la DEPP ni la page sur le salaire 2021. Les chiffres harcèlement et effectifs viennent donc d'articles de presse qui relaient la DEPP. Le salaire net moyen 2021 (2 590 €) vient d'un résumé de recherche et n'est pas cité dans les extraits.
+- **Incohérence (a011) :** 1 500 € pour 1,4 SMIC et 3 000 F pour 1,95 SMIC supposent deux SMIC différents. Le « au moins 2 181 euros » du texte ne correspond à aucun des deux.
+- **Omission (a011, c005) :** la revalorisation des salaires et l'aide de 500 € par élève n'ont ni coût total ni financement dans le passage examiné.
+
+TERMINÉ 6 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/lassalle-resistons/ecole: 6/6 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

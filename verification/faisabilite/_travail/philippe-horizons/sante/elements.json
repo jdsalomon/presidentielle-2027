@@ -1,0 +1,33 @@
+{
+ "unite": "philippe-horizons/sante",
+ "a_examiner": [
+  {
+   "ref": "sante/hopital-capacites",
+   "position": "Construit un deuxième hôpital de plein exercice à Combani, à Mayotte, avec maternité, médecine et chirurgie."
+  },
+  {
+   "ref": "sante/prevention",
+   "position": "Mieux dépenser grâce à la prévention et aux transformations technologiques, et former tous les Français aux premiers secours."
+  },
+  {
+   "ref": "sante/sante-scolaire-jeunes",
+   "position": "Renforce la santé à l'école : tiers de confiance, conseils et meilleure détection en santé mentale."
+  },
+  {
+   "ref": "sante/sante-mentale",
+   "position": "Renforce la santé à l'école : tiers de confiance, conseils et meilleure détection en santé mentale."
+  },
+  {
+   "ref": "sante/arrets-maladie",
+   "position": "Instaure trois jours de carence pour tous, public comme privé, et renforce les contrôles contre la fraude aux arrêts."
+  },
+  {
+   "ref": "sante/economies-assurance-maladie",
+   "position": "Ne diminue pas les dépenses de santé mais les optimise par la prévention et les transformations technologiques."
+  },
+  {
+   "ref": "sante/outre-mer",
+   "position": "Construit un deuxième hôpital de plein exercice à Combani, à Mayotte."
+  }
+ ]
+}

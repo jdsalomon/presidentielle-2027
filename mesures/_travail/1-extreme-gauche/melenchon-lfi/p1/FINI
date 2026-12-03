@@ -1,0 +1,20 @@
+TERMINÉ 777 mesures
+
+Les 27 fichiers (`01.jsonl` à `27.jsonl`, 40 mesures au plus chacun) sont dans `mesures/_travail/1-extreme-gauche/melenchon-lfi/p1/`. Le validateur donne 0 erreur et 0 avertissement. Les ids vont de `melenchon-lfi-001` à `melenchon-lfi-777`.
+
+- **Numéros officiels** : ni le document budgétaire ni le livre ne numérotent leurs mesures, donc `numero_officiel` vaut `null` partout et le validateur n'a aucun numéro à signaler.
+- **Fichiers sans mesure propre** : `00-sommaire.md` est une table des matières vide. Les présentations des parties 1 à 4 sont des textes de cadrage. Celle de la partie 5 ne sert que de source supplémentaire à la mesure sur l'Assemblée constituante (`melenchon-lfi-073`).
+- **Pages** : les fichiers du livre sont des pages web, donc `page: null`. Le document sur les comptes publics cite ses vrais numéros `[page N]`.
+- **Doublons fusionnés** : une mesure présente à plusieurs endroits n'a qu'une ligne avec toutes ses sources. C'est le cas notamment du SMIC à 1 700 €, du point d'indice, de la retraite à 60 ans, de la taxe Zucman, du pôle public bancaire, de la BCE, de la garantie d'autonomie des jeunes, de la règle verte et des 700 000 rénovations par an.
+- **Choix de découpage** :
+  - Certaines mesures partiellement recoupées sont restées séparées, par exemple la CVAE rétablie (`038`) face à la CVAE remplacée (`252`), ou la cantine gratuite (`014`) face à la gratuité scolaire élargie (`530`).
+  - Les mesures clés du livre qui ne sont qu'un titre général (« Planifier l'adaptation… », « Faire passer la santé d'abord ») ne font pas de ligne propre. Elles sont rattachées à leurs puces, ou marquées `intention` quand elles se suffisent.
+  - La puce sur les ZFE, `melenchon-lfi-156`, est un moratoire « dans leur conception actuelle ».
+- **Idée non retenue** : le relèvement du plafond du livret A à 30 000 €, que le document attribue au président de la CDC et non au candidat.
+- **Doute sur le contenu** : le document budgétaire parle d'investir 10 Md€ « dès 2026 » (`melenchon-lfi-027`) alors que le texte porte sur 2027. J'ai recopié l'échéance telle qu'écrite et je ne l'ai pas corrigée.
+- **Correction manuelle** : j'ai ajouté après coup des sources croisées sur trois lignes déjà écrites (`melenchon-lfi-134`, `melenchon-lfi-189`, `melenchon-lfi-073`).
+
+Aucun passage illisible : le seul texte issu d'OCR (graphiques du document budgétaire) ne contenait pas de mesure.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/1-extreme-gauche/melenchon-lfi/p1: 777 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : sante 78, travail-salaires 65, ecole 61, entreprises-industrie 54, environnement-biodiversite 50, finances-publiques-fiscalite 47, enseignement-superieur-recherche 39, numerique-ia 39, protection-sociale 37, agriculture-alimentation 37, egalite-droits-libertes 34, culture-medias-sport 32, energie-climat 29, outre-mer 27, famille-enfance 26, transports 25, securite-justice 21, europe-international 16, logement 15, etat-services-publics 12, defense 12, retraites 10, institutions-democratie 6, immigration 4, territoires-ruralite 1

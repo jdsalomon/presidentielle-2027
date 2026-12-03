@@ -1,0 +1,56 @@
+{
+ "unite": "polony-nous-sommes-la-france/institutions-democratie",
+ "a_verifier": [
+  {
+   "ref": "polony-nous-sommes-la-france-a001",
+   "texte": "[polony-nous-sommes-la-france-a001] AFFIRMATION (constat) : 17 millions de Français se disent que voter ne sert plus à rien | chiffres : 17 millions de Français | source citée par le candidat : aucune | citation : « 17 millions de Français se disent que voter ne sert plus à rien. » | où : corpus/6-divers/polony-nous-sommes-la-france/ma-vision-SANS-PROGRAMME.md (https://natachapolony2027.fr/natacha-polony/ma-vision)"
+  },
+  {
+   "ref": "polony-nous-sommes-la-france-a002",
+   "texte": "[polony-nous-sommes-la-france-a002] AFFIRMATION (constat) : 53 % des Français ne se reconnaissent pas dans l'offre politique existante | chiffres : 53 % des Français | source citée par le candidat : aucune | citation : « 53 % ne se reconnaissent pas dans l’offre politique existante. » | où : corpus/6-divers/polony-nous-sommes-la-france/ma-vision-SANS-PROGRAMME.md (https://natachapolony2027.fr/natacha-polony/ma-vision)"
+  },
+  {
+   "ref": "polony-nous-sommes-la-france-a016",
+   "texte": "[polony-nous-sommes-la-france-a016] AFFIRMATION (constat) : Il existe des portes tournantes entre cabinets ministériels, haute administration, banques et multinationales | source citée par le candidat : aucune | citation : « Ce sont ces portes tournantes entre cabinets ministériels, haute administration, banques et multinationales. » | où : corpus/6-divers/polony-nous-sommes-la-france/ma-vision-SANS-PROGRAMME.md (https://natachapolony2027.fr/natacha-polony/ma-vision)"
+  },
+  {
+   "ref": "polony-nous-sommes-la-france-a017",
+   "texte": "[polony-nous-sommes-la-france-a017] AFFIRMATION (constat) : Des intérêts privés disposent d'un accès à la décision publique que le citoyen ordinaire n'aura jamais | source citée par le candidat : aucune | citation : « Ce sont des intérêts privés qui disposent d’un accès à la décision publique que le citoyen ordinaire n’aura jamais. » | où : corpus/6-divers/polony-nous-sommes-la-france/ma-vision-SANS-PROGRAMME.md (https://natachapolony2027.fr/natacha-polony/ma-vision)"
+  }
+ ],
+ "contexte": [],
+ "refs_contexte": [
+  "polony-nous-sommes-la-france-001",
+  "polony-nous-sommes-la-france-002",
+  "polony-nous-sommes-la-france-003",
+  "polony-nous-sommes-la-france-004",
+  "polony-nous-sommes-la-france-005",
+  "polony-nous-sommes-la-france-006",
+  "polony-nous-sommes-la-france-007",
+  "polony-nous-sommes-la-france-008",
+  "polony-nous-sommes-la-france-009",
+  "polony-nous-sommes-la-france-010",
+  "polony-nous-sommes-la-france-011",
+  "polony-nous-sommes-la-france-012",
+  "polony-nous-sommes-la-france-013",
+  "polony-nous-sommes-la-france-014",
+  "polony-nous-sommes-la-france-015",
+  "polony-nous-sommes-la-france-a001",
+  "polony-nous-sommes-la-france-a002",
+  "polony-nous-sommes-la-france-a003",
+  "polony-nous-sommes-la-france-a004",
+  "polony-nous-sommes-la-france-a005",
+  "polony-nous-sommes-la-france-a006",
+  "polony-nous-sommes-la-france-a007",
+  "polony-nous-sommes-la-france-a008",
+  "polony-nous-sommes-la-france-a009",
+  "polony-nous-sommes-la-france-a010",
+  "polony-nous-sommes-la-france-a011",
+  "polony-nous-sommes-la-france-a012",
+  "polony-nous-sommes-la-france-a013",
+  "polony-nous-sommes-la-france-a014",
+  "polony-nous-sommes-la-france-a015",
+  "polony-nous-sommes-la-france-a016",
+  "polony-nous-sommes-la-france-a017"
+ ]
+}

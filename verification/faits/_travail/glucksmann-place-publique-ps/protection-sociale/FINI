@@ -1,0 +1,18 @@
+J'ai vérifié les six éléments et le validateur final ne signale aucune erreur. Un point reste à contrôler : pour la prime d'activité et les aidants, les extraits viennent de sites relais (ADCF, ASH), pas des PDF DREES. Ces PDF étaient illisibles dans WebFetch.
+
+| Réf | Verdict | Constat |
+|---|---|---|
+| a023 | approximatif | Selon la DREES (juillet 2026), 3,4 millions de foyers n'ont pas demandé la prime d'activité (51 % de non-recours). Ces données ne montrent pas que la complexité en est la cause. |
+| a024 | approximatif | « Injuste » est un jugement de valeur. Sur « inefficace », la DARES mesure +3 points de reprise d'emploi pour la réforme de 2019, mais la moitié des emplois retrouvés sont peu durables. Les effets de la réforme de 2023 ne sont pas établis. |
+| a026 | faux | La DREES (février 2026) projette 738 000 personnes supplémentaires en perte d'autonomie en 2050. L'ancienne projection Insee donnait 4 millions en 2050 contre 2,5 millions en 2015. Rien ne s'approche de 20 millions. |
+| a027 | approximatif | Le contrôle de la Cour des comptes sur le groupe lucratif Bridge va dans ce sens, mais il porte sur un seul groupe et non sur tout le secteur. |
+| a028 | exact | Les aidants sont à 57-58 % des femmes (DREES). Le chiffre porte sur tous les aidants, pas seulement ceux qui réduisent ou arrêtent leur travail. |
+| a030 | approximatif | Selon Eurostat (2024), l'écart d'emploi entre personnes handicapées et non handicapées est de 22,4 points en France, contre 24 points en moyenne dans l'UE. Cela ne confirme pas « très en retard ». Je n'ai pas récupéré le classement par pays. |
+
+J'ai ajouté deux lignes dans f02 :
+- **Incohérence (a045 et a054) :** le projet de 2025 ne chiffre aucun total, alors que le livret de 2026 promet de financer chaque engagement. Seul le volet écologique y est chiffré.
+- **Omission (a026 et a045) :** les mesures de protection sociale (autonomie, aidants, handicap, assurance chômage) ne figurent dans aucun chiffrage d'ensemble.
+
+TERMINÉ 6 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/glucksmann-place-publique-ps/protection-sociale: 6/6 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

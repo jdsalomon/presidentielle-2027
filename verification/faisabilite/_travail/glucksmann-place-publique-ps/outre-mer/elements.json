@@ -1,0 +1,33 @@
+{
+ "unite": "glucksmann-place-publique-ps/outre-mer",
+ "a_examiner": [
+  {
+   "ref": "outre-mer/nouvelle-caledonie",
+   "position": "Renouer avec l'esprit des accords de Nouméa, par un dialogue respectueux et une co-construction politique."
+  },
+  {
+   "ref": "outre-mer/vie-chere",
+   "position": "Plafonner les prix des biens de première nécessité au-delà du bouclier qualité-prix, égaliser tarifs télécoms et livres avec l'Hexagone, démanteler les conglomérats."
+  },
+  {
+   "ref": "outre-mer/octroi-fiscalite",
+   "position": "Flécher une part des revenus de l'octroi de mer vers des investissements locaux, avec un seuil minimum."
+  },
+  {
+   "ref": "outre-mer/eau",
+   "position": "Plan « Eau » adapté aux besoins locaux : réseaux modernisés, gouvernance améliorée, accès garanti."
+  },
+  {
+   "ref": "outre-mer/risques-naturels",
+   "position": "Réhabiliter les milieux dégradés, mettre aux normes les infrastructures, abris collectifs résistants, enfouissement des réseaux."
+  },
+  {
+   "ref": "outre-mer/biodiversite",
+   "position": "Réhabiliter les milieux naturels dégradés, restauration des sols et des milieux."
+  },
+  {
+   "ref": "outre-mer/transports-internes",
+   "position": "Développer vélo, bus, téléphériques urbains et liaisons maritimes."
+  }
+ ]
+}

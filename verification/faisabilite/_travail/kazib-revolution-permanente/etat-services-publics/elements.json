@@ -1,0 +1,21 @@
+{
+ "unite": "kazib-revolution-permanente/etat-services-publics",
+ "a_examiner": [
+  {
+   "ref": "etat-services-publics/remuneration",
+   "position": "Salaire équivalent au salaire médian pour les magistrats et fonctionnaires du ministère de la Justice."
+  },
+  {
+   "ref": "etat-services-publics/nationalisations",
+   "position": "Renationaliser les secteurs privatisés (autoroutes, énergie, communications, transports) sous contrôle des travailleurs et usagers."
+  },
+  {
+   "ref": "etat-services-publics/investissement-services",
+   "position": "Investissements massifs dans les services publics sous contrôle des travailleurs, gel des tarifs ou gratuité pour les familles modestes."
+  },
+  {
+   "ref": "etat-services-publics/statut-contractuels",
+   "position": "Titularisation de tous les précaires."
+  }
+ ]
+}

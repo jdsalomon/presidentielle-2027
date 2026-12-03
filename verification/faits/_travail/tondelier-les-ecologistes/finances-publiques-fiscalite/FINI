@@ -1,0 +1,15 @@
+Je n'ai trouvé aucune incohérence interne ni omission pour ce thème, donc je n'ai pas créé de dernier fichier d'incohérences. Le validateur final passe sans erreur.
+
+Les 6 lignes sont dans `f01.jsonl` :
+- **a005, la dette causée par les baisses d'impôt des plus riches et les subventions fossiles : trompeur.** La dette passe de 98,5 % du PIB fin 2017 à 115,6 % fin 2025 (Insee). La Cour des comptes chiffre à 62 Md€ en 2023 les baisses d'impôts de 2018 à 2023, mais pour tous les ménages et les entreprises. L'énoncé ignore les crises et les dépenses.
+- **a042, des dizaines de milliards de baisses pour les plus riches et les grandes entreprises : approximatif.** L'ordre de grandeur correspond aux 62 Md€ de la Cour. Ce total n'est pas réservé aux plus riches ni aux grandes entreprises. Les volets sur les services publics et les classes moyennes n'ont pas été vérifiés.
+- **a043, des foyers riches payant proportionnellement moins que les foyers modestes : approximatif.** L'IPP (revenus 2016) donne 46 % pour les 0,1 % les plus riches, puis 26 % pour les 0,0002 % les plus riches. Le constat ne vaut que pour le sommet de la distribution.
+- **a044, +20 points de PIB de dette à cause des cadeaux fiscaux : trompeur.** La hausse est d'environ 17 points depuis 2017, et rien ne l'attribue entièrement aux baisses d'impôts.
+- **a045, un déficit qui a « explosé » sans crise externe en 2023-2025 : approximatif.** Le déficit est de 5,4 % en 2023, 5,8 % en 2024, puis 5,1 % en 2025 (Insee), contre 4,7 % en 2022. Il a donc baissé en 2025.
+- **c006, la taxe additionnelle à la THRS et la hausse de la taxe sur les plus-values de terrains nus : invérifiable.** Le taux de 25 % reprend une proposition de loi sénatoriale de 2023 dont la commission des finances n'a pas adopté l'article. Aucun rendement chiffré n'a été trouvé.
+
+Pour a042, la source citée est un site privé, dettedelafrance.fr, qui relaie la Cour des comptes. Je n'ai pas pu lire le PDF de la Cour (texte illisible à la récupération). Les verdicts a005 et a044 s'appuient sur l'Insee, et a043 sur l'IPP.
+
+TERMINÉ 6 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/tondelier-les-ecologistes/finances-publiques-fiscalite: 6/6 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

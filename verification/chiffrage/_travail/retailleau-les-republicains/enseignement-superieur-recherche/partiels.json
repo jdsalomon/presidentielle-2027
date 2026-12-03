@@ -1,0 +1,20 @@
+{
+ "examinees": [
+  "retailleau-les-republicains-353",
+  "retailleau-les-republicains-572"
+ ],
+ "partiels": [
+  {
+   "ref": "retailleau-les-republicains-353",
+   "couverture": "partielle",
+   "couvert": "Le doublement des ingénieurs (cursus, Universités de Technologie, bourses) est chiffré à environ 0,3 Md€ par an, soit environ 1,5 Md€ au total (c143). Une seconde enveloppe d'environ 0,5 Md€ (c145) couvre les filières d'élite et les bourses d'excellence internationales.",
+   "non_couvert": "Le total de 1,5 Md€ est rattaché au doublement des ingénieurs seul (c143). Les « programmes d'élite de niveau international » promis par la mesure relèvent de l'enveloppe distincte c145 (~0,5 Md€), qui n'est pas incluse dans ces 1,5 Md€. Le texte ne dit pas si cette enveloppe s'y ajoute ou la recoupe, donc le coût total de la mesure n'est pas établi."
+  },
+  {
+   "ref": "retailleau-les-republicains-572",
+   "couverture": "partielle",
+   "couvert": "Le doublement des ingénieurs spécialisés (IA, informatique, robotique, mathématiques appliquées, infrastructures numériques) est chiffré à environ 0,3 Md€ par an, soit environ 1,5 Md€ au total (c143).",
+   "non_couvert": "Le socle de maîtrise de l'IA intégré à tous les cursus du supérieur (de la médecine au droit, de la gestion à l'enseignement) n'est pas chiffré dans c143, qui ne porte que sur le doublement des ingénieurs. Le chiffrage c322 (~1,5 Md€) concerne la formation des actifs à l'IA, pas les cursus du supérieur."
+  }
+ ]
+}

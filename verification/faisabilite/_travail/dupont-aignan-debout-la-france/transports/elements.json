@@ -1,0 +1,69 @@
+{
+ "unite": "dupont-aignan-debout-la-france/transports",
+ "a_examiner": [
+  {
+   "ref": "transports/autoroutes",
+   "position": "Renationaliser les autoroutes sans indemnité, stopper les hausses de péages, supprimer les péages à horizon 2030 (financement par une taxe sur les camions étrangers) et rendre gratuites les autoroutes autour de l'Île-de-France."
+  },
+  {
+   "ref": "transports/reseau-ferroviaire",
+   "position": "Maintenir et rénover le réseau ferroviaire traditionnel, et remplacer les trains diesel par des trains Alstom à hydrogène."
+  },
+  {
+   "ref": "transports/fret-report-modal",
+   "position": "Développer le transport par voie ferrée (ferroutage) pour réduire le trafic des camions et la pollution."
+  },
+  {
+   "ref": "transports/fiscalite-carburants",
+   "position": "Baisser de 40 centimes le prix des carburants : fin des CEE (17 c), suppression de la TVA sur la taxe (13 c, 4 Md€) et plafonnement des marges des raffineurs (10 c)."
+  },
+  {
+   "ref": "transports/secteur-public",
+   "position": "Renationaliser les autoroutes en reprenant la gestion sans indemnité et stopper les hausses de péages."
+  },
+  {
+   "ref": "transports/industrie-auto",
+   "position": "Droits de douane élevés sur les véhicules extra-européens, information sur la part « fabriqué en France » et suppression de la taxe sur les véhicules de société produits en France."
+  },
+  {
+   "ref": "transports/maritime-ports",
+   "position": "Mener une vraie politique de la mer, avec une stratégie maritime."
+  },
+  {
+   "ref": "transports/fiscalite-vehicules",
+   "position": "Supprimer la taxe sur les véhicules de société produits en France."
+  },
+  {
+   "ref": "transports/securite-routiere",
+   "position": "Supprimer le permis à points (sanctions pénales contre les chauffards sans permis), permis à vie, contrôle technique allégé, retour aux 90 km/h sur les départementales et réparation des routes."
+  },
+  {
+   "ref": "transports/routes-projets",
+   "position": "Réaliser les aménagements nécessaires sur les routes, notamment combler les nids-de-poule."
+  },
+  {
+   "ref": "transports/motorisations-alternatives",
+   "position": "Remplacer les trains diesel de la SNCF par des trains Alstom à hydrogène pour développer la filière hydrogène."
+  },
+  {
+   "ref": "transports/organisation-ferroviaire",
+   "position": "Supprimer l'ouverture à la concurrence ferroviaire, qui empêcherait la péréquation tarifaire et menacerait les lignes non rentables."
+  },
+  {
+   "ref": "transports/poids-lourds",
+   "position": "Taxe sur les camions étrangers pour financer l'entretien des autoroutes, suppression des péages en 2030, autoroutes gratuites autour de l'Île-de-France et interdiction des poids lourds sur autoroute de 7h à 22h les jours de grands départs."
+  },
+  {
+   "ref": "transports/zfe",
+   "position": "Suppression définitive des ZFE, qui viseraient à empêcher 70 % des conducteurs d'entrer dans les grandes villes."
+  },
+  {
+   "ref": "transports/permis",
+   "position": "Service civique obligatoire de 3 mois avec un passage du permis, et financement de la moitié du coût du permis en échange d'un travail d'intérêt général."
+  },
+  {
+   "ref": "transports/thermique-2035",
+   "position": "Supprimer l'interdiction des véhicules thermiques à horizon 2035 imposée par l'UE."
+  }
+ ]
+}

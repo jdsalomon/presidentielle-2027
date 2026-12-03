@@ -1,0 +1,10 @@
+Les 13 mesures ont chacune une ligne et le validateur ne remonte aucune erreur.
+
+- **357 (chèque de 500 € à 6 M de familles) :** le brut est de 3,0 Md€ en une fois. Je l'ai ramené à 0,42–0,6 Md€ par an sur 5 ans. Le bas retire le chèque énergie existant (environ 150 € en moyenne), l'effet net.
+- **358 (chèque de 200 € à 10 M de familles) :** le brut est de 2,0 Md€ en une fois, soit 0,4 Md€ par an sur 5 ans. Je suppose que ces familles n'ont pas le chèque existant, donc aucune déduction.
+- **Source des deux lignes :** le rapport du Sénat sur le PLF 2026 (programme 174). Les pages info.gouv.fr et economie.gouv.fr étaient en 403. Le montant moyen d'environ 150 € vient donc de la recherche web, et je n'ai pas pu en recopier l'extrait.
+- **e01 et e02 :** j'ai ajouté `operation_financiere: false` aux 11 lignes déjà présentes. Les chiffres de ces deux fichiers n'ont pas été modifiés.
+
+TERMINÉ 13 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/glucksmann-place-publique-ps/energie-climat: 13/13 mesures chiffrées, 0 erreur(s)

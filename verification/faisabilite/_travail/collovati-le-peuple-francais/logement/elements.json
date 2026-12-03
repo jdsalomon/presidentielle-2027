@@ -1,0 +1,49 @@
+{
+ "unite": "collovati-le-peuple-francais/logement",
+ "a_examiner": [
+  {
+   "ref": "logement/renovation-energetique-aides",
+   "position": "Supprimer l'ANAH (6 Md€) ; favoriser réhabilitation et rénovation plutôt que construction neuve."
+  },
+  {
+   "ref": "logement/logements-vacants",
+   "position": "Simplifier la procédure sur les maisons abandonnées : mise en demeure sous 3 mois puis acquisition par la commune ; acquisition directe sans propriétaire."
+  },
+  {
+   "ref": "logement/sans-abrisme-hebergement",
+   "position": "Supprimer l'hébergement gratuit pour les clandestins (1 Md€)."
+  },
+  {
+   "ref": "logement/encadrement-loyers",
+   "position": "Baisser les loyers de 30 %."
+  },
+  {
+   "ref": "logement/foncier",
+   "position": "Revoir les prix du neuf et de l'ancien selon un référentiel (année, surface, habitabilité, options) établi par notaires et professionnels."
+  },
+  {
+   "ref": "logement/sru",
+   "position": "Supprimer la loi SRU, jugée source de contraintes budgétaires et sécuritaires."
+  },
+  {
+   "ref": "logement/zan-etalement-densification",
+   "position": "Pas ou peu de constructions neuves, plus de modification du PLU pour étendre les zones constructibles ; favoriser réhabilitation et rénovation."
+  },
+  {
+   "ref": "logement/logement-jeunes-etudiants",
+   "position": "Réflexion en cours sur l'enseignement, le logement et la restauration."
+  },
+  {
+   "ref": "logement/adaptation-chaleur",
+   "position": "Recourir à des architectes pour des solutions pérennes et économiques (géothermie, toits peints en blanc à la chaux)."
+  },
+  {
+   "ref": "logement/construction-volume",
+   "position": "Pas ou peu de nouvelles constructions, plus de modification du PLU pour étendre les zones constructibles ; favoriser réhabilitation et rénovation."
+  },
+  {
+   "ref": "logement/etrangers-logement",
+   "position": "Supprimer l'hébergement gratuit pour les clandestins (1 Md€)."
+  }
+ ]
+}

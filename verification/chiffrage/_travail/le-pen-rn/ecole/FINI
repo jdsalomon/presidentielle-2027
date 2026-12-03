@@ -1,0 +1,19 @@
+Les deux mesures sont chiffrées dans `e01.jsonl`, et le validateur ne signale aucune erreur. Les deux estimations sont des calculs à confiance faible : le programme ne donne ni montant ni calendrier.
+
+| Mesure | Sens | Fourchette (Md€/an, croisière) | Méthode |
+|---|---|---|---|
+| le-pen-rn-053, revaloriser le métier d'enseignant | coût | 2,1 à 4,2 | Calcul sur la masse salariale |
+| le-pen-rn-119, passer de 23 % à 18 % de non-enseignants | économie | 1,7 à 3,8 | Calcul sur les effectifs |
+
+- **Mesure 053 :**
+  - **Base :** le titre 2 de la mission Enseignement scolaire est de 59,23 Md€ hors CAS Pensions, dont 70 % pour les enseignants, soit environ 41,5 Md€ (Sénat, PLF 2026).
+  - **Hypothèse :** une hausse moyenne de 5 à 10 % de leur rémunération, en plus des revalorisations déjà faites. Ce sont mes hypothèses, pas celles du candidat.
+  - **Limite :** les cotisations de pension ne sont pas comptées, donc le coût réel serait plus élevé.
+- **Mesure 119 :**
+  - **Effectifs :** passer de 23 % à 18 % revient à réduire les non-enseignants de 21,7 %, soit environ 76 900 emplois sur les 353 947 de 2024 (Sénat).
+  - **Coût par emploi :** 22 600 € au minimum, ratio des 3,16 Md€ des AESH rapportés à environ 140 000 AESH. 49 000 € au maximum, moyenne de tous les personnels (59,23 Md€ pour près de 1,2 million de personnes).
+  - **Limites :** le candidat veut réutiliser ces économies pour mieux payer les fonctions « métier », ce qu'il ne chiffre pas, donc l'économie nette peut être moindre. Sa base de 23 % diffère des 25-26 % publiés par la DEPP, et j'ai appliqué la même baisse relative aux effectifs publiés.
+
+TERMINÉ 2 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/le-pen-rn/ecole: 2/2 mesures chiffrées, 0 erreur(s)

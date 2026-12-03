@@ -1,0 +1,12 @@
+TERMINÉ 117 affirmations, 17 chiffrages
+
+Le validateur donne 0 erreur sur les 25 fichiers de ma liste. Je les ai tous lus en entier.
+
+- **Chiffrages (17)** : ils viennent presque tous de la note budgétaire d'octobre 2026. Elle donne les bilans de dépenses d'urgence par bloc, les financements par le pôle public bancaire et les sources citées (Insee, Conseil des prélèvements obligatoires, rapport Pisani-Ferry–Mahfouz, FMI, article 123 du TFUE). Les chapitres du livre n'apportent presque aucun chiffrage nouveau : leurs montants sont déjà dans les mesures, sauf le « milliard » du plan contre le racisme et les « 3 milliards » contre les violences sexistes, relevés comme affirmations.
+- **Taxe Zucman** : la citation de la recette de 15 milliards est coupée par un saut de page dans le corpus. J'ai donc cité seulement la première moitié de la phrase.
+- **Documents de la liste sans relevé** : `00-sommaire.md` ne contient que la mise en page du site, rien à relever. Les pages de présentation 1 et 2 du livre ne contiennent que des jugements et des slogans.
+- **Pages web du livre** : elles n'ont pas de numéro de page, donc `page` vaut `null` pour ces sources.
+- **Source de la note budgétaire** : à la page 22, la section « Notes » est vide dans l'extraction texte. Les sources que la note cite se trouvent dans le corps du texte, et je ne les ai pas complétées de mémoire.
+- **Tableaux et graphiques** : je n'ai pas relevé en détail ceux de la note budgétaire (croissance et déficit comparés, PIB espagnol). Je n'ai pas ouvert le PDF original pour vérifier ces valeurs.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/1-extreme-gauche/melenchon-lfi/p1: 117 affirmations, 17 chiffrages, 0 erreur(s)

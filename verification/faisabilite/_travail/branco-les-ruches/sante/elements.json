@@ -1,0 +1,121 @@
+{
+ "unite": "branco-les-ruches/sante",
+ "a_examiner": [
+  {
+   "ref": "sante/couverture-remboursement",
+   "position": "Abolit les complémentaires et les absorbe dans une sécurité sociale intégrale, fusionne CSS, ALD et 100 % Santé dans un dispositif universel avec plafond annuel selon revenu et patrimoine, rembourse soins dentaires et psychologues et encadre les dépassements (référendum)."
+  },
+  {
+   "ref": "sante/deserts-medicaux",
+   "position": "Plan d'urgence fusionnant les dispositifs en une politique dirigée par des centres de santé départementaux, avec obligations d'exercice en zone sous-dotée, régulation décennale et corps de médecins d'État ; crée aussi un corps de médecine ambulatoire."
+  },
+  {
+   "ref": "sante/hopital-capacites",
+   "position": "Lance enquêtes et poursuites sur le démantèlement du système de santé avant le Covid et met fin à l'intérim hospitalier au profit de réquisitions."
+  },
+  {
+   "ref": "sante/sante-scolaire-jeunes",
+   "position": "Unités de médecine scolaire itinérantes, plateforme unique de médecine scolaire et formation d'infirmières scolaires, dépistage des troubles « dys » en primaire et suppression de l'EVARS."
+  },
+  {
+   "ref": "sante/sante-mentale",
+   "position": "Rembourse intégralement les consultations de psychologue, gratuité du suivi pour affection sévère, soins gratuits pour enfants placés et victimes de violences sexuelles."
+  },
+  {
+   "ref": "sante/personnels-soignants",
+   "position": "Fin de l'intérim hospitalier au profit de réquisitions, refonte de la fonction hospitalière et des grilles de rémunération, filières de spécialisation infirmières avec année de formation en plus et revalorisation."
+  },
+  {
+   "ref": "sante/alimentation",
+   "position": "Interdit la publicité pour les aliments transformés et celle ciblant enfants et adolescents, surtaxe et abaisse les limites de sel, sucre et gras saturés des ultra-transformés, +10 points de TVA sur ces produits."
+  },
+  {
+   "ref": "sante/financement-hopital",
+   "position": "Met fin à la T2A et à la diarchie hospitalière, fusionne les fonds en une dotation unique d'État, supprime un quart à la moitié de l'encadrement administratif, crée une centrale d'achats nationale et interdit le conseil aux hôpitaux."
+  },
+  {
+   "ref": "sante/souverainete-medicaments",
+   "position": "Crée une industrie pharmaceutique publique adossée à un pôle de recherche, avec prise de participation forcée dans les laboratoires, et souverainise la production."
+  },
+  {
+   "ref": "sante/dependance-ehpad",
+   "position": "Étatise progressivement Ehpad, MAS et FAM sous une tutelle unifiée et déploie un réseau public de maisons de retraite en mettant fin aux financements privés."
+  },
+  {
+   "ref": "sante/pilotage-strategie",
+   "position": "Pilotage centralisé autour d'une carte sanitaire, d'objectifs de service public et d'un budget déterminés par Ségur."
+  },
+  {
+   "ref": "sante/acces-delais-urgences",
+   "position": "Crée un service public du transport de malades."
+  },
+  {
+   "ref": "sante/sante-environnement",
+   "position": "Interdit à cinq ans les pesticides CMR 1 et perturbateurs endocriniens, décontamine la chlordécone, indemnise les victimes des pesticides, étend les maladies professionnelles aux cancérogènes du CIRC et poursuit les scandales sanitaires."
+  },
+  {
+   "ref": "sante/sante-travail",
+   "position": "Inclut tous les cancérogènes du CIRC, dont les pesticides, parmi les facteurs de maladies professionnelles."
+  },
+  {
+   "ref": "sante/formation-medecins",
+   "position": "Consultation sur des études de médecine plus accessibles, bourses généralisées conditionnées à un engagement de service public, hausse de la rémunération des internes et refonte de leur formation."
+  },
+  {
+   "ref": "sante/numerique-ia-donnees",
+   "position": "Exproprie Doctolib et crée un dossier médical unique sur solution open source interopérable, fusionne les bases de données de santé et systématise la carte Vitale."
+  },
+  {
+   "ref": "sante/pandemies-crises",
+   "position": "Lève le secret des conseils de défense, lance enquêtes et poursuites sur le démantèlement du système de santé et sur les contrats de matériel, et réalise un audit sur les vaccinations obligatoires."
+  },
+  {
+   "ref": "sante/arrets-maladie",
+   "position": "Renforce les contrôles sur les arrêts maladie, instaure une double vérification contre les séances non réalisées et des contrôles de la caisse pivot des cliniques."
+  },
+  {
+   "ref": "sante/regulation-pharma",
+   "position": "Interdit visiteurs médicaux et publicité, répression pénale des conflits d'intérêts, déclarations d'intérêt publiques, nettoyage des AMM, refonte de la tarification et encadrement des tarifs du matériel pour handicapés."
+  },
+  {
+   "ref": "sante/sante-femmes-reproductive",
+   "position": "Protections périodiques gratuites sans conditions et remboursement total du traitement hormonal de la ménopause."
+  },
+  {
+   "ref": "sante/agences-administration",
+   "position": "Supprime les ARS, fusionne 103 agences, 434 opérateurs et 317 organismes consultatifs ainsi que les structures d'expertise, restructure l'administration centrale et instaure un pilotage centralisé."
+  },
+  {
+   "ref": "sante/drogues",
+   "position": "Option référendaire de réforme « portugaise » : dépénalisation de l'usage, monopole d'État sur production et distribution, suivi socio-sanitaire ; lutte accrue contre le trafic et contre les stupéfiants synthétiques de bas niveau."
+  },
+  {
+   "ref": "sante/professions-sante",
+   "position": "Crée un corps de médecine ambulatoire (infirmiers, aides à domicile) dans la fonction publique hospitalière et recrée les filières de spécialisation infirmière avec une année en plus et revalorisation."
+  },
+  {
+   "ref": "sante/handicap",
+   "position": "Renforce les financements des CRA et lance une commission d'enquête sur les marges du matériel pour handicapés avec encadrement des tarifs."
+  },
+  {
+   "ref": "sante/secteur-prive-financiarisation",
+   "position": "Surtaxe les cliniques privées, renforce radicalement leurs obligations de service public avec transparence des coûts, contrôle la caisse pivot et exproprie Doctolib."
+  },
+  {
+   "ref": "sante/tabac-alcool",
+   "position": "Crée des monopoles d'État sur la distribution d'alcool, de cigarettes et de toute autre drogue."
+  },
+  {
+   "ref": "sante/violences-enfance",
+   "position": "Soins psycho-psychiatriques gratuits pour enfants placés et victimes de violences sexuelles (consultation hebdomadaire sur cinq ans renouvelables), foyers et centres de résilience, plateforme de médecine scolaire pour détecter les violences."
+  },
+  {
+   "ref": "sante/outre-mer",
+   "position": "Décontamine les sols pollués par la chlordécone."
+  },
+  {
+   "ref": "sante/pharmacies",
+   "position": "Crée un fonds de reprise des officines, refond la prescription et la tarification médicamenteuse et étatise la sérialisation des médicaments."
+  }
+ ]
+}

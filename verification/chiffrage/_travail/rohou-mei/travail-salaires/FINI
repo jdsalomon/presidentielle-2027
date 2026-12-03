@@ -1,0 +1,15 @@
+J'ai écrit les deux lignes dans `e01.jsonl`. La validation finale passe sans erreur.
+
+- **rohou-mei-004 (crédit formation d'un an) :** coût de 1,0 à 5,0 Md€ par an, par calcul, avec une confiance faible.
+  - Le public visé est les personnes peu ou pas diplômées : 4,9 millions parmi les actifs en 2018 (INSEE), soit environ 5 à 6 millions en comptant les inactifs.
+  - J'ai supposé que 2 à 5 % d'entre elles utilisent le crédit chaque année, soit 100 000 à 300 000 personnes.
+  - Une année pleine de formation coûte environ 19 000 €. C'est le coût de la formation des demandeurs d'emploi en 2023 (8,2 Md€ pour plus de 1,2 million d'entrées, France compétences), ramené de 4,2 mois de durée moyenne à 12 mois. La borne basse retient 10 000 € de formation seule.
+  - La borne haute est ramenée à 5,0 Md€ pour retrancher les formations déjà financées aujourd'hui.
+  - Le programme ne donne ni taux de recours, ni montant, ni financement de la rémunération. La fourchette est donc large.
+- **rohou-mei-091 (formation tout au long de la vie) :** inestimable. Le texte n'indique ni public, ni effort supplémentaire, ni financeur. Le public sans qualification est déjà couvert par la mesure 004, donc je n'ai compté aucun montant ici.
+
+Le chiffre de 8,2 Md€ vient d'un résumé de recherche web du rapport de France compétences. Le PDF était illisible à l'ouverture, donc je n'ai pas pu recopier l'extrait depuis la page elle-même.
+
+TERMINÉ 1 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/rohou-mei/travail-salaires: 2/2 mesures chiffrées, 0 erreur(s)

@@ -1,0 +1,41 @@
+{
+ "unite": "tinland-republique-citoyenne/defense",
+ "a_examiner": [
+  {
+   "ref": "defense/budget-defense",
+   "position": "Propose un budget militaire étudié pour une armée au service du peuple français."
+  },
+  {
+   "ref": "defense/service-national",
+   "position": "Service militaire civil non obligatoire de 6 mois minimum pour rompre avec la professionnalisation."
+  },
+  {
+   "ref": "defense/otan",
+   "position": "Sortie immédiate et sans concession de l'OTAN, et sortie immédiate de son commandement militaire."
+  },
+  {
+   "ref": "defense/posture-strategique",
+   "position": "Refuser et condamner toute forme de guerre, privilégier le dialogue et offrir sa médiation (déclarer la guerre hors la loi)."
+  },
+  {
+   "ref": "defense/format-armees-equipements",
+   "position": "Politique moderne et adaptée : modernisation des armées, restructuration, économie de Défense, recherche et développement."
+  },
+  {
+   "ref": "defense/interventions-exterieures",
+   "position": "Sortie totale des théâtres de guerre, fin du colonialisme déguisé, forces limitées à la défense du territoire, interventions seulement humanitaires."
+  },
+  {
+   "ref": "defense/afrique-bases-accords",
+   "position": "Mettre fin à la présence de l'armée française dans le monde à des fins de colonialisme déguisé."
+  },
+  {
+   "ref": "defense/espace-souverainete",
+   "position": "Plan d'initiative stratégique terrestre et spatial contre les dangers liés à l'activité humaine ou à l'environnement spatial."
+  },
+  {
+   "ref": "defense/resilience-nationale",
+   "position": "Impliquer les forces armées dans le développement de la France par l'aide directe au plan national d'urgence."
+  }
+ ]
+}

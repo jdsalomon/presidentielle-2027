@@ -1,0 +1,23 @@
+TERMINÉ 205 mesures
+
+Le validateur donne 0 erreur et 0 avertissement. Les documents n'ont pas de numérotation officielle, donc `numero_officiel` vaut `null` partout. Les fichiers sont `01` à `06.jsonl` dans `mesures/_travail/5-extreme-droite/le-pen-rn/p1/`, avec des id de `le-pen-rn-001` à `le-pen-rn-205`.
+
+**Répartition**
+- **Programme de 2024 :** les fichiers 01 et 02 (id 001 à 059) contiennent les mesures absentes des textes de 2025, avec `document_statut: "ancien"`.
+- **Ligne 138 :** elle est aussi en `ancien` (empreinte carbone, relocalisations), placée dans le fichier 04.
+- **Livret entreprise 2025 :** les fichiers 03 et 04 contiennent ses mesures.
+- **Contre-budget 2026 :** les fichiers 05 et 06 contiennent ses mesures.
+- **Doublons fusionnés :** les mesures présentes dans plusieurs documents n'ont qu'une ligne, avec toutes leurs sources. Elles sont en `programme-2027`, et le programme de 2024 reste cité dans les sources.
+
+**Doutes et choix à vérifier**
+- **Règle 8, interprétation retenue :** j'ai appliqué la règle au niveau de la mesure et non du thème. J'ai donc gardé en `ancien` des mesures distinctes d'une mesure 2025 sur le même thème. Exemples : la privatisation de l'audiovisuel public (2025 : seulement une baisse de dotation), le contrôle de l'effectivité de la baisse de TVA, la suppression des ARS, l'annulation de la réforme de l'assurance chômage de juillet 2024.
+- **Instruments du programme de 2024 :** ils viennent de la mise en page du tableau de la page 4, qui est ambiguë. J'ai mis `loi` pour le droit du sol, les expulsions, le délit de séjour, les peines planchers et les allocations familiales. J'ai mis `autre` (circulaire) pour le regroupement familial, les régularisations et la protection fonctionnelle. J'ai laissé `null` quand le doute était trop grand.
+- **Ligne 175 :** l'annexe du contre-budget écrit « Suppression de l'abattement forfaitaire retraités (garder l'abattement 10%) » dans les baisses de recettes. Le sens n'est pas clair, donc j'ai recopié l'intitulé tel quel.
+- **Fusions avec le contre-budget :** sa ligne CFE (8,8 Md€) est fusionnée avec le livret (ligne 074), de même que sa ligne C3S (4,8 Md€, ligne 123). Le livret ne limite la C3S qu'à des zones à revaloriser, alors que le contre-budget la présente comme une suppression générale.
+- **Lignes du contre-budget non extraites :** « Économie baisse du besoin d'emprunt », « Retour IS » et « Retour TVA » sont des effets budgétaires, pas des mesures.
+- **Lecture du PDF :** j'ai lu la page 7 du PDF du contre-budget pour associer les libellés de l'annexe à leurs montants, car l'OCR les avait séparés. Les montants de la page 3 sont mal alignés par l'OCR, donc je n'ai repris que ceux de l'annexe.
+- **Sources de la page 3 :** j'ai ajouté la page 3 ou 4 comme source du contre-budget seulement quand le libellé y figure clairement.
+- **Livret entreprise :** il se présente comme la « version 2022 mise à jour » du programme. Je l'ai traité comme `programme-2027`, puisque le nom du fichier ne contient pas `REFERENCE-pas-2027`.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/5-extreme-droite/le-pen-rn/p1: 205 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : finances-publiques-fiscalite 32, energie-climat 20, travail-salaires 18, entreprises-industrie 18, sante 15, immigration 12, securite-justice 11, europe-international 8, outre-mer 7, enseignement-superieur-recherche 7, etat-services-publics 6, transports 6, protection-sociale 5, famille-enfance 5, agriculture-alimentation 5, culture-medias-sport 5, ecole 5, defense 3, logement 3, environnement-biodiversite 3, institutions-democratie 3, territoires-ruralite 3, retraites 3, egalite-droits-libertes 1, numerique-ia 1

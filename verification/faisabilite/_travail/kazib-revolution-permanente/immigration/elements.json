@@ -1,0 +1,33 @@
+{
+ "unite": "kazib-revolution-permanente/immigration",
+ "a_examiner": [
+  {
+   "ref": "immigration/eloignement",
+   "position": "Arrêt immédiat des expulsions (mesure ancienne)."
+  },
+  {
+   "ref": "immigration/volume-flux",
+   "position": "Défend la liberté de circulation et d'installation."
+  },
+  {
+   "ref": "immigration/regularisation",
+   "position": "Demande la régularisation de tous les sans-papiers."
+  },
+  {
+   "ref": "immigration/regroupement-familial",
+   "position": "Défend le droit au regroupement familial (mesure ancienne)."
+  },
+  {
+   "ref": "immigration/retention",
+   "position": "Fermeture des centres de rétention (mesure ancienne)."
+  },
+  {
+   "ref": "immigration/vote-etrangers",
+   "position": "Droit de vote à toutes les élections pour tous les immigrés (mesure ancienne)."
+  },
+  {
+   "ref": "immigration/droits-fondamentaux",
+   "position": "Abroge toutes les lois sécuritaires, racistes et islamophobes, à commencer par la loi de 2004."
+  }
+ ]
+}

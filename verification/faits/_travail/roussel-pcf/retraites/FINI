@@ -1,0 +1,17 @@
+Les 18 éléments sont vérifiés et le validateur final ne signale aucune erreur. Les lignes sont dans `f01.jsonl` et `f02.jsonl`, les incohérences et omissions dans `f03.jsonl`.
+
+Quelques limites sur la qualité des sources :
+- **Extraits :** plusieurs PDF officiels (DREES, COR, Cour des comptes) n'étaient pas lisibles par WebFetch. Certains extraits viennent donc de résumés de recherche, pas d'une lecture directe de la page.
+- **Sources de presse seule :** pour les sondages et la position d'Édouard Philippe sur les 67 ans, je n'ai que Elabe et Yahoo Finance. Je n'ai pas conclu `faux` ou `trompeur` sur cette base.
+- **Éléments invérifiables :** `a211` (capitalisation), `a209` (règle d'or de 14 % du PIB), `a212` (35 ans de vie active), `c001` et `c009` (financement par cotisations) n'ont pas pu être confrontés à une donnée.
+
+Les points qui comptent le plus :
+- **`a002` :** dans le PDF, les colonnes sont entremêlées. Le texte dit sans doute que c'est la réforme, et non les manifestations, qui a poussé l'âge légal à 64 ans. Cela omet que la LFSS 2026 a suspendu la montée vers 64 ans jusqu'en 2028.
+- **`a205` :** le candidat mélange des périmètres et des années. Les 1 626 € bruts datent de fin 2022 et les 15,4 millions concernent le seul régime général.
+- **`c055` :** les exonérations de cotisations (80 Md€) sont déjà comprises dans les 200 Md€ d'aides aux entreprises, donc les deux ne s'additionnent pas. L'évasion fiscale à 80 Md€ vient d'une étude syndicale de 2018, pas d'une estimation officielle.
+- **`001` :** les 100 Md€ sont attribués à la seule retraite à 60 ans. Le cahier de la Sécurité sociale les donne pour un paquet de mesures. Le retour à 60 ans seul est chiffré autour de 28 à 32 Md€.
+- **Incohérences ajoutées :** ce même problème, le taux de 13,5 % du PIB utilisé pour 2021 et pour 2030, et l'absence des 100 Md€ dans le chiffrage d'ensemble de `a072`.
+
+TERMINÉ 18 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/roussel-pcf/retraites: 18/18 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

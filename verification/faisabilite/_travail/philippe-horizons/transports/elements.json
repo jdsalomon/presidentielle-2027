@@ -1,0 +1,21 @@
+{
+ "unite": "philippe-horizons/transports",
+ "a_examiner": [
+  {
+   "ref": "transports/reseau-ferroviaire",
+   "position": "Développer le ferroviaire à La Réunion et en Guyane en repensant les projets, sans encore s'engager sur le financement."
+  },
+  {
+   "ref": "transports/fret-report-modal",
+   "position": "Grand plan fret ferroviaire pour porter le report modal du fret à 20 % à la fin du quinquennat (moins de 10 % aujourd'hui)."
+  },
+  {
+   "ref": "transports/voiture-electrique",
+   "position": "Créer une aide pour le véhicule électrique d'occasion, au même niveau que pour le neuf."
+  },
+  {
+   "ref": "transports/outre-mer",
+   "position": "Ouvrir les transports à la concurrence en outre-mer contre la vie chère, nouvelle piste d'aéroport sur Grande-Terre à Mayotte, ferroviaire à La Réunion et en Guyane en repensant les projets."
+  }
+ ]
+}

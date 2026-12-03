@@ -1,0 +1,24 @@
+Les 10 éléments sont vérifiés et le validateur final donne zéro erreur. Les deux incohérences relevées sont des omissions.
+
+Limites de la vérification :
+- **Sites OCDE et CAE :** ils n'ont pas pu être lus (accès refusé, PDF illisible). Les valeurs de taille de classe viennent de pages secondaires.
+- **RERS 2026 (a102) :** le fichier était trop volumineux. L'extrait vient du résumé de recherche, pas d'une page ouverte. Cette fiche est donc moins solide que les autres.
+
+Verdicts :
+- **a018 (taille des classes) : trompeur.** Les ordres de grandeur 19 (Europe) et 23 (France) sont plausibles. En revanche, je n'ai trouvé aucune source pour 70 % des classes du secondaire public au-dessus de 30 élèves, ni pour 20 % au-dessus de 35. Au collège, 7 % des classes dépassent 30 élèves.
+- **a019 et 012 (10 000 postes, 500 M€) : approximatif.** Le calcul est juste, soit 50 000 € par poste. Je n'ai pas trouvé de coût employeur officiel pour le confronter. Le chiffre de 10 000 suppressions vient d'un syndicat (8 865) et d'une question au Sénat (près de 10 000), sans bilan officiel.
+- **a099 (illettrisme) : approximatif.** Un adulte sur dix, près de 4 millions et 25 % en Outre-mer sont conformes à l'Insee (2022). « Six sur dix des femmes » et « un tiers en rural » ne sont pas retrouvés. L'Insee donne 11 % des hommes et 10 % des femmes en difficulté à l'écrit.
+- **a100 (15 millions d'heures) : approximatif.** La DEPP donne 15,4 millions d'heures en 2024-2025. Cela concerne le second degré public et des absences non remplacées, pas un manque d'enseignants.
+- **a101 (huit ministres) : exact.** Je n'ai pas chiffré la partie sur la précarité des personnels.
+- **a102 (un tiers de la jeunesse en filière professionnelle) : approximatif.** Le tiers inclut le privé et l'apprentissage, alors que le texte dit « filières publiques ».
+- **a188 (7,6 % sans qualification) : approximatif.** C'est le chiffre 2023 de l'Insee, il est dépassé (7,2 % en 2025). Il mesure les sortants précoces de 18 à 24 ans, pas tous les jeunes sans qualification.
+- **c003 (22,2 Md€) : sous-estimé.** L'addition des lignes est juste. La cantine est sous-chiffrée par rapport à l'estimation indépendante ci-dessous.
+- **014 (cantine gratuite, 3,6 Md€) : sous-estimé.** Le HCFEA (2024) chiffre la gratuité généralisée à 7 à 9 Md€ par an. Le plan « pauvreté » cité en seconde référence ne contient que l'interdiction d'exclure un enfant pour impayés.
+
+Omissions relevées :
+- L'objectif de 19 élèves par classe n'est chiffré que pour 10 000 postes.
+- La rénovation des écoles et le rattrapage du point d'indice n'ont pas de ligne dans les 22,2 Md€.
+
+TERMINÉ 10 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/melenchon-lfi/ecole: 10/10 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

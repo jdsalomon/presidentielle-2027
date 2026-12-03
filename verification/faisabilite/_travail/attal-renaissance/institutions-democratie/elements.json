@@ -1,0 +1,29 @@
+{
+ "unite": "attal-renaissance/institutions-democratie",
+ "a_examiner": [
+  {
+   "ref": "institutions-democratie/referendum-usage",
+   "position": "Instaure chaque année à date fixe une journée référendaire à questions à choix multiples, allège les seuils du référendum local et soumet au vote une réforme institutionnelle."
+  },
+  {
+   "ref": "institutions-democratie/echelons",
+   "position": "Supprime un échelon de collectivité et les doublons administratifs, chaque compétence relevant d'un seul échelon ; réforme soumise au vote des Français."
+  },
+  {
+   "ref": "institutions-democratie/nominations",
+   "position": "Réforme les règles de nomination aux plus hautes fonctions et instaure un « spoil system à la française » par la Constitution."
+  },
+  {
+   "ref": "institutions-democratie/communes-epci",
+   "position": "Fait du maire l'élu le plus puissant de France par une nouvelle organisation territoriale."
+  },
+  {
+   "ref": "institutions-democratie/immigration-constitution",
+   "position": "Quotas migratoires limitatifs votés tous les deux ans par métier, origine et nationalité, et « préférence travail » inscrite dans la Constitution."
+  },
+  {
+   "ref": "institutions-democratie/simplification",
+   "position": "Délai maximal de deux mois pour répondre aux porteurs de projets (silence vaut accord) inscrit dans la Constitution, un seul recours par projet avec décision en dix-huit mois, « test PME » avant chaque loi."
+  }
+ ]
+}

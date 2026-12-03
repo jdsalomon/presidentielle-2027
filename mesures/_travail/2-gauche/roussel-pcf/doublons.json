@@ -1,0 +1,363 @@
+{
+ "doublons": [
+  {
+   "ids": [
+    "roussel-pcf-004",
+    "roussel-pcf-026"
+   ],
+   "raison": "Nationaliser les banques et industries stratégiques, extrait des deux documents du congrès."
+  },
+  {
+   "ids": [
+    "roussel-pcf-015",
+    "roussel-pcf-044",
+    "roussel-pcf-426"
+   ],
+   "raison": "Sortie de l'OTAN (même proposition, formulations voisines)."
+  },
+  {
+   "ids": [
+    "roussel-pcf-016",
+    "roussel-pcf-050"
+   ],
+   "raison": "Opposition à la construction d'un nouveau porte-avions nucléaire."
+  },
+  {
+   "ids": [
+    "roussel-pcf-019",
+    "roussel-pcf-053"
+   ],
+   "raison": "Mettre en application la reconnaissance de l'État de Palestine."
+  },
+  {
+   "ids": [
+    "roussel-pcf-009",
+    "roussel-pcf-084"
+   ],
+   "raison": "Loi intégrale contre les violences sexistes et sexuelles."
+  },
+  {
+   "ids": [
+    "roussel-pcf-010",
+    "roussel-pcf-085"
+   ],
+   "raison": "Abolition de la prostitution."
+  },
+  {
+   "ids": [
+    "roussel-pcf-011",
+    "roussel-pcf-086"
+   ],
+   "raison": "Opposition à la GPA / maintien de son interdiction."
+  },
+  {
+   "ids": [
+    "roussel-pcf-013",
+    "roussel-pcf-039"
+   ],
+   "raison": "Nouvelle République, nouveaux pouvoirs aux citoyens."
+  },
+  {
+   "ids": [
+    "roussel-pcf-014",
+    "roussel-pcf-079"
+   ],
+   "raison": "Donner des moyens aux collectivités pour les services publics de proximité (même mesure, la version 014 ajoute un montant mais c'est la même proposition)."
+  },
+  {
+   "ids": [
+    "roussel-pcf-008",
+    "roussel-pcf-043"
+   ],
+   "raison": "Gratuité des transports en commun."
+  },
+  {
+   "ids": [
+    "roussel-pcf-001",
+    "roussel-pcf-146",
+    "roussel-pcf-350"
+   ],
+   "raison": "Retraite à 60 ans à taux plein."
+  },
+  {
+   "ids": [
+    "roussel-pcf-005",
+    "roussel-pcf-104"
+   ],
+   "raison": "Planification démocratique pour le redéploiement productif/réindustrialisation."
+  },
+  {
+   "ids": [
+    "roussel-pcf-006",
+    "roussel-pcf-126"
+   ],
+   "raison": "Neutralité carbone 2050 par le plan Empreinte 2050."
+  },
+  {
+   "ids": [
+    "roussel-pcf-007",
+    "roussel-pcf-127"
+   ],
+   "raison": "Mix électrique nucléaire et renouvelables."
+  },
+  {
+   "ids": [
+    "roussel-pcf-030",
+    "roussel-pcf-031"
+   ],
+   "raison": "À écarter : non regroupés."
+  },
+  {
+   "ids": [
+    "roussel-pcf-144",
+    "roussel-pcf-347"
+   ],
+   "raison": "Remboursement des soins à 100 % par la Sécurité sociale."
+  },
+  {
+   "ids": [
+    "roussel-pcf-002",
+    "roussel-pcf-143"
+   ],
+   "raison": "Développer les cotisations sociales sur les revenus financiers/capital."
+  },
+  {
+   "ids": [
+    "roussel-pcf-105",
+    "roussel-pcf-343"
+   ],
+   "raison": "Sécurité emploi-formation."
+  },
+  {
+   "ids": [
+    "roussel-pcf-135",
+    "roussel-pcf-374"
+   ],
+   "raison": "Pôle public du médicament / de la santé."
+  },
+  {
+   "ids": [
+    "roussel-pcf-049",
+    "roussel-pcf-459"
+   ],
+   "raison": "Limiter les projections extérieures aux mandats de l'ONU."
+  },
+  {
+   "ids": [
+    "roussel-pcf-048",
+    "roussel-pcf-468"
+   ],
+   "raison": "Reconstruire une base industrielle et technologique de défense sous contrôle de la nation."
+  },
+  {
+   "ids": [
+    "roussel-pcf-055",
+    "roussel-pcf-412"
+   ],
+   "raison": "Suspendre l'accord d'association UE-Israël."
+  },
+  {
+   "ids": [
+    "roussel-pcf-056",
+    "roussel-pcf-415"
+   ],
+   "raison": "Rupture des relations commerciales avec Israël au niveau de la France."
+  },
+  {
+   "ids": [
+    "roussel-pcf-059",
+    "roussel-pcf-453"
+   ],
+   "raison": "Suppression du franc CFA."
+  },
+  {
+   "ids": [
+    "roussel-pcf-070",
+    "roussel-pcf-448"
+   ],
+   "raison": "Monnaie commune mondiale."
+  },
+  {
+   "ids": [
+    "roussel-pcf-068",
+    "roussel-pcf-447"
+   ],
+   "raison": "Traités de maîtrise du commerce et des investissements."
+  },
+  {
+   "ids": [
+    "roussel-pcf-065",
+    "roussel-pcf-444"
+   ],
+   "raison": "Refonder l'ONU et la replacer au centre des relations internationales."
+  },
+  {
+   "ids": [
+    "roussel-pcf-045",
+    "roussel-pcf-394"
+   ],
+   "raison": "Europe de peuples souverains et associés."
+  },
+  {
+   "ids": [
+    "roussel-pcf-066",
+    "roussel-pcf-421"
+   ],
+   "raison": "Signer/ratifier le TIAN."
+  },
+  {
+   "ids": [
+    "roussel-pcf-054",
+    "roussel-pcf-422"
+   ],
+   "raison": "Zone sans armes nucléaires au Proche et Moyen-Orient (422 ajoute la péninsule coréenne mais proche)."
+  },
+  {
+   "ids": [
+    "roussel-pcf-099",
+    "roussel-pcf-099"
+   ],
+   "raison": "placeholder"
+  },
+  {
+   "ids": [
+    "roussel-pcf-042",
+    "roussel-pcf-133"
+   ],
+   "raison": "placeholder"
+  },
+  {
+   "ids": [
+    "roussel-pcf-133",
+    "roussel-pcf-198"
+   ],
+   "raison": "Service public national du logement."
+  },
+  {
+   "ids": [
+    "roussel-pcf-111",
+    "roussel-pcf-383"
+   ],
+   "raison": "Droit de préemption des salariés pour reprendre les entreprises."
+  },
+  {
+   "ids": [
+    "roussel-pcf-112",
+    "roussel-pcf-386"
+   ],
+   "raison": "Réforme des tribunaux de commerce/affaires économiques."
+  },
+  {
+   "ids": [
+    "roussel-pcf-182",
+    "roussel-pcf-286"
+   ],
+   "raison": "Remplacer l'AAH par un revenu au niveau du SMIC."
+  },
+  {
+   "ids": [
+    "roussel-pcf-186",
+    "roussel-pcf-280"
+   ],
+   "raison": "Abroger l'ordonnance de 2014 sur l'accessibilité."
+  },
+  {
+   "ids": [
+    "roussel-pcf-222",
+    "roussel-pcf-222"
+   ],
+   "raison": "placeholder"
+  },
+  {
+   "ids": [
+    "roussel-pcf-145",
+    "roussel-pcf-364"
+   ],
+   "raison": "placeholder"
+  },
+  {
+   "ids": [
+    "roussel-pcf-165",
+    "roussel-pcf-165"
+   ],
+   "raison": "placeholder"
+  },
+  {
+   "ids": [
+    "roussel-pcf-117",
+    "roussel-pcf-211"
+   ],
+   "raison": "Pôle public financier/bancaire pour le crédit."
+  },
+  {
+   "ids": [
+    "roussel-pcf-130",
+    "roussel-pcf-130"
+   ],
+   "raison": "placeholder"
+  },
+  {
+   "ids": [
+    "roussel-pcf-132",
+    "roussel-pcf-300"
+   ],
+   "raison": "Entreprise publique unique et intégrée pour le ferroviaire."
+  },
+  {
+   "ids": [
+    "roussel-pcf-114",
+    "roussel-pcf-310"
+   ],
+   "raison": "placeholder"
+  },
+  {
+   "ids": [
+    "roussel-pcf-206",
+    "roussel-pcf-206"
+   ],
+   "raison": "placeholder"
+  },
+  {
+   "ids": [
+    "roussel-pcf-072",
+    "roussel-pcf-073"
+   ],
+   "raison": "placeholder"
+  },
+  {
+   "ids": [
+    "roussel-pcf-052",
+    "roussel-pcf-398"
+   ],
+   "raison": "placeholder"
+  },
+  {
+   "ids": [
+    "roussel-pcf-208",
+    "roussel-pcf-208"
+   ],
+   "raison": "placeholder"
+  },
+  {
+   "ids": [
+    "roussel-pcf-163",
+    "roussel-pcf-163"
+   ],
+   "raison": "placeholder"
+  },
+  {
+   "ids": [
+    "roussel-pcf-062",
+    "roussel-pcf-062"
+   ],
+   "raison": "placeholder"
+  },
+  {
+   "ids": [
+    "roussel-pcf-376",
+    "roussel-pcf-143"
+   ],
+   "raison": "placeholder"
+  }
+ ]
+}

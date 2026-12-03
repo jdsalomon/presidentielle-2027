@@ -1,0 +1,9 @@
+Les trois éléments sont vérifiés et le validateur indique zéro erreur. Les trois verdicts sont « approximatif », et aucun n'a de source citée par le candidat (`absente`). Les lignes sont dans `f01.jsonl`. Je n'ai pas créé de dernier fichier d'incohérences, faute d'incohérence ou d'omission à signaler sur ces trois éléments.
+
+- **a009 (accès aux soins, urgences) :** le baromètre FHF x Ipsos BVA de mars 2026 confirme l'allongement des délais depuis 2019. Il donne par exemple près de 2 semaines pour un généraliste, contre 4 jours en 2019. Mais la FHF n'est pas une source officielle. Je n'ai trouvé aucune donnée officielle sur les urgences « désorganisées » ni sur la taille des communes.
+- **a010 (jeunes et symptômes dépressifs) :** Santé publique France indique que 22 % des 18-29 ans ont vécu un épisode dépressif caractérisé sur 12 mois (Baromètre 2024, publié en novembre 2025). Le candidat parle de « symptômes dépressifs » et ne définit pas « jeunes », d'où l'écart de définition.
+- **a011 (psychiatrie) :** la DREES donne six mois d'attente en moyenne avant la première consultation en CMPP, pour les enfants et adolescents (données 2022, publiées en mars 2025). Je n'ai pas trouvé de délai officiel pour la psychiatrie adulte. Le PDF de la Cour des comptes (2023) était illisible. Le recul du nombre de pédopsychiatres ne repose que sur une question parlementaire, que je n'ai pas pu confirmer à la source.
+
+TERMINÉ 3 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/cazeneuve-la-convention/sante: 3/3 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

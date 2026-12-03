@@ -1,0 +1,27 @@
+Les 22 éléments du thème « numerique-ia » sont vérifiés, avec 4 incohérences ou omissions relevées. Le validateur passe sans erreur.
+
+**Résultats par verdict**
+- **Exact (4)** : a042 (95 % de production décarbonée, RTE), a043 (chercheurs, startups, emplois), a146 (le plan de 655 M€ annoncé en juin 2026) et a152 (la DGSI travaille avec Palantir). Pour a152, le gouvernement a annoncé en juin 2026 un remplacement par ChapsVision, mais le contrat reste en vigueur pendant la transition.
+- **Approximatif (12)** : a036, a041, a045, a077, a119, a147, a151, a169, c021, c024, c025 et c026.
+  - a036 : les 4 386 « événements de sécurité » (+15 %) ne sont pas des incidents. Les incidents confirmés sont 1 361. Je n'ai pas retrouvé le « doublement » des attaques visant à paralyser les systèmes.
+  - a041 : les 22 % du Forum économique mondial portent sur l'ensemble des transformations du marché du travail, pas sur la seule IA.
+  - a147, c021, c024, c025 : la part publique de 10 Md€ par an égale à peu près toute la dépense d'indemnités journalières maladie (10,9 Md€ en 2024). Le gel des prestations n'est pas chiffré.
+- **Trompeur (1)** : a123. Le calcul 3 300 / 2 200 est juste. Mais l'écart de productivité avec les États-Unis est d'environ 16 à 31 % selon les sources, pas 50 %.
+- **Invérifiable (5)** : a044, a068, a128, a153 et c029.
+  - a044 : les chiffres sur les entreprises françaises et l'IA générative n'ont pas été retrouvés.
+  - a128 : aucun plan officiel « France 2040 » de 200 Md€ n'existe.
+  - c029 : la PIAC n'est pas chiffrée par le candidat.
+
+**Incohérences et omissions**
+- Les économies sur les arrêts maladie et les prestations sont comptées deux fois : pour la part publique du plan IA et dans les 150 Md€ d'économies.
+- Le « plan France 2040 » est présenté tantôt comme un plan existant, tantôt comme l'objectif du candidat.
+- La PIAC n'a aucun chiffrage ni dans les mesures ni dans le budget d'ensemble.
+- Le crédit d'impôt productivité, la stabilisation des prix de l'électricité et la formation de 20 millions de salariés n'ont pas de coût indiqué.
+
+**Limites sur les sources**
+- Plusieurs pages officielles n'ont pas pu être lues : ANSSI, WEF (erreur 403) et info.gouv.fr (erreur 403). Pour ces éléments, les extraits viennent de comptes rendus ou de titres de pages, et l'explication le signale.
+- Je n'ai pas relu les pages sources pour contrôler mot à mot les extraits. Certains sont des titres ou des fragments, tirés de résultats de recherche résumés.
+
+TERMINÉ 22 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/numerique-ia: 22/22 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

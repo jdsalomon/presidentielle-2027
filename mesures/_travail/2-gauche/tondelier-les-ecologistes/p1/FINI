@@ -1,0 +1,15 @@
+TERMINÉ 912 mesures
+
+Le validateur donne 0 erreur et 0 avertissement sur les 27 fichiers `01.jsonl` à `27.jsonl`, dans `mesures/_travail/2-gauche/tondelier-les-ecologistes/p1/`. Les `id` vont de 001 à 912, sans trou.
+
+- **Sommaire :** `sommaire-programme-consultation.md` n'est qu'une table des matières, sans proposition. Il ne produit aucune mesure et n'est donc cité dans aucune source.
+- **Numérotation :** le programme numérote ses propositions par chapitre (« 20-5 »). `numero_officiel` est donc au format « chapitre-numéro » (ex. « 1-1 »). Le contrôle `--numeros` ne s'applique pas à ce format, donc je n'ai pas pu vérifier les numéros manquants avec le validateur. Je les ai suivis à la main chapitre par chapitre.
+- **Numéro absent :** la proposition 4-6 n'existe pas dans le document. J'ai ouvert la page 27 du PDF : la numérotation y saute de 5 à 7, c'est un trou dans la source.
+- **Fragment illisible (id 868) :** à la page 199, le début d'une proposition sur le rôle du Gouvernement et du Parlement dans la politique étrangère est perdu dans le texte extrait (« …française par un renforcement du rôle… »). Je l'ai reconstituée à partir du fragment visible, avec `numero_officiel` à `null`, et je l'ai signalé dans `detail`. Cette page mériterait un contrôle sur le PDF.
+- **Sous-points sans numéro :** les engagements par territoire du chapitre 46 (Kanaky, Mayotte, Guadeloupe, etc.) ont `numero_officiel` à `null`.
+- **Doublons fusionnés :** les mesures présentes à plusieurs endroits ont une seule ligne avec toutes leurs sources et leurs numéros. C'est le cas des mesures 11-8/11-9, 13-2/23-2, 17-12/34-7, 26-3/35-7, 32-1/35-2 et 35-8/49-4.
+- **Quasi-doublons non fusionnés :** quelques mesures proches sont restées séparées parce que leur périmètre diffère légèrement (+10 % pour les chercheurs en 13-2 et en 25-1, classes à 12 élèves en 23-1 et en 44-1).
+- **Citations :** elles sont courtes quand le texte est coupé par la mise en page en colonnes, la coupure en fin de ligne ou une page. Elles sont retrouvées dans le corpus par le validateur.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/tondelier-les-ecologistes/p1: 912 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : securite-justice 81, europe-international 74, culture-medias-sport 66, sante 64, finances-publiques-fiscalite 46, enseignement-superieur-recherche 42, ecole 40, travail-salaires 39, environnement-biodiversite 38, institutions-democratie 38, agriculture-alimentation 37, egalite-droits-libertes 37, protection-sociale 33, entreprises-industrie 30, numerique-ia 29, immigration 29, outre-mer 28, famille-enfance 26, defense 23, logement 21, energie-climat 20, transports 20, etat-services-publics 19, territoires-ruralite 18, retraites 14

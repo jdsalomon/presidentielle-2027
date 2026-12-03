@@ -1,0 +1,89 @@
+{
+ "unite": "attal-renaissance/finances-publiques-fiscalite",
+ "a_examiner": [
+  {
+   "ref": "finances-publiques-fiscalite/sectoriel",
+   "position": "Trois priorités (éducation, écologie, défense), revalorisation des professeurs de 200 à 500 € nets par mois dès la rentrée 2027 financée par des économies sociales, et loi de programmation pour l'École dès 2027."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/aides-ent",
+   "position": "Créer un crédit d'impôt productivité pour aider PME et ETI à adopter l'IA."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/is",
+   "position": "Maintenir le taux de l'impôt sur les sociétés à 25 %."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cotis",
+   "position": "Droit au brut (+250 € nets au salaire médian) financé par économies sociales, nouvelle réforme des retraites avec pilier de capitalisation, Sécurité sociale équilibrée en 2032."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cadre",
+   "position": "Aucune hausse d'impôt pendant le quinquennat, retour sur des taxes post-dissolution, loi de programmation de dix ans dès 2027 (CIR, Dutreil, énergie) et loi de programmation pour l'École."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/effectifs",
+   "position": "Supprimer 100 000 postes dans l'État et les collectivités sans licenciement (départs volontaires, non-remplacement ; Éducation, Armées, Justice, Intérieur épargnés) et un échelon de collectivité."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/successions",
+   "position": "Pas de hausse des droits de succession ni de l'assurance-vie, transmission grands-parents–petits-enfants facilitée, pérennité du Dutreil."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/energie",
+   "position": "Privilégier des soutiens directs ciblés pour ceux qui travaillent et ont besoin de leur voiture plutôt qu'une baisse générale de taxe."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ue",
+   "position": "Créer une politique IA commune financée par le budget européen et un endettement commun, pour porter la part européenne de la puissance de calcul de 3 % à 20 %."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/banques",
+   "position": "Créer un livret d'épargne garde d'enfant sur le modèle du livret A pour financer des places en crèche (3 Md€)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/trajectoire",
+   "position": "Déficit sous 3 % du PIB avant 2032 (5,4 % en 2026), zéro déficit en 10 ans maximum, 150 Md€ d'économies sur le mandat dont deux tiers sur le modèle social, frein d'urgence de 20 Md€ dès 2027, Sécurité sociale à l'équilibre en 2032."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/invest",
+   "position": "Porter l'effort IA à 200 Md€ à parts égales public/privé en dix ans, la part publique financée par des économies sur arrêts maladie et gel de prestations ; plan Eau financé à euro constant (600 M€ redéployés)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/capital",
+   "position": "Ne pas augmenter la fiscalité de l'assurance-vie."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/agri",
+   "position": "Optimiser la fiscalité du portage du foncier agricole, inciter à la transmission et accompagner les jeunes porteurs de projet."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/prestations",
+   "position": "Réformer le modèle social (deux tiers des 150 Md€ d'économies), année blanche, plan contre les arrêts maladie, gel des prestations, assurance chômage (5 Md€)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/defense",
+   "position": "Lancer dès les premiers mois une revue exhaustive de tous les programmes d'armement pour traquer coûts et délais, avant Livre blanc puis loi de programmation militaire."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cir",
+   "position": "Garantir la pérennité du CIR et du pacte Dutreil par une loi de programmation de dix ans dès 2027."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/impots-production",
+   "position": "Poursuivre la baisse des impôts de production et mener à terme la suppression de la CVAE."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/famille",
+   "position": "Sortir les pensions alimentaires reçues du revenu imposable du parent et créer un livret d'épargne garde d'enfant (3 Md€) pour les crèches."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/dette",
+   "position": "Créer une politique IA commune financée par le budget européen et un endettement commun pour porter la part de l'Europe dans le calcul mondial de 3 % à 20 %."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/prix",
+   "position": "Instaurer un bouclier tarifaire garantissant aux familles un prix bas sur l'eau du quotidien, financé à euro constant."
+  }
+ ]
+}

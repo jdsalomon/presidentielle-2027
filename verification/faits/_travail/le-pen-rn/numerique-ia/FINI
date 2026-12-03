@@ -1,0 +1,16 @@
+L'élément 170 est vérifié et classé `invérifiable`. Le validateur final passe sans erreur. J'ai relevé deux incohérences dans les chiffrages d'ensemble.
+
+**Élément le-pen-rn-170 (taxe sur l'utilisation du réseau par les géants du numérique, 0,55 Md€)**
+- Le tableau annexe du contre-budget inscrit bien 0,550 Md€ sur cette ligne.
+- Cette ligne s'additionne correctement dans le total « Impôt / infrastructure » de 8,095 Md€, soit les 8,1 Md€ de l'élément a071 (0,800 + 6,000 + 0,745 + 0,550).
+- Le document ne donne ni assiette, ni taux, ni mécanisme. Je n'ai trouvé aucune estimation officielle ni d'institut pour cette taxe précise.
+- La seule comparaison disponible est la taxe au gigaoctet du PS (5,5 centimes par Go, 10 Md€ de rendement annoncé par son auteur, non vérifié). Avec le trafic mesuré par l'Arcep (environ 56 Tbit/s, dont 49 % pour cinq acteurs), j'obtiens environ 6 Md€ pour ce périmètre. Le taux du RN est inconnu, donc cette comparaison ne permet pas de conclure.
+- Les deux sources de la ligne sont de la presse spécialisée qui reprend l'Arcep (Alloforfait, Univers Freebox), pas le rapport Arcep lui-même. Le verdict est `invérifiable`, donc ce n'est pas bloquant, mais ce sont des sources de second rang.
+
+**Incohérences ajoutées (f02.jsonl)**
+- **a041 contre a066 :** le livret entreprise annonce un partage des économies en trois tiers. Dans le contre-budget, 36 Md€ nets sur 50 Md€ d'économies vont au déficit, soit environ 72 %, et non un tiers. Les horizons diffèrent (moyen terme contre 2026).
+- **a066 à a068 :** les baisses d'impôts sont présentées à 20 Md€ dans un cas et à 45 Md€ dans l'autre. Les totaux concordent, mais les sous-totaux détaillés du tableau donnent environ 52,3 Md€ de baisses de dépenses, contre 57 Md€ annoncés. L'écart de 4,7 Md€ n'est comblé qu'en ajoutant les 4 Md€ de besoin de financement.
+
+TERMINÉ 1 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/le-pen-rn/numerique-ia: 1/1 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

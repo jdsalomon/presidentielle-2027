@@ -1,0 +1,77 @@
+{
+ "unite": "ruffin-debout/numerique-ia",
+ "a_examiner": [
+  {
+   "ref": "numerique-ia/ia-regulation",
+   "position": "Soumet l'IA et les data centers à la démocratie : conventions citoyennes, assemblées tirées au sort pour les décisions technologiques structurantes, soumises au Parlement ou au référendum."
+  },
+  {
+   "ref": "numerique-ia/ia-strategie",
+   "position": "Crée un laboratoire public d'IA doté d'1 Md€/an et de 500 personnes, dont un tiers du budget en commande publique, et pèse sur la gouvernance des gigafactories européennes tout en finançant des data centers européens."
+  },
+  {
+   "ref": "numerique-ia/education-numerique",
+   "position": "Donne aux lycéens un ordinateur portable reconditionné et intègre au programme SNT un module sur la recherche d'emploi et l'accès aux droits."
+  },
+  {
+   "ref": "numerique-ia/industrie-numerique",
+   "position": "S'inscrit dans le Chips Act 2 européen (garantie de commandes et participations publiques ciblées) et substitue à la start-up nation une politique industrielle open source."
+  },
+  {
+   "ref": "numerique-ia/taxation-numerique",
+   "position": "Prélève une contribution sur l'usage des algorithmes (abonnements, API) si l'IA remplace massivement le travail, et supprime la niche fiscale électrique des data centers non souverains."
+  },
+  {
+   "ref": "numerique-ia/dematerialisation",
+   "position": "Garantit un droit à l'humain pour toute démarche et un guichet unique des subventions avec accueil physique par canton."
+  },
+  {
+   "ref": "numerique-ia/souverainete-cloud",
+   "position": "Réforme SecNumCloud pour exclure les consortiums mixtes États-Unis/France et le réserver aux acteurs de droit européen, puis l'impose aux administrations et aux secteurs stratégiques."
+  },
+  {
+   "ref": "numerique-ia/logiciels-libres",
+   "position": "Bâtit un écosystème de communs numériques (Fabrique et Forge des communs, LaSuite, standards ouverts, interopérabilité), avec 150 M€/an au Sovereign Tech Fund européen et le principe « argent public, code public »."
+  },
+  {
+   "ref": "numerique-ia/ia-travail",
+   "position": "Impose une négociation préalable avec codécision pour tout nouvel outil numérique, intègre la pénibilité aux algorithmes, sanctuarise des métiers (dont professeur) et taxe l'usage des algorithmes."
+  },
+  {
+   "ref": "numerique-ia/ia-formation",
+   "position": "Accentue la formation aux métiers du numérique (déficit de 60 000 ingénieurs et techniciens, vocations féminines) et crée un Volontariat national de l'IA de 5 000 jeunes ingénieurs."
+  },
+  {
+   "ref": "numerique-ia/ia-education",
+   "position": "Enseigne l'usage critique de l'IA par des recherches documentaires en histoire-géographie."
+  },
+  {
+   "ref": "numerique-ia/datacenters",
+   "position": "Moratoire de cinq ans sur les projets non souverains, couloir énergétique fixé par assemblée citoyenne, fin du statut de projet d'intérêt national majeur, veto communal, chaleur récupérée obligatoire, effacement aux heures de pointe et fin de la niche fiscale."
+  },
+  {
+   "ref": "numerique-ia/publicite",
+   "position": "Soumet à référendum l'interdiction de la publicité pour les produits les plus polluants (voitures thermiques, billets d'avion)."
+  },
+  {
+   "ref": "numerique-ia/culture-numerique",
+   "position": "Transforme la plateforme du Pass Culture en outil souverain au service des pratiques amateurs."
+  },
+  {
+   "ref": "numerique-ia/gouvernance-etat",
+   "position": "Ré-internalise les compétences informatiques (50 000 agents numériques) et renforce le mandat et les moyens de la DINUM."
+  },
+  {
+   "ref": "numerique-ia/prestations-algos",
+   "position": "Maintient l'interdiction des algorithmes décisionnels dans l'attribution des droits ou le contrôle des allocataires."
+  },
+  {
+   "ref": "numerique-ia/controle-investissements",
+   "position": "Rend l'État majoritaire dans des pôles de production ciblés (santé, défense, numérique) quand les dépendances sont vitales."
+  },
+  {
+   "ref": "numerique-ia/algo-orientation",
+   "position": "Oblige à publier la méthodologie de sélection, algorithmes compris, et remplace l'algorithme d'appariement pour prioriser le classement des vœux des élèves."
+  }
+ ]
+}

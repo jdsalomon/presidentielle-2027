@@ -1,0 +1,25 @@
+Les 7 éléments sont vérifiés et les 3 incohérences ou omissions sont écrites. Le validateur final ne signale aucune erreur.
+
+| Réf. | Verdict | Point principal |
+|---|---|---|
+| a005 | faux | L'Insee donne 21 % de la population dans un ménage en difficulté pour finir le mois (début 2024), soit environ 14 millions et non 20. |
+| a017 | invérifiable | Je n'ai pas trouvé de série comparable sur quatre pays. Les pages OCDE ont renvoyé une erreur 403. |
+| a063 | approximatif | Selon la Fed, les 10 % les plus riches détiennent 68,9 % du patrimoine net au T2 2026 (32,5 % + 36,4 %). C'est un peu moins que « plus de 70 % ». |
+| a064 | surestime | +25 % en 10 ans demande 2,3 % par an. L'Insee observe 0,5 % par an depuis 2010. |
+| a065 | approximatif | La Drees chiffre environ 23 % pour un célibataire au Smic locataire. Les 40 % tombent dans la fourchette, mais « toute augmentation » généralise trop. |
+| a077 | approximatif | Le COE (2017) estime moins de 10 % d'emplois directement menacés, soit environ 3 millions au maximum. Il s'agit d'exposition à l'automatisation, pas de destructions établies. |
+| c013 | sous-estime | Le programme ne chiffre pas les 12 mois sabbatiques. Mon calcul donne environ 22 à 25 Md€ par an à plein régime. |
+
+Incohérences et omissions :
+- **Dépenses et marge (a129, a138, a139) :** le programme annonce 100 Md€ de dépenses nouvelles mais seulement environ 45 Md€ par an de marge, tout en disant que le stock de dette cesserait de croître.
+- **Total de a138 :** les quatre lignes font 195 Md€. Le passage de ce total aux 45 Md€ par an n'est pas expliqué.
+- **Omission (c013, a065, a138) :** ni les mois sabbatiques ni le « bouclier travail » n'apparaissent dans le chiffrage d'ensemble.
+
+Réserves :
+- **Extraits :** je n'ai pas pu ouvrir les PDF de l'étude COE, de l'OFCE et du Trésor, ni les pages OCDE. Les extraits de a077 viennent donc d'un article de France 24 qui cite le COE.
+- **a005 :** le « faux » repose sur le calcul de 21 % de la population. Une définition plus large, qui additionnerait les ménages en situation intermédiaire, pourrait s'approcher de 20 millions, mais le candidat ne la précise pas.
+- **Calculs à moi :** les 68,9 % de a063 et les 22 à 25 Md€ par an de c013 sont calculés par moi. Pour c013, l'étalement sur 40 à 45 ans de carrière est une hypothèse de ma part.
+
+TERMINÉ 7 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/becht-sans-etiquette/travail-salaires: 7/7 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

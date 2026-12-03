@@ -1,0 +1,121 @@
+{
+ "unite": "branco-les-ruches/ecole",
+ "a_examiner": [
+  {
+   "ref": "ecole/enseignements-nouveaux",
+   "position": "Intégrer le permis de conduire au secondaire, généraliser les classes délocalisées, former à la durabilité des sols."
+  },
+  {
+   "ref": "ecole/numerique",
+   "position": "Manuels uniques édités par un pôle public et plateforme open source de cours filmés."
+  },
+  {
+   "ref": "ecole/salaires",
+   "position": "Revaloriser les salaires en début de carrière, ainsi que ceux des professeurs des écoles, et baisser le nombre d'élèves."
+  },
+  {
+   "ref": "ecole/voie-pro",
+   "position": "Lycées polytechniques, modèles compagnons/apprentis d'Auteuil/MFR, plan de formation industrielle, écoles de la mer."
+  },
+  {
+   "ref": "ecole/sante",
+   "position": "Unités itinérantes de médecine scolaire, plateforme unique et filière d'infirmières scolaires, dépistage des troubles dys au CP et CM1."
+  },
+  {
+   "ref": "ecole/arts-sport",
+   "position": "Enseignement sportif et culturel systématisé l'après-midi, fusion des écoles et conservatoires, El Sistema national substitué à Démos."
+  },
+  {
+   "ref": "ecole/fondamentaux",
+   "position": "Fondamentaux le matin et expression l'après-midi en primaire, 13 h 30 de français au CP, classes bilingues dès la sixième, instance de détection des retards."
+  },
+  {
+   "ref": "ecole/formation-ens",
+   "position": "Fusionner les cursus de formation d'AESH et des éducateurs spécialisés."
+  },
+  {
+   "ref": "ecole/orientation",
+   "position": "Supprimer les postes de conseillers d'orientation, confiés aux professeurs principaux formés."
+  },
+  {
+   "ref": "ecole/pedagogie-notes",
+   "position": "Manuels uniques édités par un pôle public et cours filmés « cadre » issus des meilleurs établissements."
+  },
+  {
+   "ref": "ecole/handicap",
+   "position": "Nationaliser les IME, continuum avec les ULIS, dépistage des troubles dys, simplification bureaucratique, formation continue et concours de titularisation des AESH."
+  },
+  {
+   "ref": "ecole/recrutement",
+   "position": "Supprimer la distinction Capes/agrégation avec unification des statuts après concours national classant, créer un corps d'enseignants d'aide scolaire et rétablir le recrutement des professeurs des écoles dès le baccalauréat."
+  },
+  {
+   "ref": "ecole/prive",
+   "position": "Supprimer toute aide publique aux institutions privées, démanteler les petits cours privés, refondre la carte scolaire et absorber le parc privé."
+  },
+  {
+   "ref": "ecole/carte-mixite",
+   "position": "Refondre la carte scolaire en absorbant le privé, créer des lycées d'État, internats départementaux et filières d'excellence, supprimer le statut dérogatoire des lycées de la montagne Sainte-Geneviève."
+  },
+  {
+   "ref": "ecole/college-brevet",
+   "position": "Examen d'entrée national en sixième, brevet obligatoire pour entrer au lycée, passerelles et classes de rattrapage, classes à niveaux agglomérés."
+  },
+  {
+   "ref": "ecole/lycee-bac",
+   "position": "Rétablir le bac classique renationalisé, lycées polytechniques et d'humanités avec trois bacs chacun, lycées d'État, sélection à l'entrée par un brevet obligatoire."
+  },
+  {
+   "ref": "ecole/autonomie-gouvernance",
+   "position": "Communaliser l'école primaire, expérimenter l'autonomie de gestion avec péréquation, fusionner écoles, collèges, lycées et conservatoires, alléger l'administration centrale et nommer les recteurs par le ministre."
+  },
+  {
+   "ref": "ecole/superieur",
+   "position": "Mettre fin aux MIG (ex-SNU) et à Parcoursup, avec une proposition d'admission à tous les candidats universitaires avant l'été."
+  },
+  {
+   "ref": "ecole/protection-enfance",
+   "position": "Plateforme unique de médecine scolaire et filière d'infirmières scolaires pour détecter violences sexuelles et intrafamiliales."
+  },
+  {
+   "ref": "ecole/budget",
+   "position": "Doubler les budgets de recherche et d'enseignement."
+  },
+  {
+   "ref": "ecole/taille-classes",
+   "position": "Baisser le nombre d'élèves, avec revalorisation des débuts de carrière."
+  },
+  {
+   "ref": "ecole/rythmes",
+   "position": "Fondamentaux le matin et expression corporelle, sportive et artistique l'après-midi, enseignement sportif et culturel systématisé l'après-midi."
+  },
+  {
+   "ref": "ecole/soutien-periscolaire",
+   "position": "Corps d'enseignants d'aide scolaire, étude par des enseignants tiers, classes de rattrapage, évaluation des capacités, établissements ouverts hors temps scolaire, fin des aides aux petits cours privés."
+  },
+  {
+   "ref": "ecole/obligation-famille",
+   "position": "Simplifier les conditions de l'instruction en famille."
+  },
+  {
+   "ref": "ecole/metier-conditions",
+   "position": "Unifier les statuts après concours national, renforcer le corps des professeurs des écoles (uniforme, rémunérations, exigences) et affecter en zones sensibles après trois ans d'expérience minimum."
+  },
+  {
+   "ref": "ecole/egalite-genre",
+   "position": "Supprimer le programme EVARS et ouvrir des classes de lycée réservées aux femmes pour les filières sélectives."
+  },
+  {
+   "ref": "ecole/gratuite",
+   "position": "Supprimer allocations scolaires et chèque énergie, fournitures de base d'une manufacture nationale ; 3 Md€ d'économies par an."
+  },
+  {
+   "ref": "ecole/democratie-scolaire",
+   "position": "Présenter chaque année aux parents le déroulement de l'année, les programmes et méthodes."
+  },
+  {
+   "ref": "ecole/remplacement",
+   "position": "Refondre complètement le système de remplacements."
+  }
+ ]
+}

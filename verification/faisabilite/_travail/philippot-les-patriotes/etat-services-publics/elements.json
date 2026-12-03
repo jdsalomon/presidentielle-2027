@@ -1,0 +1,61 @@
+{
+ "unite": "philippot-les-patriotes/etat-services-publics",
+ "a_examiner": [
+  {
+   "ref": "etat-services-publics/organisation-gouvernement",
+   "position": "Loi pour la souveraineté numérique et Commissariat à la souveraineté numérique."
+  },
+  {
+   "ref": "etat-services-publics/agences-operateurs",
+   "position": "Supprimer les ARS et les structures inutiles comme l'Arcom."
+  },
+  {
+   "ref": "etat-services-publics/simplification-normes",
+   "position": "Expurger le droit français des normes européennes néfastes sur quelques années après la sortie de l'UE."
+  },
+  {
+   "ref": "etat-services-publics/nationalisations",
+   "position": "Monopole public national d'EDF, renationalisation des autoroutes et monopoles publics dans le rail et l'énergie."
+  },
+  {
+   "ref": "etat-services-publics/decentralisation",
+   "position": "Supprimer les doublons dans la fonction publique territoriale (30 Md€ par an visés) et retirer l'aide sociale à l'enfance aux départements pour l'État."
+  },
+  {
+   "ref": "etat-services-publics/simplification-demarches",
+   "position": "Simplifier drastiquement les procédures pour les créateurs d'activité et centraliser les démarches des aidants via un interlocuteur unique."
+  },
+  {
+   "ref": "etat-services-publics/depense-publique",
+   "position": "Réduire le train de vie des ministères non régaliens, supprimer les dépenses inutiles et les doublons territoriaux (30 Md€ par an visés)."
+  },
+  {
+   "ref": "etat-services-publics/souverainete-numerique",
+   "position": "Héberger les données stratégiques sur serveurs publics, sortie programmée des GAFAM en 3 ans, code source des outils publics libre et auditable, Commissariat à la souveraineté numérique."
+  },
+  {
+   "ref": "etat-services-publics/investissement-services",
+   "position": "Plan d'investissement national outre-mer pour les réseaux, l'offre de soins, l'école et la continuité territoriale."
+  },
+  {
+   "ref": "etat-services-publics/haute-fonction-publique",
+   "position": "Proposer aux fonctionnaires européens français reconversion ou intégration dans l'administration française selon les grilles françaises."
+  },
+  {
+   "ref": "etat-services-publics/gestion-hopital-ecole",
+   "position": "Simplifier la gestion hospitalière et supprimer les obligations inutiles, et rétablir une hiérarchie claire et un pilotage national à l'Éducation nationale."
+  },
+  {
+   "ref": "etat-services-publics/outre-mer-international",
+   "position": "Plan national d'investissement outre-mer pour les réseaux (eau, électricité, numérique), l'offre de soins, l'école et la continuité territoriale."
+  },
+  {
+   "ref": "etat-services-publics/planification",
+   "position": "Politique ambitieuse de grands projets où l'État stratège assume ses missions."
+  },
+  {
+   "ref": "etat-services-publics/nouveaux-services",
+   "position": "Refonder l'aide sociale à l'enfance en retirant la compétence aux départements, avec contrôles renforcés."
+  }
+ ]
+}

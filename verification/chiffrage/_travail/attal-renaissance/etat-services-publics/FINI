@@ -1,0 +1,14 @@
+La mesure attal-renaissance-071 est chiffrée, et le validateur passe à zéro erreur. J'ai lancé la validation partielle, puis la validation finale.
+
+**Résultat :** le coût du déploiement de l'IA dans les administrations est estimé entre 0,57 et 1,1 Md€ par an, en régime de croisière (confiance faible).
+
+- **Borne basse :** l'iFRAP, à partir du rapport IGF-IGAS-IGA de juillet 2026, évalue le coût complet à environ 0,57 Md€ par an, annualisé sur cinq ans (source : [iFRAP](https://www.ifrap.org/fonction-publique-et-administration/ia-dans-ladministration-lapport-du-rapport-igasigfiga)).
+- **Borne haute :** c'est mon hypothèse, soit le double de la borne basse. L'IGF note que les coûts dépassent souvent les prévisions. Les dépenses déjà engagées sont faibles : 8,7 M€ pour la DINUM et 26,2 M€ pour les ministères, d'après une [dépêche AFP reprise par Weka](https://www.weka.fr/actualite/administration/article/dans-les-administrations-publiques-l-ia-produit-deja-des-gains-d-efficacite-selon-un-rapport-de-l-igf-216410/).
+- **Économies de l'IA non comptées :** l'iFRAP les estime à 2 à 12 Md€ nets par an. Je ne les ai pas ajoutées, car elles recouvrent en grande partie les économies de postes que le candidat chiffre déjà (c015). Elles sont aussi très incertaines : à Bercy, la Cour des comptes a mesuré 20,4 M€ d'économies en 2022 contre 46,6 M€ attendus.
+- **Sources :** je n'ai pas pu lire le rapport IGF-IGAS-IGA lui-même, car le PDF était illisible pour l'outil. Les extraits viennent de l'iFRAP et de la dépêche AFP, donc la fiche ne s'appuie sur aucune source officielle directe.
+
+Fichier : `verification/chiffrage/_travail/attal-renaissance/etat-services-publics/e01.jsonl`
+
+TERMINÉ 1 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/attal-renaissance/etat-services-publics: 1/1 mesures chiffrées, 0 erreur(s)

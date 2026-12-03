@@ -1,0 +1,4423 @@
+{
+ "positions": [
+  {
+   "sujet": "assurance-chomage",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Abroger les réformes",
+   "position": "S'oppose à toute réduction des prestations chômage et à la réforme de l'assurance-chômage du gouvernement.",
+   "mesures": [
+    "kazib-revolution-permanente-037"
+   ]
+  },
+  {
+   "sujet": "assurance-chomage",
+   "candidat": "melenchon-lfi",
+   "valeur": "Abroger les réformes",
+   "position": "Abroger dès l'année prochaine les réformes Macron (accès, montant, durée, dégressivité), indemniser dès le premier jour (3 Md€), rétablir un régime pour intermittents et intérimaires, abroger la présomption de démission et protéger l'Unédic des prélèvements de l'État.",
+   "mesures": [
+    "melenchon-lfi-031",
+    "melenchon-lfi-318",
+    "melenchon-lfi-320",
+    "melenchon-lfi-321",
+    "melenchon-lfi-322",
+    "melenchon-lfi-608"
+   ]
+  },
+  {
+   "sujet": "assurance-chomage",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Protéger les transitions professionnelles",
+   "position": "Propose de protéger les transitions professionnelles à la manière scandinave, sans préciser les règles d'indemnisation.",
+   "mesures": [
+    "cazeneuve-la-convention-096"
+   ]
+  },
+  {
+   "sujet": "assurance-chomage",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Abroger les réformes",
+   "position": "Abroger la réforme Macron de l'assurance chômage, jugée injuste et inefficace.",
+   "mesures": [
+    "glucksmann-place-publique-ps-200"
+   ]
+  },
+  {
+   "sujet": "assurance-chomage",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Plafonner les hautes allocations",
+   "position": "Plafonner le salaire de référence à environ 2,5 plafonds de la Sécurité sociale : allocation maximale de 8 000 à 5 600 €/mois, 0,3 Md€ d'économies en 2027.",
+   "mesures": [
+    "mikolajczak-equinoxe-024"
+   ]
+  },
+  {
+   "sujet": "assurance-chomage",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Abroger les réformes",
+   "position": "Abroger les réformes régressives des deux derniers quinquennats (calcul de l'ARE), indexer les allocations sur l'inflation, créer une assurance-chômage européenne et une assurance pour les artistes-auteurs (+5 % de cotisation des diffuseurs).",
+   "mesures": [
+    "tondelier-les-ecologistes-139",
+    "tondelier-les-ecologistes-140",
+    "tondelier-les-ecologistes-342"
+   ]
+  },
+  {
+   "sujet": "assurance-chomage",
+   "candidat": "attal-renaissance",
+   "valeur": "Durcir les règles d'indemnisation",
+   "position": "Reprendre dès le début du mandat la réforme de l'assurance chômage : 5 Md€ d'économies affectés à la baisse des cotisations, au moins 100 000 emplois créés.",
+   "mesures": [
+    "attal-renaissance-163"
+   ]
+  },
+  {
+   "sujet": "assurance-chomage",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Remplacer par un CDI universel",
+   "position": "Instaurer un CDI universel portable garanti par l'État, qui remplacerait l'assurance chômage ; plus de 20 Md€ d'économies sur les 80 Md€ consacrés au chômage et à l'inactivité.",
+   "mesures": [
+    "becht-sans-etiquette-088",
+    "becht-sans-etiquette-089"
+   ]
+  },
+  {
+   "sujet": "assurance-chomage",
+   "candidat": "philippe-horizons",
+   "valeur": "Durcir les règles d'indemnisation",
+   "position": "Limiter l'indemnisation à 12 mois au lieu de 18, comme en Allemagne, sauf pour les seniors (moins de 50 ans visés).",
+   "mesures": [
+    "philippe-horizons-092"
+   ]
+  },
+  {
+   "sujet": "assurance-chomage",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Durcir les règles d'indemnisation",
+   "position": "Appliquer les règles de juin 2024 (durée de 18 à 15 mois, modulation conjoncturelle, 4 à 5 Md€), limiter à 6 mois et plafonner après rupture conventionnelle, calculer l'indemnité des frontaliers sur salaire français, accélérer la dégressivité et allonger le rechargement à 9 ou 12 mois ; associer l'Unédic au pilotage.",
+   "mesures": [
+    "retailleau-les-republicains-033",
+    "retailleau-les-republicains-034",
+    "retailleau-les-republicains-035",
+    "retailleau-les-republicains-036",
+    "retailleau-les-republicains-090",
+    "retailleau-les-republicains-624"
+   ]
+  },
+  {
+   "sujet": "assurance-chomage",
+   "candidat": "le-pen-rn",
+   "valeur": "Abroger les réformes",
+   "position": "Annuler la réforme de l'assurance chômage de juillet 2024.",
+   "mesures": [
+    "le-pen-rn-003"
+   ]
+  },
+  {
+   "sujet": "assurance-chomage",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Abroger les réformes",
+   "position": "Supprimer les réformes récentes sur l'indemnisation du chômage dans le cadre du rétablissement de l'État-providence.",
+   "mesures": [
+    "philippot-les-patriotes-035"
+   ]
+  },
+  {
+   "sujet": "assurance-chomage",
+   "candidat": "asselineau-upr",
+   "valeur": "Durcir les règles d'indemnisation",
+   "position": "Supprimer les allocations après deux refus d'embauche correspondant aux critères géographiques, dans les dernières années du quinquennat.",
+   "mesures": [
+    "asselineau-upr-013"
+   ]
+  },
+  {
+   "sujet": "assurance-chomage",
+   "candidat": "branco-les-ruches",
+   "valeur": "Dégressivité et caisse unique",
+   "position": "Allocations dégressives dès la première année et caisse de sécurité professionnelle remplaçant Unédic/France Travail ; droits de trois mois en cas de démission ; statut social unique incluant les indépendants.",
+   "mesures": [
+    "branco-les-ruches-324",
+    "branco-les-ruches-326",
+    "branco-les-ruches-334"
+   ]
+  },
+  {
+   "sujet": "assurance-chomage",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Durcir les règles d'indemnisation",
+   "position": "Réduire les prestations chômage.",
+   "mesures": [
+    "legendre-a-nous-maintenant-011"
+   ]
+  },
+  {
+   "sujet": "assurance-chomage",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Sécurité sociale professionnelle",
+   "position": "Met en œuvre une sécurité sociale professionnelle incluant l'assurance chômage et le service public de l'emploi, avec un revenu de transition garanti jusqu'à deux ans et un droit à la requalification adossé au CPF.",
+   "mesures": [
+    "villepin-la-france-humaniste-182"
+   ]
+  },
+  {
+   "sujet": "contreparties-activite",
+   "candidat": "melenchon-lfi",
+   "valeur": "Supprimer les contreparties",
+   "position": "Abroger la loi France Travail et les 15 heures d'activité hebdomadaires, cesser les radiations dès la première absence, abroger la présomption de démission.",
+   "mesures": [
+    "melenchon-lfi-316",
+    "melenchon-lfi-319",
+    "melenchon-lfi-321"
+   ]
+  },
+  {
+   "sujet": "contreparties-activite",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Supprimer les contreparties",
+   "position": "Supprimer les 15 heures d'activité hebdomadaires et ne sanctionner que les fraudes avérées.",
+   "mesures": [
+    "tondelier-les-ecologistes-453"
+   ]
+  },
+  {
+   "sujet": "contreparties-activite",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Renforcer les contreparties",
+   "position": "Réciprocité : pas de protection sans contribution ; la personne sans poste sous CDI universel doit se former ou consacrer 25 heures par semaine à une collectivité ou association.",
+   "mesures": [
+    "becht-sans-etiquette-063",
+    "becht-sans-etiquette-090"
+   ]
+  },
+  {
+   "sujet": "contreparties-activite",
+   "candidat": "philippe-horizons",
+   "valeur": "Renforcer les contreparties",
+   "position": "Diminuer de 30 % le nombre d'allocataires du RSA par un suivi individuel intensifié, l'insertion dans les métiers en tension et la lutte contre les abus.",
+   "mesures": [
+    "philippe-horizons-093"
+   ]
+  },
+  {
+   "sujet": "contreparties-activite",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Renforcer les contreparties",
+   "position": "Renforcer les obligations de recherche d'emploi, suspendre l'indemnisation au 3e refus d'offre raisonnable ou d'offre de reconversion, créer un revenu d'incitation à l'activité avec 15 heures d'activité contrôlées.",
+   "mesures": [
+    "retailleau-les-republicains-033",
+    "retailleau-les-republicains-037",
+    "retailleau-les-republicains-039",
+    "retailleau-les-republicains-358",
+    "retailleau-les-republicains-573"
+   ]
+  },
+  {
+   "sujet": "contreparties-activite",
+   "candidat": "le-pen-rn",
+   "valeur": "Conditionner les prestations à cinq ans d'activité",
+   "position": "Conditionner les prestations non contributives (RSA) à cinq ans d'activité à temps plein (6,1 Md€), au nom de la priorité nationale.",
+   "mesures": [
+    "le-pen-rn-116"
+   ]
+  },
+  {
+   "sujet": "contreparties-activite",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Limiter le RSA à trois ans",
+   "position": "Limiter à trois ans le RSA pour les bénéficiaires en capacité de travailler (4,8 Md€ par an).",
+   "mesures": [
+    "zemmour-reconquete-004"
+   ]
+  },
+  {
+   "sujet": "contreparties-activite",
+   "candidat": "asselineau-upr",
+   "valeur": "Renforcer les contreparties",
+   "position": "Supprimer les allocations chômage après deux refus d'embauche correspondant aux critères géographiques, en fin de quinquennat.",
+   "mesures": [
+    "asselineau-upr-013"
+   ]
+  },
+  {
+   "sujet": "minima-sociaux",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Allocation universelle au niveau du SMIC",
+   "position": "Allocation universelle à hauteur du SMIC pour ceux sans revenus ou avec de fortes pertes ; ne plus décompter les périodes de minima sociaux des annuités de retraite.",
+   "mesures": [
+    "kazib-revolution-permanente-041",
+    "kazib-revolution-permanente-050"
+   ]
+  },
+  {
+   "sujet": "minima-sociaux",
+   "candidat": "melenchon-lfi",
+   "valeur": "Garantie d'autonomie",
+   "position": "Garantie d'autonomie portant le revenu au seuil de pauvreté (1 337 €), versée automatiquement par l'État sans contrepartie ; hausse immédiate des minima ; RSA comptant pour la retraite ; prime de vie chère étendue.",
+   "mesures": [
+    "melenchon-lfi-1097",
+    "melenchon-lfi-235",
+    "melenchon-lfi-293",
+    "melenchon-lfi-336",
+    "melenchon-lfi-902"
+   ]
+  },
+  {
+   "sujet": "minima-sociaux",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Minimum social unique",
+   "position": "Conférence sociale pour aller vers un minimum social unique, ouvert aussi aux moins de 25 ans, sous gestion unifiée.",
+   "mesures": [
+    "glucksmann-place-publique-ps-201"
+   ]
+  },
+  {
+   "sujet": "minima-sociaux",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Garantie d'autonomie",
+   "position": "Garantie d'autonomie remplaçant le RSA, à 50 % du Smic net indexé, dès 18 ans ; nationaliser le versement du RSA ; allocation universelle à terme pour l'alimentation ; minima sociaux européens.",
+   "mesures": [
+    "tondelier-les-ecologistes-452",
+    "tondelier-les-ecologistes-201",
+    "tondelier-les-ecologistes-096",
+    "tondelier-les-ecologistes-813"
+   ]
+  },
+  {
+   "sujet": "minima-sociaux",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Remplacement par le CDI universel",
+   "position": "Le CDI universel remplacerait l'assurance chômage, le revenu de solidarité et les aides au logement ; convergence des minima par un panier d'aides.",
+   "mesures": [
+    "becht-sans-etiquette-089",
+    "becht-sans-etiquette-351"
+   ]
+  },
+  {
+   "sujet": "minima-sociaux",
+   "candidat": "philippe-horizons",
+   "valeur": "Réduire le nombre d'allocataires",
+   "position": "Diminuer de 30 % le nombre d'allocataires du RSA.",
+   "mesures": [
+    "philippe-horizons-093"
+   ]
+  },
+  {
+   "sujet": "minima-sociaux",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Fusion en revenu d'incitation à l'activité",
+   "position": "Fusionner RSA, prime d'activité et ASS en un revenu d'incitation à l'activité : 300 €/mois (socle) ou 250 € avec 15 h d'activité, 30 % du salaire déduit, 2 Md€ d'économies.",
+   "mesures": [
+    "retailleau-les-republicains-039"
+   ]
+  },
+  {
+   "sujet": "minima-sociaux",
+   "candidat": "le-pen-rn",
+   "valeur": "Conditionner à cinq ans d'activité",
+   "position": "Conditionner les prestations non contributives comme le RSA à cinq ans d'activité à temps plein (6,1 Md€).",
+   "mesures": [
+    "le-pen-rn-116"
+   ]
+  },
+  {
+   "sujet": "minima-sociaux",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Limiter le RSA à trois ans",
+   "position": "Limiter à trois ans le RSA pour ceux en capacité de travailler (4,8 Md€ par an).",
+   "mesures": [
+    "zemmour-reconquete-004"
+   ]
+  },
+  {
+   "sujet": "minima-sociaux",
+   "candidat": "branco-les-ruches",
+   "valeur": "Fusion en revenu minimal universel",
+   "position": "Fusionner les prestations en un système universel de revenu minimal modulé, déconditionnaliser le RSA et attribuer automatiquement les minima ; supprimer la prime d'activité.",
+   "mesures": [
+    "branco-les-ruches-290",
+    "branco-les-ruches-305",
+    "branco-les-ruches-328"
+   ]
+  },
+  {
+   "sujet": "minima-sociaux",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Revenu universel inconditionnel",
+   "position": "Revenu universel de 1 800 €/adulte et 900 €/mineur sans contrepartie, remplaçant les aides ; relèvement immédiat des minima sociaux (pas de retraite sous 1 500 € net) et plan d'urgence contre la pauvreté.",
+   "mesures": [
+    "tinland-republique-citoyenne-019",
+    "tinland-republique-citoyenne-199",
+    "tinland-republique-citoyenne-202",
+    "tinland-republique-citoyenne-366"
+   ]
+  },
+  {
+   "sujet": "simplification-aides",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Simplifier et automatiser les aides",
+   "position": "Veut simplifier, unifier et automatiser les aides fondamentales, et rationaliser l'empilement des aides à la jeunesse (bourses, logement, contrat d'engagement, prestations familiales).",
+   "mesures": [
+    "cazeneuve-la-convention-027",
+    "cazeneuve-la-convention-093"
+   ]
+  },
+  {
+   "sujet": "simplification-aides",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Minimum social unique",
+   "position": "Conférence sociale pour harmoniser droits, montants et accès vers un minimum social unique sous gestion unifiée.",
+   "mesures": [
+    "glucksmann-place-publique-ps-201"
+   ]
+  },
+  {
+   "sujet": "simplification-aides",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Organisme unique de gestion",
+   "position": "Regrouper la gestion des aides sociales dans un organisme unique pour une attribution automatique et réduire le non-recours.",
+   "mesures": [
+    "mikolajczak-equinoxe-149"
+   ]
+  },
+  {
+   "sujet": "simplification-aides",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Remplacement par le CDI universel",
+   "position": "Remplacer assurance chômage, revenu de solidarité et aides au logement par le CDI universel ; faire converger les minima par un panier d'aides.",
+   "mesures": [
+    "becht-sans-etiquette-089",
+    "becht-sans-etiquette-351"
+   ]
+  },
+  {
+   "sujet": "simplification-aides",
+   "candidat": "philippe-horizons",
+   "valeur": "Allocation unique dégressive",
+   "position": "Fusionner les aides en une allocation unique dégressive avec le revenu.",
+   "mesures": [
+    "philippe-horizons-185"
+   ]
+  },
+  {
+   "sujet": "simplification-aides",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Compte social unique et plafonnement",
+   "position": "Compte social unique et plafonnement des aides non contributives à 70 % du SMIC net par adulte (10 Md€), RIA fusionnant RSA/prime d'activité/ASS, Revenu familial de 240 € remplaçant 12 dispositifs, revue des aides.",
+   "mesures": [
+    "retailleau-les-republicains-038",
+    "retailleau-les-republicains-039",
+    "retailleau-les-republicains-089",
+    "retailleau-les-republicains-270",
+    "retailleau-les-republicains-605",
+    "retailleau-les-republicains-606"
+   ]
+  },
+  {
+   "sujet": "simplification-aides",
+   "candidat": "branco-les-ruches",
+   "valeur": "Fusion en système universel",
+   "position": "Fusionner les prestations (RSA, AAH, AF, ASS…) en un revenu minimal universel modulé ; supprimer la prime d'activité.",
+   "mesures": [
+    "branco-les-ruches-290",
+    "branco-les-ruches-328"
+   ]
+  },
+  {
+   "sujet": "simplification-aides",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Réexaminer les dispositifs d'assistance",
+   "position": "Étudier la pertinence des quelque mille dispositifs d'assistance, choix faits de façon participative.",
+   "mesures": [
+    "legendre-a-nous-maintenant-018"
+   ]
+  },
+  {
+   "sujet": "simplification-aides",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Modifier les règles d'attribution",
+   "position": "Modifier le principe d'attribution des prestations, dont 50 % sont versées sans condition de ressources.",
+   "mesures": [
+    "tinland-republique-citoyenne-359"
+   ]
+  },
+  {
+   "sujet": "indexation",
+   "candidat": "arthaud-lutte-ouvriere",
+   "valeur": "Indexer sur l'inflation",
+   "position": "Augmentation massive (300, 400, 500 €) et indexation des salaires, allocations et pensions sur la hausse réelle des prix.",
+   "mesures": [
+    "arthaud-lutte-ouvriere-001",
+    "arthaud-lutte-ouvriere-002"
+   ]
+  },
+  {
+   "sujet": "indexation",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Indexer sur l'inflation",
+   "position": "Indexation des salaires sur l'inflation et revalorisation de toutes les allocations.",
+   "mesures": [
+    "kazib-revolution-permanente-003",
+    "kazib-revolution-permanente-004"
+   ]
+  },
+  {
+   "sujet": "indexation",
+   "candidat": "labib-npa-revolutionnaires",
+   "valeur": "Indexer sur l'inflation",
+   "position": "Augmentation générale de 400 à 500 € des salaires, pensions et allocations, et indexation sur les prix.",
+   "mesures": [
+    "labib-npa-revolutionnaires-003",
+    "labib-npa-revolutionnaires-004"
+   ]
+  },
+  {
+   "sujet": "indexation",
+   "candidat": "melenchon-lfi",
+   "valeur": "Indexer sur l'inflation",
+   "position": "Indexer sur l'inflation toutes les pensions, allocations familiales et APL, dès 2027.",
+   "mesures": [
+    "melenchon-lfi-003"
+   ]
+  },
+  {
+   "sujet": "indexation",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Indexer sur l'inflation",
+   "position": "Revaloriser sur l'inflation en 2027 les prestations sociales (famille, AAH, prime d'activité, APL, RSA, invalidité).",
+   "mesures": [
+    "mikolajczak-equinoxe-011"
+   ]
+  },
+  {
+   "sujet": "indexation",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Indexer sur l'inflation",
+   "position": "Indexer sur l'inflation le montant des allocations chômage.",
+   "mesures": [
+    "tondelier-les-ecologistes-139"
+   ]
+  },
+  {
+   "sujet": "indexation",
+   "candidat": "attal-renaissance",
+   "valeur": "Année blanche (gel)",
+   "position": "Décréter une année blanche pour maîtriser les dépenses sociales.",
+   "mesures": [
+    "attal-renaissance-056"
+   ]
+  },
+  {
+   "sujet": "indexation",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Indexer sur l'inflation",
+   "position": "Revaloriser immédiatement les allocations familiales et les indexer sur l'inflation ; maintenir et indexer les APL.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-336",
+    "dupont-aignan-debout-la-france-454"
+   ]
+  },
+  {
+   "sujet": "indexation",
+   "candidat": "le-pen-rn",
+   "valeur": "Indexer sur l'inflation",
+   "position": "Indexer les retraites et dégeler les prestations (3,61 Md€, 2026).",
+   "mesures": [
+    "le-pen-rn-204"
+   ]
+  },
+  {
+   "sujet": "jeunes-revenu",
+   "candidat": "melenchon-lfi",
+   "valeur": "Garantie d'autonomie pour les jeunes",
+   "position": "Garantie d'autonomie pour les jeunes détachés du foyer fiscal au-dessus du seuil de pauvreté (1 337 €/mois, 9,5 Md€), y compris étudiants en médecine ; repas à 1 € dans les Crous.",
+   "mesures": [
+    "melenchon-lfi-007",
+    "melenchon-lfi-1193",
+    "melenchon-lfi-374"
+   ]
+  },
+  {
+   "sujet": "jeunes-revenu",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Avance jeunesse de 3 000 €",
+   "position": "Ouvre une avance jeunesse de 3 000 € aux 18-24 ans sans diplôme ni emploi, sous conditions de ressources, complétable par les collectivités, présentée comme un droit. Simplifie aussi les aides à la jeunesse.",
+   "mesures": [
+    "cazeneuve-la-convention-095",
+    "cazeneuve-la-convention-093"
+   ]
+  },
+  {
+   "sujet": "jeunes-revenu",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Ouvrir le RSA aux moins de 25 ans",
+   "position": "Minimum social unique accessible aussi aux moins de 25 ans, via une conférence sociale.",
+   "mesures": [
+    "glucksmann-place-publique-ps-201"
+   ]
+  },
+  {
+   "sujet": "jeunes-revenu",
+   "candidat": "ruffin-debout",
+   "valeur": "Ouvrir le RSA aux moins de 25 ans",
+   "position": "Garantie jeune universelle sans condition (RSA mensuel + accompagnement intensif) pour les NEET, garantie d'emploi civique au Smic, bourses élargies, relevées à 1 114 €/mois, annualisées et indexées, missions locales renforcées.",
+   "mesures": [
+    "ruffin-debout-455",
+    "ruffin-debout-456",
+    "ruffin-debout-457",
+    "ruffin-debout-458",
+    "ruffin-debout-459",
+    "ruffin-debout-460",
+    "ruffin-debout-461",
+    "ruffin-debout-462",
+    "ruffin-debout-463",
+    "ruffin-debout-464",
+    "ruffin-debout-465",
+    "ruffin-debout-466",
+    "ruffin-debout-490"
+   ]
+  },
+  {
+   "sujet": "jeunes-revenu",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Garantie d'autonomie pour les jeunes",
+   "position": "Garantie d'autonomie de 50 % du Smic net dès 18 ans pour les jeunes indépendants fiscalement, refonte des bourses, permis pris en charge, services civiques revalorisés, moyens des Crous.",
+   "mesures": [
+    "tondelier-les-ecologistes-452",
+    "tondelier-les-ecologistes-496",
+    "tondelier-les-ecologistes-497",
+    "tondelier-les-ecologistes-500",
+    "tondelier-les-ecologistes-503"
+   ]
+  },
+  {
+   "sujet": "jeunes-revenu",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Prêt étudiant garanti par l'État",
+   "position": "Prêt étudiant garanti d'environ 50 000 € sur cinq ans, remboursable sur 15 ans selon les revenus.",
+   "mesures": [
+    "becht-sans-etiquette-087"
+   ]
+  },
+  {
+   "sujet": "jeunes-revenu",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Aucun revenu public sans activité",
+   "position": "Avant 25 ans, aucun revenu public sans formation, travail ou service (recentrage de 5 Md€, prime à l'embauche de 7 000 €) ; aides renforcées pour les NEET.",
+   "mesures": [
+    "retailleau-les-republicains-040",
+    "retailleau-les-republicains-151"
+   ]
+  },
+  {
+   "sujet": "jeunes-revenu",
+   "candidat": "branco-les-ruches",
+   "valeur": "Ouvrir le RSA aux moins de 25 ans",
+   "position": "Étendre le RSA dès 18 ans sans condition de ressources, à condition de dissocier du foyer fiscal familial.",
+   "mesures": [
+    "branco-les-ruches-306"
+   ]
+  },
+  {
+   "sujet": "jeunes-revenu",
+   "candidat": "lassalle-resistons",
+   "valeur": "RSA jeunes sous conditions",
+   "position": "Étendre le RSA aux jeunes sur critères de revenus et/ou sous condition de formation.",
+   "mesures": [
+    "lassalle-resistons-106"
+   ]
+  },
+  {
+   "sujet": "jeunes-revenu",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Maintien des structures d'insertion",
+   "position": "Maintenir et développer missions locales, MJC et centres sociaux pour l'insertion des jeunes.",
+   "mesures": [
+    "tinland-republique-citoyenne-382"
+   ]
+  },
+  {
+   "sujet": "garantie-emploi",
+   "candidat": "arthaud-lutte-ouvriere",
+   "valeur": "Partage du travail",
+   "position": "Répartir le travail entre tous sans perte de salaire, en recensant les besoins d'embauche.",
+   "mesures": [
+    "arthaud-lutte-ouvriere-005"
+   ]
+  },
+  {
+   "sujet": "garantie-emploi",
+   "candidat": "melenchon-lfi",
+   "valeur": "Garantie d'emploi",
+   "position": "Garantie d'emploi volontaire pour les chômeurs de longue durée (au moins SMIC revalorisé), sécurité sociale professionnelle, maintien du revenu en reconversion, partage du temps de travail.",
+   "mesures": [
+    "melenchon-lfi-302",
+    "melenchon-lfi-347",
+    "melenchon-lfi-348",
+    "melenchon-lfi-1114"
+   ]
+  },
+  {
+   "sujet": "garantie-emploi",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Insertion et reconversion accompagnées",
+   "position": "Propose de protéger les transitions professionnelles à la manière scandinave.",
+   "mesures": [
+    "cazeneuve-la-convention-096"
+   ]
+  },
+  {
+   "sujet": "garantie-emploi",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Garantie d'emploi",
+   "position": "Généraliser Territoires Zéro Chômeur, créer un CDI d'insertion harmonisé et un guichet unique territorial piloté par France Travail.",
+   "mesures": [
+    "glucksmann-place-publique-ps-143",
+    "glucksmann-place-publique-ps-144",
+    "glucksmann-place-publique-ps-146"
+   ]
+  },
+  {
+   "sujet": "garantie-emploi",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Insertion et reconversion accompagnées",
+   "position": "+8 % d'emplois aidés en insertion par l'activité économique (0,05 Md€) et accompagnement des reconversions des secteurs en déclin via le CEP.",
+   "mesures": [
+    "mikolajczak-equinoxe-064",
+    "mikolajczak-equinoxe-191"
+   ]
+  },
+  {
+   "sujet": "garantie-emploi",
+   "candidat": "roussel-pcf",
+   "valeur": "Sécurité emploi-formation",
+   "position": "Sécurité emploi-formation alternant emploi et formation avec continuité de revenus ; droit au maintien dans l'emploi avec rémunération et qualification équivalentes.",
+   "mesures": [
+    "roussel-pcf-092",
+    "roussel-pcf-160"
+   ]
+  },
+  {
+   "sujet": "garantie-emploi",
+   "candidat": "ruffin-debout",
+   "valeur": "Garantie d'emploi",
+   "position": "Généraliser Territoires zéro chômeur de longue durée axé sur les travaux écologiques, garantie d'emploi civique pour les jeunes au Smic, France Travail renforcé avec référent transition écologique.",
+   "mesures": [
+    "ruffin-debout-134",
+    "ruffin-debout-138",
+    "ruffin-debout-455"
+   ]
+  },
+  {
+   "sujet": "garantie-emploi",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Garantie d'emploi",
+   "position": "Garantie d'emploi pour les chômeurs à 55 ans via Territoires Zéro Chômeur, et sécurité sociale professionnelle garantissant un salaire équivalent pendant deux ans dans les secteurs exposés.",
+   "mesures": [
+    "tondelier-les-ecologistes-127",
+    "tondelier-les-ecologistes-137"
+   ]
+  },
+  {
+   "sujet": "garantie-emploi",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "CDI universel",
+   "position": "CDI universel portable garanti par l'État via une Entreprise pour l'Emploi, salaire minimum maintenu avec obligation de formation, plus de 20 Md€ d'économies.",
+   "mesures": [
+    "becht-sans-etiquette-088"
+   ]
+  },
+  {
+   "sujet": "garantie-emploi",
+   "candidat": "philippe-horizons",
+   "valeur": "Droit à la reconversion",
+   "position": "Droit à la reconversion pour les salariés dont le métier est menacé par l'IA.",
+   "mesures": [
+    "philippe-horizons-133"
+   ]
+  },
+  {
+   "sujet": "garantie-emploi",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Exonérations de charges à l'embauche",
+   "position": "Exonérer de charges patronales pendant deux ans le CDI d'un chômeur de longue durée (5 ans).",
+   "mesures": [
+    "dupont-aignan-debout-la-france-024"
+   ]
+  },
+  {
+   "sujet": "garantie-emploi",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Exonérations de charges à l'embauche",
+   "position": "Charges patronales négatives pour l'embauche de personnes au RSA depuis plus de 2 ans.",
+   "mesures": [
+    "lisnard-nouvelle-energie-145"
+   ]
+  },
+  {
+   "sujet": "garantie-emploi",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Renforcer la formation des actifs en transition",
+   "position": "Abonder le CPF des publics sans employeur et tripler progressivement l'effort de formation des actifs en transition (POEI, POEC, Transco), environ 1 Md€.",
+   "mesures": [
+    "retailleau-les-republicains-352",
+    "retailleau-les-republicains-357"
+   ]
+  },
+  {
+   "sujet": "garantie-emploi",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Garantie d'emploi",
+   "position": "Garantie à l'emploi pour tous inscrite dans la Constitution, formation permanente et politique d'emploi avec accès facilité à la reconversion.",
+   "mesures": [
+    "tinland-republique-citoyenne-210",
+    "tinland-republique-citoyenne-350",
+    "tinland-republique-citoyenne-372"
+   ]
+  },
+  {
+   "sujet": "garantie-emploi",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Insertion et reconversion accompagnées",
+   "position": "Rétablit dès 2028 les crédits de l'insertion par l'activité économique et instaure un revenu de transition garanti jusqu'à deux ans, avec droit à la requalification adossé au CPF.",
+   "mesures": [
+    "villepin-la-france-humaniste-154",
+    "villepin-la-france-humaniste-182"
+   ]
+  },
+  {
+   "sujet": "acces-droits",
+   "candidat": "melenchon-lfi",
+   "valeur": "Automatiser le versement des prestations",
+   "position": "Automatiser les prestations, garantie d'autonomie versée sans démarche, stratégie contre le non-recours avec objectifs contraignants, campagnes d'information, aller-vers, permanences et accueils physiques, interdiction de la notation des allocataires, continuité des droits.",
+   "mesures": [
+    "melenchon-lfi-1097",
+    "melenchon-lfi-1098",
+    "melenchon-lfi-1102",
+    "melenchon-lfi-1103",
+    "melenchon-lfi-1104",
+    "melenchon-lfi-1105",
+    "melenchon-lfi-1106",
+    "melenchon-lfi-1107",
+    "melenchon-lfi-1108",
+    "melenchon-lfi-1109",
+    "melenchon-lfi-1110",
+    "melenchon-lfi-1111",
+    "melenchon-lfi-1157",
+    "melenchon-lfi-1159",
+    "melenchon-lfi-298",
+    "melenchon-lfi-299",
+    "melenchon-lfi-300",
+    "melenchon-lfi-880"
+   ]
+  },
+  {
+   "sujet": "acces-droits",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Automatiser le versement des prestations",
+   "position": "Veut simplifier, unifier et automatiser les aides fondamentales.",
+   "mesures": [
+    "cazeneuve-la-convention-027"
+   ]
+  },
+  {
+   "sujet": "acces-droits",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Automatiser le versement des prestations",
+   "position": "Dossier social unique partagé pour automatiser l'accès aux droits, guichets uniques de sécurité sociale (maisons France Solidarité), guichet territorial emploi-insertion, référent unique pour les personnes handicapées.",
+   "mesures": [
+    "glucksmann-place-publique-ps-146",
+    "glucksmann-place-publique-ps-198",
+    "glucksmann-place-publique-ps-199",
+    "glucksmann-place-publique-ps-215"
+   ]
+  },
+  {
+   "sujet": "acces-droits",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Automatiser le versement des prestations",
+   "position": "Organisme unique de gestion des aides pour une attribution automatique, sans démarche obligatoire, contre le non-recours.",
+   "mesures": [
+    "mikolajczak-equinoxe-149"
+   ]
+  },
+  {
+   "sujet": "acces-droits",
+   "candidat": "ruffin-debout",
+   "valeur": "Automatiser le versement des prestations",
+   "position": "Guichet unique des aides aux vacances avec notification automatique des droits, et maintien de l'interdiction des algorithmes décisionnels pour les droits et contrôles.",
+   "mesures": [
+    "ruffin-debout-088",
+    "ruffin-debout-418"
+   ]
+  },
+  {
+   "sujet": "acces-droits",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Automatiser le versement des prestations",
+   "position": "Solidarité à la source avec versement automatique protégé contre les indus, droit opposable à l'accueil social, permanences physiques et mobiles, aller-vers, simplification des allocations familiales et des recours.",
+   "mesures": [
+    "tondelier-les-ecologistes-457",
+    "tondelier-les-ecologistes-458",
+    "tondelier-les-ecologistes-459",
+    "tondelier-les-ecologistes-460",
+    "tondelier-les-ecologistes-479",
+    "tondelier-les-ecologistes-483",
+    "tondelier-les-ecologistes-514",
+    "tondelier-les-ecologistes-723"
+   ]
+  },
+  {
+   "sujet": "acces-droits",
+   "candidat": "attal-renaissance",
+   "valeur": "Informer chaque personne éligible",
+   "position": "Écrire à chaque Français éligible à une aide pour qu'aucun ne passe à côté de ses droits.",
+   "mesures": [
+    "attal-renaissance-040"
+   ]
+  },
+  {
+   "sujet": "acces-droits",
+   "candidat": "philippe-horizons",
+   "valeur": "Aller vers et délais de réponse",
+   "position": "Apporte le service public à domicile des Français seuls, fragiles ou isolés via postiers et travailleurs sociaux, et exige de la MDPH une première réponse sous 2 mois et une décision sous 3 mois.",
+   "mesures": [
+    "philippe-horizons-101",
+    "philippe-horizons-261"
+   ]
+  },
+  {
+   "sujet": "acces-droits",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Automatiser le versement des prestations",
+   "position": "Verser automatiquement toute prestation dont l'éligibilité est vérifiable sur données existantes, sans demande annuelle (non-recours de 30 à 50 %).",
+   "mesures": [
+    "lisnard-nouvelle-energie-298"
+   ]
+  },
+  {
+   "sujet": "acces-droits",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Échange de données entre administrations",
+   "position": "Rendre obligatoire l'échange de données entre administrations et mettre fin à la ressaisie.",
+   "mesures": [
+    "retailleau-les-republicains-052"
+   ]
+  },
+  {
+   "sujet": "acces-droits",
+   "candidat": "branco-les-ruches",
+   "valeur": "Automatiser le versement des prestations",
+   "position": "Déconditionnaliser le RSA et attribuer automatiquement les minima, intégrer déclarations fiscales et sociales, réduire les délais, commissions citoyennes tirées au sort pour les aides en cas d'accident de la vie.",
+   "mesures": [
+    "branco-les-ruches-275",
+    "branco-les-ruches-305",
+    "branco-les-ruches-307",
+    "branco-les-ruches-318"
+   ]
+  },
+  {
+   "sujet": "acces-droits",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Soutenir les associations d'aide",
+   "position": "Augmenter et développer les aides aux associations d'aide et secours aux plus précaires.",
+   "mesures": [
+    "tinland-republique-citoyenne-384"
+   ]
+  },
+  {
+   "sujet": "acces-droits",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Référent personnel et accompagnement global",
+   "position": "Désigne un référent permanent pour les personnes à besoins spécifiques, adopte une loi-cadre contre la pauvreté avec accompagnement global décloisonné, et garantit l'accès effectif aux droits des personnes handicapées.",
+   "mesures": [
+    "villepin-la-france-humaniste-149",
+    "villepin-la-france-humaniste-153",
+    "villepin-la-france-humaniste-220"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "melenchon-lfi",
+   "valeur": "Contre le sur-contrôle des allocataires",
+   "position": "Interdire les pratiques de notation des allocataires, qui engendrent un sur-contrôle discriminatoire.",
+   "mesures": [
+    "melenchon-lfi-300"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Renforcer les contrôles",
+   "position": "Porter à 20 % la détection de la fraude à la branche Famille (12 % aujourd'hui) par contrôles, croisement de données et recouvrement ; 0,3 Md€ récupérés.",
+   "mesures": [
+    "mikolajczak-equinoxe-020"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "ruffin-debout",
+   "valeur": "Renforcer les contrôles",
+   "position": "Renforcer la lutte contre la fraude aux cotisations (au moins 1 Md€/an à 3-5 ans) et maintenir l'interdiction des algorithmes décisionnels pour les allocataires.",
+   "mesures": [
+    "ruffin-debout-418",
+    "ruffin-debout-510"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Renforcer les contrôles",
+   "position": "Mieux contrôler la CMU, les arrêts maladie et les accidents du travail.",
+   "mesures": [
+    "becht-sans-etiquette-127"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "philippe-horizons",
+   "valeur": "Renforcer les contrôles",
+   "position": "Renforcer les contrôles contre la fraude aux arrêts maladie.",
+   "mesures": [
+    "philippe-horizons-095"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Renforcer les contrôles",
+   "position": "S'attaquer à la fraude sociale (cartes Vitale excédentaires, retraites versées à des morts à l'étranger) pour économiser 20 Md€ par an.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-036"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Renforcer les contrôles",
+   "position": "Renforcer la lutte contre la fraude avec la carte Vitale biométrique et un contrôle automatisé ciblé.",
+   "mesures": [
+    "lisnard-nouvelle-energie-038"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Renforcer les contrôles",
+   "position": "Programme IA anti-fraude, croisement des fichiers, identité certifiée, carte Vitale biométrique, liste noire des fraudeurs, flagrance sociale, recouvrement par l'État des créances, caisses auditées sur le recouvré.",
+   "mesures": [
+    "retailleau-les-republicains-018",
+    "retailleau-les-republicains-020",
+    "retailleau-les-republicains-052",
+    "retailleau-les-republicains-053",
+    "retailleau-les-republicains-054",
+    "retailleau-les-republicains-055",
+    "retailleau-les-republicains-056",
+    "retailleau-les-republicains-057",
+    "retailleau-les-republicains-058",
+    "retailleau-les-republicains-059",
+    "retailleau-les-republicains-062"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "le-pen-rn",
+   "valeur": "Renforcer les contrôles",
+   "position": "Plan de lutte contre les fraudes (3,5 Md€), accès des organismes aux fichiers, contrôle d'existence des bénéficiaires à l'étranger, carte Vitale biométrique, contrôle de l'éligibilité à l'ALD.",
+   "mesures": [
+    "le-pen-rn-030",
+    "le-pen-rn-031",
+    "le-pen-rn-032",
+    "le-pen-rn-147",
+    "le-pen-rn-166"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Renforcer les contrôles",
+   "position": "Lutter contre la fraude fiscale (20 Md€/an) et sociale (5 Md€/an).",
+   "mesures": [
+    "philippot-les-patriotes-109"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Renforcer les contrôles",
+   "position": "Lutte contre la fraude sociale et retrait des aides aux délinquants et criminels (2 à 3 Md€ par an).",
+   "mesures": [
+    "zemmour-reconquete-005"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "asselineau-upr",
+   "valeur": "Renforcer les contrôles",
+   "position": "Plan de répression de la fraude aux prestations avec contrôles rigoureux (fraude estimée de 14 à 45 Md€ par an), vigilance sur les pensions de personnes décédées.",
+   "mesures": [
+    "asselineau-upr-029"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "branco-les-ruches",
+   "valeur": "Renforcer les contrôles",
+   "position": "Double vérification (confirmation au médecin et au patient) pour empêcher la facturation de séances non réalisées.",
+   "mesures": [
+    "branco-les-ruches-510"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Renforcer les contrôles",
+   "position": "Suspendre un mois toutes les aides pour contrôler identités et droits, et lutter contre la fraude sociale (2 Md€).",
+   "mesures": [
+    "collovati-le-peuple-francais-013",
+    "collovati-le-peuple-francais-115"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Renforcer les contrôles",
+   "position": "Analyser la hausse de 30 % des arrêts maladie sur dix ans et sanctionner les tricheurs ; le peuple décidera par référendum.",
+   "mesures": [
+    "legendre-a-nous-maintenant-043"
+   ]
+  },
+  {
+   "sujet": "fraude",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Renforcer les contrôles",
+   "position": "Développer le contrôle des entreprises par les Urssaf.",
+   "mesures": [
+    "tinland-republique-citoyenne-357"
+   ]
+  },
+  {
+   "sujet": "etrangers",
+   "candidat": "melenchon-lfi",
+   "valeur": "Étendre les droits des étrangers",
+   "position": "Intégrer l'AME au régime général, abroger les restrictions de 2026 et renforcer sa couverture ; ne plus utiliser les organismes sociaux comme outils de politique migratoire.",
+   "mesures": [
+    "melenchon-lfi-1104",
+    "melenchon-lfi-344"
+   ]
+  },
+  {
+   "sujet": "etrangers",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Étendre les droits des étrangers",
+   "position": "Étendre l'AME à Mayotte, aligner RSA et SMIC, augmenter et indexer l'allocation pour demandeurs d'asile.",
+   "mesures": [
+    "tondelier-les-ecologistes-636",
+    "tondelier-les-ecologistes-764"
+   ]
+  },
+  {
+   "sujet": "etrangers",
+   "candidat": "philippe-horizons",
+   "valeur": "Aligner sur la moyenne européenne",
+   "position": "Aligner les aides sociales versées aux étrangers sur la moyenne européenne.",
+   "mesures": [
+    "philippe-horizons-058"
+   ]
+  },
+  {
+   "sujet": "etrangers",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Cinq ans de résidence et suppression de l'AME",
+   "position": "Conditionner les aides non contributives à 5 ans de résidence, supprimer l'AME (5 Md€ d'économies), pas d'aides financières aux étrangers irréguliers délinquants, caisse d'assurance sociale spécifique pour les travailleurs étrangers.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-037",
+    "dupont-aignan-debout-la-france-369",
+    "dupont-aignan-debout-la-france-387"
+   ]
+  },
+  {
+   "sujet": "etrangers",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Cinq ans de résidence et suppression de l'AME",
+   "position": "Supprimer l'AME au profit d'une aide d'urgence (700 M€ d'économies) et conditionner les prestations non contributives à cinq ans de résidence régulière.",
+   "mesures": [
+    "lisnard-nouvelle-energie-207",
+    "lisnard-nouvelle-energie-210"
+   ]
+  },
+  {
+   "sujet": "etrangers",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Cinq ans de résidence et suppression de l'AME",
+   "position": "Cinq ans de séjour régulier et de travail pour les prestations de solidarité (3,6 Md€, référendum), suppression de l'AME, fin de l'hébergement d'urgence généraliste pour les étrangers, restrictions pour étudiants étrangers, regroupement familial et retraités à l'étranger.",
+   "mesures": [
+    "retailleau-les-republicains-050",
+    "retailleau-les-republicains-271",
+    "retailleau-les-republicains-340",
+    "retailleau-les-republicains-511",
+    "retailleau-les-republicains-517",
+    "retailleau-les-republicains-569",
+    "retailleau-les-republicains-593",
+    "retailleau-les-republicains-617",
+    "retailleau-les-republicains-618",
+    "retailleau-les-republicains-619",
+    "retailleau-les-republicains-620",
+    "retailleau-les-republicains-621",
+    "retailleau-les-republicains-622",
+    "retailleau-les-republicains-633",
+    "retailleau-les-republicains-686"
+   ]
+  },
+  {
+   "sujet": "etrangers",
+   "candidat": "le-pen-rn",
+   "valeur": "Réserver les prestations aux Français",
+   "position": "Réserver les prestations familiales aux familles dont un parent au moins est français, et renvoyer les étrangers sans emploi depuis un an qui ne subviennent pas à leurs besoins (1,11 Md€).",
+   "mesures": [
+    "le-pen-rn-115",
+    "le-pen-rn-151"
+   ]
+  },
+  {
+   "sujet": "etrangers",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Réduire le coût de l'immigration",
+   "position": "Réduire le coût lié à l'immigration (10 Md€ d'économies annuelles visées).",
+   "mesures": [
+    "philippot-les-patriotes-100"
+   ]
+  },
+  {
+   "sujet": "etrangers",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Réserver les prestations aux Français",
+   "position": "Réserver les prestations non contributives aux citoyens français (15 à 20 Md€), supprimer l'AME (1,3 Md€) et interdire l'hébergement d'urgence aux étrangers irréguliers (0,7 Md€).",
+   "mesures": [
+    "zemmour-reconquete-003",
+    "zemmour-reconquete-017",
+    "zemmour-reconquete-019"
+   ]
+  },
+  {
+   "sujet": "etrangers",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Réserver les prestations aux Français",
+   "position": "Réserver aux Français RSA, APL, allocations familiales (15 Md€), supprimer l'AME, supprimer les pensions aux étrangers résidant à l'étranger et toute aide aux étrangers.",
+   "mesures": [
+    "collovati-le-peuple-francais-002",
+    "collovati-le-peuple-francais-014",
+    "collovati-le-peuple-francais-114",
+    "collovati-le-peuple-francais-116"
+   ]
+  },
+  {
+   "sujet": "etrangers",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Aucune aide aux clandestins",
+   "position": "Ne faire bénéficier d'aucune aide les migrants clandestins (estimés à 650 000).",
+   "mesures": [
+    "legendre-a-nous-maintenant-069"
+   ]
+  },
+  {
+   "sujet": "suspension-comportement",
+   "candidat": "melenchon-lfi",
+   "valeur": "Non, aides inconditionnelles",
+   "position": "Les collectivités et organismes sociaux ne peuvent plus suspendre des aides sociales ; les aides universelles sont perçues quel que soit le lieu de vie.",
+   "mesures": [
+    "melenchon-lfi-1103"
+   ]
+  },
+  {
+   "sujet": "suspension-comportement",
+   "candidat": "philippe-horizons",
+   "valeur": "Oui, suspension des aides",
+   "position": "Suspendre automatiquement le RSA des délinquants condamnés (sauf décision contraire du maire) et recouvrer automatiquement les amendes, y compris sur les prestations.",
+   "mesures": [
+    "philippe-horizons-002",
+    "philippe-horizons-003"
+   ]
+  },
+  {
+   "sujet": "suspension-comportement",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Oui, suspension des aides",
+   "position": "Suspendre les aides sociales des familles de mineurs délinquants et des récidivistes contre la laïcité ; pas d'aides financières aux étrangers irréguliers délinquants.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-369",
+    "dupont-aignan-debout-la-france-400",
+    "dupont-aignan-debout-la-france-422"
+   ]
+  },
+  {
+   "sujet": "suspension-comportement",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Oui, suspension des aides",
+   "position": "Suspension du Revenu familial par décision de justice en cas de défaillance éducative ; conseils des droits et devoirs des familles pouvant réduire ou suspendre les allocations des parents violents ou absentéistes.",
+   "mesures": [
+    "retailleau-les-republicains-271",
+    "retailleau-les-republicains-489"
+   ]
+  },
+  {
+   "sujet": "suspension-comportement",
+   "candidat": "le-pen-rn",
+   "valeur": "Oui, suspension des aides",
+   "position": "Suspendre les allocations familiales des parents de mineurs criminels ou délinquants récidivistes défaillants.",
+   "mesures": [
+    "le-pen-rn-008"
+   ]
+  },
+  {
+   "sujet": "suspension-comportement",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Oui, suspension des aides",
+   "position": "Conditionner les prestations des parents de mineurs récidivistes : suspension des aides, révision du logement social, voire expulsion de la famille dans les cas graves.",
+   "mesures": [
+    "philippot-les-patriotes-132"
+   ]
+  },
+  {
+   "sujet": "suspension-comportement",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Oui, suspension des aides",
+   "position": "Retrait des aides aux délinquants et criminels (2 à 3 Md€) et prélèvement des amendes sur salaires et aides sociales.",
+   "mesures": [
+    "zemmour-reconquete-005",
+    "zemmour-reconquete-033"
+   ]
+  },
+  {
+   "sujet": "minimum-vieillesse",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Au niveau du SMIC",
+   "position": "Minimum vieillesse ou pensions au moins au niveau du SMIC, quel que soit le nombre de trimestres.",
+   "mesures": [
+    "kazib-revolution-permanente-049"
+   ]
+  },
+  {
+   "sujet": "minimum-vieillesse",
+   "candidat": "melenchon-lfi",
+   "valeur": "Porter au seuil de pauvreté",
+   "position": "Porter l'ASPA au seuil de pauvreté (1 337 €/mois).",
+   "mesures": [
+    "melenchon-lfi-1096"
+   ]
+  },
+  {
+   "sujet": "minimum-vieillesse",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Porter au seuil de pauvreté",
+   "position": "Augmenter progressivement le minimum contributif et l'ASPA jusqu'au seuil de pauvreté, rendez-vous retraite à 55 ans, réformer la retraite agricole.",
+   "mesures": [
+    "tondelier-les-ecologistes-444",
+    "tondelier-les-ecologistes-445"
+   ]
+  },
+  {
+   "sujet": "minimum-vieillesse",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Plancher de 1 200 € par mois",
+   "position": "Complément de dignité garantissant au moins 1 200 €/mois pour une carrière complète ou un travail jusqu'à un âge avancé.",
+   "mesures": [
+    "becht-sans-etiquette-096"
+   ]
+  },
+  {
+   "sujet": "minimum-vieillesse",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Mesures ciblées",
+   "position": "Minimum vieillesse spécifique pour les expatriés hors UE et alignement de la retraite agricole sur le régime général (égale au minimum vieillesse).",
+   "mesures": [
+    "dupont-aignan-debout-la-france-245",
+    "dupont-aignan-debout-la-france-319"
+   ]
+  },
+  {
+   "sujet": "minimum-vieillesse",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Plancher de 1 000 € par mois",
+   "position": "Socle de pension minimale par répartition dès 65 ans sans condition, complété par un minimum vieillesse de 1 000 €/mois.",
+   "mesures": [
+    "lisnard-nouvelle-energie-151"
+   ]
+  },
+  {
+   "sujet": "minimum-vieillesse",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Durcir les conditions de résidence",
+   "position": "Maintenir à dix ans le délai de carence du minimum vieillesse ; exiger quinze ans de cotisation pour les retraités à l'étranger et vérifier biométriquement les certificats d'existence.",
+   "mesures": [
+    "retailleau-les-republicains-617",
+    "retailleau-les-republicains-620"
+   ]
+  },
+  {
+   "sujet": "minimum-vieillesse",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Plancher de 1 500 € net",
+   "position": "Relever de suite les minima sociaux : pas de retraite à moins de 1 500 € net.",
+   "mesures": [
+    "tinland-republique-citoyenne-202"
+   ]
+  },
+  {
+   "sujet": "minimum-vieillesse",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Étage de solidarité garantissant un minimum",
+   "position": "Institue une retraite à trois étages obligatoires dont un étage de solidarité d'État garantissant une retraite minimum.",
+   "mesures": [
+    "villepin-la-france-humaniste-186"
+   ]
+  },
+  {
+   "sujet": "financement-secu",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Cotisations patronales",
+   "position": "Sécu universelle gratuite financée intégralement par les cotisations patronales, gérée par professionnels et usagers.",
+   "mesures": [
+    "kazib-revolution-permanente-058"
+   ]
+  },
+  {
+   "sujet": "financement-secu",
+   "candidat": "melenchon-lfi",
+   "valeur": "Cotisations élargies au capital",
+   "position": "Cotisation sociale universelle fusionnant cotisations et CSG, mettant à contribution le capital ; suspendre les exonérations au-dessus de 2 SMIC (75,6 Md€ d'exonérations en 2025) ; réformer la Cades (19 Md€/an) ; ONBAM à la place de l'ONDAM.",
+   "mesures": [
+    "melenchon-lfi-047",
+    "melenchon-lfi-059",
+    "melenchon-lfi-061",
+    "melenchon-lfi-278",
+    "melenchon-lfi-660"
+   ]
+  },
+  {
+   "sujet": "financement-secu",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Règle d'or sociale",
+   "position": "Rétablit la loi Veil : toute exonération compensée à l'euro près et indexée sur les salaires, y compris rétroactivement depuis 2019. Équilibre apprécié sur cinq ans, retour sous dix ans au plus en cas de crise majeure, sur les branches assurantielles.",
+   "mesures": [
+    "cazeneuve-la-convention-033",
+    "cazeneuve-la-convention-034",
+    "cazeneuve-la-convention-035"
+   ]
+  },
+  {
+   "sujet": "financement-secu",
+   "candidat": "roussel-pcf",
+   "valeur": "Cotisations élargies au capital",
+   "position": "Cotisations sur capital et dividendes, contribution de 30,95 % sur les revenus financiers (183 Md€), suppression progressive de la CSG et des exonérations patronales, modulation des taux, fin de l'ONDAM.",
+   "mesures": [
+    "roussel-pcf-002",
+    "roussel-pcf-324",
+    "roussel-pcf-344",
+    "roussel-pcf-348",
+    "roussel-pcf-349",
+    "roussel-pcf-350",
+    "roussel-pcf-352"
+   ]
+  },
+  {
+   "sujet": "financement-secu",
+   "candidat": "ruffin-debout",
+   "valeur": "Taxer l'automatisation par l'IA",
+   "position": "Contribution sur l'utilisation des algorithmes pour compenser les pertes de recettes liées à l'automatisation.",
+   "mesures": [
+    "ruffin-debout-450"
+   ]
+  },
+  {
+   "sujet": "financement-secu",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "CSG progressive",
+   "position": "CSG rendue progressive et augmentée d'un point pour équilibrer la CNAM, rationalisation des exonérations (suppression au-dessus de 1,6 smic), renégociation du prix des médicaments, droits de succession pour la branche autonomie.",
+   "mesures": [
+    "tondelier-les-ecologistes-187",
+    "tondelier-les-ecologistes-190",
+    "tondelier-les-ecologistes-191"
+   ]
+  },
+  {
+   "sujet": "financement-secu",
+   "candidat": "attal-renaissance",
+   "valeur": "Équilibre strict en 2032",
+   "position": "Atteindre l'équilibre strict de la Sécurité sociale en 2032 (comptes publics en 2037).",
+   "mesures": [
+    "attal-renaissance-103"
+   ]
+  },
+  {
+   "sujet": "financement-secu",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Dotation pour la cinquième branche",
+   "position": "Financer la branche dépendance par une dotation montant à plusieurs dizaines de milliards.",
+   "mesures": [
+    "becht-sans-etiquette-100"
+   ]
+  },
+  {
+   "sujet": "financement-secu",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Redéploiement de la CRDS",
+   "position": "Financer la dépendance (4 Md€/an) par le redéploiement de la CRDS.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-095"
+   ]
+  },
+  {
+   "sujet": "financement-secu",
+   "candidat": "le-pen-rn",
+   "valeur": "Conférence sociale et préservation de niches",
+   "position": "Conférence sociale sous un an pour un nouveau modèle de cotisations évitant les effets de seuil ; préserver certaines niches (ALD, apprentis, Madelin) ; supprimer la taxe sur les OCAM (1,02 Md€).",
+   "mesures": [
+    "le-pen-rn-102",
+    "le-pen-rn-179",
+    "le-pen-rn-191",
+    "le-pen-rn-194",
+    "le-pen-rn-200"
+   ]
+  },
+  {
+   "sujet": "financement-secu",
+   "candidat": "branco-les-ruches",
+   "valeur": "Fonds fusionnés financés par la TVA",
+   "position": "Fusionner les fonds nationaux, remplacer les cotisations par une TVA intracommunautaire différenciée et l'État (1 Md€ d'économies de gestion), séparer recettes assurantielles et de solidarité.",
+   "mesures": [
+    "branco-les-ruches-272",
+    "branco-les-ruches-287"
+   ]
+  },
+  {
+   "sujet": "financement-secu",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Réformer l'assiette et rétablir l'équilibre",
+   "position": "Fiscaliser les cotisations salariales, élargir l'assiette patronale, assujettir intéressement et stock-options, rétablir l'IFS pour dépenses sociales, restituer 14,1 Md€, apurer la dette de l'État, régime universel.",
+   "mesures": [
+    "tinland-republique-citoyenne-089",
+    "tinland-republique-citoyenne-317",
+    "tinland-republique-citoyenne-351",
+    "tinland-republique-citoyenne-352",
+    "tinland-republique-citoyenne-353",
+    "tinland-republique-citoyenne-354",
+    "tinland-republique-citoyenne-355",
+    "tinland-republique-citoyenne-356",
+    "tinland-republique-citoyenne-358",
+    "tinland-republique-citoyenne-362",
+    "tinland-republique-citoyenne-363"
+   ]
+  },
+  {
+   "sujet": "financement-secu",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Bascule des cotisations vers la CSG",
+   "position": "Bascule plus de 200 milliards d'euros de cotisations non contributives vers la CSG sur dix ans (+200 € nets mensuels en moyenne), assujettit les tokens d'IA des entreprises à la CSG et conditionne les exonérations à la qualité au travail.",
+   "mesures": [
+    "villepin-la-france-humaniste-117",
+    "villepin-la-france-humaniste-183",
+    "villepin-la-france-humaniste-216"
+   ]
+  },
+  {
+   "sujet": "gouvernance-secu",
+   "candidat": "melenchon-lfi",
+   "valeur": "Élections aux caisses",
+   "position": "Caisses placées sous la responsabilité des cotisants par des élections spécifiques, avec pouvoir de lever les cotisations.",
+   "mesures": [
+    "melenchon-lfi-058"
+   ]
+  },
+  {
+   "sujet": "gouvernance-secu",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Contrôle parlementaire des comptes sociaux",
+   "position": "Limite la règle d'or aux branches assurantielles, impose un rapport au Parlement dès dégradation avec avis du Haut Conseil des finances publiques, et une loi annuelle d'approbation des comptes sociaux.",
+   "mesures": [
+    "cazeneuve-la-convention-035",
+    "cazeneuve-la-convention-036",
+    "cazeneuve-la-convention-037"
+   ]
+  },
+  {
+   "sujet": "gouvernance-secu",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Fusion des caisses et régimes",
+   "position": "Chantier vers une Sécurité sociale unique fusionnant tous les régimes, avec guichets uniques dans les maisons France Solidarité.",
+   "mesures": [
+    "glucksmann-place-publique-ps-197",
+    "glucksmann-place-publique-ps-199"
+   ]
+  },
+  {
+   "sujet": "gouvernance-secu",
+   "candidat": "roussel-pcf",
+   "valeur": "Élections aux caisses",
+   "position": "Rétablir les élections aux conseils d'administration, fin du paritarisme, démocratie participative, moyens humains accrus et rôle social des mutuelles.",
+   "mesures": [
+    "roussel-pcf-126",
+    "roussel-pcf-320",
+    "roussel-pcf-321",
+    "roussel-pcf-322",
+    "roussel-pcf-323"
+   ]
+  },
+  {
+   "sujet": "gouvernance-secu",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Fusion des caisses et régimes",
+   "position": "Fusion régionale des réseaux de caisses (1,5 Md€), contrats de performance et non-remplacement d'un départ sur deux (1,1 Md€), outils de l'administration fiscale (1 Md€).",
+   "mesures": [
+    "retailleau-les-republicains-060",
+    "retailleau-les-republicains-061",
+    "retailleau-les-republicains-062"
+   ]
+  },
+  {
+   "sujet": "gouvernance-secu",
+   "candidat": "asselineau-upr",
+   "valeur": "Interdire la privatisation",
+   "position": "Référendum pour inscrire dans la Constitution la propriété nationale des grands services publics et interdire la privatisation de la Sécurité sociale.",
+   "mesures": [
+    "asselineau-upr-047"
+   ]
+  },
+  {
+   "sujet": "gouvernance-secu",
+   "candidat": "branco-les-ruches",
+   "valeur": "Fusion des caisses et régimes",
+   "position": "Fusionner CNSA, CNAV, CNAF, CPAM, MSA et autres, fusionner les branches dépendance, caisse de sécurité professionnelle, renforcer l'IGAS.",
+   "mesures": [
+    "branco-les-ruches-288",
+    "branco-les-ruches-289",
+    "branco-les-ruches-324",
+    "branco-les-ruches-476"
+   ]
+  },
+  {
+   "sujet": "gouvernance-secu",
+   "candidat": "rohou-mei",
+   "valeur": "Usagers dans les conseils d'administration",
+   "position": "Introduire les usagers (associations de chômeurs, de patients) dans les CA des assurances sociales aux côtés des syndicats et du patronat.",
+   "mesures": [
+    "rohou-mei-070"
+   ]
+  },
+  {
+   "sujet": "gouvernance-secu",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Liberté de quitter la Sécurité sociale",
+   "position": "Permettre de quitter à tout instant la Sécurité sociale, l'Urssaf et la CSG et choisir son assurance santé ; nouveau mode de financement et régime universel.",
+   "mesures": [
+    "tinland-republique-citoyenne-269",
+    "tinland-republique-citoyenne-354"
+   ]
+  },
+  {
+   "sujet": "gouvernance-secu",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Pilotage unique de la lutte contre la pauvreté",
+   "position": "Crée des équipes territoriales de mission pour la lutte contre la pauvreté, autour d'un pilotage unique, dans l'action communale et départementale.",
+   "mesures": [
+    "villepin-la-france-humaniste-151"
+   ]
+  },
+  {
+   "sujet": "remboursement-soins",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Remboursement à 100 % par la Sécurité sociale",
+   "position": "Sécu universelle avec remboursement intégral financée par les cotisations patronales, nationalisation des mutuelles et intégration à la Sécu.",
+   "mesures": [
+    "kazib-revolution-permanente-058",
+    "kazib-revolution-permanente-059"
+   ]
+  },
+  {
+   "sujet": "remboursement-soins",
+   "candidat": "melenchon-lfi",
+   "valeur": "Remboursement à 100 % par la Sécurité sociale",
+   "position": "« 100 % Sécu » intégrant les complémentaires, zéro reste à charge (fin des franchises), fin des dépassements d'honoraires, intégration de l'AME, psychothérapie remboursée pour les moins de 26 ans, soins de transition à 100 %.",
+   "mesures": [
+    "melenchon-lfi-060",
+    "melenchon-lfi-301",
+    "melenchon-lfi-341",
+    "melenchon-lfi-342",
+    "melenchon-lfi-344",
+    "melenchon-lfi-378",
+    "melenchon-lfi-405",
+    "melenchon-lfi-408"
+   ]
+  },
+  {
+   "sujet": "remboursement-soins",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Mutualiser Sécu et complémentaires",
+   "position": "Mutualiser les systèmes d'information entre assurance maladie obligatoire et complémentaires pour limiter les frais de gestion.",
+   "mesures": [
+    "glucksmann-place-publique-ps-189"
+   ]
+  },
+  {
+   "sujet": "remboursement-soins",
+   "candidat": "roussel-pcf",
+   "valeur": "Remboursement à 100 % par la Sécurité sociale",
+   "position": "Prise en charge à 100 % des soins prescrits, y compris la perte d'autonomie et la santé mentale, abandon des complémentaires onéreuses, tiers payant généralisé, fin des dépassements d'honoraires.",
+   "mesures": [
+    "roussel-pcf-127",
+    "roussel-pcf-129",
+    "roussel-pcf-323",
+    "roussel-pcf-347"
+   ]
+  },
+  {
+   "sujet": "remboursement-soins",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Remboursement à 100 % par la Sécurité sociale",
+   "position": "Remboursement à 100 % des soins essentiels sans franchises, mutuelles limitées aux soins optionnels, dépassements limités à 50 % du tarif (interdits pour la moitié des ménages les moins aisés), protections menstruelles prises en charge.",
+   "mesures": [
+    "tondelier-les-ecologistes-415",
+    "tondelier-les-ecologistes-416",
+    "tondelier-les-ecologistes-417",
+    "tondelier-les-ecologistes-420",
+    "tondelier-les-ecologistes-562"
+   ]
+  },
+  {
+   "sujet": "remboursement-soins",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Accès à la Sécu pour les expatriés",
+   "position": "Accès permanent à la sécurité sociale via la Caisse des Français de l'étranger, sans délai de carence au retour, contre cotisation tout au long de la vie d'expatrié.",
+   "mesures": [
+    "becht-sans-etiquette-329"
+   ]
+  },
+  {
+   "sujet": "remboursement-soins",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Supprimer le délai de carence au retour",
+   "position": "Supprimer le délai de carence de 3 mois pour les Français revenant s'installer en France.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-244"
+   ]
+  },
+  {
+   "sujet": "remboursement-soins",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Supprimer l'AME",
+   "position": "Supprimer l'AME et la remplacer par une aide d'urgence limitée aux soins vitaux (700 M€ d'économies réaffectés aux déserts médicaux).",
+   "mesures": [
+    "lisnard-nouvelle-energie-207"
+   ]
+  },
+  {
+   "sujet": "remboursement-soins",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Supprimer l'AME",
+   "position": "Supprimer l'AME et proportionner les droits maladie des étrangers à leur contribution en resserrant la PUMa.",
+   "mesures": [
+    "retailleau-les-republicains-618",
+    "retailleau-les-republicains-621"
+   ]
+  },
+  {
+   "sujet": "remboursement-soins",
+   "candidat": "le-pen-rn",
+   "valeur": "Mesures sur les complémentaires",
+   "position": "Supprimer la taxe sur les OCAM (1,02 Md€) et mettre en place dès 2026 la protection sociale complémentaire des agents hospitaliers (0,46 Md€).",
+   "mesures": [
+    "le-pen-rn-200",
+    "le-pen-rn-205"
+   ]
+  },
+  {
+   "sujet": "remboursement-soins",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Supprimer l'AME",
+   "position": "Fin de l'aide médicale d'État (1,3 Md€ par an).",
+   "mesures": [
+    "zemmour-reconquete-017"
+   ]
+  },
+  {
+   "sujet": "remboursement-soins",
+   "candidat": "asselineau-upr",
+   "valeur": "Fin des déremboursements",
+   "position": "Consolider l'Assurance Maladie et mettre fin aux déremboursements.",
+   "mesures": [
+    "asselineau-upr-080"
+   ]
+  },
+  {
+   "sujet": "remboursement-soins",
+   "candidat": "branco-les-ruches",
+   "valeur": "Remboursement à 100 % par la Sécurité sociale",
+   "position": "Abolir les complémentaires et les absorber dans une sécurité sociale intégrale, dispositif universel remplaçant franchises et tickets modérateurs avec plafond annuel selon revenu et patrimoine, suivi psychothérapeutique gratuit pour affection sévère.",
+   "mesures": [
+    "branco-les-ruches-471",
+    "branco-les-ruches-472",
+    "branco-les-ruches-533"
+   ]
+  },
+  {
+   "sujet": "remboursement-soins",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Supprimer l'AME",
+   "position": "Réduire puis supprimer l'AME (1,2 à 1,3 Md€).",
+   "mesures": [
+    "collovati-le-peuple-francais-002",
+    "collovati-le-peuple-francais-116"
+   ]
+  },
+  {
+   "sujet": "remboursement-soins",
+   "candidat": "lassalle-resistons",
+   "valeur": "Remboursement à 100 % par la Sécurité sociale",
+   "position": "Faire couvrir toutes les dépenses de santé par la Sécurité sociale en généralisant le système d'Alsace-Moselle.",
+   "mesures": [
+    "lassalle-resistons-032"
+   ]
+  },
+  {
+   "sujet": "remboursement-soins",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Couverture médicale pour les animaux",
+   "position": "Couverture médicale universelle pour les animaux identifiés (plafond d'actes annuel) pour les personnes sous un seuil de revenu.",
+   "mesures": [
+    "markovic-parti-animaliste-484"
+   ]
+  },
+  {
+   "sujet": "remboursement-soins",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Remboursement à 100 % par la Sécurité sociale",
+   "position": "Santé totalement gratuite pour les patients, accès aux soins gratuit pour sans-emploi, personnes âgées et fragiles, droit inaliénable à la santé, gratuité des soins liés à la maladie de Lyme.",
+   "mesures": [
+    "tinland-republique-citoyenne-024",
+    "tinland-republique-citoyenne-300",
+    "tinland-republique-citoyenne-305",
+    "tinland-republique-citoyenne-344"
+   ]
+  },
+  {
+   "sujet": "remboursement-soins",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Plafonner le reste à charge",
+   "position": "Plafonne le reste à charge annuel selon le revenu et clarifie les rôles de l'assurance maladie et des complémentaires ; accompagne les malades chroniques (référent ALD) et rembourse l'activité physique adaptée prescrite.",
+   "mesures": [
+    "villepin-la-france-humaniste-143",
+    "villepin-la-france-humaniste-138",
+    "villepin-la-france-humaniste-206"
+   ]
+  },
+  {
+   "sujet": "arrets-maladie",
+   "candidat": "melenchon-lfi",
+   "valeur": "Garantir le droit à l'arrêt maladie",
+   "position": "Indemnisation à 100 % du salaire, suppression des jours de carence, auto-déclaration pour les arrêts courts, arrêt de la répression des médecins, adaptation pour maladies chroniques.",
+   "mesures": [
+    "melenchon-lfi-1158",
+    "melenchon-lfi-334",
+    "melenchon-lfi-343"
+   ]
+  },
+  {
+   "sujet": "arrets-maladie",
+   "candidat": "attal-renaissance",
+   "valeur": "Durcir le contrôle des arrêts maladie",
+   "position": "Plan contre la dérive des arrêts maladie, avec économies structurelles pour financer le plan IA.",
+   "mesures": [
+    "attal-renaissance-058",
+    "attal-renaissance-139"
+   ]
+  },
+  {
+   "sujet": "arrets-maladie",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Durcir le contrôle des arrêts maladie",
+   "position": "Mieux contrôler les arrêts maladie, la CMU et les accidents du travail.",
+   "mesures": [
+    "becht-sans-etiquette-127"
+   ]
+  },
+  {
+   "sujet": "arrets-maladie",
+   "candidat": "philippe-horizons",
+   "valeur": "Durcir le contrôle des arrêts maladie",
+   "position": "Trois jours de carence pour tous (privé et public), contrôles renforcés, délai de 3 à 6 mois entre arrêt maladie et rupture conventionnelle.",
+   "mesures": [
+    "philippe-horizons-094",
+    "philippe-horizons-095",
+    "philippe-horizons-135"
+   ]
+  },
+  {
+   "sujet": "arrets-maladie",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Durcir le contrôle des arrêts maladie",
+   "position": "Réexamen obligatoire à 3 puis 6 mois (1,7 Md€), prescripteurs atypiques sous objectifs (1 Md€), plafonnement des prescriptions (0,7 Md€), un jour de carence d'ordre public dans le privé (0,6 Md€).",
+   "mesures": [
+    "retailleau-les-republicains-029",
+    "retailleau-les-republicains-030",
+    "retailleau-les-republicains-031",
+    "retailleau-les-republicains-032"
+   ]
+  },
+  {
+   "sujet": "arrets-maladie",
+   "candidat": "branco-les-ruches",
+   "valeur": "Durcir le contrôle des arrêts maladie",
+   "position": "Renforcer les contrôles relatifs aux arrêts maladie.",
+   "mesures": [
+    "branco-les-ruches-513"
+   ]
+  },
+  {
+   "sujet": "arrets-maladie",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Durcir le contrôle des arrêts maladie",
+   "position": "Analyser la hausse de 30 % des arrêts maladie en dix ans (14 Md€) et sanctionner les abus ; référendum.",
+   "mesures": [
+    "legendre-a-nous-maintenant-043"
+   ]
+  },
+  {
+   "sujet": "politique-familiale",
+   "candidat": "melenchon-lfi",
+   "valeur": "Revaloriser l'allocation de soutien familial",
+   "position": "Déconjugaliser et revaloriser l'ASF pour les mères isolées.",
+   "mesures": [
+    "melenchon-lfi-410"
+   ]
+  },
+  {
+   "sujet": "politique-familiale",
+   "candidat": "roussel-pcf",
+   "valeur": "Allocations dès le premier enfant",
+   "position": "Politique familiale universelle, allocation dès le premier enfant et hausse pour le deuxième.",
+   "mesures": [
+    "roussel-pcf-128",
+    "roussel-pcf-334"
+   ]
+  },
+  {
+   "sujet": "politique-familiale",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Allocations dès le premier enfant",
+   "position": "Même montant d'allocations dès le premier enfant et simplification des allocations.",
+   "mesures": [
+    "tondelier-les-ecologistes-483"
+   ]
+  },
+  {
+   "sujet": "politique-familiale",
+   "candidat": "attal-renaissance",
+   "valeur": "Pension alimentaire et répit",
+   "position": "Verser automatiquement la pension alimentaire dès la séparation et créer un droit au répit pour les parents seuls.",
+   "mesures": [
+    "attal-renaissance-036",
+    "attal-renaissance-098"
+   ]
+  },
+  {
+   "sujet": "politique-familiale",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Allocations dès le premier enfant",
+   "position": "Allocations familiales dès le premier enfant, plafonnées au-delà du cinquième.",
+   "mesures": [
+    "becht-sans-etiquette-064"
+   ]
+  },
+  {
+   "sujet": "politique-familiale",
+   "candidat": "philippe-horizons",
+   "valeur": "Allocations dès le premier enfant",
+   "position": "Allocation familiale de 350 €/mois dès le premier enfant, dégressive avec le revenu.",
+   "mesures": [
+    "philippe-horizons-184"
+   ]
+  },
+  {
+   "sujet": "politique-familiale",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Universalité des allocations",
+   "position": "Rétablir l'universalité des allocations familiales, revalorisation immédiate et indexation sur l'inflation.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-336",
+    "dupont-aignan-debout-la-france-337"
+   ]
+  },
+  {
+   "sujet": "politique-familiale",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Allocations dès le premier enfant",
+   "position": "Revenu familial de 240 €/mois dès le premier enfant jusqu'à 18 ans (remplace 12 dispositifs), doublé au troisième enfant, conditionné à 5 ans de résidence et d'activité, aides spécifiques conservées, congé de naissance jusqu'à 6 mois indemnisé à 70 %.",
+   "mesures": [
+    "retailleau-les-republicains-270",
+    "retailleau-les-republicains-271",
+    "retailleau-les-republicains-272",
+    "retailleau-les-republicains-274",
+    "retailleau-les-republicains-284"
+   ]
+  },
+  {
+   "sujet": "politique-familiale",
+   "candidat": "le-pen-rn",
+   "valeur": "Réserver aux familles françaises",
+   "position": "Réserver les prestations familiales aux familles dont au moins un parent est français.",
+   "mesures": [
+    "le-pen-rn-115"
+   ]
+  },
+  {
+   "sujet": "politique-familiale",
+   "candidat": "asselineau-upr",
+   "valeur": "Allocations dès le premier enfant",
+   "position": "Allocations dès le premier enfant à charge ; +10 % pour le deuxième et +15 % pour le troisième.",
+   "mesures": [
+    "asselineau-upr-128",
+    "asselineau-upr-129"
+   ]
+  },
+  {
+   "sujet": "politique-familiale",
+   "candidat": "rohou-mei",
+   "valeur": "Supprimer les incitations à la natalité",
+   "position": "Supprimer les incitations financières à la natalité, sans préjudice des aides aux familles en difficulté ; la croissance démographique n'est pas un objectif.",
+   "mesures": [
+    "rohou-mei-019",
+    "rohou-mei-094"
+   ]
+  },
+  {
+   "sujet": "politique-familiale",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Relever les prestations familiales",
+   "position": "Relever les prestations familiales.",
+   "mesures": [
+    "tinland-republique-citoyenne-164"
+   ]
+  },
+  {
+   "sujet": "politique-familiale",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Renforcer le statut du parent isolé",
+   "position": "Renforce le statut du parent isolé pour lutter contre la vulnérabilisation du parent et de l'enfant.",
+   "mesures": [
+    "villepin-la-france-humaniste-249"
+   ]
+  },
+  {
+   "sujet": "logement-aides",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Gel des loyers",
+   "position": "Gel ou remise des loyers et des factures d'eau, gaz, électricité pour les plus précaires.",
+   "mesures": [
+    "kazib-revolution-permanente-044"
+   ]
+  },
+  {
+   "sujet": "logement-aides",
+   "candidat": "melenchon-lfi",
+   "valeur": "Revaloriser les APL",
+   "position": "APL +10 % (8 Md€, 2027), garantie universelle des loyers, gel puis encadrement des loyers, résorption du sans-abrisme (3 Md€).",
+   "mesures": [
+    "melenchon-lfi-004",
+    "melenchon-lfi-006",
+    "melenchon-lfi-885",
+    "melenchon-lfi-887"
+   ]
+  },
+  {
+   "sujet": "logement-aides",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Étendre Visale",
+   "position": "Étendre Visale en élargissant les publics éligibles et sa durée.",
+   "mesures": [
+    "glucksmann-place-publique-ps-246"
+   ]
+  },
+  {
+   "sujet": "logement-aides",
+   "candidat": "roussel-pcf",
+   "valeur": "Revaloriser les APL",
+   "position": "Logement à 20 % des revenus, revalorisation des APL, moratoire sur les expulsions et sur les hausses de loyers, garantie universelle des loyers, relogement avant expulsion.",
+   "mesures": [
+    "roussel-pcf-178",
+    "roussel-pcf-189",
+    "roussel-pcf-238",
+    "roussel-pcf-239",
+    "roussel-pcf-241",
+    "roussel-pcf-242"
+   ]
+  },
+  {
+   "sujet": "logement-aides",
+   "candidat": "ruffin-debout",
+   "valeur": "Prévention des expulsions",
+   "position": "Abroger la loi Kasbarian-Bergé et revenir à la prévention des expulsions ; relancer les logements très sociaux avec seuil d'attribution aux sans-abri.",
+   "mesures": [
+    "ruffin-debout-250",
+    "ruffin-debout-254"
+   ]
+  },
+  {
+   "sujet": "logement-aides",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Revaloriser les APL",
+   "position": "APL +10 % sans répercussion sur les loyers, ouvertes aux résidents mobiles ; saisine de la commission de surendettement avant toute expulsion.",
+   "mesures": [
+    "tondelier-les-ecologistes-454",
+    "tondelier-les-ecologistes-466"
+   ]
+  },
+  {
+   "sujet": "logement-aides",
+   "candidat": "philippe-horizons",
+   "valeur": "Habitat partagé et inclusif",
+   "position": "Crée 100 000 logements en habitat partagé et inclusif d'ici 2035, priorité aux centres-villes et centres-bourgs.",
+   "mesures": [
+    "philippe-horizons-263"
+   ]
+  },
+  {
+   "sujet": "logement-aides",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Maintenir et indexer les APL",
+   "position": "Maintenir et indexer les APL sur l'inflation, rétablir l'APL accession, faciliter la mobilité dans le parc social.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-449",
+    "dupont-aignan-debout-la-france-454",
+    "dupont-aignan-debout-la-france-463"
+   ]
+  },
+  {
+   "sujet": "logement-aides",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Recentrer le logement social et les aides",
+   "position": "Logement social prioritaire aux actifs et limité au 5e décile, réexamen quinquennal, supplément de loyer dès le premier euro, DALO supprimé progressivement, APL recentrées sur étudiants aisés ou étrangers hors UE.",
+   "mesures": [
+    "retailleau-les-republicains-275",
+    "retailleau-les-republicains-278",
+    "retailleau-les-republicains-335",
+    "retailleau-les-republicains-336",
+    "retailleau-les-republicains-337",
+    "retailleau-les-republicains-338",
+    "retailleau-les-republicains-569",
+    "retailleau-les-republicains-682"
+   ]
+  },
+  {
+   "sujet": "logement-aides",
+   "candidat": "branco-les-ruches",
+   "valeur": "Supprimer les APL au profit d'une garantie",
+   "position": "Supprimer APL, ALF, ALS, Visale, Loca-Pass et autres aides, créer une garantie universelle des loyers, étatiser et restreindre le logement social.",
+   "mesures": [
+    "branco-les-ruches-677",
+    "branco-les-ruches-681",
+    "branco-les-ruches-685"
+   ]
+  },
+  {
+   "sujet": "logement-aides",
+   "candidat": "lassalle-resistons",
+   "valeur": "Revaloriser les APL",
+   "position": "Augmenter les APL, notamment pour les jeunes, et revenir sur la réforme de 2020.",
+   "mesures": [
+    "lassalle-resistons-118",
+    "lassalle-resistons-119"
+   ]
+  },
+  {
+   "sujet": "logement-aides",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Encadrer les loyers plutôt que verser des APL",
+   "position": "Question posée : encadrer les loyers plutôt que verser des APL.",
+   "mesures": [
+    "legendre-a-nous-maintenant-020"
+   ]
+  },
+  {
+   "sujet": "logement-aides",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Interdire les expulsions",
+   "position": "Interdire les coupures d'eau et d'électricité pour les familles fragiles ainsi que les expulsions pour loyers impayés.",
+   "mesures": [
+    "tinland-republique-citoyenne-373"
+   ]
+  },
+  {
+   "sujet": "logement-aides",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Banque publique du logement et logement d'abord",
+   "position": "Crée une Banque publique du logement (prêts viagers hypothécaires, prêts sur nue-propriété pour primo-accédants) et 30 000 places d'hébergement en logement d'abord, avec habitat partagé et intergénérationnel.",
+   "mesures": [
+    "villepin-la-france-humaniste-122",
+    "villepin-la-france-humaniste-152"
+   ]
+  },
+  {
+   "sujet": "hebergement-urgence",
+   "candidat": "melenchon-lfi",
+   "valeur": "Augmenter l'offre d'hébergement et de logement",
+   "position": "Objectif « zéro sans-abri » en fin de quinquennat par le logement d'abord et plus de places ; logements d'urgence et réquisition de logements vacants (3 Md€).",
+   "mesures": [
+    "melenchon-lfi-006",
+    "melenchon-lfi-294"
+   ]
+  },
+  {
+   "sujet": "hebergement-urgence",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Augmenter l'offre d'hébergement et de logement",
+   "position": "Programme « logement d'abord » pour mettre fin au sans-abrisme, sur le modèle finlandais.",
+   "mesures": [
+    "glucksmann-place-publique-ps-249"
+   ]
+  },
+  {
+   "sujet": "hebergement-urgence",
+   "candidat": "roussel-pcf",
+   "valeur": "Augmenter l'offre d'hébergement et de logement",
+   "position": "Grand plan de places d'hébergement d'urgence et 15 000 places par an en pensions de famille.",
+   "mesures": [
+    "roussel-pcf-202",
+    "roussel-pcf-205"
+   ]
+  },
+  {
+   "sujet": "hebergement-urgence",
+   "candidat": "ruffin-debout",
+   "valeur": "Augmenter l'offre d'hébergement et de logement",
+   "position": "Plan quinquennal privilégiant le logement, 8 000 places d'urgence supplémentaires par an en zones tendues, transformation vers le logement accompagné, relance des PLAI.",
+   "mesures": [
+    "ruffin-debout-251",
+    "ruffin-debout-252",
+    "ruffin-debout-253",
+    "ruffin-debout-254",
+    "ruffin-debout-255"
+   ]
+  },
+  {
+   "sujet": "hebergement-urgence",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Augmenter l'offre d'hébergement et de logement",
+   "position": "Accélérer le Logement d'abord, créer des places en accueil inconditionnel (200 000 places), fin de la politique du thermomètre, animaux admis.",
+   "mesures": [
+    "tondelier-les-ecologistes-077",
+    "tondelier-les-ecologistes-464",
+    "tondelier-les-ecologistes-465"
+   ]
+  },
+  {
+   "sujet": "hebergement-urgence",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Augmenter l'offre d'hébergement et de logement",
+   "position": "Porter les places d'hébergement d'urgence au niveau des besoins réels, y compris pour les femmes fuyant un conjoint violent.",
+   "mesures": [
+    "becht-sans-etiquette-074"
+   ]
+  },
+  {
+   "sujet": "hebergement-urgence",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Centres pour femmes victimes de violences",
+   "position": "Un centre d'hébergement d'urgence par intercommunalité pour les femmes victimes de violences.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-254"
+   ]
+  },
+  {
+   "sujet": "hebergement-urgence",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Réserver aux personnes en séjour régulier",
+   "position": "Conditionner l'hébergement d'urgence à la régularité du séjour, y mettre fin pour les étrangers, plafonner la durée à dix-huit mois.",
+   "mesures": [
+    "retailleau-les-republicains-340",
+    "retailleau-les-republicains-341",
+    "retailleau-les-republicains-622"
+   ]
+  },
+  {
+   "sujet": "hebergement-urgence",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Réserver aux personnes en séjour régulier",
+   "position": "Interdire l'hébergement d'urgence aux étrangers en situation irrégulière (0,7 Md€ par an).",
+   "mesures": [
+    "zemmour-reconquete-019"
+   ]
+  },
+  {
+   "sujet": "hebergement-urgence",
+   "candidat": "lassalle-resistons",
+   "valeur": "Augmenter l'offre d'hébergement et de logement",
+   "position": "Assurer un toit à chaque sans-abri : prévention, maraudes, bénévolat, logements sociaux à bas loyer, accès aux soins et démarches.",
+   "mesures": [
+    "lassalle-resistons-116"
+   ]
+  },
+  {
+   "sujet": "hebergement-urgence",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Accueil des animaux",
+   "position": "Pensions pour les animaux des sans-abri et hébergements d'urgence acceptant les animaux pour victimes de violences conjugales.",
+   "mesures": [
+    "markovic-parti-animaliste-247",
+    "markovic-parti-animaliste-273"
+   ]
+  },
+  {
+   "sujet": "hebergement-urgence",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Mobiliser les logements vacants",
+   "position": "Débloquer de suite 390 000 logements (mis gratuitement à disposition des personnes en précarité) et 350 000 logements inoccupés pour que plus personne ne dorme dans la rue.",
+   "mesures": [
+    "tinland-republique-citoyenne-201",
+    "tinland-republique-citoyenne-229"
+   ]
+  },
+  {
+   "sujet": "hebergement-urgence",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Logement d'abord",
+   "position": "Crée 30 000 places d'hébergement dans une stratégie « logement d'abord », avec habitat partagé et logement intergénérationnel à grande échelle.",
+   "mesures": [
+    "villepin-la-france-humaniste-152"
+   ]
+  },
+  {
+   "sujet": "energie-eau",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Gel ou remise des factures",
+   "position": "Gel ou remise des loyers et des factures d'eau, gaz et électricité pour les plus précaires.",
+   "mesures": [
+    "kazib-revolution-permanente-044"
+   ]
+  },
+  {
+   "sujet": "energie-eau",
+   "candidat": "melenchon-lfi",
+   "valeur": "Gratuité des premières tranches et interdiction des coupures",
+   "position": "Première tranche gratuite d'électricité, chaleur, eau et gaz, interdiction des coupures toute l'année, tarifs réglementés, blocage des prix de première nécessité, tarification juste de l'eau et fontaines publiques.",
+   "mesures": [
+    "melenchon-lfi-1099",
+    "melenchon-lfi-1100",
+    "melenchon-lfi-163",
+    "melenchon-lfi-165",
+    "melenchon-lfi-233",
+    "melenchon-lfi-295",
+    "melenchon-lfi-493",
+    "melenchon-lfi-494"
+   ]
+  },
+  {
+   "sujet": "energie-eau",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Élargir le chèque énergie",
+   "position": "Chèque énergie de 500 € à six millions de familles et de 200 € à dix millions de familles des classes moyennes dès les 100 premiers jours ; tarification sociale de l'eau (aide si facture au-delà de 3 % des revenus).",
+   "mesures": [
+    "glucksmann-place-publique-ps-126",
+    "glucksmann-place-publique-ps-357",
+    "glucksmann-place-publique-ps-358"
+   ]
+  },
+  {
+   "sujet": "energie-eau",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Élargir le chèque énergie",
+   "position": "Étendre le chèque énergie à environ 7 millions de ménages et le porter de 153 € à environ 285 € (1,4 Md€, 2027).",
+   "mesures": [
+    "mikolajczak-equinoxe-121",
+    "mikolajczak-equinoxe-122"
+   ]
+  },
+  {
+   "sujet": "energie-eau",
+   "candidat": "roussel-pcf",
+   "valeur": "Interdire les coupures",
+   "position": "Interdire les coupures d'eau et d'énergie pour les personnes en difficulté.",
+   "mesures": [
+    "roussel-pcf-243"
+   ]
+  },
+  {
+   "sujet": "energie-eau",
+   "candidat": "ruffin-debout",
+   "valeur": "Intégrer la chaleur dans la précarité énergétique",
+   "position": "Intégrer la chaleur excessive dans la définition de la précarité énergétique.",
+   "mesures": [
+    "ruffin-debout-167"
+   ]
+  },
+  {
+   "sujet": "energie-eau",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Gratuité des premières tranches et interdiction des coupures",
+   "position": "Gratuité des premiers mètres cubes d'eau et tarification progressive, abolition des coupures d'électricité (réduction de puissance), chèques énergie remplacés par un crédit d'impôt ciblé automatique.",
+   "mesures": [
+    "tondelier-les-ecologistes-081",
+    "tondelier-les-ecologistes-461",
+    "tondelier-les-ecologistes-462",
+    "tondelier-les-ecologistes-463"
+   ]
+  },
+  {
+   "sujet": "energie-eau",
+   "candidat": "asselineau-upr",
+   "valeur": "Geler les tarifs",
+   "position": "Geler les tarifs de l'électricité et du gaz pendant au moins les deux premières années du mandat.",
+   "mesures": [
+    "asselineau-upr-045"
+   ]
+  },
+  {
+   "sujet": "energie-eau",
+   "candidat": "branco-les-ruches",
+   "valeur": "Supprimer le chèque énergie",
+   "position": "Supprimer le chèque énergie et les allocations scolaires (3 Md€ d'économies), moduler les tarifs selon la consommation avec un minimum vital forfaitaire.",
+   "mesures": [
+    "branco-les-ruches-282",
+    "branco-les-ruches-663"
+   ]
+  },
+  {
+   "sujet": "energie-eau",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Baisser les prix plutôt que des chèques",
+   "position": "Réduire les prix du gaz ou de l'électricité plutôt que de donner des chèques énergie.",
+   "mesures": [
+    "legendre-a-nous-maintenant-019"
+   ]
+  },
+  {
+   "sujet": "energie-eau",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Interdire les coupures",
+   "position": "Interdire totalement les coupures d'eau et d'électricité pour les familles les plus fragiles.",
+   "mesures": [
+    "tinland-republique-citoyenne-373"
+   ]
+  },
+  {
+   "sujet": "banque-dette",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Plafonner ou supprimer les frais bancaires",
+   "position": "Échelonnement des crédits, annulation pour les plus démunis et suppression des frais bancaires.",
+   "mesures": [
+    "kazib-revolution-permanente-045"
+   ]
+  },
+  {
+   "sujet": "banque-dette",
+   "candidat": "melenchon-lfi",
+   "valeur": "Plafonner ou supprimer les frais bancaires",
+   "position": "Gel temporaire des remboursements, socle bancaire essentiel gratuit, restructuration des emprunts des ménages surendettés, plafonnement strict des frais d'incidents (6,5 Md€ par an).",
+   "mesures": [
+    "melenchon-lfi-1094",
+    "melenchon-lfi-270",
+    "melenchon-lfi-296",
+    "melenchon-lfi-297"
+   ]
+  },
+  {
+   "sujet": "banque-dette",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Plafonner ou supprimer les frais bancaires",
+   "position": "Droit universel au compte bancaire, plafonnement des frais, gratuité des services essentiels, surendettement saisi avant toute expulsion.",
+   "mesures": [
+    "tondelier-les-ecologistes-466",
+    "tondelier-les-ecologistes-468"
+   ]
+  },
+  {
+   "sujet": "banque-dette",
+   "candidat": "branco-les-ruches",
+   "valeur": "Plafonner ou supprimer les frais bancaires",
+   "position": "Renforcer les services bancaires de base gratuits et le contrôle des frais bancaires et de leurs plafonds.",
+   "mesures": [
+    "branco-les-ruches-357",
+    "branco-les-ruches-367"
+   ]
+  },
+  {
+   "sujet": "banque-dette",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Plafonner ou supprimer les frais bancaires",
+   "position": "Mettre fin aux « frais bancaires de la honte » (plus de 10 Md€ par an).",
+   "mesures": [
+    "tinland-republique-citoyenne-385"
+   ]
+  },
+  {
+   "sujet": "alimentation",
+   "candidat": "melenchon-lfi",
+   "valeur": "Sécurité sociale de l'alimentation",
+   "position": "Expérimenter une Sécurité sociale de l'alimentation, bloquer les prix de première nécessité, garantir cinq fruits et légumes de saison à prix bloqués.",
+   "mesures": [
+    "melenchon-lfi-233",
+    "melenchon-lfi-345",
+    "melenchon-lfi-657"
+   ]
+  },
+  {
+   "sujet": "alimentation",
+   "candidat": "bouamrane-ps-dissident",
+   "valeur": "Droit à une alimentation saine",
+   "position": "Garantir la sécurité alimentaire pour tous, manger sainement comme droit fondamental, avec les filières agricoles.",
+   "mesures": [
+    "bouamrane-ps-dissident-009"
+   ]
+  },
+  {
+   "sujet": "alimentation",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Sécurité sociale de l'alimentation",
+   "position": "Soutenir les expérimentations locales de Sécurité sociale de l'alimentation et lancer un plan national pour l'alimentation solidaire (invendus).",
+   "mesures": [
+    "glucksmann-place-publique-ps-113",
+    "glucksmann-place-publique-ps-116"
+   ]
+  },
+  {
+   "sujet": "alimentation",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Sécurité sociale de l'alimentation",
+   "position": "Poursuivre les expérimentations territoriales : somme mensuelle par foyer à dépenser dans des commerces conventionnés, cotisation selon les moyens.",
+   "mesures": [
+    "mikolajczak-equinoxe-211"
+   ]
+  },
+  {
+   "sujet": "alimentation",
+   "candidat": "ruffin-debout",
+   "valeur": "Sécurité sociale de l'alimentation",
+   "position": "Soutenir les expérimentations inspirées de la sécurité sociale de l'alimentation dans tous les territoires.",
+   "mesures": [
+    "ruffin-debout-115"
+   ]
+  },
+  {
+   "sujet": "alimentation",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Sécurité sociale de l'alimentation",
+   "position": "Soutenir les caisses locales, envisager une allocation universelle pour l'alimentation, tarification sociale en restauration publique et cantines à 1 euro.",
+   "mesures": [
+    "tondelier-les-ecologistes-095",
+    "tondelier-les-ecologistes-096",
+    "tondelier-les-ecologistes-101"
+   ]
+  },
+  {
+   "sujet": "alimentation",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Obliger au don des invendus",
+   "position": "Conventions obligatoires de la restauration collective avec les associations d'aide alimentaire, partenariats pour les invendus, produits à date courte à moitié prix maximum.",
+   "mesures": [
+    "markovic-parti-animaliste-235",
+    "markovic-parti-animaliste-532",
+    "markovic-parti-animaliste-533"
+   ]
+  },
+  {
+   "sujet": "alimentation",
+   "candidat": "rohou-mei",
+   "valeur": "Droit à une alimentation saine",
+   "position": "Considérer une alimentation saine et accessible comme composante essentielle de la politique sociale et sanitaire.",
+   "mesures": [
+    "rohou-mei-084"
+   ]
+  },
+  {
+   "sujet": "alimentation",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Obliger au don des invendus",
+   "position": "Obliger les commerces alimentaires à livrer les surplus consommables aux associations caritatives.",
+   "mesures": [
+    "tinland-republique-citoyenne-367"
+   ]
+  },
+  {
+   "sujet": "dependance-organisation",
+   "candidat": "melenchon-lfi",
+   "valeur": "Service public de la dépendance",
+   "position": "Étendre la Sécurité sociale à l'autonomie, créer un service public de la dépendance, prise en charge du maintien à domicile par la Sécu, dotation globale pour le médico-social, priorité aux structures non lucratives.",
+   "mesures": [
+    "melenchon-lfi-061",
+    "melenchon-lfi-1185",
+    "melenchon-lfi-227",
+    "melenchon-lfi-380",
+    "melenchon-lfi-387"
+   ]
+  },
+  {
+   "sujet": "dependance-organisation",
+   "candidat": "bouamrane-ps-dissident",
+   "valeur": "Préparer le vieillissement",
+   "position": "Préparer le système de santé au vieillissement et aux maladies chroniques et accompagner dignement les aînés en grande vieillesse.",
+   "mesures": [
+    "bouamrane-ps-dissident-004",
+    "bouamrane-ps-dissident-012"
+   ]
+  },
+  {
+   "sujet": "dependance-organisation",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Prise en charge du grand âge",
+   "position": "Veut assurer la prise en charge du grand âge, de la dépendance et le soutien aux aidants, et garantir sa soutenabilité financière pour les familles les plus modestes.",
+   "mesures": [
+    "cazeneuve-la-convention-017",
+    "cazeneuve-la-convention-018"
+   ]
+  },
+  {
+   "sujet": "dependance-organisation",
+   "candidat": "roussel-pcf",
+   "valeur": "Service public de la dépendance",
+   "position": "Intégrer la perte d'autonomie dans la branche maladie avec soins pris en charge à 100 % (contre la 5e branche), plan d'EHPAD publics, financement par l'État avec dotation indexée aux départements.",
+   "mesures": [
+    "roussel-pcf-127",
+    "roussel-pcf-253",
+    "roussel-pcf-344",
+    "roussel-pcf-345"
+   ]
+  },
+  {
+   "sujet": "dependance-organisation",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Service public de la dépendance",
+   "position": "Construire un service public de la dépendance avec établissements publics ou ESS à tarification encadrée et progressive.",
+   "mesures": [
+    "tondelier-les-ecologistes-516"
+   ]
+  },
+  {
+   "sujet": "dependance-organisation",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Financer la cinquième branche",
+   "position": "Guichet unique et autorité de coordination, financement de la 5e branche par une dotation de plusieurs dizaines de milliards, pacte intergénérationnel via les Maisons de Vie.",
+   "mesures": [
+    "becht-sans-etiquette-099",
+    "becht-sans-etiquette-100",
+    "becht-sans-etiquette-101"
+   ]
+  },
+  {
+   "sujet": "dependance-organisation",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Grande cause nationale financée par la CRDS",
+   "position": "Dépendance grande cause nationale financée par le redéploiement de la CRDS (4 Md€ par an), maintien à domicile et moyens des EHPAD.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-095"
+   ]
+  },
+  {
+   "sujet": "dependance-organisation",
+   "candidat": "branco-les-ruches",
+   "valeur": "Service public de la dépendance",
+   "position": "Fusionner les branches dépendance et barèmes, plan vieillesse nationalisant la politique de dépendance et incitant au logement transgénérationnel.",
+   "mesures": [
+    "branco-les-ruches-289",
+    "branco-les-ruches-502"
+   ]
+  },
+  {
+   "sujet": "dependance-organisation",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Augmenter le budget",
+   "position": "Augmenter le budget départemental et national destiné aux personnes âgées.",
+   "mesures": [
+    "tinland-republique-citoyenne-381"
+   ]
+  },
+  {
+   "sujet": "dependance-organisation",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Référent personnel et prestation de compensation refondue",
+   "position": "Désigne un référent personnel permanent pour les plus de 75 ans et autres personnes à besoins spécifiques, et refond la prestation de compensation du handicap en supprimant la barrière d'âge de 60 ans.",
+   "mesures": [
+    "villepin-la-france-humaniste-149",
+    "villepin-la-france-humaniste-158"
+   ]
+  },
+  {
+   "sujet": "hebergement-aines",
+   "candidat": "melenchon-lfi",
+   "valeur": "Réseau public d'EHPAD",
+   "position": "Réseau public de maisons de retraite à tarifs harmonisés, 10 000 places par an en EHPAD publics pendant cinq ans, collectivisation des EHPAD lucratifs, ratio d'encadrement, revalorisation des métiers, logements intergénérationnels.",
+   "mesures": [
+    "melenchon-lfi-381",
+    "melenchon-lfi-382",
+    "melenchon-lfi-383",
+    "melenchon-lfi-384",
+    "melenchon-lfi-385",
+    "melenchon-lfi-386",
+    "melenchon-lfi-389"
+   ]
+  },
+  {
+   "sujet": "hebergement-aines",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Diversifier l'offre d'hébergement",
+   "position": "Diversifier les solutions (résidences autonomie, béguinage, colocation médicalisée) et recentrer les EHPAD sur les personnes très dépendantes.",
+   "mesures": [
+    "glucksmann-place-publique-ps-205",
+    "glucksmann-place-publique-ps-206"
+   ]
+  },
+  {
+   "sujet": "hebergement-aines",
+   "candidat": "roussel-pcf",
+   "valeur": "Réseau public d'EHPAD",
+   "position": "Plan de construction d'EHPAD publics, EHPAD soustraits à la privatisation, grille tarifaire plafonnée, normes, statut des personnels, foyers d'autonomie HLM.",
+   "mesures": [
+    "roussel-pcf-253",
+    "roussel-pcf-254",
+    "roussel-pcf-255",
+    "roussel-pcf-256",
+    "roussel-pcf-257",
+    "roussel-pcf-346"
+   ]
+  },
+  {
+   "sujet": "hebergement-aines",
+   "candidat": "ruffin-debout",
+   "valeur": "Diversifier l'offre d'hébergement",
+   "position": "25 000 places par an en résidences autonomie, habitat inclusif et partagé pour recentrer les Ehpad sur les cas lourds, et nouvelles places en Ehpad dans les zones en tension.",
+   "mesures": [
+    "ruffin-debout-261",
+    "ruffin-debout-262"
+   ]
+  },
+  {
+   "sujet": "hebergement-aines",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Réseau public d'EHPAD",
+   "position": "Établissements publics ou ESS à tarification encadrée, cahier des charges strict et meilleur encadrement en Ehpad, habitats alternatifs, amélioration des conditions de travail, animaux de compagnie admis.",
+   "mesures": [
+    "tondelier-les-ecologistes-026",
+    "tondelier-les-ecologistes-077",
+    "tondelier-les-ecologistes-512",
+    "tondelier-les-ecologistes-516",
+    "tondelier-les-ecologistes-517",
+    "tondelier-les-ecologistes-518"
+   ]
+  },
+  {
+   "sujet": "hebergement-aines",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Donner des moyens aux EHPAD",
+   "position": "Doter les EHPAD de moyens de fonctionnement et créer 30 000 postes d'aides-soignants et assistants.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-096",
+    "dupont-aignan-debout-la-france-097"
+   ]
+  },
+  {
+   "sujet": "hebergement-aines",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Unités pour personnes handicapées vieillissantes",
+   "position": "Créer dans les maisons de retraite des unités spécifiques pour personnes handicapées mentales vieillissantes, dès 55 ans.",
+   "mesures": [
+    "philippot-les-patriotes-059"
+   ]
+  },
+  {
+   "sujet": "hebergement-aines",
+   "candidat": "asselineau-upr",
+   "valeur": "Renforcer la surveillance des EHPAD",
+   "position": "Renforcer la surveillance des EHPAD contre la maltraitance et les économies au détriment des résidents.",
+   "mesures": [
+    "asselineau-upr-149"
+   ]
+  },
+  {
+   "sujet": "hebergement-aines",
+   "candidat": "branco-les-ruches",
+   "valeur": "Réseau public d'EHPAD",
+   "position": "Étatiser progressivement les EHPAD, MAS et FAM sous une tutelle unique, réseau public de maisons de retraite couplé à des garderies, fin progressive des financements privés.",
+   "mesures": [
+    "branco-les-ruches-502",
+    "branco-les-ruches-503",
+    "branco-les-ruches-504"
+   ]
+  },
+  {
+   "sujet": "hebergement-aines",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Développer les maisons de retraite accessibles",
+   "position": "Développer des maisons de retraite dignes et humaines, accessibles à tous sur l'ensemble du territoire.",
+   "mesures": [
+    "tinland-republique-citoyenne-320"
+   ]
+  },
+  {
+   "sujet": "hebergement-aines",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "100 000 places d'EHPAD et logements intermédiaires",
+   "position": "Construit 100 000 places d'EHPAD et de logements intermédiaires sur dix ans et forme les professionnels à l'accompagnement de la fin de vie.",
+   "mesures": [
+    "villepin-la-france-humaniste-173"
+   ]
+  },
+  {
+   "sujet": "maintien-domicile",
+   "candidat": "melenchon-lfi",
+   "valeur": "Développer le maintien à domicile et revaloriser les métiers",
+   "position": "Revaloriser les métiers du grand âge, prise en charge par la Sécu du maintien à domicile, réseau d'équipes soignantes à domicile.",
+   "mesures": [
+    "melenchon-lfi-386",
+    "melenchon-lfi-387",
+    "melenchon-lfi-388"
+   ]
+  },
+  {
+   "sujet": "maintien-domicile",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Développer le maintien à domicile et revaloriser les métiers",
+   "position": "Repérer les personnes fragiles, coordonner les aides et garantir l'accompagnement et l'aide à domicile.",
+   "mesures": [
+    "glucksmann-place-publique-ps-204"
+   ]
+  },
+  {
+   "sujet": "maintien-domicile",
+   "candidat": "ruffin-debout",
+   "valeur": "Développer le maintien à domicile et revaloriser les métiers",
+   "position": "Diffuser plus largement les travaux d'adaptation du domicile à l'autonomie ou au handicap (moins de 40 000 logements par an aujourd'hui).",
+   "mesures": [
+    "ruffin-debout-170"
+   ]
+  },
+  {
+   "sujet": "maintien-domicile",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Développer le maintien à domicile et revaloriser les métiers",
+   "position": "Revaloriser l'APA à domicile, simplifier MaPrimeAdapt', développer SSIAD et SAAD.",
+   "mesures": [
+    "tondelier-les-ecologistes-508",
+    "tondelier-les-ecologistes-513",
+    "tondelier-les-ecologistes-515"
+   ]
+  },
+  {
+   "sujet": "maintien-domicile",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Développer le maintien à domicile et revaloriser les métiers",
+   "position": "Maintien à domicile le plus longtemps possible via une filière de la dépendance et revalorisation des métiers d'auxiliaire de vie.",
+   "mesures": [
+    "becht-sans-etiquette-097",
+    "becht-sans-etiquette-098"
+   ]
+  },
+  {
+   "sujet": "maintien-domicile",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Développer le maintien à domicile et revaloriser les métiers",
+   "position": "TVA réduite sur les travaux d'aménagement, métier d'aide à domicile revalorisé, guichet unique en préfecture pour les aides à l'aménagement.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-098",
+    "dupont-aignan-debout-la-france-363",
+    "dupont-aignan-debout-la-france-472"
+   ]
+  },
+  {
+   "sujet": "maintien-domicile",
+   "candidat": "asselineau-upr",
+   "valeur": "Développer le maintien à domicile et revaloriser les métiers",
+   "position": "Favoriser le maintien à domicile des personnes âgées dépendantes tant qu'il est possible.",
+   "mesures": [
+    "asselineau-upr-148"
+   ]
+  },
+  {
+   "sujet": "maintien-domicile",
+   "candidat": "branco-les-ruches",
+   "valeur": "Développer le maintien à domicile et revaloriser les métiers",
+   "position": "Créer un corps de médecine ambulatoire incluant infirmiers et aides à domicile dans la fonction publique hospitalière.",
+   "mesures": [
+    "branco-les-ruches-505"
+   ]
+  },
+  {
+   "sujet": "maintien-domicile",
+   "candidat": "lassalle-resistons",
+   "valeur": "Développer le maintien à domicile et revaloriser les métiers",
+   "position": "Revaloriser le statut et le salaire des aides à domicile.",
+   "mesures": [
+    "lassalle-resistons-114"
+   ]
+  },
+  {
+   "sujet": "maintien-domicile",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Prévention de la perte d'autonomie",
+   "position": "Formalise un parcours de prévention pour vieillir en autonomie (activité physique adaptée, alimentation, autonomie cognitive, lien social) et rembourse l'activité physique adaptée prescrite.",
+   "mesures": [
+    "villepin-la-france-humaniste-172",
+    "villepin-la-france-humaniste-206"
+   ]
+  },
+  {
+   "sujet": "aidants",
+   "candidat": "melenchon-lfi",
+   "valeur": "Créer un statut de l'aidant",
+   "position": "Statut d'aidant familial avec rémunération réelle, formation et répit, droit à un congé de proche aidant étendu aux liens amicaux, soins palliatifs et soutien aux aidants.",
+   "mesures": [
+    "melenchon-lfi-1188",
+    "melenchon-lfi-390",
+    "melenchon-lfi-417"
+   ]
+  },
+  {
+   "sujet": "aidants",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Renforcer le soutien aux aidants",
+   "position": "Inclut le soutien aux aidants familiaux dans le chantier de prise en charge du grand âge et de la dépendance.",
+   "mesures": [
+    "cazeneuve-la-convention-017"
+   ]
+  },
+  {
+   "sujet": "aidants",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Créer un statut de l'aidant",
+   "position": "Renforcer droits et statut des aidants, service de relais et de répit (baluchonnage), indemnité d'aidant familial.",
+   "mesures": [
+    "glucksmann-place-publique-ps-202",
+    "glucksmann-place-publique-ps-203"
+   ]
+  },
+  {
+   "sujet": "aidants",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Créer un statut de l'aidant",
+   "position": "Statut reconnu pour les aidants avec couverture sociale, congé de proche aidant rémunéré et revalorisé, structures de répit sur tout le territoire.",
+   "mesures": [
+    "tondelier-les-ecologistes-509",
+    "tondelier-les-ecologistes-510",
+    "tondelier-les-ecologistes-511"
+   ]
+  },
+  {
+   "sujet": "aidants",
+   "candidat": "philippe-horizons",
+   "valeur": "Garantie de répit",
+   "position": "Crée une garantie nationale de 15 jours de répit par an pour les proches aidants les plus mobilisés (relais à domicile, accueil temporaire, séjour ou remplacement nuit et week-end).",
+   "mesures": [
+    "philippe-horizons-259"
+   ]
+  },
+  {
+   "sujet": "aidants",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Renforcer le soutien aux aidants",
+   "position": "Reconnaître la place des aidants, avec une validation officielle de compétences.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-093"
+   ]
+  },
+  {
+   "sujet": "aidants",
+   "candidat": "le-pen-rn",
+   "valeur": "Renforcer le soutien aux aidants",
+   "position": "Renforcer le soutien aux proches-aidants.",
+   "mesures": [
+    "le-pen-rn-036"
+   ]
+  },
+  {
+   "sujet": "aidants",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Renforcer le soutien aux aidants",
+   "position": "Simplifier la reconnaissance du handicap, interlocuteur unique, lieux de répit et aides à domicile renforcés.",
+   "mesures": [
+    "philippot-les-patriotes-060"
+   ]
+  },
+  {
+   "sujet": "aidants",
+   "candidat": "asselineau-upr",
+   "valeur": "Renforcer le soutien aux aidants",
+   "position": "Faciliter par la loi l'aménagement des conditions de travail des aidants.",
+   "mesures": [
+    "asselineau-upr-150"
+   ]
+  },
+  {
+   "sujet": "aidants",
+   "candidat": "branco-les-ruches",
+   "valeur": "Créer un statut de l'aidant",
+   "position": "Statut de l'aidant avec contrôle quinquennal par commission citoyenne tirée au sort.",
+   "mesures": [
+    "branco-les-ruches-535"
+   ]
+  },
+  {
+   "sujet": "aidants",
+   "candidat": "lassalle-resistons",
+   "valeur": "Créer un statut de l'aidant",
+   "position": "Revaloriser le statut et le salaire des aidants de personnes handicapées.",
+   "mesures": [
+    "lassalle-resistons-104"
+   ]
+  },
+  {
+   "sujet": "aidants",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Créer un statut de l'aidant",
+   "position": "Plan de reconnaissance des 11 millions d'aidants : définition dans le code du travail, case « aidant familial », reconnaissance de qualité de travailleur aidant (RQTA) et dispositif pour le demi-million de jeunes aidants.",
+   "mesures": [
+    "villepin-la-france-humaniste-150"
+   ]
+  },
+  {
+   "sujet": "isolement",
+   "candidat": "melenchon-lfi",
+   "valeur": "Prescription sociale et visites à domicile",
+   "position": "Plan national contre l'isolement en zone rurale (visites, veille de voisinage), prescription sociale, formations au repérage, espaces de gratuité, logements intergénérationnels.",
+   "mesures": [
+    "melenchon-lfi-1121",
+    "melenchon-lfi-389",
+    "melenchon-lfi-421",
+    "melenchon-lfi-422",
+    "melenchon-lfi-423"
+   ]
+  },
+  {
+   "sujet": "isolement",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Repérage et accompagnement des aînés",
+   "position": "Organiser le repérage des personnes fragiles, coordonner les aides et garantir l'accompagnement.",
+   "mesures": [
+    "glucksmann-place-publique-ps-204"
+   ]
+  },
+  {
+   "sujet": "isolement",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Prescription sociale et visites à domicile",
+   "position": "1 Md€ pour visites à domicile, associations et lieux de lien social, veille lors des canicules (0,9 Md€), communs, partage d'habitats, prescription sociale, formation au repérage.",
+   "mesures": [
+    "mikolajczak-equinoxe-061",
+    "mikolajczak-equinoxe-100",
+    "mikolajczak-equinoxe-220",
+    "mikolajczak-equinoxe-223",
+    "mikolajczak-equinoxe-225",
+    "mikolajczak-equinoxe-226"
+   ]
+  },
+  {
+   "sujet": "isolement",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Prescription sociale et visites à domicile",
+   "position": "Prescription sociale, aller-vers, pair-aidance, délégation interministérielle contre la solitude, bilan social à la retraite, Pass activités pour les aînés.",
+   "mesures": [
+    "tondelier-les-ecologistes-472",
+    "tondelier-les-ecologistes-479",
+    "tondelier-les-ecologistes-480",
+    "tondelier-les-ecologistes-481",
+    "tondelier-les-ecologistes-506",
+    "tondelier-les-ecologistes-507"
+   ]
+  },
+  {
+   "sujet": "isolement",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Maisons de Vie bénévoles",
+   "position": "Maisons de Vie animées par des bénévoles, à moyens constants, avec statut, assurance et points de retraite, et pacte intergénérationnel.",
+   "mesures": [
+    "becht-sans-etiquette-069",
+    "becht-sans-etiquette-070",
+    "becht-sans-etiquette-101"
+   ]
+  },
+  {
+   "sujet": "isolement",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Entraide de quartier et prévention",
+   "position": "Combat la solitude par l'entraide de quartier, double les médiateurs sociaux en quartiers prioritaires, intègre les associations aux plans de résilience avec cartographie des vulnérabilités relationnelles, et prévoit un parcours de prévention incluant le lien social.",
+   "mesures": [
+    "villepin-la-france-humaniste-081",
+    "villepin-la-france-humaniste-172",
+    "villepin-la-france-humaniste-201",
+    "villepin-la-france-humaniste-221"
+   ]
+  },
+  {
+   "sujet": "aah",
+   "candidat": "melenchon-lfi",
+   "valeur": "Porter l'AAH au niveau du SMIC",
+   "position": "Revaloriser l'AAH à hauteur du SMIC dès le début du mandat.",
+   "mesures": [
+    "melenchon-lfi-391"
+   ]
+  },
+  {
+   "sujet": "aah",
+   "candidat": "roussel-pcf",
+   "valeur": "Porter l'AAH au niveau du SMIC",
+   "position": "Remplacer l'AAH par un revenu au niveau du SMIC revalorisé pour les personnes ne pouvant pas ou peu travailler.",
+   "mesures": [
+    "roussel-pcf-164"
+   ]
+  },
+  {
+   "sujet": "aah",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Revaloriser l'AAH",
+   "position": "Augmenter l'AAH de 250 €, l'intégrer à la branche autonomie, délai maximal de 3 mois pour la reconnaissance.",
+   "mesures": [
+    "tondelier-les-ecologistes-578",
+    "tondelier-les-ecologistes-579"
+   ]
+  },
+  {
+   "sujet": "aah",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Statut adapté ou indemnité spéciale",
+   "position": "Statut adapté, accompagnement vers un emploi sur mesure ou indemnité spéciale pour ceux que santé ou handicap empêche de travailler.",
+   "mesures": [
+    "becht-sans-etiquette-091"
+   ]
+  },
+  {
+   "sujet": "aah",
+   "candidat": "philippe-horizons",
+   "valeur": "Cumul AAH-revenus pendant un an",
+   "position": "Permet le cumul intégral de l'AAH et des revenus du travail pendant un an après la reprise d'un emploi, contre 6 mois aujourd'hui.",
+   "mesures": [
+    "philippe-horizons-260"
+   ]
+  },
+  {
+   "sujet": "aah",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Revaloriser l'AAH",
+   "position": "Revaloriser l'AAH de 100 euros.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-089"
+   ]
+  },
+  {
+   "sujet": "aah",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Droit acquis permanent",
+   "position": "Droit acquis permanent pour les handicaps définitivement reconnus : aucun renouvellement de dossier si la situation médicale n'a pas évolué.",
+   "mesures": [
+    "lisnard-nouvelle-energie-279"
+   ]
+  },
+  {
+   "sujet": "aah",
+   "candidat": "asselineau-upr",
+   "valeur": "Revaloriser l'AAH",
+   "position": "Revaloriser l'AAH de 20 % et la déconjugaliser.",
+   "mesures": [
+    "asselineau-upr-145",
+    "asselineau-upr-146"
+   ]
+  },
+  {
+   "sujet": "aah",
+   "candidat": "lassalle-resistons",
+   "valeur": "Déconjugaliser l'AAH",
+   "position": "Déconjugaliser l'AAH, quel que soit le revenu du conjoint.",
+   "mesures": [
+    "lassalle-resistons-101"
+   ]
+  },
+  {
+   "sujet": "aah",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Porter l'AAH au niveau du SMIC",
+   "position": "Porter l'AAH à 1 600 € net et relever grandement les allocations pour qu'aucune personne handicapée ne soit sous le seuil de pauvreté.",
+   "mesures": [
+    "tinland-republique-citoyenne-204",
+    "tinland-republique-citoyenne-380"
+   ]
+  },
+  {
+   "sujet": "accessibilite",
+   "candidat": "melenchon-lfi",
+   "valeur": "Accessibilité obligatoire avec sanctions",
+   "position": "100 % de logements neufs accessibles (revenir sur la loi ELAN), « zéro obstacle » avec substitution des préfets aux maires, plan d'accessibilité des transports, autorité de contrôle du numérique, accessibilité des écoles, sports et services publics.",
+   "mesures": [
+    "melenchon-lfi-1140",
+    "melenchon-lfi-393",
+    "melenchon-lfi-401",
+    "melenchon-lfi-403",
+    "melenchon-lfi-404",
+    "melenchon-lfi-616",
+    "melenchon-lfi-743"
+   ]
+  },
+  {
+   "sujet": "accessibilite",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Accessibilité obligatoire avec sanctions",
+   "position": "Accessibilité universelle à tous les handicaps, obligation rétablie pour tous les nouveaux logements, priorité aux transports en commun, processus démocratiques accessibles.",
+   "mesures": [
+    "glucksmann-place-publique-ps-216",
+    "glucksmann-place-publique-ps-218",
+    "glucksmann-place-publique-ps-219",
+    "glucksmann-place-publique-ps-220"
+   ]
+  },
+  {
+   "sujet": "accessibilite",
+   "candidat": "roussel-pcf",
+   "valeur": "Accessibilité obligatoire avec sanctions",
+   "position": "Accessibilité inscrite dans la Constitution, abrogation de la loi ELAN et de l'ordonnance de 2014, 100 % de logements neufs accessibles, aides conditionnées, sanctions significatives, programmation de l'accessibilité des transports, contrôles par les préfets.",
+   "mesures": [
+    "roussel-pcf-123",
+    "roussel-pcf-166",
+    "roussel-pcf-167",
+    "roussel-pcf-168",
+    "roussel-pcf-169",
+    "roussel-pcf-170",
+    "roussel-pcf-171",
+    "roussel-pcf-172",
+    "roussel-pcf-261",
+    "roussel-pcf-262",
+    "roussel-pcf-263",
+    "roussel-pcf-264",
+    "roussel-pcf-265",
+    "roussel-pcf-266",
+    "roussel-pcf-267",
+    "roussel-pcf-268",
+    "roussel-pcf-319"
+   ]
+  },
+  {
+   "sujet": "accessibilite",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Accessibilité obligatoire avec sanctions",
+   "position": "Logements et espaces publics accessibles avec sanctions dissuasives, abrogation de l'article 64 de la loi Elan, équipements sportifs accessibles.",
+   "mesures": [
+    "tondelier-les-ecologistes-385",
+    "tondelier-les-ecologistes-580",
+    "tondelier-les-ecologistes-581"
+   ]
+  },
+  {
+   "sujet": "accessibilite",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Obligation de résultat pragmatique",
+   "position": "Tout lieu accueillant du public accessible, avec pragmatisme sur les moyens ; bus, trains et métros pleinement accessibles en 7 ans.",
+   "mesures": [
+    "becht-sans-etiquette-082",
+    "becht-sans-etiquette-083"
+   ]
+  },
+  {
+   "sujet": "accessibilite",
+   "candidat": "philippe-horizons",
+   "valeur": "Accessibilité des centres-villes et centres-bourgs",
+   "position": "Rend accessibles les centres-villes et centres-bourgs avec les collectivités, via un plan d'action par bassin de vie (cheminements, transports, commerces, santé, services publics, logement).",
+   "mesures": [
+    "philippe-horizons-262"
+   ]
+  },
+  {
+   "sujet": "accessibilite",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Investir dans l'accessibilité",
+   "position": "Investir pour l'accessibilité.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-090"
+   ]
+  },
+  {
+   "sujet": "accessibilite",
+   "candidat": "asselineau-upr",
+   "valeur": "Investir dans l'accessibilité",
+   "position": "Continuer à rendre la société plus accessible par le déploiement massif de dispositifs adaptés (audiodescription, bandes podotactiles, rampes).",
+   "mesures": [
+    "asselineau-upr-151"
+   ]
+  },
+  {
+   "sujet": "accessibilite",
+   "candidat": "lassalle-resistons",
+   "valeur": "Investir dans l'accessibilité",
+   "position": "Adapter logements, centres de loisirs et équipements urbains aux personnes à mobilité réduite.",
+   "mesures": [
+    "lassalle-resistons-105"
+   ]
+  },
+  {
+   "sujet": "accessibilite",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Investir dans l'accessibilité",
+   "position": "France accessible à tous (travail, infrastructures publiques ou privées) et mise aux normes des infrastructures sur l'ensemble du territoire.",
+   "mesures": [
+    "tinland-republique-citoyenne-200",
+    "tinland-republique-citoyenne-324"
+   ]
+  },
+  {
+   "sujet": "accessibilite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Accessibilité des bâtiments publics avec échéances",
+   "position": "Garantit l'accessibilité des services publics essentiels d'ici 2029 et de tous les bâtiments publics d'ici 2035, et un plan pour tous les équipements publics d'ici 2032, avec mobilité intégrée aux schémas d'aménagement et à la commande publique.",
+   "mesures": [
+    "villepin-la-france-humaniste-159",
+    "villepin-la-france-humaniste-205"
+   ]
+  },
+  {
+   "sujet": "scolarite-handicap",
+   "candidat": "melenchon-lfi",
+   "valeur": "Statut et revalorisation des AESH",
+   "position": "Corps de fonctionnaires pour les AESH et recrutements, fin de la mutualisation, supports pédagogiques adaptés, décloisonnement Éducation nationale/médico-social, accessibilité des locaux et du supérieur.",
+   "mesures": [
+    "melenchon-lfi-1042",
+    "melenchon-lfi-397",
+    "melenchon-lfi-398",
+    "melenchon-lfi-400",
+    "melenchon-lfi-401",
+    "melenchon-lfi-402"
+   ]
+  },
+  {
+   "sujet": "scolarite-handicap",
+   "candidat": "roussel-pcf",
+   "valeur": "Statut et revalorisation des AESH",
+   "position": "Un AESH pour chaque enfant qui en a besoin dès la rentrée, statut et plan d'embauche, médico-social intégré à l'Éducation nationale, effectifs réduits, accès inconditionnel.",
+   "mesures": [
+    "roussel-pcf-145",
+    "roussel-pcf-146",
+    "roussel-pcf-173",
+    "roussel-pcf-174",
+    "roussel-pcf-175",
+    "roussel-pcf-176",
+    "roussel-pcf-177"
+   ]
+  },
+  {
+   "sujet": "scolarite-handicap",
+   "candidat": "ruffin-debout",
+   "valeur": "Statut et revalorisation des AESH",
+   "position": "Statut d'AESH dans la fonction publique avec temps plein, continuité entre scolaire et médico-social, RASED complet dans chaque circonscription.",
+   "mesures": [
+    "ruffin-debout-371",
+    "ruffin-debout-392",
+    "ruffin-debout-393"
+   ]
+  },
+  {
+   "sujet": "scolarite-handicap",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Statut et revalorisation des AESH",
+   "position": "Former et titulariser les 144 000 AESH en service public d'accompagnement, droit inconditionnel à la scolarité, une salle accessible par école, parcours adaptés pour élèves sourds.",
+   "mesures": [
+    "tondelier-les-ecologistes-585",
+    "tondelier-les-ecologistes-586",
+    "tondelier-les-ecologistes-587"
+   ]
+  },
+  {
+   "sujet": "scolarite-handicap",
+   "candidat": "attal-renaissance",
+   "valeur": "Statut et revalorisation des AESH",
+   "position": "Crée un corps professionnel pour les AESH avec carrière, formation et promotions, et poursuit leur revalorisation (déjà +100 € nets par mois), financée par la baisse démographique.",
+   "mesures": [
+    "attal-renaissance-011",
+    "attal-renaissance-208",
+    "attal-renaissance-209"
+   ]
+  },
+  {
+   "sujet": "scolarite-handicap",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Statut et revalorisation des AESH",
+   "position": "Scolarisation en classe ordinaire ou Ulis avec accompagnants au statut revalorisé, davantage de classes spécialisées, réouverture de places en IME avec passerelles.",
+   "mesures": [
+    "becht-sans-etiquette-085",
+    "becht-sans-etiquette-086"
+   ]
+  },
+  {
+   "sujet": "scolarite-handicap",
+   "candidat": "philippe-horizons",
+   "valeur": "Loi sur l'école inclusive",
+   "position": "Adopte une loi sur l'école inclusive pour la continuité avec le médico-social, systématise l'intervention des professionnels du handicap, reconnaît le métier d'AESH et met fin aux listes d'attente en IME.",
+   "mesures": [
+    "philippe-horizons-119",
+    "philippe-horizons-120",
+    "philippe-horizons-257",
+    "philippe-horizons-258"
+   ]
+  },
+  {
+   "sujet": "scolarite-handicap",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Statut et revalorisation des AESH",
+   "position": "Employeur unique (l'État) pour les AESH avec contrat unique et carrière, module de formation des enseignants aux troubles de l'apprentissage, classes adaptées, unités médico-sociales dans l'école, places d'établissements dédiés.",
+   "mesures": [
+    "retailleau-les-republicains-472",
+    "retailleau-les-republicains-473",
+    "retailleau-les-republicains-475",
+    "retailleau-les-republicains-476",
+    "retailleau-les-republicains-477"
+   ]
+  },
+  {
+   "sujet": "scolarite-handicap",
+   "candidat": "asselineau-upr",
+   "valeur": "Priorité budgétaire à l'accueil scolaire",
+   "position": "Faire du budget d'accueil scolaire des enfants handicapés une priorité.",
+   "mesures": [
+    "asselineau-upr-147"
+   ]
+  },
+  {
+   "sujet": "scolarite-handicap",
+   "candidat": "branco-les-ruches",
+   "valeur": "Statut et revalorisation des AESH",
+   "position": "Formation continue et concours de titularisation des AESH, fusion des cursus AESH/éducateurs, nationalisation des IME, dépistage des troubles dys, classes délocalisées, notifications provisoires.",
+   "mesures": [
+    "branco-les-ruches-525",
+    "branco-les-ruches-528",
+    "branco-les-ruches-529",
+    "branco-les-ruches-530",
+    "branco-les-ruches-536",
+    "branco-les-ruches-537",
+    "branco-les-ruches-538"
+   ]
+  },
+  {
+   "sujet": "scolarite-handicap",
+   "candidat": "lassalle-resistons",
+   "valeur": "Statut et revalorisation des AESH",
+   "position": "Former et revaloriser les AESH (temps pleins à 24 h, 1 700 € net), formation des enseignants, renforcer RASED et classes ULIS.",
+   "mesures": [
+    "lassalle-resistons-053",
+    "lassalle-resistons-054",
+    "lassalle-resistons-103"
+   ]
+  },
+  {
+   "sujet": "scolarite-handicap",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Accueil des élèves handicapés en classe",
+   "position": "Permettre simplement la présence d'enfants et d'adultes en situation de handicap dans les classes de tout niveau.",
+   "mesures": [
+    "tinland-republique-citoyenne-322"
+   ]
+  },
+  {
+   "sujet": "scolarite-handicap",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Enseignants référents et personnels pérennes",
+   "position": "Renforce l'école inclusive avec un enseignant référent formé pilotant l'inclusion et le déploiement des AESH, et des enseignants spécialisés et personnels pérennes, formés et reconnus.",
+   "mesures": [
+    "villepin-la-france-humaniste-160",
+    "villepin-la-france-humaniste-274"
+   ]
+  },
+  {
+   "sujet": "emploi-handicap",
+   "candidat": "melenchon-lfi",
+   "valeur": "Statut de salarié en ESAT et insertion",
+   "position": "Insertion pleine dans le travail (financement pérenne, inspecteurs formés), statut de salarié pour les travailleurs d'ESAT, réadaptation et aménagements de poste.",
+   "mesures": [
+    "melenchon-lfi-1208",
+    "melenchon-lfi-395",
+    "melenchon-lfi-396"
+   ]
+  },
+  {
+   "sujet": "emploi-handicap",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Renforcer l'inclusion",
+   "position": "Renforcer l'inclusion des travailleurs handicapés.",
+   "mesures": [
+    "glucksmann-place-publique-ps-147"
+   ]
+  },
+  {
+   "sujet": "emploi-handicap",
+   "candidat": "roussel-pcf",
+   "valeur": "Durcir l'obligation d'emploi",
+   "position": "Durcir les obligations des employeurs (quota de 6 %, autour de 3,5 % aujourd'hui) avec sanctions accrues et accompagnement des PME, aides conditionnées, statut de salarié plein pour les ESAT.",
+   "mesures": [
+    "roussel-pcf-161",
+    "roussel-pcf-163",
+    "roussel-pcf-165"
+   ]
+  },
+  {
+   "sujet": "emploi-handicap",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Durcir l'obligation d'emploi",
+   "position": "Soutenir l'aménagement des postes, augmenter les sanctions de l'obligation d'emploi de 6 %, droits à la formation, contraindre les ESAT à respecter le droit du travail.",
+   "mesures": [
+    "tondelier-les-ecologistes-590",
+    "tondelier-les-ecologistes-591"
+   ]
+  },
+  {
+   "sujet": "emploi-handicap",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Statut adapté ou emploi sur mesure",
+   "position": "Statut adapté et accompagnement vers un emploi sur mesure ou une indemnité spéciale.",
+   "mesures": [
+    "becht-sans-etiquette-091"
+   ]
+  },
+  {
+   "sujet": "emploi-handicap",
+   "candidat": "philippe-horizons",
+   "valeur": "Cumul AAH-revenus pendant un an",
+   "position": "Permet le cumul intégral de l'AAH et des revenus du travail pendant un an après la reprise d'un emploi, contre 6 mois aujourd'hui.",
+   "mesures": [
+    "philippe-horizons-260"
+   ]
+  },
+  {
+   "sujet": "emploi-handicap",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Exonération de cotisations à l'embauche",
+   "position": "Exonération de cotisations patronales pendant deux ans pour l'embauche d'un travailleur handicapé avec incapacité supérieure à 50 %.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-092"
+   ]
+  },
+  {
+   "sujet": "emploi-handicap",
+   "candidat": "asselineau-upr",
+   "valeur": "Durcir l'obligation d'emploi",
+   "position": "Pérenniser l'aide à l'embauche pour la durée du quinquennat et porter à 7 % les emplois réservés dans les entreprises de plus de 500 salariés.",
+   "mesures": [
+    "asselineau-upr-143",
+    "asselineau-upr-144"
+   ]
+  },
+  {
+   "sujet": "emploi-handicap",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Durcir l'obligation d'emploi",
+   "position": "Faire respecter l'emploi des personnes handicapées et taxer très fortement les entreprises qui ne le font pas ; accessibilité du travail.",
+   "mesures": [
+    "tinland-republique-citoyenne-200",
+    "tinland-republique-citoyenne-323"
+   ]
+  },
+  {
+   "sujet": "handicap-droits",
+   "candidat": "melenchon-lfi",
+   "valeur": "Droits effectifs et désinstitutionnalisation",
+   "position": "Objectif de désinstitutionnalisation, moyens accrus pour les MDPH, financement du médico-social à la dotation globale, dispositifs médicaux pris en charge par la Sécu.",
+   "mesures": [
+    "melenchon-lfi-1185",
+    "melenchon-lfi-392",
+    "melenchon-lfi-394",
+    "melenchon-lfi-405"
+   ]
+  },
+  {
+   "sujet": "handicap-droits",
+   "candidat": "bouamrane-ps-dissident",
+   "valeur": "Grande cause : protection et accès aux droits",
+   "position": "Protéger les personnes en situation de handicap.",
+   "mesures": [
+    "bouamrane-ps-dissident-017"
+   ]
+  },
+  {
+   "sujet": "handicap-droits",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Interlocuteur unique et MDPH renforcées",
+   "position": "Parcours unifiés avec un référent social unique garant de la continuité des droits, et intégration des personnes concernées aux politiques publiques.",
+   "mesures": [
+    "glucksmann-place-publique-ps-215",
+    "glucksmann-place-publique-ps-217"
+   ]
+  },
+  {
+   "sujet": "handicap-droits",
+   "candidat": "roussel-pcf",
+   "valeur": "Service public de la vie autonome",
+   "position": "Service public de la vie autonome, définition du handicap alignée sur la Convention de l'ONU, convention citoyenne des personnes handicapées, réforme du CNCPH.",
+   "mesures": [
+    "roussel-pcf-156",
+    "roussel-pcf-157",
+    "roussel-pcf-158",
+    "roussel-pcf-159"
+   ]
+  },
+  {
+   "sujet": "handicap-droits",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Droits effectifs et désinstitutionnalisation",
+   "position": "Transcrire la Convention de l'ONU, échéancier de désinstitutionnalisation, délai de 3 mois pour l'AAH, représentation décisionnaire, sanction des refus de soins, réforme des tutelles, droit à la vie affective.",
+   "mesures": [
+    "tondelier-les-ecologistes-579",
+    "tondelier-les-ecologistes-582",
+    "tondelier-les-ecologistes-583",
+    "tondelier-les-ecologistes-584",
+    "tondelier-les-ecologistes-588",
+    "tondelier-les-ecologistes-589",
+    "tondelier-les-ecologistes-592",
+    "tondelier-les-ecologistes-593"
+   ]
+  },
+  {
+   "sujet": "handicap-droits",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Interlocuteur unique et MDPH renforcées",
+   "position": "Renforcer les MDPH pour traiter les dossiers plus vite, prolonger la prise en charge des jeunes, favoriser l'inclusion par le sport.",
+   "mesures": [
+    "becht-sans-etiquette-073",
+    "becht-sans-etiquette-084",
+    "becht-sans-etiquette-285"
+   ]
+  },
+  {
+   "sujet": "handicap-droits",
+   "candidat": "philippe-horizons",
+   "valeur": "Solution d'accompagnement garantie pour chacun",
+   "position": "Garantit une solution d'accompagnement à chaque enfant et adulte handicapé, met fin aux listes d'attente en IME, exige une réponse MDPH sous 2 mois et une décision sous 3 mois, et crée 100 000 logements en habitat partagé et inclusif d'ici 2035.",
+   "mesures": [
+    "philippe-horizons-256",
+    "philippe-horizons-257",
+    "philippe-horizons-261",
+    "philippe-horizons-263"
+   ]
+  },
+  {
+   "sujet": "handicap-droits",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Grande cause : protection et accès aux droits",
+   "position": "Faire du handicap une grande cause nationale (3 Md€ par an) et accorder une part fiscale complète aux familles d'un enfant handicapé.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-088",
+    "dupont-aignan-debout-la-france-091"
+   ]
+  },
+  {
+   "sujet": "handicap-droits",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Interlocuteur unique et MDPH renforcées",
+   "position": "Droit acquis permanent sans renouvellement et suppression de la présence physique en mairie pour les personnes lourdement handicapées.",
+   "mesures": [
+    "lisnard-nouvelle-energie-279",
+    "lisnard-nouvelle-energie-299"
+   ]
+  },
+  {
+   "sujet": "handicap-droits",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Interlocuteur unique et MDPH renforcées",
+   "position": "Une seule porte d'entrée et un seul interlocuteur, notifications valables pour un cycle scolaire, nouvelles places d'établissements dédiés (notamment pour éviter la Belgique).",
+   "mesures": [
+    "retailleau-les-republicains-474",
+    "retailleau-les-republicains-477"
+   ]
+  },
+  {
+   "sujet": "handicap-droits",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Renforcer l'accompagnement et les soins",
+   "position": "Revaloriser les métiers de l'accompagnement, renforcer la santé mentale, crèches adaptées, unités en maison de retraite, soutien aux aidants, contrôle du placement des enfants, refus de l'incitation à l'euthanasie.",
+   "mesures": [
+    "philippot-les-patriotes-056",
+    "philippot-les-patriotes-057",
+    "philippot-les-patriotes-058",
+    "philippot-les-patriotes-059",
+    "philippot-les-patriotes-060",
+    "philippot-les-patriotes-061",
+    "philippot-les-patriotes-062"
+   ]
+  },
+  {
+   "sujet": "handicap-droits",
+   "candidat": "branco-les-ruches",
+   "valeur": "Interlocuteur unique et MDPH renforcées",
+   "position": "Recentraliser la politique du handicap avec guichet unique, étatiser EHPAD, IME et structures, simplification bureaucratique, contrôle quinquennal par commission citoyenne, financements des CRA, encadrement des tarifs du matériel.",
+   "mesures": [
+    "branco-les-ruches-503",
+    "branco-les-ruches-524",
+    "branco-les-ruches-526",
+    "branco-les-ruches-527",
+    "branco-les-ruches-528",
+    "branco-les-ruches-531",
+    "branco-les-ruches-532",
+    "branco-les-ruches-534",
+    "branco-les-ruches-539"
+   ]
+  },
+  {
+   "sujet": "handicap-droits",
+   "candidat": "lassalle-resistons",
+   "valeur": "Interlocuteur unique et MDPH renforcées",
+   "position": "Restructurer les MDPH pour réduire les délais, supprimer les seuils d'âge de la PCH, définir une politique des handicaps y compris non visibles.",
+   "mesures": [
+    "lassalle-resistons-099",
+    "lassalle-resistons-100",
+    "lassalle-resistons-102"
+   ]
+  },
+  {
+   "sujet": "handicap-droits",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Interlocuteur unique et MDPH renforcées",
+   "position": "Sauver les MDPH (dossiers dans les temps), PCH prise en charge par l'État, maisons d'accueil pour autistes.",
+   "mesures": [
+    "tinland-republique-citoyenne-321",
+    "tinland-republique-citoyenne-325",
+    "tinland-republique-citoyenne-379"
+   ]
+  },
+  {
+   "sujet": "handicap-droits",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Accès effectif aux droits",
+   "position": "Garantit un accès effectif aux droits des personnes handicapées, avec un référent personnel permanent et une prestation de compensation refondue sans barrière d'âge de 60 ans.",
+   "mesures": [
+    "villepin-la-france-humaniste-220",
+    "villepin-la-france-humaniste-149",
+    "villepin-la-france-humaniste-158"
+   ]
+  },
+  {
+   "sujet": "climat",
+   "candidat": "melenchon-lfi",
+   "valeur": "Plans canicule pour les personnes vulnérables",
+   "position": "Mieux protéger les personnes vulnérables aux fortes chaleurs (troubles psychiques, handicap) dans plans canicule, prévention et formation.",
+   "mesures": [
+    "melenchon-lfi-1214"
+   ]
+  },
+  {
+   "sujet": "climat",
+   "candidat": "batho-generation-ecologie",
+   "valeur": "Sécurité sociale climatique",
+   "position": "Engager la création d'une sécurité sociale climatique face aux inégalités liées aux dommages des catastrophes.",
+   "mesures": [
+    "batho-generation-ecologie-036"
+   ]
+  },
+  {
+   "sujet": "climat",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Climatiser les lieux accueillant des publics fragiles",
+   "position": "Climatisation des lieux sensibles (2 Md€ en 2027, dont 0,6 Md€ pour les Ehpad), veille et visites des personnes isolées, ouverture des piscines, location de climatiseurs (0,9 Md€ chacun).",
+   "mesures": [
+    "mikolajczak-equinoxe-094",
+    "mikolajczak-equinoxe-100",
+    "mikolajczak-equinoxe-101",
+    "mikolajczak-equinoxe-102"
+   ]
+  },
+  {
+   "sujet": "climat",
+   "candidat": "ruffin-debout",
+   "valeur": "Sécurité sociale climatique",
+   "position": "Bases d'une Sécurité climatique, programme de solidarité climatique, sanctuaires de fraîcheur, incendies extrêmes en CatNat, consultations psychologiques gratuites, Fonds Barnier à 1 Md€ en 2027.",
+   "mesures": [
+    "ruffin-debout-167",
+    "ruffin-debout-173",
+    "ruffin-debout-228",
+    "ruffin-debout-493",
+    "ruffin-debout-530",
+    "ruffin-debout-531",
+    "ruffin-debout-536",
+    "ruffin-debout-543"
+   ]
+  },
+  {
+   "sujet": "climat",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Sécurité sociale climatique",
+   "position": "Caisse nationale de sécurité climatique remplaçant la garantie Cat-Nat par une cotisation obligatoire, et congé climatique de 5 jours par an.",
+   "mesures": [
+    "tondelier-les-ecologistes-043",
+    "tondelier-les-ecologistes-132"
+   ]
+  },
+  {
+   "sujet": "climat",
+   "candidat": "attal-renaissance",
+   "valeur": "Climatiser les lieux accueillant des publics fragiles",
+   "position": "Plan d'urgence de climatisation des établissements scolaires et médico-sociaux, isolation et rafraîchissement des bâtiments des publics fragiles.",
+   "mesures": [
+    "attal-renaissance-074",
+    "attal-renaissance-096"
+   ]
+  },
+  {
+   "sujet": "climat",
+   "candidat": "philippe-horizons",
+   "valeur": "Climatiser les lieux accueillant des publics fragiles",
+   "position": "Climatiser massivement crèches, écoles, EHPAD et logements sociaux.",
+   "mesures": [
+    "philippe-horizons-237"
+   ]
+  },
+  {
+   "sujet": "climat",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Renforcer l'assurance climatique",
+   "position": "Renforcer et simplifier l'assurance multirisque climatique et la mutualisation des risques.",
+   "mesures": [
+    "retailleau-les-republicains-199"
+   ]
+  },
+  {
+   "sujet": "climat",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Résilience sociale avec associations",
+   "position": "Articule les associations d'aide aux personnes vulnérables aux plans de résilience civique et sociale, avec cartographie des vulnérabilités relationnelles ; les crédits d'adaptation au changement climatique financent les réseaux de voisinage dans les territoires exposés.",
+   "mesures": [
+    "villepin-la-france-humaniste-201"
+   ]
+  },
+  {
+   "sujet": "protection-enfance",
+   "candidat": "melenchon-lfi",
+   "valeur": "Accompagnement jusqu'à 25 ans",
+   "position": "Accompagner socialement et financièrement jusqu'à 25 ans les jeunes sortant de l'ASE.",
+   "mesures": [
+    "melenchon-lfi-365"
+   ]
+  },
+  {
+   "sujet": "protection-enfance",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Financer les départements",
+   "position": "1 Md€ supplémentaire pour les départements : places d'accueil (0,4), éducateurs et assistants familiaux (0,4), jeunes majeurs (0,2).",
+   "mesures": [
+    "mikolajczak-equinoxe-059"
+   ]
+  },
+  {
+   "sujet": "protection-enfance",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Accompagnement jusqu'à 25 ans",
+   "position": "Zéro hôtel pour les enfants placés, prise en charge obligatoire jusqu'à 25 ans, pécule des allocations de rentrée garanti, abolition de l'obligation alimentaire en cas de défaillance parentale.",
+   "mesures": [
+    "tondelier-les-ecologistes-543",
+    "tondelier-les-ecologistes-544"
+   ]
+  },
+  {
+   "sujet": "protection-enfance",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Accompagnement jusqu'à 25 ans",
+   "position": "Prolonger l'aide sociale à l'enfance jusqu'à 25 ans au lieu de 18 ans.",
+   "mesures": [
+    "becht-sans-etiquette-072"
+   ]
+  },
+  {
+   "sujet": "protection-enfance",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Accompagnement vers l'autonomie",
+   "position": "Solution de logement, suivi éducatif et sanitaire et parcours de formation ou d'insertion pour chaque sortant de l'ASE ; contrôle du placement des enfants handicapés issus de milieux fragiles.",
+   "mesures": [
+    "philippot-les-patriotes-043",
+    "philippot-les-patriotes-061"
+   ]
+  },
+  {
+   "sujet": "protection-enfance",
+   "candidat": "branco-les-ruches",
+   "valeur": "Accompagnement jusqu'à 25 ans",
+   "position": "Contrôler l'interdiction du placement à l'hôtel et obliger la prise en charge socio-économique jusqu'à 25 ans, notamment par des contrats jeune majeur.",
+   "mesures": [
+    "branco-les-ruches-544"
+   ]
+  },
+  {
+   "sujet": "protection-enfance",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Accompagnement jusqu'à 25 ans",
+   "position": "Crée une allocation d'autonomie pour les jeunes de l'ASE de 18 à 25 ans, fléchée vers logement et formation, avec référent durable, et renforce l'ASE via le recrutement et la certification des familles d'accueil.",
+   "mesures": [
+    "villepin-la-france-humaniste-156",
+    "villepin-la-france-humaniste-155"
+   ]
+  },
+  {
+   "sujet": "fin-de-vie",
+   "candidat": "melenchon-lfi",
+   "valeur": "Développer les soins palliatifs",
+   "position": "Développer soins palliatifs, traitement de la douleur et réadaptation, soutien aux aidants ; Sécurité sociale funéraire, capital-décès automatisé.",
+   "mesures": [
+    "melenchon-lfi-1188",
+    "melenchon-lfi-346"
+   ]
+  },
+  {
+   "sujet": "fin-de-vie",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Légaliser l'aide à mourir",
+   "position": "Adopter les deux lois sur la fin de vie (soins palliatifs universels et aide active à mourir), service public laïc des obsèques, coopératives funéraires, accompagnement du deuil.",
+   "mesures": [
+    "tondelier-les-ecologistes-519",
+    "tondelier-les-ecologistes-520",
+    "tondelier-les-ecologistes-521",
+    "tondelier-les-ecologistes-523"
+   ]
+  },
+  {
+   "sujet": "fin-de-vie",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Développer les soins palliatifs",
+   "position": "Développer massivement les unités de soins palliatifs, notamment dans les EHPAD.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-364"
+   ]
+  },
+  {
+   "sujet": "fin-de-vie",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Refuser l'incitation à l'euthanasie",
+   "position": "Refuser toute politique d'incitation à l'euthanasie des personnes handicapées, promouvoir le soin.",
+   "mesures": [
+    "philippot-les-patriotes-062"
+   ]
+  },
+  {
+   "sujet": "fin-de-vie",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Développer les soins palliatifs",
+   "position": "Plan national de soins palliatifs avec au moins une unité de soins palliatifs et une maison d'accompagnement par département d'ici 2030, formation des professionnels, et 100 000 places d'EHPAD et logements intermédiaires sur dix ans.",
+   "mesures": [
+    "villepin-la-france-humaniste-174",
+    "villepin-la-france-humaniste-173"
+   ]
+  },
+  {
+   "sujet": "salaires",
+   "candidat": "arthaud-lutte-ouvriere",
+   "valeur": "Augmentation massive et indexation sur les prix",
+   "position": "Augmentation massive (300, 400, 500 €) des salaires, allocations et pensions, indexées sur la hausse réelle des prix.",
+   "mesures": [
+    "arthaud-lutte-ouvriere-001",
+    "arthaud-lutte-ouvriere-002"
+   ]
+  },
+  {
+   "sujet": "salaires",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Augmentation massive et indexation sur les prix",
+   "position": "Indexation des salaires sur l'inflation.",
+   "mesures": [
+    "kazib-revolution-permanente-003"
+   ]
+  },
+  {
+   "sujet": "salaires",
+   "candidat": "labib-npa-revolutionnaires",
+   "valeur": "Augmentation massive et indexation sur les prix",
+   "position": "Augmentation générale de 400 à 500 € des salaires, pensions et allocations, indexés sur les prix ; pas de vie décente sous 2 200 € net.",
+   "mesures": [
+    "labib-npa-revolutionnaires-003",
+    "labib-npa-revolutionnaires-004"
+   ]
+  },
+  {
+   "sujet": "salaires",
+   "candidat": "melenchon-lfi",
+   "valeur": "Augmenter le SMIC",
+   "position": "SMIC à 1 700 € net immédiatement, conférence nationale sur les salaires déclinée par branche, échelle mobile des salaires temporaire.",
+   "mesures": [
+    "melenchon-lfi-008",
+    "melenchon-lfi-009",
+    "melenchon-lfi-1095"
+   ]
+  },
+  {
+   "sujet": "salaires",
+   "candidat": "ruffin-debout",
+   "valeur": "Statut des travailleurs essentiels",
+   "position": "Statut des travailleurs essentiels avec un revenu digne du service rendu, sans tout renvoyer à la négociation collective.",
+   "mesures": [
+    "ruffin-debout-001"
+   ]
+  },
+  {
+   "sujet": "salaires",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Augmenter le SMIC",
+   "position": "Porter le SMIC à 1 600 € net par mois (au moins 3,6 millions de personnes concernées).",
+   "mesures": [
+    "tinland-republique-citoyenne-203"
+   ]
+  },
+  {
+   "sujet": "statuts-protection",
+   "candidat": "melenchon-lfi",
+   "valeur": "Continuité de revenus et droits sociaux",
+   "position": "Sécurité sociale professionnelle aux droits portables, droits sociaux et continuité de revenus pour artistes-auteurs, extension du régime des intermittents, retraite agricole digne, statut d'employeur-salarié.",
+   "mesures": [
+    "melenchon-lfi-201",
+    "melenchon-lfi-282",
+    "melenchon-lfi-347",
+    "melenchon-lfi-608",
+    "melenchon-lfi-609"
+   ]
+  },
+  {
+   "sujet": "statuts-protection",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Continuité de revenus et droits sociaux",
+   "position": "Loi renforçant le statut des artistes-auteurs avec continuité de revenus et droits sociaux adaptés.",
+   "mesures": [
+    "glucksmann-place-publique-ps-280"
+   ]
+  },
+  {
+   "sujet": "statuts-protection",
+   "candidat": "roussel-pcf",
+   "valeur": "Contrat de travail pour les livreurs",
+   "position": "Accès à un vrai contrat de travail pour les livreurs des plateformes.",
+   "mesures": [
+    "roussel-pcf-027"
+   ]
+  },
+  {
+   "sujet": "statuts-protection",
+   "candidat": "ruffin-debout",
+   "valeur": "Statuts de travailleurs essentiels et de bénévole",
+   "position": "Statut des travailleurs essentiels avec revenu digne (7 millions de personnes) et statut du bénévolat avec protection sociale partielle et trimestres de retraite.",
+   "mesures": [
+    "ruffin-debout-001",
+    "ruffin-debout-076"
+   ]
+  },
+  {
+   "sujet": "statuts-protection",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Continuité de revenus et droits sociaux",
+   "position": "Assurance-chômage des artistes-auteurs (+5 % de cotisation des diffuseurs), préservation du régime des intermittents, sécurité sociale professionnelle, protection du monde agricole et rapprochement MSA/régime général.",
+   "mesures": [
+    "tondelier-les-ecologistes-119",
+    "tondelier-les-ecologistes-127",
+    "tondelier-les-ecologistes-342"
+   ]
+  },
+  {
+   "sujet": "statuts-protection",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Aligner la retraite agricole",
+   "position": "Aligner les régimes de retraite agricole sur le régime général pour une retraite égale au minimum vieillesse.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-319"
+   ]
+  },
+  {
+   "sujet": "statuts-protection",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Réformer la MSA et créer un statut de co-entrepreneur",
+   "position": "Réforme de la MSA sans alourdir les prélèvements, et statut de co-entrepreneur pour les dirigeants salariés au-delà de 100 000 € bruts avec assurance chômage d'indépendant portable.",
+   "mesures": [
+    "retailleau-les-republicains-213",
+    "retailleau-les-republicains-376"
+   ]
+  },
+  {
+   "sujet": "statuts-protection",
+   "candidat": "branco-les-ruches",
+   "valeur": "Statut social unique des actifs",
+   "position": "Unifier les statuts d'indépendants et salariés, rattacher les droits à la personne, aligner les droits assurantiels agricoles sur le régime général, minimum vital pour toute fonction agricole non industrielle.",
+   "mesures": [
+    "branco-les-ruches-334",
+    "branco-les-ruches-335",
+    "branco-les-ruches-573",
+    "branco-les-ruches-574"
+   ]
+  },
+  {
+   "sujet": "statuts-protection",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Refonte du RSI",
+   "position": "Refonte totale du RSI pour améliorer la compétitivité des entreprises.",
+   "mesures": [
+    "tinland-republique-citoyenne-092"
+   ]
+  },
+  {
+   "sujet": "statuts-protection",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Statut des artistes avec revenu garanti",
+   "position": "Crée un statut des artistes garantissant 1 000 € par mois et des droits, dans le cadre de chambres des artistes départementales, régionales et nationales élues.",
+   "mesures": [
+    "villepin-la-france-humaniste-315"
+   ]
+  },
+  {
+   "sujet": "maladies-pro",
+   "candidat": "melenchon-lfi",
+   "valeur": "Mieux reconnaître et indemniser",
+   "position": "Accompagnement des victimes, démarches de reconnaissance facilitées avec expertise indépendante, prévention de la sous-déclaration, réadaptation, fonds d'indemnisation pour le chlordécone.",
+   "mesures": [
+    "melenchon-lfi-1203",
+    "melenchon-lfi-1204",
+    "melenchon-lfi-1208",
+    "melenchon-lfi-637"
+   ]
+  },
+  {
+   "sujet": "maladies-pro",
+   "candidat": "roussel-pcf",
+   "valeur": "Mieux reconnaître et indemniser",
+   "position": "Recensement centralisé, meilleure reconnaissance des maladies professionnelles, indemnisation vers la réparation intégrale du préjudice.",
+   "mesures": [
+    "roussel-pcf-338",
+    "roussel-pcf-341",
+    "roussel-pcf-343"
+   ]
+  },
+  {
+   "sujet": "mayotte",
+   "candidat": "melenchon-lfi",
+   "valeur": "Aligner sur l'Hexagone",
+   "position": "Aligner les prestations sociales et le droit du travail à Mayotte sur l'Hexagone.",
+   "mesures": [
+    "melenchon-lfi-909"
+   ]
+  },
+  {
+   "sujet": "mayotte",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Aligner sur l'Hexagone",
+   "position": "Étendre l'AME à Mayotte et aligner les niveaux du RSA et du SMIC sur le reste du pays.",
+   "mesures": [
+    "tondelier-les-ecologistes-636"
+   ]
+  },
+  {
+   "sujet": "services-essentiels",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Gratuité ou baisse des prix des services essentiels",
+   "position": "Gratuité de tous les transports, du téléphone et d'internet ; gel des tarifs des services publics ou gratuité pour les familles modestes.",
+   "mesures": [
+    "kazib-revolution-permanente-042",
+    "kazib-revolution-permanente-043",
+    "kazib-revolution-permanente-061"
+   ]
+  },
+  {
+   "sujet": "services-essentiels",
+   "candidat": "melenchon-lfi",
+   "valeur": "Gratuité ou baisse des prix des services essentiels",
+   "position": "Carburant à 1,70 €/litre par décret, accès minimal gratuit à internet, interdiction des coupures internet/téléphone, baisse du prix des billets de train, aide à la mobilité.",
+   "mesures": [
+    "melenchon-lfi-011",
+    "melenchon-lfi-1101",
+    "melenchon-lfi-143",
+    "melenchon-lfi-152",
+    "melenchon-lfi-737"
+   ]
+  },
+  {
+   "sujet": "services-essentiels",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Ticket climat à tarif unique",
+   "position": "Titre de transport unique à tarif fixe et abordable, d'abord réservé aux jeunes et aux publics précaires.",
+   "mesures": [
+    "glucksmann-place-publique-ps-074"
+   ]
+  },
+  {
+   "sujet": "services-essentiels",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Ticket climat à tarif unique",
+   "position": "Ticket climat mensuel à tarif unique avec gratuité ciblée pour jeunes et ménages précaires (25 % de part modale d'ici 2030), accès gratuit ou abordable à internet pour les plus précaires.",
+   "mesures": [
+    "tondelier-les-ecologistes-035",
+    "tondelier-les-ecologistes-469"
+   ]
+  },
+  {
+   "sujet": "services-essentiels",
+   "candidat": "asselineau-upr",
+   "valeur": "Encadrer les prix du train",
+   "position": "Renforcer l'encadrement des prix des TGV et Intercités.",
+   "mesures": [
+    "asselineau-upr-108"
+   ]
+  },
+  {
+   "sujet": "services-essentiels",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "TVA réduite sur les biens de première nécessité",
+   "position": "TVA d'au plus 5 % sur les biens de première nécessité et d'au plus 50 % sur le luxe.",
+   "mesures": [
+    "tinland-republique-citoyenne-050"
+   ]
+  },
+  {
+   "sujet": "depenses-sociales",
+   "candidat": "attal-renaissance",
+   "valeur": "Réduire ou geler la dépense sociale",
+   "position": "Année blanche pour maîtriser les dépenses sociales, économies sur les arrêts maladie et gel des prestations sociales.",
+   "mesures": [
+    "attal-renaissance-056",
+    "attal-renaissance-139"
+   ]
+  },
+  {
+   "sujet": "depenses-sociales",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Réduire ou geler la dépense sociale",
+   "position": "Près de 20 Md€ d'économies grâce au nouveau modèle social fondé sur la réimplication de chacun.",
+   "mesures": [
+    "becht-sans-etiquette-360"
+   ]
+  },
+  {
+   "sujet": "depenses-sociales",
+   "candidat": "philippe-horizons",
+   "valeur": "Réduire ou geler la dépense sociale",
+   "position": "Baisser la dépense sociale (retraites, assurance chômage, arrêts maladie) et redistribuer une partie des économies en salaire net.",
+   "mesures": [
+    "philippe-horizons-128"
+   ]
+  },
+  {
+   "sujet": "depenses-sociales",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Réduire ou geler la dépense sociale",
+   "position": "Fusion régionale des caisses (1,5 Md€) et discipline de performance avec non-remplacement d'un départ sur deux (1,1 Md€).",
+   "mesures": [
+    "retailleau-les-republicains-060",
+    "retailleau-les-republicains-061"
+   ]
+  },
+  {
+   "sujet": "depenses-sociales",
+   "candidat": "branco-les-ruches",
+   "valeur": "Réduire ou geler la dépense sociale",
+   "position": "Supprimer les allocations scolaires et le chèque énergie (3 Md€ d'économies annuelles).",
+   "mesures": [
+    "branco-les-ruches-282"
+   ]
+  },
+  {
+   "sujet": "depenses-sociales",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Réduire ou geler la dépense sociale",
+   "position": "Freiner la dépense sociale et l'endettement de la sécurité sociale, ramener France Travail à une agence par région (5 Md€).",
+   "mesures": [
+    "collovati-le-peuple-francais-001",
+    "collovati-le-peuple-francais-131"
+   ]
+  },
+  {
+   "sujet": "depenses-sociales",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Réduire ou geler la dépense sociale",
+   "position": "Budgets à l'équilibre, réduire les prestations sociales, étudier les quelque mille dispositifs d'assistance, ajuster prestations, prélèvements ou retraites par référendum.",
+   "mesures": [
+    "legendre-a-nous-maintenant-007",
+    "legendre-a-nous-maintenant-012",
+    "legendre-a-nous-maintenant-018",
+    "legendre-a-nous-maintenant-044"
+   ]
+  },
+  {
+   "sujet": "victimes",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Accompagnement des victimes",
+   "position": "Renforcer l'accompagnement psychologique et social des victimes (dont du narcotrafic) et de leurs familles, soutenir les associations, bureaux d'aide dans les juridictions, prise en charge des frais de procédure.",
+   "mesures": [
+    "tondelier-les-ecologistes-715",
+    "tondelier-les-ecologistes-796"
+   ]
+  },
+  {
+   "sujet": "victimes",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Renforcer l'hébergement des femmes victimes",
+   "position": "Porter les places d'hébergement d'urgence au niveau des besoins, y compris pour les femmes fuyant un conjoint violent.",
+   "mesures": [
+    "becht-sans-etiquette-074"
+   ]
+  },
+  {
+   "sujet": "victimes",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Renforcer l'hébergement des femmes victimes",
+   "position": "Un centre d'hébergement d'urgence par intercommunalité pour les femmes victimes de violences.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-254"
+   ]
+  },
+  {
+   "sujet": "victimes",
+   "candidat": "branco-les-ruches",
+   "valeur": "Renforcer l'hébergement des femmes victimes",
+   "position": "Étatiser les foyers associatifs d'accompagnement des femmes victimes de violences, avec séjours prolongés et suivi socio-éducatif renforcé.",
+   "mesures": [
+    "branco-les-ruches-562"
+   ]
+  },
+  {
+   "sujet": "victimes",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Accompagnement des victimes",
+   "position": "Service universel de professionnels pluridisciplinaires d'aide aux victimes, harmonisation européenne, information multilingue, numéro gratuit 7j/7, hébergements acceptant les animaux.",
+   "mesures": [
+    "markovic-parti-animaliste-268",
+    "markovic-parti-animaliste-269",
+    "markovic-parti-animaliste-270",
+    "markovic-parti-animaliste-271",
+    "markovic-parti-animaliste-273"
+   ]
+  },
+  {
+   "sujet": "modele-social",
+   "candidat": "melenchon-lfi",
+   "valeur": "État d'urgence sociale",
+   "position": "Dispositif légal d'état d'urgence sociale décrété dès l'arrivée au pouvoir, provisoire et ratifié par le Parlement.",
+   "mesures": [
+    "melenchon-lfi-1093"
+   ]
+  },
+  {
+   "sujet": "modele-social",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Clause d'appauvrissement zéro",
+   "position": "Clause européenne d'appauvrissement zéro : aucune mesure ne doit aggraver les conditions de vie des déciles les plus bas.",
+   "mesures": [
+    "tondelier-les-ecologistes-471"
+   ]
+  },
+  {
+   "sujet": "modele-social",
+   "candidat": "attal-renaissance",
+   "valeur": "Réformer pour inciter à l'activité",
+   "position": "Réformer le modèle social pour inciter à l'activité et réduire son coût budgétaire, en agissant d'abord sur la dépense sociale.",
+   "mesures": [
+    "attal-renaissance-002"
+   ]
+  },
+  {
+   "sujet": "modele-social",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Contrat universel et réciprocité",
+   "position": "Protection de la naissance à la mort pour tout résident régulier (« contrat universel »), réciprocité (pas de protection sans contribution), récapitulatif annuel des prélèvements et prestations.",
+   "mesures": [
+    "becht-sans-etiquette-062",
+    "becht-sans-etiquette-063",
+    "becht-sans-etiquette-259"
+   ]
+  },
+  {
+   "sujet": "modele-social",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Rétablir l'État-providence",
+   "position": "Supprimer les réformes récentes sur le chômage, les lits d'hôpital et le remboursement des médicaments.",
+   "mesures": [
+    "philippot-les-patriotes-035"
+   ]
+  },
+  {
+   "sujet": "modele-social",
+   "candidat": "lassalle-resistons",
+   "valeur": "Nouveau contrat social",
+   "position": "Convoquer un Conseil national de la résistance pour élaborer un nouveau contrat social.",
+   "mesures": [
+    "lassalle-resistons-007"
+   ]
+  },
+  {
+   "sujet": "modele-social",
+   "candidat": "rohou-mei",
+   "valeur": "Quatre égalités fondamentales",
+   "position": "Garantir l'égalité d'accès aux soins, à une alimentation de qualité, à l'école et au logement, sans ignorer la nécessité de contenir les dépenses.",
+   "mesures": [
+    "rohou-mei-008"
+   ]
+  },
+  {
+   "sujet": "modele-social",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Éradiquer la pauvreté",
+   "position": "Grand plan d'urgence nationale pour éradiquer la pauvreté dès avril 2027.",
+   "mesures": [
+    "tinland-republique-citoyenne-199"
+   ]
+  },
+  {
+   "sujet": "modele-social",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Chantiers présidentiels et loi-cadre contre la pauvreté",
+   "position": "Installe cinq chantiers présidentiels dont la lutte contre la grande pauvreté, avec équipes territoriales et loi-cadre contre la pauvreté, et une sécurité sociale professionnelle avec revenu de transition jusqu'à deux ans.",
+   "mesures": [
+    "villepin-la-france-humaniste-015",
+    "villepin-la-france-humaniste-151",
+    "villepin-la-france-humaniste-153",
+    "villepin-la-france-humaniste-182"
+   ]
+  },
+  {
+   "sujet": "participation",
+   "candidat": "melenchon-lfi",
+   "valeur": "Associer les personnes concernées",
+   "position": "Construire le plan de lutte contre la pauvreté avec les personnes concernées, associations, professionnels et chercheurs ; évaluation partagée du non-recours animée par la DREES.",
+   "mesures": [
+    "melenchon-lfi-1108",
+    "melenchon-lfi-1112"
+   ]
+  },
+  {
+   "sujet": "participation",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Associer les personnes concernées",
+   "position": "Mieux associer les personnes en pauvreté à la conception et à l'évaluation des politiques, renforcer le CNLE et les associations.",
+   "mesures": [
+    "tondelier-les-ecologistes-456"
+   ]
+  },
+  {
+   "sujet": "participation",
+   "candidat": "rohou-mei",
+   "valeur": "Associer les usagers",
+   "position": "Introduire les usagers (associations de chômeurs, de patients) dans les conseils d'administration des assurances sociales.",
+   "mesures": [
+    "rohou-mei-070"
+   ]
+  },
+  {
+   "sujet": "participation",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Associer les personnes concernées",
+   "position": "Adopte une loi-cadre contre la pauvreté avec accompagnement global construit avec les personnes concernées, et évalue chaque politique selon ses effets sur les 10 % les plus pauvres.",
+   "mesures": [
+    "villepin-la-france-humaniste-153"
+   ]
+  },
+  {
+   "sujet": "aide-juridictionnelle",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Améliorer l'aide juridictionnelle",
+   "position": "L'ouvrir aux phases de pré-contentieux et augmenter ses moyens.",
+   "mesures": [
+    "tondelier-les-ecologistes-718"
+   ]
+  },
+  {
+   "sujet": "aide-juridictionnelle",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Améliorer l'aide juridictionnelle",
+   "position": "Revaloriser l'aide juridictionnelle.",
+   "mesures": [
+    "becht-sans-etiquette-171"
+   ]
+  },
+  {
+   "sujet": "aide-juridictionnelle",
+   "candidat": "lassalle-resistons",
+   "valeur": "Améliorer l'aide juridictionnelle",
+   "position": "Améliorer le dispositif de l'aide juridictionnelle.",
+   "mesures": [
+    "lassalle-resistons-134"
+   ]
+  }
+ ]
+}

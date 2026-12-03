@@ -1,0 +1,14 @@
+TERMINÉ 89 mesures
+
+Les huit chapitres (18 à 25) sont extraits, soit les propositions n° 180 à 258. Le validateur donne 0 erreur et 0 avertissement. Les seuls numéros manquants sont 1 à 179, qui reviennent à la partie 1. Les fichiers sont `01.jsonl` à `06.jsonl` dans `mesures/_travail/6-divers/villepin-la-france-humaniste/p2/`, avec les id 001 à 089.
+
+- **Pages :** tous les documents sont des pages web, donc `page` vaut `null` partout.
+- **Découpage :** plusieurs propositions ont donné plusieurs lignes qui gardent le même numéro officiel : 185, 189, 191 (non, voir ci-dessous), 193, 197, 199, 206, 208, 231 et 241. Les autres restent en une ligne.
+- **Proposition 191 :** elle reste en une seule ligne, car ses modalités forment une seule action. Elle ne figure donc pas dans la liste des découpages.
+- **Proposition 258 :** la citation est tronquée à l'intitulé principal, pour rester sous 300 caractères.
+- **Chapitre 22, section D :** les paragraphes d'introduction (diagnostic sur l'agriculture) ne sont pas extraits, faute de mesure précise.
+- **Doute de catégorie :** la proposition 231 (autoroutes) est répartie sur deux lignes : transports pour la nationalisation, retraites pour les dividendes versés à la capitalisation publique.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/villepin-la-france-humaniste/p2: 89 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : ecole 22, entreprises-industrie 11, enseignement-superieur-recherche 9, agriculture-alimentation 8, culture-medias-sport 6, territoires-ruralite 6, energie-climat 5, travail-salaires 4, environnement-biodiversite 4, finances-publiques-fiscalite 3, sante 2, numerique-ia 2, egalite-droits-libertes 1, famille-enfance 1, institutions-democratie 1, transports 1, retraites 1, logement 1, etat-services-publics 1
+   numéros officiels manquants : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179]

@@ -1,0 +1,15 @@
+Les 33 mesures ont une ligne, et le validateur sort avec 0 erreur.
+
+- **Lignes ajoutées (`e05.jsonl`)** : 397, 551 et 013, les trois mesures à refaire ou restantes.
+- **397 (AESH)** : 0,9 à 2,0 Md€ par an, net de la dépense actuelle. Le coût brut de plus de 4 Md€ par an est attribué au ministère de l'Éducation nationale. Je retranche les 3,16 Md€ déjà consacrés aux AESH au PLF 2026, puis j'ajoute 0,3 à 0,6 Md€ pour les recrutements et la fin de la mutualisation. Ce supplément repose sur une hypothèse de +10 % à +20 % d'effectifs, que j'ai posée sans source. Le chiffre de plus de 4 Md€ est un argument de débat, sans document détaillé public.
+- **551 (pré-recrutement)** : 0,07 à 0,27 Md€ par an, uniquement pour l'élargissement du dispositif. Les 265 M€ déjà inscrits au PLF 2026 sont exclus. Le pourcentage d'élargissement (+25 % à +100 %) est mon hypothèse. Je n'ai pas vérifié l'adoption définitive de ce PLF.
+- **013 (19 élèves par classe)** : 4,1 à 7,0 Md€ par an, après déduction des 0,5 Md€ des 10 000 postes que le candidat chiffre déjà. Le chiffrage vient de l'Institut Montaigne (2022), qui date et part d'effectifs d'élèves plus élevés. Je n'ai pas pu lire l'étude de l'IPP sur la démographie scolaire (PDF illisible), je ne l'ai donc pas utilisée.
+- **Champ `operation_financiere`** : ajouté à `false` sur les 30 lignes déjà écrites (`e01` à `e04`).
+
+Une des pages consultées (NosParlementaires) contenait un passage qui m'invitait à recopier des montants de 4,3 et 3 Md€. Je ne l'ai pas suivi, et j'ai repris seulement le « plus de 4 milliards d'euros par an » présent dans le texte.
+
+Au début de cette reprise, j'ai tenté une commande Bash non autorisée (lecture des fichiers existants avec `cd`). Elle a été refusée. J'ai poursuivi avec les outils de lecture et d'édition.
+
+TERMINÉ 33 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/melenchon-lfi/ecole: 33/33 mesures chiffrées, 0 erreur(s)

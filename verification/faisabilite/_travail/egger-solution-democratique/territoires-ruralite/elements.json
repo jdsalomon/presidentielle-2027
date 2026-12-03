@@ -1,0 +1,21 @@
+{
+ "unite": "egger-solution-democratique/territoires-ruralite",
+ "a_examiner": [
+  {
+   "ref": "territoires-ruralite/echelons",
+   "position": "Réunir dès la première année les maires de France pour élaborer avec eux les réformes territoriales, avec attention aux zones rurales et périphériques."
+  },
+  {
+   "ref": "territoires-ruralite/democratie",
+   "position": "Réunir la société civile pour préparer référendum obligatoire sur les budgets, référendum veto sur lois et traités, accès aux élus et décisions plus locales."
+  },
+  {
+   "ref": "territoires-ruralite/maires",
+   "position": "Réunir dès la première année les maires de France pour élaborer des réformes territoriales avec eux."
+  },
+  {
+   "ref": "territoires-ruralite/gouv-educ",
+   "position": "Faire de l'éducation un thème prioritaire de la consultation des élus locaux pour répartir les responsabilités."
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+bloc,candidat,parti,declaration,statut_programme,resume,dossier
+extreme-gauche,Nathalie Arthaud,Lutte ouvrière,déclarée,PARTIEL,Brochure de campagne (juin 2026) + dépliant (nov 2026) ; LO ne publie pas de programme à proprement parler,programmes/1-extreme-gauche/arthaud-lutte-ouvriere
+extreme-gauche,Anasse Kazib,Révolution permanente,déclaré,PARTIEL,6 axes + premier dépliant ; programme 2027 « en cours d'élaboration » ; programme 2022 en référence,programmes/1-extreme-gauche/kazib-revolution-permanente
+extreme-gauche,Selma Labib,NPA-Révolutionnaires,déclarée,PARTIEL,Tract de campagne 4 p. (sept 2026) + communiqué de candidature,programmes/1-extreme-gauche/labib-npa-revolutionnaires
+extreme-gauche,Jean-Luc Mélenchon,La France insoumise,déclaré,COMPLET,"L'Avenir en commun, édition 2026 : 1 069 mesures, texte intégral en ligne (intro + 6 parties, 23 chapitres) + chiffrage des comptes publics + plans thématiques",programmes/1-extreme-gauche/melenchon-lfi
+gauche,Raphaël Glucksmann,Place publique / PS,déclaré (vainqueur primaire PS),PARTIEL,"Projet Place publique Acte I (juin 2025, avant la campagne) + livret « Révolution écologique, 100 jours » (nov 2026)",programmes/2-gauche/glucksmann-place-publique-ps
+gauche,Marine Tondelier,Les Écologistes,déclarée (incertaine : vote des adhérents 10-13 déc),COMPLET,"« Pour une prospérité écologique », 208 p. (juillet 2026), 4 chapitres",programmes/2-gauche/tondelier-les-ecologistes
+gauche,Fabien Roussel,PCF,déclaré,PARTIEL,Base commune du 40e congrès + 6 Cahiers des jours heureux + Plan jeunesse 2027-2032 ; pas de programme 2027 complet,programmes/2-gauche/roussel-pcf
+gauche,François Ruffin,Debout !,"retiré (21 nov 2026, sans soutenir personne)",PARTIEL,11 cahiers de campagne thématiques + 3 plans d'action ; pas de document unique,programmes/2-gauche/ruffin-debout
+gauche,Antoine Mikolajczak,Équinoxe,déclaré,PARTIEL,Programme synthétique (12 mesures clés) + contre-budget 2027 + manifeste ; programme complet annoncé,programmes/2-gauche/mikolajczak-equinoxe
+gauche,Delphine Batho,Génération écologie,déclarée,PARTIEL,4 priorités « République terrestre » (pages web),programmes/2-gauche/batho-generation-ecologie
+gauche,Karim Bouamrane,PS (dissident hors primaire),déclaré,PARTIEL,"Manifeste en 5 axes, sans liste de mesures",programmes/2-gauche/bouamrane-ps-dissident
+gauche,Bernard Cazeneuve,La Convention,"déclaré (Le Figaro 28 avr. 2026, confirmé en juillet), hors primaire PS",PARTIEL,"« Lettre aux Français — Tenir la promesse de la France » (86 p., juillet 2026) + synthèse des mesures (8 p.) ; trois chantiers : services publics, institutions, souveraineté",programmes/2-gauche/cazeneuve-la-convention
+centre,Gabriel Attal,Renaissance,déclaré,PARTIEL,"6 chantiers capitaux + 154 premières mesures (96 au 19/11, 58 ajoutées au 24/11) ; programme complet annoncé",programmes/3-centre/attal-renaissance
+centre,Édouard Philippe,Horizons,déclaré,PARTIEL,"Livret « Croire en nous » vol. 1 (40 p., 18 nov 2026 ; texte par OCR) + 17 thèmes en ligne (logement et handicap ajoutés vers le 19-24/11) ; vol. 2 (culture, sport, santé) annoncé début 2027",programmes/3-centre/philippe-horizons
+centre,Olivier Becht,sans étiquette (ex-Renaissance),déclaré,COMPLET,Livre-programme « Le Projet France » en 11 parties (sept 2026),programmes/3-centre/becht-sans-etiquette
+droite,Bruno Retailleau,Les Républicains,déclaré (désigné avril 2026),PARTIEL,"133 mesures sur 12 thèmes (6 thèmes « à venir » : justice, sécurité, culture, santé, tourisme, écologie) + manifeste + 8 livrets LR",programmes/4-droite/retailleau-les-republicains
+droite,David Lisnard,Nouvelle Énergie,déclaré,PARTIEL,3 axes + 5 pages thématiques + livrets santé et agriculture,programmes/4-droite/lisnard-nouvelle-energie
+droite,Nicolas Dupont-Aignan,Debout la France,déclaré,PARTIEL,Projet 2022 en cours d'actualisation : 15 livrets thématiques (2024-2026) + programme économique chiffré (nov 2026),programmes/4-droite/dupont-aignan-debout-la-france
+droite,Gilles Platret,divers droite,déclaré,AUCUN,Ni site de campagne ni programme ; livre annoncé,
+droite,Xavier Bertrand,Nous France,non déclaré formellement,AUCUN,Pages programme vides (2021) ; déclaration prévue « fin d'année »,
+extreme-droite,Marine Le Pen,Rassemblement national,déclarée (cassation en cours),ANCIEN,"Aucun document 2027 (le plan de 140 Md€ et les retraites n'ont été présentés qu'en conférence de presse) ; archivés : programme des législatives 2024, contre-budget 2026, livret entreprise",programmes/5-extreme-droite/le-pen-rn
+extreme-droite,Éric Zemmour,Reconquête,déclaré,PARTIEL,5 priorités + tracts (oct 2026) + plan budgétaire Knafo + plateforme participative ; meeting de lancement le 21 nov à Toulon,programmes/5-extreme-droite/zemmour-reconquete
+extreme-droite,Florian Philippot,Les Patriotes,déclaré,PARTIEL,« Projet pour la France » 2026-2027 (19 p.) : orientations + Frexit,programmes/5-extreme-droite/philippot-les-patriotes
+divers,Juan Branco,Les Ruches,déclaré,COMPLET,"« La Voie », programme intégral : 845 mesures, 24 thèmes (juil 2026)",programmes/6-divers/branco-les-ruches
+divers,Clara Egger,Solution démocratique,déclarée,COMPLET,"Programme de 28 p. couvrant 13 domaines, limité à ce qu'un président peut faire seul (nov 2026)",programmes/6-divers/egger-solution-democratique
+divers,Serge Tinland,sans parti (République citoyenne),déclaré,COMPLET,~25 pages thématiques + projet de constitution (site uniquement),programmes/6-divers/tinland-republique-citoyenne
+divers,Erwan Rohou,Mouvement écologiste indépendant,déclaré,COMPLET,"Projet 2027 : 10 chapitres, 39 propositions (limite : ni fiscalité ni immigration)",programmes/6-divers/rohou-mei
+divers,François Asselineau,UPR,déclaré,ANCIEN,"Programme 2027 « à venir » ; programme 2022 archivé (scan, texte par OCR)",programmes/6-divers/asselineau-upr
+divers,Mira Markovic,Parti animaliste,déclarée,ANCIEN,Pas de programme 2027 ; programmes 2022 et européennes 2024 archivés,programmes/6-divers/markovic-parti-animaliste
+divers,Jean Lassalle,Résistons,déclaré (sous condition de financement),ANCIEN,Site figé depuis 2022 ; programme 2022 archivé,programmes/6-divers/lassalle-resistons
+divers,Jean-François Legendre,À nous maintenant,déclaré,PARTIEL,Manifeste « 64 % » d'environ 40 p. (vision plus que mesures),programmes/6-divers/legendre-a-nous-maintenant
+divers,Christian Collovati,sans parti (Le Peuple français),déclaré,PARTIEL,"Page de mesures par thème, « en cours de développement » (enrichie au 24/11)",programmes/6-divers/collovati-le-peuple-francais
+divers,Francis Lalanne,France libre (ticket avec Dieudonné),déclaré,PARTIEL,« Le Projet 2027 » : 7 rubriques,programmes/6-divers/lalanne-france-libre
+divers,Joël Chevé,La France adulte,déclaré,PARTIEL,Un seul mécanisme (« remontée citoyenne ») ; résumé de 9 p.,programmes/6-divers/cheve-la-france-adulte
+divers,Benoît Mathieu,sans étiquette,déclaré,PARTIEL,"Institutionnel uniquement : présidence de transition, constituante, référendum",programmes/6-divers/mathieu-sans-etiquette
+divers,Manolo Mlekuz,Trajectoire,déclaré,PARTIEL,Institutionnel uniquement ; le « programme détaillé » est un livre blanc de Démocratie Ouverte,programmes/6-divers/mlekuz-trajectoire
+divers,Dominique de Villepin,La France humaniste,déclaré (20 nov 2026),COMPLET,"« Réussir à nouveau » : 258 propositions en 25 chapitres et 4 parties (texte intégral en ligne, nov 2026) + 40 propositions antérieures (économie, justice sociale)",programmes/6-divers/villepin-la-france-humaniste
+divers,Natacha Polony,Nous sommes la France,déclarée,AUCUN,Lettre « Ma vision » + consultation citoyenne (archivées),programmes/6-divers/polony-nous-sommes-la-france
+divers,Teddy Riner,indépendant,déclaré (9 nov 2026),AUCUN,Seulement l'annonce et des interviews ; site de campagne introuvable,
+divers,Sylvain Pierre Durif,Elvita,déclaré,AUCUN,"Déclaration vidéo, aucun site",
+divers,Augustin Billetdoux,indépendant,déclaré,AUCUN,"Vidéo de déclaration et témoignages, pas de programme",

@@ -1,0 +1,61 @@
+{
+ "unite": "philippe-horizons/protection-sociale",
+ "a_examiner": [
+  {
+   "ref": "protection-sociale/fraude",
+   "position": "Renforcer les contrôles contre la fraude aux arrêts maladie."
+  },
+  {
+   "ref": "protection-sociale/assurance-chomage",
+   "position": "Limiter l'indemnisation à 12 mois au lieu de 18, comme en Allemagne, sauf pour les seniors (moins de 50 ans visés)."
+  },
+  {
+   "ref": "protection-sociale/garantie-emploi",
+   "position": "Droit à la reconversion pour les salariés dont le métier est menacé par l'IA."
+  },
+  {
+   "ref": "protection-sociale/acces-droits",
+   "position": "Aller au-delà des maisons France services en s'appuyant sur postiers et travailleurs sociaux pour faire les démarches à domicile des personnes isolées ou fragiles."
+  },
+  {
+   "ref": "protection-sociale/politique-familiale",
+   "position": "Allocation familiale de 350 €/mois dès le premier enfant, dégressive avec le revenu."
+  },
+  {
+   "ref": "protection-sociale/scolarite-handicap",
+   "position": "Systématiser l'intervention des professionnels du handicap à l'école et reconnaître le métier d'AESH."
+  },
+  {
+   "ref": "protection-sociale/minima-sociaux",
+   "position": "Diminuer de 30 % le nombre d'allocataires du RSA."
+  },
+  {
+   "ref": "protection-sociale/etrangers",
+   "position": "Aligner les aides sociales versées aux étrangers sur la moyenne européenne."
+  },
+  {
+   "ref": "protection-sociale/contreparties-activite",
+   "position": "Diminuer de 30 % le nombre d'allocataires du RSA par un suivi individuel intensifié, l'insertion dans les métiers en tension et la lutte contre les abus."
+  },
+  {
+   "ref": "protection-sociale/simplification-aides",
+   "position": "Fusionner les aides en une allocation unique dégressive avec le revenu."
+  },
+  {
+   "ref": "protection-sociale/climat",
+   "position": "Climatiser massivement crèches, écoles, EHPAD et logements sociaux."
+  },
+  {
+   "ref": "protection-sociale/suspension-comportement",
+   "position": "Suspendre automatiquement le RSA des délinquants condamnés (sauf décision contraire du maire) et recouvrer automatiquement les amendes, y compris sur les prestations."
+  },
+  {
+   "ref": "protection-sociale/arrets-maladie",
+   "position": "Trois jours de carence pour tous (privé et public), contrôles renforcés, délai de 3 à 6 mois entre arrêt maladie et rupture conventionnelle."
+  },
+  {
+   "ref": "protection-sociale/depenses-sociales",
+   "position": "Baisser la dépense sociale (retraites, assurance chômage, arrêts maladie) et redistribuer une partie des économies en salaire net."
+  }
+ ]
+}

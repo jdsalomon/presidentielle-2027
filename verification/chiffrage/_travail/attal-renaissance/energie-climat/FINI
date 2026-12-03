@@ -1,0 +1,12 @@
+Les 14 mesures ont chacune une ligne (e01, e02 et e03). Le validateur final donne 0 erreur.
+
+Je n'ai pas modifié e01 et e02. À la reprise, le validateur partiel n'a signalé aucun champ `operation_financiere` manquant. J'ai ajouté e03 avec les deux mesures restantes :
+
+- **194, fermeture du cycle nucléaire :** 0,1 à 0,3 Md€ par an. Le calcul part du coût total d'Astrid, évalué à environ 1,2 Md€ par le Sénat, étalé sur une dizaine d'années. C'est une estimation à confiance faible. Elle ne couvre que la recherche, pas un éventuel démonstrateur.
+- **195, établissements scolaires adaptés en cinq ans :** 5,4 à 10,4 Md€ par an. Les besoins cités sont de 4 Md€ par an sur dix ans (I4CE) et de 5,2 Md€ par an sur dix ans (estimation ministérielle de 2023), ramenés à cinq ans. Le bas de la fourchette déduit au plus 2,6 Md€ par an d'effort actuel. Les deux sources viennent de Public Sénat. La confiance est faible. Les 2 Md€ d'EduRénov sont des prêts de la Banque des Territoires, donc non déduits. Les collèges et lycées s'ajouteraient aux écoles, et le rafraîchissement recoupe 074 et 096.
+
+Sur l'ensemble des 14 lignes, 5 sont marquées `inestimable` faute de données dans le programme : 093, 143, 144 et 175, plus aucune autre. Le reste est chiffré.
+
+TERMINÉ 14 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/attal-renaissance/energie-climat: 14/14 mesures chiffrées, 0 erreur(s)

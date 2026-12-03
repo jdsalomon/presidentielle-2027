@@ -1,0 +1,113 @@
+{
+ "unite": "ruffin-debout/finances-publiques-fiscalite",
+ "a_examiner": [
+  {
+   "ref": "finances-publiques-fiscalite/sectoriel",
+   "position": "Ne pas réduire le budget de l'école malgré la baisse démographique, renforcer pompiers et enseignement agricole public, et réduire de 6 Md€ par an l'apprentissage supérieur inefficace."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/aides-ent",
+   "position": "Aides conditionnées à l'emploi et à l'investissement avec remboursement, recentrées sur PME et ETI industrielles, aides ciblées sur les secteurs en difficulté, rationalisation des niches (10 Md€ dès 2027)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/is",
+   "position": "Taxe de 4 % (2 % sous 10 M€) sur les dividendes soumise à référendum, contribution sur surprofits pétroliers (~2 Md€) et contribution sur l'usage des algorithmes."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cotis",
+   "position": "Lisser les réductions de cotisations, moins fortes près du Smic et plus progressives (5 Md€ dès 2027)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cadre",
+   "position": "Loi de programmation de la reconstruction écologique, États généraux de la fiscalité dès l'arrivée au pouvoir, et catégorie comptable des Matières Premières Pérennes inscrites au bilan sans amortissement."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/effectifs",
+   "position": "Supprimer les avantages des présidents et ministres et la rente post-mandat, 20 M€ d'économies sur l'Élysée, recours aux cabinets privés seulement en l'absence de compétence interne."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/successions",
+   "position": "Imposer les grandes successions (20 Md€) et taxer au PFU les plus-values latentes du top 1 % des successions (au-delà de 4 M€)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/energie",
+   "position": "Supprimer la niche des data centers non souverains, utiliser la baisse des CEE (3 Md€) pour alléger la fiscalité électrique, taxe flottante sur les carburants (2 à 2,2 €/litre)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ue",
+   "position": "Négocier une application plus stricte des règles macroéconomiques pour stimuler la demande intérieure des États à fort excédent courant."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/banques",
+   "position": "Conditionner les avantages de l'assurance-vie à 5 % de placements dans l'industrie non cotée (70 Md€) et revoir les contraintes réglementaires pour rediriger l'épargne vers l'Europe ; éco-prêts à taux zéro publics."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/fortune",
+   "position": "Instaurer la taxe Zucman : 2 % par an au-delà de 100 M€ (18,5 Md€)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/fraude",
+   "position": "Renforcer la lutte contre la fraude fiscale (7 Md€ par an à terme), clarifier la position sur les montages CumCum (3 Md€) et lutter contre la fraude aux cotisations (1 Md€ par an)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/local",
+   "position": "Dotation « reconstruction écologique » (1,5 Md€ par an), nouveaux leviers de financement des SDIS et dotation « transition écologique » remplaçant les appels à projets."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/invest",
+   "position": "Adopter une loi de programmation de la reconstruction écologique, multiplier par 4 le budget de rénovation (15 Md€ par an), taxe de 4 % sur les dividendes soumise à référendum, investir dans le rail, le recyclage et le logement jeune ; décision sur 8 EPR2 selon le devis."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/niches",
+   "position": "Supprimer les niches de l'entre-soi (cours particuliers) et le tarif réduit d'électricité des grands data centers non souverains."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ir",
+   "position": "Remplacer les avantages fiscaux sur véhicules par un crédit d'impôt couvrant environ 30 % des trajets domicile-travail, coût net sous 500 M€ par an."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/capital",
+   "position": "Conditionner les avantages de l'assurance-vie à au moins 5 % de placements en fonds propres d'industries non cotées (70 Md€)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/subventions",
+   "position": "Inscrire dans la loi que la subvention est la règle pour les associations d'intérêt général et généraliser les conventions pluriannuelles de 3 à 5 ans."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ecotaxe",
+   "position": "Dividende climatique (6 Md€), taxe « balai » sur les produits hors filières REP, crédit d'impôt domicile-travail."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/agri",
+   "position": "Orienter les aides vers le travail et les premiers hectares, plafonner celles des plus grandes exploitations, fonds de garantie pour le bio et juste prix aux producteurs."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/defense",
+   "position": "Monter au capital des entreprises de défense les plus bénéficiaires de commandes publiques pour mieux contrôler l'argent investi et soutenir la R&D."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/immo",
+   "position": "Fin de l'abattement sur plus-values immobilières (3 Md€), meublés touristiques imposés au moins deux fois plus, fin des abattements des multipropriétaires, TH résidences secondaires progressive, exonération de taxe foncière pour les OFS."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/sante",
+   "position": "Poursuivre la baisse des prix des produits de santé, ajuster les tarifs des secteurs très rentables (au moins 2 Md€) et renforcer la prévention (4,3 Md€), sans économies sur l'hôpital public."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/logement",
+   "position": "Rénovation x4 (15 Md€ par an), soutiens aux bailleurs sociaux doublés (+2 à 3 Md€ par an), PTZ doublé, hausse des moyens des EPF et 8 à 12 Md€ pour le logement jeune."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cir",
+   "position": "Recentrer le CIR sur PME et ETI industrielles et le conditionner à la localisation des emplois (3 Md€), et conditionner CIR et CII du conseil informatique aux communs numériques."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ecole-privee",
+   "position": "Moduler les dotations aux établissements privés sous contrat selon la mixité sociale, avec perte de financement s'ils s'écartent de la moyenne du territoire."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/autoroutes",
+   "position": "Baisser les péages par la reprise en main des autoroutes : fin des concessions et tarification publique."
+  }
+ ]
+}

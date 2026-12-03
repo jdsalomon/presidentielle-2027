@@ -1,0 +1,17 @@
+L'élément est vérifié et la validation complète passe sans erreur.
+
+**a065 (141 341 adhérents au 19 novembre 2026) :** verdict `invérifiable`.
+- Le chiffre vient du registre interne du parti, tenu depuis 2021 et relevé chaque jour. La page du parti affiche 142 642 adhérents au 20 novembre, donc 141 341 au 19 est cohérent avec cette série.
+- Aucune source officielle ou indépendante ne confirme ni n'infirme le chiffre, car il n'existe pas de registre public des effectifs des partis.
+- Le constat de commissaire de justice relevé dans la presse porte sur 100 517 adhésions payantes au 4 novembre. Je ne l'ai pas rouvert, et il ne couvre pas le chiffre du 19 novembre.
+
+**a252 (200 Md€ d'économies) :** je ne l'ai pas vérifié, conformément à la consigne. J'ai ajouté une ligne `omission` : la page n'en donne pas le détail, donc on ne peut pas le rapprocher d'une somme de mesures.
+
+Les fichiers sont `f01.jsonl` (l'élément vérifié) et `f02.jsonl` (l'omission), dans `verification/faits/_travail/lisnard-nouvelle-energie/autre/`.
+
+TERMINÉ 1 éléments vérifiés, 1 incohérences
+
+Sources :
+- [Combien d'adhérents compte Nouvelle Énergie, le parti de David Lisnard ?](https://www.unenouvelleenergie.fr/questions/combien-d-adherents-compte-nouvelle-energie/)
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/lisnard-nouvelle-energie/autre: 1/1 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

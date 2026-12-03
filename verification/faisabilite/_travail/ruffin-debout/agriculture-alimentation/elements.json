@@ -1,0 +1,93 @@
+{
+ "unite": "ruffin-debout/agriculture-alimentation",
+ "a_examiner": [
+  {
+   "ref": "agriculture-alimentation/commerce-international",
+   "position": "Protections aux frontières, quotas et « exception agriculturelle », sortie des traités (CETA, Mercosur), arrêt des négociations en cours, clauses de sauvegarde, contrôles sanitaires renforcés et interdiction des importations sous les prix planchers."
+  },
+  {
+   "ref": "agriculture-alimentation/souverainete-alimentaire",
+   "position": "Fixer pour cap de nourrir les 67 millions de Français ; l'export des surplus n'est plus l'objectif."
+  },
+  {
+   "ref": "agriculture-alimentation/pac",
+   "position": "Refondre une partie du premier pilier pour distribuer les aides selon le travail humain plutôt que les hectares, soutenir les premiers hectares, plafonner les aides aux plus grandes exploitations, généraliser les PSE (100 à 150 €/ha) et avancer le versement des aides PAC."
+  },
+  {
+   "ref": "agriculture-alimentation/bio-agroecologie",
+   "position": "Transition rémunérée vers une agriculture paysanne, bio en tête, défense de l'élevage herbager et des haies, PSE généralisés, fonds de garantie bio rétablissant l'aide au maintien."
+  },
+  {
+   "ref": "agriculture-alimentation/installation-foncier",
+   "position": "Installer durablement plus de paysans qu'il n'en part, donner la terre à ceux qui la travaillent plutôt qu'à l'agrandissement et soutenir les formes collectives."
+  },
+  {
+   "ref": "agriculture-alimentation/prix-planchers",
+   "position": "Instaurer des prix minimums garantis contraignants fondés sur les coûts de production, rétablir coefficient multiplicateur et quotas, encadrer les marges, développer la contractualisation équitable et interdire les importations sous les prix planchers."
+  },
+  {
+   "ref": "agriculture-alimentation/etiquetage-information",
+   "position": "Étiquetage systématique des origines, avec label Origin'Info obligatoire pour 100 % des produits de grande consommation et sanctions dissuasives."
+  },
+  {
+   "ref": "agriculture-alimentation/pesticides",
+   "position": "Transition accompagnée vers une agriculture paysanne, bio en première ligne, qui sort pas à pas des intrants de synthèse."
+  },
+  {
+   "ref": "agriculture-alimentation/grande-distribution",
+   "position": "Imposer transparence, voire encadrement des marges, et développer la contractualisation selon le commerce équitable."
+  },
+  {
+   "ref": "agriculture-alimentation/elevage-conditions",
+   "position": "Préférer haies, parcours arborés et fermes à taille humaine aux fermes usines."
+  },
+  {
+   "ref": "agriculture-alimentation/formation-recherche",
+   "position": "Adapter la formation à l'agriculture paysanne, défendre emplois et moyens de l'enseignement agricole public, former les enseignants à l'agroécologie."
+  },
+  {
+   "ref": "agriculture-alimentation/eau-agricole",
+   "position": "Protéger la ressource et la partager de façon transparente en renforçant la démocratie de l'eau, à l'inverse de la loi d'urgence agricole."
+  },
+  {
+   "ref": "agriculture-alimentation/restauration-collective",
+   "position": "Commande publique tournée vers le local et de saison, 30 % de bio en 2030 et 50 % en 2035 en cantines et hôpitaux, et soutien à 80 % de produits durables."
+  },
+  {
+   "ref": "agriculture-alimentation/nutrition-sante",
+   "position": "Éduquer à l'alimentation dès l'école."
+  },
+  {
+   "ref": "agriculture-alimentation/foret-gestion",
+   "position": "Gestion du combustible (débroussaillage, pâturage), adaptation des essences et protection des forêts contre les incendies."
+  },
+  {
+   "ref": "agriculture-alimentation/artificialisation",
+   "position": "N'artificialiser aucune terre agricole ou naturelle pour un data center tant qu'une friche adaptée existe."
+  },
+  {
+   "ref": "agriculture-alimentation/intrants-energie",
+   "position": "Limiter la biomasse nationale mobilisée à 250 à 300 TWh par an pour préserver terres agricoles et puits de carbone."
+  },
+  {
+   "ref": "agriculture-alimentation/aleas-climatiques",
+   "position": "Contrats d'assurance récolte accessibles, ISN dès 30 % de pertes pour toutes les filières, même taux pour assurés et non assurés, et 5 000 € directs par paysan touché par la sécheresse."
+  },
+  {
+   "ref": "agriculture-alimentation/reduction-conso-animale",
+   "position": "Défendre l'élevage herbager et la polyculture-élevage à taille humaine, et renforcer les PSE pour l'élevage semi-extensif."
+  },
+  {
+   "ref": "agriculture-alimentation/protection-sociale-agri",
+   "position": "Créer un statut du paysan avec retraites, congés et mêmes droits que les autres."
+  },
+  {
+   "ref": "agriculture-alimentation/foret-propriete-onf",
+   "position": "Prendre en gestion publique environ 3 millions d'hectares supplémentaires avec environ 200 M€/an pour l'ONF, et gérer ou acquérir les forêts privées délaissées."
+  },
+  {
+   "ref": "agriculture-alimentation/securite-sociale-alimentation",
+   "position": "Soutenir les expérimentations de caisses alimentaires dans tous les territoires, hexagonaux et ultramarins (une centaine d'expérimentations locales)."
+  }
+ ]
+}

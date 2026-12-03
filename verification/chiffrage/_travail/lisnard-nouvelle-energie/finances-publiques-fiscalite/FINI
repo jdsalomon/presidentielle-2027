@@ -1,0 +1,10 @@
+Les 8 mesures ont chacune une ligne et le validateur final ne signale aucune erreur.
+
+- **Reprise de `e01.jsonl` :** j'ai ajouté le champ `operation_financiere` aux 7 lignes déjà écrites.
+- **Mesure 250, refaite dans `e02.jsonl` :** le montant est maintenant net de l'ACRE actuelle, soit 0,4 à 1,2 Md€ par an. Le brut est de 0,8 à 1,6 Md€, car 1,17 million de créations par an (INSEE) à 700–1 400 € de cotisations chacune. J'en retire les 0,41 Md€ de l'ACRE déjà dépensés en 2024 (Cour des comptes, via la presse).
+- **Mesure 250, limites :** la cotisation moyenne par créateur est une hypothèse, donc la confiance est faible. La CFE est déjà exonérée l'année de création, donc son surcoût n'est pas chiffré. Je n'ai pas pu ouvrir le PDF de la Cour des comptes (connexion refusée) : la source du chiffre de 408 M€ est un relais de presse.
+- **Mesures déjà écrites :** les mesures 085, 088 et 138 sont restées « inestimables ».
+
+TERMINÉ 8 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/lisnard-nouvelle-energie/finances-publiques-fiscalite: 8/8 mesures chiffrées, 0 erreur(s)

@@ -1,0 +1,17 @@
+TERMINÉ 74 affirmations, 11 chiffrages
+
+- **Lecture :** j'ai lu le cahier « Paix & défense nationale » en entier (pages 1 à 60). Certaines pages sont du texte OCR en image. Seules les pages de couverture et la dernière page étaient inexploitables, sans contenu à relever.
+- **Chiffrages :** le cahier chiffre très peu ses mesures. Il ne donne aucun coût ni aucune recette pour elles. Les 11 lignes b relèvent donc :
+  - des financements non chiffrés (création monétaire de DTS ou en euros, crédits de la BCE, « capitaux mixtes » pour le pôle de défense) ;
+  - des sources invoquées à l'appui d'une mesure (rapport de l'Assemblée nationale de 2019, arrêts de la Cour de justice européenne sur le Sahara occidental, appel des économistes de Belem, propositions de l'Inde et de la Chine) ;
+  - des économies sans montant (nouveau porte-avions, modernisation du Mirage 2000 et du camion R180).
+- **Absence de budget global :** je n'ai relevé aucune affirmation `budget-global` ni aucune `prevision`, car le cahier ne donne pas de chiffrage d'ensemble de son programme.
+- **Citations :** celles qui s'étendent sur deux lignes du texte ont été recollées avec un espace. Le validateur les accepte (0 erreur).
+- **Sources citées :** une seule source citée a été rattachée à une affirmation de façon un peu large (le Réseau mondial contre les crises alimentaires, pour la famine aiguë dans dix pays). Pour les 266 millions de personnes en insécurité alimentaire, aucune source n'est indiquée dans le texte, donc `source_citee` est à `null`.
+
+Fichiers écrits dans `verification/_travail/2-gauche/roussel-pcf/p4/` :
+- `a01.jsonl`
+- `a02.jsonl`
+- `b01.jsonl`
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/2-gauche/roussel-pcf/p4: 74 affirmations, 11 chiffrages, 0 erreur(s)

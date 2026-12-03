@@ -1,0 +1,13 @@
+L'élément 121 est vérifié, et la validation finale passe sans erreur. Le verdict est « surestime ».
+
+- **Chiffre vérifié :** le candidat annonce 8 Mds d'économie en supprimant la politique de la ville, sans citer de source. Le programme 147 « Politique de la ville » est doté de 651,7 M€ dans le PLF 2026, soit environ douze fois moins. Source : [avis du Sénat sur le PLF 2026](https://www.senat.fr/rap/a25-140-7/a25-140-7_mono.html).
+- **D'où peut venir le 8 Mds :** le document de politique transversale « Ville » totalise 8,12 Md€ de crédits de paiement. Ce chiffre vient d'une recherche web, car le PDF n'était pas lisible à l'ouverture et je n'ai pas pu en recopier un extrait. Il regroupe surtout des dépenses de droit commun qui ne disparaîtraient pas avec le programme 147.
+- **Limite :** je n'ai pas vérifié les montants de la loi de finances finalement adoptée.
+- **Incohérences et omission :** j'en ai noté trois dans `f02.jsonl`.
+  - Les économies listées totalisent environ 343 à 373 Mds, ce qui dépasse les 300 Mds attribués à l'État.
+  - Les recettes chiffrées (152 Mds) ne couvrent pas les dépenses annoncées (570 Mds), et aucun solde n'est indiqué.
+  - Le bloc budgétaire ne chiffre aucune dépense nouvelle.
+
+TERMINÉ 1 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/collovati-le-peuple-francais/territoires-ruralite: 1/1 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

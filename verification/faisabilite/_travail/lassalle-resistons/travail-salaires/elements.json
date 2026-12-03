@@ -1,0 +1,37 @@
+{
+ "unite": "lassalle-resistons/travail-salaires",
+ "a_examiner": [
+  {
+   "ref": "travail-salaires/emplois",
+   "position": "Recruter 100 000 infirmiers et aides-soignants sur le mandat ; exonérer de charges les TPE et PMI pour l'embauche des deux premiers salariés."
+  },
+  {
+   "ref": "travail-salaires/apprentissage-jeunes",
+   "position": "Valoriser l'alternance et les filières professionnelles, aider les TPE-PME à embaucher des apprentis, défiscalisation pour les grandes entreprises."
+  },
+  {
+   "ref": "travail-salaires/cotisations",
+   "position": "Exonérer les TPE et PMI de charges sociales pour l'embauche des deux premiers salariés."
+  },
+  {
+   "ref": "travail-salaires/fp-salaires",
+   "position": "Revaloriser salaire et statut des enseignants (au moins 2 181 €), des accompagnants d'élèves handicapés (1 700 € net à 24 h), des professions de santé, des aidants et des aides à domicile."
+  },
+  {
+   "ref": "travail-salaires/smic",
+   "position": "Revaloriser le SMIC à 1 400 € net (+8 %)."
+  },
+  {
+   "ref": "travail-salaires/code-travail",
+   "position": "Réaliser un audit du droit du travail pour simplifier les règles pesant sur employeurs et salariés."
+  },
+  {
+   "ref": "travail-salaires/precarite",
+   "position": "Revaloriser le statut et le salaire des intermittents du spectacle."
+  },
+  {
+   "ref": "travail-salaires/prix",
+   "position": "Maîtriser le prix de l'eau et de l'électricité."
+  }
+ ]
+}

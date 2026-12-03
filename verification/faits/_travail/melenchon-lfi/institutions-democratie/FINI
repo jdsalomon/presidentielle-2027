@@ -1,0 +1,29 @@
+Les 10 éléments sont vérifiés et la validation finale passe sans erreur. Les lignes sont dans `f01.jsonl`, et les deux incohérences ou omissions dans `f02.jsonl`.
+
+| Élément | Verdict | Point clé |
+|---|---|---|
+| a041 | approximatif | 7 059 951 voix en 2017 (juste) et 7 712 520 en 2022, arrondies à « près de huit millions ». |
+| a042 | invérifiable | Auditions, contributions et groupes sont internes au mouvement. Les « 80 parlementaires » correspondent à 71 députés, 1 sénateur et 9 eurodéputés. |
+| a050 | faux | Environ 1,27 million de personnes de 89 ans ou plus (Insee, 2026) pour 26,6 millions d'inscrits en métropole en 1958, soit environ 4,8 %, et environ 2,7 % avec l'outre-mer. Ce n'est pas 1 %. |
+| a051 | approximatif | Un tiers des moins de 60 ans a un lien à l'immigration sur trois générations. Les petits-enfants d'immigrés seuls en sont environ 10 %. La migration vers une commune plus grande n'a trouvé aucune donnée. |
+| a117 | approximatif | La loi du 13 juillet 1965 date de 61 ans, pas de 70. Des lois de 1942-1943 permettaient déjà un compte pour les besoins du ménage. |
+| a118 | approximatif | Records en 2021 (régionales, 66,72 %) et 2022 (législatives, 52,49 %). Mais l'abstention aux législatives de 2024 est tombée à 33,29 %. |
+| a119 | exact | 1 + 0 + 23 + 1 + 4 + 3 = 32, d'après Wikipédia début 2026. Le total dépend de la date. |
+| a120 | invérifiable | Le caractère « seul » parmi les démocraties n'est pas établissable. Le gouvernement Barnier a été censuré le 4 décembre 2024. |
+| a121 | invérifiable | Aucune source n'identifie un budget majoritaire écarté par le président. Le 49.3 relève du gouvernement. |
+| a137 | approximatif | La réforme de 2020 a exonéré 80 % des ménages (Fipeco). Le dispositif proposé n'a ni barème ni chiffrage publiés. |
+
+Cinq sources n'ont pas pu être ouvertes ou lues en entier :
+- **Sites bloqués (403) :** les archives du ministère de l'Intérieur, impots.gouv.fr et info.gouv.fr. J'ai donc cité des pages Wikipédia reprenant les résultats officiels, ainsi que l'INA, Fipeco et la DILA.
+- **Pages tronquées :** les pages Wikipédia les plus longues n'ont été lues que sur leurs 100 000 premiers caractères.
+- **Fiabilité de l'outil :** les résumés de WebSearch ont servi de pistes. Les extraits recopiés viennent des pages ouvertes avec WebFetch.
+- **Extrait du 49.3 :** la page Wikipédia ne contient pas de phrase énonçant les 32 recours. L'extrait cité est la phrase d'introduction du tableau, et les chiffres viennent de ses cellules.
+- **Extrait d'a121 :** c'est le titre de la page de l'Assemblée nationale, qui ne dit pas que les budgets ont été « effacés ».
+
+Les deux lignes d'incohérence :
+- **Omission :** la taxe d'habitation rétablie (a137) n'apparaît pas dans le chiffrage d'ensemble (a010).
+- **Incohérence :** le chiffrage d'ensemble (a009) dit que les recettes viennent « uniquement » des plus riches, alors que la taxe d'habitation serait payée par les 20 % de ménages non exonérés (a137).
+
+TERMINÉ 10 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/melenchon-lfi/institutions-democratie: 10/10 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

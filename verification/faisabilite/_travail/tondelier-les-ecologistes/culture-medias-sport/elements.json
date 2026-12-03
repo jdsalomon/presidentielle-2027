@@ -1,0 +1,177 @@
+{
+ "unite": "tondelier-les-ecologistes/culture-medias-sport",
+ "a_examiner": [
+  {
+   "ref": "culture-medias-sport/fin-culture",
+   "position": "Réaffirmer la compétence culturelle partagée entre l'État et les collectivités, encourager les conventions pluriannuelles et renforcer les moyens des DRAC."
+  },
+  {
+   "ref": "culture-medias-sport/edu-artistique",
+   "position": "Mieux intégrer la pratique artistique aux apprentissages, renforcer l'EAC tout au long de la vie et les droits culturels, créer des résidences d'artistes dans les établissements, soutenir les écoles supérieures d'art et ouvrir la VAE aux professeurs non diplômés."
+  },
+  {
+   "ref": "culture-medias-sport/sport-ecole",
+   "position": "EPS portée à 4h hebdomadaires au collège et 3h au lycée, apprentissage de la nage garanti, et écoles ouvertes soirs et week-ends pour des pratiques sportives ou culturelles."
+  },
+  {
+   "ref": "culture-medias-sport/patrimoine",
+   "position": "Abonder un fonds pour le petit patrimoine, moderniser les musées via le label « Musée de France », ratifier la convention de Faro et faire du patrimoine un bien commun incluant le matrimoine."
+  },
+  {
+   "ref": "culture-medias-sport/aides-presse",
+   "position": "Cibler les aides vers les médias indépendants, augmenter le FSER, refondre les aides avec aides-droits automatiques, exclure les médias condamnés pour haine et imposer une rémunération par les plateformes via les droits voisins."
+  },
+  {
+   "ref": "culture-medias-sport/audiovisuel-financement",
+   "position": "Défendre l'indépendance de l'audiovisuel public avec un financement pérenne, juste et durable."
+  },
+  {
+   "ref": "culture-medias-sport/arcom",
+   "position": "Garantir l'indépendance de l'ARCOM (société civile, professionnels), élargir ses sanctions (interdiction temporaire d'émettre), augmenter ses moyens, interdire les chaînes d'opinion sur la TNT et sanctionner plus fortement la haine anti-LGBTQIA+."
+  },
+  {
+   "ref": "culture-medias-sport/cinema-streaming-musique",
+   "position": "Étendre aux plateformes de streaming la taxe CNC, renforcer le CNM et ses ressources, et attribuer aux plateformes des responsabilités de diffuseur (quotas, financement de la création) au niveau européen."
+  },
+  {
+   "ref": "culture-medias-sport/concentration-medias",
+   "position": "Loi anti-concentration sur le modèle norvégien (pas plus de deux titres de presse nationale, une chaîne TV et une radio nationales), loi anti-trust dans les industries culturelles, clause de conscience et publication des déclarations d'intérêts."
+  },
+  {
+   "ref": "culture-medias-sport/journalistes",
+   "position": "Clause de conscience, droit d'agrément sur le directeur de rédaction, chartes opposables et aides conditionnées, fin des mesures bâillons et droit à l'information dans la Constitution."
+  },
+  {
+   "ref": "culture-medias-sport/orientation-culturelle",
+   "position": "Mise en œuvre effective des droits culturels, EAC tout au long de la vie et association des citoyens aux décisions de politique culturelle."
+  },
+  {
+   "ref": "culture-medias-sport/territoires-culture",
+   "position": "Garantir le maillage des bibliothèques, soutenir les tiers-lieux culturels et les petits festivals (péréquation), rééquilibrer le budget du ministère entre Paris et régions, et renforcer conventions pluriannuelles et DRAC."
+  },
+  {
+   "ref": "culture-medias-sport/statut-artistes",
+   "position": "Préserver la protection chômage des intermittents et créer une assurance-chômage pour les artistes-auteurs financée par +5 % de cotisation des diffuseurs."
+  },
+  {
+   "ref": "culture-medias-sport/ia-droit-auteur",
+   "position": "Marquage visible des contenus générés par IA, rémunération des œuvres utilisées pour entraîner les IA et droit d'opposition des artistes pour tout usage commercial (niveau européen)."
+  },
+  {
+   "ref": "culture-medias-sport/francophonie",
+   "position": "Mettre fin à l'instrumentalisation géopolitique de la francophonie et centrer ses institutions sur échanges universitaires, culturels, économiques et promotion des langues."
+  },
+  {
+   "ref": "culture-medias-sport/publicite",
+   "position": "Transférer les missions de l'ARPP à l'ARCOM avec sanctions renforcées, mention de sobriété, encadrement des influenceurs et interdiction de la publicité destinée aux enfants."
+  },
+  {
+   "ref": "culture-medias-sport/sport-acces",
+   "position": "Renforcer le Pass Sport (6-13 ans réintégrés, 10 à 100 % des licences), créer un Pass Sport Entreprise, un Pass activités pour les seniors sous conditions de ressources et hausser le Pass'Sport des familles monoparentales."
+  },
+  {
+   "ref": "culture-medias-sport/equipements-sportifs",
+   "position": "Plan national d'urgence de création et rénovation thermique des équipements sportifs dans tous les territoires et accessibilité (loi Adap' de 2005)."
+  },
+  {
+   "ref": "culture-medias-sport/sport-sante",
+   "position": "Généraliser la prise en charge de l'activité physique adaptée par la Sécurité sociale, développer le sport sur ordonnance et pérenniser les maisons Sport-Santé."
+  },
+  {
+   "ref": "culture-medias-sport/vie-associative",
+   "position": "Rétablir une politique de soutien à l'éducation populaire dans sa diversité (centres sociaux, MJC, tiers-lieux) et soutenir leur indépendance."
+  },
+  {
+   "ref": "culture-medias-sport/tourisme",
+   "position": "Tourisme durable et décarboné, lutte contre le surtourisme par la co-construction avec les habitants et régulation du logement touristique par les maires."
+  },
+  {
+   "ref": "culture-medias-sport/lieux-proximite",
+   "position": "Tiers-lieux culturels en zones rurales, outre-mer et quartiers populaires, soutien aux espaces collectifs (MJC, cafés associatifs, friches) et ouverture des écoles soirs et week-ends."
+  },
+  {
+   "ref": "culture-medias-sport/tarifs-culture",
+   "position": "Étendre la gratuité dans les musées nationaux, tarification abordable dans les institutions publiques, encadrer les tarifs abusifs des lieux privés, et encadrer les prix des biens culturels (prix du livre, prix unique au cinéma)."
+  },
+  {
+   "ref": "culture-medias-sport/pass-culture",
+   "position": "Réviser en profondeur le Pass Culture."
+  },
+  {
+   "ref": "culture-medias-sport/sport-pro",
+   "position": "Autorisation préalable des investissements étrangers dans les clubs, extension de l'interdiction de la multipropriété, représentation des supporters, limitation des matchs par joueur et droits TV du football à un acteur unique."
+  },
+  {
+   "ref": "culture-medias-sport/animaux-loisirs",
+   "position": "Interdire corrida, combats de coqs et autres pratiques cruelles, appliquer la fin des animaux sauvages dans les cirques en 2028 et instaurer un jour sans chasse par semaine."
+  },
+  {
+   "ref": "culture-medias-sport/grands-projets",
+   "position": "Honorer les victimes du terrorisme, dont un musée-mémorial du terrorisme."
+  },
+  {
+   "ref": "culture-medias-sport/langues-regionales",
+   "position": "Ratifier la Charte des langues régionales et minoritaires, protéger les langues régionales (Hexagone, Corse, Outre-mer), soutenir l'enseignement bilingue et adapter les programmes en Outre-mer."
+  },
+  {
+   "ref": "culture-medias-sport/memoire-histoire",
+   "position": "Reconnaître l'héritage colonial et ses crimes, ouvrir les archives, restituer les biens culturels spoliés, reconnaître le génocide des Tsiganes, honorer les victimes du terrorisme (musée-mémorial), enseigner l'histoire des Outre-mer et renforcer les échanges avec les anciens pays colonisés."
+  },
+  {
+   "ref": "culture-medias-sport/desinformation",
+   "position": "Étendre le statut d'éditeur aux grandes plateformes, bloquer les médias relais de puissances étrangères et massifier l'éducation aux médias."
+  },
+  {
+   "ref": "culture-medias-sport/jeunesse-vacances",
+   "position": "Droit aux vacances avec au moins une semaine de départ par an pour tous les enfants et jeunes, en élargissant le Pass Colo."
+  },
+  {
+   "ref": "culture-medias-sport/liberte-expression",
+   "position": "Garantir la liberté de création, diffusion et programmation (loi anti-trust, protection juridique du métier) et développer l'accueil d'artistes menacés."
+  },
+  {
+   "ref": "culture-medias-sport/livre",
+   "position": "Préserver le prix unique du livre pour soutenir éditeurs et libraires indépendants."
+  },
+  {
+   "ref": "culture-medias-sport/education-medias",
+   "position": "Massifier l'éducation aux médias et à la raison critique, notamment chez les plus âgés, et soutenir l'éducation populaire dont l'éducation aux médias."
+  },
+  {
+   "ref": "culture-medias-sport/financement-sport-amateur",
+   "position": "Subventions aux clubs amateurs alimentées par une taxation accrue des retransmissions, une part des jeux et paris et le déplafonnement de la taxe Buffet."
+  },
+  {
+   "ref": "culture-medias-sport/sport-egalite",
+   "position": "Obligation de diffusion de sport féminin, plan contre violences et discriminations, quotas de représentation féminine, accessibilité, label clubs accueillant des réfugiés, attestation d'honorabilité élargie et plan contre l'homophobie."
+  },
+  {
+   "ref": "culture-medias-sport/jeu-video",
+   "position": "Jouabilité maintenue après fin du support ou remboursement, bonus du CIJV pour studios indépendants, encadrement du crunch, statut des joueurs d'e-sport et interdiction des loot boxes."
+  },
+  {
+   "ref": "culture-medias-sport/sondages-campagne",
+   "position": "Donner à la commission des sondages accès et capacité de publier algorithmes de redressement et noms des commanditaires."
+  },
+  {
+   "ref": "culture-medias-sport/medias-locaux",
+   "position": "Soutenir les médias associatifs locaux, augmenter le FSER, améliorer l'information locale et ultramarine et cibler le soutien vers les médias indépendants."
+  },
+  {
+   "ref": "culture-medias-sport/sport-grands-evenements",
+   "position": "Interdire plastique et emballages à usage unique dans les événements sportifs en 2030, consultation locale avant candidature, places à tarifs abordables et loi d'éthique sur le sponsoring."
+  },
+  {
+   "ref": "culture-medias-sport/egalite-culture",
+   "position": "Conditionner les aides publiques à la parité et à la lutte contre les VSS, protéger les enfants dans la culture (psychologue, coordinateur d'intimité), étendre l'attestation d'honorabilité et mettre en lumière les femmes oubliées."
+  },
+  {
+   "ref": "culture-medias-sport/audiovisuel-gouvernance",
+   "position": "Nominations à la tête de France Télévisions et Radio France validées à la majorité qualifiée du Parlement, renoncement au projet de holding, droit à l'information dans la Constitution et obligations renforcées de l'audiovisuel public."
+  },
+  {
+   "ref": "culture-medias-sport/ecologie-culture",
+   "position": "Accélérer la décarbonation des activités culturelles, interdire le plastique à usage unique dans les événements sportifs en 2030, électrifier les sports mécaniques avec les fédérations et imposer aux clubs pros une stratégie de réduction d'impact."
+  }
+ ]
+}

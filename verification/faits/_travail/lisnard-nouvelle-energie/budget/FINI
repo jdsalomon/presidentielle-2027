@@ -1,0 +1,19 @@
+J'ai vérifié l'élément `lisnard-nouvelle-energie-a252` (200 milliards d'économies), classé « invérifiable ». Le validateur final ne signale aucune erreur.
+
+- **Ce que dit le programme :** la page citée ne contient que la question « Que ferait David Lisnard des 200 milliards d'économies annoncés ? », sans aucun détail.
+- **Ce que dit la page associée de Nouvelle Énergie :** les 200 Md€ sont une trajectoire, avec 80 Md€ dès la première année. L'objectif initial était de 300 Md€, et 100 Md€ restent « à travailler ». Seul le levier des organismes publics est évalué : 83 à 100 Md€ de dépenses, ce qui n'est pas la même chose que des économies. Les leviers sociaux et les procédures n'ont pas de montant.
+- **Repère Insee :** les dépenses publiques s'élevaient à 1 714 Md€ en 2025, soit 57,3 % du PIB. Les 200 Md€ en représentent environ 11,7 %.
+- **Pourquoi « invérifiable » :** aucune estimation indépendante ne couvre ce plan, donc même l'ordre de grandeur ne peut pas être établi.
+
+J'ai relevé 5 incohérences ou omissions dans `f02.jsonl` :
+1. Les 200 Md€ et la baisse de 8 points de PIB en 10 ans n'ont pas le même horizon, et aucun document ne les relie.
+2. Le montant des économies varie selon les supports : 100, 200, 200 à 300, ou 300 Md€.
+3. Plusieurs mesures coûteuses ne sont pas chiffrées. Par exemple : +20 % pour les enseignants, minimum-vieillesse à 1 000 € et déplafonnement du quotient familial.
+4. Les baisses d'impôt (C3S, CVAE, impôts de production agricoles, IFI, droits de succession sur les entreprises) n'ont pas de perte de recette chiffrée.
+5. Les « économies de débureaucratisation » financent trois mesures sans montant, et elles peuvent s'ajouter au même gisement de 200 Md€.
+
+Une limite : les chiffres sur les économies viennent presque tous des pages de Nouvelle Énergie elle-même. La recherche n'a trouvé aucune vérification indépendante.
+
+TERMINÉ 1 éléments vérifiés, 5 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/lisnard-nouvelle-energie/budget: 1/1 éléments vérifiés, 5 incohérence(s), 0 erreur(s)

@@ -1,0 +1,57 @@
+{
+ "unite": "le-pen-rn/etat-services-publics",
+ "a_examiner": [
+  {
+   "ref": "etat-services-publics/organisation-gouvernement",
+   "position": "Créer un ministère dédié à la lutte contre les fraudes."
+  },
+  {
+   "ref": "etat-services-publics/effectifs",
+   "position": "Réduire les postes administratifs au profit des postes « métiers » dans tous les ministères : 10 % de postes administratifs à l'hôpital, part de non-enseignants de 23 % à 18 % à l'Éducation nationale."
+  },
+  {
+   "ref": "etat-services-publics/remuneration",
+   "position": "Mettre en place dès 2026 la protection sociale complémentaire des agents de la fonction publique hospitalière (0,46 Md€)."
+  },
+  {
+   "ref": "etat-services-publics/agences-operateurs",
+   "position": "Supprimer les ARS, réduire fortement le nombre d'agences et d'autorités et baisser de 20 % leurs subventions (7,7 Md€)."
+  },
+  {
+   "ref": "etat-services-publics/simplification-normes",
+   "position": "Lancer une simplification législative et réglementaire avec l'ensemble des acteurs, dès les premiers mois, soumise au vote du Parlement (400 000 normes)."
+  },
+  {
+   "ref": "etat-services-publics/nationalisations",
+   "position": "Privatiser l'audiovisuel public."
+  },
+  {
+   "ref": "etat-services-publics/depense-publique",
+   "position": "Plan de réduction de la dépense pour ramener les prélèvements de 46 à 40 % du PIB, baisse de 20 % des subventions aux agences (7,7 Md€), train de vie de l'État (0,513 Md€) et subventions aux associations (3,2 Md€)."
+  },
+  {
+   "ref": "etat-services-publics/evaluation-pilotage",
+   "position": "Construire des processus d'évaluation adaptés au monde scientifique, à rebours des appels à projets bureaucratiques."
+  },
+  {
+   "ref": "etat-services-publics/commande-publique",
+   "position": "Intégrer la priorité nationale au code des marchés publics (localisation de l'activité) et simplifier l'accès des TPE, PME et ETI."
+  },
+  {
+   "ref": "etat-services-publics/gestion-hopital-ecole",
+   "position": "Réduire la bureaucratie pour les professeurs et atteindre 10 % de postes administratifs dans les hôpitaux, sur le modèle de Valenciennes."
+  },
+  {
+   "ref": "etat-services-publics/fraude-controles",
+   "position": "Créer un ministère dédié à la lutte contre les fraudes et mettre en œuvre un plan de lutte contre les fraudes (3,5 Md€ en 2026)."
+  },
+  {
+   "ref": "etat-services-publics/laicite-protection",
+   "position": "Soutenir les fonctionnaires attaqués ou menacés par le renforcement de la protection fonctionnelle."
+  },
+  {
+   "ref": "etat-services-publics/temps-travail",
+   "position": "Appliquer strictement les 35 heures hebdomadaires dans la fonction publique concernée, selon la Cour des comptes."
+  }
+ ]
+}

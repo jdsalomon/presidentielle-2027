@@ -1,0 +1,35 @@
+Les 11 éléments du thème « travail-salaires » sont vérifiés pour Nicolas Dupont-Aignan, et le validateur ne signale aucune erreur.
+
+Voici les verdicts :
+
+| Élément | Verdict |
+|---|---|
+| a006 (5,77 M inscrits) | approximatif : 5,85 M au 3e trimestre 2026 |
+| a008 (charges salariales 8 % → 23 %) | invérifiable : aucune série officielle trouvée ; le barème 2026 donne environ 20,8 % |
+| a024 (2 M emplois) | approximatif : l'arithmétique est juste, l'objectif n'a pas de source |
+| a034 (2,5 M salariés) | approximatif : cohérent avec les 2,1 à 2,2 M de la Dares |
+| a090 (écart 14,9 %) | approximatif : l'Insee publie 14,0 % pour 2024 |
+| a092 (40 % / 75 %) | approximatif : la DREES donne 45 à 68 % pour 3 enfants ou plus, 76 à 80 % pour un enfant |
+| a163 (500 000 emplois) | faux : 255 900 détachés distincts en 2024, environ 67 000 en emploi moyen |
+| c018 et 018 (Smic à 1 600 € net) | approximatif : calcul juste, mais l'écart réel est de 122 à 157 € et non 98 € |
+| c041 et 029 (IS et actionnariat salarié) | approximatif : seuil de 2 % ou 5 % selon les documents, coût de 1 Md€ fragile |
+
+Six incohérences ou omissions sont ajoutées dans `f03.jsonl` :
+- le seuil d'actionnariat salarié (2 % contre 5 %) ;
+- l'écart de 98 € contre le Smic net réel ;
+- « 1 million » contre « 2 millions » d'emplois ;
+- le rendement de cotisations par emploi créé, qui est multiplié par 2,3 entre 2027-28 et 2031-32 ;
+- un PIB nominal qui croît comme le PIB réel, donc sans inflation, et des hypothèses 2027 différentes du PLF 2027 ;
+- une omission : l'effet du relèvement du Smic net sur les prestations et les comptes sociaux n'est pas chiffré.
+
+Limites :
+- Plusieurs pages officielles (Dares, Insee, ministère du Travail, HCFP) étaient bloquées par une vérification anti-robot ou en erreur 403. Je ne les ai pas contournées et j'ai pris des extraits de pages qui reprennent leurs chiffres (Entrevue, DEETS La Réunion, les Clés du social, le-smic.fr, TPE actu, finances-publiques-2027.fr, Évaluation de la Sécurité sociale). Les extraits copiés viennent de ces pages relais, pas des pages officielles.
+- Le chiffre de 65 300 emplois moyens pour 2023 vient d'un résultat de recherche, sans extrait recopié.
+- Les dates de publication d'Insee Focus n° 377 (« 2026 ») et des Surligneurs (« 2022 ») sont approximatives.
+- Dans c041 et 029, le coût d'un point d'IS (environ 2,5 Md€, soit 61,8 Md€ divisés par 25) est mon calcul, pas un chiffrage officiel.
+
+Fichiers dans `verification/faits/_travail/dupont-aignan-debout-la-france/travail-salaires/` : `f01.jsonl`, `f02.jsonl`, `f03.jsonl`.
+
+TERMINÉ 11 éléments vérifiés, 6 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/dupont-aignan-debout-la-france/travail-salaires: 11/11 éléments vérifiés, 6 incohérence(s), 0 erreur(s)

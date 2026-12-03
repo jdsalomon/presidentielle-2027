@@ -1,0 +1,16 @@
+{
+ "examinees": [
+  "dupont-aignan-debout-la-france-034",
+  "dupont-aignan-debout-la-france-035",
+  "dupont-aignan-debout-la-france-045",
+  "dupont-aignan-debout-la-france-069"
+ ],
+ "partiels": [
+  {
+   "ref": "dupont-aignan-debout-la-france-069",
+   "couverture": "partielle",
+   "couvert": "Seule la francophonie est chiffrée : 1 milliard d'euros par an.",
+   "non_couvert": "Le renforcement de la diplomatie, que la mesure promet aussi, n'est pas chiffré."
+  }
+ ]
+}

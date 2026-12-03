@@ -1,0 +1,26 @@
+Les 16 éléments sont vérifiés et le validateur passe sans erreur. Les lignes sont dans `f01.jsonl` (10 éléments) et `f02.jsonl` (6 éléments, plus les 2 incohérences).
+
+**Verdicts**
+- **Exact (1)** : a095, sur Cougnaud et les prisons modulaires.
+- **Approximatif (7)** : a030, a031, a033, a093, a096, c016 et c017.
+- **Invérifiable (8)** : a032, a047, a091, a092, a094, a100, a136 et c015.
+
+**Les écarts les plus nets**
+- **a030** : les violences physiques ont augmenté d'environ 68 % depuis 2016, d'après mon calcul sur les taux annuels du bilan 2025 du service statistique du ministère de l'Intérieur. Le « plus de 40 % » n'indique pas sa période. Le « recul de 10 % » de l'élucidation ne vaut que pour certaines infractions. La récidive à cinq ans est de 62,9 %, un peu au-dessus du « proche de 60 % ».
+- **a031** : le chiffre de Mayotte est conforme (21 409 éloignements en 2025 selon l'Intérieur, 23 421 selon la préfecture). Pour Saint-Laurent-du-Maroni, je n'ai pas retrouvé « quatre attaques par jour » ni « un meurtre par semaine ».
+- **a136** : la Cour des comptes (décembre 2025) dit qu'il n'existe aucune estimation fiable de la fraude fiscale. Le 80 à 100 Md€ vient d'un syndicat, pour la seule fraude fiscale. La source de cette ligne est un site tiers qui reprend la Cour des comptes, pas le rapport lui-même.
+- **c016** : mon calcul donne environ 0,45 à 0,55 Md€ par an pour 10 000 policiers municipaux. Le programme ne chiffre pas cette dotation.
+- **c017** : les avoirs criminels confisqués en 2025 représentent 212 M€, dont 145 M€ vont déjà au budget général. La ressource disponible pour les services est donc faible.
+
+**Incohérences** (2 lignes en fin de `f02.jsonl`)
+- **Omission** : la dotation sécurité et la police des transports ne figurent pas dans les postes qui composent les « quelque 100 milliards de dépenses nouvelles ».
+- **Incohérence** : ces 100 milliards de dépenses nouvelles contrastent avec les quelque 45 milliards par an que dégage le plan de redressement. Le texte ne précise pas si les 100 milliards sont annuels ou cumulés.
+
+**Limites de la vérification**
+- Le site du service statistique du ministère de l'Intérieur a refusé la consultation en ligne. J'ai lu le PDF du bilan 2025 en images, et plusieurs extraits sont recopiés de là.
+- Pour Cougnaud, l'extrait vient d'un extrait de résultat de recherche. Je n'ai pas ouvert la page du ministère de la Justice. Pour c016, il vient d'une note de l'Institut Montaigne qui reprend le rapport de la Cour des comptes de 2011.
+- Le total de 275 000 personnes sous main de justice (a093) n'a pas été retrouvé pour 2026. Je n'ai que 264 000 environ pour début 2025, par addition de deux chiffres.
+
+TERMINÉ 16 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/becht-sans-etiquette/securite-justice: 16/16 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

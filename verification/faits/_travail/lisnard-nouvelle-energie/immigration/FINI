@@ -1,0 +1,22 @@
+Le travail est fini et la validation passe sans erreur. Les neuf éléments sont dans `f01.jsonl`. Les quatre incohérences et omissions sont dans `f02.jsonl`.
+
+Deux réserves sur les sources :
+- Les pages du ministère de l'Intérieur et d'Europe 1 ont renvoyé une erreur 403. Pour `a249`, les chiffres 2025 viennent des résumés de recherche, et l'extrait copié est celui de ce résumé, pas d'une page ouverte. Je l'ai écrit dans l'explication.
+- `a250` est classé invérifiable : c'est une analyse causale, et je n'ai trouvé aucune mesure chiffrée de l'effet des lois sur les flux.
+
+Verdicts :
+- **AME à 1,2 Md€ (`a108`)** : approximatif. Ce montant correspond aux crédits 2026 (1 208 M€). La dépense réelle est d'environ 1,39 Md€ en 2024 et 1,385 Md€ prévus en 2025. Les soins ne sont pas non plus tous couverts : certains actes exigent un accord préalable.
+- **Économie de 600 à 900 M€ (`a109`, `c003`) et de 700 M€ (`a191`, `207`)** : approximatif. L'estimation de l'Institut Montaigne est de 700 M€, avec un report de 50 % des dépenses hospitalières vers les soins urgents. L'économie porterait sur l'assurance maladie plus que sur le budget de l'État.
+- **Réaffectation intégrale aux déserts médicaux (`c004`)** : approximatif. L'usage choisi ne se vérifie pas en soi, et il ne réduit pas le déficit.
+- **Immigration en forte hausse (`a249`)** : approximatif. Les premiers titres de séjour augmentent d'environ 9 à 11 % en 2025, mais les demandes d'asile baissent de 3,7 %.
+- **Échec de l'intégration (`a251`)** : approximatif. Le chômage est environ deux fois plus élevé que sans ascendance migratoire (12,4 % pour les immigrés et 11,7 % pour les descendants, contre 6,5 %). L'écart de diplôme des descendants n'est que de 3 points (18 % contre 15 % en 2021).
+
+Dans `f02.jsonl` :
+- Le chiffre de l'AME diffère entre la page immigration (700 M€) et le Livre noir (600 à 900 M€).
+- La même économie est comptée comme réduction de dépense et réaffectée à 100 %.
+- La base de 1,2 Md€ est inférieure à la dépense réelle.
+- Les autres mesures d'immigration ne sont pas chiffrées ; le détail des 200 Md€ d'économies n'est pas donné.
+
+TERMINÉ 9 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/lisnard-nouvelle-energie/immigration: 9/9 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

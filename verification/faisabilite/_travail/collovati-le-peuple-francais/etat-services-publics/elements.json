@@ -1,0 +1,37 @@
+{
+ "unite": "collovati-le-peuple-francais/etat-services-publics",
+ "a_examiner": [
+  {
+   "ref": "etat-services-publics/organisation-gouvernement",
+   "position": "Gouvernement sans personnalités politiques ni rémunération au début, et pas de ministère de l'IA, relevant du Premier ministre."
+  },
+  {
+   "ref": "etat-services-publics/effectifs",
+   "position": "Réduire les effectifs par non-remplacement des départs en retraite selon les ministères, sans lien avec l'IA, avec 10 à 40 Md€ d'économies attendues et redéploiement de certains fonctionnaires."
+  },
+  {
+   "ref": "etat-services-publics/remuneration",
+   "position": "Réviser les grilles des hauts fonctionnaires des trois fonctions publiques avec un maximum de 10 000 €."
+  },
+  {
+   "ref": "etat-services-publics/agences-operateurs",
+   "position": "Diminuer fortement le nombre d'agences après audit, supprimer l'ANAH, l'ADEME et les ARS, et réduire France Travail à une agence par région."
+  },
+  {
+   "ref": "etat-services-publics/simplification-demarches",
+   "position": "Développer un assistant IA pour les démarches publiques en sécurisant accès et données."
+  },
+  {
+   "ref": "etat-services-publics/depense-publique",
+   "position": "Revoir à la baisse les coûts de diverses instances."
+  },
+  {
+   "ref": "etat-services-publics/ia-administration",
+   "position": "Assistant IA pour les démarches publiques, IA propriétaire développée au sein des sociétés privées et des ministères, pas de ministère dédié."
+  },
+  {
+   "ref": "etat-services-publics/souverainete-numerique",
+   "position": "Renforcer les règles de cybersécurité sur les sites gouvernementaux en convoquant toutes les sociétés spécialisées."
+  }
+ ]
+}

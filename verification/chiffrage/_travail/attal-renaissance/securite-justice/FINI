@@ -1,0 +1,19 @@
+Les 17 mesures ont une ligne et le validateur indique zéro erreur, en mode partiel comme en mode final.
+
+- **Reprise :** `e01`, `e02` et `e03` étaient déjà valides. La ligne 179 (juge de l'application des peines) est à effet net nul (0 à 0 Md€). Les postes sont réaffectés, et l'équivalent de 0,02 Md€ n'est pas compté comme économie.
+- **Ajouté dans `e04.jsonl` :** les mesures 213, 216, 217 et 218.
+
+| Mesure | Fourchette (Md€ par an) | Base du calcul |
+|---|---|---|
+| 213, zéro papier | 0,06 à 0,2 | Plan numérique 2018-2022 de la justice : 470 M€ réévalués, 530 M€ initiaux (Sénat). |
+| 216, fin des remises de peine et des aménagements automatiques | 0,12 à 0,93 | 84 363 détenus pour 62 566 places (Sénat). Coût de détention : 128 € par jour. |
+| 217, nouvelles places de prison | 0,4 à 1,66 | Plan 15 000 places : 5,7 Md€ (Cour des comptes, décembre 2025). Dépense ponctuelle divisée par 5. |
+| 218, incitations aux communes d'accueil | 0,002 à 0,03 | Supplément d'environ 40 000 € par an pour une commune accueillant 400 places (franceinfo). |
+
+Ces quatre estimations ont une confiance faible. Elles reposent sur des hypothèses que le candidat ne précise pas : nombre de places, stock supplémentaire de détenus, multiplicateur des incitations.
+
+Pour la mesure 216, les chiffres de 10 000 à 31 000 détenus supplémentaires viennent d'articles de presse et d'un rapport de la Cour des comptes de 2023. Je n'ai pas pu en relire le texte, car le PDF était illisible. Ils sont donc mentionnés dans les hypothèses mais ne servent pas au calcul.
+
+TERMINÉ 17 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/attal-renaissance/securite-justice: 17/17 mesures chiffrées, 0 erreur(s)

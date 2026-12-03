@@ -1,0 +1,23 @@
+Les 17 éléments du thème « logement » sont vérifiés et le validateur final ne signale aucune erreur. Les lignes sont dans `f01.jsonl` (10 éléments), `f02.jsonl` (7 éléments) et `f03.jsonl` (3 incohérences, 1 omission).
+
+**Verdicts**
+- **Exacts (5)** : a130 (expulsions record), a131 (2,885 millions de demandes de logement social fin 2025), a132 (4,2 millions de mal-logés), a184 (350 000 sans domicile).
+- **Approximatifs (8)** : a129, a181, a192, a210, a230, c004, c006, 006. Le doublement des sans-domicile (a129) s'est fait en 15 ans selon la Fondation pour le Logement, et non en dix.
+- **Trompeur (1)** : a187. Les 2 355 enfants de l'été 2026 sont un décompte d'une seule nuit après appel au 115, pas un nombre « chaque nuit dans la rue ».
+- **Faux (1)** : a059. Les logements classés F ou G représentent 12,7 % des résidences principales, pas la moitié. Les « 2 000 ans » ne correspondent à aucun calcul retrouvé, et les « 10 000 morts » sont une estimation modélisée, pas un décompte.
+- **Sous-estimé (1)** : 004. Les APL seules coûteraient environ 1,6 Md€ pour +10 %, mais les seules pensions de droit direct environ 36 Md€. Le total de 8 Md€ ne peut donc pas couvrir « toutes les pensions, allocations familiales et APL ».
+- **Invérifiables (2)** : a133 (loyers doublés depuis les années 1970) et a134 (accession réservée aux riches). Je n'ai trouvé aucune série couvrant la période.
+
+**Incohérences et omission**
+- 4,2 millions de mal-logés dans un document et 4 millions dans l'autre (a132 et a181).
+- Le chiffrage des 8 Md€ pour +10 % sur pensions, allocations familiales et APL ne tient pas (004).
+- « Un logement sur deux » est une passoire (a059), alors que la mesure c004 vise à rénover en un mandat 3,5 millions de logements F et G. Le document écrit aussi « dès 2026 » pour un budget 2027.
+- Omission : le plan de construction de logements publics n'est pas chiffré.
+
+**Limites**
+- Plusieurs extraits viennent de sites relais, faute d'accès aux pages officielles (erreur 403 sur UNICEF et USH, PDF illisibles pour France Stratégie et la DREES). Le chiffre DREES des pensions (359,7 Md€) est donc cité sans extrait recopié. Le rendement de l'ISF en 2017 (environ 4,2 Md€) et les chiffres Anah/MaPrimeRénov' ne sont pas non plus appuyés par un extrait de la source officielle.
+- Pour a192, le calcul 5 € × 12 × 6,5 millions = 390 M€ est cohérent, mais le nombre de 6,5 millions de bénéficiaires en 2017 n'est pas confirmé.
+
+TERMINÉ 17 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/melenchon-lfi/logement: 17/17 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

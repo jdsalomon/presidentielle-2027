@@ -1,0 +1,33 @@
+{
+ "unite": "lassalle-resistons/environnement-biodiversite",
+ "a_examiner": [
+  {
+   "ref": "environnement-biodiversite/biodiversite-protection",
+   "position": "Sortir des directives « Habitats » et « Oiseaux » et de la Convention de Berne, et traiter paysages, chemins et cours d'eau en biens communs."
+  },
+  {
+   "ref": "environnement-biodiversite/ocean-protection",
+   "position": "Développer la recherche sur le milieu océanique et la biodiversité marine."
+  },
+  {
+   "ref": "environnement-biodiversite/peche",
+   "position": "Défendre la chasse et la pêche traditionnelles comme patrimoine national."
+  },
+  {
+   "ref": "environnement-biodiversite/chasse",
+   "position": "Défendre la chasse et la pêche traditionnelles comme patrimoine national."
+  },
+  {
+   "ref": "environnement-biodiversite/eau-tarif-acces",
+   "position": "Maîtriser le prix de l'eau et de l'électricité."
+  },
+  {
+   "ref": "environnement-biodiversite/international-env",
+   "position": "Sortir des directives « Habitats » et « Oiseaux » et de la Convention de Berne."
+  },
+  {
+   "ref": "environnement-biodiversite/eau-outre-mer",
+   "position": "Mettre au point un dispositif assurant eau potable et assainissement aux territoires d'Outre-mer."
+  }
+ ]
+}

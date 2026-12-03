@@ -1,0 +1,20 @@
+Les 8 éléments sont vérifiés et le validateur donne zéro erreur. Voici les verdicts, dans `f01.jsonl`, et l'incohérence trouvée, dans `f02.jsonl`.
+
+| Réf. | Verdict | Point clé |
+|---|---|---|
+| a055 | invérifiable | La page du SGDSN (Secrétariat général de la défense et de la sécurité nationale) était bloquée. La seule source lisible est l'ICDS, un centre de recherche estonien, qui reprend la Revue nationale stratégique 2025. Elle évoque un « risque de guerre ouverte au cœur de l'Europe » d'ici 2030, ce qui va contre l'affirmation. |
+| a056 | exact | Le ministère des Armées donne 10,9 millions de km² de zone économique exclusive, au 2e rang mondial. |
+| a057 | invérifiable | Les sources donnent 300 km de portée pour le Klub-S, la version export du Kalibr. Alger-Marseille fait environ 750 km, donc l'affirmation paraît fausse. Aucune source officielle ne le confirme, d'où le verdict adouci. |
+| a058 | approximatif | L'incident du 10 juin 2020 est réel, mais la Turquie conteste la version française. « Aucun État européen » est excessif : l'OTAN a enquêté et plusieurs alliés ont évoqué l'incident. |
+| a059 | approximatif | Les non-renouvellements de contrat ont augmenté de 70 % depuis 2018, selon le Sénat. Je n'ai pas trouvé d'indicateur chiffré sur la préparation opérationnelle. |
+| a060 | exact | Les bases du Tchad, de Côte d'Ivoire et du Sénégal ont été rétrocédées en 2025. Il reste Djibouti et Gabon. |
+| c021 | approximatif | À 2,3 % du PIB 2032 du Cahier rouge (3 323 Md€), on obtient 76,4 Md€. Les 7 Md€ supposent une base d'environ 69 Md€, proche du niveau 2026 pensions incluses (68,4 Md€). Cette base n'est pas indiquée. |
+| 060 | approximatif | La cible passe de 2,5 % à 2,3 % selon le document. Le gouvernement vise 2,5 % dès 2030. |
+
+**Incohérence relevée** : le livret d'avril 2025 s'engage sur 2,5 % du PIB, alors que le Cahier rouge et le Programme de novembre 2026 retiennent 2,3 %. Le chiffrage de 7 Md€ ne correspond qu'à la cible de 2,3 %.
+
+Les deux verdicts « invérifiable » viennent du validateur : il a refusé `trompeur` (a055) et `faux` (a057), faute de source officielle ou d'institut.
+
+TERMINÉ 8 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/dupont-aignan-debout-la-france/defense: 8/8 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

@@ -1,0 +1,61 @@
+{
+ "unite": "asselineau-upr/egalite-droits-libertes",
+ "a_examiner": [
+  {
+   "ref": "egalite-droits-libertes/laicite-principes",
+   "position": "Référendum si nécessaire pour inscrire dans la Constitution la double tradition laïque des Lumières et chrétienne ; collectivités ne cédant jamais aux pressions communautaristes."
+  },
+  {
+   "ref": "egalite-droits-libertes/expression-presse",
+   "position": "Initiative internationale pour reconnaître le rôle de service public des grandes plateformes et interdire l'usage abusif de leurs conditions d'utilisation pour censurer ; la justice régule les propos haineux."
+  },
+  {
+   "ref": "egalite-droits-libertes/nationalite-vote",
+   "position": "Naturaliser uniquement les personnes manifestant une claire volonté d'assimilation, avec instructions précises aux administrations."
+  },
+  {
+   "ref": "egalite-droits-libertes/vss-justice-protection",
+   "position": "Veiller à la bonne application des dispositions protégeant les victimes : traitement de toutes les plaintes, éloignement du conjoint violent, bracelets anti-rapprochement."
+  },
+  {
+   "ref": "egalite-droits-libertes/lois-securitaires",
+   "position": "Interdiction constitutionnelle de tout confinement ou couvre-feu non strictement limité dans le temps et l'espace."
+  },
+  {
+   "ref": "egalite-droits-libertes/donnees-numerique",
+   "position": "Interdiction constitutionnelle de la surveillance généralisée (QR code, pass, Digital ID Wallet), interdiction des puces RFID dans le corps, neutralité du net, plateformes sans censure hors cadre légal."
+  },
+  {
+   "ref": "egalite-droits-libertes/egalite-salariale",
+   "position": "Abattement supplémentaire de 5 % de charges pour les entreprises scrupuleusement respectueuses de l'égalité des salaires."
+  },
+  {
+   "ref": "egalite-droits-libertes/ecole-laicite",
+   "position": "Veiller à ce que les messages clivants ne soient pas diffusés à l'école républicaine."
+  },
+  {
+   "ref": "egalite-droits-libertes/associations",
+   "position": "Mettre fin aux subventions aux groupes de pression promouvant une vision communautariste, racialiste, sexiste ou séparatiste régionale."
+  },
+  {
+   "ref": "egalite-droits-libertes/constitution-egalite",
+   "position": "Référendum si nécessaire pour inscrire dans la Constitution la double tradition laïque des Lumières et chrétienne."
+  },
+  {
+   "ref": "egalite-droits-libertes/international-droits",
+   "position": "Retirer la France de certains articles de la CEDH pour contrôler arrivées et reconduites à la frontière."
+  },
+  {
+   "ref": "egalite-droits-libertes/financement-cultes",
+   "position": "Interdire tout financement étranger des lieux de culte en France."
+  },
+  {
+   "ref": "egalite-droits-libertes/instruction-ecole-liberte",
+   "position": "Rétablir le régime déclaratif pour l'instruction en famille, avec tous les contrôles nécessaires."
+  },
+  {
+   "ref": "egalite-droits-libertes/libertes-medicales",
+   "position": "Réaffirmer par la loi liberté de prescription, secret médical, consentement éclairé et liberté vaccinale ; supprimer le passe dès les premiers jours ; interdire constitutionnellement confinements et surveillance généralisée."
+  }
+ ]
+}

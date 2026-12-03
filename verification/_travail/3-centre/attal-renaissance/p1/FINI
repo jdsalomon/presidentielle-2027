@@ -1,0 +1,16 @@
+TERMINÉ 169 affirmations, 35 chiffrages
+
+Le validateur donne 0 erreur. J'ai lu en entier les 7 documents de chantiers et les 98 pages de mesures de la liste.
+
+- **Chiffrage global :** le programme n'a pas de tableau de chiffrage d'ensemble. Je n'ai relevé qu'un seul `budget-global`, a071 : 150 milliards d'euros d'économies, dont deux tiers sur le modèle social, sans hausse d'impôt. Le détail de ces économies n'est donné nulle part. L'ensemble de la liste de mesures n'est donc pas chiffré à ce niveau.
+- **Coût des mesures :** peu de mesures ont un coût chiffré. Le droit au brut (250 € nets), la revalorisation des professeurs (200 à 500 €) et les 3 000 magistrats sont annoncés sans montant de coût. Pour les professeurs et le droit au brut, seul le financement est donné, en termes généraux (économies sur les dépenses sociales).
+- **Sources citées :** seule la page « dette écologique » donne une bibliographie numérotée (INSEE, Météo-France, Bilal et Känzig, France Assureurs, etc.). Ailleurs, les sources sont des mentions brèves : SIPRI, OCDE, Dress, PISA, TIMSS, rapport du Sénat 2022, Institut Montaigne, ANSSI. Toutes les autres affirmations ont `source_citee` à `null`.
+- **Chiffres qui divergent d'un document à l'autre :**
+  - Part des énergies fossiles : environ 56 % en 2024 (dette écologique) contre près de 60 % (fusion nucléaire et plan Messmer II).
+  - Dépenses sociales : 57 € sur 100 € dépensés, « plus de la moitié » (dette de l'État) contre « deux tiers de l'ensemble des dépenses publiques » (équilibre Sécurité sociale).
+  - Économies de l'assurance chômage : « plus de 4 milliards » pour la réforme de 2024 contre 5 milliards pour la reprise annoncée.
+- **Pages web :** les citations du corpus portent toutes `page: null`, puisque ce sont des pages web.
+- **Passages illisibles :** aucun.
+- **Doublons :** a074 reprend en partie le fait déjà relevé en a029 (rangs 7e puis 20e en mathématiques), avec un angle différent (le brevet obtenu par près de neuf élèves sur dix). Je n'ai pas fusionné les deux lignes.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/3-centre/attal-renaissance/p1: 169 affirmations, 35 chiffrages, 0 erreur(s)

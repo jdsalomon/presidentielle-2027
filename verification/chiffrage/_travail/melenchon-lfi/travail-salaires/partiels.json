@@ -1,0 +1,20 @@
+{
+ "examinees": [
+  "melenchon-lfi-008",
+  "melenchon-lfi-010"
+ ],
+ "partiels": [
+  {
+   "ref": "melenchon-lfi-008",
+   "couverture": "partielle",
+   "couvert": "Le chiffrage rattaché est l'enveloppe de 37,5 milliards d'euros des dépenses d'urgence « revenus des classes populaires ». Les lignes détaillées de cette enveloppe sont le point d'indice (17 Md€), les APL (8 Md€), la garantie d'autonomie jeunes (9,5 Md€) et l'assurance chômage (3 Md€). Leur somme fait exactement 37,5 Md€.",
+   "non_couvert": "Le coût du passage du SMIC à 1 700 euros net n'apparaît dans aucune de ces lignes. Il reste à chiffrer, y compris l'effet sur les employeurs et sur les exonérations de cotisations. La hausse des minima sociaux qui doit l'accompagner reste elle aussi à chiffrer."
+  },
+  {
+   "ref": "melenchon-lfi-010",
+   "couverture": "partielle",
+   "couvert": "Le chiffrage rattaché est l'enveloppe de 37,5 milliards d'euros. Elle ne contient qu'une revalorisation de 10 % du point d'indice des fonctionnaires (17 Md€), ainsi que les APL, la garantie d'autonomie et l'assurance chômage. Elle n'inclut donc qu'une revalorisation ponctuelle dans la fonction publique.",
+   "non_couvert": "Aucune ligne ne chiffre l'indexation des salaires sur l'inflation. Cela concerne le mécanisme permanent dans la fonction publique, au-delà des 10 % du point d'indice, et l'indexation dans le privé. Le coût pour les employeurs privés et pour les finances publiques reste à chiffrer."
+  }
+ ]
+}

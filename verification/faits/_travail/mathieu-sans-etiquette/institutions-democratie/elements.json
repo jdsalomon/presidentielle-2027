@@ -1,0 +1,64 @@
+{
+ "unite": "mathieu-sans-etiquette/institutions-democratie",
+ "a_verifier": [
+  {
+   "ref": "mathieu-sans-etiquette-a002",
+   "texte": "[mathieu-sans-etiquette-a002] AFFIRMATION (prevision) : L'organisation de la convention citoyenne coûterait entre 17 et 33 millions d'euros | chiffres : entre 17 et 33 millions d'euros total | source citée par le candidat : documents de chiffrage préparatoires | citation : « Les documents de chiffrage préparatoires évaluent l’organisation de la convention entre 17 et 33 millions d’euros » | où : corpus/6-divers/mathieu-sans-etiquette/programme.md (https://benoitmathieu2027.fr/programme)"
+  },
+  {
+   "ref": "mathieu-sans-etiquette-a003",
+   "texte": "[mathieu-sans-etiquette-a003] AFFIRMATION (prevision) : Un référendum national coûterait entre 150 et 220 millions d'euros | chiffres : entre 150 et 220 millions d'euros total | source citée par le candidat : documents de chiffrage préparatoires | citation : « un référendum national entre 150 et 220 millions d’euros » | où : corpus/6-divers/mathieu-sans-etiquette/programme.md (https://benoitmathieu2027.fr/programme)"
+  },
+  {
+   "ref": "mathieu-sans-etiquette-a004",
+   "texte": "[mathieu-sans-etiquette-a004] AFFIRMATION (constat) : Le CESE est une structure indépendante | source citée par le candidat : aucune | citation : « Un tirage au sort encadré par le CESE, une structure indépendante, constituera un groupe diversifié » | où : corpus/6-divers/mathieu-sans-etiquette/programme.md (https://benoitmathieu2027.fr/programme)"
+  },
+  {
+   "ref": "mathieu-sans-etiquette-a005",
+   "texte": "[mathieu-sans-etiquette-a005] AFFIRMATION (constat) : L'article 11 de la Constitution prévoit une procédure de référendum permettant de valider le processus et le texte | source citée par le candidat : aucune | citation : « Engager la procédure constitutionnelle de référendum prévue par l’article 11 » | où : corpus/6-divers/mathieu-sans-etiquette/programme.md (https://benoitmathieu2027.fr/programme)"
+  },
+  {
+   "ref": "mathieu-sans-etiquette-a006",
+   "texte": "[mathieu-sans-etiquette-a006] AFFIRMATION (constat) : Pendant la transition, le président exercera les responsabilités que lui confère la Constitution en vigueur, et le gouvernement et les administrations continueront à faire fonctionner les services publics | source citée par le candidat : aucune | citation : « Pendant la transition, le président exercera les responsabilités que lui confère la Constitution en vigueur. » | où : corpus/6-divers/mathieu-sans-etiquette/programme.md (https://benoitmathieu2027.fr/programme)"
+  },
+  {
+   "ref": "mathieu-sans-etiquette-a007",
+   "texte": "[mathieu-sans-etiquette-a007] AFFIRMATION (constat) : Son programme est financé et contrôlé | source citée par le candidat : aucune | citation : « ## Un programme financé et contrôlé » | où : corpus/6-divers/mathieu-sans-etiquette/programme.md (https://benoitmathieu2027.fr/programme)"
+  },
+  {
+   "ref": "mathieu-sans-etiquette-c001",
+   "texte": "[mathieu-sans-etiquette-c001] CHIFFRAGE (cout) : entre 17 et 33 millions d'euros — organisation de la convention citoyenne de 500 personnes | mesures : Confier à 500 citoyens tirés au sort la rédaction de la nouvelle Constitution ; Donner aux 500 citoyens neuf mois de délibération, dans douze sessions de trois jours, avec l'appui de spécialistes aux  ; Prendre en charge les frais de transport, d'hébergement et de restauration des participants et prévoir indemnités, solut | source citée par le candidat : documents de chiffrage préparatoires | citation : « Les documents de chiffrage préparatoires évaluent l’organisation de la convention entre 17 et 33 millions d’euros » | où : corpus/6-divers/mathieu-sans-etiquette/programme.md (https://benoitmathieu2027.fr/programme)"
+  },
+  {
+   "ref": "mathieu-sans-etiquette-c002",
+   "texte": "[mathieu-sans-etiquette-c002] CHIFFRAGE (cout) : entre 150 et 220 millions d'euros — référendum national | mesures : Engager la procédure de référendum de l'article 11 pour que les Français valident le processus dès le début et se pronon ; Accompagner la mise au vote d'une présentation accessible de ses effets, d'avis contradictoires et des règles de passage | source citée par le candidat : documents de chiffrage préparatoires | citation : « un référendum national entre 150 et 220 millions d’euros » | où : corpus/6-divers/mathieu-sans-etiquette/programme.md (https://benoitmathieu2027.fr/programme)"
+  }
+ ],
+ "contexte": [
+  "Chiffrage d'ensemble annoncé par le candidat :",
+  "[mathieu-sans-etiquette-a001] AFFIRMATION (budget-global) : Les documents de chiffrage préparatoires évaluent l'ordre de grandeur total du programme à 167 à 253 millions d'euros (convention de 17 à 33 millions, référendum de 150 à 220 millions) | chiffres : 167 à 253 millions d'euros total ; 17 et 33 millions d'euros total ; 150 et 220 millions d'euros total | source citée par le candidat : documents de chiffrage préparatoires | citation : « Les documents de chiffrage préparatoires évaluent l’organisation de la convention entre 17 et 33 millions d’euros et un référendum national entre 150 et 220 millions d’euros, soit un ordre de grandeur total de 167 à 253 millions d’euros. » | où : corpus/6-divers/mathieu-sans-etiquette/programme.md (https://benoitmathieu2027.fr/programme)"
+ ],
+ "refs_contexte": [
+  "mathieu-sans-etiquette-a001",
+  "mathieu-sans-etiquette-001",
+  "mathieu-sans-etiquette-002",
+  "mathieu-sans-etiquette-003",
+  "mathieu-sans-etiquette-004",
+  "mathieu-sans-etiquette-005",
+  "mathieu-sans-etiquette-006",
+  "mathieu-sans-etiquette-007",
+  "mathieu-sans-etiquette-008",
+  "mathieu-sans-etiquette-009",
+  "mathieu-sans-etiquette-010",
+  "mathieu-sans-etiquette-011",
+  "mathieu-sans-etiquette-a001",
+  "mathieu-sans-etiquette-a002",
+  "mathieu-sans-etiquette-a003",
+  "mathieu-sans-etiquette-a004",
+  "mathieu-sans-etiquette-a005",
+  "mathieu-sans-etiquette-a006",
+  "mathieu-sans-etiquette-a007",
+  "mathieu-sans-etiquette-c001",
+  "mathieu-sans-etiquette-c002"
+ ]
+}

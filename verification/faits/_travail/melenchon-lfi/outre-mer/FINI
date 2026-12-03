@@ -1,0 +1,20 @@
+Les 4 éléments sont vérifiés et le validateur final ne signale aucune erreur. Je n'ai trouvé aucune incohérence, donc je n'ai pas écrit de dernier fichier pour les incohérences.
+
+Verdicts (fichier `f01.jsonl`) :
+- **a057 (eau potable) : trompeur.** Le rendement moyen du réseau est de 79 % en France (Sispea 2024). Outre-mer, il va de 50-60 % en Guadeloupe à 70-80 % à Mayotte (données 2020-2021). La « moitié perdue » ne vaut donc qu'au plus pour la Guadeloupe. Je n'ai pas trouvé de chiffre sur la multiplication des ruptures d'accès à l'eau.
+- **a135 (services publics, chlordécone) : approximatif.** Seul le volet chlordécone est confirmé par une source officielle, le rapport de l'Assemblée nationale. Il ne concerne que les Antilles. Je n'ai trouvé aucun indicateur chiffré pour le recul des services publics, les retards d'investissement ou les monopoles.
+- **a157 (domaine maritime, Guyane) : approximatif.**
+  - Le deuxième rang mondial de la zone économique exclusive française est confirmé, à environ 10,2 millions de km².
+  - Le chiffre de 80 % de la biodiversité est attribué par le Muséum national d'histoire naturelle à l'ensemble de l'outre-mer, pas à la Guyane seule.
+  - Je n'ai pas confirmé la frontière de 730 km avec le Brésil, qui ne vient que de Wikipédia.
+  - Mon premier verdict était « trompeur ». Le validateur l'a refusé, car mes sources (Muséum et Géoconfluences) ne comptent pas comme officielles. Je l'ai donc adouci en « approximatif ».
+- **a179 (pauvreté) : approximatif.**
+  - L'Insee donne des taux par territoire, de 26,8 % à 77,3 %. Les données de la Guadeloupe, de la Guyane et de Mayotte datent de 2017 et ne sont pas comparables aux autres.
+  - Je n'ai trouvé aucun taux d'ensemble pour l'outre-mer dans les sources officielles. Le chiffre de 43,3 % n'apparaît que dans un relais de l'UNCCAS (mars 2026), qui ne cite pas de source.
+  - Le rapport « près de trois fois » avec 15,3 à 15,5 % en France est cohérent.
+
+Incohérences sur le chiffrage d'ensemble (a009, a010) : 106,4 − 81,7 = 24,7 Md€, ce qui correspond aux « 25 milliards » annoncés. Je n'ai pas cherché d'omission de mesure outre-mer dans ce chiffrage.
+
+TERMINÉ 4 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/melenchon-lfi/outre-mer: 4/4 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

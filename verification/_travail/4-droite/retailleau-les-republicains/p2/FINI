@@ -1,0 +1,13 @@
+TERMINÉ 154 affirmations, 68 chiffrages
+
+Les six fichiers de ma liste sont lus en entier et le validateur donne 0 erreur. Fichiers écrits dans `verification/_travail/4-droite/retailleau-les-republicains/p2/` : a01 à a05 (affirmations) et b01 à b03 (chiffrages).
+
+- **Manifeste et pages « mesures »** : ils n'apportent aucun chiffrage de mesure. J'y ai relevé uniquement des affirmations (a02) : censures du Conseil constitutionnel, seuil du RIP, jurisprudences CEDH et CJUE, ZAN. La page sur l'abrogation du ZAN complète une affirmation du livret logement (a001, a044).
+- **Livret IA** : le programme chiffre un effort brut d'environ 23 Md€ sur le quinquennat, dont 11,6 Md€ d'investissement nouveau. Je l'ai relevé comme `budget-global` (a106) et j'ai détaillé les postes de son tableau en b02.
+- **Livret logement** : deux montants (150 000 et 450 000 logements par la fin des interdictions DPE) sont présentés comme « nos estimations » sans autre source. Je les ai notés avec cette source telle quelle.
+- **Livret école** : le renvoi au « document de travail Revalorisation des professeurs » est noté comme source (b03). Son contenu n'est pas dans mes fichiers.
+- **Livret IA, à noter** : le rapport IGF-IGAS-IGA est daté d'avril 2026 à un endroit et « publié le 2 juillet dernier » à un autre. J'ai gardé les deux formulations dans les sources citées.
+- **Livret IA, passages ambigus** : une dizaine d'endroits où le texte porte un tiret insécable ou une coupure de mot (« IGF‑IGAS‑IGA », « 2023‑2024 ») m'ont fait raccourcir les citations pour qu'elles restent retrouvables.
+- **Illisible** : aucun passage. Je n'ai pas ouvert les PDF originaux, le texte extrait était exploitable partout.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/4-droite/retailleau-les-republicains/p2: 154 affirmations, 68 chiffrages, 0 erreur(s)

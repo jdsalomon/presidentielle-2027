@@ -1,0 +1,28 @@
+Les 12 mesures ont une ligne dans `e01.jsonl` et `e02.jsonl`, et le validateur final donne zéro erreur. Neuf sont chiffrées et trois sont classées `inestimable` (106, 110, 111).
+
+La plupart des chiffrages reposent sur des hypothèses fortes (confiance « faible »). Seule la 113 est en confiance « moyenne ». Aucune mesure n'a d'estimation officielle ou indépendante qui la vise directement : j'ai pris un budget existant comme référence et supposé une part supplémentaire.
+
+| Réf. | Mesure | Md€/an | Méthode et source principale |
+|---|---|---|---|
+| 099 | Revenu de transition écologique | 0,17 – 0,34 | Calcul : +50 % à +100 % de l'enveloppe bio de 340 M€/an (Sénat, 2022) |
+| 102 | Réduction des intrants | 0,225 – 0,45 | Calcul : retour d'Écophyto de 25 M€ à 250 M€ (Sénat, PLF 2026), jusqu'au double |
+| 106 | Accès au foncier | inestimable | Aucun instrument précisé |
+| 107 | Transmission des exploitations | 0,006 – 0,05 | Calcul : crédits AITA, 14 M€ en 2023 contre 20 M€ promis (Sénat, PLF 2025) |
+| 108 | Pastoralisme, carbone, agroécologie | 0,05 – 0,17 | Calcul : 15 à 50 % de l'enveloppe bio de 340 M€/an |
+| 110 | Stocks stratégiques, volatilité | inestimable | Produits, volumes et mécanisme non précisés |
+| 111 | Autorité européenne des prix | inestimable | Coût UE, aucune source trouvée |
+| 112 | Cantine bio et locale | 0,14 – 0,42 | Calcul : surcoût EGalim de 0,14 à 0,42 € par repas (réponse ministérielle, Assemblée nationale, 2023), pour environ 1 milliard de repas par an |
+| 113 | Expérimentations de sécurité sociale de l'alimentation | 0,015 – 0,05 | Rapport de l'Assemblée sur la PPL n° 386 : 15 M€ pour 30 expérimentations, 450 000 €/an pour la caisse de Montpellier |
+| 116 | Plan national pour l'alimentation solidaire | 0,02 – 0,07 | Calcul : 15 à 50 % des 147,4 M€ de l'action « Aide alimentaire » (Sénat, PLF 2025) |
+| 118 | Résilience des forêts | 0,27 – 0,35 | Calcul : 3,4 à 4,2 Md€ sur 10 ans (rapport Objectif Forêt), moins 70,7 M€ déjà prévus (Sénat, PLF 2026) |
+| 120 | Filière bois, projets territoriaux | 0,01 – 0,03 | Calcul : 13 régions à 0,75 – 2 M€ chacune, montant unitaire supposé |
+
+Points à connaître :
+- **Sources de presse :** le validateur refusait les sources de presse seules, donc j'ai remplacé celles des lignes 099, 102, 108, 112, 116 et 118 par des sources officielles. La ligne 118 cite aussi un site spécialisé pour le chiffre Objectif Forêt, que je n'ai pas lu à la source.
+- **Nombre de repas (112) :** le chiffre d'environ 1 milliard de repas par an est un ordre de grandeur de presse. Je n'ai pas trouvé de source officielle.
+- **Sources inaccessibles :** les pages de la Cour des comptes et plusieurs PDF n'ont pas pu être lus. Je n'ai donc pas cité le rapport 2024 sur la forêt ni la note sur l'ONF.
+- **Chevauchements :** certaines mesures se recouvrent partiellement (099, 102 et 108 ; 106 et 107). Je ne les ai pas retranchées entre elles. Aucune n'est marquée `doublon_de`.
+
+TERMINÉ 9 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/glucksmann-place-publique-ps/agriculture-alimentation: 12/12 mesures chiffrées, 0 erreur(s)

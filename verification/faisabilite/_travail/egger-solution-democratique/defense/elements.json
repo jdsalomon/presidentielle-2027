@@ -1,0 +1,13 @@
+{
+ "unite": "egger-solution-democratique/defense",
+ "a_examiner": [
+  {
+   "ref": "defense/condition-militaire",
+   "position": "Suivre l'action du gouvernement en défense et veiller à ce que les militaires exercent dans de bonnes conditions et soient respectés."
+  },
+  {
+   "ref": "defense/controle-democratique-defense",
+   "position": "Transparence des décisions de défense et d'intervention, remise en cause possible par vote populaire des décisions urgentes confirmées par le Parlement, initiative citoyenne sur les missions de l'armée, sans empiéter sur la prérogative du gouvernement."
+  }
+ ]
+}

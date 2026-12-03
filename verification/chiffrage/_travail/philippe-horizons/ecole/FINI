@@ -1,0 +1,18 @@
+Les 12 lignes sont écrites (`e01.jsonl` et `e02.jsonl`) et le validateur final ne signale aucune erreur. Seules 4 mesures ont un montant. Les 8 autres sont classées `inestimable` faute de source que j'aie pu vérifier.
+
+| Mesure | Montant (Md€ par an) | Méthode | Confiance |
+|---|---|---|---|
+| 106, +20 % de salaire des enseignants | 6,0 à 9,0 | estimation officielle | moyenne |
+| 107, moins d'élèves par classe | 1,0 à 2,2 | estimation indépendante | faible |
+| 120, reconnaissance du métier d'AESH | 0,3 à 0,6 | calcul | faible |
+| 110, 111, 114, 117, 118, 119, 121, 125, 243 | aucun | inestimable | faible |
+
+- **106 :** une hausse de 10 % des salaires des enseignants a été chiffrée à 3,6 Md€ (Public Sénat, 2023). J'ai doublé ce chiffre pour 20 %. La fourchette tient compte du fait que le candidat vise surtout le milieu de carrière. Elle intègre aussi d'éventuelles cotisations employeur.
+- **107 :** j'ai retenu l'estimation de l'Institut Montaigne (2,2 Md€ pour 20 élèves en primaire et 30 au collège). Le haut de la fourchette est ce chiffre, car le candidat ne donne ni seuil ni calendrier. Inégalités.fr donne 5 Md€ pour un plafond de 15 élèves en primaire.
+- **120 :** je suis parti des 3,16 Md€ de crédits AESH du PLF 2026 (Sénat). J'ai supposé une revalorisation de 10 à 20 % de cette masse salariale.
+- **Neuf mesures sans montant :** la mesure est trop vague, ou aucune source officielle ne chiffre ses coûts. Pour le 3018 (118), j'ai écarté un montant de 1,4 M€ lu dans le résumé d'une recherche, car je n'ai pas pu le vérifier dans la page de l'amendement. Pour les écoles normales (114), le chiffre de la Cour des comptes (environ 1 Md€ pour la formation initiale) n'a pas pu être relu dans son PDF.
+- **Hors périmètre :** le chiffrage d'ensemble du candidat (déficit, 150 Md€ d'économies) n'a pas été revérifié, comme demandé.
+
+TERMINÉ 12 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/philippe-horizons/ecole: 12/12 mesures chiffrées, 0 erreur(s)

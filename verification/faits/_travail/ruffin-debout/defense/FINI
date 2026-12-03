@@ -1,0 +1,17 @@
+Le validateur ne signale aucune erreur sur les deux fichiers (`f01.jsonl` et `f02.jsonl`).
+
+**Affirmation a559 (1 Md€ = 1,5 % du budget de la Défense) : approximative.**
+- Sur le budget 2026 du ministère des Armées pensions comprises (68,4 Md€ au projet de loi de finances), 1 Md€ représente 1,46 %. Le chiffre est donc juste sur ce périmètre.
+- Sur la mission Défense hors pensions (57,1 Md€), 1 Md€ représente 1,75 %.
+- Le candidat ne précise pas le périmètre et ne cite aucune source.
+- Ces montants sont ceux du projet de loi de finances d'octobre 2025. La loi de finances adoptée donne 56,9 Md€ hors pensions pour la mission Défense.
+
+**Deux points relevés dans `f02.jsonl` :**
+- **Incohérence** (a675, a676, a790) : 22 Md€ de baisse des dépenses plus 26 à 44,5 Md€ de recettes font 48 à 66,5 Md€, alors que le plan annonce 48 à 62 Md€. Le haut de la fourchette dépasse de 4,5 Md€. Je n'ai pas pu savoir si un autre poste explique l'écart. Je n'ai ouvert aucun de ces trois passages du plan, donc ce constat repose sur les chiffres de la liste.
+- **Omission** : le laboratoire public d'IA, financé en partie par les crédits de la défense, n'a aucun montant dans le chiffrage d'ensemble. Je n'ai pas relu le plan de redressement pour voir s'il le mentionne ailleurs.
+
+Je n'ai vérifié ni a675, a676, a790, ni a791, qui n'étaient là que pour repérer les incohérences.
+
+TERMINÉ 1 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/ruffin-debout/defense: 1/1 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

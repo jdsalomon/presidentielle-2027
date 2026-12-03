@@ -1,0 +1,25 @@
+Les cinq éléments sont vérifiés dans `f01.jsonl`, et le validateur ne signale aucune erreur. Je n'ai trouvé aucune incohérence ni omission entre ces éléments. Je n'ai donc écrit aucun fichier d'incohérences.
+
+| Réf. | Verdict | Points clés |
+|---|---|---|
+| a025 | exact | En 2022, Ensemble! a eu 245 sièges sur les 289 nécessaires. En 2024, l'Assemblée est en trois blocs sans majorité. |
+| a026 | invérifiable | Le quinquennat et l'inversion du calendrier de 2001 sont des faits. Le lien avec l'affaiblissement de la fonction présidentielle relève de l'analyse politique. |
+| a027 | invérifiable | C'est une prévision sans donnée de référence. Il n'existe pas de probabilité chiffrée pour 2027. |
+| a028 | approximatif | Le « non » de 2005 a eu 54,67 %, ce qui est exact. Les jugements sur le lien défait et les référendums qui « déchirent » ne sont pas mesurables. Le rejet de 2005 ne s'est pas joué à 50 %+1. |
+| a031 | approximatif | L'article 11 permet bien de passer sans vote du Parlement. Le Conseil constitutionnel ne s'est jamais prononcé sur le fond, donc « réflexion bien établie » dépasse l'état du droit. |
+
+Trois limites sur les sources :
+- Je n'ai pas pu ouvrir les pages Vie publique sur le quinquennat. a026 et a027 n'ont donc pas toutes les sources recopiées attendues.
+- Pour a028, l'extrait vient de Public Sénat et pas du Conseil constitutionnel.
+- Pour a031, l'extrait du Club des juristes est court. Celui de la décision 62-20 DC vient d'un résumé de la page, pas d'une lecture directe.
+
+TERMINÉ 5 éléments vérifiés, 0 incohérences
+
+Sources :
+- [Paris Match Belgique (AFP), législatives 2022](https://www.parismatch.be/actualites/politique/2022/06/20/legislatives-francaises-245-sieges-pour-ensemble-137-pour-la-nupes-et-ses-allies-89-pour-le-rn-DLNT77WSA5BQZDM64NF6K4F6JQ/)
+- [LCP, législatives 2024](https://lcp.fr/actualites/legislatives-2024-la-france-politique-en-cartes-et-en-infographies-a-l-issue-des)
+- [Public Sénat, référendum de 2005](https://www.publicsenat.fr/actualites/politique/20-ans-apres-la-plaie-encore-vive-du-referendum-sur-la-constitution-europeenne)
+- [Club des juristes, article 11](https://www.leclubdesjuristes.com/droit/article-11-peut-on-vraiment-reviser-la-constitution-par-referendum-17913/)
+- [Conseil constitutionnel, décision 62-20 DC](https://www.conseil-constitutionnel.fr/decision/1962/6220DC.htm)
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste/institutions-democratie: 5/5 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

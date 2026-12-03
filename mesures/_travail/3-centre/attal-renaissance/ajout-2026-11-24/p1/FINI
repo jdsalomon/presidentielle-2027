@@ -1,0 +1,18 @@
+TERMINÉ 47 mesures
+
+Le validateur donne 0 erreur et 0 avertissement. Les mesures sont dans `01.jsonl` (40 mesures) et `02.jsonl` (7 mesures). Les documents ne sont pas numérotés, donc aucun `numero_officiel` n'est renseigné.
+
+Parmi les 47 mesures, les cas les plus incertains sont ceux où j'ai tranché sur le « dans le doute » de la consigne. Ils pourront donner des doublons à l'assemblage :
+- **Possibles doublons avec la liste existante :**
+  - Les 011, 014, 015 et 024 touchent des objets proches de 151, 016, 014 et 011.
+  - La 009 (adapter tous les établissements scolaires au climat en cinq ans) est proche de 074 (plan de climatisation).
+  - La 010 (lithium) est proche de 150 (rouvrir le dossier minier).
+  - La 018 reprend l'interdiction des réseaux sociaux (009 existante) sous l'angle du référendum.
+  - La 034 est proche de 182 (responsabilité des parents).
+- **Mesures de la liste non réextraites**, car déjà présentes : le bonus électrique d'occasion, la DARPA européenne, les mesures sur les eaux usées, les retenues d'eau et les sanctions sécheresse, ainsi que le livret garde d'enfant. C'est aussi le cas du plan épargne retraite de 1 000 € par nouveau-né, de la préférence travail, de la durée de cotisation, des heures supplémentaires, de la semaine de quatre jours, des horaires adaptés et du zéro déficit en 2037. Les mesures sur la taxation des produits chinois, le contrôle des investissements chinois et les donations entrent aussi dans cette catégorie.
+- **Mesures non extraites faute de contenu propre :** « Entrer plus tôt dans la vie active » et « moins de vingt élèves par classe » recoupent 022, 023, 024 et 010. Les « quatre vecteurs de puissance » de la page Frontières sont un simple cadrage.
+
+Aucun passage illisible.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/3-centre/attal-renaissance/ajout-2026-11-24/p1: 47 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : securite-justice 8, europe-international 8, ecole 7, finances-publiques-fiscalite 5, entreprises-industrie 4, energie-climat 3, numerique-ia 3, institutions-democratie 3, defense 2, logement 1, transports 1, environnement-biodiversite 1, etat-services-publics 1

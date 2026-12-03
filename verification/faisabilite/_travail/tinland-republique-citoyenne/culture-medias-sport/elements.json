@@ -1,0 +1,65 @@
+{
+ "unite": "tinland-republique-citoyenne/culture-medias-sport",
+ "a_examiner": [
+  {
+   "ref": "culture-medias-sport/edu-artistique",
+   "position": "Programme gratuit de développement de l'art, la culture, la danse, la musique et le dessin à l'école et au quotidien."
+  },
+  {
+   "ref": "culture-medias-sport/sport-ecole",
+   "position": "Programme gratuit de développement du sport à l'école et au quotidien."
+  },
+  {
+   "ref": "culture-medias-sport/aides-presse",
+   "position": "Stopper immédiatement les subventions de l'État à la presse (226,7 M€ en 2014)."
+  },
+  {
+   "ref": "culture-medias-sport/audiovisuel-financement",
+   "position": "Stopper immédiatement les subventions à la presse et à « l'audiovisuel poubelle » et supprimer la redevance audiovisuelle."
+  },
+  {
+   "ref": "culture-medias-sport/arcom",
+   "position": "Fin totale de la loi Hadopi de 2009."
+  },
+  {
+   "ref": "culture-medias-sport/journalistes",
+   "position": "Liberté totale de la presse et des médias d'information, indépendants des intérêts privés et de l'État."
+  },
+  {
+   "ref": "culture-medias-sport/publicite",
+   "position": "Limiter les campagnes publicitaires avec pour objectif la fin de la publicité extérieure et interdire totalement la publicité pour tabac et alcool."
+  },
+  {
+   "ref": "culture-medias-sport/sport-acces",
+   "position": "Programme gratuit de développement du sport à l'école et au quotidien pour tous."
+  },
+  {
+   "ref": "culture-medias-sport/tarifs-culture",
+   "position": "Programme gratuit de développement de l'art, la culture, la danse, la musique et le dessin à l'école et au quotidien pour tous."
+  },
+  {
+   "ref": "culture-medias-sport/animaux-loisirs",
+   "position": "Interdire les cirques avec animaux en captivité et toutes les chasses dites culturelles."
+  },
+  {
+   "ref": "culture-medias-sport/langues-regionales",
+   "position": "Co-officialité du corse avec le français, agrégation pour la Corse, programme étendu aux peuples breton et basque, et reconnaissance des cultures des DOM-TOM."
+  },
+  {
+   "ref": "culture-medias-sport/memoire-histoire",
+   "position": "Programme de reconnaissance de toutes les cultures présentes dans les DOM-TOM."
+  },
+  {
+   "ref": "culture-medias-sport/desinformation",
+   "position": "Informer les plus jeunes de la nécessité de réfléchir par soi-même et de ne pas croire les médias officiels."
+  },
+  {
+   "ref": "culture-medias-sport/education-medias",
+   "position": "Informer les jeunes de ne pas croire les médias officiels et de la nécessité d'éteindre la télévision."
+  },
+  {
+   "ref": "culture-medias-sport/media-democratie",
+   "position": "Organiser avant chaque vote participatif une campagne d'information objective avec débats montrant le positif comme le négatif."
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "examinees": [
+  "retailleau-les-republicains-001",
+  "retailleau-les-republicains-006",
+  "retailleau-les-republicains-009",
+  "retailleau-les-republicains-016",
+  "retailleau-les-republicains-017",
+  "retailleau-les-republicains-018",
+  "retailleau-les-republicains-019",
+  "retailleau-les-republicains-123",
+  "retailleau-les-republicains-124",
+  "retailleau-les-republicains-125",
+  "retailleau-les-republicains-126",
+  "retailleau-les-republicains-319",
+  "retailleau-les-republicains-342",
+  "retailleau-les-republicains-362",
+  "retailleau-les-republicains-375",
+  "retailleau-les-republicains-378",
+  "retailleau-les-republicains-379",
+  "retailleau-les-republicains-380",
+  "retailleau-les-republicains-548",
+  "retailleau-les-republicains-560",
+  "retailleau-les-republicains-670",
+  "retailleau-les-republicains-671",
+  "retailleau-les-republicains-672",
+  "retailleau-les-republicains-673",
+  "retailleau-les-republicains-699"
+ ],
+ "partiels": [
+  {
+   "ref": "retailleau-les-republicains-019",
+   "couverture": "partielle",
+   "couvert": "Seule l'enveloppe globale de 5 Md€ de lutte contre la fraude fiscale et aux aides publiques est rattachée à cette mesure.",
+   "non_couvert": "Aucune ligne détaillée ne chiffre l'indexation des amendes : les lignes données (gel des avoirs 2,7 Md€, IA 1,6 Md€, aides sécurisées 0,7 Md€) n'incluent pas cette mesure."
+  }
+ ]
+}

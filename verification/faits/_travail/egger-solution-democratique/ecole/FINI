@@ -1,0 +1,16 @@
+Je viens de finir la vérification de l'élément unique. Le validateur complet passe sans erreur, et je n'ai trouvé aucune incohérence ni omission à ajouter pour cette unité, parce qu'un seul élément était à vérifier.
+
+Verdict pour `egger-solution-democratique-a016` : **approximatif**.
+- **Source du candidat :** aucune.
+- **Secondaire :** les résultats PISA 2022 sont proches de la moyenne OCDE (474 en maths et en lecture, 487 en sciences). La dépense par élève au second cycle est supérieure de 24 % à la moyenne OCDE, et la dépense éducative atteint 5,4 % du PIB contre 4,7 %. L'affirmation se vérifie donc pour ce niveau.
+- **Primaire :** la dépense par élève est inférieure de 13 % à la moyenne OCDE, ce qui ne permet pas de conclure à un écart défavorable.
+- **Supérieur :** la dépense publique par étudiant est de 14 238 USD contre 15 102 en moyenne OCDE. PISA ne mesure pas ce niveau, et je n'ai pas examiné les classements d'universités.
+- **Indicateur :** la « dépense par habitant » n'est pas l'indicateur usuel de ces comparaisons.
+
+J'ai recopié les extraits d'après les PDF de l'OCDE lus en images, car WebFetch n'a pas pu en extraire le texte. Les pages HTML de l'OCDE ont répondu 403.
+
+La ligne est dans `verification/faits/_travail/egger-solution-democratique/ecole/f01.jsonl`.
+
+TERMINÉ 1 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/egger-solution-democratique/ecole: 1/1 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

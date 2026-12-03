@@ -1,0 +1,49 @@
+{
+ "unite": "mlekuz-trajectoire/institutions-democratie",
+ "a_examiner": [
+  {
+   "ref": "institutions-democratie/ric",
+   "position": "Ouvre la révision future de la Constitution de la Ve République par RIC constituant (pétition d'un million de signatures), comme cliquet de sécurité en cas d'échec du processus constituant."
+  },
+  {
+   "ref": "institutions-democratie/referendum-usage",
+   "position": "Référendum d'initiative constituante en juin ou juillet 2027, déclenché par l'article 89, l'article 11 ou un changement de régime (choix non arrêté)."
+  },
+  {
+   "ref": "institutions-democratie/participation",
+   "position": "Débat de société de septembre 2027 à janvier 2028, États Généraux dans les 35 000 communes, plateforme en ligne, assemblée de 200 citoyens tirés au sort rétribués (7 500 € bruts mensuels) avec congé citoyen et panel statistique de 1 500 personnes."
+  },
+  {
+   "ref": "institutions-democratie/probite",
+   "position": "La HATVP contrôle l'absence d'enrichissement personnel lié à la corruption chez les constituants tirés au sort, qui sont formés à repérer les tentatives d'influence."
+  },
+  {
+   "ref": "institutions-democratie/transparence",
+   "position": "Publie en open data les contributions anonymisées du débat de société, les synthèses et la méthodologie."
+  },
+  {
+   "ref": "institutions-democratie/constituante",
+   "position": "Double référendum en juin-juillet 2027 pour mettre fin à la Ve République et fixer le processus ; assemblée de 200 citoyens tirés au sort (novembre 2027 à 2028), référendum d'adoption en décembre 2028 et VIe République promulguée le 1er janvier 2029 ; processus irréversible, limité à trois propositions de texte en cas de rejet."
+  },
+  {
+   "ref": "institutions-democratie/nominations",
+   "position": "Nomme Premier ministre le ou la président·e du parti ou de la coalition arrivée en tête aux législatives, qui dirige la politique pendant la rédaction de la Constitution."
+  },
+  {
+   "ref": "institutions-democratie/president-pouvoirs",
+   "position": "Pendant la période constituante, un président en retrait garantit l'intégrité de l'assemblée, dans une période similaire à une cohabitation."
+  },
+  {
+   "ref": "institutions-democratie/medias-sondages",
+   "position": "Partenariats avec France TV et Radio France, ARCOM missionnée pour le pluralisme et contre les fake news sur le processus, spots obligatoires sur l'assemblée constituante, journalistes et influenceurs accrédités."
+  },
+  {
+   "ref": "institutions-democratie/financement-politique",
+   "position": "Interdit tout argent privé, sponsoring d'entreprise ou de philanthrope pour financer l'assemblée constituante."
+  },
+  {
+   "ref": "institutions-democratie/dissolution",
+   "position": "Procède à une nouvelle dissolution s'il est au pouvoir, pour gouverner pendant l'écriture de la Constitution."
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "unite": "branco-les-ruches/travail-salaires",
+ "a_examiner": [
+  {
+   "ref": "travail-salaires/emplois",
+   "position": "Droits opposables au travail et au logement sur une durée limitée, grand service public de l'emploi, objectif de +10 % du taux d'emploi des 15-24 ans."
+  },
+  {
+   "ref": "travail-salaires/apprentissage-jeunes",
+   "position": "Développer des modèles inspirés des compagnons, des Apprentis d'Auteuil et des Maisons familiales rurales dans la formation initiale."
+  },
+  {
+   "ref": "travail-salaires/cotisations",
+   "position": "Réduire les cotisations sur les salaires, financé par une TVA sociale sur les biens non essentiels ; supprimer les exonérations issues du CICE (RGDU) et certaines niches liées au travail (tickets restaurant, chèques vacances)."
+  },
+  {
+   "ref": "travail-salaires/formation",
+   "position": "Supprimer toutes les cotisations et taxes de formation professionnelle (15 Md€ dégagés), supprimer CPF et OPCO, limiter les aides aux organismes publics pour les moins de 2 SMIC (4 Md€), grand service public de l'emploi, plan de formation industrielle."
+  },
+  {
+   "ref": "travail-salaires/fp-salaires",
+   "position": "Revaloriser les enseignants en début de carrière, les professeurs des écoles, les internes, les infirmiers ; refondre les grilles hospitalières ; mettre fin à la politique salariale fondée sur les primes."
+  },
+  {
+   "ref": "travail-salaires/hausse-salaires",
+   "position": "Supprimer la PPV (5 Md€ par an de recettes en plus) et la prime d'activité."
+  },
+  {
+   "ref": "travail-salaires/duree",
+   "position": "Objectif de 1 800 heures travaillées par actif ; contrôler le temps de travail des hauts fonctionnaires et aligner la fonction publique territoriale et universitaire sur le privé."
+  },
+  {
+   "ref": "travail-salaires/smic",
+   "position": "Déconcentrer le SMIC, avec un seuil minimal national rehaussé à 1 500 € net."
+  },
+  {
+   "ref": "travail-salaires/code-travail",
+   "position": "Référendum sur une réforme « à la suisse » avec licenciement simple, prud'hommes par tirage au sort, organisation par branches avec cotisation unique gérée par l'État, DGCCRF intégrée à la régulation du travail, ordres pour les professions libérales."
+  },
+  {
+   "ref": "travail-salaires/precarite",
+   "position": "Réformer intégralement l'intérim avec contrôles renforcés, lois sur précarité et sous-traitance, droits sociaux rattachés à la personne, fin de l'intérim hospitalier, fusion de l'intermittence dans la réforme de l'intérim."
+  },
+  {
+   "ref": "travail-salaires/democratie-entreprise",
+   "position": "Loi de représentation obligatoire des salariés au conseil d'administration ; syndicalisation obligatoire, fin des financements publics des syndicats et des attributions sociales des CSE, suppression des CNAS et de la CCAS."
+  },
+  {
+   "ref": "travail-salaires/sante-securite",
+   "position": "Prendre en compte l'accidentogénie des entreprises dans les marchés publics ; inclure les cancérogènes du CIRC, dont les pesticides, parmi les facteurs de maladies professionnelles."
+  },
+  {
+   "ref": "travail-salaires/chomage",
+   "position": "Allocations dégressives dès la première année et caisse de sécurité professionnelle remplaçant UNEDIC et France Travail ; droits de trois mois en cas de démission, avec limitation quinquennale."
+  },
+  {
+   "ref": "travail-salaires/licenciements",
+   "position": "Proposer par référendum une réforme « à la suisse » unifiant les statuts de travail et créant un licenciement simple avec préavis."
+  },
+  {
+   "ref": "travail-salaires/reprise-coop",
+   "position": "Droit de préemption d'État et salarié sur toute fermeture ou vente, obligatoirement sous forme de coopérative avec accompagnement de l'État, loi programmatique sur les Scop avec imposition réduite."
+  },
+  {
+   "ref": "travail-salaires/plateformes",
+   "position": "Unifier les statuts d'indépendants et de salariés en un statut social unique reposant sur un socle commun de droits ; lutter contre la fraude des plateformes et exclure les plateformes étrangères."
+  },
+  {
+   "ref": "travail-salaires/arrets-maladie",
+   "position": "Renforcer les contrôles relatifs aux arrêts maladie."
+  }
+ ]
+}

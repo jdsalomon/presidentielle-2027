@@ -1,0 +1,19 @@
+Les 4 éléments sont vérifiés et le validateur donne zéro erreur. Les fichiers sont `f01.jsonl` (4 lignes de vérification) et `f02.jsonl` (3 incohérences).
+
+| Réf. | Verdict | Résultat |
+|---|---|---|
+| a057 | approximatif | En 2025, la dépense moyenne par touriste international est de 760 € par séjour, en hausse de 7 %. L'écart de recettes avec l'Espagne est de -36 %, mais la comparaison dépend de la définition retenue. |
+| 155 | approximatif | Le PLF 2026 baisse déjà l'audiovisuel public de 71 M€ sur 3,878 Md€. Les 154 M€ du candidat font environ 4 % de cette enveloppe. Le document ne dit pas s'ils s'ajoutent à la baisse du PLF. |
+| 156 | exact | Le programme 180 du PLF 2026 porte 178,2 M€ d'aides à la presse, contre 177 M€ chez le candidat. |
+| 177 | sous-estime | La taxe a rapporté 17,99 M€ en 2025, avec un plafond de 21 M€ en 2026. Le Sénat cite une estimation du CNM à 21,3 M€ pour 2026. Le candidat retient 15 M€. |
+
+Le CNM seul n'était pas accepté par le validateur comme source officielle pour le verdict de la ligne 177. J'ai donc ajouté l'avis du Sénat sur le PLF 2026.
+
+Les incohérences relevées :
+- **Répartition des économies :** le livret d'avril 2025 annonce un partage en trois tiers et une baisse des prélèvements de 46 à 40 % du PIB. Le contre-budget affecte 45 Md€ de baisses d'impôts à 57 Md€ d'économies (environ 79 %). Sa baisse nette de prélèvements est de 14 Md€.
+- **Sous-totaux :** ils ne tombent pas exactement sur les totaux annoncés. Les écarts sont de 0,15 et 0,12 Md€ avec le tableau annexe, et le solde de -35,6 Md€ reste cohérent. Ils semblent dus à des arrondis.
+- **Les 4 Md€ de « besoin de financement » :** ils sont comptés parmi les baisses de dépenses, alors qu'ils ne sont pas une économie sur une dépense existante.
+
+TERMINÉ 4 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/le-pen-rn/culture-medias-sport: 4/4 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

@@ -1,0 +1,101 @@
+{
+ "unite": "branco-les-ruches/energie-climat",
+ "a_examiner": [
+  {
+   "ref": "energie-climat/eolien-solaire",
+   "position": "Conditionner les aides à la fabrication locale, concentrer les subventions photovoltaïques sur des emprises déjà existantes et mettre fin à l'agrivoltaïsme hors de ces emprises."
+  },
+  {
+   "ref": "energie-climat/mix-sortie-fossiles",
+   "position": "Contrôle constitutionnel du respect de la souveraineté énergétique et relance de l'exploration d'hydrocarbures en Guyane, avec référendum sur une exploitation dans l'hexagone et les outre-mer."
+  },
+  {
+   "ref": "energie-climat/nucleaire-nouveau",
+   "position": "Construire 14 EPR2 et développer une filière intégrée RNR-NA ; fin de la privatisation des projets SMR, orientation vers les AMR."
+  },
+  {
+   "ref": "energie-climat/prix-electricite-gaz",
+   "position": "Moduler les tarifs énergétiques selon la consommation et octroyer un minimum vital forfaitaire."
+  },
+  {
+   "ref": "energie-climat/renovation-logements",
+   "position": "Moratoire sur les aides à l'isolation (MaPrimeRénov'…) réorientées vers l'électrification du chauffage et les rénovations globales, fin des CEE, taxe sur l'accaparement immobilier affectée à la rénovation."
+  },
+  {
+   "ref": "energie-climat/hydro-geo-autres-enr",
+   "position": "Arrêter le processus de privatisation de l'hydroélectrique."
+  },
+  {
+   "ref": "energie-climat/financement-transition",
+   "position": "Orienter les financements écologiques par une notation produisant une cote ou décote du refinancement des banques privées par la Banque centrale."
+  },
+  {
+   "ref": "energie-climat/controle-public-energie",
+   "position": "Exproprier les acteurs privés et nationaliser la distribution d'électricité, fin de la concurrence, arrêt de la privatisation de l'hydroélectrique."
+  },
+  {
+   "ref": "energie-climat/fiscalite-carbone-fossiles",
+   "position": "Plafonner les aides au GNR et sur les serres chauffées au gaz."
+  },
+  {
+   "ref": "energie-climat/planification-trajectoire",
+   "position": "Projet de loi organique sur les politiques industrielles et énergétiques soumises à un plan quinquennal, souveraineté énergétique en priorité nationale ; fusion des structures doublons (Haut-commissariat au Plan, SGPI, ADEME…)."
+  },
+  {
+   "ref": "energie-climat/marche-europeen-energie",
+   "position": "Sortir du marché européen de l'électricité."
+  },
+  {
+   "ref": "energie-climat/precarite-energetique",
+   "position": "Supprimer les allocations scolaires et le chèque énergie (3 Md€ d'économies annuelles), moduler les tarifs selon la consommation avec minimum vital forfaitaire, sans dépense supplémentaire pour les ménages sans compensation."
+  },
+  {
+   "ref": "energie-climat/fret-rail-mobilites",
+   "position": "Fin de la concurrence ferroviaire, plan d'investissement sur les lignes secondaires (4 000 km menacés) et l'électrification, plan ferroutage et cabotage."
+  },
+  {
+   "ref": "energie-climat/industrie-relocalisation",
+   "position": "Relancer une production industrielle nationale avec relocalisation de filières intégrées, robotisation et électrification."
+  },
+  {
+   "ref": "energie-climat/commerce-carbone-frontieres",
+   "position": "Créer une taxe à l'importation sur tout pays utilisant plus de 200 mWh de charbon, proportionnelle à son usage (80 Md€ annuels estimés)."
+  },
+  {
+   "ref": "energie-climat/assurance-indemnisation",
+   "position": "Fonds assurantiel public de couverture universelle contre les risques climatiques, en remplacement des subventions aux assurances privées."
+  },
+  {
+   "ref": "energie-climat/reseau-stockage",
+   "position": "Développer des solutions de stockage pour limiter l'écrêtement et les prix négatifs."
+  },
+  {
+   "ref": "energie-climat/incendies-securite-civile",
+   "position": "Renforcer la défense civile (UIISC), dronifier la lutte anti-incendie, programme européen de bombardiers d'eau, interdire le rezonage constructible des espaces incendiés."
+  },
+  {
+   "ref": "energie-climat/eau-agriculture",
+   "position": "Systématiser les formations à l'analyse de la durabilité des sols et à leur adaptation au climat."
+  },
+  {
+   "ref": "energie-climat/nucleaire-surete-dechets",
+   "position": "Développer le stockage des déchets nucléaires en subsurface."
+  },
+  {
+   "ref": "energie-climat/electrification-chauffage",
+   "position": "Plan d'électrification des derniers usages fossiles et moratoire sur les aides à l'isolation, réorientées vers l'électrification du chauffage et les rénovations globales."
+  },
+  {
+   "ref": "energie-climat/aerien",
+   "position": "Mettre fin à l'exemption de TICPE sur les vols intérieurs."
+  },
+  {
+   "ref": "energie-climat/sobriete-efficacite",
+   "position": "Abroger l'article R241-26 du Code de l'énergie."
+  },
+  {
+   "ref": "energie-climat/forets-ecosystemes",
+   "position": "Interdire le rezonage à des fins de construction des espaces naturels incendiés."
+  }
+ ]
+}

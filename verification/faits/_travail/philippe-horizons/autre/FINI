@@ -1,0 +1,11 @@
+L'élément a003 est classé `invérifiable` : c'est un engagement sur la forme des propositions futures (« seront possibles, précises et chiffrées »), pas un constat chiffré. J'ai cherché une évaluation indépendante du programme (IPP, Fipeco, Cour des comptes) et n'en ai trouvé aucune. Le seul élément disponible est un article de Time France (novembre 2026), qui note que le programme « ne détaille pas, à ce stade, les économies poste par poste ». La validation finale passe sans erreur.
+
+J'ai ajouté deux incohérences dans `f02.jsonl` :
+- **Total d'économies et nature de l'effort :** le livret annonce « près de 150 milliards d'économies » dont un quart vient de la croissance et de l'emploi, donc de recettes et non d'une moindre dépense. Cela se concilie mal avec l'affirmation que le redressement passera par une moindre dépense (a008, a009, a010).
+- **Promesse « chiffrées » :** le livret promet des propositions chiffrées, mais l'effort n'est chiffré qu'en total et en parts, sans détail poste par poste (a003, a009).
+
+Aucun commit ni autre écriture hors du dossier autorisé.
+
+TERMINÉ 1 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/philippe-horizons/autre: 1/1 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

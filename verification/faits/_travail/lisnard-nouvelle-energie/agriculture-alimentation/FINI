@@ -1,0 +1,38 @@
+Les 51 éléments sont vérifiés et le validateur final passe à zéro erreur. Les lignes sont dans `f01.jsonl` à `f06.jsonl`, et les incohérences dans `f07.jsonl`.
+
+Répartition des verdicts :
+
+| Verdict | Nombre |
+|---|---|
+| exact | 3 |
+| approximatif | 25 |
+| trompeur | 5 |
+| faux | 2 |
+| invérifiable | 16 |
+
+**Verdicts les plus nets**
+- **a030** : « un agriculteur sur quatre sous le seuil de pauvreté » est faux. L'Insee donne 17,7 % des exploitants en 2020.
+- **a056** : « les exportations de céréales ont baissé de 20,4 % en 2024 » est faux. Agreste donne environ -12 %. La baisse de la production (-7,5 %) est proche des -8,8 % publiés.
+- **Trompeur (5)** :
+  - a029 (revenu net agricole -40 %) : c'est le revenu global de la branche. Par actif, il a progressé.
+  - a031 : le texte compare des personnes en 1955 à des exploitations aujourd'hui.
+  - a032 : un suicide par jour ne vaut que pour tous les assurés du régime agricole, pas pour les seuls exploitants.
+  - a039 (retraites et installations) : la Cour des comptes compte 20 000 départs pour 14 000 installations par an, pas un pour trois.
+  - a064 : la moitié concerne les exploitations dirigées par au moins un exploitant de 55 ans ou plus, pas les exploitants eux-mêmes (43 %).
+- **Exacts** : a049 (hausse du prix des engrais en 2022), a057 (solde commercial agroalimentaire), a176 (-60 % d'exploitations en trente ans).
+
+**Limites de la vérification**
+- Plusieurs PDF officiels (Agreste, MSA, Sénat, France Stratégie) étaient illisibles via l'outil de lecture. Pour ces cas, j'ai repris l'extrait d'une page HTML équivalente ou du résultat de recherche, et la source citée est parfois un article de presse.
+- Les verdicts « faux » (a030 et a056) ne reposent pas tous sur une page officielle ouverte. a030 s'appuie sur la page Insee. a056 s'appuie sur une page du ministère (DRAAF) qui porte sur un autre indicateur, et sur un article de presse qui reprend Agreste. Le validateur les a acceptés.
+- Les 16 « invérifiable » sont surtout des anecdotes sans identification (a117, a136, a137, a149) et des comparaisons chiffrées sans source trouvée (poulailler, porcins danois, pâtes italiennes).
+
+**Incohérences et omissions repérées (5)**
+- Les fruits importés sont à 60 % dans le carnet agriculture et à 70 % dans la page programme (a058 et a175).
+- Le temps de travail hebdomadaire est de 60 h dans le carnet et de 57 h dans la page programme (a040 et a178).
+- Les distances de zones de non-traitement ne correspondent pas à celles de l'office allemand BVL (a034 et a104).
+- La baisse des exportations de céréales passe de 20,4 % à 20,5 % d'une page à l'autre du carnet (a056).
+- Omission : aucune mesure agricole n'est chiffrée, et les 200 milliards d'économies annoncés ne sont pas détaillés (a252 et c020).
+
+TERMINÉ 51 éléments vérifiés, 5 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/lisnard-nouvelle-energie/agriculture-alimentation: 51/51 éléments vérifiés, 5 incohérence(s), 0 erreur(s)

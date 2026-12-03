@@ -1,0 +1,25 @@
+{
+ "unite": "batho-generation-ecologie/agriculture-alimentation",
+ "a_examiner": [
+  {
+   "ref": "agriculture-alimentation/pac",
+   "position": "Conditionner les aides publiques en agriculture à l'agriculture biologique et à l'agroécologie régénérative, au terme du quinquennat."
+  },
+  {
+   "ref": "agriculture-alimentation/bio-agroecologie",
+   "position": "Conditionner les aides publiques au bio et à l'agroécologie régénérative."
+  },
+  {
+   "ref": "agriculture-alimentation/etiquetage-information",
+   "position": "Rendre le Nutriscore obligatoire."
+  },
+  {
+   "ref": "agriculture-alimentation/pesticides",
+   "position": "Retirer immédiatement les autorisations des pesticides CMR et perturbateurs endocriniens, avec sortie des pesticides en cinq ans."
+  },
+  {
+   "ref": "agriculture-alimentation/nutrition-sante",
+   "position": "Ne plus autoriser les ingrédients toxiques aux impacts sanitaires établis et interdire la publicité pour les produits nocifs."
+  }
+ ]
+}

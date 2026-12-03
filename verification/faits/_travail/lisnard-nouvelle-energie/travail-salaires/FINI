@@ -1,0 +1,27 @@
+Les 12 éléments sont vérifiés et le validateur final ne signale aucune erreur. Les lignes sont dans `f01.jsonl` (9 éléments), `f02.jsonl` (3 éléments) et `f03.jsonl` (2 incohérences).
+
+| Réf | Verdict |
+|---|---|
+| a084 | trompeur : trois semaines d'écart pour les seuls salariés à temps complet. Sur l'ensemble des salariés, la France est à 1 545 h contre 1 518 h en Allemagne (Rexecode, 2024). |
+| a085 | approximatif : le délai de deux mois valait avant la loi du 26 mai 2026. Il est d'un mois pour les entreprises de moins de 50 salariés, pour les ventes signées depuis le 27 juillet 2026. |
+| a086 | invérifiable : appréciation qualitative, et le guide officiel Qualiopi n'a pas pu être ouvert. |
+| a087 | approximatif : cinq ans pour la plupart des CACES, dix ans pour les engins de chantier (INRS). Le « permis à vie » n'a pas été vérifié. |
+| a120 | invérifiable : le régime d'un contrat de plus de 45 jours sans risque n'a pas été confirmé par une source officielle. Le coût n'est pas facturé à l'acte. |
+| a121 | approximatif : le droit parle de jours ouvrables, pas ouvrés. La période de prise des congés comprend dans tous les cas du 1er mai au 31 octobre. |
+| a158 | trompeur : les 4 000 pages sont celles d'éditions privées commentées. La Suisse n'a pas de Code du travail, et les deux chiffres ne mesurent pas la même chose. |
+| a168 | exact |
+| a169 | trompeur : il n'existe pas de SMIC suisse, seulement des minima cantonaux (Genève environ 3 900 CHF nets, Tessin environ 3 000). |
+| a226 | invérifiable : explication causale, aucune donnée ne permet de l'isoler. |
+| a228 | approximatif : selon l'indicateur, la France travaille moins ou un peu plus que l'Allemagne. |
+| a235 | approximatif : la France est à 8,5 % en septembre 2026 (Eurostat), au-dessus des moyennes européennes mais pas au sommet. Finlande et Espagne sont plus hautes. |
+
+Les deux lignes de `f03.jsonl` : une omission (le chiffrage de 200 Md€ sans détail, et aucune mesure du thème n'est chiffrée) et une incohérence entre a084 et a228 (indicateurs de comparaison avec l'Allemagne différents).
+
+Quelques limites, signalées dans les fichiers :
+- Plusieurs chiffres viennent de sites privés ou de relais de presse (OCDE par habitant, estimations de salaire net suisse, tarifs des services de santé au travail).
+- L'arrêté fixant le coût moyen du suivi médical à 116 € par salarié n'a pas été consulté.
+- L'article L3141-19 du Code du travail n'a pas pu être relu sur Légifrance.
+
+TERMINÉ 12 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/lisnard-nouvelle-energie/travail-salaires: 12/12 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

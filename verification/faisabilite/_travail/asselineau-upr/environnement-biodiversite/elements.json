@@ -1,0 +1,33 @@
+{
+ "unite": "asselineau-upr/environnement-biodiversite",
+ "a_examiner": [
+  {
+   "ref": "environnement-biodiversite/agriculture-modele",
+   "position": "Exempter de TVA les denrées en circuit court ou coopératif et les produits français bio ou de permaculture."
+  },
+  {
+   "ref": "environnement-biodiversite/pesticides",
+   "position": "Interdire les pesticides dangereux pour la santé et la biodiversité, tels que le glyphosate, sans perte de revenus pour les agriculteurs."
+  },
+  {
+   "ref": "environnement-biodiversite/condition-elevage",
+   "position": "Interdire les élevages en batterie et industriels (« ferme de 1000 vaches ») et favoriser les élevages de plein air via la politique agricole nationale."
+  },
+  {
+   "ref": "environnement-biodiversite/commerce-international",
+   "position": "Rapatrier la production en France par le contrôle des mouvements de marchandises et de capitaux pour réduire l'empreinte écologique (les importations en représentent 57 %)."
+  },
+  {
+   "ref": "environnement-biodiversite/friches-urbanisme",
+   "position": "Moratoire de 5 ans sur la création de zones commerciales en périphérie des villes de moins de 30 000 habitants."
+  },
+  {
+   "ref": "environnement-biodiversite/statut-institutions-animaux",
+   "position": "Aggraver les peines encourues par les auteurs de maltraitance animale."
+  },
+  {
+   "ref": "environnement-biodiversite/transport-mobilite",
+   "position": "Plan d'incitations et d'investissement pour le ferroutage, avec 70 % de part du rail sur les axes prioritaires avant la fin du quinquennat."
+  }
+ ]
+}

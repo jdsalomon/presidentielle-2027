@@ -1,0 +1,117 @@
+{
+ "unite": "melenchon-lfi/etat-services-publics",
+ "a_examiner": [
+  {
+   "ref": "etat-services-publics/organisation-gouvernement",
+   "position": "Créer un haut-commissariat à la condition animale et à l'eau, un office de la jeunesse, un commissariat à l'égalité, un ministère de la Production alimentaire ; remplacer l'IGPN et l'IGGN par une autorité indépendante ; drogues confiées à la Santé."
+  },
+  {
+   "ref": "etat-services-publics/effectifs",
+   "position": "Plans de recrutement dans de nombreux secteurs : 40 000 statutaires dans l'ESR sur 5 ans, 100 000 soignants et médecins et 300 000 personnels, doublement de l'inspection du travail, triplement de la police de l'eau, magistrats et greffiers, professeurs remplaçants, reconstruction des effectifs du contrôle fiscal."
+  },
+  {
+   "ref": "etat-services-publics/remuneration",
+   "position": "Augmenter le point d'indice de 10 % en 2027 (dégel inscrit dans la loi, compensé pour les collectivités), rattraper le gel depuis 2010, indexer les salaires sur l'inflation et revaloriser certaines grilles (catégories B et C de l'ESR, psychologues)."
+  },
+  {
+   "ref": "etat-services-publics/agences-operateurs",
+   "position": "Abroger la fusion ASN-IRSN, créer une autorité de sûreté des risques industriels, renforcer l'ONF, remplacer l'ANRU, mais supprimer l'ANR et le Hcéres."
+  },
+  {
+   "ref": "etat-services-publics/nationalisations",
+   "position": "Renationaliser autoroutes, aéroports stratégiques et Engie, créer des pôles publics (énergie, transports, médicament, banque…), régies de l'eau, et suspendre les règles de concurrence."
+  },
+  {
+   "ref": "etat-services-publics/decentralisation",
+   "position": "Supprimer les métropoles technocratiques, fonds de soutien communal, ingénierie publique gratuite, rôle du département, protection de l'enfance recentralisée."
+  },
+  {
+   "ref": "etat-services-publics/simplification-demarches",
+   "position": "Guichet unique public de rénovation et outil public gratuit de facturation électronique ; changement de sexe à l'état civil déjudiciarisé."
+  },
+  {
+   "ref": "etat-services-publics/proximite",
+   "position": "Moratoire sur les fermetures de services publics, services essentiels à 15-30 minutes, réouverture d'accueils physiques, services itinérants, services de santé à moins de 30 minutes, présence postale et bancaire."
+  },
+  {
+   "ref": "etat-services-publics/evaluation-pilotage",
+   "position": "Mettre fin aux techniques du nouveau management public (indicateurs, contrôle, évaluation permanente) et renforcer le pilotage public des établissements privés sous contrat."
+  },
+  {
+   "ref": "etat-services-publics/transparence",
+   "position": "Transparence totale sur les décès liés au manque de moyens hospitaliers et domaine public des données des administrations."
+  },
+  {
+   "ref": "etat-services-publics/ia-administration",
+   "position": "Créer une autorité nationale de l'IA délivrant une autorisation de mise sur le marché aux systèmes à haut risque."
+  },
+  {
+   "ref": "etat-services-publics/souverainete-numerique",
+   "position": "Plan de sortie des dépendances numériques, cloud public, agence des logiciels libres, hébergement public en France, infrastructures sous contrôle public, domaine public des données."
+  },
+  {
+   "ref": "etat-services-publics/investissement-services",
+   "position": "Revenir sur les coupes depuis 2026 et indexer les budgets 2027 sur l'inflation (7 Md€), refonder l'hôpital, plan pluriannuel pour l'outre-mer, plus de moyens pour les opérateurs, MDPH, communes rurales et CNES."
+  },
+  {
+   "ref": "etat-services-publics/statut-contractuels",
+   "position": "Titulariser les précaires des trois fonctions publiques, les contractuels de l'hôpital et de l'Éducation nationale, créer un corps d'AESH et un plan de concours pour les personnels administratifs et techniques."
+  },
+  {
+   "ref": "etat-services-publics/conseil-externalisation",
+   "position": "Interdire la sous-traitance de la mise en œuvre et de l'évaluation des politiques publiques aux cabinets privés et leur surfacturation ; moratoire sur les PPP."
+  },
+  {
+   "ref": "etat-services-publics/haute-fonction-publique",
+   "position": "Abolir la réforme Macron du corps préfectoral et diplomatique, garantir des recrutements reflétant la diversité sociale et mieux intégrer les docteurs."
+  },
+  {
+   "ref": "etat-services-publics/commande-publique",
+   "position": "Réserver une partie des marchés publics aux productions locales."
+  },
+  {
+   "ref": "etat-services-publics/gestion-hopital-ecole",
+   "position": "Réformer la gouvernance des hôpitaux pour un fonctionnement collégial autour des soins et du projet médical."
+  },
+  {
+   "ref": "etat-services-publics/deontologie",
+   "position": "Interdire le pantouflage (démission et remboursement de la formation si moins de dix ans de service) et allonger à dix ans l'interdiction d'exercer dans le privé du même secteur."
+  },
+  {
+   "ref": "etat-services-publics/acces-droits",
+   "position": "Automatiser les prestations et individualiser les droits, garantie d'autonomie versée automatiquement, stratégie contre le non-recours, permanences, « aller vers » et accueils physiques."
+  },
+  {
+   "ref": "etat-services-publics/fraude-controles",
+   "position": "Reconstruire les effectifs du contrôle fiscal, doubler l'inspection du travail, tripler la police de l'eau, créer une inspection du logement, redonner à l'État les moyens de surveiller, contrôler et sanctionner."
+  },
+  {
+   "ref": "etat-services-publics/outre-mer-international",
+   "position": "Plan pluriannuel d'investissement dans les services publics ultramarins, 50 % de recrutements locaux dans la fonction publique, rétablissement du réseau diplomatique."
+  },
+  {
+   "ref": "etat-services-publics/planification",
+   "position": "Moyens humains et financiers pour Cerema, ONF, OFB et Météo-France, suivi en temps réel via l'Insee, plan d'adaptation aux pandémies par la planification sanitaire."
+  },
+  {
+   "ref": "etat-services-publics/moyens-justice-securite",
+   "position": "Planifier des moyens pour la justice et recruter magistrats, greffiers et agents de la protection judiciaire de la jeunesse."
+  },
+  {
+   "ref": "etat-services-publics/nouveaux-services",
+   "position": "Services publics de la petite enfance, de la dépendance, du périscolaire, de l'orientation, de la rénovation énergétique, du réemploi, de l'illettrisme, de la publication scientifique, régies de l'eau, centres de santé publics, protection de l'enfance recentralisée, inspection du logement."
+  },
+  {
+   "ref": "etat-services-publics/humain-dematerialisation",
+   "position": "Maintenir guichets physiques et formulaires papier, droit à un interlocuteur humain, accès minimal gratuit à Internet."
+  },
+  {
+   "ref": "etat-services-publics/accessibilite",
+   "position": "Adapter tous les services publics, procédures et documents aux handicaps, et autorité de contrôle de l'accessibilité numérique avec pouvoir de sanction."
+  },
+  {
+   "ref": "etat-services-publics/formation-agents",
+   "position": "Former massivement les fonctionnaires au contact du public (police, justice, santé) à la lutte contre le racisme, et former les agents à détecter l'illettrisme."
+  }
+ ]
+}

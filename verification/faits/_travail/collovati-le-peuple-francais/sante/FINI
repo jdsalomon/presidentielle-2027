@@ -1,0 +1,12 @@
+L'élément 119 (suppression des ARS, 1 Md€) est classé « approximatif ». Le validateur final donne zéro erreur.
+
+- **Ce que j'ai trouvé :** la seule donnée chiffrée retrouvée date de 2021. Dans le PLF 2021, la subvention de l'État aux ARS était de 594,2 M€ ([Sénat](https://www.senat.fr/rap/l20-138-330/l20-138-3304.html)). Les ARS reçoivent aussi des contributions de l'assurance maladie et de la CNSA, dont je n'ai pas retrouvé le total pour une année récente.
+- **Pourquoi « approximatif » :** 1 Md€ est plausible comme coût brut de fonctionnement. Le programme ne dit pas qui reprendrait les missions des ARS, ni à quel coût.
+- **Incohérences et omission (fichier `f02.jsonl`) :**
+  - Les économies listées totalisent environ 343 Mds, jusqu'à 373 Mds avec la fourchette haute sur la fonction publique. C'est plus que le budget de l'État annoncé (300 Mds). La suppression des subventions aux entreprises pèse à elle seule 200 Mds.
+  - Les recettes chiffrées (152 Mds) n'ont aucun total, et aucun solde ni déficit de départ n'est indiqué. Elles ne se rapprochent pas des 570 Mds de dépenses annoncés.
+  - Omission : le transfert des missions des ARS n'est pas chiffré, et les autres dépenses de santé n'apparaissent pas dans le chiffrage.
+
+TERMINÉ 1 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/collovati-le-peuple-francais/sante: 1/1 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

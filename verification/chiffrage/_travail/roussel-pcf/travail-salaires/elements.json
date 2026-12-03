@@ -1,0 +1,45 @@
+{
+ "unite": "roussel-pcf/travail-salaires",
+ "a_chiffrer": [
+  {
+   "ref": "roussel-pcf-030",
+   "texte": "[roussel-pcf-030] Faire un effort national gigantesque de formation d’ingénieurs, de techniciens, d’ouvriers et de soudeurs qualifiés — Objectif : avoir la jeunesse la mieux formée et la mieux employée d’Europe. | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/2026-07-communistes-1095-40e-congres.md, p. 11 (https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf)"
+  },
+  {
+   "ref": "roussel-pcf-038",
+   "texte": "[roussel-pcf-038] Défendre le droit aux vacances pour tous — Formulé à l’occasion des 90 ans des congés payés ; Roussel évoque aussi le billet de train pas cher et la colonie de vacances pour les enfants. | chiffres donnés : 90 ans ans (reference) | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/2026-07-communistes-1095-40e-congres.md, p. 9 (https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf)"
+  },
+  {
+   "ref": "roussel-pcf-088",
+   "texte": "[roussel-pcf-088] Faire de la santé au travail une priorité nationale — Le texte évoque les morts au travail et la sous-déclaration persistante des maladies et accidents professionnels. | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/2026-07-communistes-1095-40e-congres.md, p. 40 (https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf)"
+  },
+  {
+   "ref": "roussel-pcf-092",
+   "texte": "[roussel-pcf-092] Construire une Sécurité-Emploi-Formation permettant l’éradication du chômage, en alternant périodes d’emploi et de formation avec une continuité de revenus et de droits — Elle concrétiserait les nouveaux pouvoirs des travailleurs sur l’argent. | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/2026-07-communistes-1095-40e-congres.md, p. 43 (https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf) ; corpus/2-gauche/roussel-pcf/2026-07-communistes-1095-40e-congres.md, p. 46 (https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf)"
+  },
+  {
+   "ref": "roussel-pcf-093",
+   "texte": "[roussel-pcf-093] Engager une nouvelle étape de réduction du temps de travail — Combinée à la sécurité d’emploi et de formation, pour développer l’emploi tout en réussissant la transition écologique. | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/2026-07-communistes-1095-40e-congres.md, p. 43 (https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf)"
+  },
+  {
+   "ref": "roussel-pcf-161",
+   "texte": "[roussel-pcf-161] Durcir les obligations des employeurs en matière d’emploi de personnes handicapées (prévention, aménagement de poste) en augmentant les sanctions financières, avec un accompagnement renforcé des PME et TPE — Le quota de 6 % de travailleurs handicapés chez les employeurs de plus de 20 salariés stagne autour de 3,5 %. | chiffres donnés : 6 % % (reference) ; 3,5 % % (reference) | incidence estimée : hausse-recettes | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-handicap.md, p. 9 (https://assets.nationbuilder.com/pcf/pages/36199/attachments/original/1766073478/document_-_cahier_handicap_ppp.pdf?1766073478)"
+  },
+  {
+   "ref": "roussel-pcf-163",
+   "texte": "[roussel-pcf-163] Garantir un statut de salarié plein et entier aux travailleurs des ESAT, avec de nouveaux droits, puis à terme les intégrer dans le monde du travail — Les travailleurs des ESAT relèvent du Code de l’action sociale et des familles et non du Code du travail ; accompagnement correspondant à leurs besoins. | échéance : à terme | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-handicap.md, p. 9 (https://assets.nationbuilder.com/pcf/pages/36199/attachments/original/1766073478/document_-_cahier_handicap_ppp.pdf?1766073478)"
+  },
+  {
+   "ref": "roussel-pcf-257",
+   "texte": "[roussel-pcf-257] Créer un statut des personnes qui travaillent en EHPAD, incluant un parcours de formation et une revalorisation des salaires | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 39 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-340",
+   "texte": "[roussel-pcf-340] Donner aux contrôleurs de la CARSAT les moyens d’exercer leurs missions sans pression — Les moyens de la CARSAT doivent être au service de la santé des salariés. | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-securite-sociale.md, p. 30 (https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf?1766073347)"
+  },
+  {
+   "ref": "roussel-pcf-352",
+   "texte": "[roussel-pcf-352] Moduler les taux de cotisations sociales patronales en fonction des politiques d’emploi et de salaire des entreprises — Si le rapport masse salariale/valeur ajoutée d’une entreprise diminue ou augmente moins vite, ses taux de cotisations patronales augmentent. | incidence estimée : hausse-recettes | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-securite-sociale.md, p. 40 (https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf?1766073347)"
+  }
+ ]
+}

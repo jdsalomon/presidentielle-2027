@@ -1,0 +1,61 @@
+{
+ "unite": "roussel-pcf/securite-justice",
+ "a_examiner": [
+  {
+   "ref": "securite-justice/pol-effectifs",
+   "position": "Donner aux forces de sécurité les moyens de protéger les citoyens, avec aussi des moyens pour la justice, la gendarmerie, les travailleurs sociaux et la PJJ."
+  },
+  {
+   "ref": "securite-justice/protection-enfance",
+   "position": "Adopter une loi intégrale pour protéger les enfants et lutter contre les violences sexuelles et sexistes."
+  },
+  {
+   "ref": "securite-justice/violences-femmes",
+   "position": "Loi intégrale contre les violences sexuelles et sexistes, moyens de prévention dans toutes les institutions, éviction du conjoint violent du bail après jugement."
+  },
+  {
+   "ref": "securite-justice/pol-proximite",
+   "position": "Développer massivement les services publics de prévention, d'accompagnement, de tranquillité et de sécurité contre les trafics."
+  },
+  {
+   "ref": "securite-justice/independance-justice",
+   "position": "Garantir l'indépendance de la justice."
+  },
+  {
+   "ref": "securite-justice/detention-conditions",
+   "position": "En finir avec la surpopulation carcérale et construire des alternatives au système carcéral."
+  },
+  {
+   "ref": "securite-justice/fraude",
+   "position": "Lutter contre l'évasion fiscale et les délinquants en col blanc et faire revenir en France l'argent parti à l'étranger."
+  },
+  {
+   "ref": "securite-justice/pol-municipales",
+   "position": "Ne pas faire de la police municipale le supplétif de la police nationale et créer une institution indépendante de recours contre les abus des forces de sécurité."
+  },
+  {
+   "ref": "securite-justice/pol-deontologie",
+   "position": "Créer une institution indépendante permettant les recours contre tout abus des forces de sécurité, sous contrôle de l'autorité judiciaire."
+  },
+  {
+   "ref": "securite-justice/alternatives-peines",
+   "position": "Favoriser les peines aménagées pour les personnes les moins dangereuses et rendre effectif le suivi par les services de probation."
+  },
+  {
+   "ref": "securite-justice/discriminations-haine",
+   "position": "Sanctionner durement propos et actes racistes, avec peine d'inéligibilité, et mener une politique éducative contre les préjugés."
+  },
+  {
+   "ref": "securite-justice/justice-economique",
+   "position": "Réformer profondément les tribunaux des affaires économiques pour une juste représentation des salariés et des territoires."
+  },
+  {
+   "ref": "securite-justice/narco-prevention",
+   "position": "Développer massivement les services publics de prévention, d'accompagnement, de tranquillité et de sécurité contre les trafics."
+  },
+  {
+   "ref": "securite-justice/justice-internationale",
+   "position": "Saisine effective de la CPI et respect de ses décisions y compris par la France, reconnaissance du génocide à Gaza, poursuites en France contre les soldats et colons franco-israéliens pour crimes contre l'humanité."
+  }
+ ]
+}

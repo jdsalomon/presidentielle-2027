@@ -1,0 +1,29 @@
+{
+ "unite": "asselineau-upr/outre-mer",
+ "a_examiner": [
+  {
+   "ref": "outre-mer/statut",
+   "position": "Respecter la volonté des populations attachées à la France et mettre fin à la politique d'abandon de certains territoires."
+  },
+  {
+   "ref": "outre-mer/services-publics",
+   "position": "Investir 15 milliards d'euros dans les infrastructures, en partie financés par les économies sur les transferts à l'UE."
+  },
+  {
+   "ref": "outre-mer/transport-aerien",
+   "position": "Renforcer l'encadrement des liaisons de continuité territoriale et revoir leurs tarifs à la baisse."
+  },
+  {
+   "ref": "outre-mer/culture-langues-histoire",
+   "position": "Développer des échanges scolaires entre métropole et outre-mer."
+  },
+  {
+   "ref": "outre-mer/droit-du-sol",
+   "position": "Soumettre à référendum les modifications du droit du sol, problématique à Mayotte et en Guyane."
+  },
+  {
+   "ref": "outre-mer/medias",
+   "position": "Renforcer dans le cahier des charges des médias d'information l'obligation de diffuser les informations d'outre-mer."
+  }
+ ]
+}

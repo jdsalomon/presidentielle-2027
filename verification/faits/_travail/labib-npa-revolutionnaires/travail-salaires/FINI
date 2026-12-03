@@ -1,0 +1,26 @@
+Le travail est fini et le validateur ne signale plus aucune erreur. Les 8 éléments sont vérifiés et deux incohérences ou omissions sont notées.
+
+Verdicts :
+- **a008 (pleins d'essence) :** trompeur. La dépense moyenne est de 1 673 € en 2024. Seuls 10,6 % des ménages motorisés dépensent plus d'un mois de revenus en carburant.
+- **a011 (salariés qui gagnent moins, précarité, chômage) :** approximatif. Le chômage touche 2,7 millions de personnes, mais le pouvoir d'achat des salaires du privé a progressé en 2024.
+- **a014 (tout augmente) :** approximatif. Les quatre postes montent, mais de +38,5 % pour les carburants contre +1,2 % pour l'alimentation.
+- **a015 (2 200 € net) :** invérifiable. Il n'existe pas de seuil officiel de « vivre décemment ».
+- **a016 (« seule manière » de mettre fin au chômage) :** invérifiable. Aucune évaluation trouvée ne tranche.
+- **a017 (licenciements collectifs chaque semaine) :** exact. La Dares compte 177 PSE par trimestre, soit environ 14 par semaine.
+- **a033 (1936) :** approximatif. La grève précède Matignon, mais le gouvernement Blum a négocié les accords et fait voter les lois sociales.
+- **c001 (financement par les profits) :** invérifiable. Mon calcul donne environ 100 à 130 Md€ par an pour la seule hausse de 400 €, mais je n'ai pas trouvé les profits des multinationales à comparer.
+
+Les deux lignes finales :
+- **Incohérence :** 400 à 500 € de hausse sur le Smic net (1 443 €) donnent 1 843 à 1 943 €, sous le seuil de 2 200 € du tract.
+- **Omission :** aucune des mesures n'est chiffrée.
+
+Limites :
+- **Dares :** ses pages ont affiché une vérification anti-robot, donc l'extrait de a017 vient d'un résultat de recherche, pas de la page ouverte.
+- **ONPES :** la page a renvoyé une erreur. Les budgets de référence cités pour a015 viennent de résultats de recherche (IRES) et ne figurent pas dans les sources du fichier.
+- **1936 :** la source retenue est Wikipédia, pas un travail d'historien.
+
+Fichiers : `verification/faits/_travail/labib-npa-revolutionnaires/travail-salaires/f01.jsonl` et `f02.jsonl`.
+
+TERMINÉ 8 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/labib-npa-revolutionnaires/travail-salaires: 8/8 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

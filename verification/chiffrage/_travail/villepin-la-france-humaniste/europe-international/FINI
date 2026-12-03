@@ -1,0 +1,18 @@
+Le travail est fini. J'ai écrit `e01.jsonl` avec les 5 lignes, et le validateur ne signale aucune erreur, en mode partiel comme en mode final.
+
+| Mesure | Estimation (Md€/an) | Méthode | Confiance |
+|---|---|---|---|
+| 098 DARPA européenne | inestimable | Pas de budget ni de part française dans le programme. La mesure part de dispositifs existants, donc le coût net pourrait être proche de zéro. | faible |
+| 099 MACF renforcé | recette de 0,2 à 0,8 | Commission, reprise par Bruegel : 1,4 Md€ par an pour le budget de l'UE. La part française est une hypothèse (17 %). | faible |
+| 107 Ukraine et adhésion graduelle | coût de 3,3 à 7,6 | Bas : écart entre 0,1 % et 0,21 % du PIB (Kiel) × PIB 2025 de l'INSEE (2 991,1 Md€). Haut : part française du prêt de 90 Md€ de l'UE (45 Md€ par an), plafond illustratif. | faible |
+| 110 APD à 0,7 % du PIB | coût de 8 à 9 | Cible de 20,9 Md€ moins l'APD actuelle (0,42 % du RNB, soit environ 12,6 Md€, d'après l'OCDE). | moyenne |
+| 114 Francophonie | coût de 0,1 à 0,3 | Hypothèse de +15 % à +50 % sur le programme 185 (605,9 M€ au PLF 2026). | faible |
+
+Plusieurs points sont fragiles :
+- **Part française de 17 % :** je l'ai posée comme ordre de grandeur, sans source, pour les lignes 099 et 107. Le fichier le signale dans `hypotheses`.
+- **Extraits non vérifiés sur la page :** plusieurs PDF (Sénat, OCDE, Commission) n'étaient pas lisibles par WebFetch. Pour ces sources, l'extrait recopié vient des résumés de recherche, pas de la page ouverte. C'est le cas du 0,42 % du RNB (Sénat), du chiffre « 4 à 14 Md€ » (Commission, 2021) et de l'écart « 0,21 % » de Kiel. Pour ce dernier, la source citée est la page Kiel de 2025, qui ne contient que le 0,1 %.
+- **Fourchette 114 :** les 15 % à 50 % sont mon hypothèse, sans source. La mesure est trop vague pour mieux.
+
+TERMINÉ 5 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/villepin-la-france-humaniste/europe-international: 5/5 mesures chiffrées, 0 erreur(s)

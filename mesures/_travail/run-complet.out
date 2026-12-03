@@ -1,0 +1,217 @@
+ 156777 mots  4 partie(s)  4-droite/retailleau-les-republicains  42622 | 44564 | 44693 | 24898
+ 135613 mots  4 partie(s)  2-gauche/ruffin-debout  34193 | 38785 | 43154 | 19481
+ 130799 mots  4 partie(s)  2-gauche/roussel-pcf  18818 | 42809 | 44804 | 24368
+  86603 mots  2 partie(s)  1-extreme-gauche/melenchon-lfi  43621 | 42982
+  61014 mots  1 partie(s)  2-gauche/tondelier-les-ecologistes  61014
+  41082 mots  1 partie(s)  4-droite/dupont-aignan-debout-la-france  41082
+  40932 mots  1 partie(s)  2-gauche/mikolajczak-equinoxe  40932
+  33917 mots  1 partie(s)  4-droite/lisnard-nouvelle-energie  33917
+  30853 mots  1 partie(s)  3-centre/becht-sans-etiquette  30853
+  26277 mots  1 partie(s)  6-divers/markovic-parti-animaliste  26277
+  25596 mots  1 partie(s)  3-centre/attal-renaissance  25596
+  23206 mots  1 partie(s)  6-divers/tinland-republique-citoyenne  23206
+  20813 mots  1 partie(s)  2-gauche/glucksmann-place-publique-ps  20813
+  20249 mots  1 partie(s)  6-divers/branco-les-ruches  20249
+  16580 mots  1 partie(s)  1-extreme-gauche/kazib-revolution-permanente  16580
+  15342 mots  1 partie(s)  5-extreme-droite/le-pen-rn  15342
+  12746 mots  1 partie(s)  6-divers/asselineau-upr  12746
+  11784 mots  1 partie(s)  5-extreme-droite/philippot-les-patriotes  11784
+   9945 mots  1 partie(s)  6-divers/rohou-mei  9945
+   9337 mots  1 partie(s)  6-divers/legendre-a-nous-maintenant  9337
+   8747 mots  1 partie(s)  1-extreme-gauche/arthaud-lutte-ouvriere  8747
+   8588 mots  1 partie(s)  6-divers/mlekuz-trajectoire  8588
+   5145 mots  1 partie(s)  6-divers/lassalle-resistons  5145
+   4603 mots  1 partie(s)  6-divers/collovati-le-peuple-francais  4603
+   4237 mots  1 partie(s)  6-divers/egger-solution-democratique  4237
+   3882 mots  1 partie(s)  1-extreme-gauche/labib-npa-revolutionnaires  3882
+   3457 mots  1 partie(s)  6-divers/villepin-la-france-humaniste-NON-DECLARE  3457
+   3441 mots  1 partie(s)  5-extreme-droite/zemmour-reconquete  3441
+   3437 mots  1 partie(s)  2-gauche/batho-generation-ecologie  3437
+   2049 mots  1 partie(s)  2-gauche/bouamrane-ps-dissident  2049
+   1857 mots  1 partie(s)  6-divers/cheve-la-france-adulte  1857
+-- 31 candidats, 41 parties
+21:27:34 début retailleau-les-republicains/p1 (essai 1, 42622 mots)
+21:27:34 début retailleau-les-republicains/p2 (essai 1, 44564 mots)
+21:27:34 début retailleau-les-republicains/p4 (essai 1, 24898 mots)
+21:27:34 début retailleau-les-republicains/p3 (essai 1, 44693 mots)
+21:27:34 début tondelier-les-ecologistes/p1 (essai 1, 61014 mots)
+21:27:34 début dupont-aignan-debout-la-france/p1 (essai 1, 41082 mots)
+21:37:33 fin retailleau-les-republicains/p4 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/4-droite/retailleau-les-republicains/p4: 227 mesures, 0 erreur(s), 0 avertissement(s)
+21:37:33 début mikolajczak-equinoxe/p1 (essai 1, 40932 mots)
+21:39:50 fin retailleau-les-republicains/p3 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/4-droite/retailleau-les-republicains/p3: 292 mesures, 0 erreur(s), 13 avertissement(s)
+21:39:50 début ruffin-debout/p1 (essai 1, 34193 mots)
+21:40:55 fin ruffin-debout/p1 essai 1 : non-termine ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/ruffin-debout/p1: 0 mesures, 0 erreur(s), 0 avertissement(s)
+21:40:55 début ruffin-debout/p1 (essai 2, 34193 mots)
+21:41:19 fin retailleau-les-republicains/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/4-droite/retailleau-les-republicains/p1: 292 mesures, 0 erreur(s), 0 avertissement(s)
+21:41:19 début ruffin-debout/p2 (essai 1, 38785 mots)
+21:41:19 fin retailleau-les-republicains/p2 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/4-droite/retailleau-les-republicains/p2: 247 mesures, 0 erreur(s), 0 avertissement(s)
+21:41:19 début ruffin-debout/p3 (essai 1, 43154 mots)
+21:41:19 début doublons retailleau-les-republicains (1058 lignes)
+21:43:16 FINAL retailleau-les-republicains : 1058 lignes, 0 doublons fusionnés -> 1058 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/4-droite/retailleau-les-republicains.jsonl: 1058 mesures, 0 erreur(s), 13 avertissement(s)
+21:48:27 fin ruffin-debout/p1 essai 2 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/ruffin-debout/p1: 133 mesures, 0 erreur(s), 0 avertissement(s)
+21:48:27 début ruffin-debout/p4 (essai 1, 19481 mots)
+21:51:11 fin mikolajczak-equinoxe/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/mikolajczak-equinoxe/p1: 242 mesures, 0 erreur(s), 0 avertissement(s)
+21:51:11 début attal-renaissance/p1 (essai 1, 25596 mots)
+21:51:11 début doublons mikolajczak-equinoxe (242 lignes)
+21:51:11 fin dupont-aignan-debout-la-france/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/4-droite/dupont-aignan-debout-la-france/p1: 474 mesures, 0 erreur(s), 0 avertissement(s)
+21:51:11 début tinland-republique-citoyenne/p1 (essai 1, 23206 mots)
+21:51:11 début doublons dupont-aignan-debout-la-france (474 lignes)
+21:51:20 FINAL mikolajczak-equinoxe : 242 lignes, 0 doublons fusionnés -> 242 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/2-gauche/mikolajczak-equinoxe.jsonl: 242 mesures, 0 erreur(s), 0 avertissement(s)
+21:51:30 FINAL dupont-aignan-debout-la-france : 474 lignes, 2 doublons fusionnés -> 472 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/4-droite/dupont-aignan-debout-la-france.jsonl: 472 mesures, 0 erreur(s), 0 avertissement(s)
+21:51:58 fin ruffin-debout/p3 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/ruffin-debout/p3: 192 mesures, 0 erreur(s), 0 avertissement(s)
+21:51:58 début lisnard-nouvelle-energie/p1 (essai 1, 33917 mots)
+21:52:11 fin tinland-republique-citoyenne/p1 essai 1 : non-termine ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/tinland-republique-citoyenne/p1: 0 mesures, 0 erreur(s), 0 avertissement(s)
+21:52:11 début tinland-republique-citoyenne/p1 (essai 2, 23206 mots)
+21:52:27 fin ruffin-debout/p2 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/ruffin-debout/p2: 199 mesures, 0 erreur(s), 0 avertissement(s)
+21:52:27 début glucksmann-place-publique-ps/p1 (essai 1, 20813 mots)
+21:53:35 fin ruffin-debout/p4 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/ruffin-debout/p4: 66 mesures, 0 erreur(s), 0 avertissement(s)
+21:53:35 début kazib-revolution-permanente/p1 (essai 1, 16580 mots)
+21:53:35 début doublons ruffin-debout (590 lignes)
+21:54:11 FINAL ruffin-debout : 590 lignes, 46 doublons fusionnés -> 544 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/2-gauche/ruffin-debout.jsonl: 544 mesures, 0 erreur(s), 0 avertissement(s)
+21:58:50 fin kazib-revolution-permanente/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/1-extreme-gauche/kazib-revolution-permanente/p1: 105 mesures, 0 erreur(s), 0 avertissement(s)
+21:58:50 début becht-sans-etiquette/p1 (essai 1, 30853 mots)
+21:58:50 début doublons kazib-revolution-permanente (105 lignes)
+21:58:57 FINAL kazib-revolution-permanente : 105 lignes, 0 doublons fusionnés -> 105 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/1-extreme-gauche/kazib-revolution-permanente.jsonl: 105 mesures, 0 erreur(s), 0 avertissement(s)
+22:01:10 fin attal-renaissance/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/3-centre/attal-renaissance/p1: 186 mesures, 0 erreur(s), 0 avertissement(s)
+22:01:10 début asselineau-upr/p1 (essai 1, 12746 mots)
+22:01:10 début doublons attal-renaissance (186 lignes)
+22:01:19 FINAL attal-renaissance : 186 lignes, 0 doublons fusionnés -> 186 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/3-centre/attal-renaissance.jsonl: 186 mesures, 0 erreur(s), 0 avertissement(s)
+22:04:58 fin lisnard-nouvelle-energie/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/4-droite/lisnard-nouvelle-energie/p1: 300 mesures, 0 erreur(s), 0 avertissement(s)
+22:04:58 début philippot-les-patriotes/p1 (essai 1, 11784 mots)
+22:04:58 début doublons lisnard-nouvelle-energie (300 lignes)
+22:05:06 FINAL lisnard-nouvelle-energie : 300 lignes, 0 doublons fusionnés -> 300 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/4-droite/lisnard-nouvelle-energie.jsonl: 300 mesures, 0 erreur(s), 0 avertissement(s)
+22:05:09 fin tondelier-les-ecologistes/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/tondelier-les-ecologistes/p1: 912 mesures, 0 erreur(s), 0 avertissement(s)
+22:05:09 début rohou-mei/p1 (essai 1, 9945 mots)
+22:05:09 début doublons tondelier-les-ecologistes (912 lignes)
+22:05:29 FINAL tondelier-les-ecologistes : 912 lignes, 6 doublons fusionnés -> 906 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/2-gauche/tondelier-les-ecologistes.jsonl: 906 mesures, 0 erreur(s), 0 avertissement(s)
+22:06:46 fin tinland-republique-citoyenne/p1 essai 2 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/tinland-republique-citoyenne/p1: 413 mesures, 0 erreur(s), 0 avertissement(s)
+22:06:46 début legendre-a-nous-maintenant/p1 (essai 1, 9337 mots)
+22:06:46 début doublons tinland-republique-citoyenne (413 lignes)
+22:07:01 fin asselineau-upr/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/asselineau-upr/p1: 40 mesures, 0 erreur(s), 0 avertissement(s)
+22:07:01 début doublons asselineau-upr (40 lignes)
+22:07:01 début arthaud-lutte-ouvriere/p1 (essai 1, 8747 mots)
+22:07:03 FINAL tinland-republique-citoyenne : 413 lignes, 0 doublons fusionnés -> 413 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/6-divers/tinland-republique-citoyenne.jsonl: 413 mesures, 0 erreur(s), 0 avertissement(s) numéros officiels manquants : [42, 45, 54, 55]
+22:07:04 FINAL asselineau-upr : 40 lignes, 0 doublons fusionnés -> 40 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/6-divers/asselineau-upr.jsonl: 40 mesures, 0 erreur(s), 0 avertissement(s) numéros officiels manquants : [8, 9, 10, 11, 12]
+22:08:07 fin arthaud-lutte-ouvriere/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/1-extreme-gauche/arthaud-lutte-ouvriere/p1: 13 mesures, 0 erreur(s), 0 avertissement(s)
+22:08:07 début doublons arthaud-lutte-ouvriere (13 lignes)
+22:08:07 début roussel-pcf/p1 (essai 1, 18818 mots)
+22:08:12 FINAL arthaud-lutte-ouvriere : 13 lignes, 0 doublons fusionnés -> 13 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/1-extreme-gauche/arthaud-lutte-ouvriere.jsonl: 13 mesures, 0 erreur(s), 0 avertissement(s)
+22:08:19 fin glucksmann-place-publique-ps/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/glucksmann-place-publique-ps/p1: 380 mesures, 0 erreur(s), 0 avertissement(s)
+22:08:19 début roussel-pcf/p2 (essai 1, 42809 mots)
+22:08:19 début doublons glucksmann-place-publique-ps (380 lignes)
+22:08:27 FINAL glucksmann-place-publique-ps : 380 lignes, 0 doublons fusionnés -> 380 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/2-gauche/glucksmann-place-publique-ps.jsonl: 380 mesures, 0 erreur(s), 0 avertissement(s)
+22:09:30 fin rohou-mei/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/rohou-mei/p1: 100 mesures, 0 erreur(s), 0 avertissement(s)
+22:09:30 début mlekuz-trajectoire/p1 (essai 1, 8588 mots)
+22:09:30 début doublons rohou-mei (100 lignes)
+22:09:37 FINAL rohou-mei : 100 lignes, 1 doublons fusionnés -> 99 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/6-divers/rohou-mei.jsonl: 99 mesures, 0 erreur(s), 0 avertissement(s)
+22:10:07 fin roussel-pcf/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/roussel-pcf/p1: 22 mesures, 0 erreur(s), 0 avertissement(s)
+22:10:07 début collovati-le-peuple-francais/p1 (essai 1, 4603 mots)
+22:10:51 fin legendre-a-nous-maintenant/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/legendre-a-nous-maintenant/p1: 86 mesures, 0 erreur(s), 0 avertissement(s)
+22:10:51 début egger-solution-democratique/p1 (essai 1, 4237 mots)
+22:10:51 début doublons legendre-a-nous-maintenant (86 lignes)
+22:10:55 FINAL legendre-a-nous-maintenant : 86 lignes, 0 doublons fusionnés -> 86 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/6-divers/legendre-a-nous-maintenant.jsonl: 86 mesures, 0 erreur(s), 0 avertissement(s)
+22:12:42 fin philippot-les-patriotes/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/5-extreme-droite/philippot-les-patriotes/p1: 170 mesures, 0 erreur(s), 0 avertissement(s)
+22:12:42 début labib-npa-revolutionnaires/p1 (essai 1, 3882 mots)
+22:12:42 début doublons philippot-les-patriotes (170 lignes)
+22:12:47 FINAL philippot-les-patriotes : 170 lignes, 0 doublons fusionnés -> 170 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/5-extreme-droite/philippot-les-patriotes.jsonl: 170 mesures, 0 erreur(s), 0 avertissement(s)
+22:13:24 fin mlekuz-trajectoire/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/mlekuz-trajectoire/p1: 70 mesures, 0 erreur(s), 0 avertissement(s)
+22:13:24 début doublons mlekuz-trajectoire (70 lignes)
+22:13:24 début villepin-la-france-humaniste-NON-DECLARE/p1 (essai 1, 3457 mots)
+22:13:30 FINAL mlekuz-trajectoire : 70 lignes, 0 doublons fusionnés -> 70 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/6-divers/mlekuz-trajectoire.jsonl: 70 mesures, 0 erreur(s), 0 avertissement(s)
+22:13:40 fin labib-npa-revolutionnaires/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/1-extreme-gauche/labib-npa-revolutionnaires/p1: 12 mesures, 0 erreur(s), 0 avertissement(s)
+22:13:40 début doublons labib-npa-revolutionnaires (12 lignes)
+22:13:40 début zemmour-reconquete/p1 (essai 1, 3441 mots)
+22:13:44 FINAL labib-npa-revolutionnaires : 12 lignes, 0 doublons fusionnés -> 12 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/1-extreme-gauche/labib-npa-revolutionnaires.jsonl: 12 mesures, 0 erreur(s), 0 avertissement(s)
+22:13:48 fin egger-solution-democratique/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/egger-solution-democratique/p1: 58 mesures, 0 erreur(s), 0 avertissement(s)
+22:13:48 début doublons egger-solution-democratique (58 lignes)
+22:13:48 début batho-generation-ecologie/p1 (essai 1, 3437 mots)
+22:13:54 FINAL egger-solution-democratique : 58 lignes, 1 doublons fusionnés -> 57 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/6-divers/egger-solution-democratique.jsonl: 57 mesures, 0 erreur(s), 0 avertissement(s)
+22:15:16 fin collovati-le-peuple-francais/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/collovati-le-peuple-francais/p1: 134 mesures, 0 erreur(s), 1 avertissement(s)
+22:15:16 début bouamrane-ps-dissident/p1 (essai 1, 2049 mots)
+22:15:16 début doublons collovati-le-peuple-francais (134 lignes)
+22:15:20 fin batho-generation-ecologie/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/batho-generation-ecologie/p1: 37 mesures, 0 erreur(s), 0 avertissement(s)
+22:15:20 début cheve-la-france-adulte/p1 (essai 1, 1857 mots)
+22:15:20 début doublons batho-generation-ecologie (37 lignes)
+22:15:22 FINAL collovati-le-peuple-francais : 134 lignes, 0 doublons fusionnés -> 134 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/6-divers/collovati-le-peuple-francais.jsonl: 134 mesures, 0 erreur(s), 1 avertissement(s)
+22:15:23 FINAL batho-generation-ecologie : 37 lignes, 0 doublons fusionnés -> 37 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/2-gauche/batho-generation-ecologie.jsonl: 37 mesures, 0 erreur(s), 0 avertissement(s)
+22:15:44 fin zemmour-reconquete/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/5-extreme-droite/zemmour-reconquete/p1: 54 mesures, 0 erreur(s), 0 avertissement(s)
+22:15:44 début melenchon-lfi/p1 (essai 1, 43621 mots)
+22:15:44 début doublons zemmour-reconquete (54 lignes)
+22:15:48 FINAL zemmour-reconquete : 54 lignes, 0 doublons fusionnés -> 54 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/5-extreme-droite/zemmour-reconquete.jsonl: 54 mesures, 0 erreur(s), 0 avertissement(s)
+22:16:02 fin cheve-la-france-adulte/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/cheve-la-france-adulte/p1: 13 mesures, 0 erreur(s), 0 avertissement(s)
+22:16:02 début melenchon-lfi/p2 (essai 1, 42982 mots)
+22:16:02 début doublons cheve-la-france-adulte (13 lignes)
+22:16:05 FINAL cheve-la-france-adulte : 13 lignes, 0 doublons fusionnés -> 13 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/6-divers/cheve-la-france-adulte.jsonl: 13 mesures, 0 erreur(s), 0 avertissement(s)
+22:16:15 fin villepin-la-france-humaniste-NON-DECLARE/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/villepin-la-france-humaniste-NON-DECLARE/p1: 88 mesures, 0 erreur(s), 0 avertissement(s)
+22:16:15 début branco-les-ruches/p1 (essai 1, 20249 mots)
+22:16:15 début doublons villepin-la-france-humaniste-NON-DECLARE (88 lignes)
+22:16:22 FINAL villepin-la-france-humaniste-NON-DECLARE : 88 lignes, 1 doublons fusionnés -> 87 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/6-divers/villepin-la-france-humaniste-NON-DECLARE.jsonl: 87 mesures, 0 erreur(s), 0 avertissement(s)
+22:16:36 fin bouamrane-ps-dissident/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/bouamrane-ps-dissident/p1: 31 mesures, 0 erreur(s), 0 avertissement(s)
+22:16:36 début doublons bouamrane-ps-dissident (31 lignes)
+22:16:36 début roussel-pcf/p3 (essai 1, 44804 mots)
+22:16:39 FINAL bouamrane-ps-dissident : 31 lignes, 0 doublons fusionnés -> 31 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/2-gauche/bouamrane-ps-dissident.jsonl: 31 mesures, 0 erreur(s), 0 avertissement(s)
+22:16:50 fin becht-sans-etiquette/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/3-centre/becht-sans-etiquette/p1: 364 mesures, 0 erreur(s), 0 avertissement(s)
+22:16:50 début roussel-pcf/p4 (essai 1, 24368 mots)
+22:16:50 début doublons becht-sans-etiquette (364 lignes)
+22:16:58 FINAL becht-sans-etiquette : 364 lignes, 0 doublons fusionnés -> 364 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/3-centre/becht-sans-etiquette.jsonl: 364 mesures, 0 erreur(s), 0 avertissement(s)
+22:19:34 fin roussel-pcf/p2 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/roussel-pcf/p2: 173 mesures, 0 erreur(s), 0 avertissement(s)
+22:19:34 début le-pen-rn/p1 (essai 1, 15342 mots)
+22:21:04 fin roussel-pcf/p4 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/roussel-pcf/p4: 97 mesures, 0 erreur(s), 0 avertissement(s)
+22:21:04 début markovic-parti-animaliste/p1 (essai 1, 26277 mots)
+22:24:46 fin roussel-pcf/p3 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/roussel-pcf/p3: 198 mesures, 0 erreur(s), 0 avertissement(s)
+22:24:46 début lassalle-resistons/p1 (essai 1, 5145 mots)
+22:24:46 début doublons roussel-pcf (490 lignes)
+22:25:02 FINAL roussel-pcf : 490 lignes, 43 doublons fusionnés -> 447 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/2-gauche/roussel-pcf.jsonl: 447 mesures, 0 erreur(s), 0 avertissement(s)
+22:29:33 fin le-pen-rn/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/5-extreme-droite/le-pen-rn/p1: 205 mesures, 0 erreur(s), 0 avertissement(s)
+22:29:33 début doublons le-pen-rn (205 lignes)
+22:29:41 FINAL le-pen-rn : 205 lignes, 0 doublons fusionnés -> 205 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/5-extreme-droite/le-pen-rn.jsonl: 205 mesures, 0 erreur(s), 0 avertissement(s)
+22:30:33 fin lassalle-resistons/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/lassalle-resistons/p1: 161 mesures, 0 erreur(s), 0 avertissement(s)
+22:30:33 début doublons lassalle-resistons (161 lignes)
+22:30:38 FINAL lassalle-resistons : 161 lignes, 0 doublons fusionnés -> 161 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/6-divers/lassalle-resistons.jsonl: 161 mesures, 0 erreur(s), 0 avertissement(s)
+22:35:58 fin melenchon-lfi/p2 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/1-extreme-gauche/melenchon-lfi/p2: 607 mesures, 0 erreur(s), 0 avertissement(s)
+22:39:55 fin branco-les-ruches/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/branco-les-ruches/p1: 738 mesures, 0 erreur(s), 0 avertissement(s)
+22:39:55 début doublons branco-les-ruches (738 lignes)
+22:40:06 FINAL branco-les-ruches : 738 lignes, 1 doublons fusionnés -> 737 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/6-divers/branco-les-ruches.jsonl: 737 mesures, 0 erreur(s), 0 avertissement(s)
+22:43:23 fin markovic-parti-animaliste/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/markovic-parti-animaliste/p1: 570 mesures, 0 erreur(s), 0 avertissement(s)
+22:43:23 début doublons markovic-parti-animaliste (570 lignes)
+22:43:36 FINAL markovic-parti-animaliste : 570 lignes, 1 doublons fusionnés -> 569 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/6-divers/markovic-parti-animaliste.jsonl: 569 mesures, 0 erreur(s), 0 avertissement(s)
+22:43:54 fin melenchon-lfi/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/1-extreme-gauche/melenchon-lfi/p1: 777 mesures, 0 erreur(s), 0 avertissement(s)
+22:43:54 début doublons melenchon-lfi (1384 lignes)
+22:44:40 FINAL melenchon-lfi : 1384 lignes, 151 doublons fusionnés -> 1233 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/1-extreme-gauche/melenchon-lfi.jsonl: 1233 mesures, 0 erreur(s), 0 avertissement(s)
+22:44:40 bilan : retailleau-les-republicains ok, ruffin-debout ok, roussel-pcf ok, melenchon-lfi ok, tondelier-les-ecologistes ok, dupont-aignan-debout-la-france ok, mikolajczak-equinoxe ok, lisnard-nouvelle-energie ok, becht-sans-etiquette ok, markovic-parti-animaliste ok, attal-renaissance ok, tinland-republique-citoyenne ok, glucksmann-place-publique-ps ok, branco-les-ruches ok, kazib-revolution-permanente ok, le-pen-rn ok, asselineau-upr ok, philippot-les-patriotes ok, rohou-mei ok, legendre-a-nous-maintenant ok, arthaud-lutte-ouvriere ok, mlekuz-trajectoire ok, lassalle-resistons ok, collovati-le-peuple-francais ok, egger-solution-democratique ok, labib-npa-revolutionnaires ok, villepin-la-france-humaniste-NON-DECLARE ok, zemmour-reconquete ok, batho-generation-ecologie ok, bouamrane-ps-dissident ok, cheve-la-france-adulte ok
+   13 mesures  1-extreme-gauche/arthaud-lutte-ouvriere.md
+  105 mesures  1-extreme-gauche/kazib-revolution-permanente.md
+   12 mesures  1-extreme-gauche/labib-npa-revolutionnaires.md
+ 1233 mesures  1-extreme-gauche/melenchon-lfi.md
+   37 mesures  2-gauche/batho-generation-ecologie.md
+   31 mesures  2-gauche/bouamrane-ps-dissident.md
+  380 mesures  2-gauche/glucksmann-place-publique-ps.md
+  242 mesures  2-gauche/mikolajczak-equinoxe.md
+  447 mesures  2-gauche/roussel-pcf.md
+  544 mesures  2-gauche/ruffin-debout.md
+  906 mesures  2-gauche/tondelier-les-ecologistes.md
+  186 mesures  3-centre/attal-renaissance.md
+  364 mesures  3-centre/becht-sans-etiquette.md
+  212 mesures  3-centre/philippe-horizons.md
+  472 mesures  4-droite/dupont-aignan-debout-la-france.md
+  300 mesures  4-droite/lisnard-nouvelle-energie.md
+  718 mesures  4-droite/retailleau-les-republicains.md
+  205 mesures  5-extreme-droite/le-pen-rn.md
+  170 mesures  5-extreme-droite/philippot-les-patriotes.md
+   54 mesures  5-extreme-droite/zemmour-reconquete.md
+  219 mesures  6-divers/asselineau-upr.md
+  737 mesures  6-divers/branco-les-ruches.md
+   13 mesures  6-divers/cheve-la-france-adulte.md
+  134 mesures  6-divers/collovati-le-peuple-francais.md
+   57 mesures  6-divers/egger-solution-democratique.md
+   30 mesures  6-divers/lalanne-france-libre.md
+  161 mesures  6-divers/lassalle-resistons.md
+   86 mesures  6-divers/legendre-a-nous-maintenant.md
+  569 mesures  6-divers/markovic-parti-animaliste.md
+   11 mesures  6-divers/mathieu-sans-etiquette.md
+   70 mesures  6-divers/mlekuz-trajectoire.md
+   15 mesures  6-divers/polony-nous-sommes-la-france.md
+   99 mesures  6-divers/rohou-mei.md
+  413 mesures  6-divers/tinland-republique-citoyenne.md
+   87 mesures  6-divers/villepin-la-france-humaniste-NON-DECLARE.md
+-- 9332 mesures -> mesures/toutes-les-mesures.csv

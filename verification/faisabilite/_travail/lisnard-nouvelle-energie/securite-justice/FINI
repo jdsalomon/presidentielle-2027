@@ -1,0 +1,13 @@
+Les 19 positions sont examinées et la validation finale ne relève aucune erreur. Les lignes sont dans `verification/faisabilite/_travail/lisnard-nouvelle-energie/securite-justice/`, de `p01.jsonl` à `p05.jsonl`.
+
+Le validateur contrôle le format et la présence des sources, pas l'exactitude des extraits ni la solidité des analyses. Points à relire :
+
+- **Sources non officielles :** certaines affirmations s'appuient sur des reprises ou des sources de presse (LCP, Dalloz, Columbia).
+- **Positions politiques :** pour plusieurs mesures, je n'ai pas recueilli de prise de position des acteurs sur la proposition précise ; les explications le signalent en général.
+- **Précédents :** certains n'ont pas d'évaluation et sont marqués « pas d'évaluation trouvée ». Pour plusieurs positions, le précédent est français plutôt qu'étranger.
+- **Islamisme (`p04.jsonl`) :** j'ai reformulé le précédent, car la page consultée ne donnait pas le résultat du vote final sur la résolution.
+- **Pompiers (`p05.jsonl`) :** la hausse de 51 % des carences ambulancières vient d'un rapport de l'IGAS cité dans une réponse du gouvernement. Je n'ai pas ouvert le rapport lui-même, et ce chiffre ne prouve pas que le texte de 2006 en soit la cause.
+
+TERMINÉ 19 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/lisnard-nouvelle-energie/securite-justice: 19/19 positions examinées, 0 erreur(s)

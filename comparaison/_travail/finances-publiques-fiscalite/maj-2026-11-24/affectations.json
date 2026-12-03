@@ -1,0 +1,630 @@
+{
+ "nouveaux_sujets": [
+  {
+   "slug": "fonds-public",
+   "question": "Faut-il créer un fonds public d'actifs ou d'épargne (fonds souverain, capitalisation publique) et comment l'alimenter ?",
+   "description": "Création d'un fonds national d'actifs publics, de livrets ou retraites par capitalisation publique, leur financement et leur usage."
+  }
+ ],
+ "affectations": [
+  {
+   "id": "cazeneuve-la-convention-018",
+   "sujets": [
+    "sante"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-023",
+   "sujets": []
+  },
+  {
+   "id": "cazeneuve-la-convention-033",
+   "sujets": [
+    "cadre",
+    "cotis"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-034",
+   "sujets": [
+    "cadre",
+    "trajectoire"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-035",
+   "sujets": [
+    "cadre",
+    "cotis"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-036",
+   "sujets": [
+    "cadre"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-037",
+   "sujets": [
+    "cadre"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-053",
+   "sujets": [
+    "fortune",
+    "capital"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-054",
+   "sujets": [
+    "capital",
+    "ir"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-055",
+   "sujets": [
+    "niches"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-056",
+   "sujets": [
+    "impots-production",
+    "niches"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-057",
+   "sujets": [
+    "trajectoire",
+    "dette"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-058",
+   "sujets": [
+    "cadre"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-062",
+   "sujets": [
+    "cir"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-069",
+   "sujets": [
+    "invest",
+    "local"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-081",
+   "sujets": [
+    "invest"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-113",
+   "sujets": [
+    "ue"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-123",
+   "sujets": [
+    "invest"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-130",
+   "sujets": []
+  },
+  {
+   "id": "cazeneuve-la-convention-131",
+   "sujets": [
+    "invest"
+   ]
+  },
+  {
+   "id": "attal-renaissance-187",
+   "sujets": [
+    "sectoriel",
+    "defense",
+    "effectifs"
+   ]
+  },
+  {
+   "id": "attal-renaissance-188",
+   "sujets": [
+    "cadre",
+    "trajectoire"
+   ]
+  },
+  {
+   "id": "attal-renaissance-189",
+   "sujets": [
+    "trajectoire"
+   ]
+  },
+  {
+   "id": "attal-renaissance-190",
+   "sujets": [
+    "cadre"
+   ]
+  },
+  {
+   "id": "attal-renaissance-191",
+   "sujets": [
+    "cadre"
+   ]
+  },
+  {
+   "id": "attal-renaissance-201",
+   "sujets": [
+    "subventions"
+   ]
+  },
+  {
+   "id": "attal-renaissance-221",
+   "sujets": [
+    "capital",
+    "pme"
+   ]
+  },
+  {
+   "id": "attal-renaissance-222",
+   "sujets": [
+    "effectifs"
+   ]
+  },
+  {
+   "id": "attal-renaissance-224",
+   "sujets": [
+    "ue"
+   ]
+  },
+  {
+   "id": "attal-renaissance-225",
+   "sujets": [
+    "ue",
+    "banques"
+   ]
+  },
+  {
+   "id": "attal-renaissance-227",
+   "sujets": [
+    "ue",
+    "invest"
+   ]
+  },
+  {
+   "id": "attal-renaissance-232",
+   "sujets": [
+    "ue"
+   ]
+  },
+  {
+   "id": "philippe-horizons-264",
+   "sujets": [
+    "logement"
+   ]
+  },
+  {
+   "id": "philippe-horizons-265",
+   "sujets": [
+    "immo"
+   ]
+  },
+  {
+   "id": "collovati-le-peuple-francais-140",
+   "sujets": [
+    "autoroutes"
+   ]
+  },
+  {
+   "id": "collovati-le-peuple-francais-141",
+   "sujets": [
+    "aides-ent"
+   ]
+  },
+  {
+   "id": "collovati-le-peuple-francais-142",
+   "sujets": [
+    "energie"
+   ]
+  },
+  {
+   "id": "collovati-le-peuple-francais-143",
+   "sujets": [
+    "fortune"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-001",
+   "sujets": [
+    "cadre",
+    "trajectoire"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-002",
+   "sujets": [
+    "trajectoire"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-003",
+   "sujets": [
+    "cadre"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-004",
+   "sujets": [
+    "energie",
+    "ecotaxe"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-005",
+   "sujets": [
+    "energie"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-008",
+   "sujets": [
+    "ecotaxe",
+    "cadre"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-009",
+   "sujets": [
+    "ecotaxe",
+    "invest"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-010",
+   "sujets": [
+    "successions"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-011",
+   "sujets": [
+    "fortune"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-012",
+   "sujets": [
+    "cadre"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-035",
+   "sujets": [
+    "subventions"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-049",
+   "sujets": [
+    "niches"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-050",
+   "sujets": [
+    "niches",
+    "cadre"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-052",
+   "sujets": [
+    "defense"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-066",
+   "sujets": [
+    "cadre"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-067",
+   "sujets": [
+    "effectifs"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-073",
+   "sujets": [
+    "sectoriel"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-085",
+   "sujets": [
+    "local"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-091",
+   "sujets": [
+    "outremer"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-107",
+   "sujets": [
+    "sud",
+    "ue"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-110",
+   "sujets": [
+    "sud"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-113",
+   "sujets": [
+    "is",
+    "subventions"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-117",
+   "sujets": [
+    "cotis"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-120",
+   "sujets": [
+    "immo",
+    "local"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-121",
+   "sujets": [
+    "immo"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-122",
+   "sujets": [
+    "logement",
+    "banques"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-129",
+   "sujets": [
+    "energie"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-139",
+   "sujets": [
+    "sante"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-145",
+   "sujets": [
+    "sante"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-154",
+   "sujets": [
+    "sectoriel"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-169",
+   "sujets": [
+    "prestations",
+    "famille"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-183",
+   "sujets": [
+    "cotis",
+    "is"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-188",
+   "sujets": [
+    "cotis",
+    "fonds-public"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-191",
+   "sujets": [
+    "ir"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-194",
+   "sujets": [
+    "subventions"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-195",
+   "sujets": [
+    "subventions"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-198",
+   "sujets": [
+    "subventions"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-200",
+   "sujets": [
+    "subventions",
+    "cotis"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-202",
+   "sujets": [
+    "successions"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-216",
+   "sujets": [
+    "cotis"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-229",
+   "sujets": [
+    "successions",
+    "pme"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-231",
+   "sujets": [
+    "impots-production"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-232",
+   "sujets": [
+    "cadre"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-234",
+   "sujets": [
+    "fonds-public",
+    "invest"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-235",
+   "sujets": [
+    "fonds-public",
+    "successions"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-236",
+   "sujets": [
+    "autoroutes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-239",
+   "sujets": [
+    "cir",
+    "invest"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-240",
+   "sujets": [
+    "cir"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-244",
+   "sujets": [
+    "ecotaxe"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-254",
+   "sujets": [
+    "sectoriel"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-276",
+   "sujets": [
+    "sectoriel"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-284",
+   "sujets": [
+    "cir"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-293",
+   "sujets": [
+    "agri"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-296",
+   "sujets": [
+    "agri"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-297",
+   "sujets": [
+    "agri"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-302",
+   "sujets": [
+    "autoroutes",
+    "fonds-public"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-303",
+   "sujets": [
+    "invest",
+    "fonds-public"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-304",
+   "sujets": [
+    "invest",
+    "fonds-public"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-314",
+   "sujets": [
+    "is",
+    "subventions"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-317",
+   "sujets": [
+    "subventions"
+   ]
+  }
+ ]
+}

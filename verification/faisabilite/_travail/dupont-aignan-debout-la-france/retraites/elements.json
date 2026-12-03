@@ -1,0 +1,45 @@
+{
+ "unite": "dupont-aignan-debout-la-france/retraites",
+ "a_examiner": [
+  {
+   "ref": "retraites/pension-minimale",
+   "position": "Aligner les régimes agricoles sur le régime général pour garantir une retraite digne, égale au minimum vieillesse."
+  },
+  {
+   "ref": "retraites/indexation-revalorisation",
+   "position": "Réindexer les pensions de retraite et les traitements des fonctionnaires sur l'inflation."
+  },
+  {
+   "ref": "retraites/capitalisation",
+   "position": "Doter chaque nouveau-né de 10 000 euros bloqués jusqu'à la retraite, gérés par un fonds public de capitalisation (400 euros par mois dès 60 ans, coût 6 milliards par an), en complément de la répartition."
+  },
+  {
+   "ref": "retraites/financement",
+   "position": "S'attaquer à la fraude sociale (cartes Vitale excédentaires, retraites payées à des morts à l'étranger) pour économiser 20 milliards d'euros par an."
+  },
+  {
+   "ref": "retraites/emploi-seniors-cumul",
+   "position": "Rétablir le cumul emploi-retraite entre 62 et 67 ans."
+  },
+  {
+   "ref": "retraites/validation-trimestres",
+   "position": "Assouplir la validation des trimestres des femmes de commerçants, artisans et agriculteurs, et créer un statut de l'élu avec garantie de retraite pour les salariés du privé."
+  },
+  {
+   "ref": "retraites/hautes-pensions-fiscalite",
+   "position": "Revenir sur le matraquage fiscal des anciens (inclus dans 9 milliards d'allègements immédiats, 12,5 à l'issue du quinquennat) et rétablir l'exonération d'impôt sur les compléments de retraite pour trois enfants ou plus."
+  },
+  {
+   "ref": "retraites/droits-familiaux",
+   "position": "S'opposer à toute réforme diminuant les pensions de réversion et défendre leur maintien intégral."
+  },
+  {
+   "ref": "retraites/retraites-etranger",
+   "position": "Minimum vieillesse spécifique et achat de trimestres facilités hors UE, guichet unique pour les cotisations UE, intégration automatique des droits des conventions bilatérales, campagnes d'information consulaires et incitations fiscales à cotiser à la CFE."
+  },
+  {
+   "ref": "retraites/retraite-agricole",
+   "position": "Aligner les régimes agricoles sur le régime général pour une retraite digne égale au minimum vieillesse, 50 % des agriculteurs partant d'ici 2030."
+  }
+ ]
+}

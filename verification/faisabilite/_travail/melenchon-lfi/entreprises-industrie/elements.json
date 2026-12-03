@@ -1,0 +1,129 @@
+{
+ "unite": "melenchon-lfi/entreprises-industrie",
+ "a_examiner": [
+  {
+   "ref": "entreprises-industrie/reindustrialisation",
+   "position": "Agence des relocalisations, plan de reconstruction industrielle (semi-conducteurs, médicaments), reprise de sites en difficulté, acier décarboné via nationalisation d'ArcelorMittal France et rattrapage en robotique (400 robots pour 10 000 salariés)."
+  },
+  {
+   "ref": "entreprises-industrie/tpe-pme-commerce",
+   "position": "Aides à l'installation des commerces de proximité, encadrement des GMS, sanctions des retards de paiement, caisse de péréquation, escompte à taux zéro, affacturage public, plafonnement des frais bancaires, encadrement des loyers commerciaux."
+  },
+  {
+   "ref": "entreprises-industrie/etat-strategue",
+   "position": "Plans d'investissement public pour la bifurcation écologique et la souveraineté, comités stratégiques de filières réformés et stratégie industrielle votée chaque année au Parlement."
+  },
+  {
+   "ref": "entreprises-industrie/protectionnisme-douanes",
+   "position": "Taxe kilométrique aux frontières, mesures antidumping d'urgence (sidérurgie, automobile, pharmacie), bouclier douanier outre-mer et clause de sauvegarde sanitaire."
+  },
+  {
+   "ref": "entreprises-industrie/financement-epargne",
+   "position": "Pôle public bancaire (CDC, Bpifrance, Banque postale, SFIL), centralisation de l'épargne réglementée jusqu'à 80 %, circuit du Trésor, séparation banques d'affaires et de détail, escompte à taux zéro pour les TPE-PME."
+  },
+  {
+   "ref": "entreprises-industrie/aides-publiques",
+   "position": "Conditionne les aides à des contreparties écologiques et sociales avec remboursement en cas de non-respect, rend publiques les aides aux grandes entreprises et crée une commission d'enquête."
+  },
+  {
+   "ref": "entreprises-industrie/fiscalite-societes",
+   "position": "Réforme l'IS (barème progressif, fin de l'écart PME/grandes entreprises), taxe universelle sur les multinationales (5 Md€), taxe sur les superprofits (5 Md€), hausse de la taxation des rachats d'actions (2,5 Md€) et remplacement de la CVAE."
+  },
+  {
+   "ref": "entreprises-industrie/cir-recherche",
+   "position": "Supprime le CIR (8 Md€) au profit de dotations récurrentes aux universités et instituts de recherche."
+  },
+  {
+   "ref": "entreprises-industrie/nationalisations-pole-public",
+   "position": "Pôles publics dans les secteurs stratégiques (médicament, énergie, armement, satellite, banque), nationalise ArcelorMittal France, ArianeGroup et certaines filiales critiques, renationalise Engie, revient sur les privatisations et rend effectif le droit de réquisition."
+  },
+  {
+   "ref": "entreprises-industrie/investissements-etrangers",
+   "position": "Notification obligatoire, contrôle y compris a posteriori, actions spécifiques étendues au numérique et à l'IA, dépôt de garantie à la Banque de France et poursuites pour atteinte au patrimoine industriel."
+  },
+  {
+   "ref": "entreprises-industrie/souverainete-numerique",
+   "position": "Contrôle public des infrastructures numériques, nationalisation des entreprises clés menacées, fonderie nationale de microprocesseurs, hébergement public des données, moratoire sur les data centers non souverains, actions spécifiques et filière quantique."
+  },
+  {
+   "ref": "entreprises-industrie/industrie-defense",
+   "position": "Pôle public de l'armement et priorité aux « encapacitants » stratégiques (renseignement, communication, logistique)."
+  },
+  {
+   "ref": "entreprises-industrie/libre-echange",
+   "position": "Moratoire sur les accords de libre-échange et la libre circulation des marchandises et capitaux, inventaire des accords, renégociation de l'OMC."
+  },
+  {
+   "ref": "entreprises-industrie/commande-publique",
+   "position": "Critères de localisation de l'activité, marchés publics réservés en partie aux productions locales, pactes de commande avec les filières, révision du code des marchés en faveur de l'ESS et critères d'accidents du travail."
+  },
+  {
+   "ref": "entreprises-industrie/gouvernance-salaries",
+   "position": "Veto suspensif du comité d'entreprise sur licenciements et cessions, un tiers au moins de représentants des salariés dans les instances des grandes entreprises, vote de défiance, délégué au travail réel."
+  },
+  {
+   "ref": "entreprises-industrie/prix-energie-industrie",
+   "position": "Rétablit des tarifs réglementés calculés sur les coûts de production pour particuliers, entreprises et collectivités, et des prix encadrés pour les entreprises."
+  },
+  {
+   "ref": "entreprises-industrie/medicament",
+   "position": "Pôle public du médicament, relocalisation de 80 principes actifs en 5 ans, réserve stratégique, nationalisation de filiales critiques, réquisition, contrôle des prix, licences d'office et production publique de biomédicaments."
+  },
+  {
+   "ref": "entreprises-industrie/economie-circulaire",
+   "position": "Abolit l'obsolescence programmée, allonge les garanties, impose écoconception et indice de durabilité, rend obligatoires réemploi et recyclage et réorganise les filières REP."
+  },
+  {
+   "ref": "entreprises-industrie/decarbonation-rse",
+   "position": "Comptabilité carbone obligatoire certifiée par un organisme public, crime climatique de dissimulation, interdiction des mentions « neutre en carbone » mensongères, et soutien à un traité contraignant à l'ONU pour les multinationales."
+  },
+  {
+   "ref": "entreprises-industrie/impots-production",
+   "position": "Rétablit la CVAE sur les plus grandes entreprises (3 Md€)."
+  },
+  {
+   "ref": "entreprises-industrie/filiere-automobile",
+   "position": "Planifie des voitures électriques légères et abordables, diffusées par la commande publique et le leasing social."
+  },
+  {
+   "ref": "entreprises-industrie/filieres-agro-bois-textile",
+   "position": "Filière textile autour du lin, reconstitution des capacités du bois près des massifs et relocalisation de la transformation du bois."
+  },
+  {
+   "ref": "entreprises-industrie/outre-mer",
+   "position": "Bouclier douanier pour les productions locales à faible empreinte écologique et préférence commerciale pour les produits ultramarins vers l'Hexagone."
+  },
+  {
+   "ref": "entreprises-industrie/reprise-salaries-ess",
+   "position": "Crée un droit de préemption pour reprendre l'entreprise en coopérative et un droit de reprise préférentiel ; généralise l'ESS, favorise SCIC, Scop et CAE et donne priorité aux structures non lucratives sur certaines activités."
+  },
+  {
+   "ref": "entreprises-industrie/matieres-premieres",
+   "position": "Réserve stratégique nationale d'acier et de minerai et stratégie nationale de sobriété métal."
+  },
+  {
+   "ref": "entreprises-industrie/prix-marges",
+   "position": "Plafonne les prix alimentaires par coefficients multiplicateurs, bloque les prix des produits de première nécessité et interdit la réduflation."
+  },
+  {
+   "ref": "entreprises-industrie/transparence-controle",
+   "position": "Publication obligatoire des aides publiques aux grandes entreprises, commission d'enquête sur leur efficacité, conditionnement aux objectifs du Plan, et mission dressant le bilan des privatisations et cessions (Alstom, Alcatel, EADS) avec poursuites possibles."
+  },
+  {
+   "ref": "entreprises-industrie/licenciements-sous-traitance",
+   "position": "Interdit les licenciements boursiers et économiques des entreprises versant des dividendes ou aidées, veto suspensif des comités d'entreprise, réquisition en cas de délocalisation, quotas de précaires (10 % PME, 5 % grandes), encadrement de la sous-traitance et démarchandisation de l'intérim."
+  },
+  {
+   "ref": "entreprises-industrie/dividendes-finance",
+   "position": "Dividendes limités aux bénéfices de l'année, salaire maximal de 1 à 20, interdiction des parachutes dorés, stock-options et dérivés toxiques, séparation des banques, autorisation préalable des LBO et taxation accrue des rachats d'actions."
+  },
+  {
+   "ref": "entreprises-industrie/justice-commerciale",
+   "position": "Plus de pouvoir aux salariés dans les redressements et liquidations, avec droit de vote de défiance, et meilleure représentation des salariés dans les tribunaux de commerce."
+  },
+  {
+   "ref": "entreprises-industrie/spatial-naval",
+   "position": "Nationaliser ArianeGroup, créer un pôle public du satellite, financer le seul lanceur MaiaSpace, doter la France d'un avion spatial, planifier la bifurcation écologique du spatial, et soutenir navires publics, ports et décarbonation de la marine marchande."
+  }
+ ]
+}

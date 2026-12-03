@@ -1,0 +1,13 @@
+Les 16 mesures ont une ligne et le validateur passe à zéro erreur. Plusieurs lignes restent à confiance faible.
+
+- **Champ manquant :** j'ai ajouté `operation_financiere` aux 15 lignes de `e01.jsonl` et `e02.jsonl` qui ne l'avaient pas.
+- **Mesure 164 (refaite) :** le rachat des titres Engie est maintenant une opération financière, en une fois, non additionnée au déficit. Le montant va de 51,7 à 70,4 Md€. Le calcul est la capitalisation d'environ 61,5 Md€ (Boursorama, 20/11/2026), multipliée par 76,36 % de titres à racheter (l'État en détient 23,64 %), avec une prime de 10 à 50 % (hypothèse de l'Institut Montaigne en 2022).
+- **Sources fragiles sur la 164 :** la capitalisation, le dividende et la part de l'État viennent de pages de cotation que je n'ai pas ouvertes. Je n'en ai que l'extrait de la recherche. Le chiffre de 2022 de l'Institut Montaigne (22,6 à 30,9 Md€) est cité pour comparaison.
+- **164, effets non comptés :** les dividendes reçus par l'État (environ 2,5 Md€ par an) et les intérêts de la dette supplémentaire sont notés dans les hypothèses mais ne sont pas chiffrés. Les barrages et le pôle public n'ont ni montant ni périmètre dans le programme.
+- **Mesure 703 :** je l'ai marquée `operation_financiere: true`, car c'est un achat d'actifs. Elle reste inestimable.
+
+Les lignes de 164 et de 703 sont à rouvrir en cas de contrôle des sources.
+
+TERMINÉ 16 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/melenchon-lfi/energie-climat: 16/16 mesures chiffrées, 0 erreur(s)

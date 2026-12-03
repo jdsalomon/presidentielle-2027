@@ -1,0 +1,89 @@
+{
+ "unite": "asselineau-upr/institutions-democratie",
+ "a_examiner": [
+  {
+   "ref": "institutions-democratie/ric",
+   "position": "Crée le RIC par modification de la Constitution soumise aux Français."
+  },
+  {
+   "ref": "institutions-democratie/referendum-usage",
+   "position": "Référendums sur la propriété nationale des grands services publics, la laïcité, le regroupement familial, le droit du sol et la déchéance de nationalité."
+  },
+  {
+   "ref": "institutions-democratie/constitution-droits",
+   "position": "Propriété nationale des grands services publics, tradition laïque et chrétienne, retraite par répartition, interdiction du confinement non limité et de la surveillance généralisée, incessibilité du siège français à l'ONU."
+  },
+  {
+   "ref": "institutions-democratie/pouvoirs-parlement",
+   "position": "Quorum de présence effective de 60 % pour toutes les décisions de l'Assemblée et du Sénat."
+  },
+  {
+   "ref": "institutions-democratie/probite",
+   "position": "Crée une Commission de contrôle des conflits d'intérêts des élus et hauts fonctionnaires, dotée de pouvoir d'injonction, dès le début du mandat."
+  },
+  {
+   "ref": "institutions-democratie/transparence",
+   "position": "Dévoile les contrats de l'État ou de l'UE avec les entreprises pharmaceutiques et lève le secret des conseils de défense sur la Covid-19."
+  },
+  {
+   "ref": "institutions-democratie/echelons",
+   "position": "Réduit de 50 % le nombre de conseillers départementaux (75 M€ d'économies)."
+  },
+  {
+   "ref": "institutions-democratie/scrutin-legislatives",
+   "position": "Introduit une proportionnelle partielle aux législatives."
+  },
+  {
+   "ref": "institutions-democratie/modalites-scrutin",
+   "position": "Interdit les machines à voter et tout logiciel étranger dans la centralisation des résultats, dès le début du mandat."
+  },
+  {
+   "ref": "institutions-democratie/communes-epci",
+   "position": "Conditionne les fusions de communes à un référendum."
+  },
+  {
+   "ref": "institutions-democratie/immigration-constitution",
+   "position": "Référendums sur le regroupement familial et le droit du sol, et modification de la Constitution pour la déchéance de nationalité des personnes ayant rejoint une entreprise terroriste."
+  },
+  {
+   "ref": "institutions-democratie/medias-sondages",
+   "position": "Interdit la concentration des médias, crée un statut de la presse et une Cour supérieure de l'audiovisuel, et interdit l'usage abusif des conditions d'utilisation des plateformes pour censurer des responsables."
+  },
+  {
+   "ref": "institutions-democratie/senat-parlementaires",
+   "position": "Réduit de 35 % le nombre de parlementaires : 500 députés et environ 100 sénateurs, 120 M€ d'économies."
+  },
+  {
+   "ref": "institutions-democratie/financement-politique",
+   "position": "Abolit les financements publics aux partis, qui vivraient d'adhésions et cotisations (70 M€ d'économies)."
+  },
+  {
+   "ref": "institutions-democratie/conseil-constitutionnel",
+   "position": "Remplace le Conseil par une Cour constitutionnelle de professionnels, élus par les parlementaires pour 12 ans non renouvelables."
+  },
+  {
+   "ref": "institutions-democratie/droit-europeen",
+   "position": "Supprime de la Constitution les références à la construction européenne et interdit les transferts de souveraineté non limités dans leur objet et dans leur temps."
+  },
+  {
+   "ref": "institutions-democratie/mandat-presidentiel",
+   "position": "Rétablit le septennat présidentiel et ramène le mandat des députés de 5 à 4 ans."
+  },
+  {
+   "ref": "institutions-democratie/referendum-revision",
+   "position": "Impose le référendum pour toute future révision de la Constitution."
+  },
+  {
+   "ref": "institutions-democratie/avantages-sommet",
+   "position": "Réduit de 30 % les frais de fonctionnement et de déplacement du président et du gouvernement (42 M€ d'économies)."
+  },
+  {
+   "ref": "institutions-democratie/redevabilite",
+   "position": "Remet en jeu son mandat à deux ans et demi si au moins 14 des 27 engagements ne sont pas tenus ou en cours."
+  },
+  {
+   "ref": "institutions-democratie/revocation",
+   "position": "Remet en jeu son mandat à deux ans et demi si au moins 14 des 27 engagements ne sont pas tenus ou en cours."
+  }
+ ]
+}

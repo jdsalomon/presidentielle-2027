@@ -1,0 +1,21 @@
+Les 139 éléments sont vérifiés et le validateur final ne signale aucune erreur. Les lignes sont dans `f01.jsonl` à `f15.jsonl`, `f15` contenant les incohérences et omissions.
+
+Une partie importante des verdicts reste « invérifiable » : plus de 50 éléments sur 139. Plusieurs sites officiels étaient inaccessibles (Cour des comptes en connexion refusée, USH en 403, Moniteur en 403) et certains PDF étaient illisibles. Je n'ai pas inventé de chiffre ni d'extrait : sans page ouverte, j'ai laissé « invérifiable ». Je n'ai pas contrôlé non plus que chaque verdict non invérifiable repose sur un extrait recopié mot à mot (le validateur ne le contrôle pas).
+
+**Écarts les plus nets avec les sources officielles :**
+- **a244 (trompeur)** : les « 7 % sur les loyers et 19 % sur les prix » viennent, dans le rapport de la DGE, d'une étude sur Barcelone pour les zones les plus denses. Les effets mesurés en France sont plus faibles.
+- **a266 et c062 (trompeur)** : le rapport IGF-CGEDD sur le PTZ trouve un effet décisif pour 23 % des bénéficiaires en zone A, 16,1 % en B1, 13 % en B2 et 9 % en C, pas « plus de 20 % » en général. Il recommande de ne pas prolonger le PTZ, ce qui est utilisé ici à l'appui de son doublement.
+- **a259 (trompeur)** : la note de l'IPP relève une baisse des annonces locatives dans certains territoires et juge l'effet à long terme sur l'offre incertain. Elle ne permet pas de dire que l'encadrement n'a « aucun effet ».
+- **a732 et c042** : l'Anah compte 120 306 rénovations d'ampleur aidées en 2025, pas 160 000, donc un facteur 5 pour atteindre 600 000 par an, pas « 3 à 4 ».
+- **a596** : 500 € à 583 € représente +16,6 %, pas « plus de 13 % ».
+
+**Incohérences et omissions (8) :**
+- Deux évolutions différentes pour la part des jeunes dans le parc social.
+- Le « ×4 » du budget de rénovation face à une base de 3 Md€, qui donne ×5.
+- Un coût supplémentaire de rénovation chiffré 5, 5,8 et 6 Md€ selon l'endroit.
+- 150 000 bénéficiaires du PTZ par an annoncés, contre 1,5 million sur 5 ans.
+- Le PTZ doublé, le soutien aux bailleurs sociaux et le choc de construction pour les jeunes ne figurent pas dans les lignes détaillées (annexe 2). Je n'ai pas pu confirmer s'ils sont inclus dans le total de 12,6 Md€ par an.
+
+TERMINÉ 139 éléments vérifiés, 8 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/ruffin-debout/logement: 139/139 éléments vérifiés, 8 incohérence(s), 0 erreur(s)

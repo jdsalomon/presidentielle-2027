@@ -1,0 +1,19 @@
+J'ai vérifié les 5 éléments, et la validation finale passe sans erreur.
+
+| Référence | Verdict | Remarque |
+|---|---|---|
+| a039 | exact | Les chiffres de l'Insee Première n°2076 (octobre 2025) concordent : 6,0 millions d'étrangers (8,8 %) et 7,7 millions d'immigrés (11,3 %). L'asile (157 947 demandes dont 130 952 premières demandes) et les visas (2 858 083) viennent seulement de Sud Radio, car le site du ministère de l'Intérieur a renvoyé une erreur 403. |
+| a040 | invérifiable | Aucun indicateur ne mesure le caractère « subi » des flux. |
+| a111 | invérifiable | Aucun seuil ne définit une maîtrise « suffisante ». |
+| a156 | approximatif | Le coût élevé et la faible activité sont documentés pour le seul centre italien en Albanie : plus de 153 000 € par place, environ 46 % de capacité. L'extension à tous les centres dans des pays tiers et la « dépendance » ne sont pas mesurées. |
+| c004 | exact | Le Canada utilise bien un système à points (Entrée express). Il ne couvre que l'immigration économique, et son barème a été modifié le 3 novembre 2026. |
+
+J'ai ajouté deux lignes à la fin :
+- **Omission :** aucun coût n'est donné pour le système à points, les quotas et le durcissement du regroupement familial, et le chiffrage d'ensemble (a071) ne contient aucune ligne sur l'immigration.
+- **Incohérence :** les quotas sont fixés par origine et par nationalité, alors que le système à points repose sur des critères sans origine. Le programme ne dit pas comment les deux s'articulent. C'est une lecture du texte, sans source externe.
+
+Les fichiers sont `f01.jsonl` (les 5 éléments) et `f02.jsonl` (omission et incohérence), dans `verification/faits/_travail/attal-renaissance/immigration/`.
+
+TERMINÉ 5 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/immigration: 5/5 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

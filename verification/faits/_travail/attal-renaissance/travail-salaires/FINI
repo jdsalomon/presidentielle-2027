@@ -1,0 +1,13 @@
+Les 21 éléments ont chacun une ligne de vérification, et le validateur ne signale aucune erreur.
+
+- **Reprise :** `f01` à `f03` contenaient déjà 20 éléments et 4 incohérences.
+- **Corrections :**
+  - Deux verdicts « trompeur » étaient refusés faute de source officielle.
+  - Pour a049 (110 heures de moins), j'ai remplacé la source Wikipédia par deux sources OCDE. Le chiffre des 110 heures reste introuvable. Les pages OCDE ont répondu 403 à l'ouverture, donc les valeurs viennent des extraits renvoyés par la recherche.
+  - Pour a084 (congé climatique), j'ai ajouté la proposition de loi n° 3128 de l'Assemblée nationale. Elle prévoit une cotisation à la charge de l'employeur et une compensation par l'accise sur les tabacs. Marine Tondelier n'en est pas signataire.
+- **Ajout :** a202 (télétravail) est dans `f04.jsonl`, avec le verdict « approximatif ». L'écart d'accès est documenté par l'Insee (65 % des cadres, presque aucun ouvrier), mais le caractère « croissant » n'est pas établi. Je n'ai pas pu ouvrir le PDF de la Dares.
+- **Fichiers laissés tels quels :** `r01.jsonl`, `revision.json`, `elements.json` et les deux fichiers marqueurs étaient déjà dans le dossier. Le validateur ne les signale pas, donc je n'y ai pas touché.
+
+TERMINÉ 21 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/travail-salaires: 21/21 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

@@ -1,0 +1,3900 @@
+{
+ "positions": [
+  {
+   "sujet": "pac",
+   "candidat": "melenchon-lfi",
+   "valeur": "Réformer la PAC",
+   "position": "Refondre la PAC pour orienter les aides vers la production écologiquement soutenable, l'intensité en main-d'œuvre et les protéines végétales, et cesser de favoriser l'agriculture industrielle.",
+   "mesures": [
+    "melenchon-lfi-202",
+    "melenchon-lfi-923"
+   ]
+  },
+  {
+   "sujet": "pac",
+   "candidat": "batho-generation-ecologie",
+   "valeur": "Conditionner les aides au bio et à l'agroécologie",
+   "position": "Conditionner les aides publiques en agriculture à l'agriculture biologique et à l'agroécologie régénérative, au terme du quinquennat.",
+   "mesures": [
+    "batho-generation-ecologie-010"
+   ]
+  },
+  {
+   "sujet": "pac",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Réformer la PAC",
+   "position": "Réformer la PAC en rompant avec les aides à l'hectare, plafonner les aides comme en Espagne et rediriger les fonds vers petites fermes, jeunes installés, éleveurs et agroécologie, avec soutien à la conversion bio.",
+   "mesures": [
+    "glucksmann-place-publique-ps-098"
+   ]
+  },
+  {
+   "sujet": "pac",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Maintenir la PAC européenne",
+   "position": "Maintenir, sous conditions, la dotation FEADER des régions (0,1 Md€ de coût, 2027).",
+   "mesures": [
+    "mikolajczak-equinoxe-080"
+   ]
+  },
+  {
+   "sujet": "pac",
+   "candidat": "roussel-pcf",
+   "valeur": "Réformer la PAC",
+   "position": "Refonder la Politique Agricole Commune.",
+   "mesures": [
+    "roussel-pcf-109"
+   ]
+  },
+  {
+   "sujet": "pac",
+   "candidat": "ruffin-debout",
+   "valeur": "Réformer la PAC",
+   "position": "Refondre une partie du premier pilier pour distribuer les aides selon le travail humain plutôt que les hectares, soutenir les premiers hectares, plafonner les aides aux plus grandes exploitations, généraliser les PSE (100 à 150 €/ha) et avancer le versement des aides PAC.",
+   "mesures": [
+    "ruffin-debout-109",
+    "ruffin-debout-110",
+    "ruffin-debout-131",
+    "ruffin-debout-535"
+   ]
+  },
+  {
+   "sujet": "pac",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Réformer la PAC",
+   "position": "Fonder les aides sur le nombre d'actifs plutôt qu'à l'hectare, plafonner plus strictement, appliquer des conditionnalités écologiques et sociales, et redéployer 15 % des aides sans conditionnalité vers des paiements pour services environnementaux ; aides POSEI découplées de la production en Outre-mer.",
+   "mesures": [
+    "tondelier-les-ecologistes-112",
+    "tondelier-les-ecologistes-121",
+    "tondelier-les-ecologistes-629",
+    "tondelier-les-ecologistes-820"
+   ]
+  },
+  {
+   "sujet": "pac",
+   "candidat": "attal-renaissance",
+   "valeur": "Maintenir la PAC européenne",
+   "position": "Défendre à Bruxelles une PAC ambitieuse, aux moyens renforcés et avec une part plus grande pour les transformations et investissements d'avenir.",
+   "mesures": [
+    "attal-renaissance-127"
+   ]
+  },
+  {
+   "sujet": "pac",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Sortir de la PAC pour une politique nationale",
+   "position": "Sortir de la PAC et rétablir une politique agricole nationale distribuant directement les 9 Md€ d'aides, fin du pacte vert et des jachères ; remplacer les primes PAC par des « primes tricolores » compensant l'écart avec un prix garanti.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-305",
+    "dupont-aignan-debout-la-france-306",
+    "dupont-aignan-debout-la-france-307"
+   ]
+  },
+  {
+   "sujet": "pac",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Réformer la PAC",
+   "position": "Réorienter la PAC vers la production et l'investissement plutôt que la jachère, et remplacer le dossier PAC annuel par un contrat d'objectifs de cinq ans.",
+   "mesures": [
+    "lisnard-nouvelle-energie-052",
+    "lisnard-nouvelle-energie-254"
+   ]
+  },
+  {
+   "sujet": "pac",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Maintenir la PAC européenne",
+   "position": "S'opposer à toute renationalisation de la PAC 2028 et la garder pleinement européenne ; assouplir les obligations environnementales, relever le seuil de dégressivité de 52 à 100 ha, porter le forfait petit agriculteur de 1 250 à 3 000 €, et réorienter des crédits (dont jusqu'à 700 M€ du bio) vers l'investissement productif et la souveraineté.",
+   "mesures": [
+    "retailleau-les-republicains-218",
+    "retailleau-les-republicains-181",
+    "retailleau-les-republicains-188",
+    "retailleau-les-republicains-222",
+    "retailleau-les-republicains-223",
+    "retailleau-les-republicains-574",
+    "retailleau-les-republicains-224",
+    "retailleau-les-republicains-225",
+    "retailleau-les-republicains-226"
+   ]
+  },
+  {
+   "sujet": "pac",
+   "candidat": "le-pen-rn",
+   "valeur": "Maintenir les crédits agricoles",
+   "position": "Supprimer la baisse des crédits de la mission « Agriculture » (0,5 Md€, 2026).",
+   "mesures": [
+    "le-pen-rn-203"
+   ]
+  },
+  {
+   "sujet": "pac",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Sortir de la PAC pour une politique nationale",
+   "position": "Supprimer la PAC et la remplacer par une Politique Agricole Française (9 Md€/an) fondée sur circuits courts, qualité, bio et permaculture, sans normes PAC ni jachère obligatoire.",
+   "mesures": [
+    "philippot-les-patriotes-030"
+   ]
+  },
+  {
+   "sujet": "pac",
+   "candidat": "asselineau-upr",
+   "valeur": "Sortir de la PAC pour une politique nationale",
+   "position": "Remplacer la PAC par une politique agricole nationale, augmentant de 25 % les revenus agricoles sur le quinquennat.",
+   "mesures": [
+    "asselineau-upr-115"
+   ]
+  },
+  {
+   "sujet": "pac",
+   "candidat": "branco-les-ruches",
+   "valeur": "Sortir de la PAC pour une politique nationale",
+   "position": "Faire passer la PAC vers un cadre extra-communautaire, unifier les aides sur le modèle suisse, les lier à l'unité de main-d'œuvre, plafonner à 70 K€ par actif avec dégressivité et plafonner les aides GNR et serres chauffées.",
+   "mesures": [
+    "branco-les-ruches-569",
+    "branco-les-ruches-570",
+    "branco-les-ruches-577",
+    "branco-les-ruches-582",
+    "branco-les-ruches-583"
+   ]
+  },
+  {
+   "sujet": "pac",
+   "candidat": "lassalle-resistons",
+   "valeur": "Réformer la PAC",
+   "position": "Revoir la distribution de la PAC pour qu'elle aille aux paysans respectueux de la terre et des bêtes plutôt qu'à la spéculation foncière, réviser les marges de décision sur la PAC, et affecter 3 Md€ aux campagnes.",
+   "mesures": [
+    "lassalle-resistons-084",
+    "lassalle-resistons-140",
+    "lassalle-resistons-083"
+   ]
+  },
+  {
+   "sujet": "pac",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Réorienter les aides vers l'agriculture végétale",
+   "position": "Réorienter les subventions des productions animales vers l'agriculture végétale pour l'alimentation humaine, supprimer les aides à l'animal et à l'hectare, arrêter les aides aux élevages intensifs d'ici 2035 et conditionner les aides à l'absence de pesticides.",
+   "mesures": [
+    "markovic-parti-animaliste-003",
+    "markovic-parti-animaliste-004",
+    "markovic-parti-animaliste-009",
+    "markovic-parti-animaliste-024",
+    "markovic-parti-animaliste-025",
+    "markovic-parti-animaliste-027",
+    "markovic-parti-animaliste-493",
+    "markovic-parti-animaliste-528"
+   ]
+  },
+  {
+   "sujet": "pac",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Sortir de la PAC pour une politique nationale",
+   "position": "Mettre fin à la PAC pour la France.",
+   "mesures": [
+    "tinland-republique-citoyenne-018"
+   ]
+  },
+  {
+   "sujet": "prix-planchers",
+   "candidat": "melenchon-lfi",
+   "valeur": "Prix planchers",
+   "position": "Garantir des prix rémunérateurs par des prix planchers et créer une caisse de défaisance reprenant les dettes des exploitants convertis au 100 % bio.",
+   "mesures": [
+    "melenchon-lfi-200"
+   ]
+  },
+  {
+   "sujet": "prix-planchers",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Prix planchers",
+   "position": "Garantir le revenu par des prix planchers rémunérateurs, mettre fin aux contournements d'EGALIM et créer une autorité européenne de contrôle des prix interdisant les ventes à perte.",
+   "mesures": [
+    "glucksmann-place-publique-ps-109",
+    "glucksmann-place-publique-ps-111"
+   ]
+  },
+  {
+   "sujet": "prix-planchers",
+   "candidat": "ruffin-debout",
+   "valeur": "Prix planchers",
+   "position": "Instaurer des prix minimums garantis contraignants fondés sur les coûts de production, rétablir coefficient multiplicateur et quotas, encadrer les marges, développer la contractualisation équitable et interdire les importations sous les prix planchers.",
+   "mesures": [
+    "ruffin-debout-107",
+    "ruffin-debout-126",
+    "ruffin-debout-127",
+    "ruffin-debout-128",
+    "ruffin-debout-498"
+   ]
+  },
+  {
+   "sujet": "prix-planchers",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Prix planchers",
+   "position": "Prix planchers, affichage obligatoire de la répartition des marges et blocage des prix en cas d'inflation anormale.",
+   "mesures": [
+    "tondelier-les-ecologistes-108"
+   ]
+  },
+  {
+   "sujet": "prix-planchers",
+   "candidat": "attal-renaissance",
+   "valeur": "Prix planchers",
+   "position": "Prix planchers indexés sur les coûts de production dans le lait, la viande et les céréales.",
+   "mesures": [
+    "attal-renaissance-158"
+   ]
+  },
+  {
+   "sujet": "prix-planchers",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Accompagner les filières",
+   "position": "Penser l'alimentation comme une filière entière pour que les agriculteurs vivent dignement, et accompagner les filières en surproduction comme une entreprise en difficulté.",
+   "mesures": [
+    "becht-sans-etiquette-015",
+    "becht-sans-etiquette-018"
+   ]
+  },
+  {
+   "sujet": "prix-planchers",
+   "candidat": "philippe-horizons",
+   "valeur": "Contrats pluriannuels",
+   "position": "Remplacer les négociations commerciales annuelles par des accords-cadres pluriannuels de partage de la valeur.",
+   "mesures": [
+    "philippe-horizons-156"
+   ]
+  },
+  {
+   "sujet": "prix-planchers",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Prix garantis",
+   "position": "Primes « tricolores » compensant l'écart entre prix mondial et prix garanti sur lait, viande, céréales, avec quotas et prix ajustés chaque année après conférence agricole.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-307"
+   ]
+  },
+  {
+   "sujet": "prix-planchers",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Contractualisation renforcée",
+   "position": "Sanctuariser la part matières premières, renforcer la contractualisation écrite, sanctionner remises, pénalités et services factices, avec date butoir du 31 décembre pour les négociations.",
+   "mesures": [
+    "retailleau-les-republicains-227"
+   ]
+  },
+  {
+   "sujet": "prix-planchers",
+   "candidat": "le-pen-rn",
+   "valeur": "Prix rémunérateurs",
+   "position": "Garantir des prix rémunérateurs aux agriculteurs.",
+   "mesures": [
+    "le-pen-rn-048"
+   ]
+  },
+  {
+   "sujet": "prix-planchers",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Prix planchers",
+   "position": "Rétablir les prix planchers pour un revenu décent, ce qu'il juge possible seulement en quittant l'UE pour mettre des droits de douane.",
+   "mesures": [
+    "philippot-les-patriotes-029"
+   ]
+  },
+  {
+   "sujet": "prix-planchers",
+   "candidat": "asselineau-upr",
+   "valeur": "Hausse des revenus agricoles",
+   "position": "Augmenter de 25 % les revenus des agriculteurs sur le quinquennat via une politique agricole nationale remplaçant la PAC.",
+   "mesures": [
+    "asselineau-upr-115"
+   ]
+  },
+  {
+   "sujet": "prix-planchers",
+   "candidat": "branco-les-ruches",
+   "valeur": "Prix planchers",
+   "position": "Rétablir les prix planchers garantis et un prix minimum d'entrée dans un plan de sauvetage, et instaurer un minimum vital pour toute fonction agricole non industrielle.",
+   "mesures": [
+    "branco-les-ruches-571",
+    "branco-les-ruches-574"
+   ]
+  },
+  {
+   "sujet": "prix-planchers",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Niveau de vie décent",
+   "position": "Garantir aux petits agriculteurs un niveau de vie décent, avec pour piste un salaire minimum.",
+   "mesures": [
+    "legendre-a-nous-maintenant-028"
+   ]
+  },
+  {
+   "sujet": "prix-planchers",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Centrales d'achat de producteurs",
+   "position": "Créer des centrales d'achat indépendantes regroupant les petits cultivateurs pour négocier les prix, et des contrats de débouchés en commande publique à prix plancher pour les filières végétales.",
+   "mesures": [
+    "markovic-parti-animaliste-028",
+    "markovic-parti-animaliste-537"
+   ]
+  },
+  {
+   "sujet": "grande-distribution",
+   "candidat": "melenchon-lfi",
+   "valeur": "Transparence et encadrement des marges",
+   "position": "Plafonner les prix alimentaires par des coefficients multiplicateurs et encadrer les marges de l'agroalimentaire et de la grande distribution.",
+   "mesures": [
+    "melenchon-lfi-206"
+   ]
+  },
+  {
+   "sujet": "grande-distribution",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Contrôle des pratiques déloyales",
+   "position": "Créer une autorité européenne de contrôle des prix alimentaires, interdire les ventes à perte et démanteler les conglomérats via les autorités de concurrence.",
+   "mesures": [
+    "glucksmann-place-publique-ps-111",
+    "glucksmann-place-publique-ps-257"
+   ]
+  },
+  {
+   "sujet": "grande-distribution",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Transparence et encadrement des marges",
+   "position": "Obligation de transparence sur marges et approvisionnements de la grande distribution, et encadrement des marges sur les produits bio et locaux.",
+   "mesures": [
+    "mikolajczak-equinoxe-216",
+    "mikolajczak-equinoxe-217"
+   ]
+  },
+  {
+   "sujet": "grande-distribution",
+   "candidat": "ruffin-debout",
+   "valeur": "Transparence et encadrement des marges",
+   "position": "Imposer transparence, voire encadrement des marges, et développer la contractualisation selon le commerce équitable.",
+   "mesures": [
+    "ruffin-debout-127"
+   ]
+  },
+  {
+   "sujet": "grande-distribution",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Transparence et encadrement des marges",
+   "position": "Affichage obligatoire de la répartition des marges, blocage des prix en cas d'inflation anormale, encadrement strict des centrales d'achat européennes et déclaration annuelle des flux financiers.",
+   "mesures": [
+    "tondelier-les-ecologistes-108",
+    "tondelier-les-ecologistes-111"
+   ]
+  },
+  {
+   "sujet": "grande-distribution",
+   "candidat": "attal-renaissance",
+   "valeur": "Contractualisation pluriannuelle",
+   "position": "Imposer à la grande distribution une contractualisation pluriannuelle de trois à cinq ans avec les producteurs.",
+   "mesures": [
+    "attal-renaissance-080"
+   ]
+  },
+  {
+   "sujet": "grande-distribution",
+   "candidat": "philippe-horizons",
+   "valeur": "Contractualisation pluriannuelle",
+   "position": "Remplacer les négociations commerciales annuelles par des accords-cadres pluriannuels.",
+   "mesures": [
+    "philippe-horizons-156"
+   ]
+  },
+  {
+   "sujet": "grande-distribution",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Renforcer contrôles et sanctions des pratiques abusives",
+   "position": "Déployer le Rémunéra-score, sanctuariser la part matières premières, sanctionner les contournements, rendre les enseignes responsables de leurs centrales d'achat européennes, suivre les marges par produit et renforcer DGCCRF et FranceAgriMer.",
+   "mesures": [
+    "retailleau-les-republicains-212",
+    "retailleau-les-republicains-227",
+    "retailleau-les-republicains-228",
+    "retailleau-les-republicains-229",
+    "retailleau-les-republicains-230",
+    "retailleau-les-republicains-231",
+    "retailleau-les-republicains-232"
+   ]
+  },
+  {
+   "sujet": "grande-distribution",
+   "candidat": "le-pen-rn",
+   "valeur": "Arbitrage de l'État dans les filières",
+   "position": "Arbitrer les relations interentreprises dans les filières stratégiques, avec intervention possible de l'État dans les indices fixant des prix garantis.",
+   "mesures": [
+    "le-pen-rn-130"
+   ]
+  },
+  {
+   "sujet": "grande-distribution",
+   "candidat": "branco-les-ruches",
+   "valeur": "Contraindre les centrales d'achat",
+   "position": "Mesures de contrainte contre l'oligopole des quatre grandes centrales d'achat et répression des ventes à perte imposées par coopératives et grande distribution.",
+   "mesures": [
+    "branco-les-ruches-356",
+    "branco-les-ruches-580"
+   ]
+  },
+  {
+   "sujet": "grande-distribution",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Sanctionner la grande distribution",
+   "position": "Inciter la grande distribution à favoriser les produits saisonniers, sous peine de sanctions.",
+   "mesures": [
+    "collovati-le-peuple-francais-091"
+   ]
+  },
+  {
+   "sujet": "grande-distribution",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Centrales d'achat de producteurs",
+   "position": "Créer des centrales d'achat indépendantes regroupant les petits cultivateurs pour négocier les prix.",
+   "mesures": [
+    "markovic-parti-animaliste-028"
+   ]
+  },
+  {
+   "sujet": "prix-alimentation-consommateurs",
+   "candidat": "melenchon-lfi",
+   "valeur": "Blocage ou encadrement des prix",
+   "position": "Bloquer et encadrer les prix des produits de première nécessité dès le début du mandat, interdire la réduflation, plafonner via coefficients multiplicateurs, garantir cinq fruits et légumes de saison à prix bloqués et créer des stocks tampons.",
+   "mesures": [
+    "melenchon-lfi-206",
+    "melenchon-lfi-233",
+    "melenchon-lfi-236",
+    "melenchon-lfi-657"
+   ]
+  },
+  {
+   "sujet": "prix-alimentation-consommateurs",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Stocks stratégiques contre la volatilité",
+   "position": "Limiter la volatilité des prix en protégeant la production contre les crises et en constituant des stocks stratégiques contre la spéculation.",
+   "mesures": [
+    "glucksmann-place-publique-ps-110"
+   ]
+  },
+  {
+   "sujet": "prix-alimentation-consommateurs",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Blocage ou encadrement des prix",
+   "position": "Blocage des prix en cas d'inflation anormale et encadrement des prix d'un panier de biens essentiels dont l'alimentation de qualité, pour empêcher la spéculation.",
+   "mesures": [
+    "tondelier-les-ecologistes-108",
+    "tondelier-les-ecologistes-156"
+   ]
+  },
+  {
+   "sujet": "prix-alimentation-consommateurs",
+   "candidat": "asselineau-upr",
+   "valeur": "Exonération de TVA des circuits courts",
+   "position": "Exempter de TVA les denrées en circuit court ou coopératif et les produits français bio ou de permaculture.",
+   "mesures": [
+    "asselineau-upr-105"
+   ]
+  },
+  {
+   "sujet": "prix-alimentation-consommateurs",
+   "candidat": "branco-les-ruches",
+   "valeur": "Exonération de TVA des circuits courts",
+   "position": "Défiscaliser (TVA incluse) les produits de circuits courts respectant des critères environnementaux et sociaux, +10 points de TVA sur les aliments très transformés, et interdire aux banques les placements spéculant sur les matières premières agricoles.",
+   "mesures": [
+    "branco-les-ruches-576",
+    "branco-les-ruches-295",
+    "branco-les-ruches-365"
+   ]
+  },
+  {
+   "sujet": "prix-alimentation-consommateurs",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "TVA différenciée selon l'impact",
+   "position": "TVA à 0 % sur les produits végétaux et éthiques produits en France, TVA à 20 % sur les produits d'origine animale et majorée pour ceux à fort impact ou hors UE.",
+   "mesures": [
+    "markovic-parti-animaliste-031",
+    "markovic-parti-animaliste-524",
+    "markovic-parti-animaliste-525",
+    "markovic-parti-animaliste-547",
+    "markovic-parti-animaliste-548",
+    "markovic-parti-animaliste-549"
+   ]
+  },
+  {
+   "sujet": "commerce-international",
+   "candidat": "melenchon-lfi",
+   "valeur": "Sortie des traités de libre-échange",
+   "position": "Protectionnisme écologique avec clause de sauvegarde et prix minimum d'entrée, rupture avec le Mercosur, interdiction d'importer des produits contenant pesticides interdits, refus des OGM et interdiction d'exporter les pesticides interdits en Europe.",
+   "mesures": [
+    "melenchon-lfi-205",
+    "melenchon-lfi-480",
+    "melenchon-lfi-511",
+    "melenchon-lfi-516",
+    "melenchon-lfi-991"
+   ]
+  },
+  {
+   "sujet": "commerce-international",
+   "candidat": "bouamrane-ps-dissident",
+   "valeur": "Clauses miroirs aux importations",
+   "position": "Protéger les agriculteurs sans leur imposer des règles refusées aux producteurs étrangers.",
+   "mesures": [
+    "bouamrane-ps-dissident-008"
+   ]
+  },
+  {
+   "sujet": "commerce-international",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Clauses miroirs et rejet du Mercosur",
+   "position": "Imposer des mesures miroirs aux importations agricoles, harmoniser les normes en Europe et s'opposer au Mercosur.",
+   "mesures": [
+    "glucksmann-place-publique-ps-103",
+    "glucksmann-place-publique-ps-104",
+    "glucksmann-place-publique-ps-105"
+   ]
+  },
+  {
+   "sujet": "commerce-international",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Clauses miroirs aux importations",
+   "position": "Clauses de sauvegarde sanitaires, sociales et environnementales, prix minimum d'importation par droits de douane, suspension ou renégociation des traités au cas par cas.",
+   "mesures": [
+    "mikolajczak-equinoxe-164",
+    "mikolajczak-equinoxe-165",
+    "mikolajczak-equinoxe-166",
+    "mikolajczak-equinoxe-213"
+   ]
+  },
+  {
+   "sujet": "commerce-international",
+   "candidat": "roussel-pcf",
+   "valeur": "Clauses miroirs aux importations",
+   "position": "Interdire à l'import toute production agricole ou industrielle interdite en France ou en Europe.",
+   "mesures": [
+    "roussel-pcf-102"
+   ]
+  },
+  {
+   "sujet": "commerce-international",
+   "candidat": "ruffin-debout",
+   "valeur": "Sortie des traités de libre-échange",
+   "position": "Protections aux frontières, quotas et « exception agriculturelle », sortie des traités (CETA, Mercosur), arrêt des négociations en cours, clauses de sauvegarde, contrôles sanitaires renforcés et interdiction des importations sous les prix planchers.",
+   "mesures": [
+    "ruffin-debout-106",
+    "ruffin-debout-108",
+    "ruffin-debout-128",
+    "ruffin-debout-129",
+    "ruffin-debout-278",
+    "ruffin-debout-279",
+    "ruffin-debout-280",
+    "ruffin-debout-281"
+   ]
+  },
+  {
+   "sujet": "commerce-international",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Sortie des traités de libre-échange",
+   "position": "Non-ratification du CETA, du Mercosur et d'autres accords, clauses miroirs dans les futurs traités, application du règlement contre la déforestation importée et interdiction des importations de pêche non conformes.",
+   "mesures": [
+    "tondelier-les-ecologistes-163",
+    "tondelier-les-ecologistes-069",
+    "tondelier-les-ecologistes-062",
+    "tondelier-les-ecologistes-843"
+   ]
+  },
+  {
+   "sujet": "commerce-international",
+   "candidat": "attal-renaissance",
+   "valeur": "Clauses miroirs et rejet du Mercosur",
+   "position": "Intégrer systématiquement des clauses miroir dans les accords commerciaux et s'opposer fermement au Mercosur.",
+   "mesures": [
+    "attal-renaissance-073",
+    "attal-renaissance-166"
+   ]
+  },
+  {
+   "sujet": "commerce-international",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Clauses miroirs aux importations",
+   "position": "Mesures miroirs dans chaque loi : tout produit entrant doit respecter les normes imposées aux producteurs français, à imposer face à la Commission.",
+   "mesures": [
+    "becht-sans-etiquette-012"
+   ]
+  },
+  {
+   "sujet": "commerce-international",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Sortie des traités de libre-échange",
+   "position": "Rompre CETA, Nouvelle-Zélande, Kenya, Ukraine (et Mercosur), rétablir le veto de la France, viser une exception agricole à l'OMC, bloquer les importations non conformes et imposer des droits compensateurs.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-302",
+    "dupont-aignan-debout-la-france-303",
+    "dupont-aignan-debout-la-france-304",
+    "dupont-aignan-debout-la-france-315",
+    "dupont-aignan-debout-la-france-444"
+   ]
+  },
+  {
+   "sujet": "commerce-international",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Clauses miroirs aux importations",
+   "position": "Réciprocité des normes et clauses miroirs obligatoires, clauses de sauvegarde unilatérales si nécessaire, préférence communautaire et diplomatie agricole offensive.",
+   "mesures": [
+    "lisnard-nouvelle-energie-075",
+    "lisnard-nouvelle-energie-076",
+    "lisnard-nouvelle-energie-077",
+    "lisnard-nouvelle-energie-078",
+    "lisnard-nouvelle-energie-079",
+    "lisnard-nouvelle-energie-258"
+   ]
+  },
+  {
+   "sujet": "commerce-international",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Clauses miroirs aux importations",
+   "position": "Contrôle renforcé des importations agricoles et clauses de réciprocité, et opposition à l'intégration de l'Ukraine au marché agricole européen.",
+   "mesures": [
+    "retailleau-les-republicains-547",
+    "retailleau-les-republicains-235"
+   ]
+  },
+  {
+   "sujet": "commerce-international",
+   "candidat": "le-pen-rn",
+   "valeur": "Contrôles aux frontières et exception agriculturelle",
+   "position": "Contrôler les importations (douanes renforcées), rendre les distributeurs responsables de la conformité et négocier une exception agriculturelle excluant l'agriculture des accords de libre-échange.",
+   "mesures": [
+    "le-pen-rn-121",
+    "le-pen-rn-122",
+    "le-pen-rn-133"
+   ]
+  },
+  {
+   "sujet": "commerce-international",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Sortie des traités de libre-échange",
+   "position": "Se libérer des accords de libre-échange de l'UE, quotas ou barrières tarifaires y compris intra-UE, et protectionnisme.",
+   "mesures": [
+    "philippot-les-patriotes-023",
+    "philippot-les-patriotes-027",
+    "philippot-les-patriotes-063"
+   ]
+  },
+  {
+   "sujet": "commerce-international",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Rejet du Mercosur",
+   "position": "Rejet immédiat et définitif de l'accord Mercosur.",
+   "mesures": [
+    "zemmour-reconquete-052"
+   ]
+  },
+  {
+   "sujet": "commerce-international",
+   "candidat": "asselineau-upr",
+   "valeur": "Sortie des traités de libre-échange",
+   "position": "Cesser les négociations de type TAFTA et dénoncer les traités déjà adoptés comme le CETA.",
+   "mesures": [
+    "asselineau-upr-116",
+    "asselineau-upr-117"
+   ]
+  },
+  {
+   "sujet": "commerce-international",
+   "candidat": "branco-les-ruches",
+   "valeur": "Sortie des traités de libre-échange",
+   "position": "Bloquer les négociations de traités de libre-échange, rétablir prix planchers et prix minimum d'entrée, clauses de contrôle sanitaire compensant les écarts de coûts et interdire progressivement les importations de soja et maïs d'élevage.",
+   "mesures": [
+    "branco-les-ruches-712",
+    "branco-les-ruches-571",
+    "branco-les-ruches-602",
+    "branco-les-ruches-608"
+   ]
+  },
+  {
+   "sujet": "commerce-international",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Rejet du Mercosur",
+   "position": "Mettre en suspens les accords tels que le Mercosur et ne pas importer de denrée produite sur le territoire.",
+   "mesures": [
+    "collovati-le-peuple-francais-092",
+    "collovati-le-peuple-francais-090"
+   ]
+  },
+  {
+   "sujet": "commerce-international",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Protectionnisme alimentaire et mesures miroirs",
+   "position": "Préférence communautaire et protectionnisme aux frontières, inversion de la charge de la preuve, interdiction d'importer produits liés à la déforestation et produits animaux non conformes, droits de douane sur l'élevage intensif.",
+   "mesures": [
+    "markovic-parti-animaliste-001",
+    "markovic-parti-animaliste-013",
+    "markovic-parti-animaliste-085",
+    "markovic-parti-animaliste-226",
+    "markovic-parti-animaliste-398"
+   ]
+  },
+  {
+   "sujet": "commerce-international",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Protection des produits nationaux",
+   "position": "Protection des produits régionaux et nationaux.",
+   "mesures": [
+    "tinland-republique-citoyenne-094"
+   ]
+  },
+  {
+   "sujet": "pesticides",
+   "candidat": "melenchon-lfi",
+   "valeur": "Réduction et interdiction des plus dangereux",
+   "position": "Réduction progressive des doses, interdiction immédiate des plus dangereux (glyphosate, néonicotinoïdes), des importations de produits en contenant et de l'export de pesticides interdits, zone tampon autour des habitations et écoles.",
+   "mesures": [
+    "melenchon-lfi-1200",
+    "melenchon-lfi-480",
+    "melenchon-lfi-487",
+    "melenchon-lfi-991",
+    "melenchon-lfi-329"
+   ]
+  },
+  {
+   "sujet": "pesticides",
+   "candidat": "batho-generation-ecologie",
+   "valeur": "Sortie des pesticides",
+   "position": "Retirer immédiatement les autorisations des pesticides CMR et perturbateurs endocriniens, avec sortie des pesticides en cinq ans.",
+   "mesures": [
+    "batho-generation-ecologie-009"
+   ]
+  },
+  {
+   "sujet": "pesticides",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Réduction et interdiction des plus dangereux",
+   "position": "Réduire massivement les intrants chimiques, interdire glyphosate et néonicotinoïdes et créer des zones sans pesticides autour des captages et écoles.",
+   "mesures": [
+    "glucksmann-place-publique-ps-102",
+    "glucksmann-place-publique-ps-128",
+    "glucksmann-place-publique-ps-129"
+   ]
+  },
+  {
+   "sujet": "pesticides",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Réduction et interdiction des plus dangereux",
+   "position": "Respecter les recommandations de l'Anses et les interdictions européennes, mettre fin aux dérogations d'urgence et financer la recherche d'alternatives (0,03 Md€, 2027).",
+   "mesures": [
+    "mikolajczak-equinoxe-203",
+    "mikolajczak-equinoxe-081"
+   ]
+  },
+  {
+   "sujet": "pesticides",
+   "candidat": "ruffin-debout",
+   "valeur": "Sortie des pesticides",
+   "position": "Transition accompagnée vers une agriculture paysanne, bio en première ligne, qui sort pas à pas des intrants de synthèse.",
+   "mesures": [
+    "ruffin-debout-111"
+   ]
+  },
+  {
+   "sujet": "pesticides",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Sortie des pesticides",
+   "position": "Sortie progressive des pesticides de synthèse à l'horizon 2050, interdiction immédiate des CMR, abrogation de la loi Duplomb, refus des néonicotinoïdes, plans de sortie pour l'eau et interdiction du Fipronil à La Réunion.",
+   "mesures": [
+    "tondelier-les-ecologistes-049",
+    "tondelier-les-ecologistes-084",
+    "tondelier-les-ecologistes-115",
+    "tondelier-les-ecologistes-642"
+   ]
+  },
+  {
+   "sujet": "pesticides",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Sortie des pesticides",
+   "position": "Plan « Ambition Phyto Zéro » pour se passer des pesticides d'ici 10 ans, sous quatre conditions (production, qualité, revenu, prix abordables).",
+   "mesures": [
+    "becht-sans-etiquette-293"
+   ]
+  },
+  {
+   "sujet": "pesticides",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Usage raisonné, autorisation au cas par cas",
+   "position": "Autoriser un usage raisonné sur base scientifique, aligner les zones de non-traitement sur 5 mètres et libérer les cépages résistants.",
+   "mesures": [
+    "lisnard-nouvelle-energie-082",
+    "lisnard-nouvelle-energie-259",
+    "lisnard-nouvelle-energie-056"
+   ]
+  },
+  {
+   "sujet": "pesticides",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Usage raisonné, autorisation au cas par cas",
+   "position": "Abandonner l'objectif uniforme de -50 % d'Ecophyto au profit d'autorisations au cas par cas, reconnaissance mutuelle automatique, retour de l'acétamipride, drones agricoles et simplification européenne.",
+   "mesures": [
+    "retailleau-les-republicains-170",
+    "retailleau-les-republicains-173",
+    "retailleau-les-republicains-180",
+    "retailleau-les-republicains-182",
+    "retailleau-les-republicains-189",
+    "retailleau-les-republicains-172"
+   ]
+  },
+  {
+   "sujet": "pesticides",
+   "candidat": "asselineau-upr",
+   "valeur": "Réduction et interdiction des plus dangereux",
+   "position": "Interdire les pesticides dangereux comme le glyphosate, sans perte de revenus pour les agriculteurs.",
+   "mesures": [
+    "asselineau-upr-118"
+   ]
+  },
+  {
+   "sujet": "pesticides",
+   "candidat": "branco-les-ruches",
+   "valeur": "Réduction et interdiction des plus dangereux",
+   "position": "Interdire à cinq ans les pesticides CMR de catégorie 1 et perturbateurs endocriniens, réduire les CMR 2 et reconnaître les cancérogènes en maladies professionnelles.",
+   "mesures": [
+    "branco-les-ruches-600",
+    "branco-les-ruches-508"
+   ]
+  },
+  {
+   "sujet": "pesticides",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Réduction et interdiction des plus dangereux",
+   "position": "Faire de la France l'exemple dans la réduction des produits phytosanitaires.",
+   "mesures": [
+    "legendre-a-nous-maintenant-051"
+   ]
+  },
+  {
+   "sujet": "pesticides",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Réduction et interdiction des plus dangereux",
+   "position": "Réduire de moitié les pesticides d'ici 2030, non-renouvellement du glyphosate, interdiction dans un km des zones habitées, soutien aux alternatives et aides conditionnées à l'absence de pesticides.",
+   "mesures": [
+    "markovic-parti-animaliste-133",
+    "markovic-parti-animaliste-134",
+    "markovic-parti-animaliste-492",
+    "markovic-parti-animaliste-493",
+    "markovic-parti-animaliste-016",
+    "markovic-parti-animaliste-017"
+   ]
+  },
+  {
+   "sujet": "pesticides",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Réduction et interdiction des plus dangereux",
+   "position": "Réglementation très stricte des insecticides, abolition des néonicotinoïdes, élimination des exploitations aux méthodes polluantes et protection des abeilles.",
+   "mesures": [
+    "tinland-republique-citoyenne-147",
+    "tinland-republique-citoyenne-009",
+    "tinland-republique-citoyenne-059",
+    "tinland-republique-citoyenne-148"
+   ]
+  },
+  {
+   "sujet": "ogm-semences",
+   "candidat": "melenchon-lfi",
+   "valeur": "Interdire les OGM et NGT",
+   "position": "Refuser les OGM et les nouvelles techniques génomiques.",
+   "mesures": [
+    "melenchon-lfi-516",
+    "melenchon-lfi-1200"
+   ]
+  },
+  {
+   "sujet": "ogm-semences",
+   "candidat": "roussel-pcf",
+   "valeur": "Contre le brevetage du vivant",
+   "position": "S'opposer au brevetage du vivant, notamment des semences.",
+   "mesures": [
+    "roussel-pcf-107"
+   ]
+  },
+  {
+   "sujet": "ogm-semences",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Interdire les OGM et NGT",
+   "position": "Interdire les NGT, refuser le brevetage du vivant, libérer les semences, autoriser la vente de semences anciennes et créer une sélection variétale publique européenne.",
+   "mesures": [
+    "tondelier-les-ecologistes-122"
+   ]
+  },
+  {
+   "sujet": "ogm-semences",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Autoriser les NGT",
+   "position": "Autoriser sans délai les nouvelles techniques génomiques et promouvoir les biotechnologies utiles.",
+   "mesures": [
+    "lisnard-nouvelle-energie-053"
+   ]
+  },
+  {
+   "sujet": "ogm-semences",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Autoriser les NGT",
+   "position": "Intégrer pleinement les NGT à la stratégie agricole française.",
+   "mesures": [
+    "retailleau-les-republicains-171"
+   ]
+  },
+  {
+   "sujet": "ogm-semences",
+   "candidat": "branco-les-ruches",
+   "valeur": "Encadrer les NGT",
+   "position": "Encadrer radicalement les NGT, lutter contre la propriété intellectuelle sur les semences et développer une graineterie coopérative nationale.",
+   "mesures": [
+    "branco-les-ruches-609"
+   ]
+  },
+  {
+   "sujet": "ogm-semences",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Contre le brevetage du vivant",
+   "position": "Interdire les brevets sur le vivant, lever les normes du catalogue officiel et garantir le libre choix des semences paysannes.",
+   "mesures": [
+    "markovic-parti-animaliste-551",
+    "markovic-parti-animaliste-015",
+    "markovic-parti-animaliste-539"
+   ]
+  },
+  {
+   "sujet": "ogm-semences",
+   "candidat": "rohou-mei",
+   "valeur": "Interdire les OGM et NGT",
+   "position": "Interdire la culture des OGM sur le territoire français et européen.",
+   "mesures": [
+    "rohou-mei-017"
+   ]
+  },
+  {
+   "sujet": "ogm-semences",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Interdire les OGM et NGT",
+   "position": "Interdire totalement les OGM et libéraliser les semences anciennes pour que chacun puisse replanter ses graines.",
+   "mesures": [
+    "tinland-republique-citoyenne-010",
+    "tinland-republique-citoyenne-017"
+   ]
+  },
+  {
+   "sujet": "bio-agroecologie",
+   "candidat": "melenchon-lfi",
+   "valeur": "Soutenir la transition agroécologique et bio",
+   "position": "Contrats de transition agroécologique pluriannuels avec accompagnement public, et agriculture relocalisée et écologique créant 500 000 emplois agricoles.",
+   "mesures": [
+    "melenchon-lfi-106",
+    "melenchon-lfi-199"
+   ]
+  },
+  {
+   "sujet": "bio-agroecologie",
+   "candidat": "batho-generation-ecologie",
+   "valeur": "Soutenir la transition agroécologique et bio",
+   "position": "Conditionner les aides publiques au bio et à l'agroécologie régénérative.",
+   "mesures": [
+    "batho-generation-ecologie-010"
+   ]
+  },
+  {
+   "sujet": "bio-agroecologie",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Soutenir la transition agroécologique et bio",
+   "position": "Revenu de transition écologique pour le passage au bio, réduction massive des intrants, soutien à l'agroécologie et au pastoralisme.",
+   "mesures": [
+    "glucksmann-place-publique-ps-099",
+    "glucksmann-place-publique-ps-102",
+    "glucksmann-place-publique-ps-108"
+   ]
+  },
+  {
+   "sujet": "bio-agroecologie",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Soutenir la transition agroécologique et bio",
+   "position": "Accompagner l'agriculture biologique : crédit d'impôt porté à 6 000 €, conversion et maintien, 10 000 emplois aidés (0,37 Md€, 2027).",
+   "mesures": [
+    "mikolajczak-equinoxe-079"
+   ]
+  },
+  {
+   "sujet": "bio-agroecologie",
+   "candidat": "roussel-pcf",
+   "valeur": "Soutenir la transition agroécologique et bio",
+   "position": "Engager une transformation agroécologique d'ampleur au service de la souveraineté alimentaire et de la biodiversité.",
+   "mesures": [
+    "roussel-pcf-105"
+   ]
+  },
+  {
+   "sujet": "bio-agroecologie",
+   "candidat": "ruffin-debout",
+   "valeur": "Soutenir la transition agroécologique et bio",
+   "position": "Transition rémunérée vers une agriculture paysanne, bio en tête, défense de l'élevage herbager et des haies, PSE généralisés, fonds de garantie bio rétablissant l'aide au maintien.",
+   "mesures": [
+    "ruffin-debout-111",
+    "ruffin-debout-112",
+    "ruffin-debout-117",
+    "ruffin-debout-131",
+    "ruffin-debout-132",
+    "ruffin-debout-519"
+   ]
+  },
+  {
+   "sujet": "bio-agroecologie",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Soutenir la transition agroécologique et bio",
+   "position": "21 % de bio en 2030, 25 % en 2032 et 100 % à la fin du siècle, plan de 60 000 km de haies d'ici 2030, PSE financés par 15 % des aides et conversion agroécologique européenne d'ici 2050.",
+   "mesures": [
+    "tondelier-les-ecologistes-109",
+    "tondelier-les-ecologistes-051",
+    "tondelier-les-ecologistes-112",
+    "tondelier-les-ecologistes-814"
+   ]
+  },
+  {
+   "sujet": "bio-agroecologie",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Soutenir la transition agroécologique et bio",
+   "position": "Développer une agriculture régénératrice avec entretien des sols, haies et bois rémunéré par contrats locaux.",
+   "mesures": [
+    "becht-sans-etiquette-020"
+   ]
+  },
+  {
+   "sujet": "bio-agroecologie",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Soutenir la transition agroécologique et bio",
+   "position": "Sauver la filière bio (aides à l'heure et revalorisées), rémunérer les services rendus en zones à handicap naturel et accompagner l'agriculture de conservation.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-315",
+    "dupont-aignan-debout-la-france-316",
+    "dupont-aignan-debout-la-france-317"
+   ]
+  },
+  {
+   "sujet": "bio-agroecologie",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Agriculture de conservation et rémunération du carbone",
+   "position": "Rémunérer le carbone stocké par les sols agricoles, accélérer le « 4 pour 1000 » et l'agriculture de conservation plutôt que taxer les intrants.",
+   "mesures": [
+    "lisnard-nouvelle-energie-069",
+    "lisnard-nouvelle-energie-070",
+    "lisnard-nouvelle-energie-134"
+   ]
+  },
+  {
+   "sujet": "bio-agroecologie",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Agriculture de conservation et rémunération du carbone",
+   "position": "Soutenir l'agriculture de conservation des sols et de nouvelles rémunérations (PSE, carbone, données), privilégier la diversification des cultures.",
+   "mesures": [
+    "retailleau-les-republicains-234",
+    "retailleau-les-republicains-219"
+   ]
+  },
+  {
+   "sujet": "bio-agroecologie",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Soutenir la transition agroécologique et bio",
+   "position": "Développer la permaculture et l'agriculture biologique à l'échelle locale.",
+   "mesures": [
+    "philippot-les-patriotes-064"
+   ]
+  },
+  {
+   "sujet": "bio-agroecologie",
+   "candidat": "branco-les-ruches",
+   "valeur": "Contrôler les labels, développer l'agroforesterie",
+   "position": "Supprimer HVE et Demeter, contrôler effectivement le label AB et lancer un plan quinquennal d'agro-industrie et d'agroforesterie.",
+   "mesures": [
+    "branco-les-ruches-584",
+    "branco-les-ruches-612"
+   ]
+  },
+  {
+   "sujet": "bio-agroecologie",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Soutenir la transition agroécologique et bio",
+   "position": "Faire de la production agricole bio la priorité de l'économie.",
+   "mesures": [
+    "legendre-a-nous-maintenant-034"
+   ]
+  },
+  {
+   "sujet": "bio-agroecologie",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Soutenir la transition agroécologique et bio",
+   "position": "Sortir du productivisme vers une agriculture humaine et éthique, subventionner maraîchage, bio et cultures végétaliennes, jachères mellifères et haies obligatoires.",
+   "mesures": [
+    "markovic-parti-animaliste-008",
+    "markovic-parti-animaliste-019",
+    "markovic-parti-animaliste-027",
+    "markovic-parti-animaliste-033",
+    "markovic-parti-animaliste-034",
+    "markovic-parti-animaliste-526"
+   ]
+  },
+  {
+   "sujet": "bio-agroecologie",
+   "candidat": "rohou-mei",
+   "valeur": "Soutenir la transition agroécologique et bio",
+   "position": "Orienter la recherche vers une agriculture autosuffisante à faible impact et généraliser la contractualisation d'objectifs environnementaux entre agriculteurs, État et collectivités.",
+   "mesures": [
+    "rohou-mei-016",
+    "rohou-mei-018"
+   ]
+  },
+  {
+   "sujet": "bio-agroecologie",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Soutenir la transition agroécologique et bio",
+   "position": "Développer et subventionner l'agriculture biologique, le maraîchage et la diversification, et éradiquer les exploitations polluantes.",
+   "mesures": [
+    "tinland-republique-citoyenne-014",
+    "tinland-republique-citoyenne-057",
+    "tinland-republique-citoyenne-059"
+   ]
+  },
+  {
+   "sujet": "installation-foncier",
+   "candidat": "melenchon-lfi",
+   "valeur": "Régulation du foncier et aide à l'installation",
+   "position": "Réforme agraire pour créer des exploitations à taille humaine, avec renforcement de la préemption en faveur de l'installation.",
+   "mesures": [
+    "melenchon-lfi-203"
+   ]
+  },
+  {
+   "sujet": "installation-foncier",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Régulation du foncier et aide à l'installation",
+   "position": "Faciliter l'accès au foncier, protéger les terres agricoles et soutenir la transmission des exploitations et activités de pêche.",
+   "mesures": [
+    "glucksmann-place-publique-ps-106",
+    "glucksmann-place-publique-ps-107"
+   ]
+  },
+  {
+   "sujet": "installation-foncier",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Aides à l'installation",
+   "position": "Soutenir l'installation de 5 000 à 9 000 jeunes par an avec bonus bio et petites exploitations (0,15 Md€), et aider les collectivités à sécuriser le foncier.",
+   "mesures": [
+    "mikolajczak-equinoxe-078",
+    "mikolajczak-equinoxe-212"
+   ]
+  },
+  {
+   "sujet": "installation-foncier",
+   "candidat": "roussel-pcf",
+   "valeur": "Régulation du foncier et aide à l'installation",
+   "position": "Pacte d'avenir avec les agriculteurs : massifier l'installation, sécuriser les revenus, nouveaux services publics et système coopératif.",
+   "mesures": [
+    "roussel-pcf-108"
+   ]
+  },
+  {
+   "sujet": "installation-foncier",
+   "candidat": "ruffin-debout",
+   "valeur": "Régulation du foncier et aide à l'installation",
+   "position": "Installer durablement plus de paysans qu'il n'en part, donner la terre à ceux qui la travaillent plutôt qu'à l'agrandissement et soutenir les formes collectives.",
+   "mesures": [
+    "ruffin-debout-118",
+    "ruffin-debout-119",
+    "ruffin-debout-120"
+   ]
+  },
+  {
+   "sujet": "installation-foncier",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Régulation du foncier et aide à l'installation",
+   "position": "Grande loi foncière, régulation des SAFER, interdiction de l'accaparement spéculatif, Dotation Nouvel Agriculteur sans critère d'âge et contrats de transmission.",
+   "mesures": [
+    "tondelier-les-ecologistes-090",
+    "tondelier-les-ecologistes-091",
+    "tondelier-les-ecologistes-092",
+    "tondelier-les-ecologistes-110"
+   ]
+  },
+  {
+   "sujet": "installation-foncier",
+   "candidat": "attal-renaissance",
+   "valeur": "Allègement fiscal de la transmission",
+   "position": "Optimiser la fiscalité du portage foncier, inciter à la transmission et mieux accompagner les jeunes porteurs de projet.",
+   "mesures": [
+    "attal-renaissance-107"
+   ]
+  },
+  {
+   "sujet": "installation-foncier",
+   "candidat": "philippe-horizons",
+   "valeur": "Allègement fiscal de la transmission",
+   "position": "Grand plan de transmission et de modernisation avec un « super Dutreil agricole » défiscalisant les transmissions.",
+   "mesures": [
+    "philippe-horizons-153"
+   ]
+  },
+  {
+   "sujet": "installation-foncier",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Régulation du foncier et aide à l'installation",
+   "position": "Supprimer les droits de succession sur les 100 premiers hectares, garantie de l'État sur 50 % des prêts d'installation, fonds de désendettement et réforme des SAFER contre l'accaparement.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-026",
+    "dupont-aignan-debout-la-france-053",
+    "dupont-aignan-debout-la-france-309",
+    "dupont-aignan-debout-la-france-314"
+   ]
+  },
+  {
+   "sujet": "installation-foncier",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Aides à l'installation",
+   "position": "Cap de 10 000 installations par an avec accompagnement technique, humain, bancaire et guichet unique.",
+   "mesures": [
+    "lisnard-nouvelle-energie-080"
+   ]
+  },
+  {
+   "sujet": "installation-foncier",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Allègement fiscal de la transmission",
+   "position": "Différer l'imposition à la cession lors des transmissions, dissocier foncier et outil de production avec portage SAFER, fonds de portage avec collectivités, salariat préalable et moyenne olympique sur huit ans.",
+   "mesures": [
+    "retailleau-les-republicains-165",
+    "retailleau-les-republicains-194",
+    "retailleau-les-republicains-195",
+    "retailleau-les-republicains-196",
+    "retailleau-les-republicains-197",
+    "retailleau-les-republicains-198",
+    "retailleau-les-republicains-199"
+   ]
+  },
+  {
+   "sujet": "installation-foncier",
+   "candidat": "le-pen-rn",
+   "valeur": "Allègement fiscal de la transmission",
+   "position": "Supprimer la fiscalité sur les transmissions en contrepartie d'une détention d'au moins 10 ans, élargie au secteur agricole.",
+   "mesures": [
+    "le-pen-rn-095"
+   ]
+  },
+  {
+   "sujet": "installation-foncier",
+   "candidat": "branco-les-ruches",
+   "valeur": "Régulation du foncier et aide à l'installation",
+   "position": "Réforme agraire, contrôle étatique des transactions foncières avec préemptions, taxation des grandes exploitations et égalisation des aides à l'installation (fin de la DJA).",
+   "mesures": [
+    "branco-les-ruches-625",
+    "branco-les-ruches-594",
+    "branco-les-ruches-581",
+    "branco-les-ruches-587"
+   ]
+  },
+  {
+   "sujet": "installation-foncier",
+   "candidat": "lassalle-resistons",
+   "valeur": "Régulation du foncier et aide à l'installation",
+   "position": "Favoriser l'accès au foncier et la formation, renforcer la préemption de la SAFER et exonérer de taxes les héritages agricoles.",
+   "mesures": [
+    "lassalle-resistons-088",
+    "lassalle-resistons-089",
+    "lassalle-resistons-092"
+   ]
+  },
+  {
+   "sujet": "installation-foncier",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Aides à l'installation",
+   "position": "Prêt à taux 0 pour du matériel d'occasion et des bâtiments pour l'agriculture végétale, DJA réservée à des critères de bien-être animal et d'écoconditionnalité.",
+   "mesures": [
+    "markovic-parti-animaliste-526",
+    "markovic-parti-animaliste-552"
+   ]
+  },
+  {
+   "sujet": "installation-foncier",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Régulation du foncier et aide à l'installation",
+   "position": "Interdire le rachat de terres par des étrangers, favoriser l'installation de jeunes, relancer l'agriculture familiale et les petites fermes, notamment outre-mer.",
+   "mesures": [
+    "tinland-republique-citoyenne-007",
+    "tinland-republique-citoyenne-011",
+    "tinland-republique-citoyenne-015",
+    "tinland-republique-citoyenne-236",
+    "tinland-republique-citoyenne-238"
+   ]
+  },
+  {
+   "sujet": "fiscalite-dette",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Crédits et aides aux petits producteurs",
+   "position": "Priorité des aides et crédits aux petits producteurs, artisans et commerçants, avec crédits à taux zéro pour ceux menacés de faillite.",
+   "mesures": [
+    "kazib-revolution-permanente-070",
+    "kazib-revolution-permanente-072"
+   ]
+  },
+  {
+   "sujet": "fiscalite-dette",
+   "candidat": "melenchon-lfi",
+   "valeur": "Désendettement des exploitations",
+   "position": "Caisse de défaisance reprenant les dettes agricoles des exploitants convertis au 100 % bio.",
+   "mesures": [
+    "melenchon-lfi-200"
+   ]
+  },
+  {
+   "sujet": "fiscalite-dette",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Rachat de dettes pour reconversion des éleveurs",
+   "position": "Plan de transition de l'élevage avec réduction planifiée des cheptels bovins et aide à la reconversion (rachat de dettes, prêts à taux zéro).",
+   "mesures": [
+    "tondelier-les-ecologistes-116"
+   ]
+  },
+  {
+   "sujet": "fiscalite-dette",
+   "candidat": "attal-renaissance",
+   "valeur": "Allègement fiscal de la transmission",
+   "position": "Optimiser la fiscalité du portage du foncier agricole et inciter à la transmission.",
+   "mesures": [
+    "attal-renaissance-107"
+   ]
+  },
+  {
+   "sujet": "fiscalite-dette",
+   "candidat": "philippe-horizons",
+   "valeur": "Allègement fiscal de la transmission",
+   "position": "« Super Dutreil agricole » défiscalisant les transmissions.",
+   "mesures": [
+    "philippe-horizons-153"
+   ]
+  },
+  {
+   "sujet": "fiscalite-dette",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Désendettement des exploitations",
+   "position": "Fonds de désendettement (1 Md€/an), allègement ou suppression des cotisations sociales agricoles, avantages fiscaux du GNR rétablis, insaisissabilité de la ferme et fin des droits de succession sur les 100 premiers hectares.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-053",
+    "dupont-aignan-debout-la-france-054",
+    "dupont-aignan-debout-la-france-308",
+    "dupont-aignan-debout-la-france-310",
+    "dupont-aignan-debout-la-france-026"
+   ]
+  },
+  {
+   "sujet": "fiscalite-dette",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Baisse des impôts et charges",
+   "position": "Supprimer les impôts de production agricoles, transférer les charges non contributives vers la valeur ajoutée, libérer l'amortissement et créer un compte épargne aléas.",
+   "mesures": [
+    "lisnard-nouvelle-energie-062",
+    "lisnard-nouvelle-energie-063",
+    "lisnard-nouvelle-energie-064",
+    "lisnard-nouvelle-energie-065"
+   ]
+  },
+  {
+   "sujet": "fiscalite-dette",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Allègement fiscal de la transmission",
+   "position": "Différer les droits de mutation jusqu'à la cession, nouvelle voie à côté du Dutreil, et appliquer à l'agroalimentaire la suppression d'impôts de production (-15 Md€).",
+   "mesures": [
+    "retailleau-les-republicains-165",
+    "retailleau-les-republicains-194",
+    "retailleau-les-republicains-217"
+   ]
+  },
+  {
+   "sujet": "fiscalite-dette",
+   "candidat": "le-pen-rn",
+   "valeur": "Allègement fiscal de la transmission",
+   "position": "Supprimer la fiscalité sur les transmissions contre une détention d'au moins 10 ans, élargie à l'agriculture.",
+   "mesures": [
+    "le-pen-rn-095"
+   ]
+  },
+  {
+   "sujet": "fiscalite-dette",
+   "candidat": "branco-les-ruches",
+   "valeur": "Désendettement des exploitations",
+   "position": "Moratoire et restructuration de la dette des agriculteurs, taxation des grandes exploitations, plafonnement des plus-values et aides à 70K par actif.",
+   "mesures": [
+    "branco-les-ruches-572",
+    "branco-les-ruches-581",
+    "branco-les-ruches-582"
+   ]
+  },
+  {
+   "sujet": "fiscalite-dette",
+   "candidat": "lassalle-resistons",
+   "valeur": "Allègement fiscal de la transmission",
+   "position": "Exonérer de taxes les héritages agricoles.",
+   "mesures": [
+    "lassalle-resistons-089"
+   ]
+  },
+  {
+   "sujet": "fiscalite-dette",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Rachat de dettes pour reconversion des éleveurs",
+   "position": "Prendre en charge l'endettement des éleveurs qui arrêtent l'exploitation des animaux, avec aides à la reconversion.",
+   "mesures": [
+    "markovic-parti-animaliste-023"
+   ]
+  },
+  {
+   "sujet": "simplification-normes",
+   "candidat": "attal-renaissance",
+   "valeur": "Alléger normes et procédures",
+   "position": "Simplifier l'extension des bâtiments d'élevage.",
+   "mesures": [
+    "attal-renaissance-104"
+   ]
+  },
+  {
+   "sujet": "simplification-normes",
+   "candidat": "philippe-horizons",
+   "valeur": "Zéro surtransposition",
+   "position": "Appliquer le principe « zéro surtransposition » à l'agriculture.",
+   "mesures": [
+    "philippe-horizons-152"
+   ]
+  },
+  {
+   "sujet": "simplification-normes",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Alléger normes et procédures",
+   "position": "Politique agricole nationale simplifiant les procédures : fin du pacte vert européen et des quotas de jachères.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-306"
+   ]
+  },
+  {
+   "sujet": "simplification-normes",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Zéro surtransposition",
+   "position": "Supprimer les surtranspositions, formulaires redondants et dossiers PAC, inverser la charge de la preuve, droit à l'erreur opposable, décentraliser le pouvoir réglementaire, supprimer le principe de précaution de la Constitution et redéployer les fonctionnaires vers l'accompagnement.",
+   "mesures": [
+    "lisnard-nouvelle-energie-074",
+    "lisnard-nouvelle-energie-071",
+    "lisnard-nouvelle-energie-072",
+    "lisnard-nouvelle-energie-269",
+    "lisnard-nouvelle-energie-073",
+    "lisnard-nouvelle-energie-055",
+    "lisnard-nouvelle-energie-081",
+    "lisnard-nouvelle-energie-259",
+    "lisnard-nouvelle-energie-254"
+   ]
+  },
+  {
+   "sujet": "simplification-normes",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Zéro surtransposition",
+   "position": "Interdire la surtransposition par loi organique, évaluation préalable de toute norme avec compensation euro pour euro, présomption de bonne foi, silence valant acceptation, délais de recours raccourcis, révision des seuils ICPE élevage, suppression du principe de précaution et agrément restreint des associations.",
+   "mesures": [
+    "retailleau-les-republicains-522",
+    "retailleau-les-republicains-664",
+    "retailleau-les-republicains-169",
+    "retailleau-les-republicains-665",
+    "retailleau-les-republicains-177",
+    "retailleau-les-republicains-187",
+    "retailleau-les-republicains-207",
+    "retailleau-les-republicains-208",
+    "retailleau-les-republicains-178",
+    "retailleau-les-republicains-083",
+    "retailleau-les-republicains-206",
+    "retailleau-les-republicains-205",
+    "retailleau-les-republicains-173",
+    "retailleau-les-republicains-181",
+    "retailleau-les-republicains-610",
+    "retailleau-les-republicains-668"
+   ]
+  },
+  {
+   "sujet": "simplification-normes",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Zéro surtransposition",
+   "position": "Fin de la surtransposition des normes européennes.",
+   "mesures": [
+    "zemmour-reconquete-053"
+   ]
+  },
+  {
+   "sujet": "simplification-normes",
+   "candidat": "branco-les-ruches",
+   "valeur": "Alléger normes et procédures",
+   "position": "Service d'accompagnement pour les obligations déclaratives, suppression du contrat d'engagement et de la compensation agricole, épuration des normes et certifications, délais d'autorisation réduits.",
+   "mesures": [
+    "branco-les-ruches-578",
+    "branco-les-ruches-588",
+    "branco-les-ruches-589",
+    "branco-les-ruches-591",
+    "branco-les-ruches-592"
+   ]
+  },
+  {
+   "sujet": "eau-agricole",
+   "candidat": "melenchon-lfi",
+   "valeur": "Moratoire ou refus des mégabassines",
+   "position": "Moratoire immédiat sur les mégabassines et fin de l'accaparement de l'eau.",
+   "mesures": [
+    "melenchon-lfi-496"
+   ]
+  },
+  {
+   "sujet": "eau-agricole",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Moratoire ou refus des mégabassines",
+   "position": "Refuser les mégabassines au profit de solutions locales, rééquilibrer les usages de l'eau et planifier les prélèvements.",
+   "mesures": [
+    "glucksmann-place-publique-ps-124",
+    "glucksmann-place-publique-ps-123"
+   ]
+  },
+  {
+   "sujet": "eau-agricole",
+   "candidat": "ruffin-debout",
+   "valeur": "Partage démocratique de l'eau",
+   "position": "Protéger la ressource et la partager de façon transparente en renforçant la démocratie de l'eau, à l'inverse de la loi d'urgence agricole.",
+   "mesures": [
+    "ruffin-debout-116"
+   ]
+  },
+  {
+   "sujet": "eau-agricole",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Moratoire ou refus des mégabassines",
+   "position": "Moratoire sur tous les projets de mégabassines, conditionnés à une trajectoire de réduction de consommation ou un projet agroécologique ; soutien à l'infiltration dans les sols.",
+   "mesures": [
+    "tondelier-les-ecologistes-080"
+   ]
+  },
+  {
+   "sujet": "eau-agricole",
+   "candidat": "attal-renaissance",
+   "valeur": "Développer les retenues d'eau",
+   "position": "Réaliser des retenues agricoles dans le cadre du plan Eau.",
+   "mesures": [
+    "attal-renaissance-135"
+   ]
+  },
+  {
+   "sujet": "eau-agricole",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Régler la question de l'eau agricole",
+   "position": "Régler la question de l'eau pour l'agriculture.",
+   "mesures": [
+    "becht-sans-etiquette-016"
+   ]
+  },
+  {
+   "sujet": "eau-agricole",
+   "candidat": "philippe-horizons",
+   "valeur": "Développer les retenues d'eau",
+   "position": "Accélérer le stockage de l'eau agricole (« la protection avant la procédure ») et les retenues collinaires outre-mer.",
+   "mesures": [
+    "philippe-horizons-245",
+    "philippe-horizons-212"
+   ]
+  },
+  {
+   "sujet": "eau-agricole",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Développer les retenues d'eau",
+   "position": "Simplifier la loi sur l'eau pour le stockage hivernal, déclarer les retenues d'intérêt général majeur (douze mois, recours plafonné à dix-huit mois), force majeure automatique en zone de restriction et révision de l'article L. 214-17.",
+   "mesures": [
+    "lisnard-nouvelle-energie-060",
+    "lisnard-nouvelle-energie-255",
+    "lisnard-nouvelle-energie-256",
+    "lisnard-nouvelle-energie-257"
+   ]
+  },
+  {
+   "sujet": "eau-agricole",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Développer les retenues d'eau",
+   "position": "Déclarer les retenues d'intérêt général majeur, supprimer les PTGE au profit d'une planification de bassin, remettre à plat la loi sur l'eau et réformer les agences de l'eau.",
+   "mesures": [
+    "retailleau-les-republicains-100",
+    "retailleau-les-republicains-183",
+    "retailleau-les-republicains-184",
+    "retailleau-les-republicains-185",
+    "retailleau-les-republicains-186"
+   ]
+  },
+  {
+   "sujet": "eau-agricole",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Dessalement pour l'irrigation",
+   "position": "Usines de dessalement d'eau de mer pour l'irrigation, avec valorisation de la saumure.",
+   "mesures": [
+    "collovati-le-peuple-francais-044"
+   ]
+  },
+  {
+   "sujet": "eau-agricole",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Conditionner les aides à l'usage durable de l'eau",
+   "position": "Lier les subventions de la PAC au respect des normes d'utilisation durable de l'eau et valoriser le rôle des petits cultivateurs.",
+   "mesures": [
+    "markovic-parti-animaliste-191",
+    "markovic-parti-animaliste-029"
+   ]
+  },
+  {
+   "sujet": "aleas-climatiques",
+   "candidat": "melenchon-lfi",
+   "valeur": "Adapter les exploitations aux sécheresses",
+   "position": "Mieux adapter les exploitations agricoles face aux sécheresses.",
+   "mesures": [
+    "melenchon-lfi-026"
+   ]
+  },
+  {
+   "sujet": "aleas-climatiques",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Soutenir l'assurance récolte",
+   "position": "Soutenir l'assurance récolte (0,05 Md€, 2027).",
+   "mesures": [
+    "mikolajczak-equinoxe-082"
+   ]
+  },
+  {
+   "sujet": "aleas-climatiques",
+   "candidat": "ruffin-debout",
+   "valeur": "Renforcer l'indemnisation",
+   "position": "Contrats d'assurance récolte accessibles, ISN dès 30 % de pertes pour toutes les filières, même taux pour assurés et non assurés, et 5 000 € directs par paysan touché par la sécheresse.",
+   "mesures": [
+    "ruffin-debout-223",
+    "ruffin-debout-532",
+    "ruffin-debout-533",
+    "ruffin-debout-534"
+   ]
+  },
+  {
+   "sujet": "aleas-climatiques",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Renforcer l'indemnisation",
+   "position": "Réformer l'indemnisation des aléas climatiques, qui fragilise les trésoreries tendues.",
+   "mesures": [
+    "becht-sans-etiquette-017"
+   ]
+  },
+  {
+   "sujet": "aleas-climatiques",
+   "candidat": "philippe-horizons",
+   "valeur": "Adapter les exploitations au climat",
+   "position": "Aider l'agriculture ultramarine à s'adapter via le stockage de l'eau et les nouvelles technologies.",
+   "mesures": [
+    "philippe-horizons-213"
+   ]
+  },
+  {
+   "sujet": "aleas-climatiques",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Épargne de précaution",
+   "position": "Compte épargne aléas climatiques et économiques par exploitation, plafonné à un an de chiffre d'affaires et défiscalisé, et force majeure automatique en zone de restriction hydrique.",
+   "mesures": [
+    "lisnard-nouvelle-energie-065",
+    "lisnard-nouvelle-energie-256"
+   ]
+  },
+  {
+   "sujet": "aleas-climatiques",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Soutenir l'assurance récolte",
+   "position": "Renforcer et simplifier l'assurance multirisque climatique et la mutualisation des risques.",
+   "mesures": [
+    "retailleau-les-republicains-199"
+   ]
+  },
+  {
+   "sujet": "aleas-climatiques",
+   "candidat": "branco-les-ruches",
+   "valeur": "Fonds assurantiel public",
+   "position": "Fonds assurantiel public de couverture universelle remplaçant les subventions aux assurances privées, avec indemnisation rapide dès un seuil de pertes.",
+   "mesures": [
+    "branco-les-ruches-575"
+   ]
+  },
+  {
+   "sujet": "elevage-conditions",
+   "candidat": "melenchon-lfi",
+   "valeur": "Interdire les fermes-usines et l'élevage intensif",
+   "position": "Interdire les fermes-usines et pratiques cruelles, fixer de nouvelles normes d'élevage, limiter le transport d'animaux vivants puis en finir avec les exportations.",
+   "mesures": [
+    "melenchon-lfi-174",
+    "melenchon-lfi-176",
+    "melenchon-lfi-178",
+    "melenchon-lfi-180"
+   ]
+  },
+  {
+   "sujet": "elevage-conditions",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Renforcer les règles européennes de bien-être",
+   "position": "Porter au niveau européen la fin de l'élevage en cage et de la fourrure, un transport mieux encadré, moderniser les abattoirs (abattoirs mobiles) et l'abattage rituel avec étourdissement non irréversible.",
+   "mesures": [
+    "glucksmann-place-publique-ps-090",
+    "glucksmann-place-publique-ps-091",
+    "glucksmann-place-publique-ps-092",
+    "glucksmann-place-publique-ps-093",
+    "glucksmann-place-publique-ps-094"
+   ]
+  },
+  {
+   "sujet": "elevage-conditions",
+   "candidat": "ruffin-debout",
+   "valeur": "Soutenir les fermes à taille humaine",
+   "position": "Préférer haies, parcours arborés et fermes à taille humaine aux fermes usines.",
+   "mesures": [
+    "ruffin-debout-117"
+   ]
+  },
+  {
+   "sujet": "elevage-conditions",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Interdire les fermes-usines et l'élevage intensif",
+   "position": "Interdire fermes usines, mégafermes, élevage en cage et mutilations, transport limité à huit heures, fin des exportations hors UE, abattoirs de proximité et plan de réduction de 30 % des antibiotiques critiques.",
+   "mesures": [
+    "tondelier-les-ecologistes-072",
+    "tondelier-les-ecologistes-075",
+    "tondelier-les-ecologistes-117",
+    "tondelier-les-ecologistes-398"
+   ]
+  },
+  {
+   "sujet": "elevage-conditions",
+   "candidat": "attal-renaissance",
+   "valeur": "Assouplir les normes d'élevage",
+   "position": "Simplifier l'extension des bâtiments d'élevage.",
+   "mesures": [
+    "attal-renaissance-104"
+   ]
+  },
+  {
+   "sujet": "elevage-conditions",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Assouplir les normes d'élevage",
+   "position": "Harmoniser européennement la taxe sur l'ovosexage, sinon suspendre l'obligation française au bout de deux ans, et appliquer ce principe aux normes de bien-être sans réciprocité.",
+   "mesures": [
+    "lisnard-nouvelle-energie-258"
+   ]
+  },
+  {
+   "sujet": "elevage-conditions",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Assouplir les normes d'élevage",
+   "position": "Réviser par ordonnance les seuils ICPE des élevages pour s'aligner sur le socle européen et recentrer les procédures lourdes sur les installations à fort impact.",
+   "mesures": [
+    "retailleau-les-republicains-178"
+   ]
+  },
+  {
+   "sujet": "elevage-conditions",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Mettre fin aux abattages massifs",
+   "position": "Mettre un terme aux abattages massifs d'animaux sains, par exemple lors de la dermatose nodulaire.",
+   "mesures": [
+    "philippot-les-patriotes-028"
+   ]
+  },
+  {
+   "sujet": "elevage-conditions",
+   "candidat": "asselineau-upr",
+   "valeur": "Interdire les fermes-usines et l'élevage intensif",
+   "position": "Interdire les élevages en batterie et industriels type « ferme de 1000 vaches » et favoriser l'élevage en plein air via la politique agricole nationale.",
+   "mesures": [
+    "asselineau-upr-121",
+    "asselineau-upr-120"
+   ]
+  },
+  {
+   "sujet": "elevage-conditions",
+   "candidat": "branco-les-ruches",
+   "valeur": "Interdire les fermes-usines et l'élevage intensif",
+   "position": "Interdire progressivement élevages en cage et élevage laitier intensif, et mettre fin à l'abattage systématique en cas de difficultés sanitaires secondaires.",
+   "mesures": [
+    "branco-les-ruches-607",
+    "branco-les-ruches-606"
+   ]
+  },
+  {
+   "sujet": "elevage-conditions",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Interdire les fermes-usines et l'élevage intensif",
+   "position": "Fin de l'élevage intensif et industriel, moratoire immédiat sur les élevages industriels, interdiction des cages et mutilations, transport limité à 8 heures, étourdissement obligatoire et réduction des cadences d'abattage.",
+   "mesures": [
+    "markovic-parti-animaliste-021",
+    "markovic-parti-animaliste-022",
+    "markovic-parti-animaliste-415",
+    "markovic-parti-animaliste-299",
+    "markovic-parti-animaliste-291",
+    "markovic-parti-animaliste-077",
+    "markovic-parti-animaliste-314",
+    "markovic-parti-animaliste-288",
+    "markovic-parti-animaliste-324",
+    "markovic-parti-animaliste-025"
+   ]
+  },
+  {
+   "sujet": "elevage-conditions",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Éradiquer les violences envers les animaux",
+   "position": "Éradiquer les violences dans l'élevage et l'abattage et combattre l'impact environnemental de la production intensive de viande.",
+   "mesures": [
+    "tinland-republique-citoyenne-060",
+    "tinland-republique-citoyenne-134"
+   ]
+  },
+  {
+   "sujet": "reduction-conso-animale",
+   "candidat": "melenchon-lfi",
+   "valeur": "Réduire de 50 % la consommation de protéines animales",
+   "position": "Réduire de 50 % la consommation moyenne de protéines animales et porter la restauration collective à 100 % bio et local avec option végétarienne quotidienne.",
+   "mesures": [
+    "melenchon-lfi-175",
+    "melenchon-lfi-658"
+   ]
+  },
+  {
+   "sujet": "reduction-conso-animale",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Plus d'options végétariennes en restauration collective",
+   "position": "Cantine saine, locale et bio, avec plus d'options végétariennes.",
+   "mesures": [
+    "glucksmann-place-publique-ps-112"
+   ]
+  },
+  {
+   "sujet": "reduction-conso-animale",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Plus d'options végétariennes en restauration collective",
+   "position": "Au minimum deux repas végétariens par semaine en restauration collective.",
+   "mesures": [
+    "mikolajczak-equinoxe-219"
+   ]
+  },
+  {
+   "sujet": "reduction-conso-animale",
+   "candidat": "ruffin-debout",
+   "valeur": "Soutenir l'élevage",
+   "position": "Défendre l'élevage herbager et la polyculture-élevage à taille humaine, et renforcer les PSE pour l'élevage semi-extensif.",
+   "mesures": [
+    "ruffin-debout-112",
+    "ruffin-debout-519"
+   ]
+  },
+  {
+   "sujet": "reduction-conso-animale",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Réduire de 50 % la consommation de protéines animales",
+   "position": "Réduction de 50 % de la consommation de protéines animales en 2050, plan de transition de l'élevage, soutien aux légumineuses et aux systèmes pastoraux, 100 % bio en restauration collective d'ici 2040.",
+   "mesures": [
+    "tondelier-les-ecologistes-106",
+    "tondelier-les-ecologistes-116",
+    "tondelier-les-ecologistes-118",
+    "tondelier-les-ecologistes-102"
+   ]
+  },
+  {
+   "sujet": "reduction-conso-animale",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Soutenir l'élevage",
+   "position": "Promouvoir et développer l'élevage, producteur de protéines et d'engrais organiques.",
+   "mesures": [
+    "lisnard-nouvelle-energie-058"
+   ]
+  },
+  {
+   "sujet": "reduction-conso-animale",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Réduire de 50 % la consommation de protéines animales",
+   "position": "Réduire de 50 % la production et la consommation de produits animaux, avec baisse du cheptel, reconversion des éleveurs, promotion des protéines végétales et menus végétaux en restauration collective.",
+   "mesures": [
+    "markovic-parti-animaliste-419",
+    "markovic-parti-animaliste-227",
+    "markovic-parti-animaliste-097",
+    "markovic-parti-animaliste-011",
+    "markovic-parti-animaliste-024",
+    "markovic-parti-animaliste-096",
+    "markovic-parti-animaliste-529"
+   ]
+  },
+  {
+   "sujet": "reduction-conso-animale",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Plus d'options végétariennes en restauration collective",
+   "position": "Alimentation naturelle, locale, végétale et de saison dans la restauration des collectivités.",
+   "mesures": [
+    "tinland-republique-citoyenne-121"
+   ]
+  },
+  {
+   "sujet": "peche",
+   "candidat": "melenchon-lfi",
+   "valeur": "Pêche durable et artisanale",
+   "position": "Lutter contre la pêche illégale et destructrice, interdire la pêche électrique, réserver les 12 milles côtiers à la pêche artisanale, quotas selon critères sociaux et environnementaux et formation des marins.",
+   "mesures": [
+    "melenchon-lfi-094",
+    "melenchon-lfi-693",
+    "melenchon-lfi-694",
+    "melenchon-lfi-695",
+    "melenchon-lfi-696",
+    "melenchon-lfi-719"
+   ]
+  },
+  {
+   "sujet": "peche",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Pêche durable et artisanale",
+   "position": "Rééquilibrer les quotas vers la pêche artisanale, exclure les méga-chalutiers des eaux côtières, protéger réellement les aires marines et lancer un Pacte Bleu.",
+   "mesures": [
+    "glucksmann-place-publique-ps-100",
+    "glucksmann-place-publique-ps-101",
+    "glucksmann-place-publique-ps-121",
+    "glucksmann-place-publique-ps-099"
+   ]
+  },
+  {
+   "sujet": "peche",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Pêche durable et artisanale",
+   "position": "10 % de zones marines strictement protégées et 30 % en aires protégées d'ici 2030, plan de transition hors chalutage, navires de plus de 25 m exclus des 12 milles, soutien à la pêche artisanale et reconnaissance de la pénibilité.",
+   "mesures": [
+    "tondelier-les-ecologistes-055",
+    "tondelier-les-ecologistes-056",
+    "tondelier-les-ecologistes-057",
+    "tondelier-les-ecologistes-058",
+    "tondelier-les-ecologistes-061",
+    "tondelier-les-ecologistes-062",
+    "tondelier-les-ecologistes-063",
+    "tondelier-les-ecologistes-107"
+   ]
+  },
+  {
+   "sujet": "peche",
+   "candidat": "branco-les-ruches",
+   "valeur": "Pêche durable et artisanale",
+   "position": "Loi sur la pêche mettant fin au chalutage en eaux profondes et renégociant les quotas, fonds de financement des flottes en RUP et écoles de la mer.",
+   "mesures": [
+    "branco-les-ruches-613",
+    "branco-les-ruches-618",
+    "branco-les-ruches-623"
+   ]
+  },
+  {
+   "sujet": "peche",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Fin de la pêche industrielle",
+   "position": "Interdire la pêche industrielle (navires de plus de 12 m) et les pratiques destructrices, réduire de 50 % l'effort de pêche d'ici 2030, 30 % d'aires marines protégées et plan de sortie pour les pêcheurs.",
+   "mesures": [
+    "markovic-parti-animaliste-036",
+    "markovic-parti-animaliste-417",
+    "markovic-parti-animaliste-039",
+    "markovic-parti-animaliste-042",
+    "markovic-parti-animaliste-180",
+    "markovic-parti-animaliste-038",
+    "markovic-parti-animaliste-043"
+   ]
+  },
+  {
+   "sujet": "peche",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Protection de la vie marine",
+   "position": "Protection totale des ressources marines sur l'ensemble du littoral.",
+   "mesures": [
+    "tinland-republique-citoyenne-141"
+   ]
+  },
+  {
+   "sujet": "aquaculture",
+   "candidat": "melenchon-lfi",
+   "valeur": "Moratoire sur l'élevage de poissons",
+   "position": "Moratoire sur les élevages de saumons et interdiction préventive des élevages de céphalopodes.",
+   "mesures": [
+    "melenchon-lfi-184"
+   ]
+  },
+  {
+   "sujet": "aquaculture",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Moratoire sur l'élevage de poissons",
+   "position": "Règles de bien-être animal, moratoire sur les fermes de saumons en circuit fermé, seuls projets d'algoculture et de coquillages autorisés sur le littoral.",
+   "mesures": [
+    "tondelier-les-ecologistes-073"
+   ]
+  },
+  {
+   "sujet": "aquaculture",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Développer les concessions aquacoles",
+   "position": "Accorder de nouvelles concessions aquacoles.",
+   "mesures": [
+    "becht-sans-etiquette-252"
+   ]
+  },
+  {
+   "sujet": "aquaculture",
+   "candidat": "branco-les-ruches",
+   "valeur": "Restructurer la pisciculture vivrière",
+   "position": "Restructurer la production piscicole vivrière.",
+   "mesures": [
+    "branco-les-ruches-614"
+   ]
+  },
+  {
+   "sujet": "aquaculture",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Moratoire sur l'élevage de poissons",
+   "position": "Moratoire européen sur les élevages piscicoles, interdiction des élevages de céphalopodes, règles spécifiques de bien-être des poissons et soutien à l'algoculture.",
+   "mesures": [
+    "markovic-parti-animaliste-060",
+    "markovic-parti-animaliste-048",
+    "markovic-parti-animaliste-058",
+    "markovic-parti-animaliste-062",
+    "markovic-parti-animaliste-063",
+    "markovic-parti-animaliste-468"
+   ]
+  },
+  {
+   "sujet": "proteines-alternatives",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Bannir les insectes",
+   "position": "Bannir les insectes et les larves de l'alimentation.",
+   "mesures": [
+    "philippot-les-patriotes-032"
+   ]
+  },
+  {
+   "sujet": "proteines-alternatives",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Financer la recherche, interdire les insectes",
+   "position": "Financer la recherche sur protéines durables, viande cultivée sans sérum, fermentation de précision et mycoprotéines, autoriser les dénominations « lait » ou « beurre » végétaux, et interdire l'élevage et l'importation d'insectes.",
+   "mesures": [
+    "markovic-parti-animaliste-032",
+    "markovic-parti-animaliste-067",
+    "markovic-parti-animaliste-068",
+    "markovic-parti-animaliste-070",
+    "markovic-parti-animaliste-071",
+    "markovic-parti-animaliste-217",
+    "markovic-parti-animaliste-541"
+   ]
+  },
+  {
+   "sujet": "foret-gestion",
+   "candidat": "melenchon-lfi",
+   "valeur": "Interdire ou limiter les coupes rases",
+   "position": "Interdire les coupes rases sauf impasse sanitaire, gestion à couvert continu, 25 % de forêt en libre évolution, aides conditionnées au climat et renforcement de la lutte contre les feux.",
+   "mesures": [
+    "melenchon-lfi-498",
+    "melenchon-lfi-1120",
+    "melenchon-lfi-510",
+    "melenchon-lfi-505",
+    "melenchon-lfi-502",
+    "melenchon-lfi-507"
+   ]
+  },
+  {
+   "sujet": "foret-gestion",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Interdire ou limiter les coupes rases",
+   "position": "Mettre fin progressivement aux coupes rases au profit de forêts mélangées et lancer un plan national de résilience des forêts.",
+   "mesures": [
+    "glucksmann-place-publique-ps-119",
+    "glucksmann-place-publique-ps-118"
+   ]
+  },
+  {
+   "sujet": "foret-gestion",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Prévention des incendies",
+   "position": "Accélérer le débroussaillement et la création de pare-feux (0,4 Md€, 2027).",
+   "mesures": [
+    "mikolajczak-equinoxe-099"
+   ]
+  },
+  {
+   "sujet": "foret-gestion",
+   "candidat": "ruffin-debout",
+   "valeur": "Prévention des incendies",
+   "position": "Gestion du combustible (débroussaillage, pâturage), adaptation des essences et protection des forêts contre les incendies.",
+   "mesures": [
+    "ruffin-debout-542",
+    "ruffin-debout-231"
+   ]
+  },
+  {
+   "sujet": "foret-gestion",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Interdire ou limiter les coupes rases",
+   "position": "Diversifier le couvert, interdire les coupes rases dans les vieilles forêts et les limiter à un hectare en plantation, supprimer les avantages fiscaux aux monocultures de résineux.",
+   "mesures": [
+    "tondelier-les-ecologistes-065",
+    "tondelier-les-ecologistes-066"
+   ]
+  },
+  {
+   "sujet": "foret-gestion",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Rémunérer le carbone forestier",
+   "position": "Permettre aux agriculteurs et forestiers de vendre le carbone économisé, substitué ou stocké.",
+   "mesures": [
+    "lisnard-nouvelle-energie-069"
+   ]
+  },
+  {
+   "sujet": "foret-gestion",
+   "candidat": "branco-les-ruches",
+   "valeur": "Interdire ou limiter les coupes rases",
+   "position": "Plan forêt réduisant les coupes rases, rétablissant l'ONF et avec politique industrielle de la filière bois sous direction de l'État.",
+   "mesures": [
+    "branco-les-ruches-610"
+   ]
+  },
+  {
+   "sujet": "foret-gestion",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Reforestation",
+   "position": "Faire de la France l'exemple dans la reforestation et la dé-bétonisation.",
+   "mesures": [
+    "legendre-a-nous-maintenant-052"
+   ]
+  },
+  {
+   "sujet": "foret-gestion",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Interdire ou limiter les coupes rases",
+   "position": "Mettre un terme aux coupes rases et monocultures, et permettre la libre évolution via les ORE avec bail de 50 ans minimum.",
+   "mesures": [
+    "markovic-parti-animaliste-174",
+    "markovic-parti-animaliste-491"
+   ]
+  },
+  {
+   "sujet": "foret-gestion",
+   "candidat": "rohou-mei",
+   "valeur": "Restaurer les milieux naturels",
+   "position": "Restaurer les milieux naturels, avec vieillissement naturel d'une partie des forêts.",
+   "mesures": [
+    "rohou-mei-076"
+   ]
+  },
+  {
+   "sujet": "foret-propriete-onf",
+   "candidat": "melenchon-lfi",
+   "valeur": "Renforcer l'ONF et la gestion publique des forêts",
+   "position": "Augmenter les moyens de l'ONF et stopper sa privatisation, étendre les forêts publiques par la préemption et réhabiliter les communs forestiers.",
+   "mesures": [
+    "melenchon-lfi-501",
+    "melenchon-lfi-504"
+   ]
+  },
+  {
+   "sujet": "foret-propriete-onf",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Réguler la propriété forestière privée",
+   "position": "Réforme de la gestion des forêts privées : regroupement des petits propriétaires, lutte contre la spéculation et encadrement des rachats par acteurs financiers ou étrangers.",
+   "mesures": [
+    "glucksmann-place-publique-ps-117"
+   ]
+  },
+  {
+   "sujet": "foret-propriete-onf",
+   "candidat": "ruffin-debout",
+   "valeur": "Renforcer l'ONF et la gestion publique des forêts",
+   "position": "Prendre en gestion publique environ 3 millions d'hectares supplémentaires avec environ 200 M€/an pour l'ONF, et gérer ou acquérir les forêts privées délaissées.",
+   "mesures": [
+    "ruffin-debout-518",
+    "ruffin-debout-309"
+   ]
+  },
+  {
+   "sujet": "foret-propriete-onf",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Renforcer l'ONF et la gestion publique des forêts",
+   "position": "Rétablir les postes de l'ONF, statut de commun forestier, interdiction de la détention spéculative et transfert de 400 000 hectares aux peuples autochtones en Guyane.",
+   "mesures": [
+    "tondelier-les-ecologistes-064",
+    "tondelier-les-ecologistes-068",
+    "tondelier-les-ecologistes-648"
+   ]
+  },
+  {
+   "sujet": "foret-propriete-onf",
+   "candidat": "branco-les-ruches",
+   "valeur": "Renforcer l'ONF et la gestion publique des forêts",
+   "position": "Rétablir l'ONF dans un plan forêt avec politique industrielle de la filière bois sous la direction de l'État.",
+   "mesures": [
+    "branco-les-ruches-610"
+   ]
+  },
+  {
+   "sujet": "filiere-bois",
+   "candidat": "melenchon-lfi",
+   "valeur": "Relocaliser la transformation du bois",
+   "position": "Reconstituer les capacités productives près des massifs, relocaliser la transformation, hiérarchiser les usages (bois d'œuvre d'abord), stopper les projets d'énergie bois et améliorer les conditions de travail.",
+   "mesures": [
+    "melenchon-lfi-130",
+    "melenchon-lfi-512",
+    "melenchon-lfi-509",
+    "melenchon-lfi-503"
+   ]
+  },
+  {
+   "sujet": "filiere-bois",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Relocaliser la transformation du bois",
+   "position": "Filière bois française et durable avec des Projets Bois Territoriaux dans chaque région.",
+   "mesures": [
+    "glucksmann-place-publique-ps-120"
+   ]
+  },
+  {
+   "sujet": "filiere-bois",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Relocaliser la transformation du bois",
+   "position": "Prioriser bois d'œuvre puis réemploi puis énergie, interdire l'export de chêne brut hors UE et développer la filière sylvicole française avec labels et commande publique.",
+   "mesures": [
+    "tondelier-les-ecologistes-066",
+    "tondelier-les-ecologistes-067"
+   ]
+  },
+  {
+   "sujet": "filiere-bois",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Relocaliser la transformation du bois",
+   "position": "Maillage territorial d'industries de première et deuxième transformation (dont scieries) et développement des filières bois et biomasse.",
+   "mesures": [
+    "lisnard-nouvelle-energie-084"
+   ]
+  },
+  {
+   "sujet": "filiere-bois",
+   "candidat": "branco-les-ruches",
+   "valeur": "Relocaliser la transformation du bois",
+   "position": "Politique industrielle intégrée de la filière bois sous direction de l'État et financement de scieries, fabriques de meubles et papeteries nationales.",
+   "mesures": [
+    "branco-les-ruches-610",
+    "branco-les-ruches-611"
+   ]
+  },
+  {
+   "sujet": "filiere-bois",
+   "candidat": "lassalle-resistons",
+   "valeur": "Relocaliser la transformation du bois",
+   "position": "Doter toutes les filières, dont la forêt, d'outils de première et deuxième transformation au plus près des territoires.",
+   "mesures": [
+    "lassalle-resistons-085"
+   ]
+  },
+  {
+   "sujet": "restauration-collective",
+   "candidat": "melenchon-lfi",
+   "valeur": "Imposer des parts de bio et de local",
+   "position": "Restauration collective et scolaire à 100 % bio et locale, avec plus de protéines végétales et option végétarienne quotidienne.",
+   "mesures": [
+    "melenchon-lfi-658"
+   ]
+  },
+  {
+   "sujet": "restauration-collective",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Imposer des parts de bio et de local",
+   "position": "Cantine comme accès universel à une alimentation saine, locale et bio, avec plus d'options végétariennes.",
+   "mesures": [
+    "glucksmann-place-publique-ps-112"
+   ]
+  },
+  {
+   "sujet": "restauration-collective",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Plus de repas végétariens",
+   "position": "Minimum de deux repas végétariens par semaine en restauration collective, avec davantage de bio et de local.",
+   "mesures": [
+    "mikolajczak-equinoxe-219"
+   ]
+  },
+  {
+   "sujet": "restauration-collective",
+   "candidat": "ruffin-debout",
+   "valeur": "Imposer des parts de bio et de local",
+   "position": "Commande publique tournée vers le local et de saison, 30 % de bio en 2030 et 50 % en 2035 en cantines et hôpitaux, et soutien à 80 % de produits durables.",
+   "mesures": [
+    "ruffin-debout-113",
+    "ruffin-debout-114",
+    "ruffin-debout-291"
+   ]
+  },
+  {
+   "sujet": "restauration-collective",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Imposer des parts de bio et de local",
+   "position": "100 % de bio d'ici 2040, un puis deux menus végétariens par semaine, 50 % de produits bio, locaux et végétaux en restauration commerciale en 2032, tarification sociale et fin des ultra-transformés en cantine.",
+   "mesures": [
+    "tondelier-les-ecologistes-102",
+    "tondelier-les-ecologistes-103",
+    "tondelier-les-ecologistes-101",
+    "tondelier-les-ecologistes-100"
+   ]
+  },
+  {
+   "sujet": "restauration-collective",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Imposer 80 % de produits français",
+   "position": "Réserver aux producteurs français 50 % puis progressivement 80 % des commandes publiques.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-312"
+   ]
+  },
+  {
+   "sujet": "restauration-collective",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Valoriser local et saison dans la commande publique",
+   "position": "Inciter les acheteurs publics à valoriser fraîcheur, saisonnalité et traçabilité sans clause d'origine illégale, allotir les marchés et ouvrir les marchés aux producteurs.",
+   "mesures": [
+    "retailleau-les-republicains-214",
+    "retailleau-les-republicains-601",
+    "retailleau-les-republicains-602",
+    "retailleau-les-republicains-669"
+   ]
+  },
+  {
+   "sujet": "restauration-collective",
+   "candidat": "le-pen-rn",
+   "valeur": "Imposer 80 % de produits français",
+   "position": "Plan « Manger français » obligeant les cantines à utiliser 80 % de produits agricoles français à l'horizon 2027.",
+   "mesures": [
+    "le-pen-rn-050"
+   ]
+  },
+  {
+   "sujet": "restauration-collective",
+   "candidat": "lassalle-resistons",
+   "valeur": "Valoriser local et saison dans la commande publique",
+   "position": "Développer les projets alimentaires territoriaux pour les circuits courts et produits locaux dans les cantines.",
+   "mesures": [
+    "lassalle-resistons-094"
+   ]
+  },
+  {
+   "sujet": "restauration-collective",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Plus de repas végétariens",
+   "position": "Proposition quotidienne de repas végétaliens, au moins un jour sur deux en restauration collective, critères de bien-être animal en commande publique et conventions anti-gaspillage avec les associations.",
+   "mesures": [
+    "markovic-parti-animaliste-100",
+    "markovic-parti-animaliste-228",
+    "markovic-parti-animaliste-529",
+    "markovic-parti-animaliste-427",
+    "markovic-parti-animaliste-532",
+    "markovic-parti-animaliste-537",
+    "markovic-parti-animaliste-229"
+   ]
+  },
+  {
+   "sujet": "restauration-collective",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Valoriser local et saison dans la commande publique",
+   "position": "Alimentation naturelle, locale, végétale et de saison dans la restauration des collectivités.",
+   "mesures": [
+    "tinland-republique-citoyenne-121"
+   ]
+  },
+  {
+   "sujet": "securite-sociale-alimentation",
+   "candidat": "melenchon-lfi",
+   "valeur": "Expérimenter une Sécurité sociale de l'alimentation",
+   "position": "Expérimenter une garantie universelle d'accès à des aliments choisis et soutenir les expérimentations locales.",
+   "mesures": [
+    "melenchon-lfi-345"
+   ]
+  },
+  {
+   "sujet": "securite-sociale-alimentation",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Expérimenter une Sécurité sociale de l'alimentation",
+   "position": "Soutenir les expérimentations locales pour garantir un accès digne à une nourriture de qualité.",
+   "mesures": [
+    "glucksmann-place-publique-ps-113"
+   ]
+  },
+  {
+   "sujet": "securite-sociale-alimentation",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Expérimenter une Sécurité sociale de l'alimentation",
+   "position": "Poursuivre les expérimentations territoriales : chaque foyer reçoit une somme mensuelle à dépenser dans des commerces conventionnés, les participants cotisant selon leurs moyens.",
+   "mesures": [
+    "mikolajczak-equinoxe-211"
+   ]
+  },
+  {
+   "sujet": "securite-sociale-alimentation",
+   "candidat": "ruffin-debout",
+   "valeur": "Expérimenter une Sécurité sociale de l'alimentation",
+   "position": "Soutenir les expérimentations de caisses alimentaires dans tous les territoires, hexagonaux et ultramarins (une centaine d'expérimentations locales).",
+   "mesures": [
+    "ruffin-debout-115"
+   ]
+  },
+  {
+   "sujet": "securite-sociale-alimentation",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Expérimenter une Sécurité sociale de l'alimentation",
+   "position": "Développer et soutenir les expérimentations de caisses locales de Sécurité sociale de l'alimentation.",
+   "mesures": [
+    "tondelier-les-ecologistes-095"
+   ]
+  },
+  {
+   "sujet": "droit-alimentation",
+   "candidat": "bouamrane-ps-dissident",
+   "valeur": "Consacrer un droit à l'alimentation",
+   "position": "Garantir la sécurité alimentaire pour tous et faire de manger sainement un droit fondamental.",
+   "mesures": [
+    "bouamrane-ps-dissident-009"
+   ]
+  },
+  {
+   "sujet": "droit-alimentation",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Consacrer un droit à l'alimentation",
+   "position": "Inscrire dans la Constitution l'alimentation durable comme droit structurant.",
+   "mesures": [
+    "mikolajczak-equinoxe-210"
+   ]
+  },
+  {
+   "sujet": "droit-alimentation",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Consacrer un droit à l'alimentation",
+   "position": "Inscrire dans la Constitution le droit à une alimentation saine, durable et choisie, envisager une allocation universelle et lutter contre les déserts alimentaires.",
+   "mesures": [
+    "tondelier-les-ecologistes-662",
+    "tondelier-les-ecologistes-096",
+    "tondelier-les-ecologistes-097"
+   ]
+  },
+  {
+   "sujet": "droit-alimentation",
+   "candidat": "lalanne-france-libre",
+   "valeur": "Droit de cultiver pour se nourrir",
+   "position": "Liberté agricole : droit des individus de cultiver et élever ce qui leur permet de se nourrir.",
+   "mesures": [
+    "lalanne-france-libre-026"
+   ]
+  },
+  {
+   "sujet": "droit-alimentation",
+   "candidat": "rohou-mei",
+   "valeur": "Alimentation saine, composante de la politique sociale",
+   "position": "Considérer une alimentation saine et accessible comme une composante essentielle de la politique sociale et sanitaire.",
+   "mesures": [
+    "rohou-mei-084"
+   ]
+  },
+  {
+   "sujet": "etiquetage-information",
+   "candidat": "melenchon-lfi",
+   "valeur": "Nutri-Score obligatoire",
+   "position": "Nutri-Score obligatoire et sanctuarisation des moyens de l'INAO pour protéger AOP et IGP.",
+   "mesures": [
+    "melenchon-lfi-654",
+    "melenchon-lfi-208"
+   ]
+  },
+  {
+   "sujet": "etiquetage-information",
+   "candidat": "batho-generation-ecologie",
+   "valeur": "Nutri-Score obligatoire",
+   "position": "Rendre le Nutriscore obligatoire.",
+   "mesures": [
+    "batho-generation-ecologie-013"
+   ]
+  },
+  {
+   "sujet": "etiquetage-information",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Nutri-Score obligatoire",
+   "position": "Rendre obligatoire l'affichage du Nutriscore à l'échelle nationale et européenne.",
+   "mesures": [
+    "glucksmann-place-publique-ps-114"
+   ]
+  },
+  {
+   "sujet": "etiquetage-information",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Nutri-Score obligatoire",
+   "position": "Nutri-Score obligatoire et affichage systématique de l'éco-score.",
+   "mesures": [
+    "mikolajczak-equinoxe-215",
+    "mikolajczak-equinoxe-178"
+   ]
+  },
+  {
+   "sujet": "etiquetage-information",
+   "candidat": "ruffin-debout",
+   "valeur": "Étiquetage obligatoire de l'origine",
+   "position": "Étiquetage systématique des origines, avec label Origin'Info obligatoire pour 100 % des produits de grande consommation et sanctions dissuasives.",
+   "mesures": [
+    "ruffin-debout-130",
+    "ruffin-debout-299"
+   ]
+  },
+  {
+   "sujet": "etiquetage-information",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Nutri-Score obligatoire",
+   "position": "Généraliser le Nutriscore, créer un scoring environnemental et un logo pour additifs, et rendre transparents nom, technique et zone de pêche des produits de la mer.",
+   "mesures": [
+    "tondelier-les-ecologistes-098",
+    "tondelier-les-ecologistes-107"
+   ]
+  },
+  {
+   "sujet": "etiquetage-information",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Étiquetage obligatoire de l'origine",
+   "position": "Généraliser l'étiquetage de l'origine des produits.",
+   "mesures": [
+    "becht-sans-etiquette-019"
+   ]
+  },
+  {
+   "sujet": "etiquetage-information",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Étiquetage obligatoire de l'origine",
+   "position": "Étiquetage obligatoire du pays d'origine et label unique « Produit en France », déclinable par département.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-311"
+   ]
+  },
+  {
+   "sujet": "etiquetage-information",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Assouplir les règles des AOC",
+   "position": "Permettre l'innovation au sein des AOC, notamment les cépages résistants.",
+   "mesures": [
+    "lisnard-nouvelle-energie-056"
+   ]
+  },
+  {
+   "sujet": "etiquetage-information",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Étiquetage obligatoire de l'origine",
+   "position": "Origine obligatoire de tout ingrédient représentant 10 % ou plus du produit (amende de 150 000 €, un an de prison), réserver « viande », « steak » etc. aux produits animaux et déployer le Rémunéra-score.",
+   "mesures": [
+    "retailleau-les-republicains-210",
+    "retailleau-les-republicains-211",
+    "retailleau-les-republicains-212"
+   ]
+  },
+  {
+   "sujet": "etiquetage-information",
+   "candidat": "le-pen-rn",
+   "valeur": "Étiquetage obligatoire de l'origine",
+   "position": "Généraliser l'étiquetage sur l'origine et la qualité des produits alimentaires.",
+   "mesures": [
+    "le-pen-rn-049"
+   ]
+  },
+  {
+   "sujet": "etiquetage-information",
+   "candidat": "branco-les-ruches",
+   "valeur": "Étiquetage obligatoire de l'origine",
+   "position": "Obligations de provenance accrues, traçabilité systématisée à l'exploitation près (à trois ans), lutte contre la fraude à la provenance, et suppression de HVE et Demeter avec contrôle effectif du label AB.",
+   "mesures": [
+    "branco-les-ruches-598",
+    "branco-les-ruches-599",
+    "branco-les-ruches-706",
+    "branco-les-ruches-584"
+   ]
+  },
+  {
+   "sujet": "etiquetage-information",
+   "candidat": "lassalle-resistons",
+   "valeur": "Conditionner les signes de qualité",
+   "position": "Conditionner les SIQO à la transmissibilité des exploitations, au bien-être des paysans, au goût et aux bienfaits pour la santé.",
+   "mesures": [
+    "lassalle-resistons-095"
+   ]
+  },
+  {
+   "sujet": "etiquetage-information",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Étiquetage obligatoire sur élevage et impact",
+   "position": "Étiquetage obligatoire de type Score (souffrance animale, environnement, santé) et européen unique sur conditions d'élevage et d'abattage, sanction du greenwashing animalier et encadrement des certifications Vegan.",
+   "mesures": [
+    "markovic-parti-animaliste-214",
+    "markovic-parti-animaliste-216",
+    "markovic-parti-animaliste-218",
+    "markovic-parti-animaliste-215",
+    "markovic-parti-animaliste-217"
+   ]
+  },
+  {
+   "sujet": "etiquetage-information",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Protection des produits nationaux",
+   "position": "Protection des produits régionaux et nationaux.",
+   "mesures": [
+    "tinland-republique-citoyenne-094"
+   ]
+  },
+  {
+   "sujet": "nutrition-sante",
+   "candidat": "melenchon-lfi",
+   "valeur": "Encadrer additifs, sel et sucre",
+   "position": "Interdire d'urgence les additifs dangereux, fixer des taux maximaux de sel, sucre et acides gras saturés et créer une heure hebdomadaire d'éducation à la nutrition.",
+   "mesures": [
+    "melenchon-lfi-652",
+    "melenchon-lfi-653",
+    "melenchon-lfi-656"
+   ]
+  },
+  {
+   "sujet": "nutrition-sante",
+   "candidat": "batho-generation-ecologie",
+   "valeur": "Interdire la publicité et encadrer les produits nocifs",
+   "position": "Ne plus autoriser les ingrédients toxiques aux impacts sanitaires établis et interdire la publicité pour les produits nocifs.",
+   "mesures": [
+    "batho-generation-ecologie-012",
+    "batho-generation-ecologie-014"
+   ]
+  },
+  {
+   "sujet": "nutrition-sante",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Taxer les boissons sucrées",
+   "position": "Taxer davantage les boissons trop sucrées.",
+   "mesures": [
+    "glucksmann-place-publique-ps-115"
+   ]
+  },
+  {
+   "sujet": "nutrition-sante",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Interdire la publicité et encadrer les produits nocifs",
+   "position": "Interdire la publicité pour les produits gras, salés, sucrés ou ultra-transformés, taxe santé, prix minimum de l'alcool (0,5 € pour 10 g) et éducation à l'alimentation à l'école primaire.",
+   "mesures": [
+    "mikolajczak-equinoxe-202",
+    "mikolajczak-equinoxe-214",
+    "mikolajczak-equinoxe-205",
+    "mikolajczak-equinoxe-204",
+    "mikolajczak-equinoxe-206",
+    "mikolajczak-equinoxe-218"
+   ]
+  },
+  {
+   "sujet": "nutrition-sante",
+   "candidat": "ruffin-debout",
+   "valeur": "Éducation à l'alimentation",
+   "position": "Éduquer à l'alimentation dès l'école.",
+   "mesures": [
+    "ruffin-debout-133"
+   ]
+  },
+  {
+   "sujet": "nutrition-sante",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Interdire la publicité et encadrer les produits nocifs",
+   "position": "Interdire la publicité pour boissons D et E et celle ciblant les enfants, les ultra-transformés en cantine, nitrites et hexane, cadmium des engrais abaissé à 20 mg/kg en 2030 et application de la loi Lurel.",
+   "mesures": [
+    "tondelier-les-ecologistes-099",
+    "tondelier-les-ecologistes-100",
+    "tondelier-les-ecologistes-104",
+    "tondelier-les-ecologistes-630"
+   ]
+  },
+  {
+   "sujet": "nutrition-sante",
+   "candidat": "asselineau-upr",
+   "valeur": "Encadrer la restauration rapide",
+   "position": "Renforcer le cadre réglementaire des établissements de restauration rapide et la qualité nutritionnelle de leurs produits.",
+   "mesures": [
+    "asselineau-upr-119"
+   ]
+  },
+  {
+   "sujet": "nutrition-sante",
+   "candidat": "branco-les-ruches",
+   "valeur": "Interdire la publicité et encadrer les produits nocifs",
+   "position": "Surtaxer et abaisser les teneurs maximales en sel, sucre et gras saturés des ultra-transformés, +10 points de TVA, interdire la publicité pour les aliments transformés et celle destinée aux enfants, et la franchise des groupes de restauration internationaux.",
+   "mesures": [
+    "branco-les-ruches-619",
+    "branco-les-ruches-295",
+    "branco-les-ruches-620",
+    "branco-les-ruches-621",
+    "branco-les-ruches-622"
+   ]
+  },
+  {
+   "sujet": "nutrition-sante",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Éducation à l'alimentation",
+   "position": "Campagnes d'éducation à une alimentation durable et végétale, cours de cuisine végétale, interdiction des nitrites et nitrates et rendez-vous annuel remboursé chez un nutritionniste.",
+   "mesures": [
+    "markovic-parti-animaliste-233",
+    "markovic-parti-animaliste-478",
+    "markovic-parti-animaliste-110",
+    "markovic-parti-animaliste-522"
+   ]
+  },
+  {
+   "sujet": "nutrition-sante",
+   "candidat": "polony-nous-sommes-la-france",
+   "valeur": "Produire une alimentation de qualité",
+   "position": "Produire une alimentation de qualité d'ici dix ans.",
+   "mesures": [
+    "polony-nous-sommes-la-france-005"
+   ]
+  },
+  {
+   "sujet": "nutrition-sante",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Éducation à l'alimentation",
+   "position": "Sensibiliser la population aux bienfaits d'une nourriture saine et mettre fin au développement des fastfoods US.",
+   "mesures": [
+    "tinland-republique-citoyenne-302",
+    "tinland-republique-citoyenne-016"
+   ]
+  },
+  {
+   "sujet": "gaspillage",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Faciliter le don des invendus",
+   "position": "Plan National pour l'Alimentation Solidaire : logistique partagée, connexion en temps réel avec les donateurs et simplification du don alimentaire.",
+   "mesures": [
+    "glucksmann-place-publique-ps-116"
+   ]
+  },
+  {
+   "sujet": "gaspillage",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Valoriser les pertes en nouvelles filières",
+   "position": "Valoriser coproduits, invendus et résidus (alimentation animale, méthanisation, compostage, insectes) en levant les freins réglementaires, face à près de 10 millions de tonnes de pertes par an.",
+   "mesures": [
+    "retailleau-les-republicains-193",
+    "retailleau-les-republicains-568"
+   ]
+  },
+  {
+   "sujet": "gaspillage",
+   "candidat": "branco-les-ruches",
+   "valeur": "Faciliter le don des invendus",
+   "position": "Plateforme numérique de redistribution des invendus entre producteurs, distributeurs et associations.",
+   "mesures": [
+    "branco-les-ruches-605"
+   ]
+  },
+  {
+   "sujet": "gaspillage",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Obliger la distribution aux 5R",
+   "position": "Obliger la grande distribution et les multinationales de l'alimentaire à s'engager dans les 5R.",
+   "mesures": [
+    "legendre-a-nous-maintenant-054"
+   ]
+  },
+  {
+   "sujet": "gaspillage",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Obliger le don des invendus",
+   "position": "Réduire de 75 % le gaspillage de la distribution et de la restauration collective en 2030, conventions obligatoires avec les associations, vente à moitié prix des produits à date courte et infraction de gaspillage.",
+   "mesures": [
+    "markovic-parti-animaliste-234",
+    "markovic-parti-animaliste-532",
+    "markovic-parti-animaliste-533",
+    "markovic-parti-animaliste-534",
+    "markovic-parti-animaliste-235"
+   ]
+  },
+  {
+   "sujet": "gaspillage",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Obliger le don des invendus",
+   "position": "Obliger entreprises et commerces alimentaires à livrer les surplus consommables aux associations caritatives.",
+   "mesures": [
+    "tinland-republique-citoyenne-367"
+   ]
+  },
+  {
+   "sujet": "souverainete-alimentaire",
+   "candidat": "melenchon-lfi",
+   "valeur": "Planification pour l'autonomie alimentaire",
+   "position": "Soutenir les circuits courts et l'autonomie alimentaire des bassins de vie, faire des Outre-mer des territoires pilotes de planification écologique avec autosuffisance alimentaire, et réformer la FAO.",
+   "mesures": [
+    "melenchon-lfi-1149",
+    "melenchon-lfi-084",
+    "melenchon-lfi-960"
+   ]
+  },
+  {
+   "sujet": "souverainete-alimentaire",
+   "candidat": "bouamrane-ps-dissident",
+   "valeur": "Viser l'autonomie alimentaire",
+   "position": "Rendre la France souveraine : produire ce qu'elle mange et garantir la sécurité alimentaire pour tous.",
+   "mesures": [
+    "bouamrane-ps-dissident-029",
+    "bouamrane-ps-dissident-009"
+   ]
+  },
+  {
+   "sujet": "souverainete-alimentaire",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Préférence aux produits français",
+   "position": "Privilégier les approvisionnements locaux sur les importations et étendre le contrôle des investissements étrangers à l'agroalimentaire.",
+   "mesures": [
+    "mikolajczak-equinoxe-156",
+    "mikolajczak-equinoxe-162"
+   ]
+  },
+  {
+   "sujet": "souverainete-alimentaire",
+   "candidat": "roussel-pcf",
+   "valeur": "Planification pour l'autonomie alimentaire",
+   "position": "Transformation agroécologique au service de la souveraineté alimentaire et planification alimentaire territoriale fondée sur les circuits courts.",
+   "mesures": [
+    "roussel-pcf-105",
+    "roussel-pcf-112"
+   ]
+  },
+  {
+   "sujet": "souverainete-alimentaire",
+   "candidat": "ruffin-debout",
+   "valeur": "Viser l'autonomie alimentaire",
+   "position": "Fixer pour cap de nourrir les 67 millions de Français ; l'export des surplus n'est plus l'objectif.",
+   "mesures": [
+    "ruffin-debout-105"
+   ]
+  },
+  {
+   "sujet": "souverainete-alimentaire",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Planification pour l'autonomie alimentaire",
+   "position": "Loi d'Orientation Agricole fixant une trajectoire de planification pour la souveraineté alimentaire en diminuant la dépendance aux intrants.",
+   "mesures": [
+    "tondelier-les-ecologistes-114"
+   ]
+  },
+  {
+   "sujet": "souverainete-alimentaire",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Viser l'autonomie alimentaire",
+   "position": "Redonner à la France son autonomie pour se nourrir (pas l'autarcie), en pensant l'alimentation comme une filière entière.",
+   "mesures": [
+    "becht-sans-etiquette-002",
+    "becht-sans-etiquette-015"
+   ]
+  },
+  {
+   "sujet": "souverainete-alimentaire",
+   "candidat": "philippe-horizons",
+   "valeur": "Créer 100 territoires de souveraineté alimentaire",
+   "position": "Créer 100 territoires de souveraineté alimentaire.",
+   "mesures": [
+    "philippe-horizons-157"
+   ]
+  },
+  {
+   "sujet": "souverainete-alimentaire",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Préférence aux produits français",
+   "position": "Réserver aux producteurs français 50 % puis 80 % des commandes publiques.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-312"
+   ]
+  },
+  {
+   "sujet": "souverainete-alimentaire",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Viser l'autonomie alimentaire",
+   "position": "Garantir la souveraineté sur les semences, l'énergie, l'eau et les fertilisants.",
+   "mesures": [
+    "lisnard-nouvelle-energie-061"
+   ]
+  },
+  {
+   "sujet": "souverainete-alimentaire",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Planification pour l'autonomie alimentaire",
+   "position": "Fixer des objectifs mesurables par filière (part maximale d'importations, volumes, transformation) et mobiliser les aides couplées pour réduire la dépendance aux protéines importées et relocaliser engraissement et volailles.",
+   "mesures": [
+    "retailleau-les-republicains-225",
+    "retailleau-les-republicains-226"
+   ]
+  },
+  {
+   "sujet": "souverainete-alimentaire",
+   "candidat": "le-pen-rn",
+   "valeur": "Préférence aux produits français",
+   "position": "Plan « Manger français » imposant 80 % de produits agricoles français dans les cantines à l'horizon 2027.",
+   "mesures": [
+    "le-pen-rn-050"
+   ]
+  },
+  {
+   "sujet": "souverainete-alimentaire",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Planification pour l'autonomie alimentaire",
+   "position": "Souveraineté alimentaire par un patriotisme économique favorisant les produits français et la planification des productions.",
+   "mesures": [
+    "philippot-les-patriotes-031"
+   ]
+  },
+  {
+   "sujet": "souverainete-alimentaire",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Viser l'autonomie alimentaire",
+   "position": "Protection effective de la souveraineté alimentaire.",
+   "mesures": [
+    "zemmour-reconquete-054"
+   ]
+  },
+  {
+   "sujet": "souverainete-alimentaire",
+   "candidat": "branco-les-ruches",
+   "valeur": "Planification pour l'autonomie alimentaire",
+   "position": "Plan quinquennal de spécialisation agro-industrielle, production locale obligatoire des intrants et nourritures du bétail, arrêt progressif des importations de soja et maïs et obligations de provenance accrues.",
+   "mesures": [
+    "branco-les-ruches-612",
+    "branco-les-ruches-601",
+    "branco-les-ruches-608",
+    "branco-les-ruches-598",
+    "branco-les-ruches-011"
+   ]
+  },
+  {
+   "sujet": "souverainete-alimentaire",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Préférence aux produits français",
+   "position": "Privilégier le « Fabriqué » en France et ne pas importer de denrée produite sur le territoire.",
+   "mesures": [
+    "collovati-le-peuple-francais-074",
+    "collovati-le-peuple-francais-090"
+   ]
+  },
+  {
+   "sujet": "souverainete-alimentaire",
+   "candidat": "lalanne-france-libre",
+   "valeur": "Viser l'autonomie alimentaire",
+   "position": "Le pays doit être capable de se nourrir lui-même.",
+   "mesures": [
+    "lalanne-france-libre-025"
+   ]
+  },
+  {
+   "sujet": "souverainete-alimentaire",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Viser l'autonomie alimentaire",
+   "position": "Augmenter fortement les volumes produits en France pour réduire les importations non contrôlées et rétablir l'autonomie en engrais et semences.",
+   "mesures": [
+    "legendre-a-nous-maintenant-035",
+    "legendre-a-nous-maintenant-048"
+   ]
+  },
+  {
+   "sujet": "souverainete-alimentaire",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Développer les protéines végétales",
+   "position": "Assurer la sécurité alimentaire par un investissement massif dans les protéines végétales, fruits, légumes, céréales et légumineuses.",
+   "mesures": [
+    "markovic-parti-animaliste-002",
+    "markovic-parti-animaliste-527",
+    "markovic-parti-animaliste-535",
+    "markovic-parti-animaliste-538",
+    "markovic-parti-animaliste-007",
+    "markovic-parti-animaliste-204",
+    "markovic-parti-animaliste-212"
+   ]
+  },
+  {
+   "sujet": "souverainete-alimentaire",
+   "candidat": "rohou-mei",
+   "valeur": "Viser l'autonomie alimentaire",
+   "position": "Créer les capacités de vivre en autarcie en cas de conflit.",
+   "mesures": [
+    "rohou-mei-059"
+   ]
+  },
+  {
+   "sujet": "circuits-courts-transformation",
+   "candidat": "melenchon-lfi",
+   "valeur": "Développer circuits courts et transformation locale",
+   "position": "Appuyer circuits courts, coopératives à taille humaine, marchés ruraux et petites structures de transformation, et structurer les filières lin, chanvre et miscanthus.",
+   "mesures": [
+    "melenchon-lfi-1149",
+    "melenchon-lfi-1150",
+    "melenchon-lfi-1151",
+    "melenchon-lfi-1152",
+    "melenchon-lfi-207"
+   ]
+  },
+  {
+   "sujet": "circuits-courts-transformation",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Développer circuits courts et transformation locale",
+   "position": "Soutenir les collectivités : foncier agroécologique, installation de fermes, petites structures de transformation et tiers-lieux de commercialisation.",
+   "mesures": [
+    "mikolajczak-equinoxe-212"
+   ]
+  },
+  {
+   "sujet": "circuits-courts-transformation",
+   "candidat": "roussel-pcf",
+   "valeur": "Développer circuits courts et transformation locale",
+   "position": "Planification alimentaire territoriale fondée sur les circuits courts, de la collecte à la distribution.",
+   "mesures": [
+    "roussel-pcf-112"
+   ]
+  },
+  {
+   "sujet": "circuits-courts-transformation",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Développer circuits courts et transformation locale",
+   "position": "Renforcer la démocratie alimentaire dans les Projets Alimentaires Territoriaux et créer un Fonds d'innovation alimentaire (légumeries, conserveries, plateformes logistiques).",
+   "mesures": [
+    "tondelier-les-ecologistes-105"
+   ]
+  },
+  {
+   "sujet": "circuits-courts-transformation",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Développer circuits courts et transformation locale",
+   "position": "Encourager les circuits courts et autoriser la vente libre de céréales entre producteurs et éleveurs pour limiter les marges des intermédiaires.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-313"
+   ]
+  },
+  {
+   "sujet": "circuits-courts-transformation",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Développer circuits courts et transformation locale",
+   "position": "Maillage territorial d'industries de première et deuxième transformation, soutien aux circuits courts et filières d'avenir (protéines végétales, bois, chimie verte).",
+   "mesures": [
+    "lisnard-nouvelle-energie-067",
+    "lisnard-nouvelle-energie-068",
+    "lisnard-nouvelle-energie-084"
+   ]
+  },
+  {
+   "sujet": "circuits-courts-transformation",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Développer circuits courts et transformation locale",
+   "position": "Encourager les revenus complémentaires : méthanisation, biocarburants, transformation à la ferme, circuits courts, notamment via les projets alimentaires territoriaux.",
+   "mesures": [
+    "retailleau-les-republicains-233"
+   ]
+  },
+  {
+   "sujet": "circuits-courts-transformation",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Développer circuits courts et transformation locale",
+   "position": "Promouvoir les circuits courts, l'approvisionnement local et le protectionnisme.",
+   "mesures": [
+    "philippot-les-patriotes-063"
+   ]
+  },
+  {
+   "sujet": "circuits-courts-transformation",
+   "candidat": "asselineau-upr",
+   "valeur": "Exonérer de TVA les circuits courts",
+   "position": "Exempter de TVA les denrées en circuit court ou coopératif et les produits français bio ou de permaculture.",
+   "mesures": [
+    "asselineau-upr-105"
+   ]
+  },
+  {
+   "sujet": "circuits-courts-transformation",
+   "candidat": "branco-les-ruches",
+   "valeur": "Exonérer de TVA les circuits courts",
+   "position": "Défiscaliser (TVA incluse) les produits en circuits courts répondant à des critères environnementaux et sociaux, et remplacer les coopératives par un dispositif étatique avec logistique d'État d'appui aux petits exploitants.",
+   "mesures": [
+    "branco-les-ruches-576",
+    "branco-les-ruches-579"
+   ]
+  },
+  {
+   "sujet": "circuits-courts-transformation",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Développer circuits courts et transformation locale",
+   "position": "Favoriser les produits saisonniers et inciter la grande distribution dans ce sens sous peine de sanctions.",
+   "mesures": [
+    "collovati-le-peuple-francais-091"
+   ]
+  },
+  {
+   "sujet": "circuits-courts-transformation",
+   "candidat": "lassalle-resistons",
+   "valeur": "Développer circuits courts et transformation locale",
+   "position": "Outils de transformation au plus près des territoires, « ticket paysan » pour les circuits courts et projets alimentaires territoriaux pour les cantines.",
+   "mesures": [
+    "lassalle-resistons-085",
+    "lassalle-resistons-086",
+    "lassalle-resistons-094"
+   ]
+  },
+  {
+   "sujet": "circuits-courts-transformation",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Développer circuits courts et transformation locale",
+   "position": "Favoriser les petites surfaces commerciales d'alimentation et AMAP en vente directe de fruits, légumes et céréales, et soutenir les chaînes d'approvisionnement plus courtes.",
+   "mesures": [
+    "markovic-parti-animaliste-035",
+    "markovic-parti-animaliste-236"
+   ]
+  },
+  {
+   "sujet": "circuits-courts-transformation",
+   "candidat": "rohou-mei",
+   "valeur": "Développer circuits courts et transformation locale",
+   "position": "Relancer le maraîchage périurbain, les circuits courts et les productions locales.",
+   "mesures": [
+    "rohou-mei-015",
+    "rohou-mei-083"
+   ]
+  },
+  {
+   "sujet": "circuits-courts-transformation",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Développer circuits courts et transformation locale",
+   "position": "Développement total des circuits courts, fort développement des AMAP et agriculture domestique vivrière.",
+   "mesures": [
+    "tinland-republique-citoyenne-008",
+    "tinland-republique-citoyenne-012",
+    "tinland-republique-citoyenne-058"
+   ]
+  },
+  {
+   "sujet": "formation-recherche",
+   "candidat": "melenchon-lfi",
+   "valeur": "Renforcer l'enseignement agricole public",
+   "position": "Augmenter le nombre de lycées professionnels et agricoles publics, leurs moyens (priorité aux déserts d'enseignement) et la formation aux métiers de l'écologie et de la pêche durable.",
+   "mesures": [
+    "melenchon-lfi-559",
+    "melenchon-lfi-567",
+    "melenchon-lfi-566",
+    "melenchon-lfi-508",
+    "melenchon-lfi-719"
+   ]
+  },
+  {
+   "sujet": "formation-recherche",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Adapter les formations agricoles",
+   "position": "Adapter les diplômes agricoles vers plus de pratique, gestion et agroécologie, et faciliter la VAE.",
+   "mesures": [
+    "mikolajczak-equinoxe-190",
+    "mikolajczak-equinoxe-192"
+   ]
+  },
+  {
+   "sujet": "formation-recherche",
+   "candidat": "roussel-pcf",
+   "valeur": "Renforcer l'enseignement agricole public",
+   "position": "Renforcer la recherche agronomique publique et l'enseignement agricole public.",
+   "mesures": [
+    "roussel-pcf-110"
+   ]
+  },
+  {
+   "sujet": "formation-recherche",
+   "candidat": "ruffin-debout",
+   "valeur": "Renforcer l'enseignement agricole public",
+   "position": "Adapter la formation à l'agriculture paysanne, défendre emplois et moyens de l'enseignement agricole public, former les enseignants à l'agroécologie.",
+   "mesures": [
+    "ruffin-debout-122",
+    "ruffin-debout-123",
+    "ruffin-debout-124",
+    "ruffin-debout-125"
+   ]
+  },
+  {
+   "sujet": "formation-recherche",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Renforcer l'enseignement agricole public",
+   "position": "Valoriser l'enseignement agricole public vers l'agroécologie et la condition animale, et féminiser les métiers.",
+   "mesures": [
+    "tondelier-les-ecologistes-120"
+   ]
+  },
+  {
+   "sujet": "formation-recherche",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Augmenter les effectifs formés",
+   "position": "Investir massivement dans la formation agricole et renforcer les liens public/privé entre école et exploitation.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-318"
+   ]
+  },
+  {
+   "sujet": "formation-recherche",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Recentrer la recherche sur l'appliqué",
+   "position": "Libérer l'INRAE et les instituts techniques en les recentrant sur la recherche appliquée au service des agriculteurs.",
+   "mesures": [
+    "lisnard-nouvelle-energie-054"
+   ]
+  },
+  {
+   "sujet": "formation-recherche",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Augmenter les effectifs formés",
+   "position": "Hausse de 30 % des effectifs de l'enseignement technique agricole d'ici 2030, +75 % de vétérinaires et +30 % d'ingénieurs agronomes par rapport à 2017, Bachelor Agro et lycées agricoles dans la réforme de la voie professionnelle.",
+   "mesures": [
+    "retailleau-les-republicains-200",
+    "retailleau-les-republicains-201",
+    "retailleau-les-republicains-202",
+    "retailleau-les-republicains-204",
+    "retailleau-les-republicains-551",
+    "retailleau-les-republicains-667"
+   ]
+  },
+  {
+   "sujet": "formation-recherche",
+   "candidat": "branco-les-ruches",
+   "valeur": "Adapter les formations agricoles",
+   "position": "Systématiser les formations à la durabilité des sols et créer des « écoles de la mer » sur les quatre façades maritimes et en outre-mer.",
+   "mesures": [
+    "branco-les-ruches-604",
+    "branco-les-ruches-623"
+   ]
+  },
+  {
+   "sujet": "formation-recherche",
+   "candidat": "lassalle-resistons",
+   "valeur": "Adapter les formations agricoles",
+   "position": "Favoriser l'accès au foncier, la formation et la reconversion pour faciliter la reprise des exploitations.",
+   "mesures": [
+    "lassalle-resistons-088"
+   ]
+  },
+  {
+   "sujet": "formation-recherche",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Orienter la recherche vers l'agroécologie et le végétal",
+   "position": "Financer la recherche sur les pratiques agricoles végétales vertueuses, les protéines durables, les protéagineux et les cultures biologiques végétaliennes, et rendre obligatoire la déclaration de liens d'intérêt des chercheurs.",
+   "mesures": [
+    "markovic-parti-animaliste-014",
+    "markovic-parti-animaliste-032",
+    "markovic-parti-animaliste-033",
+    "markovic-parti-animaliste-211",
+    "markovic-parti-animaliste-212"
+   ]
+  },
+  {
+   "sujet": "formation-recherche",
+   "candidat": "rohou-mei",
+   "valeur": "Orienter la recherche vers l'agroécologie et le végétal",
+   "position": "Orienter la recherche agronomique vers une agriculture autosuffisante à faible impact sur le climat, la biodiversité et l'eau.",
+   "mesures": [
+    "rohou-mei-016"
+   ]
+  },
+  {
+   "sujet": "protection-sociale-agri",
+   "candidat": "melenchon-lfi",
+   "valeur": "Améliorer retraites et protection sociale",
+   "position": "Garantir une retraite digne par une réforme de la protection sociale agricole et renforcer l'écoute et la prévention du mal-être.",
+   "mesures": [
+    "melenchon-lfi-201",
+    "melenchon-lfi-1122"
+   ]
+  },
+  {
+   "sujet": "protection-sociale-agri",
+   "candidat": "ruffin-debout",
+   "valeur": "Améliorer retraites et protection sociale",
+   "position": "Créer un statut du paysan avec retraites, congés et mêmes droits que les autres.",
+   "mesures": [
+    "ruffin-debout-121"
+   ]
+  },
+  {
+   "sujet": "protection-sociale-agri",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Améliorer retraites et protection sociale",
+   "position": "Congés par remplacement facilité, lutte contre le mal-être, limitation de l'exposition aux pesticides, moyens accrus pour la MSA avec fusion possible au régime général et pair-aidance.",
+   "mesures": [
+    "tondelier-les-ecologistes-119",
+    "tondelier-les-ecologistes-480"
+   ]
+  },
+  {
+   "sujet": "protection-sociale-agri",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Aligner sur le régime général",
+   "position": "Aligner les retraites agricoles sur le régime général pour une retraite égale au minimum vieillesse.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-319"
+   ]
+  },
+  {
+   "sujet": "protection-sociale-agri",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Réformer la MSA",
+   "position": "Réforme de la MSA : simplifier assiettes et lisibilité des cotisations et renforcer l'accompagnement, sans alourdir les prélèvements.",
+   "mesures": [
+    "retailleau-les-republicains-213"
+   ]
+  },
+  {
+   "sujet": "protection-sociale-agri",
+   "candidat": "branco-les-ruches",
+   "valeur": "Aligner sur le régime général",
+   "position": "Aligner les droits assurantiels des agriculteurs sur ceux du régime général et instaurer un minimum vital pour toute fonction agricole non industrielle.",
+   "mesures": [
+    "branco-les-ruches-573",
+    "branco-les-ruches-574"
+   ]
+  },
+  {
+   "sujet": "protection-sociale-agri",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Aider les petits agriculteurs",
+   "position": "Faire de l'aide aux petits agriculteurs une priorité, avec un numéro d'urgence et un niveau de vie décent (piste du salaire minimum).",
+   "mesures": [
+    "legendre-a-nous-maintenant-026",
+    "legendre-a-nous-maintenant-027",
+    "legendre-a-nous-maintenant-028"
+   ]
+  },
+  {
+   "sujet": "artificialisation",
+   "candidat": "melenchon-lfi",
+   "valeur": "Maintenir ou renforcer le ZAN",
+   "position": "Plan de protection généralisée du foncier agricole, forestier et naturel pour le zéro artificialisation nette.",
+   "mesures": [
+    "melenchon-lfi-204"
+   ]
+  },
+  {
+   "sujet": "artificialisation",
+   "candidat": "roussel-pcf",
+   "valeur": "Maintenir ou renforcer le ZAN",
+   "position": "Combattre l'artificialisation des sols et implanter les énergies renouvelables en préservant les terres agricoles.",
+   "mesures": [
+    "roussel-pcf-111",
+    "roussel-pcf-114"
+   ]
+  },
+  {
+   "sujet": "artificialisation",
+   "candidat": "ruffin-debout",
+   "valeur": "Protéger les terres agricoles de l'urbanisation",
+   "position": "N'artificialiser aucune terre agricole ou naturelle pour un data center tant qu'une friche adaptée existe.",
+   "mesures": [
+    "ruffin-debout-432"
+   ]
+  },
+  {
+   "sujet": "artificialisation",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Maintenir ou renforcer le ZAN",
+   "position": "Renforcer la trajectoire ZAN avec un objectif maximal d'artificialisation pour 2031-2041 et des sanctions.",
+   "mesures": [
+    "tondelier-les-ecologistes-089"
+   ]
+  },
+  {
+   "sujet": "artificialisation",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Supprimer le ZAN",
+   "position": "Supprimer le ZAN et sortir bâtiments agricoles et extensions des règles d'artificialisation, dès le début du quinquennat.",
+   "mesures": [
+    "retailleau-les-republicains-179",
+    "retailleau-les-republicains-519"
+   ]
+  },
+  {
+   "sujet": "artificialisation",
+   "candidat": "branco-les-ruches",
+   "valeur": "Limiter l'agrivoltaïsme et la compensation",
+   "position": "Concentrer les subventions photovoltaïques sur les emprises existantes, fin de l'agrivoltaïsme ailleurs, et remplacement de la compensation agricole par un contrôle discrétionnaire.",
+   "mesures": [
+    "branco-les-ruches-668",
+    "branco-les-ruches-589"
+   ]
+  },
+  {
+   "sujet": "artificialisation",
+   "candidat": "lassalle-resistons",
+   "valeur": "Faciliter le changement d'usage",
+   "position": "Faciliter le changement d'usage agricole à usage d'habitation.",
+   "mesures": [
+    "lassalle-resistons-091"
+   ]
+  },
+  {
+   "sujet": "artificialisation",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Protéger les terres agricoles de l'urbanisation",
+   "position": "Faire de la France l'exemple dans la reforestation et la dé-bétonisation.",
+   "mesures": [
+    "legendre-a-nous-maintenant-052"
+   ]
+  },
+  {
+   "sujet": "artificialisation",
+   "candidat": "rohou-mei",
+   "valeur": "Protéger les terres agricoles de l'urbanisation",
+   "position": "Intangibilité des terres agricoles dans les documents d'urbanisme, protection des meilleures terres céréalières par l'État et lutte contre le mitage.",
+   "mesures": [
+    "rohou-mei-012",
+    "rohou-mei-013",
+    "rohou-mei-014"
+   ]
+  },
+  {
+   "sujet": "artificialisation",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Protéger les terres agricoles de l'urbanisation",
+   "position": "Mettre fin aux expropriations pour projets incohérents, sensibiliser les collectivités, annuler la LGV Poitiers-Limoges et développer le ferroutage.",
+   "mesures": [
+    "tinland-republique-citoyenne-005",
+    "tinland-republique-citoyenne-013",
+    "tinland-republique-citoyenne-006",
+    "tinland-republique-citoyenne-158"
+   ]
+  },
+  {
+   "sujet": "outre-mer",
+   "candidat": "melenchon-lfi",
+   "valeur": "Autosuffisance alimentaire par l'agriculture vivrière",
+   "position": "Tendre vers l'autosuffisance alimentaire des Outre-mer par l'agriculture paysanne écologique et les filières locales, avec analyses des sols des jardins créoles.",
+   "mesures": [
+    "melenchon-lfi-087",
+    "melenchon-lfi-084",
+    "melenchon-lfi-092"
+   ]
+  },
+  {
+   "sujet": "outre-mer",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Autosuffisance alimentaire par l'agriculture vivrière",
+   "position": "Aides POSEI découplées de la production, agriculture familiale, redistribution des terres, agroécologie vivrière aux Antilles, indemnisation du chlordécone et interdiction du Fipronil à La Réunion.",
+   "mesures": [
+    "tondelier-les-ecologistes-629",
+    "tondelier-les-ecologistes-091",
+    "tondelier-les-ecologistes-639",
+    "tondelier-les-ecologistes-396",
+    "tondelier-les-ecologistes-642",
+    "tondelier-les-ecologistes-630"
+   ]
+  },
+  {
+   "sujet": "outre-mer",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Valoriser les ressources locales",
+   "position": "Filières agricoles sous label, agriculture tournée aussi vers le marché local pour le pouvoir d'achat.",
+   "mesures": [
+    "becht-sans-etiquette-251"
+   ]
+  },
+  {
+   "sujet": "outre-mer",
+   "candidat": "philippe-horizons",
+   "valeur": "Stockage de l'eau et adaptation climatique",
+   "position": "Accélérer les retenues collinaires et aider les territoires ultramarins à adapter leur agriculture au climat.",
+   "mesures": [
+    "philippe-horizons-212",
+    "philippe-horizons-213"
+   ]
+  },
+  {
+   "sujet": "outre-mer",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Lutte contre la vie chère",
+   "position": "Lutter contre la vie chère (30 à 40 % de surcoût) via circuits courts, production locale, fret maritime et lutte contre les monopoles, et intégrer les Outre-mer aux politiques agricoles.",
+   "mesures": [
+    "philippot-les-patriotes-141",
+    "philippot-les-patriotes-145"
+   ]
+  },
+  {
+   "sujet": "outre-mer",
+   "candidat": "branco-les-ruches",
+   "valeur": "Autosuffisance alimentaire par l'agriculture vivrière",
+   "position": "Agriculture vivrière visant l'autosuffisance, fin de la monoculture imposée, pépinières agricoles et réforme agraire.",
+   "mesures": [
+    "branco-les-ruches-624",
+    "branco-les-ruches-625"
+   ]
+  },
+  {
+   "sujet": "outre-mer",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Autosuffisance alimentaire par l'agriculture vivrière",
+   "position": "Relancer l'agriculture familiale, développer les petites fermes pour l'autonomie alimentaire des outre-mer et répartir équitablement les terres.",
+   "mesures": [
+    "tinland-republique-citoyenne-015",
+    "tinland-republique-citoyenne-236",
+    "tinland-republique-citoyenne-238"
+   ]
+  },
+  {
+   "sujet": "biodiversite-chasse",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Moratoire sur la chasse des espèces menacées",
+   "position": "Moratoire sur la chasse des espèces de la liste rouge UICN, avec plans de restauration élaborés avec les fédérations de chasse.",
+   "mesures": [
+    "glucksmann-place-publique-ps-089"
+   ]
+  },
+  {
+   "sujet": "biodiversite-chasse",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Cohabitation avec les prédateurs",
+   "position": "Soutenir les systèmes pastoraux extensifs et la cohabitation avec le loup par un accompagnement humain et financier des éleveurs.",
+   "mesures": [
+    "tondelier-les-ecologistes-118"
+   ]
+  },
+  {
+   "sujet": "biodiversite-chasse",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Supprimer l'OFB",
+   "position": "Supprimer l'OFB pour revenir à une AFB et un ONCFS, et confier la police de l'environnement hors chasse à la gendarmerie.",
+   "mesures": [
+    "retailleau-les-republicains-174",
+    "retailleau-les-republicains-175",
+    "retailleau-les-republicains-657"
+   ]
+  },
+  {
+   "sujet": "biodiversite-chasse",
+   "candidat": "lassalle-resistons",
+   "valeur": "Défendre la chasse et sortir des directives européennes",
+   "position": "Défendre la chasse et la pêche traditionnelles et sortir des directives Habitats et Oiseaux et de la Convention de Berne.",
+   "mesures": [
+    "lassalle-resistons-097",
+    "lassalle-resistons-098"
+   ]
+  },
+  {
+   "sujet": "biodiversite-chasse",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Partage des territoires et méthodes non létales",
+   "position": "Partager les territoires avec la faune, abroger les listes ESOD, interdire l'élevage et l'agrainage pour la chasse, prévention non létale et fonds d'indemnisation des dégâts aux cultures.",
+   "mesures": [
+    "markovic-parti-animaliste-018",
+    "markovic-parti-animaliste-510",
+    "markovic-parti-animaliste-284",
+    "markovic-parti-animaliste-282",
+    "markovic-parti-animaliste-505",
+    "markovic-parti-animaliste-504",
+    "markovic-parti-animaliste-280",
+    "markovic-parti-animaliste-170"
+   ]
+  },
+  {
+   "sujet": "biodiversite-chasse",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Protection des abeilles",
+   "position": "Protection totale des abeilles et des bourdons sur l'ensemble du territoire.",
+   "mesures": [
+    "tinland-republique-citoyenne-148"
+   ]
+  },
+  {
+   "sujet": "gouvernance-agricole",
+   "candidat": "melenchon-lfi",
+   "valeur": "Créer un ministère de la Production alimentaire",
+   "position": "Créer un ministère de la Production alimentaire.",
+   "mesures": [
+    "melenchon-lfi-651"
+   ]
+  },
+  {
+   "sujet": "gouvernance-agricole",
+   "candidat": "roussel-pcf",
+   "valeur": "Système coopératif et services publics",
+   "position": "Pacte d'avenir avec les agriculteurs : installation, revenus sécurisés, nouveaux services publics et véritable système coopératif agricole.",
+   "mesures": [
+    "roussel-pcf-108"
+   ]
+  },
+  {
+   "sujet": "gouvernance-agricole",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Réformer la gouvernance agricole",
+   "position": "Scrutin proportionnel dans les Chambres d'agriculture, contrôle accru des grandes coopératives et contributions volontaires obligatoires rendues facultatives.",
+   "mesures": [
+    "tondelier-les-ecologistes-113"
+   ]
+  },
+  {
+   "sujet": "gouvernance-agricole",
+   "candidat": "philippe-horizons",
+   "valeur": "Inscrire l'agriculture dans le cadre constitutionnel",
+   "position": "Inscrire le développement agricole dans la Charte de l'environnement.",
+   "mesures": [
+    "philippe-horizons-155"
+   ]
+  },
+  {
+   "sujet": "gouvernance-agricole",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Statut unique d'entreprise rurale",
+   "position": "Créer un statut unique d'entreprise rurale agricole intégrée (production, transformation, vente, énergie, foncier, forêt, tourisme).",
+   "mesures": [
+    "lisnard-nouvelle-energie-066"
+   ]
+  },
+  {
+   "sujet": "gouvernance-agricole",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Inscrire l'agriculture dans le cadre constitutionnel",
+   "position": "Inscrire dans la Constitution les intérêts fondamentaux de la Nation dont l'agriculture, supprimer l'OFB, auditer et supprimer les agences militantes et lancer des campagnes de valorisation de l'agriculture.",
+   "mesures": [
+    "retailleau-les-republicains-168",
+    "retailleau-les-republicains-174",
+    "retailleau-les-republicains-657",
+    "retailleau-les-republicains-176",
+    "retailleau-les-republicains-209"
+   ]
+  },
+  {
+   "sujet": "gouvernance-agricole",
+   "candidat": "branco-les-ruches",
+   "valeur": "Supprimer ou étatiser des organismes agricoles",
+   "position": "Supprimer DPR, GAEC, SAFER, CGAAER, contributions obligatoires étendues et organismes, remplacer les coopératives par un dispositif étatique et créer une charte constitutionnelle du droit du vivant.",
+   "mesures": [
+    "branco-les-ruches-585",
+    "branco-les-ruches-586",
+    "branco-les-ruches-590",
+    "branco-les-ruches-579",
+    "branco-les-ruches-568"
+   ]
+  },
+  {
+   "sujet": "gouvernance-agricole",
+   "candidat": "lalanne-france-libre",
+   "valeur": "Refonder sur les petits exploitants",
+   "position": "Refonte de la vie agricole sur les revendications des petits exploitants et non des syndicats européens.",
+   "mesures": [
+    "lalanne-france-libre-024"
+   ]
+  },
+  {
+   "sujet": "gouvernance-agricole",
+   "candidat": "lassalle-resistons",
+   "valeur": "Coopératives sous responsabilité des exploitants",
+   "position": "Replacer les coopératives agricoles sous la responsabilité directe des exploitants.",
+   "mesures": [
+    "lassalle-resistons-087"
+   ]
+  },
+  {
+   "sujet": "intrants-energie",
+   "candidat": "roussel-pcf",
+   "valeur": "Autonomie en intrants",
+   "position": "Favoriser l'autofourniture des semences, engrais et aliments du bétail, et électrifier agriculture, transport et logement.",
+   "mesures": [
+    "roussel-pcf-106",
+    "roussel-pcf-116"
+   ]
+  },
+  {
+   "sujet": "intrants-energie",
+   "candidat": "ruffin-debout",
+   "valeur": "Limiter la biomasse énergétique",
+   "position": "Limiter la biomasse nationale mobilisée à 250 à 300 TWh par an pour préserver terres agricoles et puits de carbone.",
+   "mesures": [
+    "ruffin-debout-187"
+   ]
+  },
+  {
+   "sujet": "intrants-energie",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Autonomie en intrants",
+   "position": "Loi d'Orientation Agricole réduisant la dépendance aux intrants (engrais, pesticides, eau, énergie, alimentation animale), sortie progressive des énergies fossiles pour les engins agricoles et encadrement de l'énergie sur les terres agricoles.",
+   "mesures": [
+    "tondelier-les-ecologistes-114"
+   ]
+  },
+  {
+   "sujet": "intrants-energie",
+   "candidat": "philippe-horizons",
+   "valeur": "Développer géothermie et biométhane",
+   "position": "Plan Messmer des énergies de la Terre : géothermie et biométhane, avec collectivités et agriculteurs.",
+   "mesures": [
+    "philippe-horizons-226"
+   ]
+  },
+  {
+   "sujet": "intrants-energie",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Maintenir les avantages du GNR",
+   "position": "Rétablir et garantir les avantages fiscaux du gazole non-routier.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-308"
+   ]
+  },
+  {
+   "sujet": "intrants-energie",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Filière d'engrais azotés décarbonés",
+   "position": "Filière française d'engrais azotés décarbonés (5 millions de tonnes, 30 à 45 TWh d'électricité) et valorisation des lisiers et fumiers.",
+   "mesures": [
+    "lisnard-nouvelle-energie-057",
+    "lisnard-nouvelle-energie-059"
+   ]
+  },
+  {
+   "sujet": "intrants-energie",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Maintenir les avantages du GNR",
+   "position": "Ne pas imposer la sortie du GNR sans alternatives viables, assouplir le plafond d'incorporation des biocarburants (environ 7 %) et encourager méthanisation et valorisation des coproduits.",
+   "mesures": [
+    "retailleau-les-republicains-190",
+    "retailleau-les-republicains-191",
+    "retailleau-les-republicains-193",
+    "retailleau-les-republicains-233"
+   ]
+  },
+  {
+   "sujet": "intrants-energie",
+   "candidat": "le-pen-rn",
+   "valeur": "Préserver la niche fiscale biocarburant",
+   "position": "Préserver la niche fiscale sur le biocarburant (0,289 Md€, 2026).",
+   "mesures": [
+    "le-pen-rn-184"
+   ]
+  },
+  {
+   "sujet": "intrants-energie",
+   "candidat": "branco-les-ruches",
+   "valeur": "Production locale des intrants",
+   "position": "Obligation de production locale des intrants et nourritures pour le bétail et plafonnement des aides au GNR et aux serres chauffées au gaz.",
+   "mesures": [
+    "branco-les-ruches-601",
+    "branco-les-ruches-583"
+   ]
+  },
+  {
+   "sujet": "intrants-energie",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Autonomie en intrants",
+   "position": "Rétablir l'autonomie et la souveraineté de la France en engrais et semences.",
+   "mesures": [
+    "legendre-a-nous-maintenant-048"
+   ]
+  },
+  {
+   "sujet": "modernisation-innovation",
+   "candidat": "philippe-horizons",
+   "valeur": "Aider la robotisation et l'agriculture de précision",
+   "position": "Créer des aides à la robotisation des exploitations agricoles.",
+   "mesures": [
+    "philippe-horizons-154"
+   ]
+  },
+  {
+   "sujet": "modernisation-innovation",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Aider la robotisation et l'agriculture de précision",
+   "position": "Soutenir agriculture de précision, capteurs connectés, robotisation et intelligence artificielle.",
+   "mesures": [
+    "lisnard-nouvelle-energie-083"
+   ]
+  },
+  {
+   "sujet": "modernisation-innovation",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Aider la robotisation et l'agriculture de précision",
+   "position": "Réorienter les financements publics vers l'investissement productif (précision, robotisation, bâtiments), autoriser les drones, soutenir la maîtrise des données par les agriculteurs et le sur-amortissement pour l'agro-industrie.",
+   "mesures": [
+    "retailleau-les-republicains-188",
+    "retailleau-les-republicains-189",
+    "retailleau-les-republicains-192",
+    "retailleau-les-republicains-216",
+    "retailleau-les-republicains-666"
+   ]
+  },
+  {
+   "sujet": "modernisation-innovation",
+   "candidat": "branco-les-ruches",
+   "valeur": "Aider la robotisation et l'agriculture de précision",
+   "position": "Plan de robotisation des grandes exploitations avec filières nationales de machines, filière robotique et concours agricoles de haute technologie.",
+   "mesures": [
+    "branco-les-ruches-593",
+    "branco-les-ruches-394",
+    "branco-les-ruches-603"
+   ]
+  },
+  {
+   "sujet": "modernisation-innovation",
+   "candidat": "rohou-mei",
+   "valeur": "Préserver l'indépendance technologique",
+   "position": "Éviter que les choix technologiques placent durablement les agriculteurs en dépendance vis-à-vis de quelques grands groupes.",
+   "mesures": [
+    "rohou-mei-082"
+   ]
+  },
+  {
+   "sujet": "pollution-eau-sols",
+   "candidat": "melenchon-lfi",
+   "valeur": "Lutter contre le cadmium et analyser les sols",
+   "position": "Lutter contre le cadmium dans les engrais et l'alimentation avec suivi médical, et faciliter les analyses de sols des jardins créoles.",
+   "mesures": [
+    "melenchon-lfi-485",
+    "melenchon-lfi-092"
+   ]
+  },
+  {
+   "sujet": "pollution-eau-sols",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Plans de sortie des pesticides et dépollution",
+   "position": "Très bon état des cours d'eau par des plans de sortie des pesticides et dépollution, redevance pour pollution diffuse +20 %, cadmium des engrais à 20 mg/kg en 2030 et meilleure indemnisation du chlordécone.",
+   "mesures": [
+    "tondelier-les-ecologistes-084",
+    "tondelier-les-ecologistes-104",
+    "tondelier-les-ecologistes-396"
+   ]
+  },
+  {
+   "sujet": "pollution-eau-sols",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Régénération des sols",
+   "position": "Encourager la régénération des sols et lutter contre l'érosion par l'agriculture de conservation.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-317"
+   ]
+  },
+  {
+   "sujet": "pollution-eau-sols",
+   "candidat": "branco-les-ruches",
+   "valeur": "Diagnostic de santé des sols",
+   "position": "Campagne d'analyse de l'épuisement des terres, diagnostic périodique obligatoire de santé des sols et formations à leur conservation.",
+   "mesures": [
+    "branco-les-ruches-595",
+    "branco-les-ruches-604"
+   ]
+  },
+  {
+   "sujet": "pollution-eau-sols",
+   "candidat": "rohou-mei",
+   "valeur": "Restaurer les milieux naturels",
+   "position": "Renaturation des cours d'eau, protection des captages, préservation des zones humides et continuités écologiques.",
+   "mesures": [
+    "rohou-mei-076"
+   ]
+  },
+  {
+   "sujet": "pollution-eau-sols",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Pollueurs-payeurs",
+   "position": "Faire payer la dépollution de l'eau par les pollueurs (agriculteurs et industriels) et combattre l'impact de l'élevage intensif.",
+   "mesures": [
+    "tinland-republique-citoyenne-154",
+    "tinland-republique-citoyenne-134"
+   ]
+  }
+ ]
+}

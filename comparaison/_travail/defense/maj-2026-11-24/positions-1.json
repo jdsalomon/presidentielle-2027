@@ -1,0 +1,279 @@
+{
+ "positions": [
+  {
+   "sujet": "budget-defense",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Augmenter l'effort de défense",
+   "position": "Cazeneuve veut réarmer à proportion de la menace et rendre aux forces les moyens qui leur manquent.",
+   "mesures": [
+    "cazeneuve-la-convention-102",
+    "cazeneuve-la-convention-103"
+   ]
+  },
+  {
+   "sujet": "budget-defense",
+   "candidat": "attal-renaissance",
+   "valeur": "Augmenter l'effort de défense",
+   "position": "Attal fait de la défense l'une des trois priorités du mandat, veut poursuivre et amplifier le réarmement en augmentant les moyens, et exclut les Armées de la baisse des effectifs de l'État.",
+   "mesures": [
+    "attal-renaissance-003",
+    "attal-renaissance-014",
+    "attal-renaissance-187"
+   ]
+  },
+  {
+   "sujet": "budget-defense",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Programmation pluriannuelle",
+   "position": "Villepin veut pérenniser l'effort de la LPM actuelle et préparer la LPM 2031-2036 visant 3,5 % du PIB pour la défense, sous condition de croissance et de sincérité des comptes publics.",
+   "mesures": [
+    "villepin-la-france-humaniste-052"
+   ]
+  },
+  {
+   "sujet": "otan",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Maintenir l'OTAN",
+   "position": "Cazeneuve veut rester dans l'OTAN sans rien y abdiquer, tout en contribuant à l'Europe de la défense sans prétendre s'y substituer.",
+   "mesures": [
+    "cazeneuve-la-convention-106"
+   ]
+  },
+  {
+   "sujet": "otan",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Réformer l'OTAN",
+   "position": "Villepin veut réformer l'OTAN pour y inscrire un pilier de défense européen, membre immédiat de l'Alliance, dans le cadre d'un état-major européen, avec une interopérabilité de maîtrise strictement européenne pour toute mission sur le sol européen.",
+   "mesures": [
+    "villepin-la-france-humaniste-097"
+   ]
+  },
+  {
+   "sujet": "livre-blanc-lpm",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Nouvelle LPM",
+   "position": "Villepin veut pérenniser l'effort de la LPM en cours et préparer la LPM 2031-2036, visant 3,5 % du PIB consacrés à la défense.",
+   "mesures": [
+    "villepin-la-france-humaniste-052"
+   ]
+  },
+  {
+   "sujet": "defense-europeenne",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Défense européenne à géométrie variable",
+   "position": "Cazeneuve veut contribuer à l'Europe de la défense sans prétendre s'y substituer à l'OTAN, doter l'Europe d'une défense crédible et coordonner la protection antimissile du continent.",
+   "mesures": [
+    "cazeneuve-la-convention-106",
+    "cazeneuve-la-convention-108",
+    "cazeneuve-la-convention-117"
+   ]
+  },
+  {
+   "sujet": "defense-europeenne",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Défense européenne intégrée",
+   "position": "Villepin propose un Pacte de souveraineté créant un conseil de sécurité européen avec cinq pays (Allemagne, Espagne, Italie, Pologne et France) et un pilier de défense européen dans l'OTAN, avec état-major européen.",
+   "mesures": [
+    "villepin-la-france-humaniste-096",
+    "villepin-la-france-humaniste-097"
+   ]
+  },
+  {
+   "sujet": "dissuasion-europe",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Extension conditionnelle",
+   "position": "Cazeneuve veut engager une réflexion sur l'apport de la dissuasion à l'architecture européenne de sécurité, y compris avec le Royaume-Uni.",
+   "mesures": [
+    "cazeneuve-la-convention-107"
+   ]
+  },
+  {
+   "sujet": "dissuasion-europe",
+   "candidat": "attal-renaissance",
+   "valeur": "Étendre la dissuasion à l'Europe",
+   "position": "Attal veut faire de la dissuasion un outil de puissance via la dissuasion avancée et étendre le parapluie nucléaire français pour protéger l'Europe, la dissuasion restant exclusivement française et couvrant ce que la France décide de couvrir.",
+   "mesures": [
+    "attal-renaissance-016",
+    "attal-renaissance-199"
+   ]
+  },
+  {
+   "sujet": "service-national",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Service militaire volontaire",
+   "position": "Villepin veut porter le service militaire volontaire de 1 600 à 5 000 places et développer les réserves pour renforcer le lien Armée-Nation.",
+   "mesures": [
+    "villepin-la-france-humaniste-054"
+   ]
+  },
+  {
+   "sujet": "reserve-garde-nationale",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Réserve renforcée",
+   "position": "Cazeneuve veut créer une réserve citoyenne plus ambitieuse, ouverte à davantage de Français, sans militariser la société.",
+   "mesures": [
+    "cazeneuve-la-convention-109"
+   ]
+  },
+  {
+   "sujet": "reserve-garde-nationale",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Réserve renforcée",
+   "position": "Villepin veut développer les réserves opérationnelles et créer une Réserve citoyenne nationale locale ouverte à tous, avec trois journées annuelles de découverte des réserves pour les jeunes et un registre communal de compétences.",
+   "mesures": [
+    "villepin-la-france-humaniste-054",
+    "villepin-la-france-humaniste-167",
+    "villepin-la-france-humaniste-189"
+   ]
+  },
+  {
+   "sujet": "production-armement-souverain",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Relocaliser et maîtriser la production",
+   "position": "Cazeneuve veut consolider l'industrie de défense.",
+   "mesures": [
+    "cazeneuve-la-convention-104"
+   ]
+  },
+  {
+   "sujet": "production-armement-souverain",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Technologies de rupture souveraines",
+   "position": "Villepin veut consolider les filières de défense (chaînes de valeur, IA, biotechnologies, donnée souveraine, champions européens), avec un financement discrétionnaire de l'innovation de rupture auprès de la DGA pour une filière drones, et une DARPA européenne.",
+   "mesures": [
+    "villepin-la-france-humaniste-053",
+    "villepin-la-france-humaniste-098"
+   ]
+  },
+  {
+   "sujet": "preference-europeenne-achats",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Préférence nationale et européenne",
+   "position": "Cazeneuve veut planifier les coopérations européennes de défense avec préférence aux productions nationales et continentales.",
+   "mesures": [
+    "cazeneuve-la-convention-105"
+   ]
+  },
+  {
+   "sujet": "cooperations-programmes-europeens",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Relancer les coopérations européennes",
+   "position": "Cazeneuve veut planifier les coopérations européennes de défense, avec préférence aux productions nationales et continentales.",
+   "mesures": [
+    "cazeneuve-la-convention-105"
+   ]
+  },
+  {
+   "sujet": "exportations-armes",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Interdire les armes létales autonomes",
+   "position": "Villepin veut porter, dans le cadre de la Convention sur certaines armes classiques, un projet collectif d'interdiction de l'utilisation et du commerce des systèmes d'armements létaux autonomes, et encadrer strictement les autres.",
+   "mesures": [
+    "villepin-la-france-humaniste-108"
+   ]
+  },
+  {
+   "sujet": "format-armees-equipements",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Modernisation des armées",
+   "position": "Cazeneuve veut rendre aux forces les moyens qui leur manquent.",
+   "mesures": [
+    "cazeneuve-la-convention-103"
+   ]
+  },
+  {
+   "sujet": "format-armees-equipements",
+   "candidat": "attal-renaissance",
+   "valeur": "Modernisation des armées",
+   "position": "Attal veut adapter la défense aux guerres d'aujourd'hui et la préparer aux guerres de demain.",
+   "mesures": [
+    "attal-renaissance-200"
+   ]
+  },
+  {
+   "sujet": "drones-robotique-ia-militaire",
+   "candidat": "attal-renaissance",
+   "valeur": "Technologies de rupture souveraines",
+   "position": "Attal veut créer une DARPA européenne pour financer les ruptures technologiques et adapter la défense aux guerres d'aujourd'hui et de demain.",
+   "mesures": [
+    "attal-renaissance-089",
+    "attal-renaissance-200"
+   ]
+  },
+  {
+   "sujet": "drones-robotique-ia-militaire",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Technologies de rupture souveraines",
+   "position": "Villepin veut un financement discrétionnaire de l'innovation de rupture auprès de la DGA, notamment pour une filière de drones, et une DARPA européenne couvrant IA, drones, quantique, spatial, biotech et nanotech.",
+   "mesures": [
+    "villepin-la-france-humaniste-053",
+    "villepin-la-france-humaniste-098"
+   ]
+  },
+  {
+   "sujet": "armes-autonomes-regulation",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Réguler à l'ONU",
+   "position": "Villepin veut porter, dans le cadre de la Convention sur certaines armes classiques, un projet collectif d'interdiction de l'utilisation et du commerce des systèmes d'armements létaux autonomes, interdisant les armes échappant à tout contrôle humain et encadrant strictement les autres.",
+   "mesures": [
+    "villepin-la-france-humaniste-108"
+   ]
+  },
+  {
+   "sujet": "cloud-souverain-donnees",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Données sous contrôle public",
+   "position": "Villepin veut consolider les filières de défense françaises, dont la sécurisation de la donnée souveraine.",
+   "mesures": [
+    "villepin-la-france-humaniste-053"
+   ]
+  },
+  {
+   "sujet": "demilitarisation-espace",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Démilitariser l'espace",
+   "position": "Villepin veut porter un projet de Traité de l'Espace prolongeant l'accord de 1967 : non-militarisation et non-appropriation de l'espace exoatmosphérique et des corps célestes, biens communs de l'humanité.",
+   "mesures": [
+    "villepin-la-france-humaniste-105"
+   ]
+  },
+  {
+   "sujet": "ukraine",
+   "candidat": "attal-renaissance",
+   "valeur": "Soutien militaire accru",
+   "position": "Attal veut continuer sans relâche à soutenir l'Ukraine et saisir les avoirs russes gelés (210 milliards d'euros) pour financer ce soutien et la reconstruction.",
+   "mesures": [
+    "attal-renaissance-015",
+    "attal-renaissance-232"
+   ]
+  },
+  {
+   "sujet": "ukraine",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Soutien militaire accru",
+   "position": "Villepin veut pérenniser le soutien financier et de défense à l'Ukraine via le Conseil de sécurité européen, avec un cadre de rapprochement avec l'UE menant à une adhésion à droits graduels.",
+   "mesures": [
+    "villepin-la-france-humaniste-107"
+   ]
+  },
+  {
+   "sujet": "securite-europeenne-paneuropeenne",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Protection antimissile européenne coordonnée",
+   "position": "Cazeneuve veut coordonner la protection antimissile du continent.",
+   "mesures": [
+    "cazeneuve-la-convention-108"
+   ]
+  },
+  {
+   "sujet": "securite-europeenne-paneuropeenne",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Conseil de sécurité européen",
+   "position": "Villepin propose un Pacte de souveraineté créant un conseil de sécurité européen avec cinq pays, dans le cadre duquel pérenniser le soutien à l'Ukraine et mener à une adhésion à droits graduels.",
+   "mesures": [
+    "villepin-la-france-humaniste-096",
+    "villepin-la-france-humaniste-107"
+   ]
+  }
+ ]
+}

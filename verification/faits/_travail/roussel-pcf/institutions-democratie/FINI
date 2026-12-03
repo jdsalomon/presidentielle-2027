@@ -1,0 +1,19 @@
+Les 5 éléments sont vérifiés dans `f01.jsonl`, et le validateur final ne signale aucune erreur.
+
+| Réf. | Verdict | Résultat |
+|---|---|---|
+| a017 | approximatif | Le RN a gagné des villes moyennes en 2026 (Castres, Carcassonne, Menton, Liévin, Montargis). Je n'ai pas trouvé de gain dans de grandes villes de banlieue. Le chiffre de « près de 70 communes » est celui du parti. |
+| a018 | approximatif | L'abstention dépasse le score de toute liste : 48,51 % aux européennes 2024, 33,29 % au premier tour des législatives 2024, environ 42,8 % aux municipales 2026. Ce n'est pas un parti, et la comparaison mélange inscrits et suffrages exprimés. |
+| a054 | approximatif | Les six candidats de gauche font 31,92 % au premier tour de 2022, d'après mon addition des scores officiels. Le texte ne précise ni l'élection ni le périmètre de la gauche. |
+| a056 | approximatif | Le taux de pauvreté de la Corse est le plus élevé de métropole (20,0 % en 2023, selon l'Insee). Pour les inégalités, le rapport interdécile de 2021 est de 4,4 en Île-de-France contre 3,6 en Corse. |
+| a200 | trompeur | Les cotisations représentent 48,5 % des recettes en 2024 (Sénat), mais le chiffre varie selon le périmètre. Le taux vieillesse est bien fixé par décret (article L241-3). En revanche, la loi de financement de la Sécurité sociale prévoit les recettes par branche (article LO111-3-4) et le Parlement vote cette partie. |
+
+Je n'ai trouvé aucune incohérence ni omission étayée. Je n'ai pas vérifié a072 (le volet scolaire à 8,5 Md€), qui n'était là que comme contexte. Je n'ai donc pas ajouté de fichier d'incohérences.
+
+Deux limites à connaître :
+- Les extraits sur la présidentielle 2022 et l'abstention aux européennes viennent de Toute l'Europe et de franceinfo, qui relaient les chiffres officiels. Je n'ai pas ouvert les pages du Conseil constitutionnel ni du ministère de l'Intérieur.
+- Pour a017, les résultats ville par ville du ministère de l'Intérieur permettraient de trancher.
+
+TERMINÉ 5 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/roussel-pcf/institutions-democratie: 5/5 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

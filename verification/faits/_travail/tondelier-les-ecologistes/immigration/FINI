@@ -1,0 +1,14 @@
+Les trois éléments sont vérifiés et le validateur final donne zéro erreur. Je n'ai trouvé aucune incohérence ni omission à partir de ces trois éléments seuls, donc je n'ai pas créé de dernier fichier. Les lignes sont dans `f01.jsonl`.
+
+- **a084 (« une personne française sur quatre a un grand-parent étranger ») : invérifiable.** Je n'ai trouvé aucun chiffre publié pour l'ensemble de la population.
+  - L'Insee donne 10,2 % des moins de 60 ans (4,8 millions) pour la troisième génération seule, soit les personnes nées de parents non immigrés qui ont un grand-parent immigré.
+  - Un tiers des moins de 60 ans ont un lien à l'immigration sur trois générations, mais ce tiers inclut les immigrés et leurs enfants.
+  - La troisième génération n'est pas mesurable au-delà de 59 ans.
+- **a085 (« pays tiers sûr » adopté en 2026) : exact.** Le règlement 2026/463 a été voté par le Parlement européen le 10 février 2026 et adopté par le Conseil le 23 février. Il s'applique depuis le 12 juin 2026. Une demande peut être jugée irrecevable sans examen au fond, y compris au titre d'un accord avec un pays tiers. Le lien de connexion n'est plus obligatoire, et la notion ne devrait pas être appliquée en France selon Forum réfugiés.
+- **c026 (Agenda de la protection) : approximatif.** La source existe et la citation du candidat est conforme à son objet, mais le titre cité diffère du titre officiel. L'Agenda a été adopté par 109 États en octobre 2015 et il est non contraignant, alors que la mesure vise un cadre juridique international.
+
+Les sources du verdict exact sont des pages de Forum réfugiés et de la représentation de la Commission européenne, pas le règlement lui-même. Pour a085, l'extrait de la Commission est très court. Pour c026, l'extrait vient de la page française de la Platform on Disaster Displacement. Les extraits de l'Insee et de Forum réfugiés sont ceux que WebFetch m'a renvoyés. Je n'ai pas pu les recopier directement depuis les pages.
+
+TERMINÉ 3 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/tondelier-les-ecologistes/immigration: 3/3 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

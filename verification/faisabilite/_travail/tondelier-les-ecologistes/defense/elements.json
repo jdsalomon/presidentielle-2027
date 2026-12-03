@@ -1,0 +1,101 @@
+{
+ "unite": "tondelier-les-ecologistes/defense",
+ "a_examiner": [
+  {
+   "ref": "defense/defense-europeenne",
+   "position": "Commandement militaire intégré européen sous le Conseil de l'UE sans mobilisation directe des armées nationales ; préciser la solidarité en cas d'attaque ; renforcer partenariats (brigade franco-allemande, Weimar)."
+  },
+  {
+   "ref": "defense/dissuasion-maintien",
+   "position": "Conserver la décision d'emploi sans délégation, limiter les ogives au strict nécessaire en transparence et associer le Parlement à la doctrine."
+  },
+  {
+   "ref": "defense/ukraine",
+   "position": "Soutien militaire (frappe longue portée, antiaérien, formation, renseignement), financement du fonds bilatéral et de la FEP, garanties de sécurité via la Coalition des volontaires, soutien à l'intégrité territoriale de 1991."
+  },
+  {
+   "ref": "defense/condition-militaire",
+   "position": "Moderniser le quotidien des personnels (féminisation, rénovation du bâti, prévention des troubles psychiques, accompagnement des blessés), parité aux postes élevés et lutte contre les violences sexuelles en conflit."
+  },
+  {
+   "ref": "defense/format-armees-equipements",
+   "position": "Préparer l'armée à la haute intensité en complémentarité européenne (artillerie, blindés, drones, une division professionnelle et une de réservistes), renforcer la Marine et la logistique."
+  },
+  {
+   "ref": "defense/afrique-bases-accords",
+   "position": "Transparence sur la présence militaire en Afrique, en révisant si nécessaire les accords de défense."
+  },
+  {
+   "ref": "defense/armee-securite-interieure",
+   "position": "Supprimer ou faire évoluer des opérations comme Sentinelle selon l'évolution des menaces."
+  },
+  {
+   "ref": "defense/marine-espaces-maritimes",
+   "position": "Marine renforcée en Europe et Indo-Pacifique, respect du droit international, moratoire sur l'exploitation minière des fonds marins, arraisonnement de la flotte fantôme russe."
+  },
+  {
+   "ref": "defense/livre-blanc-lpm",
+   "position": "Actualiser le livre blanc et élaborer une nouvelle LPM dans une stratégie globale de défense et de sécurité, avec précision de la solidarité européenne."
+  },
+  {
+   "ref": "defense/dissuasion-europe",
+   "position": "Envisager l'extension de la garantie nucléaire française si les armes américaines quittent l'Europe, sans délégation de la décision d'emploi."
+  },
+  {
+   "ref": "defense/controle-democratique-defense",
+   "position": "Associer le Parlement à la doctrine de dissuasion et créer un Office de contrôle parlementaire ouvrant les données et validant les exportations."
+  },
+  {
+   "ref": "defense/cooperations-programmes-europeens",
+   "position": "Paquet de partenariats stratégiques (brigade franco-allemande, Camo, Weimar) et Coordination industrielle et technologique de défense européenne avec chef de file, sur le modèle de Thundart."
+  },
+  {
+   "ref": "defense/exportations-armes",
+   "position": "Office de contrôle parlementaire validant les exportations hors UE et OTAN, interdiction vers les pays violant le droit humanitaire, embargo sur le Soudan."
+  },
+  {
+   "ref": "defense/cloud-souverain-donnees",
+   "position": "Héberger les données sensibles sur des data centers en France détenus et gérés par des acteurs européens, clouds industriels sécurisés, câbles souverains."
+  },
+  {
+   "ref": "defense/conflits-regionaux",
+   "position": "Embargo sur les armes pour le Soudan et pression sur les acteurs extérieurs ; défense de la souveraineté du Liban et de la Syrie et protection des 700 Français casques bleus."
+  },
+  {
+   "ref": "defense/renseignement",
+   "position": "Accroître la coopération européenne en renseignement et mettre fin à la dépendance aux outils américains."
+  },
+  {
+   "ref": "defense/indo-pacifique-asie",
+   "position": "Marine capable de protéger en Indo-Pacifique et soutien politique et diplomatique à Taïwan face aux remises en cause du statu quo."
+  },
+  {
+   "ref": "defense/desarmement-nucleaire",
+   "position": "Initiative de désarmement multilatéral avec le Royaume-Uni sur la base de l'article VI du TNP, TIAN comme observateur, défense du droit humanitaire et relance des négociations sur le nucléaire iranien."
+  },
+  {
+   "ref": "defense/embargo-armes-israel",
+   "position": "Embargo sur les armes et matériels à double emploi vers Israël, en application du TCA, et rapport de force tant qu'il n'y a pas de processus de paix."
+  },
+  {
+   "ref": "defense/armes-autonomes-regulation",
+   "position": "Préserver la doctrine de responsabilité humaine, refuser l'autonomie technologique dans la guerre et n'autoriser les décisions assistées par IA que pour des personnels formés."
+  },
+  {
+   "ref": "defense/guerre-informationnelle-hybride",
+   "position": "Stratégie de résistance militaire et résilience civile (désinformation, sabotage, cyberattaques), interdictions ciblées et relais dans la société civile."
+  },
+  {
+   "ref": "defense/essais-nucleaires-polynesie",
+   "position": "Plan de dépollution et d'indemnisation des victimes des essais en Polynésie, et soutien à l'adaptation au réchauffement."
+  },
+  {
+   "ref": "defense/demilitarisation-espace",
+   "position": "Politique spatiale européenne assurant la démilitarisation, avec révision du Traité de l'espace extra-atmosphérique et critères de durabilité."
+  },
+  {
+   "ref": "defense/defense-ecologie",
+   "position": "Conditionner une partie des aides publiques à l'industrie de défense à des objectifs vérifiables de réduction de l'empreinte carbone et de reconversion des emplois."
+  }
+ ]
+}

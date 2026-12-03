@@ -1,0 +1,34 @@
+J'ai vérifié les 13 éléments du thème « sante » pour Éric Zemmour et relevé 5 incohérences ou omissions. Le validateur ne signale aucune erreur sur l'ensemble des fichiers.
+
+Les trois fichiers sont `f01.jsonl` (10 éléments), `f02.jsonl` (3 éléments) et `f03.jsonl` (incohérences et omissions), dans `verification/faits/_travail/zemmour-reconquete/sante/`.
+
+**Verdicts**
+- **Exact (1) :** a026. Les trois constats (maternités, soins palliatifs, médecins) sont confirmés.
+- **Approximatif (9) :**
+  - a027 : 6,3 millions d'adultes sans médecin traitant en 2025, mais la part est stable.
+  - a028 : environ 3 900 signalements de ruptures par an, stables depuis 2024.
+  - a030 : les fermetures de services d'urgence sont documentées, pas leur extension au week-end.
+  - a031 : le chiffre de 96 % vient d'une enquête privée de 2023.
+  - a033 : la lourdeur administrative est la première plainte déclarée (55 %).
+  - a034 : les faits sont exacts, mais « volontairement » est une qualification.
+  - a035 : les fermetures de services sont attestées, pas celles d'hôpitaux entiers.
+  - a038 : 2,0 % renoncent aux soins médicaux pour raisons financières, 5,2 % aux soins dentaires.
+  - 011 : le coût de fonctionnement des ARS date de 2013, environ 0,6 Md€.
+- **Trompeur (1) :** a029. La vente de 50 % d'Opella date de 2024-2025, et le tract est d'octobre 2026, pas « quelques semaines » après.
+- **Invérifiable (1) :** a032. Je n'ai trouvé aucune source pour les 57 % de soignants touchés par la dépression ou le burn-out.
+- **Surestime (1) :** c002. Les crédits que j'ai trouvés pour ces organismes donnent au plus 8 à 9 Md€, et la ligne Anah à 6 Md€ dépasse ses crédits de paiement (2 Md€ en 2025, 1,5 Md€ prévus en 2026).
+
+**Incohérences et omissions**
+- Pour les mêmes mesures, le tract annonce 8 à 12 Md€ alors que les lignes du plan budget2027.fr totalisent environ 15,5 Md€.
+- Le coût ou l'économie de l'aide médicale d'État varie selon le document : 1,2, 1 ou 1,3 Md€.
+- Les subventions aux syndicats, à la presse et aux associations sont chiffrées 16 Md€ dans le tract, contre 1,3 à 2,3 Md€ dans le plan. L'aide au développement est à 15 Md€ dans le tract et 14 Md€ dans le plan.
+- Omission : aucune des mesures de dépense du tract santé n'a de coût dans les chiffrages d'ensemble. Ce sont les 1 000 médecins salariés, les 40 000 recrutements hospitaliers, la réouverture de services et la relocalisation de médicaments.
+- La suppression des ARS est incompatible avec la réouverture de services de proximité, car aucun document n'indique qui reprendrait leurs missions.
+
+**Limites**
+- Je n'ai pas pu lire les PDF de la DREES (numerus clausus, maternités, renoncement aux soins). Mes extraits viennent donc de pages HTML équivalentes (franceinfo, Wikipédia, Direction de la Sécurité sociale).
+- Les budgets de l'Anah, de l'Ademe et de France Travail sont ceux du projet de loi de finances 2026, pas ceux de la loi votée.
+
+TERMINÉ 13 éléments vérifiés, 5 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/zemmour-reconquete/sante: 13/13 éléments vérifiés, 5 incohérence(s), 0 erreur(s)

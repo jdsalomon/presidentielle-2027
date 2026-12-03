@@ -1,0 +1,17 @@
+{
+ "unite": "arthaud-lutte-ouvriere/protection-sociale",
+ "a_examiner": [
+  {
+   "ref": "protection-sociale/garantie-emploi",
+   "position": "Répartir le travail entre tous sans perte de salaire, en recensant les besoins d'embauche."
+  },
+  {
+   "ref": "protection-sociale/indexation",
+   "position": "Augmentation massive (300, 400, 500 €) et indexation des salaires, allocations et pensions sur la hausse réelle des prix."
+  },
+  {
+   "ref": "protection-sociale/salaires",
+   "position": "Augmentation massive (300, 400, 500 €) des salaires, allocations et pensions, indexées sur la hausse réelle des prix."
+  }
+ ]
+}

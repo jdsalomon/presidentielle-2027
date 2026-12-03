@@ -1,0 +1,77 @@
+{
+ "unite": "branco-les-ruches/famille-enfance",
+ "a_examiner": [
+  {
+   "ref": "famille-enfance/ecole-scolarite",
+   "position": "Simplifie les conditions de l'instruction en famille et présente chaque année aux parents le déroulement de l'année scolaire, les programmes et les méthodes."
+  },
+  {
+   "ref": "famille-enfance/service-national",
+   "position": "Instaure un service d'État annuel, civil et militaire, universel, soumis à référendum, avec réserves obligatoires (durées variables selon les pages du programme)."
+  },
+  {
+   "ref": "famille-enfance/petite-enfance",
+   "position": "Instaure un droit opposable à la place en crèche et crée un réseau public de structures d'accueil de la petite enfance."
+  },
+  {
+   "ref": "famille-enfance/numerique-enfants",
+   "position": "Interdit la publicité alimentaire sur tous les supports à destination des enfants et adolescents."
+  },
+  {
+   "ref": "famille-enfance/autonomie-financiere-jeunes",
+   "position": "Étend le RSA aux jeunes dès 18 ans, sans condition de ressources mais avec dissociation du foyer fiscal familial. Rétablit la gratuité réelle des études universitaires."
+  },
+  {
+   "ref": "famille-enfance/allocations-familiales",
+   "position": "Fusionne les prestations (AF, PAJE, RSA, AAH, AEEH…) en un système universel garantissant un revenu minimal modulé par l'âge, le handicap et les personnes à charge, avec transfert de droits pour les femmes au foyer."
+  },
+  {
+   "ref": "famille-enfance/emploi-formation-jeunes",
+   "position": "Fixe un objectif d'augmentation de 10 % du taux d'emploi des 15-24 ans."
+  },
+  {
+   "ref": "famille-enfance/loisirs-vacances-sport-culture",
+   "position": "Municipalise les VACAF, ALSH et aides BAFA, supprime le Pass culture et crée un dispositif El Sistema national à la place de Démos."
+  },
+  {
+   "ref": "famille-enfance/gouvernance-protection-enfance",
+   "position": "Met fin à la départementalisation et place l'ASE sous tutelle de l'État, avec commissions citoyennes de contrôle et un préfet délégué par département. Crée un Code de l'enfance et fusionne les structures nationales."
+  },
+  {
+   "ref": "famille-enfance/prevention-violences-enfants",
+   "position": "Crée une plateforme de médecine scolaire et une filière d'infirmières scolaires pour détecter les violences. Rend gratuite la prise en charge psy des victimes de violences sexuelles (cinq ans renouvelables), crée une commission de réparation et informe systématiquement sur le traitement des signalements."
+  },
+  {
+   "ref": "famille-enfance/pedocriminalite-penal",
+   "position": "Adopte une politique nationale avec une filière de renseignement dédiée et une autorisation administrative pour les postes liés à l'enfance. Concentre la lutte contre le proxénétisme sur les filières mineurs, avec présomption de responsabilité pénale, étend Pharos aux violences pédocriminelles."
+  },
+  {
+   "ref": "famille-enfance/controle-honorabilite",
+   "position": "Crée un service d'enquête de personnalité rapide à la PJJ pour les personnes impliquées dans la protection de l'enfance. Impose une autorisation administrative renouvelable et des enquêtes étendues pour tout poste lié à l'enfance."
+  },
+  {
+   "ref": "famille-enfance/sante-enfants-jeunes",
+   "position": "Crée une plateforme de médecine scolaire et une filière d'infirmières scolaires pour détecter violences et troubles. Garantit des soins psy gratuits aux enfants placés ou en mesure éducative et aux victimes de violences sexuelles."
+  },
+  {
+   "ref": "famille-enfance/placement-ase",
+   "position": "Réduit les placements au profit d'une intervention renforcée dans les familles et met l'ASE sous tutelle de l'État. Construit des foyers, fixe un taux d'encadrement maximal et garantit un avocat et des soins psy gratuits pour chaque enfant placé, avec prise en charge jusqu'à 25 ans."
+  },
+  {
+   "ref": "famille-enfance/sortie-ase",
+   "position": "Oblige à la prise en charge socio-économique des enfants placés jusqu'à 25 ans, notamment via des contrats jeune majeur."
+  },
+  {
+   "ref": "famille-enfance/conciliation-aidants-deuil",
+   "position": "Crée un statut de l'aidant, avec contrôle quinquennal par une commission citoyenne tirée au sort."
+  },
+  {
+   "ref": "famille-enfance/violences-femmes",
+   "position": "Étatise les foyers et dispositifs associatifs d'accompagnement des femmes victimes de violences, avec séjours allongés et suivi socio-éducatif renforcé."
+  },
+  {
+   "ref": "famille-enfance/separation-justice-familiale",
+   "position": "Rend gratuites les procédures civiles courantes (divorce, conflit locatif). Réforme la justice aux affaires familiales : audiences enregistrées, formation dès l'ENM, appel devant une instance citoyenne."
+  }
+ ]
+}

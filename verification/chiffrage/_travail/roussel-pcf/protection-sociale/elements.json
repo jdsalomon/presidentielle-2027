@@ -1,0 +1,69 @@
+{
+ "unite": "roussel-pcf/protection-sociale",
+ "a_chiffrer": [
+  {
+   "ref": "roussel-pcf-002",
+   "texte": "[roussel-pcf-002] Étendre les cotisations sociales sur le capital et sur les dividendes — Pour que tous les revenus contribuent au financement de la protection sociale. | incidence estimée : hausse-recettes | où : corpus/2-gauche/roussel-pcf/2026-07-communistes-1094-40e-congres.md, p. 4 (https://assets.nationbuilder.com/pcf/pages/42431/attachments/original/1784125633/document_1094_CommunisteS_40e_Congres.pdf?1784125633) ; corpus/2-gauche/roussel-pcf/2026-07-communistes-1095-40e-congres.md, p. 49 (https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf)"
+  },
+  {
+   "ref": "roussel-pcf-123",
+   "texte": "[roussel-pcf-123] Mettre en œuvre une société adaptée à tous les handicaps — La République doit garantir aux personnes handicapées de vivre dignement et sans entrave dans une société accessible. | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/2026-07-communistes-1095-40e-congres.md, p. 49 (https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf) ; corpus/2-gauche/roussel-pcf/2026-07-communistes-1095-40e-congres.md, p. 38 (https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf)"
+  },
+  {
+   "ref": "roussel-pcf-145",
+   "texte": "[roussel-pcf-145] Garantir un accompagnant (AESH) à chaque enfant en situation de handicap qui en a besoin, dès le jour de la rentrée — Le budget de l’Éducation nationale finance les accompagnants nécessaires, comme les enseignants. En 2025, 48 000 élèves en situation de handicap n’avaient aucun accompagnement d’AESH. | chiffres donnés : 48 000 élèves (reference) | échéance : 2031 | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/2026-10-plan-jeunesse-2027-2032.md, p. 7 (https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf?1791282014) ; corpus/2-gauche/roussel-pcf/2026-10-plan-jeunesse-2027-2032.md, p. 10 (https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf?1791282014)"
+  },
+  {
+   "ref": "roussel-pcf-146",
+   "texte": "[roussel-pcf-146] Donner un statut aux AESH et lancer un plan d’embauche dédié — Le cahier Handicap veut un métier assorti d’une formation, d’un statut et d’une rémunération solide, associé au reste de la communauté éducative. | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/2026-10-plan-jeunesse-2027-2032.md, p. 7 (https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf?1791282014) ; corpus/2-gauche/roussel-pcf/2026-10-plan-jeunesse-2027-2032.md, p. 4 (https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf?1791282014)"
+  },
+  {
+   "ref": "roussel-pcf-156",
+   "texte": "[roussel-pcf-156] Créer un service public de la vie autonome et de l’accompagnement tout au long de la vie pour les personnes handicapées — Pour que les personnes handicapées accèdent à l’ensemble de leurs droits fondamentaux, dont celui à une vie autonome, et à l’ensemble des services publics à égalité. | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-handicap.md, p. 6 (https://assets.nationbuilder.com/pcf/pages/36199/attachments/original/1766073478/document_-_cahier_handicap_ppp.pdf?1766073478)"
+  },
+  {
+   "ref": "roussel-pcf-164",
+   "texte": "[roussel-pcf-164] Remplacer l’AAH par un revenu au niveau du SMIC revalorisé pour les personnes handicapées ne pouvant pas ou peu travailler | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-handicap.md, p. 9 (https://assets.nationbuilder.com/pcf/pages/36199/attachments/original/1766073478/document_-_cahier_handicap_ppp.pdf?1766073478) ; corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 43 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-172",
+   "texte": "[roussel-pcf-172] Mettre en place un véritable contrôle des obligations d’accessibilité par les préfets, y compris l’accessibilité numérique | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-handicap.md, p. 11 (https://assets.nationbuilder.com/pcf/pages/36199/attachments/original/1766073478/document_-_cahier_handicap_ppp.pdf?1766073478)"
+  },
+  {
+   "ref": "roussel-pcf-239",
+   "texte": "[roussel-pcf-239] Revaloriser le montant des APL, prendre en compte l’ensemble des charges dans leur calcul et revoir les plafonds — Pour garantir une couverture réelle des coûts d’habitation. | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 33 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-253",
+   "texte": "[roussel-pcf-253] Lancer un plan de construction d’EHPAD publics, inscrit dans un vrai service public d’accompagnement des personnes en perte d’autonomie | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 39 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-262",
+   "texte": "[roussel-pcf-262] Inciter à des aménagements de qualité d’usage, comme la motorisation des portes d’immeubles | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 43 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-265",
+   "texte": "[roussel-pcf-265] Revaloriser la PCH aménagement du logement et Ma prime adapt — Le texte relève que la PCH aménagement du logement n’a pas augmenté depuis 2006 et que Ma prime adapt est plafonnée à 22 000 euros. | chiffres donnés : 22 000 euros (reference) | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 43 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-322",
+   "texte": "[roussel-pcf-322] Donner à la Sécurité Sociale les moyens humains de jouer son rôle d’accueil et de conseil auprès des assurés et des professionnels de santé, d’apporter un soutien technique à ses instances et pour l’organisation du système de santé | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-securite-sociale.md, p. 13 (https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf?1766073347)"
+  },
+  {
+   "ref": "roussel-pcf-343",
+   "texte": "[roussel-pcf-343] Améliorer l’indemnisation des maladies professionnelles pour aller vers une réparation intégrale du préjudice | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-securite-sociale.md, p. 30 (https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf?1766073347) ; corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-securite-sociale.md, p. 43 (https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf?1766073347)"
+  },
+  {
+   "ref": "roussel-pcf-344",
+   "texte": "[roussel-pcf-344] Intégrer la perte d’autonomie dans la branche maladie de la Sécurité Sociale (opposition à la 5e branche), avec une prise en charge à 100 % de la partie soins — Financement solidaire à 100 % par la Sécurité Sociale, associé au développement de services publics. | chiffres donnés : 100 % (taux) | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-securite-sociale.md, p. 31 (https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf?1766073347) ; corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-securite-sociale.md, p. 43 (https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf?1766073347)"
+  },
+  {
+   "ref": "roussel-pcf-345",
+   "texte": "[roussel-pcf-345] Assurer un financement public de la prise en charge des besoins sociaux en autonomie par l’État, avec une dotation de compensation aux départements indexée sur leur dépense annuelle réelle — Cela suppose une modification du cadre constitutionnel, le remboursement de la dette de l’État aux départements en matière d’APA et de PCH et l’arrêt des réductions de dotations aux collectivités territoriales. | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-securite-sociale.md, p. 32 (https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf?1766073347)"
+  },
+  {
+   "ref": "roussel-pcf-349",
+   "texte": "[roussel-pcf-349] Développer les cotisations sociales contre la fiscalisation, en s’inscrivant dans une dynamique de suppression de la CSG — La CSG (plus de 120 Md€, presque la moitié du financement de la branche maladie) ne peut pas disparaître du jour au lendemain. | chiffres donnés : 120 Md€ (reference) | incidence estimée : hausse-recettes | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-securite-sociale.md, p. 36 (https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf?1766073347)"
+  }
+ ]
+}

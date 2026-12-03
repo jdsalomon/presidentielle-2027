@@ -1,0 +1,10 @@
+Le validateur ne signale plus aucune erreur. Les fichiers a01, a02, a03 et b01 sont écrits. Je termine par le bilan.
+
+TERMINÉ 86 affirmations, 12 chiffrages
+
+- **Pas de chiffrage d'ensemble, aucune source chiffrée :** le programme ne donne aucun chiffrage global au-delà du déficit sous 2,5 % (près de 150 milliards d'économies) et de sa répartition. Hors des 12 lignes de `b01.jsonl`, aucune mesure n'a de coût ni de financement, et aucune n'est étayée par une étude ou un rapport. Aucune affirmation n'a donc de `source_citee`, sauf la BEI dans une ligne de chiffrage (mesure 248). Les « modèles » étrangers (Allemagne, pays du Nord, Sarah's law, AI Growth Zones) sont notés comme des repères, pas comme des sources.
+- **Texte du livret abîmé :** l'OCR de la page 5 (l'édito) est en deux colonnes imbriquées. J'ai cité seulement des fragments tenant sur une seule ligne. Je n'ai pas ouvert les images PDF.
+- **Cas limites :** quelques affirmations proches d'un jugement de valeur (supérieur « machine à frustrations », « plan d'adaptation le plus complet ») sont relevées « dans le doute », conformément aux consignes. J'ai écarté la biographie (Areva) et les slogans.
+- **Pas de rapprochement :** la ligne `source` de la mesure 035 (Sarah's law) n'a pas été créée. J'ai fait de même pour les chiffres déjà présents dans les mesures, sauf quand ils apportaient un financement.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/3-centre/philippe-horizons/p1: 86 affirmations, 12 chiffrages, 0 erreur(s)

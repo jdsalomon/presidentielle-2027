@@ -1,0 +1,49 @@
+{
+ "unite": "philippe-horizons/famille-enfance",
+ "a_chiffrer": [
+  {
+   "ref": "philippe-horizons-038",
+   "texte": "[philippe-horizons-038] Créer une Inspection nationale de l'enfance contrôlant tous les lieux accueillant des mineurs au moins tous les trois ans — Avec le pouvoir de fermer ceux qui ne protègent pas les enfants. | chiffres donnés : tous les trois ans contrôle (duree) ; tous les six ans contrôle (reference) | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 14 ; corpus/3-centre/philippe-horizons/themes/protection-de-l-enfance.md (https://www.edouardphilippe.fr/programme/protection-de-l-enfance)"
+  },
+  {
+   "ref": "philippe-horizons-039",
+   "texte": "[philippe-horizons-039] Déployer partout les certificats d'honorabilité dans le périscolaire | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 14 ; corpus/3-centre/philippe-horizons/themes/protection-de-l-enfance.md (https://www.edouardphilippe.fr/programme/protection-de-l-enfance)"
+  },
+  {
+   "ref": "philippe-horizons-040",
+   "texte": "[philippe-horizons-040] Former massivement les encadrants du périscolaire | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 14 ; corpus/3-centre/philippe-horizons/themes/protection-de-l-enfance.md (https://www.edouardphilippe.fr/programme/protection-de-l-enfance)"
+  },
+  {
+   "ref": "philippe-horizons-041",
+   "texte": "[philippe-horizons-041] Imposer la présence d'un responsable formé à la protection des enfants pendant chaque temps périscolaire | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 14 ; corpus/3-centre/philippe-horizons/themes/protection-de-l-enfance.md (https://www.edouardphilippe.fr/programme/protection-de-l-enfance)"
+  },
+  {
+   "ref": "philippe-horizons-184",
+   "texte": "[philippe-horizons-184] Verser une allocation familiale de 350 € par mois dès le premier enfant — 350 € pour les plus modestes, dégressive avec le revenu. | chiffres donnés : 350 € euros par mois (montant) | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 7 ; corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 31"
+  },
+  {
+   "ref": "philippe-horizons-186",
+   "texte": "[philippe-horizons-186] Supprimer l'impôt sur le revenu des classes moyennes pendant les trois premières années de l'enfant — Concerne les ménages des classes moyennes, du 4e au 6e décile et au début du 7e. | chiffres donnés : trois premières années de l'enfant (duree) | incidence estimée : baisse-recettes | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 7 ; corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 31"
+  },
+  {
+   "ref": "philippe-horizons-187",
+   "texte": "[philippe-horizons-187] Accorder aux familles plus aisées qui travaillent une réduction d'impôt de 3 000 € par an pendant les trois premières années de l'enfant | chiffres donnés : 3 000 € euros par an (montant) | incidence estimée : baisse-recettes | où : corpus/3-centre/philippe-horizons/themes/famille.md (https://www.edouardphilippe.fr/programme/famille)"
+  },
+  {
+   "ref": "philippe-horizons-188",
+   "texte": "[philippe-horizons-188] Lancer un plan Marshall pour la garde d'enfants — Pour que chaque Français ait accès à une solution de garde accessible près de chez lui. | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 31 ; corpus/3-centre/philippe-horizons/themes/famille.md (https://www.edouardphilippe.fr/programme/famille)"
+  },
+  {
+   "ref": "philippe-horizons-189",
+   "texte": "[philippe-horizons-189] Créer le temps partiel parental — Le parent, mère ou père, qui reprend le travail après un congé parental travaille à 80 % en étant payé 100 % pendant deux mois. | chiffres donnés : 80 % temps de travail (cible) ; 100 % rémunération (cible) ; deux mois durée (duree) | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 31 ; corpus/3-centre/philippe-horizons/themes/famille.md (https://www.edouardphilippe.fr/programme/famille)"
+  },
+  {
+   "ref": "philippe-horizons-190",
+   "texte": "[philippe-horizons-190] Doubler les plafonds de donation aux enfants et aux petits-enfants pendant les trois premières années du quinquennat — Pour aider les jeunes générations au moment où elles en ont le plus besoin. | chiffres donnés : doublés plafonds de donation (cible) | échéance : pendant les trois premières années du quinquennat | incidence estimée : baisse-recettes | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 31 ; corpus/3-centre/philippe-horizons/themes/famille.md (https://www.edouardphilippe.fr/programme/famille)"
+  },
+  {
+   "ref": "philippe-horizons-191",
+   "texte": "[philippe-horizons-191] Aligner les plafonds de donation entre les enfants et les petits-enfants | incidence estimée : baisse-recettes | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 31"
+  }
+ ]
+}

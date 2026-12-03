@@ -1,0 +1,24 @@
+J'ai écrit `e01.jsonl` avec les 10 mesures dans le dossier de travail, et le validateur ne signale aucune erreur.
+
+Seules 5 mesures sont chiffrées. Les 5 autres sont marquées `inestimable`, faute de public, de prestation ou d'enveloppe précisés.
+
+| Mesure | Fourchette (Md€/an) | Méthode et confiance |
+|---|---|---|
+| 154, crédits de l'IAE rétablis dès 2028 | 0,2 à 0,3 | Calcul à partir des amendements au PLF 2026, qui relèvent la sous-action IAE de 208 M€ pour revenir au niveau de 2024. Confiance moyenne. |
+| 158, PCH sans barrière d'âge | 1,8 à 3,6 | Estimation officielle de la Cour des comptes (décembre 2025) : l'alignement des bénéficiaires de l'APA sur la PCH coûterait 3,6 Md€. Confiance moyenne. |
+| 159, accessibilité des bâtiments publics | 0,06 à 0,4 | Calcul sur le fonds territorial d'accessibilité et sur l'étude d'impact de 2014. Confiance faible. |
+| 173, 100 000 places d'EHPAD | 0,4 à 0,9 | Calcul : 100 000 places × 85 000 € de construction par place, lissé sur dix ans. Confiance faible. |
+| 182, sécurité sociale professionnelle et revenu de transition | 1,3 à 3,9 | Calcul à partir du coût de l'ARE-F (allocation chômage en formation, environ 13 000 € par personne et par an). Confiance faible. |
+
+Les 5 mesures inestimables sont 149 (référent personnel), 150 (aidants), 151 (équipes territoriales), 153 (loi-cadre contre la pauvreté) et 201 (résilience civique). La 153 est aussi marquée `doublon_de` la 151.
+
+Limites des chiffres, indiquées dans les champs `hypotheses` :
+- **158, PCH :** la borne basse de 1,8 Md€ est mon hypothèse (la moitié du chiffre de la Cour), pas un chiffre de la Cour. Je n'ai pas pu lire le PDF de la Cour. L'extrait de 3,6 Md€ vient d'un article de presse qui reprend le rapport. La prestation pour les enfants n'est pas comptée.
+- **159, accessibilité :** le chiffre de 3,6 Md€ pour l'État date d'une étude d'impact de 2014. Je l'ai repris d'un résumé de recherche, car le PDF est illisible. Les collectivités ne sont pas comptées.
+- **173, EHPAD :** seule la construction est comptée, pas le fonctionnement des places créées. Le coût de fonctionnement moyen par place est de 54 684 € par an d'après la CNSA, mais je ne l'ai pas intégré au calcul.
+- **182, revenu de transition :** le nombre de reconversions supplémentaires (100 000 à 300 000 par an) est mon hypothèse, pas une donnée du candidat.
+- **154, IAE :** je n'ai pas retrouvé le montant définitif voté pour 2026. Le calcul suppose que le PLF 2026 a été adopté tel que proposé.
+
+TERMINÉ 5 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/villepin-la-france-humaniste/protection-sociale: 10/10 mesures chiffrées, 0 erreur(s)

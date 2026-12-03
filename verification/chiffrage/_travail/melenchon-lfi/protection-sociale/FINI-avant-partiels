@@ -1,0 +1,24 @@
+Les 29 mesures sont écrites dans `e01.jsonl`, `e02.jsonl` et `e03.jsonl`, et la validation finale passe avec zéro erreur. Plusieurs extraits de source n'ont pas été relus sur la page elle-même (détail plus bas).
+
+- **Chiffrées (14) :**
+  - Garantie d'autonomie (293) : 17 à 25 Md€, après déduction des 9,5 Md€ déjà chiffrés par le candidat pour les jeunes.
+  - Arrêt maladie à 100 % et fin des jours de carence (343) : 7 à 15 Md€.
+  - Sécurité sociale funéraire (346) : 2,8 à 3,3 Md€.
+  - AAH au SMIC (391) : 8 à 11 Md€.
+  - ASPA au seuil de pauvreté (1096) : 2,5 à 4,5 Md€.
+  - Non-recours aux droits (1105) : 6 à 10 Md€.
+  - Service public de la dépendance (380) : 6,2 à 9,2 Md€, d'après le rapport Libault de 2019.
+  - Indemnisation dès le premier jour (318) : 0,6 à 1,0 Md€.
+  - Places en EHPAD publics (382) : 1 à 2 Md€ par an, hors investissement immobilier.
+  - ASF (410) : 0,5 à 1,5 Md€.
+  - MDPH (394) : 0,1 à 0,2 Md€.
+- **Rattachées à une autre mesure (`doublon_de`) :** 061, 235, 299, 381, 383, 387, 1106, 1107, 1110, 1158 et 1185. Leur coût est compté dans la mesure de référence, sans montant propre.
+- **Inestimables (`inestimable`) :** 295 (tranche gratuite d'énergie), 320, 321, 385, 390, 405 et 1121. Dans chaque ligne, le champ `calcul` dit quelle précision manque.
+
+- **Confiance :** elle est « faible » presque partout, car les montants unitaires et les hausses ne sont pas précisés par le candidat. Seules 380 et 391 sont en « moyenne ».
+- **Extraits non relus à la source :** pour la dépense d'ASF (CNAF), le non-recours (DREES DD92, ADCF) et les 754 000 bénéficiaires du minimum vieillesse (fiche DREES), je n'ai pas pu relire la page. Les PDF étaient illisibles ou je n'ai repris que le résumé de la recherche. Ces extraits sont à revérifier.
+- **Sources de presse :** le prix moyen des obsèques (Boursorama) et le chiffre d'indemnités journalières 2025 (Echos Plus) viennent de la presse. Le calcul 346 s'appuie aussi sur une donnée officielle (Insee, 647 818 décès).
+
+TERMINÉ 29 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/melenchon-lfi/protection-sociale: 29/29 mesures chiffrées, 0 erreur(s)

@@ -1,0 +1,73 @@
+{
+ "unite": "roussel-pcf/protection-sociale",
+ "a_examiner": [
+  {
+   "ref": "protection-sociale/remboursement-soins",
+   "position": "Prise en charge à 100 % des soins prescrits, y compris la perte d'autonomie et la santé mentale, abandon des complémentaires onéreuses, tiers payant généralisé, fin des dépassements d'honoraires."
+  },
+  {
+   "ref": "protection-sociale/garantie-emploi",
+   "position": "Sécurité emploi-formation alternant emploi et formation avec continuité de revenus ; droit au maintien dans l'emploi avec rémunération et qualification équivalentes."
+  },
+  {
+   "ref": "protection-sociale/handicap-droits",
+   "position": "Service public de la vie autonome, définition du handicap alignée sur la Convention de l'ONU, convention citoyenne des personnes handicapées, réforme du CNCPH."
+  },
+  {
+   "ref": "protection-sociale/financement-secu",
+   "position": "Cotisations sur capital et dividendes, contribution de 30,95 % sur les revenus financiers (183 Md€), suppression progressive de la CSG et des exonérations patronales, modulation des taux, fin de l'ONDAM."
+  },
+  {
+   "ref": "protection-sociale/politique-familiale",
+   "position": "Politique familiale universelle, allocation dès le premier enfant et hausse pour le deuxième."
+  },
+  {
+   "ref": "protection-sociale/logement-aides",
+   "position": "Logement à 20 % des revenus, revalorisation des APL, moratoire sur les expulsions et sur les hausses de loyers, garantie universelle des loyers, relogement avant expulsion."
+  },
+  {
+   "ref": "protection-sociale/hebergement-urgence",
+   "position": "Grand plan de places d'hébergement d'urgence et 15 000 places par an en pensions de famille."
+  },
+  {
+   "ref": "protection-sociale/scolarite-handicap",
+   "position": "Un AESH pour chaque enfant qui en a besoin dès la rentrée, statut et plan d'embauche, médico-social intégré à l'Éducation nationale, effectifs réduits, accès inconditionnel."
+  },
+  {
+   "ref": "protection-sociale/energie-eau",
+   "position": "Interdire les coupures d'eau et d'énergie pour les personnes en difficulté."
+  },
+  {
+   "ref": "protection-sociale/hebergement-aines",
+   "position": "Plan de construction d'EHPAD publics, EHPAD soustraits à la privatisation, grille tarifaire plafonnée, normes, statut des personnels, foyers d'autonomie HLM."
+  },
+  {
+   "ref": "protection-sociale/aah",
+   "position": "Remplacer l'AAH par un revenu au niveau du SMIC revalorisé pour les personnes ne pouvant pas ou peu travailler."
+  },
+  {
+   "ref": "protection-sociale/accessibilite",
+   "position": "Accessibilité inscrite dans la Constitution, abrogation de la loi ELAN et de l'ordonnance de 2014, 100 % de logements neufs accessibles, aides conditionnées, sanctions significatives, programmation de l'accessibilité des transports, contrôles par les préfets."
+  },
+  {
+   "ref": "protection-sociale/statuts-protection",
+   "position": "Accès à un vrai contrat de travail pour les livreurs des plateformes."
+  },
+  {
+   "ref": "protection-sociale/gouvernance-secu",
+   "position": "Rétablir les élections aux conseils d'administration, fin du paritarisme, démocratie participative, moyens humains accrus et rôle social des mutuelles."
+  },
+  {
+   "ref": "protection-sociale/dependance-organisation",
+   "position": "Intégrer la perte d'autonomie dans la branche maladie avec soins pris en charge à 100 % (contre la 5e branche), plan d'EHPAD publics, financement par l'État avec dotation indexée aux départements."
+  },
+  {
+   "ref": "protection-sociale/emploi-handicap",
+   "position": "Durcir les obligations des employeurs (quota de 6 %, autour de 3,5 % aujourd'hui) avec sanctions accrues et accompagnement des PME, aides conditionnées, statut de salarié plein pour les ESAT."
+  },
+  {
+   "ref": "protection-sociale/maladies-pro",
+   "position": "Recensement centralisé, meilleure reconnaissance des maladies professionnelles, indemnisation vers la réparation intégrale du préjudice."
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "unite": "mikolajczak-equinoxe/transports",
+ "a_examiner": [
+  {
+   "ref": "transports/autoroutes",
+   "position": "Taxe sur les autoroutes concédées et les grands aéroports, de 4,6 % à 12,2 % selon la rentabilité (0,8 Md€ de recettes en 2027)."
+  },
+  {
+   "ref": "transports/reseau-ferroviaire",
+   "position": "Accélérer la régénération des lignes, notamment de desserte fine (0,4 Md€), et investir dans les nœuds ferroviaires et RER métropolitains (0,25 Md€), en 2027."
+  },
+  {
+   "ref": "transports/fret-report-modal",
+   "position": "Investir dans les installations de fret ferroviaire (0,15 Md€) et augmenter l'aide au wagon isolé (0,05 Md€), en 2027."
+  },
+  {
+   "ref": "transports/transports-locaux",
+   "position": "Investir dans les nœuds ferroviaires cruciaux et les RER métropolitains (0,25 Md€, 2027)."
+  },
+  {
+   "ref": "transports/fiscalite-carburants",
+   "position": "Mettre fin progressivement aux tarifs réduits sur le gazole non routier hors agriculture (0,3 Md€ de recettes en 2027)."
+  },
+  {
+   "ref": "transports/voiture-electrique",
+   "position": "Ajouter 75 000 à 120 000 voitures en leasing social (1 Md€), réservé aux voitures fabriquées en France, avec option d'achat à la fin, en 2027."
+  },
+  {
+   "ref": "transports/industrie-auto",
+   "position": "Réserver le leasing social aux voitures fabriquées en France (ou dans l'UE pour les batteries), en 2027."
+  },
+  {
+   "ref": "transports/amenagement",
+   "position": "Garantir à l'horizon 2040 que chaque pays dispose d'un réseau hospitalier et d'urgence, d'une gare connectée et d'un pôle universitaire."
+  },
+  {
+   "ref": "transports/maritime-ports",
+   "position": "Prolonger en 2027 la contribution exceptionnelle sur les grands armateurs (0,3 Md€), affectée aux infrastructures de transport."
+  },
+  {
+   "ref": "transports/fiscalite-vehicules",
+   "position": "Abaisser le seuil du malus au poids de 1 500 à 1 400 kg (0,4 Md€ de recettes en 2027)."
+  },
+  {
+   "ref": "transports/fiscalite-aerien",
+   "position": "Taxe sur les billets d'avion selon classe et distance (3 Md€, exception outre-mer), TVA au taux normal sur les billets (0,3 Md€) et taxe sur les grands aéroports, en 2027."
+  },
+  {
+   "ref": "transports/grande-vitesse-intercites",
+   "position": "Projet « Nouveau Corail » de relance des trains d'équilibre du territoire, avec production en série (0,15 Md€, 2027)."
+  }
+ ]
+}

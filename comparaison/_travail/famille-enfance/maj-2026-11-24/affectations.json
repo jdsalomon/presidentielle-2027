@@ -1,0 +1,392 @@
+{
+ "nouveaux_sujets": [
+  {
+   "slug": "handicap-enfants",
+   "question": "Quel soutien financier et d'accompagnement pour les enfants en situation de handicap et leurs familles (prestation de compensation, aides) ?",
+   "description": "Prestations et dispositifs dédiés aux enfants en situation de handicap, notamment la prestation de compensation du handicap et son adaptation à l'enfance."
+  }
+ ],
+ "affectations": [
+  {
+   "id": "cazeneuve-la-convention-003",
+   "sujets": [
+    "controle-honorabilite"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-004",
+   "sujets": [
+    "petite-enfance"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-005",
+   "sujets": [
+    "controle-honorabilite",
+    "gouvernance-protection-enfance"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-006",
+   "sujets": [
+    "prevention-violences-enfants"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-007",
+   "sujets": [
+    "prevention-violences-enfants",
+    "pedocriminalite-penal"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-008",
+   "sujets": [
+    "pedocriminalite-penal"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-009",
+   "sujets": [
+    "pedocriminalite-penal"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-015",
+   "sujets": [
+    "sante-enfants-jeunes"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-093",
+   "sujets": [
+    "pilotage-politique-jeunesse"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-094",
+   "sujets": [
+    "autonomie-financiere-jeunes"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-095",
+   "sujets": [
+    "autonomie-financiere-jeunes"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-100",
+   "sujets": [
+    "emploi-formation-jeunes"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-101",
+   "sujets": [
+    "cadre-politique-familiale",
+    "petite-enfance"
+   ]
+  },
+  {
+   "id": "attal-renaissance-203",
+   "sujets": [
+    "numerique-enfants"
+   ]
+  },
+  {
+   "id": "attal-renaissance-204",
+   "sujets": [
+    "numerique-enfants"
+   ]
+  },
+  {
+   "id": "attal-renaissance-211",
+   "sujets": [
+    "ecole-scolarite",
+    "loisirs-vacances-sport-culture"
+   ]
+  },
+  {
+   "id": "attal-renaissance-215",
+   "sujets": [
+    "justice-mineurs"
+   ]
+  },
+  {
+   "id": "attal-renaissance-219",
+   "sujets": [
+    "responsabilite-parents"
+   ]
+  },
+  {
+   "id": "philippe-horizons-259",
+   "sujets": [
+    "conciliation-aidants-deuil"
+   ]
+  },
+  {
+   "id": "collovati-le-peuple-francais-136",
+   "sujets": [
+    "pedocriminalite-penal"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-054",
+   "sujets": [
+    "service-national"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-073",
+   "sujets": [
+    "violences-femmes",
+    "prevention-violences-enfants"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-077",
+   "sujets": [
+    "violences-femmes",
+    "gouvernance-protection-enfance"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-079",
+   "sujets": [
+    "emploi-formation-jeunes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-080",
+   "sujets": [
+    "justice-mineurs"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-083",
+   "sujets": [
+    "citoyennete-jeunes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-112",
+   "sujets": [
+    "loisirs-vacances-sport-culture",
+    "mobilite-jeunes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-141",
+   "sujets": [
+    "numerique-enfants",
+    "sante-enfants-jeunes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-149",
+   "sujets": [
+    "pilotage-politique-jeunesse"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-150",
+   "sujets": [
+    "conciliation-aidants-deuil"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-155",
+   "sujets": [
+    "placement-ase"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-156",
+   "sujets": [
+    "sortie-ase"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-157",
+   "sujets": [
+    "pma-gpa-filiation"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-158",
+   "sujets": [
+    "handicap-enfants"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-161",
+   "sujets": [
+    "accompagnement-parentalite",
+    "prevention-violences-enfants",
+    "violences-femmes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-162",
+   "sujets": [
+    "petite-enfance"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-163",
+   "sujets": [
+    "prevention-violences-enfants",
+    "separation-justice-familiale",
+    "violences-femmes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-164",
+   "sujets": [
+    "prevention-violences-enfants",
+    "sante-enfants-jeunes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-165",
+   "sujets": [
+    "controle-honorabilite"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-166",
+   "sujets": [
+    "sante-enfants-jeunes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-167",
+   "sujets": [
+    "service-national",
+    "citoyennete-jeunes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-168",
+   "sujets": [
+    "sante-enfants-jeunes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-169",
+   "sujets": [
+    "autonomie-financiere-jeunes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-170",
+   "sujets": [
+    "emploi-formation-jeunes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-171",
+   "sujets": [
+    "accompagnement-parentalite"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-192",
+   "sujets": [
+    "citoyennete-jeunes",
+    "service-national"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-202",
+   "sujets": [
+    "transmission-patrimoine"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-204",
+   "sujets": [
+    "loisirs-vacances-sport-culture",
+    "sante-enfants-jeunes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-208",
+   "sujets": [
+    "transmission-patrimoine"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-213",
+   "sujets": [
+    "pilotage-politique-jeunesse",
+    "logement-jeunes",
+    "emploi-formation-jeunes",
+    "sante-enfants-jeunes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-214",
+   "sujets": [
+    "emploi-formation-jeunes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-217",
+   "sujets": [
+    "prevention-violences-enfants",
+    "violences-femmes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-222",
+   "sujets": [
+    "ecole-scolarite"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-226",
+   "sujets": [
+    "sante-enfants-jeunes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-229",
+   "sujets": [
+    "transmission-patrimoine"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-235",
+   "sujets": [
+    "transmission-patrimoine"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-248",
+   "sujets": [
+    "violences-femmes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-249",
+   "sujets": [
+    "monoparentalite"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-273",
+   "sujets": [
+    "ecole-scolarite",
+    "prevention-violences-enfants"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-312",
+   "sujets": [
+    "numerique-enfants"
+   ]
+  }
+ ]
+}

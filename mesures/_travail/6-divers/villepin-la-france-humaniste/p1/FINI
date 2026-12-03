@@ -1,0 +1,15 @@
+TERMINÉ 245 mesures
+
+Le validateur donne 0 erreur et 0 avertissement sur les 8 fichiers (`01.jsonl` à `08.jsonl`). Il n'a signalé aucun numéro officiel manquant parmi ceux de mes fichiers. Je ne l'ai pas lancé avec `--numeros`.
+
+- **`projet-france-2027.md`** : c'est une page d'accueil (lettre, plan, liens). Elle ne contient aucune mesure, donc je n'ai rien extrait.
+- **`00-sommaire.md`** : c'est un index qui reprend les intitulés tronqués des 258 propositions. J'ai extrait les mesures depuis les chapitres et je n'ai pas ajouté le sommaire dans les sources.
+- **Chapitres 1 à 17** (propositions 1 à 179) : tout est extrait.
+- **Découpage** : les propositions qui regroupent des actions adoptables séparément sont éclatées sur plusieurs lignes, avec le même `numero_officiel`. Le chapitre 17 contient une ligne de plus que prévu, pour le plan d'accessibilité des équipements sportifs d'ici 2032.
+- **Fusions avec les deux synthèses « 20 propositions »** : les mesures déjà présentes dans les chapitres portent aussi la source de la synthèse. Les mesures qui n'apparaissent que dans les synthèses sont dans `08.jsonl`, avec `numero_officiel: null`, pour ne pas confondre leur numérotation avec celle des chapitres. Certaines recoupent des chapitres confiés à d'autres agents : Fonds France, autoroutes, impôts de production, réindustrialisation. Elles seront à fusionner à l'assemblage.
+- **Écart entre sources** : le conseil d'administration est réservé à 30 % des sièges pour les salariés dans le chapitre 16 (proposition 155), contre « un tiers » dans la synthèse justice sociale. J'ai gardé une seule ligne (n° 179, ch. 16), avec les deux chiffres.
+- **Tous les chiffres et délais de la synthèse économique sont couverts.** Les engagements imprécis, comme « Faire reculer toutes les discriminations », sont marqués `intention`.
+- **Choix à relire** : plusieurs mesures de la synthèse économique sont des fragments d'une phrase unique, et j'ai dû décider de leur découpage. Les trois éléments de la phrase sur l'industrie, la R&D et le crédit d'impôt recherche partagent la même citation. C'est le cas aussi du couple éolien en mer / électrification, et du trio voitures électriques / pompes à chaleur / dividende climatique.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/villepin-la-france-humaniste/p1: 245 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : sante 23, securite-justice 21, travail-salaires 19, energie-climat 14, culture-medias-sport 14, finances-publiques-fiscalite 13, etat-services-publics 13, famille-enfance 13, europe-international 12, protection-sociale 12, egalite-droits-libertes 11, institutions-democratie 9, immigration 9, territoires-ruralite 9, numerique-ia 8, logement 8, entreprises-industrie 7, defense 5, outre-mer 5, transports 5, agriculture-alimentation 5, retraites 5, enseignement-superieur-recherche 3, ecole 2

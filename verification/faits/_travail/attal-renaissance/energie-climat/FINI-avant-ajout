@@ -1,0 +1,25 @@
+Les 29 éléments du thème « energie-climat » sont vérifiés et le validateur passe sans erreur (`python3 -I outils/valider_faits.py … `). Les lignes sont dans `f01.jsonl` à `f04.jsonl`, le dernier fichier contenant les 3 incohérences.
+
+Plusieurs sources n'ont pas pu être relues directement, ce qui limite certains verdicts :
+- **PDF illisibles :** les PDF de RTE, du Trésor, de l'étude de Bilal et Känzig sur le PIB (version publiée et version de travail) ne sont pas lisibles par l'outil.
+- **Pages inaccessibles :** le HCC et la page Ademe sur le Fonds Chaleur sont inaccessibles (erreur 403), et la page « Actualités News Environnement » renvoie 404. Pour RTE j'ai utilisé la version HTML du bilan 2025 ; pour la page Ademe, mes chiffres viennent d'un résumé de recherche.
+- **Verdicts concernés :** a014, a015, a102 et c019 en dépendent. Le 58 Md€ de a027 est un calcul de ma part (45,8 / 0,79), pas un chiffre lu.
+
+Principaux constats :
+- **Exacts :** a012, a013, a018, a019, a025, a026 et a083.
+- **Réserve sur a013 :** le budget carbone est respecté pour les émissions brutes, mais pas pour le puits de carbone.
+- **Rythme de baisse (a022, c002) :** le 1,8 % est la pré-estimation 2024 du Citepa. Le ministère donne -3,0 % pour 2024 et -2,1 % pour 2025, et le Citepa -4,2 % par an sur 2018-2023. Le besoin de 5 % par an est confirmé. J'ai retenu `trompeur` pour a022 et `approximatif` pour c002.
+- **Part des énergies fossiles :** le SDES donne 57-58 % en direct pour 2024. Le programme écrit 56 % dans a024, puis « près de 60 % » dans a120 et a148.
+- **Facture énergétique (a027) :** le 58 Md€ correspond à 2024, alors que le chiffre 2025 est de 45,8 Md€.
+- **Optic 2000 (a101) :** les chiffres du programme (70 % et 40 %) sont des valeurs annoncées par l'installateur en 2022 (71 % et 38 %).
+- **Financement de la géoénergie (a102, c019) :** `invérifiable`, aucune source ne documente des crédits biomasse non consommés.
+- **a021 :** France Assureurs n'étant pas une source officielle au sens des consignes, j'ai adouci le verdict de `trompeur` à `approximatif`.
+- **Autres `invérifiable` :** a015, a016, a023, a103, a121, a150 et a165.
+
+Les trois incohérences repérées portent sur la part fossile (a024 / a120 / a148), le 53 Md€ de 2025 contre le 58 Md€ de 2024 (a025 / a027), et le « rythme doublé depuis 2017 » contre le « rythme actuel de 1,8 % » (a023 / a022).
+
+Je n'ai pas relevé d'omission de coût dans le chiffrage d'ensemble (a071), faute de connaître les coûts des mesures du thème.
+
+TERMINÉ 29 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/energie-climat: 29/29 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

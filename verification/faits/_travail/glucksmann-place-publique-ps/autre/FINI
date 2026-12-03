@@ -1,0 +1,11 @@
+L'affirmation a002 (300 experts ayant contribué, près de 3000 consultés) est classée `invérifiable`. Aucune source tierce ne recense les contributeurs, et le chiffre ne vient que du document de Place publique. Le validateur donne zéro erreur.
+
+- **Ce que j'ai tenté :** la recherche web n'a renvoyé aucune source indépendante. La page de Public Sénat, qui évoque neuf mois de travail, 300 réunions de comités et 150 auditions, a répondu par une erreur 503 et n'a pas pu être vérifiée. Le PDF de Place publique n'a pas été lisible via WebFetch.
+- **Extrait cité :** il vient du texte du corpus, faute de pouvoir lire la page en ligne.
+- **Omission signalée (a045 et a054) :** le livret annonce 200 milliards d'euros d'argent public sur le quinquennat et dit que chaque engagement sera financé. Seuls 50 milliards, issus de la contribution exceptionnelle sur les hauts patrimoines, sont rattachés à cette enveloppe. Les 150 milliards restants relèvent de pistes sans montant. Le projet Acte 1 ne chiffre aucun total pour ses trois piliers de financement.
+
+Les fichiers sont `f01.jsonl` et `f02.jsonl`, dans `verification/faits/_travail/glucksmann-place-publique-ps/autre/`.
+
+TERMINÉ 1 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/glucksmann-place-publique-ps/autre: 1/1 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

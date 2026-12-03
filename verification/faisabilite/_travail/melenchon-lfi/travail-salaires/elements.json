@@ -1,0 +1,125 @@
+{
+ "unite": "melenchon-lfi/travail-salaires",
+ "a_examiner": [
+  {
+   "ref": "travail-salaires/emplois",
+   "position": "Garantie d'emploi pour les chômeurs de longue durée au SMIC revalorisé dans les secteurs d'urgence, emploi spécifique jeune de cinq ans, 500 000 emplois agricoles, plans de recrutement dans la recherche (40 000), la santé (100 000 soignants et médecins, 300 000 personnels), l'éducation."
+  },
+  {
+   "ref": "travail-salaires/apprentissage-jeunes",
+   "position": "Revaloriser la rémunération des apprentis et alternants, augmenter les indemnités de stage, cadrer stages et apprentissages selon l'intérêt pédagogique, emploi spécifique jeune de cinq ans, encadrement public des CFA, taxe d'apprentissage réservée au public."
+  },
+  {
+   "ref": "travail-salaires/fp-salaires",
+   "position": "Augmenter de 10 % le point d'indice (dégel inscrit dans la loi, compensé pour les collectivités), rattraper le gel depuis 2010, indexer les non-titulaires ; revaloriser soignants (+10 % immédiat), grand âge, petite enfance, psychologues, chercheurs ; fin du pacte enseignant."
+  },
+  {
+   "ref": "travail-salaires/formation",
+   "position": "Formations confiées en priorité aux organismes publics, formation continue démarchandisée et gratuite, 36 h de formation par an, Sécurité sociale professionnelle avec maintien du revenu en reconversion, Conseil national de la qualification remplaçant Qualiopi, centres polytechniques professionnels."
+  },
+  {
+   "ref": "travail-salaires/cotisations",
+   "position": "Interrompre les exonérations de cotisations au-dessus de 2 SMIC (75,6 Md€ d'exonérations en 2025)."
+  },
+  {
+   "ref": "travail-salaires/hausse-salaires",
+   "position": "Convoquer une conférence nationale exceptionnelle sur les salaires, déclinée dans chaque branche ; relancer l'économie par la hausse des bas salaires ; revaloriser les métiers féminisés et réaffirmer la primauté des qualifications et grilles de classification."
+  },
+  {
+   "ref": "travail-salaires/duree",
+   "position": "Rétablir immédiatement les 35 heures légales, passer aux 32 heures dans les métiers pénibles ou de nuit, baisse du temps de travail selon les gains de l'IA, conférence nationale sur le partage du temps de travail ; réduire le service des enseignants-chercheurs."
+  },
+  {
+   "ref": "travail-salaires/precarite",
+   "position": "Quotas de contrats précaires (10 % PME, 5 % grandes entreprises), sous-traitance limitée à un niveau, intérim non lucratif, titularisation des précaires des trois fonctions publiques, droits des saisonniers, intermittents et artistes-auteurs."
+  },
+  {
+   "ref": "travail-salaires/smic",
+   "position": "Porter immédiatement le SMIC à 1 700 € net, avec hausse des minima sociaux. Aligner aussi les prestations sociales et le droit du travail de Mayotte sur l'Hexagone."
+  },
+  {
+   "ref": "travail-salaires/conges",
+   "position": "Sixième semaine de congés payés, 1er mai chômé payé, congé d'accueil de l'enfant de 20 semaines par parent, congé de 7 jours pour deuil, congé de proche aidant élargi aux amis, statut d'aidant familial, congé recherche."
+  },
+  {
+   "ref": "travail-salaires/code-travail",
+   "position": "Abroger les ordonnances Pénicaud et la loi El Khomri, rétablir le principe de faveur ; primauté des qualifications et grilles de classification."
+  },
+  {
+   "ref": "travail-salaires/chomage",
+   "position": "Abroger dès l'année prochaine les réformes Macron, la loi France Travail et ses 15 h d'activité, la présomption de démission ; indemnisation dès le premier jour, fin des radiations abusives, régime spécifique des intérimaires et intermittents."
+  },
+  {
+   "ref": "travail-salaires/democratie-entreprise",
+   "position": "Au moins un tiers de représentants des salariés dans les instances des grandes entreprises, droit de veto suspensif des CSE sur licenciements et cessions, vote de défiance, CHSCT restaurés, délégué au travail réel, CSE de site."
+  },
+  {
+   "ref": "travail-salaires/sante-securite",
+   "position": "Zéro mort au travail, doubler l'inspection du travail, restaurer les CHSCT à avis contraignants, burn-out reconnu maladie professionnelle, seuils thermiques, médecine du travail dans le service public, traçabilité des expositions, décompte national des accidents."
+  },
+  {
+   "ref": "travail-salaires/penibilite-retraite",
+   "position": "Reconnaître la pénibilité (contraintes physiques, travail de nuit, horaires alternants) dans les carrières et les droits à retraite ; préserver la retraite anticipée des forestiers."
+  },
+  {
+   "ref": "travail-salaires/immigration",
+   "position": "Régulariser les travailleurs, étudiants et parents d'enfants scolarisés sans papiers."
+  },
+  {
+   "ref": "travail-salaires/prix",
+   "position": "Bloquer et encadrer les prix des produits de première nécessité (alimentation, énergie, carburant), décret ramenant le carburant à 1,70 € le litre, coefficients multiplicateurs et marges encadrées, interdiction de la réduflation, bouclier qualité-prix renforcé en Outre-mer."
+  },
+  {
+   "ref": "travail-salaires/egalite-fh",
+   "position": "Commission de contrôle salarié sur l'égalité, sanctions financières et pénales (amendes, refus de marchés publics), revalorisation des métiers féminisés."
+  },
+  {
+   "ref": "travail-salaires/licenciements",
+   "position": "Interdire les licenciements boursiers et économiques pour les entreprises versant des dividendes ou aidées ; droit de veto suspensif des comités d'entreprise sur les plans de licenciements ; contrat de bifurcation écologique."
+  },
+  {
+   "ref": "travail-salaires/indexation",
+   "position": "Indexer les salaires sur l'inflation, dans le privé comme dans la fonction publique ; échelle mobile des salaires temporaire dans l'état d'urgence sociale, avant installation définitive."
+  },
+  {
+   "ref": "travail-salaires/reprise-coop",
+   "position": "Droit de préemption permettant aux salariés de reprendre leur entreprise en coopérative, droit de reprise à but écologique, pouvoir accru lors des redressements et liquidations, développement des SCIC et Scop."
+  },
+  {
+   "ref": "travail-salaires/numerique-ia",
+   "position": "Baisse du temps de travail selon les gains de l'IA, conférence nationale sur le progrès technologique, droit à la déconnexion et encadrement du télétravail, « humain aux commandes » face à l'algorithme avec droit de veto des travailleurs, concertations sur une IA d'assistance."
+  },
+  {
+   "ref": "travail-salaires/ecart-max",
+   "position": "Fixer un salaire maximal limitant l'écart à 1 à 20 dans l'entreprise ; interdire parachutes dorés et retraites chapeaux ; supprimer stock-options et actions gratuites des dirigeants."
+  },
+  {
+   "ref": "travail-salaires/handicap",
+   "position": "Statut de salarié pour les travailleurs d'ESAT, AAH revalorisée au niveau du SMIC dès le début du mandat, financement pérenne et formation des inspecteurs du travail, réadaptation et aménagements de poste."
+  },
+  {
+   "ref": "travail-salaires/revenus-sociaux",
+   "position": "Augmenter immédiatement les minima sociaux, indexer sur l'inflation pensions, allocations familiales et APL, AAH au niveau du SMIC."
+  },
+  {
+   "ref": "travail-salaires/heures-sup",
+   "position": "Rétablir les 35 heures avec majoration des heures supplémentaires (cotisations incluses) de 25 % pour les quatre premières et 50 % au-delà."
+  },
+  {
+   "ref": "travail-salaires/horaires",
+   "position": "Majorer les horaires décalés (6 h-8 h, 18 h-22 h, week-end), durée minimale quotidienne de 3 h contre le temps partiel subi, remettre en cause le travail dominical, en finir avec l'annualisation contrainte et les horaires fractionnés."
+  },
+  {
+   "ref": "travail-salaires/plateformes",
+   "position": "Transposer la directive européenne sur la présomption de salariat ; développer les coopératives d'activités et d'emploi, le statut d'employeur-salarié et les espaces de travail partagés."
+  },
+  {
+   "ref": "travail-salaires/arrets-maladie",
+   "position": "Indemnisation à 100 % du salaire, suppression des jours de carence, auto-déclaration pour les arrêts courts, fin de la répression des médecins prescripteurs."
+  },
+  {
+   "ref": "travail-salaires/discriminations",
+   "position": "Généraliser le testing avec sanctions, expérimenter les dossiers anonymes, renforcer les obligations de l'employeur sur les violences sexistes et sexuelles et les violences conjugales, parité dans les institutions, formation et contrôle renforcés."
+  }
+ ]
+}

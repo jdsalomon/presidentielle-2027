@@ -1,0 +1,65 @@
+{
+ "unite": "asselineau-upr/protection-sociale",
+ "a_examiner": [
+  {
+   "ref": "protection-sociale/remboursement-soins",
+   "position": "Consolider l'Assurance Maladie et mettre fin aux déremboursements."
+  },
+  {
+   "ref": "protection-sociale/fraude",
+   "position": "Plan de répression de la fraude aux prestations avec contrôles rigoureux (fraude estimée de 14 à 45 Md€ par an), vigilance sur les pensions de personnes décédées."
+  },
+  {
+   "ref": "protection-sociale/assurance-chomage",
+   "position": "Supprimer les allocations après deux refus d'embauche correspondant aux critères géographiques, dans les dernières années du quinquennat."
+  },
+  {
+   "ref": "protection-sociale/politique-familiale",
+   "position": "Allocations dès le premier enfant à charge ; +10 % pour le deuxième et +15 % pour le troisième."
+  },
+  {
+   "ref": "protection-sociale/scolarite-handicap",
+   "position": "Faire du budget d'accueil scolaire des enfants handicapés une priorité."
+  },
+  {
+   "ref": "protection-sociale/energie-eau",
+   "position": "Geler les tarifs de l'électricité et du gaz pendant au moins les deux premières années du mandat."
+  },
+  {
+   "ref": "protection-sociale/hebergement-aines",
+   "position": "Renforcer la surveillance des EHPAD contre la maltraitance et les économies au détriment des résidents."
+  },
+  {
+   "ref": "protection-sociale/maintien-domicile",
+   "position": "Favoriser le maintien à domicile des personnes âgées dépendantes tant qu'il est possible."
+  },
+  {
+   "ref": "protection-sociale/aidants",
+   "position": "Faciliter par la loi l'aménagement des conditions de travail des aidants."
+  },
+  {
+   "ref": "protection-sociale/aah",
+   "position": "Revaloriser l'AAH de 20 % et la déconjugaliser."
+  },
+  {
+   "ref": "protection-sociale/accessibilite",
+   "position": "Continuer à rendre la société plus accessible par le déploiement massif de dispositifs adaptés (audiodescription, bandes podotactiles, rampes)."
+  },
+  {
+   "ref": "protection-sociale/contreparties-activite",
+   "position": "Supprimer les allocations chômage après deux refus d'embauche correspondant aux critères géographiques, en fin de quinquennat."
+  },
+  {
+   "ref": "protection-sociale/gouvernance-secu",
+   "position": "Référendum pour inscrire dans la Constitution la propriété nationale des grands services publics et interdire la privatisation de la Sécurité sociale."
+  },
+  {
+   "ref": "protection-sociale/emploi-handicap",
+   "position": "Pérenniser l'aide à l'embauche pour la durée du quinquennat et porter à 7 % les emplois réservés dans les entreprises de plus de 500 salariés."
+  },
+  {
+   "ref": "protection-sociale/services-essentiels",
+   "position": "Renforcer l'encadrement des prix des TGV et Intercités."
+  }
+ ]
+}

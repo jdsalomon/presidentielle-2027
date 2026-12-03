@@ -1,0 +1,32 @@
+{
+ "examinees": [
+  "retailleau-les-republicains-069",
+  "retailleau-les-republicains-374",
+  "retailleau-les-republicains-546",
+  "retailleau-les-republicains-564",
+  "retailleau-les-republicains-566",
+  "retailleau-les-republicains-630",
+  "retailleau-les-republicains-700",
+  "retailleau-les-republicains-702"
+ ],
+ "partiels": [
+  {
+   "ref": "retailleau-les-republicains-374",
+   "couverture": "partielle",
+   "couvert": "Le Fonds France Production (600 M€ par an, soit 3 Md€ sur 5 ans), déjà financé et mobilisable, et la coordination du Starter Pack IA (~0,2 Md€).",
+   "non_couvert": "Le coût du déploiement des outils d'IA dans les ETI et grandes PME, financé d'abord par les entreprises elles-mêmes, n'est pas chiffré. La part du Fonds qui irait réellement au Starter Pack IA n'est pas précisée."
+  },
+  {
+   "ref": "retailleau-les-republicains-546",
+   "couverture": "partielle",
+   "couvert": "Les économies de 4 Md€ liées à l'extinction des aides à l'apprentissage dans le supérieur tertiaire, dont 2,6 Md€ réaffectés aux niveaux CAP, Bac Pro et BTS.",
+   "non_couvert": "Le coût de la revalorisation du financement des formations de 10 à 15 % jusqu'à Bac+2 et celui du relèvement de l'aide à l'embauche en TPE-PME de 5 000 à 6 000 € ne sont pas chiffrés. Le chiffrage rattaché porte sur les gains, pas sur ces dépenses."
+  },
+  {
+   "ref": "retailleau-les-republicains-700",
+   "couverture": "partielle",
+   "couvert": "Les 4 Md€ de gains tirés de l'extinction des aides à l'apprentissage dans le supérieur tertiaire, dont 2,6 Md€ réaffectés aux niveaux CAP, Bac Pro et BTS.",
+   "non_couvert": "Le recentrage sur les secteurs qui en ont le plus besoin n'est pas chiffré, ni son coût éventuel. Le chiffrage ne porte que sur les niveaux du supérieur tertiaire."
+  }
+ ]
+}

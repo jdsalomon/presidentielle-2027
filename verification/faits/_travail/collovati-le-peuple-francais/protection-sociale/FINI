@@ -1,0 +1,26 @@
+J'ai vérifié les 7 éléments, avec 4 incohérences ou omissions relevées. Le validateur final donne zéro erreur.
+
+| Élément | Verdict | Point principal |
+|---|---|---|
+| a005 (AME 1,3 Md€) | approximatif | Dépense réelle de 1,387 Md€ en 2024 (Sénat). |
+| a010 (hausse du pouvoir d'achat) | approximatif | Même si toutes les économies chiffrées par le candidat se réalisaient (18,2 Md€), elles pèseraient au plus 3,3 % des 554,4 Md€ de cotisations (DREES, 2024). Un contrôle d'un mois décale les versements sans économiser durablement. |
+| c003 (baisse des contributions) | approximatif | Même raisonnement que pour a010. |
+| 114 (prestations réservées aux Français, 15 Md€) | surestime | Les sources donnent environ 5,9 Md€ pour les étrangers extra-européens (RSA, APL, prestations familiales) et 5,3 Md€ pour tous les étrangers (IFRAP). Ces données datent de 2022-2023 et plusieurs sont des parts de foyers, pas de dépenses. Le RMI n'existe plus depuis 2009. |
+| 115 (fraude sociale, 2 Md€) | approximatif | Les Caf ont détecté 450 M€ en 2024, et l'Assurance maladie annonce 628 M€. 2 Md€ reste dans l'ordre de grandeur de la fraude estimée, mais suppose d'en détecter beaucoup plus. |
+| 116 (suppression de l'AME, 1,2 Md€) | approximatif | Les crédits 2026 sont de 1,208 Md€. L'économie nette serait plus faible si une partie des soins reste prise en charge par les hôpitaux. |
+| 131 (France Travail à 1 agence par région, 5 Md€) | surestime | La subvention de l'État est de 1,35 Md€, et la contribution de l'Unédic de 4,98 Md€ en 2025. L'économie annoncée représenterait environ 80 % de ces deux financements. |
+
+**Incohérences et omissions (fichier f02) :**
+- Le document donne 1,3 Md€ pour l'AME dans le constat et 1,2 Md€ dans le budget. Il écrit « réduire » dans le constat et « supprimer » dans le budget.
+- Le budget attribue 120 Md€ à la sécurité sociale, alors que l'Insee compte 693 Md€ de dépenses publiques de protection sociale en 2024.
+- La baisse des contributions sociales est promise sans aucune ligne correspondante dans les recettes.
+- Omission : aucun chiffrage pour la baisse des cotisations, les 39 heures, les droits de succession, la baisse des loyers de 30 % et la capitalisation.
+
+**Limites des sources :**
+- Les deux PDF de la DREES n'ont pas pu être lus. L'extrait sur les 554,4 Md€ vient du résumé d'une recherche web, pas de la page ouverte.
+- Je n'ai pas trouvé de page officielle donnant les parts d'étrangers pour le RSA et l'APL. Je m'appuie sur les réponses ministérielles de 2023, reprises par Les Surligneurs, et sur l'IFRAP.
+- Je n'ai pas trouvé de chiffre officiel pour le budget total de France Travail.
+
+TERMINÉ 7 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/collovati-le-peuple-francais/protection-sociale: 7/7 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

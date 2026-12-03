@@ -1,0 +1,12 @@
+Les quatre éléments sont vérifiés et écrits dans `f01.jsonl`. Le validateur, en mode partiel puis complet, ne signale aucune erreur.
+
+- **a001 (17 millions de Français pensent que voter ne sert plus à rien) : invérifiable.** Aucune enquête retrouvée ne donne ce chiffre ni cette formulation, et le candidat ne cite pas de source. Le baromètre Cevipof de 2026 indique que 56 % des sondés ne remettent pas en cause l'importance des élections.
+- **a002 (53 % ne se reconnaissent pas dans l'offre politique) : invérifiable.** Le seul 53 % trouvé chez le Cevipof mesure l'intérêt pour la politique, pas le rejet de l'offre. Ipsos (2025) donne 81 % de sondés qui jugent que le système démocratique fonctionne mal et que leurs idées ne sont pas représentées.
+- **a016 (portes tournantes entre cabinets, haute administration et privé) : approximatif.** Le passage de hauts fonctionnaires vers le privé est documenté. La HATVP a rendu 641 avis de mobilité en 2025. La Cour des comptes compte un peu moins de 10 000 départs par an sur 6 millions d'agents. Les pages consultées ne détaillent ni les cabinets ministériels ni les banques et multinationales. Je n'ai pas pu ouvrir le rapport de la Cour des comptes, j'ai donc cité ses chiffres via la reprise du Club des Juristes.
+- **a017 (des intérêts privés ont un accès à la décision que le citoyen ordinaire n'aura jamais) : invérifiable.** C'est un jugement, et aucun indicateur officiel ne mesure cet accès. Les données consultées montrent seulement une perception : 87 % des sondés pensent que les responsables politiques ne s'intéressent pas aux préoccupations des citoyens.
+
+Je n'ai trouvé aucune incohérence ni omission entre ces quatre éléments, donc je n'ai pas créé de fichier dédié.
+
+TERMINÉ 4 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/polony-nous-sommes-la-france/institutions-democratie: 4/4 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

@@ -1,0 +1,13 @@
+TERMINÉ 129 affirmations, 33 chiffrages
+
+Le validateur donne 0 erreur. Les 27 pages ont été lues en entier. Les fichiers sont a01 à a14 et b01 à b09, dans `verification/_travail/6-divers/tinland-republique-citoyenne/p1/`.
+
+- **Chiffrage global :** Tinland ne donne aucun chiffrage d'ensemble de son programme, donc je n'ai noté aucune affirmation `budget-global`.
+- **Financements :** les financements sont peu chiffrés. Ceux relevés sont la TVA pour le revenu universel, la TAMIA, les « moyens de financement » listés dans `social.md`, la dépénalisation du cannabis (1 à 2 Md€ par an) et l'annulation des intérêts de la dette. Le renvoi vers `sergetinland2027.fr/#barre_social`, censé détailler les moyens financiers du plan contre la pauvreté, n'est pas dans le corpus.
+- **Sources citées :** peu de sources, et souvent vagues. Il cite Wikipedia, le CISDL, la Fondation Abbé Pierre, Duffy et Paci, La Leche League, la MACIF et Mamie Nova, Liauzu et Boutmy. La source du niveau WiFi à 0.6 est juste annoncée par le mot « source », sans nom.
+- **Chiffre qui diffère :** le cannabis rapporte « entre un et deux milliards € par an » dans `sante.md`, mais « plus de 2 Md€ par an » dans `social.md`. J'ai relevé les deux versions séparément.
+- **Type de ligne `b` à revoir :** la ligne `b07` sur la dette de la Sécurité sociale (mesure 317) est typée `source`. Elle serait plus juste en `financement`.
+- **Pages sans chiffre ni source :** pour `justice.md`, `politique-interieure.md` et `education.md` (hors MISP), je n'ai relevé aucune ou presque aucune affirmation vérifiable.
+- **Doutes de lecture :** `economie.md` contient des passages tronqués, par exemple les « trois critères » du CISDL dont seuls deux sont listés. Les affirmations de ces pages sont relevées telles qu'écrites.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/6-divers/tinland-republique-citoyenne/p1: 129 affirmations, 33 chiffrages, 0 erreur(s)

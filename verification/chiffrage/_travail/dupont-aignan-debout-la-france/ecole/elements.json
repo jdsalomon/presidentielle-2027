@@ -1,0 +1,41 @@
+{
+ "unite": "dupont-aignan-debout-la-france/ecole",
+ "a_chiffrer": [
+  {
+   "ref": "dupont-aignan-debout-la-france-156",
+   "texte": "[dupont-aignan-debout-la-france-156] Remettre la langue française à sa juste place, première et prioritaire, dans les écoles maternelles, primaires, secondaires et professionnelles, en accroissant sensiblement les horaires d’étude, les niveaux de formation des maîtres et l’exigence de qualité — Avec des méthodes d’apprentissage éprouvées. | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-04-affaires-etrangeres.md, p. 6 (https://www.debout-la-france.fr/wp-content/uploads/2025/06/Affaires-etrangeres-2025_04-17_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-206",
+   "texte": "[dupont-aignan-debout-la-france-206] Assurer une formation obligatoire des enseignants à l’IA et intégrer un cursus IA structuré dès le collège — Programmation et algorithmes, réhabilitation des mathématiques ; éthique de l’IA et biais algorithmiques ; lien entre IA, sciences, économie et philosophie ; sensibilisation à l’espionnage industriel et au brevet. | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-05-intelligence-artificielle.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2025/06/Intelligence-Artificielle-2025_05-12_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-226",
+   "texte": "[dupont-aignan-debout-la-france-226] Tripler le budget consacré aux bourses pour les enfants français scolarisés à l’étranger et augmenter le nombre de bénéficiaires — La remise à niveau budgétaire sera financée par des économies sur les milliards dépensés par l’AFD, en réexaminant les aides vers des pays comme la Chine qui n’en ont plus besoin. | chiffres donnés : 3 multiplication du budget (cible) ; 114 M€ budget des bourses en 2023 (reference) ; 24 000 bénéficiaires (reference) | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-09-francais-de-l-etranger.md, p. 3 (https://www.debout-la-france.fr/wp-content/uploads/2025/09/Francais-de-letranger-2025_09-04_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-228",
+   "texte": "[dupont-aignan-debout-la-france-228] Permettre à tout enfant français résidant à l’étranger et non inscrit dans un établissement scolaire de langue française d’apprendre gratuitement le français via un système d’apprentissage en ligne ou le réseau des Alliances Françaises | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-09-francais-de-l-etranger.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2025/09/Francais-de-letranger-2025_09-04_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-229",
+   "texte": "[dupont-aignan-debout-la-france-229] Permettre à tout enfant français résidant à l’étranger de poursuivre des études en français, en complément d’un cursus scolaire local, via le CNED, avec un coût rendant ce service accessible à tous | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-09-francais-de-l-etranger.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2025/09/Francais-de-letranger-2025_09-04_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-234",
+   "texte": "[dupont-aignan-debout-la-france-234] Renforcer et promouvoir les partenariats public-privé pour que les entreprises françaises contribuent au financement de l’AEFE, avec une transparence complète sur l’utilisation des fonds — Par mécénat, parrainage ou convention, avec en retour des déductions d’impôts à hauteur de 80 % du don, dans la limite de 1 % du chiffre d’affaires (contre 60 % et 0,5 % actuellement). | chiffres donnés : 80 % du montant du don (taux) ; 1 % du chiffre d’affaires plafond (taux) | incidence estimée : baisse-recettes | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-09-francais-de-l-etranger.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2025/09/Francais-de-letranger-2025_09-04_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-235",
+   "texte": "[dupont-aignan-debout-la-france-235] Mettre en place un système de facturation transparent, différencié en fonction de la nationalité, avec une facturation majorée pour les étrangers désirant inscrire leurs enfants dans le système scolaire français | incidence estimée : hausse-recettes | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-09-francais-de-l-etranger.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2025/09/Francais-de-letranger-2025_09-04_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-349",
+   "texte": "[dupont-aignan-debout-la-france-349] Lancer un plan national de prévention de la maltraitance et du harcèlement scolaire — Former les personnels éducatifs, améliorer la coordination entre l’école, la police et la justice, garantir une réponse rapide aux signalements. | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2026-01-famille.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2026/01/Famille-2026_01-02_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-355",
+   "texte": "[dupont-aignan-debout-la-france-355] Doper l’apprentissage en valorisant les filières professionnelles et en simplifiant l’accès aux entreprises | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2026-01-famille.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2026/01/Famille-2026_01-02_Livret.pdf)"
+  }
+ ]
+}

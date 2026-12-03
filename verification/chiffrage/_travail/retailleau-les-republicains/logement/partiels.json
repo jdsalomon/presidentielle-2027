@@ -1,0 +1,19 @@
+{
+ "examinees": [
+  "retailleau-les-republicains-014",
+  "retailleau-les-republicains-317",
+  "retailleau-les-republicains-318",
+  "retailleau-les-republicains-344",
+  "retailleau-les-republicains-345",
+  "retailleau-les-republicains-346",
+  "retailleau-les-republicains-569"
+ ],
+ "partiels": [
+  {
+   "ref": "retailleau-les-republicains-318",
+   "couverture": "partielle",
+   "couvert": "Le chiffrage rattaché (c193) est le gain net de 1,9 Md€ du statut général d'amortissement à 4 % (baisse d'impôt sur les loyers compensée par les recettes induites).",
+   "non_couvert": "Le coût de la bonification du taux pour les loyers modérés et celui de l'harmonisation des taux entre neuf et ancien ne sont pas chiffrés. Le 1,9 Md€ ne les porte pas clairement."
+  }
+ ]
+}

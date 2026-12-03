@@ -1,0 +1,25 @@
+{
+ "unite": "zemmour-reconquete/etat-services-publics",
+ "a_examiner": [
+  {
+   "ref": "etat-services-publics/effectifs",
+   "position": "Non-remplacement de 800 000 départs administratifs sur le quinquennat (40 Md€), tout en recrutant 40 000 personnels hospitaliers."
+  },
+  {
+   "ref": "etat-services-publics/agences-operateurs",
+   "position": "Supprimer l'Anah, l'Ademe, les ARS, la mission d'appariement de France Travail, le CESE et les Ceser, Arcom et autres structures."
+  },
+  {
+   "ref": "etat-services-publics/depense-publique",
+   "position": "S'attaquer aux gabegies de l'État et gains de productivité de l'IA estimés à 5 Md€ par an."
+  },
+  {
+   "ref": "etat-services-publics/ia-administration",
+   "position": "Gains de productivité de l'IA dans les fonctions administratives, estimés à 5 Md€ par an."
+  },
+  {
+   "ref": "etat-services-publics/gestion-hopital-ecole",
+   "position": "Rendre le métier de soignant attractif en limitant l'administratif au maximum."
+  }
+ ]
+}

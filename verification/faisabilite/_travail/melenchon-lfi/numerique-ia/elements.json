@@ -1,0 +1,141 @@
+{
+ "unite": "melenchon-lfi/numerique-ia",
+ "a_examiner": [
+  {
+   "ref": "numerique-ia/ia-regulation",
+   "position": "Crée une autorité nationale de l'IA (AMM pour les systèmes à haut risque), interdit certains usages (biométrie, police prédictive, IA affective), impose lutte contre les biais et signalement, et porte un traité à l'ONU."
+  },
+  {
+   "ref": "numerique-ia/ia-strategie",
+   "position": "Développe une IA non marchande, crée un EPIC dédié et une mission nationale de maîtrise de l'IA, et privilégie de petits modèles spécialisés et sobres."
+  },
+  {
+   "ref": "numerique-ia/education-numerique",
+   "position": "Sort du tout numérique, consacre un droit à la déconnexion et développe l'éducation aux images et nouveaux médias."
+  },
+  {
+   "ref": "numerique-ia/industrie-numerique",
+   "position": "Plans d'investissement public pour la souveraineté, reconstruction industrielle (semi-conducteurs), fonderie de microprocesseurs en France, filières robotique et quantique avec garanties de souveraineté."
+  },
+  {
+   "ref": "numerique-ia/taxation-numerique",
+   "position": "Renforce la taxe GAFAM (3,9 Md€) et augmente la taxation des crypto-actifs (1 Md€)."
+  },
+  {
+   "ref": "numerique-ia/surveillance",
+   "position": "Interdit reconnaissance faciale et technopolice biométrique, constitutionnalise le droit au chiffrement et interdit certains usages de l'IA (biométrie, police prédictive)."
+  },
+  {
+   "ref": "numerique-ia/dematerialisation",
+   "position": "Garantit guichets physiques, formulaires papier et droit à un interlocuteur humain, crée un service public contre l'illectronisme et une autorité de l'accessibilité numérique, et un outil public gratuit de facturation électronique pour TPE-PME."
+  },
+  {
+   "ref": "numerique-ia/souverainete-cloud",
+   "position": "Construit un cloud public de data centers publics interconnectés, héberge les données des services publics et entreprises essentielles sur des serveurs publics en France et crée un domaine public des données stockées par des solutions 100 % publiques."
+  },
+  {
+   "ref": "numerique-ia/cyber",
+   "position": "Lance un programme national d'urgence de cryptographie post-quantique et propose aux volontaires aux compétences rares (cyber) de rejoindre les services de défense."
+  },
+  {
+   "ref": "numerique-ia/defense-numerique",
+   "position": "Bâtit une armée sur les technologies de rupture avec programmes souverains, garantit Galileo, offre une alternative à Starlink et porte à l'ONU la régulation des armes létales autonomes."
+  },
+  {
+   "ref": "numerique-ia/acces-internet",
+   "position": "Garantit un accès minimal gratuit à Internet, interdit les coupures d'internet et de téléphonie pour impayés et veut achever la couverture en fibre de tout le pays."
+  },
+  {
+   "ref": "numerique-ia/logiciels-libres",
+   "position": "Crée une agence publique des logiciels libres, généralise le libre dans l'administration et l'Éducation nationale, garantit l'interopérabilité et sort l'université des GAFAM."
+  },
+  {
+   "ref": "numerique-ia/ecrans-mineurs",
+   "position": "Sort du tout numérique à l'école pour un usage raisonné et consacre un droit à la déconnexion des élèves et personnels."
+  },
+  {
+   "ref": "numerique-ia/criminalite-en-ligne",
+   "position": "Renforce les moyens humains de la plateforme PHAROS."
+  },
+  {
+   "ref": "numerique-ia/dependance-gafam",
+   "position": "Impose un plan de sortie des dépendances numériques aux administrations, collectivités et entreprises publiques, développe une offre publique de services essentiels et coopère entre États."
+  },
+  {
+   "ref": "numerique-ia/ia-travail",
+   "position": "Organise la baisse du temps de travail avec les gains de l'IA, impose l'humain aux commandes face au management algorithmique avec droit de veto des travailleurs, et une conférence nationale et des concertations pour une IA d'assistance."
+  },
+  {
+   "ref": "numerique-ia/ia-education",
+   "position": "Fixe un cadre à l'IA générative à l'université et dans la recherche, refuse qu'elle soit imposée et la cantonne à un outil d'assistance."
+  },
+  {
+   "ref": "numerique-ia/reg-plateformes",
+   "position": "Régule les plateformes pour garantir une information de qualité contre la désinformation et les ingérences, crée un organisme contre les complotismes et les haines en ligne sous l'Arcom et lutte contre les discours masculinistes."
+  },
+  {
+   "ref": "numerique-ia/datacenters",
+   "position": "Décrète un moratoire sur les centres de données non souverains, impose autorisation de construction, efficacité énergétique, réduction de l'eau et récupération de chaleur."
+  },
+  {
+   "ref": "numerique-ia/open-data",
+   "position": "Publie en données ouvertes les informations des collectivités, crée un domaine public des données, maintient l'accès libre aux données satellitaires européennes et un outil Insee de suivi en temps réel."
+  },
+  {
+   "ref": "numerique-ia/donnees-perso",
+   "position": "Fait de la lutte contre les fuites une priorité nationale : formation, encadrement des transmissions, moins de sous-traitance, plus de moyens pour la CNIL."
+  },
+  {
+   "ref": "numerique-ia/europe-numerique",
+   "position": "Favorise la coopération entre États pour des solutions numériques émancipées des GAFAM."
+  },
+  {
+   "ref": "numerique-ia/ia-droit-auteur",
+   "position": "Encadre les IA génératives culturelles en distinguant usages commerciaux et non commerciaux, avec accords de rémunération équitables."
+  },
+  {
+   "ref": "numerique-ia/publicite",
+   "position": "Fait reculer la publicité dans l'espace public, interdit les prospectus dans les boîtes aux lettres et les panneaux publicitaires numériques."
+  },
+  {
+   "ref": "numerique-ia/culture-numerique",
+   "position": "Audiovisuel public premier financeur du cinéma, médiathèque en ligne publique et gratuite avec VOD, centre national du jeu vidéo et propriété durable des jeux achetés."
+  },
+  {
+   "ref": "numerique-ia/travail-plateformes",
+   "position": "Transpose la directive européenne sur la présomption de salariat contre les faux indépendants."
+  },
+  {
+   "ref": "numerique-ia/prestations-algos",
+   "position": "Interdit la notation des allocataires de prestations sociales, source de sur-contrôle et de biais discriminatoires."
+  },
+  {
+   "ref": "numerique-ia/controle-investissements",
+   "position": "Nationalise les entreprises du numérique au savoir-faire essentiel menacées, reprend les sites en difficulté et étend actions spécifiques et droit de veto au numérique et à l'IA."
+  },
+  {
+   "ref": "numerique-ia/recherche-open-access",
+   "position": "Crée un service public de la publication scientifique gratuit pour citoyens et universités, étendu au niveau international."
+  },
+  {
+   "ref": "numerique-ia/telecoms",
+   "position": "Passe sous contrôle public et relocalise les infrastructures du numérique et des télécoms."
+  },
+  {
+   "ref": "numerique-ia/neutralite-net",
+   "position": "Garantit la neutralité du Net : accéder aux contenus et les diffuser sans discrimination."
+  },
+  {
+   "ref": "numerique-ia/monnaie-crypto",
+   "position": "Garantit un euro numérique 100 % public respectueux de la vie privée sans remplacer le liquide, applique strictement la réglementation crypto et augmente sa taxation (1 Md€)."
+  },
+  {
+   "ref": "numerique-ia/ecologie-numerique",
+   "position": "Réglemente l'obsolescence programmée, incite à l'écoconception, crée un indice carbone du Web et développe des petits modèles d'IA sobres."
+  },
+  {
+   "ref": "numerique-ia/teletravail",
+   "position": "Rend effectif le droit à la déconnexion et encadre le télétravail."
+  }
+ ]
+}

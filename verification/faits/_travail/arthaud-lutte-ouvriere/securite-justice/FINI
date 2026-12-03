@@ -1,0 +1,10 @@
+L'élément a061 est jugé **trompeur**. La ligne est dans `f01.jsonl` et le validateur donne zéro erreur.
+
+- **Chiffres de 2026 :** le ministère de la Justice compte « près de 8 000 » gardes à vue au 14 octobre 2026, pas « plus de 8 000 ». Il compte 2 735 poursuites, tous âges confondus. Le bilan du 9 octobre donne 1 923 mineurs poursuivis, donc environ 2 000 est un ordre de grandeur correct.
+- **Comparaison avec les Gilets jaunes :** les Gilets jaunes ont connu environ 10 718 gardes à vue sur un an (bilan de novembre 2019). Le total de 2026 est donc inférieur. La phrase n'est vraie que pour le rythme : environ 1 000 interpellations par jour en 2026 contre 460 par jour. Le dépliant ne précise ni la comparaison retenue ni la source.
+- **Limite de la vérification :** les pages CNews et Ouest-France étaient bloquées (403). Les chiffres du 14 octobre et ceux des Gilets jaunes viennent de Wikipédia, qui reprend les bilans du ministère. Seul le communiqué du 5 octobre a été relu sur justice.gouv.fr. Je n'ai pas trouvé de bilan postérieur au 14 octobre.
+- **Incohérences et omissions :** je n'en ai trouvé aucune pour cet élément unique. Je n'ai donc écrit aucun fichier supplémentaire.
+
+TERMINÉ 1 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/arthaud-lutte-ouvriere/securite-justice: 1/1 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

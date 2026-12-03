@@ -1,0 +1,12 @@
+J'ai vérifié l'élément a007 et classé l'affirmation « approximatif ». Il n'y a aucune incohérence ni omission à ajouter pour ce thème, donc je n'ai pas créé de dernier fichier. La validation finale passe avec zéro erreur.
+
+- **Ce qui est étayé :** dans PISA 2022, l'écart de score en mathématiques entre le quart des élèves les plus favorisés et le quart des moins favorisés est de 113 points en France, contre 94 en moyenne OCDE. L'Insee (page du 18/11/2025) place la France parmi les pays de l'OCDE où les inégalités sont les plus prononcées à 15 ans. Cela va dans le sens de « n'accompagne pas les plus fragiles ».
+- **Ce qui ne l'est pas :** l'affirmation est qualitative et très large. « Les missions qu'on attend d'elle » n'est pas défini. « Plus » suppose une dégradation que je n'ai pas chiffrée. Je n'ai pas non plus consulté d'indicateur sur la maîtrise du socle commun en fin de scolarité obligatoire, car la page de l'Insee ne les traite pas.
+- **Source du candidat :** aucune n'est citée, donc `source_candidat` vaut « absente ».
+- **Limite :** la note DEPP sur PISA 2022 est un PDF que l'outil de lecture n'a pas pu extraire. Les deux extraits viennent de la page Insee.
+
+Fichier écrit : `verification/faits/_travail/villepin-la-france-humaniste-NON-DECLARE/ecole/f01.jsonl`.
+
+TERMINÉ 1 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste-NON-DECLARE/ecole: 1/1 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

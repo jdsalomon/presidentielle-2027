@@ -1,0 +1,13 @@
+TERMINÉ 172 affirmations, 49 chiffrages
+
+J'ai lu en entier les quatre documents (logement, mobilité, sécurité sociale, ESS). Le validateur donne 0 erreur sur le dossier `p3`.
+
+- **Fichiers écrits :** `a01` à `a06` pour les affirmations et `b01` à `b05` pour les chiffrages.
+- **Ce qui est lié à une mesure :** `mesures_liees` et `mesures` renvoient aux id existants de `mesures/2-gauche/roussel-pcf.jsonl`, d'après la liste que vous m'avez donnée. Je n'ai pas ouvert ce fichier, donc je n'ai pas vérifié ces id.
+- **Pages vides :** les dernières pages des quatre cahiers (annexes et pages d'illustration) ne contiennent que du texte OCR de décor. Je n'y ai rien relevé.
+- **Tableau de la page 38 du cahier sécurité sociale :** son OCR est éclaté en colonnes. Je n'en ai tiré que les totaux cohérents avec le texte (592,1 et 183,3 Md€). Je n'ai pas repris les lignes de détail, qui sont ambiguës.
+- **Citations sur deux pages :** quand une phrase est coupée par un marqueur de page, je n'ai cité que la partie d'une seule page. C'est le cas de la prise en charge des abonnements à 75 % (mobilité), dont je n'ai gardé que la page 10.
+- **Ordre de lecture :** les affirmations de mobilité (`a03`) viennent avant celles de sécurité sociale (`a04` et `a05`), comme l'ordre des fichiers que vous m'avez donné.
+- **Catégories choisies par moi :** j'ai classé certaines affirmations dans la catégorie du sujet (par exemple `protection-sociale` pour les chiffres sur le handicap du cahier logement), pas dans celle du document.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/2-gauche/roussel-pcf/p3: 172 affirmations, 49 chiffrages, 0 erreur(s)

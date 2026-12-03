@@ -1,0 +1,13 @@
+TERMINÉ 39 affirmations, 2 chiffrages
+
+Le validateur donne 0 erreur.
+
+- **Aucun chiffrage ni source de mesure :** aucun des deux documents ne chiffre ses mesures ni ne cite d'étude ou de source à leur appui. Les deux seuls éléments relevés sont des financements sans montant : « prendre sur les profits des multinationales » (mesures 003 à 008) et « faire payer les actionnaires et les milliardaires » (mesure 011).
+- **Pas de chiffrage d'ensemble :** il n'y a donc aucune affirmation de type `budget-global`.
+- **Aucune source citée :** toutes les affirmations ont `source_citee` à `null`, y compris les chiffres comme « 12 Canadair… 234 Rafale », « un mois de salaire par an » pour les pleins d'essence, ou « 2 200 euros net par mois ».
+- **Une affirmation `prevision` :** a016, l'interdiction des licenciements, l'arrêt des suppressions d'emplois et la baisse du temps de travail présentées comme « la seule manière de mettre fin au chômage de masse ».
+- **Rien pour 001, 002, 010 et 012 côté chiffrage :** ces mesures n'ont ni coût, ni financement, ni source dans ces deux documents.
+- **Passages marginaux :** j'ai écarté la biographie, les slogans et les jugements purs. Quelques énoncés polémiques ou idéologiques ont été relevés en `constat`, dans le doute : le « génocide », la gauche qui « se couche devant le mur de l'argent », ou les positions prêtées au RN.
+- **Texte illisible :** aucun. Le tract a été lu par OCR et ne présentait pas de passage abîmé, hors encadrés d'images (guillemets, texte du meeting).
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/1-extreme-gauche/labib-npa-revolutionnaires/p1: 39 affirmations, 2 chiffrages, 0 erreur(s)

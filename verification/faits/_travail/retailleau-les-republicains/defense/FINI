@@ -1,0 +1,26 @@
+Les 12 éléments sont vérifiés et la validation finale ne signale aucune erreur. J'ai relevé 4 incohérences et 1 omission, écrites dans `f01.jsonl` et `f02.jsonl`.
+
+Bilan des 12 verdicts :
+
+- **Surestime (2) :** c176 et 405. Le coût de 0,4 Md€ pour tripler VIGINUM paraît élevé. VIGINUM compte une soixantaine d'agents et environ 2,9 M€ de crédits hors personnel. Mon estimation est d'environ 0,12 Md€, mais elle repose sur une hypothèse de 150 000 € par agent que je n'ai pas sourcée.
+- **Approximatif (8) :** a405, a582, c172, c173, c175, c255, c298, 395 et 399 ont tous ce verdict (ça fait 9 éléments, dont a582 pour l'affirmation qualitative).
+- **Invérifiable (1) :** c256. Aucune source ne chiffre l'apport de BPI, de la Caisse des dépôts, de l'épargne longue ou du Fonds européen de défense.
+
+Sur le calcul, j'ai noté `erreur` pour a405, c172, c255 et 395. Le chiffre de 2,5 Md€ est présenté tantôt comme un surcroît, tantôt comme l'effort total sur cinq ans :
+
+- 650 M€ par an pendant cinq ans font 3,25 Md€.
+- Une montée linéaire de 130 à 650 M€ ajoute environ 1,6 Md€ au-delà de la base.
+- Les 2 Md€ de la loi de programmation militaire couvrent 2024-2030, base actuelle comprise.
+
+Les incohérences et l'omission relevées :
+
+1. **2,5 Md€ de l'IA de défense :** le chiffre est présenté de deux façons contradictoires (voir ci-dessus).
+2. **Trajectoire financière (a687 et a014) :** les trois postes « faire mieux » 56, « faire moins » 32 et « être juste » 8 totalisent 96 Md€. Le projet annonce 146 Md€ pour le déficit et 197 Md€ au total.
+3. **VIGINUM (c176, c298, 405) :** le coût de 0,4 Md€ alimente le total de 2,3 Md€ de la sécurité numérique.
+4. **Omission (a014 et a397) :** l'effort brut de 23 Md€ du programme IA n'est pas rattaché à la trajectoire de 197 Md€ dans les éléments examinés.
+
+Pour a582 (« avantage compétitif »), je n'ai trouvé aucun indicateur officiel de classement. Les sources sont de la presse et le Sénat, donc le verdict reste prudent.
+
+TERMINÉ 12 éléments vérifiés, 5 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/retailleau-les-republicains/defense: 12/12 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

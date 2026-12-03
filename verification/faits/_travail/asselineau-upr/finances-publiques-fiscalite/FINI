@@ -1,0 +1,33 @@
+Les 17 éléments du thème « finances-publiques-fiscalite » sont vérifiés et le validateur passe sans erreur, avec 5 incohérences ou omissions relevées. Les fichiers sont `f01.jsonl` à `f03.jsonl` dans `verification/faits/_travail/asselineau-upr/finances-publiques-fiscalite/`.
+
+**Limites de la vérification :**
+- Le site de la Cour des comptes était inaccessible et le PDF de la DGFiP illisible, donc plusieurs chiffres viennent des résultats de recherche. Ces cas sont signalés comme tels dans les lignes concernées (crédits des contrats aidés, recettes de TVA et de TICPE 2024).
+- Pour la fraude fiscale de 60 à 80 Md€ (a016), seule la presse relaie le constat de la Cour. Faute de source officielle ouverte, le verdict est « invérifiable » et non « trompeur ». Le chiffre vient de Solidaires Finances Publiques (2013), sans confirmation officielle.
+
+**Verdicts par élément :**
+- **Faux :**
+  - 008 : le CICE a été supprimé en 2019, donc les 10 Md€ d'économies visent un dispositif qui n'existe plus.
+- **Surestimés :**
+  - a003 : la hausse du SMIC « augmentera mécaniquement les recettes ». L'OFCE trouve à la place une dégradation de 0,3 point de PIB pour +12,4 %, un scénario plus modeste que le +24 % du programme.
+  - a011 : les 3 Md€ d'économies sur les emplois aidés dépassent de loin les crédits actuels, de l'ordre de la centaine de millions d'euros.
+  - 015 : le plan de 27 Md€ s'additionne bien (27,7 Md€), mais environ 22 Md€ reposent sur les deux lignes UE et CICE, qui sont surévaluées ou sans assiette.
+- **Trompeurs :**
+  - a020 : la TVA et la TICPE représentent environ un tiers des recettes fiscales de l'État, pas « l'essentiel ».
+  - a021 : le dixième des foyers les plus aisés paie 76 % de l'impôt net sur le revenu, mais « classe moyenne » n'est pas défini.
+- **Approximatifs :**
+  - a022 : le chiffre est légèrement supérieur à la moitié (53 % de foyers sans impôt net).
+  - 016 : 12 Md€ contre un solde net de 6,4 à 9,5 Md€.
+  - 022 : 42 M€ supposent une base de 140 M€ pour les frais de l'exécutif, contre 123,3 M€ de dépenses totales de la Présidence.
+- **Exact :** a023 (hausse de 86 % de la fortune des milliardaires, d'après Oxfam).
+- **Invérifiables :** a013, a014, a015, a016, a024, a092 et c003.
+
+**Incohérences et omissions :**
+- Le total de 27 Md€ ne correspond pas à la somme des lignes (27,7 Md€), ni à cette somme avec les 3 Md€ d'emplois aidés (30,7 Md€).
+- Le CICE est qualifié de « très grandes entreprises » (p. 6) puis de « grandes entreprises » (p. 8), alors qu'il n'existe plus.
+- Omission : plusieurs baisses de recettes et hausses de dépenses sont absentes du chiffrage (baisse de TVA, droits de succession, CSG, barème de l'impôt sur le revenu, hôpital, SMIC +24 %).
+- Le financement des baisses d'impôt est attribué à deux sources différentes : la relance par le SMIC et le plan d'économies.
+- Les 12 Md€ liés à l'UE ignorent les 16,4 Md€ de dépenses européennes en France.
+
+TERMINÉ 17 éléments vérifiés, 5 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/asselineau-upr/finances-publiques-fiscalite: 17/17 éléments vérifiés, 5 incohérence(s), 0 erreur(s)

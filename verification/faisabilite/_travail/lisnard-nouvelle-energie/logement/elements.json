@@ -1,0 +1,45 @@
+{
+ "unite": "lisnard-nouvelle-energie/logement",
+ "a_examiner": [
+  {
+   "ref": "logement/renovation-energetique-aides",
+   "position": "Avis simple des ABF hors façade principale, toiture visible et éléments classés, délai de deux mois, et interdiction de s'opposer à l'isolation quand des solutions existent."
+  },
+  {
+   "ref": "logement/fiscalite-immobiliere",
+   "position": "Supprimer l'IFI au profit d'une fiscalité foncière sur valeurs vénales actualisées, rétablir l'imposition de l'usufruitier sur l'usufruit et exonérer de taxe sur les locaux vacants pendant les travaux."
+  },
+  {
+   "ref": "logement/sans-abrisme-hebergement",
+   "position": "Investir dans les structures d'accueil et mener une politique du logement familial."
+  },
+  {
+   "ref": "logement/logements-vacants",
+   "position": "Exonération automatique de taxe sur les locaux vacants pendant la durée des travaux autorisés."
+  },
+  {
+   "ref": "logement/zan-etalement-densification",
+   "position": "Décentraliser l'objectif ZAN aux EPCI, mobiliser 55 000 hectares de zones commerciales (potentiel d'un million de logements) et supprimer la double peine ZAN/SRU ; clarifier l'« extension de l'urbanisation » pour exclure la densification."
+  },
+  {
+   "ref": "logement/sru",
+   "position": "Supprimer l'article 55, éventuellement en transition vers un objectif de flux plafonné ; réforme par contrats EPCI-État, avec intermédiaire et résidences étudiantes comptés, et dérogations locales en cas de blocage SRU/ZAN."
+  },
+  {
+   "ref": "logement/passoires-dpe",
+   "position": "Supprimer l'interdiction (453 000 biens retirés du marché) pour un bonus-malus incitatif, et réformer le DPE sans les indicateurs d'énergie primaire."
+  },
+  {
+   "ref": "logement/urbanisme-procedures",
+   "position": "ABF en avis simple avec délai de deux mois, contentieux plafonné à deux ans, déclaration de modification mineure, seuil d'architecte relevé à 250 m², bornage limité, rescrit urbanistique littoral et dérogations locales SRU/ZAN."
+  },
+  {
+   "ref": "logement/etrangers-logement",
+   "position": "Politique d'assimilation par l'éducation, le respect de la loi, l'emploi et le logement pour les immigrés installés régulièrement."
+  },
+  {
+   "ref": "logement/risques-climatiques",
+   "position": "Évaluation contradictoire des études hydrologiques des PPRI, distinction risque fort/modéré avec régimes distincts et révision automatique tous les dix ans."
+  }
+ ]
+}

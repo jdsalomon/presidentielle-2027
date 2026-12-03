@@ -1,0 +1,21 @@
+Le validateur passe à 13/13 sans erreur, mais seules 7 mesures ont un montant. Les 6 autres sont marquées `inestimable`.
+
+Les 7 mesures chiffrées :
+- **158 (4 millions de logements)** : 1,0 à 3,0 Md€ par an. C'est un calcul de confiance faible. J'ai multiplié les 126 000 logements en plus (400 000 − 274 000) par une part de logements aidés et par environ 30 000 € d'aide par logement.
+- **159 (frais de notaire, moins de 35 ans)** : 3,0 à 4,7 Md€ par an. Je reprends l'Institut Montaigne, qui a chiffré en 2024 la suppression des frais de notaire des primo-accédants jusqu'à 250 000 €. La mesure est proche, pas identique, et la page de l'Institut est incohérente avec elle-même.
+- **160 (PTZ « familles »)** : 0,8 à 2,0 Md€ par an. Le coût unitaire vient de l'étude d'impact officielle du décret 2025-299 (1,35 Md€ pour environ 67 000 prêts). Le nombre de prêts supplémentaires est mon hypothèse.
+- **164 (IFI, logements loués longtemps)** : 0,3 à 1,1 Md€ par an. L'IFI rapporte 2,2 Md€ (DGFiP). La part due aux biens loués (15 à 50 %) est mon hypothèse, faute de statistique.
+- **176 (part de TVA aux maires)** : 0,4 à 1,7 Md€ par an. C'est un transfert de l'État vers les communes, sans effet sur le déficit de l'ensemble des administrations publiques. L'assiette (TVA sur le neuf) vient d'un cabinet d'études, pas d'une source officielle.
+- **178 (réduction de loyer de solidarité)** : 0,9 à 1,3 Md€ par an, classé en coût et non en économie. La baisse d'APL qui compense aujourd'hui cette réduction disparaîtrait avec elle. Le chiffre de 0,9 Md€ pour 2026 vient de l'ANIL et n'est pas revérifié dans la loi de finances.
+- **180 (surloyers)** : 0,05 à 0,15 Md€ par an. Ces recettes vont aux bailleurs sociaux, pas à l'État. Le chiffre de 136 M€ de base est tiré du résumé du ministère, car le PDF du bilan 2022 était illisible.
+
+Les 6 `inestimable` :
+- **161 (donations défiscalisées)** : aucune source trouvée sur le coût du dispositif actuel.
+- **163 (flat tax sur les loyers)** : le PDF DGFiP des revenus 2025 était illisible, donc pas d'assiette officielle.
+- **167 (zones d'accélération)** : la « fiscalité allégée » n'est pas définie.
+- **171 (bureaux vacants défiscalisés)** et **172 (surtaxe sur les bureaux vacants)** : les impôts visés et le barème ne sont pas précisés.
+- **182 (communes à plus de 40 % de logements sociaux)** : la nature de l'aide n'est pas précisée. Je l'ai marquée en doublon de la 158.
+
+TERMINÉ 13 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/philippe-horizons/logement: 13/13 mesures chiffrées, 0 erreur(s)

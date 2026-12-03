@@ -1,0 +1,61 @@
+{
+ "unite": "philippot-les-patriotes/entreprises-industrie",
+ "a_examiner": [
+  {
+   "ref": "entreprises-industrie/reindustrialisation",
+   "position": "Réindustrialise l'économie et crée une Caisse nationale pour l'équipement et la réindustrialisation (crédit productif public)."
+  },
+  {
+   "ref": "entreprises-industrie/tpe-pme-commerce",
+   "position": "Politique sociale et fiscale très avantageuse pour les créateurs, simplification des procédures et allègement des impôts des indépendants et petites entreprises."
+  },
+  {
+   "ref": "entreprises-industrie/etat-strategue",
+   "position": "Développe une planification économique souveraine, un protectionnisme intelligent et de grands projets portés par l'État stratège."
+  },
+  {
+   "ref": "entreprises-industrie/protectionnisme-douanes",
+   "position": "Protectionnisme ciblé, dont 10 % de droits supplémentaires sur la Chine, le Mercosur (7 Md€ par an), fiscalité taxant la concurrence déloyale et circuits courts."
+  },
+  {
+   "ref": "entreprises-industrie/normes-simplification",
+   "position": "Simplifie drastiquement les procédures administratives pour les créateurs d'activité."
+  },
+  {
+   "ref": "entreprises-industrie/financement-epargne",
+   "position": "Crée une Caisse nationale pour l'équipement et la réindustrialisation (crédit productif public)."
+  },
+  {
+   "ref": "entreprises-industrie/fiscalite-societes",
+   "position": "Lutte contre l'optimisation fiscale des grands groupes et crée un système fiscal favorable à la production nationale qui taxe la concurrence déloyale."
+  },
+  {
+   "ref": "entreprises-industrie/souverainete-numerique",
+   "position": "Doctrine numérique patriote reconstruisant une filière complète et soutien massif à l'IA française (recherche, entreprises, calcul)."
+  },
+  {
+   "ref": "entreprises-industrie/libre-echange",
+   "position": "Se libère des accords de libre-échange signés par l'UE."
+  },
+  {
+   "ref": "entreprises-industrie/filieres-agro-bois-textile",
+   "position": "Souveraineté alimentaire par patriotisme économique et planification des productions."
+  },
+  {
+   "ref": "entreprises-industrie/outre-mer",
+   "position": "Politique contre la vie chère (circuits courts, production locale, fret, monopoles), emploi local, formation et industries durables."
+  },
+  {
+   "ref": "entreprises-industrie/prix-marges",
+   "position": "Politique contre la vie chère outre-mer : circuits courts, production locale, fret maritime, lutte contre les monopoles."
+  },
+  {
+   "ref": "entreprises-industrie/investissement-productif",
+   "position": "Stimuler l'investissement dans les infrastructures et dans la production."
+  },
+  {
+   "ref": "entreprises-industrie/monnaie-change",
+   "position": "Loi monétaire instituant un nouveau franc à parité 1 € = 1 nouveau franc, Banque de France réinvestie comme banque centrale fixant les taux, et flottement contrôlé du franc avec dépréciation possible pour la compétitivité."
+  }
+ ]
+}

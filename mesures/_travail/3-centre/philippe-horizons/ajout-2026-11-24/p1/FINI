@@ -1,0 +1,12 @@
+TERMINÉ 13 mesures
+
+J'ai écrit un seul fichier, `01.jsonl`. Le validateur donne 0 erreur et 0 avertissement.
+
+- **Page du programme (3 mesures)** : la baisse du prix de l'électricité pour les industriels, la rénovation des bâtiments publics, et la lutte contre le narcotrafic en outre-mer. Je les ai extraites dans le doute : elles ressemblent à des mesures déjà listées (196, 237, 006), mais l'objet ou la portée diffère. Les deux dernières sont des intentions, sans action précise.
+- **Handicap (8 mesures)** : aucune n'était dans la liste. Le fichier donne la solution d'accompagnement pour chacun, la fin des listes d'attente en IME, la loi sur l'école inclusive, la garantie de 15 jours de répit pour les aidants, le cumul de l'AAH et du salaire pendant un an, les délais de la MDPH, l'accessibilité des centres-villes et centres-bourgs, et les 100 000 logements en habitat partagé et inclusif. La loi sur l'école inclusive est distincte des mesures 119 et 120, qui portent sur les AESH et les professionnels du handicap à l'école.
+- **Logement (2 mesures)** : le reste du fichier recoupe des mesures déjà extraites (158 à 183). Je n'ai gardé que la pérennisation du prêt à taux zéro, distincte du prêt à taux zéro « famille » (160), et l'amortissement accéléré par rapport au « Jeanbrun ». Ce second point est un détail de la mesure 163 (prélèvement forfaitaire sur les revenus locatifs), gardé dans le doute : il sera sans doute repéré comme doublon.
+
+Les trois fichiers sont des pages web, donc `page` vaut `null` partout. Les `id` commencent à 001 ; ils seront renumérotés à l'assemblage.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/3-centre/philippe-horizons/ajout-2026-11-24/p1: 13 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : protection-sociale 7, energie-climat 2, logement 2, outre-mer 1, territoires-ruralite 1

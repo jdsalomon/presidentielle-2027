@@ -1,0 +1,14 @@
+Le validateur ne signale aucune erreur sur les deux fichiers. Les trois éléments sont classés « approximatif », aucun chiffrage du candidat n'existant à comparer.
+
+- **c002 (livret à la naissance financé par les droits de succession) :** la DGFiP a comptabilisé 21,2 Md€ de droits de mutation à titre gratuit en 2025, pour 643 905 naissances (Insee). Cela représente environ 32 900 € par naissance si tout était affecté. Le candidat ne donne ni montant par enfant, ni taux de rendement, ni coût de la garantie.
+- **c006 (surcroît de droits de succession réparti entre les naissances de l'année) :** chaque milliard d'euros de surcroît correspond à environ 1 550 € par compte. Le surcroît dépend de la réforme (exonération à 1 M€, puis taux de 50 à 60 %), et aucune estimation indépendante n'existe.
+- **c016 (bourses de 400 € par mois pour les 18-25 ans, remboursables) :** une bourse coûte 4 800 € par an. Pour environ 6,4 millions de jeunes de 18 à 25 ans, le coût brut serait d'environ 31 Md€ par an, soit environ 3,1 Md€ pour 656 000 bénéficiaires. Le nombre de 6,4 millions est mon estimation à partir des tranches d'âge de l'Insee. Le chiffre de 656 000 boursiers vient d'un résultat de recherche : la page du ministère n'a pas pu être ouverte (erreur 403) et le PDF était illisible, donc je ne l'ai pas cité en extrait.
+
+J'ai aussi relevé deux points dans `f02.jsonl` :
+
+- **Incohérence (c002 et c006) :** la page des 20 propositions affecte « les droits de succession », alors que le chapitre 1 n'affecte que le « surcroît ». Les deux textes parlent aussi de supports différents, un livret à rendement garanti d'un côté, des comptes bloqués de l'autre.
+- **Omission (c016) :** les bourses d'autonomie n'apparaissent dans aucun chiffrage d'ensemble.
+
+TERMINÉ 3 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste/famille-enfance: 3/3 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

@@ -1,0 +1,85 @@
+{
+ "unite": "mikolajczak-equinoxe/territoires-ruralite",
+ "a_examiner": [
+  {
+   "ref": "territoires-ruralite/echelons",
+   "position": "Crée environ 350 pays dirigés par une assemblée élue, en remplacement des départements et intercommunalités, dessinés lors d'une Assise des territoires sur trois ans. Répartition des rôles commune/pays et une compétence = un seul échelon responsable."
+  },
+  {
+   "ref": "territoires-ruralite/finances",
+   "position": "Gel exceptionnel des dotations de fonctionnement hors social (5,6 Md€ d'économies), nouvelle péréquation faisant contribuer les territoires riches et dotation unique libre d'emploi."
+  },
+  {
+   "ref": "territoires-ruralite/amenagement",
+   "position": "Chaque pays aura d'ici 2040 un réseau hospitalier et d'urgence, une gare connectée et un pôle universitaire ; espaces publics pour l'urbanisme relationnel."
+  },
+  {
+   "ref": "territoires-ruralite/soins",
+   "position": "Multiplier les lieux de consultation flexibles, tripler les structures mobiles et mobiliser des espaces d'hôpitaux de proximité et d'Ehpad pour la médecine générale."
+  },
+  {
+   "ref": "territoires-ruralite/agri",
+   "position": "Maintien conditionnel du FEADER des régions (0,1 Md€), sécurité sociale de l'alimentation expérimentale et soutien aux collectivités (foncier, fermes, transformation)."
+  },
+  {
+   "ref": "territoires-ruralite/democratie",
+   "position": "Sénat composé d'élus locaux tirés au sort, assemblée de pays élue à la proportionnelle sans prime majoritaire, sur liste paritaire, avec citoyens tirés au sort."
+  },
+  {
+   "ref": "territoires-ruralite/sp",
+   "position": "D'ici 2040, chaque pays dispose d'un réseau hospitalier et d'urgence, d'une gare connectée et d'un pôle universitaire."
+  },
+  {
+   "ref": "territoires-ruralite/asso",
+   "position": "1 Md€ en 2027 pour visites à domicile, associations et lieux de lien social, 40 000 subventions de plus aux petites associations, bâtiments publics en communs et valorisation du bénévolat."
+  },
+  {
+   "ref": "territoires-ruralite/industrie",
+   "position": "Finance des sites industriels clés en main (0,6 Md€, jusqu'à 1 500 ha) en priorité sur friches et installe les industries en coordination avec les élus."
+  },
+  {
+   "ref": "territoires-ruralite/entreprises",
+   "position": "Faciliter l'accès des PME locales à la commande publique : simplification, garanties Bpifrance et légumeries centrales."
+  },
+  {
+   "ref": "territoires-ruralite/medecins",
+   "position": "Installation des libéraux conditionnée aux besoins locaux, nouveau zonage par bassin de vie, CESP par défaut, nouvelles facultés et antennes en zones sous-dotées et stages facilités."
+  },
+  {
+   "ref": "territoires-ruralite/climat",
+   "position": "Programme de 2 Md€ en 2027 pour bâtiments scolaires et mairies (brasseurs d'air, protections solaires, végétalisation, fontaines) et ombrières (0,29 Md€) dans 61 agglomérations."
+  },
+  {
+   "ref": "territoires-ruralite/normes",
+   "position": "Projet de loi donnant à chaque compétence un seul échelon responsable, et guide en ligne gratuit de l'action publique locale."
+  },
+  {
+   "ref": "territoires-ruralite/fiscalite",
+   "position": "Rétablit en 2027 la taxe d'habitation pour les 20 % de ménages les plus aisés (9,3 Md€) et crée une taxe Territoire progressive remplaçant taxe d'habitation et taxe foncière."
+  },
+  {
+   "ref": "territoires-ruralite/rail",
+   "position": "Accélère la régénération (0,4 Md€), investit dans nœuds et RER métropolitains (0,25 Md€) et relance les TET avec « Nouveau Corail » (0,15 Md€)."
+  },
+  {
+   "ref": "territoires-ruralite/autonomie",
+   "position": "1 Md€ en 2027 pour visites à domicile, associations et lieux de lien social."
+  },
+  {
+   "ref": "territoires-ruralite/intercom",
+   "position": "L'intercommunalité n'est plus imposée : les communes s'associent par convention de durée fixe autour d'un projet ; une chambre des élus par pays réunit toutes les communes."
+  },
+  {
+   "ref": "territoires-ruralite/social",
+   "position": "1 Md€ supplémentaire pour les départements (places d'accueil, éducateurs, jeunes majeurs), immédiatement en 2027."
+  },
+  {
+   "ref": "territoires-ruralite/sup",
+   "position": "Créer de nouvelles facultés de médecine et antennes universitaires en zones sous-dotées."
+  },
+  {
+   "ref": "territoires-ruralite/faune",
+   "position": "1 Md€ en 2027 pour zones humides, haies, tourbières, forêts, OFB et renaturation des villes."
+  }
+ ]
+}

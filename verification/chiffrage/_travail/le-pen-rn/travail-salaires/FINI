@@ -1,0 +1,17 @@
+Les trois mesures sont chiffrées et le validateur ne signale aucune erreur. Les deux sources de presse de la ligne 079 n'ont pas pu être remplacées par des pages officielles que j'aie pu lire.
+
+- **le-pen-rn-079 (refaite, dans `e02.jsonl`)** : le chèque coûterait entre 0 et 0,9 Md€ par an en net, avec une confiance faible.
+  - **Calcul :** 1,04 M de contrats d'apprentissage en cours fin 2024 (Dares) multipliés par 5 700 à 8 000 € donnent 5,9 à 8,3 Md€ en brut.
+  - **Aides remplacées :** j'ai retranché environ 7,4 Md€, le coût brut de l'alternance en 2024 selon la Cour des comptes. J'ai supposé que le chèque remplace les aides à l'embauche actuelles, ce que le programme laisse seulement entendre.
+  - **Résultat :** le net va de −1,5 à +0,9 Md€. La borne basse négative est ramenée à 0 parce que les montants doivent être positifs.
+  - **Doubles comptes :** l'économie de 1,6 Md€ déjà chiffrée par le candidat (le-pen-rn-145) n'est pas déduite, et un chevauchement avec le-pen-rn-080 est possible.
+  - **Contrats de professionnalisation :** ils ne sont pas comptés. Ils alourdiraient le brut de 0,6 à 1,6 Md€.
+  - **Sources :** le site de la Cour des comptes et la page de la Dares ne se laissaient pas lire (connexion refusée, page de vérification). Les extraits viennent donc d'Ekole et de la Banque des Territoires, qui citent ces textes. J'ai mis l'URL officielle de la Cour pour le chiffre de 7,4 Md€, mais sans avoir lu moi-même le PDF.
+- **le-pen-rn-080 (déjà présente, `e01.jsonl`)** : économie de 0,745 Md€ par an, d'après le scénario de recentrage de la Cour des comptes, avec une confiance faible.
+- **le-pen-rn-100 (déjà présente, `e01.jsonl`)** : coût de 0,4 à 1,3 Md€ par an, calculé à partir des effectifs étudiants et du taux d'emploi, avec une confiance faible.
+
+J'ai ajouté le champ `operation_financiere: false` aux deux lignes de `e01.jsonl`.
+
+TERMINÉ 3 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/le-pen-rn/travail-salaires: 3/3 mesures chiffrées, 0 erreur(s)

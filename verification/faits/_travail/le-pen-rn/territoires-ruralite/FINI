@@ -1,0 +1,14 @@
+Les trois éléments sont vérifiés et le validateur final ne signale aucune erreur. Les lignes sont dans `f01.jsonl` (les 3 éléments) et `f02.jsonl` (3 incohérences ou omissions).
+
+- **a049 (bulles immobilières) : approximatif.** Au T4 2025, les prix des logements anciens sont en hausse de 1,1 % sur un an (INSEE), et l'indice Fonciris montre des baisses à Bordeaux, Lille et Nantes. Aucune source officielle ne parle de bulle dans « l'ensemble » des grandes villes, mais le terme n'a pas de définition officielle. Je n'ai donc pas conclu à « faux ».
+- **a050 (abandon de projets sur trente ans) : invérifiable.** La note de la Cour des comptes du 16 novembre 2026 et le rapport du Conseil d'orientation des infrastructures de 2018 sont des PDF que l'outil n'a pas pu lire. Je n'ai donc recopié aucun extrait officiel, et la ligne n'a pas de source de vérification.
+- **159 (baisse de la DGF, 5 Md€) : approximatif, calcul juste.** L'annexe du contre-budget donne bien 5,000 Md€, repris à la page 3. Le PLF 2026 porte 5,17 Md€ de TVA-DGF pour les régions, donc la baisse en représente presque la totalité. La part des EPCI n'est pas détaillée par le candidat. Je n'ai trouvé aucune estimation indépendante de cette mesure.
+
+Les trois lignes ajoutées à la fin :
+- **Incohérence, partage en trois tiers :** le livret entreprise annonce un partage des économies en trois tiers égaux. Le contre-budget affecte environ 72 % de l'effort au déficit.
+- **Incohérence, arrondis :** les totaux de l'annexe tiennent, mais les pages 3 et 4 arrondissent plusieurs postes, de moins de 0,1 Md€ chacun.
+- **Omission, compensation locale :** aucune compensation n'est chiffrée pour les collectivités, qui perdent 5 Md€ de DGF et subissent la suppression de la CFE, de la CVAE et de la C3S.
+
+TERMINÉ 3 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/le-pen-rn/territoires-ruralite: 3/3 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

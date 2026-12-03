@@ -1,0 +1,13 @@
+Les 14 éléments ont chacun leur ligne de vérification, et le validateur indique zéro erreur sur le dossier complet.
+
+- **Fichiers repris :** `f01.jsonl`, `f02.jsonl` et `f03.jsonl` existaient déjà. Ils étaient valides, et `f03` contient deux omissions que j'ai conservées.
+- **Fichier ajouté :** `f04.jsonl` couvre les éléments restants.
+  - **a207 :** approximatif. Le versement automatique existe depuis 2023, mais des impayés subsistent. Selon la Cour des comptes (mai 2025), 25 à 40 % des parents créanciers sont touchés. Je n'ai pas pu lire le PDF de la Cour, donc ce chiffre vient de résultats de recherche. Le rôle d'Attal dans la mise en place n'est pas vérifié.
+  - **a208 :** approximatif. C'est une appréciation qualitative. La Cour indique que le versement dès le premier mois est à l'étude, ce qui va dans le sens du constat.
+  - **a209 :** approximatif. Selon l'Insee, le niveau de vie baisse en médiane de 24 % pour les mères et de 12 % pour les pères, pas de moitié.
+- **Limite de sources :** la Cour des comptes n'a pas pu être lue directement. Pour a207 et a208, la source ouverte est un site de presse qui reprend le communiqué de la Cnaf. Je n'ai donc pas utilisé de verdict `faux` ou `trompeur`, qui exigeraient une source officielle ouverte.
+- **Incohérences :** je n'en ai pas ajouté d'autres que celles déjà présentes dans `f03`.
+
+TERMINÉ 14 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/famille-enfance: 14/14 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

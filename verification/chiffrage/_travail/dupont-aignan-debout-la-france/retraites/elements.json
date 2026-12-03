@@ -1,0 +1,25 @@
+{
+ "unite": "dupont-aignan-debout-la-france/retraites",
+ "a_chiffrer": [
+  {
+   "ref": "dupont-aignan-debout-la-france-021",
+   "texte": "[dupont-aignan-debout-la-france-021] Réindexer les pensions de retraite et les traitements des fonctionnaires sur l’inflation | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/2026-11-livret-economie.md, p. 4 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/2026-11-programme-et-plan-de-financement-economique.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-245",
+   "texte": "[dupont-aignan-debout-la-france-245] Pour les expatriés hors UE, mettre en place un minimum vieillesse spécifique, tout en facilitant l’achat de trimestres | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-09-francais-de-l-etranger.md, p. 5 (https://www.debout-la-france.fr/wp-content/uploads/2025/09/Francais-de-letranger-2025_09-04_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-249",
+   "texte": "[dupont-aignan-debout-la-france-249] Créer des incitations fiscales pour les Français de l’étranger cotisant volontairement à la Caisse des Français de l’Étranger (CFE) | incidence estimée : baisse-recettes | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-09-francais-de-l-etranger.md, p. 5 (https://www.debout-la-france.fr/wp-content/uploads/2025/09/Francais-de-letranger-2025_09-04_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-266",
+   "texte": "[dupont-aignan-debout-la-france-266] Assouplir la validation des trimestres de cotisation vieillesse pour les femmes de commerçants, artisans et agriculteurs qui ont œuvré à l’activité de leur conjoint — Pour mieux assurer leur protection. | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2026-01-agriculture.md, p. 5 (https://www.debout-la-france.fr/wp-content/uploads/2026/01/Agriculture-2026_01-08_Livret.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-10-combat-pour-les-femmes.md, p. 5 (https://www.debout-la-france.fr/wp-content/uploads/2025/10/Combat-pour-les-Femmes-2025_10-21_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-319",
+   "texte": "[dupont-aignan-debout-la-france-319] Aligner les régimes de retraite agricole sur le régime général afin de garantir une retraite digne (égale au minimum vieillesse) — Avec la perspective du départ à la retraite de 50 % des agriculteurs d’ici 2030. | chiffres donnés : 50 % des agriculteurs (reference) | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2026-01-agriculture.md, p. 5 (https://www.debout-la-france.fr/wp-content/uploads/2026/01/Agriculture-2026_01-08_Livret.pdf)"
+  }
+ ]
+}

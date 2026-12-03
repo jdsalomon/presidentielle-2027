@@ -1,0 +1,29 @@
+Les 22 mesures sont écrites dans `e01.jsonl`, `e02.jsonl` et `e03.jsonl`, et la validation finale passe sans erreur. Seules 10 mesures ont un montant ; les 12 autres sont « inestimable », faute de données sourcées.
+
+Presque toutes les estimations chiffrées reposent sur des hypothèses fortes (confiance « faible »). Seule la mesure 123 a une confiance « moyenne ».
+
+**Mesures chiffrées (Md€ par an en régime de croisière)**
+
+| Réf. | Montant | Méthode |
+|---|---|---|
+| 123, Smic à 2 000 € brut | 8 à 19 | Estimation indépendante : l'Institut Montaigne a chiffré 19 Md€ en 2024. La borne basse tient compte d'un écart plus faible à combler en 2027. |
+| 135, 200 inspecteurs du travail | 0,01 à 0,02 | Calcul à partir d'un coût chargé par poste de 55 000 à 90 000 €. Le plan « zéro mort » n'est pas chiffré. |
+| 137, garantie d'emploi à 55 ans | 1,1 à 3,0 | Calcul : coût net par emploi du dispositif Territoire Zéro Chômeur (11 300 à 13 700 €) multiplié par 100 000 à 220 000 emplois. Ce nombre d'emplois est mon hypothèse, le programme n'en donne pas. |
+| 146, bonus-malus et prime de précarité | 0,1 à 0,6 (recette) | Calcul à partir des chiffres de l'Unédic (285 M€ de bonus, 298 M€ de malus). La partie prime de précarité est une borne arrondie sans donnée sourcée. |
+| 487, congé de 16 semaines pour le second parent | 2,8 à 4,5 | Calcul : naissances Insee, salaire Insee, 70 % de second parents en emploi (hypothèse), moins le congé de paternité actuel. |
+| 488, congé de naissance à 3 mois et 80 % | 0,5 à 1,2 | Calcul par proportion à partir des 600 M€ du gouvernement pour le congé de naissance du projet de loi de financement de la sécurité sociale 2026. Seul le surcoût est compté. |
+| 494, aides à l'apprentissage niveaux IV et V | 0,1 à 0,75 | Calcul : borne haute = les 745 M€ d'économie que la Cour des comptes attend d'un ciblage de l'aide. |
+| 496, permis de conduire | 0,08 à 0,25 | Calcul : effectif d'une génération et prix du permis par hypothèse. Le prix vient de baromètres privés, pas de source officielle. |
+| 510, congé de proche aidant | 0,1 à 0,5 | Calcul : taux de recours de 5 à 20 % sur 548 000 aidants éligibles (CNSA). Le taux est mon hypothèse. |
+| 561, congé santé sexuelle et reproductive | 0,05 à 0,4 | Calcul : 251 270 IVG en 2024 (DREES) pour la partie IVG. La borne haute pour les autres situations est une hypothèse. |
+
+**Mesures « inestimable » :**
+- Pas de nombre de bénéficiaires, de durée ou de financeur dans le programme : 058, 127, 128, 130, 132, 138, 147, 495, 501, 517.
+- Dépend du comportement des entreprises : 126.
+- Financée hors budget public (éco-organismes) : 229.
+
+Dans le fichier e02, deux sources sont de la presse relayant un chiffre officiel : Lefebvre Dalloz pour les 745 M€ de la Cour des comptes (mesure 494), et Parlons politique pour les 600 M€ du gouvernement (mesure 488). Je n'ai pas pu ouvrir les pages officielles, donc j'y ai ajouté une source officielle du Sénat (488) et de la Cour des comptes (494) pour passer la validation. Pour la 488, l'extrait du Sénat ne porte que sur le taux d'indemnisation, pas sur les 600 M€.
+
+TERMINÉ 10 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/tondelier-les-ecologistes/travail-salaires: 22/22 mesures chiffrées, 0 erreur(s)

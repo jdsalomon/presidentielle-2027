@@ -1,0 +1,73 @@
+{
+ "unite": "tinland-republique-citoyenne/travail-salaires",
+ "a_examiner": [
+  {
+   "ref": "travail-salaires/emplois",
+   "position": "Garantie à l'emploi pour tous inscrite dans la constitution, plan d'investissement pour l'emploi des jeunes, reprise des emplois dans les quartiers, petites fermes outre-mer, politique d'emploi avec accès à la formation."
+  },
+  {
+   "ref": "travail-salaires/apprentissage-jeunes",
+   "position": "Grand plan d'investissement pour l'emploi des jeunes : valorisation totale de l'apprentissage, immersion en milieu professionnel, formation professionnelle."
+  },
+  {
+   "ref": "travail-salaires/cotisations",
+   "position": "Abolir et interdire toutes les cotisations et charges sur le travail ; baisse des charges des entreprises au plus vite ; fiscaliser les cotisations salariales ; assujettir intéressement, participation et stock-options aux cotisations."
+  },
+  {
+   "ref": "travail-salaires/formation",
+   "position": "Formation permanente concentrée sur les demandeurs d'emploi et les décrocheurs, accès facilité à la formation et à la reconversion."
+  },
+  {
+   "ref": "travail-salaires/fp-salaires",
+   "position": "Doubler les salaires minimums des personnels hospitaliers, et de même pour recherche, éducation, énergie ; rémunération plus adaptée pour les généralistes ; fin de l'indexation des salaires des fonctionnaires dans les DOM-TOM."
+  },
+  {
+   "ref": "travail-salaires/duree",
+   "position": "Passer des 35 heures à 32 heures minimum, pour permettre embauches et repos."
+  },
+  {
+   "ref": "travail-salaires/smic",
+   "position": "Faire passer le salaire minimum à 1 500 € net garantis, et porter le SMIC à 1 600 € net par mois."
+  },
+  {
+   "ref": "travail-salaires/code-travail",
+   "position": "Refonte totale du Code du travail pour le clarifier et le simplifier."
+  },
+  {
+   "ref": "travail-salaires/conges",
+   "position": "Maintenir les trois années de prestation de congé parental : 6 mois pour un premier enfant et 3 ans pour un second."
+  },
+  {
+   "ref": "travail-salaires/democratie-entreprise",
+   "position": "Soutenir l'autogestion, les coopératives et les pratiques démocratiques en entreprise ; encourager l'activité syndicale et associer les syndicats à toute législation sociale."
+  },
+  {
+   "ref": "travail-salaires/licenciements",
+   "position": "Ne pas attribuer le CIR et le CICE aux entreprises qui suppriment des emplois sur le territoire français."
+  },
+  {
+   "ref": "travail-salaires/prix",
+   "position": "Gel des prix et des salaires pendant un an (en cas de sortie de l'Europe) ; redistribuer au peuple la part d'énergie nucléaire revendue à l'extérieur."
+  },
+  {
+   "ref": "travail-salaires/indexation",
+   "position": "Gel des prix et des salaires pendant un an, le temps de stabiliser les nouvelles mesures (en cas de sortie de l'Europe)."
+  },
+  {
+   "ref": "travail-salaires/reprise-coop",
+   "position": "Soutenir et promouvoir l'autogestion des entreprises et les coopératives."
+  },
+  {
+   "ref": "travail-salaires/ecart-max",
+   "position": "Instaurer une rémunération maximale que nul ne peut dépasser dans ses activités professionnelles ; mettre fin aux parachutes dorés dans le privé."
+  },
+  {
+   "ref": "travail-salaires/handicap",
+   "position": "Faire respecter l'emploi des personnes handicapées et taxer très fortement les entreprises qui ne le font pas ; accessibilité au travail et aux infrastructures."
+  },
+  {
+   "ref": "travail-salaires/revenus-sociaux",
+   "position": "Revenu universel et inconditionnel de 1 800 € par adulte et 900 € par mineur, droit constitutionnel, remplaçant aides sociales, chômage et aides au logement, financé par la TVA."
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "unite": "lassalle-resistons/entreprises-industrie",
+ "a_examiner": [
+  {
+   "ref": "entreprises-industrie/reindustrialisation",
+   "position": "Définit un plan Marshall pour la réindustrialisation."
+  },
+  {
+   "ref": "entreprises-industrie/tpe-pme-commerce",
+   "position": "Aide à l'embauche d'apprentis, zones franches pour communes de moins de 15 000 habitants, exonération de charges pour les deux premiers salariés, priorité aux PME dans les appels d'offres locaux."
+  },
+  {
+   "ref": "entreprises-industrie/etat-strategue",
+   "position": "Redonne à l'État l'initiative dans les secteurs clés de l'économie."
+  },
+  {
+   "ref": "entreprises-industrie/normes-simplification",
+   "position": "Veut lutter contre le poids des normes et des surréglementations."
+  },
+  {
+   "ref": "entreprises-industrie/nationalisations-pole-public",
+   "position": "Redonne à l'État l'initiative dans les secteurs clés, rachète des entreprises sensibles via la BPI et renationalise EDF, les autoroutes et des entreprises de défense."
+  },
+  {
+   "ref": "entreprises-industrie/investissements-etrangers",
+   "position": "Fait acheter les entreprises sensibles et stratégiques par la BPI."
+  },
+  {
+   "ref": "entreprises-industrie/industrie-defense",
+   "position": "Rebâtit l'industrie d'armement et d'équipement."
+  },
+  {
+   "ref": "entreprises-industrie/libre-echange",
+   "position": "Retire à la Commission la représentation de la France dans les traités de protection des investissements et interrompt leur négociation (CETA…)."
+  },
+  {
+   "ref": "entreprises-industrie/commande-publique",
+   "position": "Donne la priorité aux PME dans les appels d'offres des collectivités avant ouverture aux multinationales."
+  },
+  {
+   "ref": "entreprises-industrie/formation-industrie",
+   "position": "Développe les stages en entreprise et les enseignements concrets, aide les TPE-PMI à embaucher des apprentis et défiscalise l'embauche d'apprentis par les grandes entreprises."
+  },
+  {
+   "ref": "entreprises-industrie/cout-travail",
+   "position": "Exonère les TPE et PMI de charges sociales pour l'embauche des deux premiers salariés."
+  },
+  {
+   "ref": "entreprises-industrie/foncier-projets",
+   "position": "Zones franches dans les communes de moins de 15 000 habitants, sans taxe foncière ni IS."
+  },
+  {
+   "ref": "entreprises-industrie/filieres-agro-bois-textile",
+   "position": "Dote toutes les filières d'outils de première et deuxième transformation au plus près des territoires de production."
+  },
+  {
+   "ref": "entreprises-industrie/outre-mer",
+   "position": "Développe le tourisme ultramarin et d'excellence par des aides de l'État plus conséquentes."
+  },
+  {
+   "ref": "entreprises-industrie/droit-du-travail",
+   "position": "Réaliser un audit du droit du travail pour simplifier les règles pesant sur employeurs et salariés."
+  }
+ ]
+}

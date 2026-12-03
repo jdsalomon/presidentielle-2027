@@ -1,0 +1,117 @@
+{
+ "unite": "asselineau-upr/finances-publiques-fiscalite",
+ "a_examiner": [
+  {
+   "ref": "finances-publiques-fiscalite/sectoriel",
+   "position": "Justice +20 %, police +20 %, hôpital public +15 %, forte hausse des fonds pour les monuments historiques ; réduction progressive des emplois aidés (3 Md€ d'économie)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/aides-ent",
+   "position": "Supprimer le CICE pour les très grandes entreprises, 10 Md€ d'économies."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/is",
+   "position": "Taxer les géants du net sur leurs profits réalisés sur le marché français, sous peine d'exclusion."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cotis",
+   "position": "Baisse de 50 % des charges patronales des PME et garantie d'État du pouvoir d'achat des retraités."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/effectifs",
+   "position": "Supprimer les conseils régionaux (5 Md€), réduire de 35 % les parlementaires, de 50 % les conseillers départementaux, de 30 % les frais du président et du gouvernement, interdire les sociétés de conseil privées."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/successions",
+   "position": "Diminuer de 5 points les droits de succession en dessous de 300 000 € par héritier."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/energie",
+   "position": "Fin de la double taxation des carburants et gel des tarifs d'électricité et de gaz les deux premières années."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ue",
+   "position": "Sortir de l'UE, de l'euro et de l'OTAN, supprimant les coûts budgétaires de l'appartenance (12 Md€ par an)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/banques",
+   "position": "Établir immédiatement un contrôle des changes et des capitaux, séparer banques de dépôt et d'affaires, et revaloriser le livret A et le LDDS au moins au niveau de l'inflation."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/trajectoire",
+   "position": "Plus grand plan d'économies en 50 ans : 27 Md€ par an sans toucher aux prestations ni aux droits sociaux, puis baisse de la fiscalité."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/fortune",
+   "position": "Créer un impôt exceptionnel de solidarité sur les très grandes fortunes accrues pendant la crise Covid."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/fraude",
+   "position": "Grand plan contre la fraude et l'optimisation fiscales (60 à 80 Md€ par an) via le contrôle des capitaux, et répression de la fraude aux prestations (14 à 45 Md€)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/local",
+   "position": "Supprimer les conseils régionaux (5 Md€) et rehausser la DGF des communes de moins de 5 000 habitants à son niveau de 2014."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/invest",
+   "position": "Redonner à l'État un rôle d'acteur stratégique des investissements d'avenir et investir 15 Md€ dans les infrastructures ultramarines, en partie financés par les économies sur les transferts à l'UE."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ir",
+   "position": "Contribution symbolique de chaque ménage, deux nouvelles tranches au-dessus de 250 000 € et 500 000 €, baisse des tranches moyennes au fil du mandat, annulation de la hausse de CSG."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/capital",
+   "position": "Soumettre toutes les transactions spéculatives en France à la TTF, quelle que soit la nationalité de l'opérateur."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/subventions",
+   "position": "Abolir le financement public des partis (70 M€), réexaminer les subventions et supprimer celles non d'intérêt public ou aux groupes communautaristes."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/tva",
+   "position": "Baisser la TVA sur les produits de consommation courante, mettre fin à la double taxation des carburants, hausser sur le très grand luxe, exempter circuits courts et bio."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ecotaxe",
+   "position": "Écotaxe sur les poids lourds étrangers, présentée comme impossible dans l'Union européenne."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/agri",
+   "position": "Exempter de TVA les denrées en circuit court ou coopératif et les produits français bio ou de permaculture."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/prestations",
+   "position": "Plan de contrôles rigoureux contre la fraude aux prestations sociales, estimée de 14 à 45 Md€ par an."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/defense",
+   "position": "Porter le budget de la défense à au moins 3 % du PIB en fin de quinquennat (contre 1,9 % en 2019) et supprimer les coûts liés à l'OTAN (400 M€)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/pme",
+   "position": "Diminuer de 50 % les charges patronales des PME (moins de 50 M€ de chiffre d'affaires)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/logement",
+   "position": "Mettre en chantier 80 000 logements par an en plus, financés en partie par les fonds cessant d'aller à l'UE."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/bce",
+   "position": "Sortir de l'UE, de l'euro et de l'OTAN, adopter un nouveau franc et une politique de crédit public soutenue par la Banque de France."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/autoroutes",
+   "position": "Imposer une baisse de 10 % des tarifs autoroutiers."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/outremer",
+   "position": "Investir 15 Md€ dans les infrastructures ultramarines, en partie financés par les économies sur les transferts à l'UE."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/prix",
+   "position": "Geler les tarifs de l'électricité et du gaz pendant au moins les deux premières années du mandat."
+  }
+ ]
+}

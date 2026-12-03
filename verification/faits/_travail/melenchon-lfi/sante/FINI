@@ -1,0 +1,30 @@
+Les 57 éléments sont vérifiés et le validateur finit à zéro erreur (6 incohérences ou omissions relevées). Les fichiers sont `f01.jsonl` à `f06.jsonl`, dans `verification/faits/_travail/melenchon-lfi/sante/`.
+
+Trois limites sur mon travail :
+- **Fichier des incohérences :** les incohérences sont à la fin de `f06.jsonl`, avec les 7 derniers éléments, et non dans un fichier séparé.
+- **Corpus non relu :** je n'ai pas rouvert le corpus du candidat ni le PDF du budget d'ensemble. L'omission sur les 360 lits de pédopsychiatrie et la suppression des franchises, et le constat sur le chiffrage d'ensemble (a009, a010), reposent sur les éléments fournis et sont formulés comme « non retrouvé ».
+- **Extraits :** les PDF de l'Inserm, de l'OFDT et de la Cour des comptes se sont ouverts en binaire illisible. Pour plusieurs éléments, l'extrait recopié se limite donc à un titre de page. Certaines sources sont des reprises de presse plutôt que les documents d'origine.
+
+Répartition des verdicts :
+- **Exact (14) :** a225, a234, a235, a239, a243, a248, a249, a250, a252, a254, a256, a257, a265, a266 (plus c030, c031, c032 et c033).
+- **Approximatif :** la plupart des autres, souvent un arrondi favorable (85 % devenu « près de 9 sur 10 », 23 % devenu « 1 sur 4 ») ou un chiffre pas retrouvé sous cette forme (80 000 lits, 7 % d'alcool).
+- **Trompeur :**
+  - a107 : les 40 % de cancers évitables viennent surtout du tabac, de l'alcool et de l'alimentation, pas de l'environnement au sens des pollutions.
+  - a233 : l'INCa dit que la démographie est la première cause du doublement des cancers.
+  - a236 : les 90 % sont la part du diabète de type 2, pas la part due à l'alimentation.
+  - a245 et a217 : la part de la population en désert médical est de 8 à 18 % selon la DREES, contre « plus d'un tiers » dans le programme.
+  - a242, a264 et a270 sont aussi trompeurs.
+- **Surestime :** a259 et c029. Les « près de 10 Md€ » d'économie de gestion dépassent mon calcul (environ 8 Md€) et l'estimation du HCAAM (5,4 Md€). Ils sont aussi à peine inférieurs au total des frais de gestion actuels (8,8 Md€).
+- **Invérifiable :** a106 (le 80 %), a241, a255, a261, a267, a268, a269, c037.
+
+Incohérences et omissions :
+- Le montant de l'économie de gestion du 100 % Sécu est supérieur au plafond des frais actuels.
+- Le coût net du 100 % Sécu n'apparaît pas dans le chiffrage d'ensemble.
+- Les 360 lits de pédopsychiatrie et le zéro reste à charge n'y sont pas non plus.
+- Le programme critique l'ONDAM à +2 % puis propose de le supprimer, sans donner de niveau de remplacement.
+- Les 40 % de cancers évitables sont attribués à des causes différentes dans le livre (a107) et dans le plan santé (a235).
+- Les chiffres sur les déserts médicaux et le médecin traitant sont répétés sans source dans plusieurs documents.
+
+TERMINÉ 57 éléments vérifiés, 6 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/melenchon-lfi/sante: 57/57 éléments vérifiés, 6 incohérence(s), 0 erreur(s)

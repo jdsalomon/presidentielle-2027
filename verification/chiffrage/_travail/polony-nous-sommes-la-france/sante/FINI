@@ -1,0 +1,22 @@
+La mesure « Produire en France les médicaments essentiels » est chiffrée : entre 0,02 et 0,27 Md€ par an, avec une confiance faible. La validation finale donne 0 erreur.
+
+Le programme ne donne aucun montant, donc c'est un calcul de ma part, sans estimation officielle ni indépendante de cette mesure. Je compte seulement les aides publiques à l'investissement, lissées sur 10 ans :
+
+- **Point de départ :** France 2030 a engagé près de 50 M€ d'aides sur 14 projets, qui renforcent la production de 42 médicaments essentiels. 193 molécules sont jugées éligibles.
+- **Bas (0,02 Md€/an) :** le même ratio d'aide par médicament étendu aux 193 molécules donne environ 230 M€ au total.
+- **Haut (0,27 Md€/an) :** un projet aidé par molécule, au niveau de la plus forte aide citée (14 M€ pour l'usine Ipsophène), donne environ 2,7 Md€ au total.
+
+Les surcoûts éventuels (hausse des prix de remboursement, stocks stratégiques, achats publics, crédits d'impôt) ne sont pas comptés, faute de source. Ils pourraient dépasser les aides directes, et je le signale dans `hypotheses`.
+
+Les deux PDF du gouvernement et du Sénat n'ont pas pu être lus par WebFetch, et la page d'economie.gouv.fr a renvoyé une erreur 403. Les extraits viennent donc de deux pages lisibles :
+
+- la [Banque des Territoires](https://www.banquedesterritoires.fr/medicaments-essentiels-quels-sont-les-sept-nouveaux-projets-soutenus-par-letat) ;
+- la [DGE](https://www.entreprises.gouv.fr/la-dge/actualites/france-2030-accelerer-la-relocalisation-de-medicaments-essentiels-en-france).
+
+Le chiffre de 193 molécules éligibles vient d'un résumé de recherche du dossier de presse de janvier 2025, que je n'ai pas pu ouvrir moi-même.
+
+Le fichier est `verification/chiffrage/_travail/polony-nous-sommes-la-france/sante/e01.jsonl`.
+
+TERMINÉ 1 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/polony-nous-sommes-la-france/sante: 1/1 mesures chiffrées, 0 erreur(s)

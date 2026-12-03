@@ -1,0 +1,20 @@
+Le validateur passe sans erreur : 1 élément vérifié, 6 incohérences ou omissions relevées. Les fichiers sont `f01.jsonl` et `f02.jsonl` dans `verification/faits/_travail/roussel-pcf/budget/`.
+
+**Élément [roussel-pcf-a072], verdict « approximatif ».** Les 8,5 Md€ sont 3,5 Md€ de postes d'enseignants plus 5 Md€ de rénovation du bâti. Le calcul est juste : 90 000 postes à 38 700 € font 3,48 Md€. Trois réserves :
+- **Périmètre partiel.** Le total ne couvre que deux mesures. Le dégel du point d'indice, la baisse des effectifs par classe, les accompagnants d'élèves en situation de handicap (AESH) et les 5 Md€ d'urgence pour les lycées n'ont pas de coût dans le tableau.
+- **Nature des 5 Md€.** Ce sont des prêts à taux zéro, remboursés. Leur coût réel pour l'État, c'est-à-dire les intérêts non perçus, n'est pas calculé.
+- **Financement par les 211 Md€.** Le plan présente ces aides aux entreprises comme des « prêts à taux 0 ». Le rapport du Sénat (2023) les décompose en 41 Md€ de Bpifrance, 88 Md€ de dépenses fiscales, 75 Md€ d'allègements de cotisations et 7 Md€ de subventions. Les 3,5 Md€ de la défense ne sont transférés qu'à partir de 2032, une fois les postes pourvus, sans financement précisé avant.
+
+**Incohérences et omissions relevées :**
+- Les coûts scolaires non chiffrés du plan (omission).
+- Les 5 Md€ d'urgence pour les lycées et les 5 Md€ par an de prêts : le tableau ne dit pas s'ils se cumulent.
+- Les mêmes aides aux entreprises servent à plusieurs financements : bâti scolaire et retraites, alors que le cahier Sécurité sociale prévoit aussi de supprimer les exonérations.
+- Le transfert de 3,5 Md€ de la défense coexiste avec des dépenses militaires non chiffrées : dissuasion, lacunes capacitaires, pôle public de défense.
+- Il n'existe aucun budget d'ensemble : les chiffrages sont dispersés, sans total, sans hypothèse de croissance ni trajectoire de dette (omission).
+- La contribution sur les revenus financiers (183 Md€, ou 59 Md€ à 10 %) est affectée à plusieurs dépenses et décrite comme destinée à s'éteindre, donc non pérenne.
+
+La composition des 211 Md€ vient d'une reprise de franceinfo : le PDF de synthèse du Sénat n'était pas lisible et la page du rapport donne seulement le total.
+
+TERMINÉ 1 éléments vérifiés, 6 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/roussel-pcf/budget: 1/1 éléments vérifiés, 6 incohérence(s), 0 erreur(s)

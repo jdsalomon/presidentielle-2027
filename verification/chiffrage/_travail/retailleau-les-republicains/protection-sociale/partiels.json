@@ -1,0 +1,27 @@
+{
+ "examinees": [
+  "retailleau-les-republicains-020",
+  "retailleau-les-republicains-033",
+  "retailleau-les-republicains-034",
+  "retailleau-les-republicains-035",
+  "retailleau-les-republicains-036",
+  "retailleau-les-republicains-037",
+  "retailleau-les-republicains-038",
+  "retailleau-les-republicains-039",
+  "retailleau-les-republicains-040",
+  "retailleau-les-republicains-056",
+  "retailleau-les-republicains-060",
+  "retailleau-les-republicains-061",
+  "retailleau-les-republicains-062",
+  "retailleau-les-republicains-605",
+  "retailleau-les-republicains-606"
+ ],
+ "partiels": [
+  {
+   "ref": "retailleau-les-republicains-037",
+   "couverture": "partielle",
+   "couvert": "Enveloppe d'ensemble de l'assurance chômage (12,5 à 15,7 Md€ par an, ou 14 Md€ en 2032), dont les lignes détaillées sont les règles de juin 2024, les ruptures conventionnelles, les frontaliers et l'alternance emploi-chômage.",
+   "non_couvert": "La suspension de l'indemnisation au troisième refus d'une offre raisonnable n'est pas dans les lignes détaillées de l'enveloppe et n'a pas de chiffrage propre."
+  }
+ ]
+}

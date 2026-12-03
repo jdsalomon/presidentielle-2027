@@ -1,0 +1,73 @@
+{
+ "unite": "dupont-aignan-debout-la-france/ecole",
+ "a_examiner": [
+  {
+   "ref": "ecole/enseignements-nouveaux",
+   "position": "Cours de santé et bien-être au collège, sensibilisation à la malbouffe et aux drogues."
+  },
+  {
+   "ref": "ecole/numerique",
+   "position": "Formation obligatoire des enseignants à l'IA, plan national d'éducation au numérique et à l'IA, sensibilisation aux risques des écrans."
+  },
+  {
+   "ref": "ecole/salaires",
+   "position": "20 % d'augmentation automatique pour tous, puis 20 % supplémentaires en contrepartie d'heures de soutien scolaire ; coût 8 Md€ par an."
+  },
+  {
+   "ref": "ecole/voie-pro",
+   "position": "Doper l'apprentissage en simplifiant l'accès aux entreprises et investir massivement dans la formation agricole."
+  },
+  {
+   "ref": "ecole/sante",
+   "position": "Doubler médecins, infirmières et assistantes sociales scolaires et revaloriser leurs salaires de 15 %, prévention et cours de santé au collège."
+  },
+  {
+   "ref": "ecole/fondamentaux",
+   "position": "Remettre le français en première place avec davantage d'horaires, une meilleure formation des maîtres et des méthodes éprouvées."
+  },
+  {
+   "ref": "ecole/formation-ens",
+   "position": "Formation obligatoire des enseignants à l'IA et cursus IA structuré dès le collège."
+  },
+  {
+   "ref": "ecole/orientation",
+   "position": "Présenter chaque mois, deux heures durant, dès la quatrième, une palette de métiers et de parcours."
+  },
+  {
+   "ref": "ecole/discipline",
+   "position": "Réinstaurer et élargir les peines planchers pour toute agression contre policiers, pompiers, enseignants, soignants."
+  },
+  {
+   "ref": "ecole/civique-laicite",
+   "position": "Modules sur la famille, la responsabilité, le respect et la solidarité, lever de drapeau mensuel obligatoire dans chaque établissement."
+  },
+  {
+   "ref": "ecole/protection-enfance",
+   "position": "Plan national contre la maltraitance et le harcèlement : formation des personnels, coordination école-police-justice, réponse rapide aux signalements."
+  },
+  {
+   "ref": "ecole/ecoles-proximite",
+   "position": "Mettre un terme au regroupement pédagogique excessif qui provoque des fermetures de classes dans les petites communes."
+  },
+  {
+   "ref": "ecole/egalite-genre",
+   "position": "Favoriser les campagnes d'information sur la contraception du Planning Familial, y compris au lycée."
+  },
+  {
+   "ref": "ecole/gratuite",
+   "position": "Mettre fin à l'augmentation des frais annexes de scolarité et réaffirmer la gratuité de l'accès au supérieur et aux concours."
+  },
+  {
+   "ref": "ecole/decrochage",
+   "position": "Zéro jeune sans formation d'avenir : formation qualifiante intensive avec emploi à la clé dans les secteurs en pénurie."
+  },
+  {
+   "ref": "ecole/langues-outremer",
+   "position": "Favoriser les investissements structurants pour l'éducation et l'emploi dans l'outre-mer."
+  },
+  {
+   "ref": "ecole/etranger",
+   "position": "Tripler le budget des bourses (114 M€ en 2023), critères stables, au moins 40 % de titulaires à l'AEFE, apprentissage du français en ligne ou via le CNED, mécénat avec déductions à 80 %, facturation majorée pour les étrangers, gouvernance locale renforcée."
+  }
+ ]
+}

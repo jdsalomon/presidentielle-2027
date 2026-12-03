@@ -1,0 +1,13 @@
+{
+ "unite": "attal-renaissance/logement",
+ "a_chiffrer": [
+  {
+   "ref": "attal-renaissance-005",
+   "texte": "[attal-renaissance-005] Mener une rénovation thermique massive pour que chaque foyer soit protégé des canicules comme du froid | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/chantiers/dette-ecologique.md (https://attalpresident.fr/programme/dette-ecologique)"
+  },
+  {
+   "ref": "attal-renaissance-192",
+   "texte": "[attal-renaissance-192] Faire voter une loi de programmation pour le logement sur cinq ans — Trois objectifs : relancer le marché de la construction, mener une politique de rénovation durable et former les futurs artisans du bâtiment. | chiffres donnés : cinq ans (duree) | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/loi-programmation-logement.md (https://attalpresident.fr/programme/mesures/loi-programmation-logement) ; corpus/3-centre/attal-renaissance/chantiers/dette-ecologique.md (https://attalpresident.fr/programme/dette-ecologique)"
+  }
+ ]
+}

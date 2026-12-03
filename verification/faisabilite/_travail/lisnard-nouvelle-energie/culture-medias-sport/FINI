@@ -1,0 +1,25 @@
+Les 5 positions sont examinées et écrites dans `p01.jsonl` à `p05.jsonl`, dans `verification/faisabilite/_travail/lisnard-nouvelle-energie/culture-medias-sport/`. La validation finale donne zéro erreur ; elle contrôle le format et le niveau des sources, pas l'exactitude des extraits.
+
+| Position | Texte à adopter | Verdict juridique | Verdict politique |
+|---|---|---|---|
+| Éducation artistique et répertoire d'œuvres | Règlement | Possible | Majorité suffit |
+| Avis des architectes des Bâtiments de France | Loi | Sous conditions | Majorité suffit |
+| Délit de recel du secret de l'instruction | Loi | Sous conditions | Majorité suffit |
+| Humanités classiques | Règlement | Possible | Majorité suffit |
+| Certificat médical sportif | Loi | Possible | Majorité suffit |
+
+**À vérifier avant publication :**
+- **Extraits non confirmés mot pour mot :** beaucoup viennent d'un outil qui restitue ou résume les pages. Les plus fragiles sont :
+  - l'essai anglais de 2021 sur la philosophie au primaire, vu seulement par le moteur de recherche (page inaccessible) ;
+  - le décompte du vote au Sénat du 7 juillet 2026 (presse spécialisée) ;
+  - la déclaration de Marine Le Pen du 27 novembre 2026 (presse).
+- **Textes juridiques :**
+  - L'article L121-6 du code de l'éducation est cité d'après une version reproduite par le ministère de la Culture, pas d'après la version en vigueur sur Légifrance.
+  - L'arrêté de 2016 sur les langues anciennes vient d'une copie hébergée par un site tiers.
+  - Les articles du code du sport n'ont pas été ouverts.
+- **Architectes des Bâtiments de France :** le projet de loi logement, qui touche en partie ce sujet, n'est pas définitif. La commission mixte paritaire du 2 décembre 2026 a échoué, il faudra donc actualiser la ligne.
+- **Précédents :** plusieurs ne sont que partiellement comparables, et chaque ligne dit en quoi. Pour le certificat médical, les études étrangères portent sur le sport de compétition, pas sur le loisir.
+
+TERMINÉ 5 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/lisnard-nouvelle-energie/culture-medias-sport: 5/5 positions examinées, 0 erreur(s)

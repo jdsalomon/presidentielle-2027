@@ -1,0 +1,133 @@
+{
+ "unite": "tinland-republique-citoyenne/finances-publiques-fiscalite",
+ "a_examiner": [
+  {
+   "ref": "finances-publiques-fiscalite/sectoriel",
+   "position": "Augmenter le budget départemental et national pour les personnes âgées et instaurer la gratuité des bus et tramways."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/aides-ent",
+   "position": "Ne pas attribuer le CIR et le CICE aux entreprises qui suppriment des emplois en France."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/is",
+   "position": "Taxe TAMIA sur machines et IA, dividendes fortement taxés et plafonnés à 25 % des bénéfices nets, taxation des grands groupes internationaux, allègement fiscal des entreprises."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cotis",
+   "position": "Abolir toutes les cotisations sur le travail, fiscaliser les cotisations salariales, élargir l'assiette patronale, créer un régime universel, restituer 14,1 Md€ à la Sécurité sociale et rembourser sa dette."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cadre",
+   "position": "Ne garder que cinq impôts, audit comptable exhaustif des ministères et transparence totale des comptes publics."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/effectifs",
+   "position": "Aligner les salaires publics sur le privé, supprimer les avantages annexes et retraites dorées des anciens présidents et élus, fermer le Sénat et le CESE."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/energie",
+   "position": "Taxer l'énergie à 5,5 % de TVA au maximum plutôt que 20 %."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ue",
+   "position": "Si le peuple vote oui, sortie immédiate de l'Europe et de l'euro par l'article 50."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/banques",
+   "position": "Séparer banques de dépôt et d'affaires immédiatement, nationaliser certaines banques de crédit, mettre fin à la réserve fractionnaire, localiser les comptes en France et supprimer les « frais bancaires de la honte » (10 Md€)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/fortune",
+   "position": "Rétablir immédiatement l'IFS à recettes affectées aux dépenses sociales, taxe des millionnaires et contribution équitable des plus riches."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/fraude",
+   "position": "Chasse systématique à la fraude fiscale, moyens accrus contre cols blancs, utilisation sociale des biens confisqués."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/local",
+   "position": "Annuler les emprunts toxiques, redonner aux communes au moins 4 Md€ par an d'aides, plus d'autonomie aux maires."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/invest",
+   "position": "Geler et annuler la LGV Poitiers-Limoges (2 Md€) et fermer immédiatement les travaux jugés inutiles."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/niches",
+   "position": "Mettre fin aux cadeaux fiscaux (exonérations fiscales et de cotisations) et à la défiscalisation abusive dans les DOM-TOM."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ir",
+   "position": "IR proportionnel et progressif de 3 % du revenu universel annuel à 50 % du revenu, baisse significative financée par l'annulation des intérêts de la dette, suppression de 1,86 % de CSG sur les pensions."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/capital",
+   "position": "TTF de 1 % sur toutes les transactions, taxe des millionnaires, plus-values taxées pour les seuls particuliers, dividendes et marchés spéculatifs fortement taxés."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/subventions",
+   "position": "Aucun culte subventionné, arrêt des subventions à la presse et à l'audiovisuel, interdiction du financement public des partis, suppression de la redevance audiovisuelle."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/tva",
+   "position": "TVA de 0 à 5 % sur produits de première nécessité, énergie à 5,5 % au maximum, jusqu'à 50 % sur le luxe, plus de TVA sur les taxes."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ecotaxe",
+   "position": "Taxer le transport de marchandises selon la distance, l'aviation commerciale et le secteur maritime."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/agri",
+   "position": "Promouvoir et subventionner les initiatives agricoles respectant l'agriculture biologique, maraîchage et diversification."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/prestations",
+   "position": "Revenu universel inconditionnel de 1 800 € par adulte et 900 € par mineur, remplaçant aides sociales, chômage et aides au logement, financé par la TVA."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/defense",
+   "position": "Un budget militaire étudié pour une armée au service du peuple français."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/immo",
+   "position": "Interdire taxe d'habitation et de séjour, taxe foncière proportionnelle à la superficie revenant à la commune, forte hausse de la taxe sur logements vides."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/sante",
+   "position": "Supprimer la T2A, interdire les LBO et l'entrée du capital dans la santé, annuler les emprunts toxiques hospitaliers, équilibrer la Sécurité sociale, forte taxation du tabac et de l'alcool et reprise de 2 Md€ aux laboratoires."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cir",
+   "position": "Ne pas attribuer le CIR aux entreprises qui suppriment des emplois en France."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/famille",
+   "position": "Relever le quotient familial."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/bce",
+   "position": "Trois monnaies complémentaires, abrogation des lois de 1973, 1993 et 1998, fin de la réserve fractionnaire, retour à l'emprunt auprès de la Banque de France, retour au franc avec dévaluation contrôlée de 20 %, sortie de l'UE si le peuple vote oui."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/dette",
+   "position": "Annuler immédiatement la dette publique « infâme » et les intérêts, ainsi que les emprunts toxiques des communes et hôpitaux, pour financer une baisse de l'impôt sur le revenu."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ecole-privee",
+   "position": "Priorité à l'école publique : mettre fin au financement des écoles privées."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/autoroutes",
+   "position": "Annuler totalement le contrat de privatisation des autoroutes, l'État reprenant ses droits et devoirs."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/outremer",
+   "position": "Imposer à l'UE la reconduction de l'octroi de mer pour 20 ans minimum et en finir avec la défiscalisation jugée abusive."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/prix",
+   "position": "Gel des prix et salaires pendant un an en cas de sortie de l'Europe et encadrement strict des loyers à 15 % du revenu des ménages."
+  }
+ ]
+}

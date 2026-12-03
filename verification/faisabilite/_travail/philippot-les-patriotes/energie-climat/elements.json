@@ -1,0 +1,41 @@
+{
+ "unite": "philippot-les-patriotes/energie-climat",
+ "a_examiner": [
+  {
+   "ref": "energie-climat/eolien-solaire",
+   "position": "Moratoire total et définitif sur les éoliennes, plan de démantèlement et 5 Md€ d'économies par an sur le soutien aux énergies alternatives."
+  },
+  {
+   "ref": "energie-climat/mix-sortie-fossiles",
+   "position": "Investissement massif dans le nucléaire et l'hydroélectricité, refus de la baisse de la part du nucléaire à 50 % dès 2030."
+  },
+  {
+   "ref": "energie-climat/nucleaire-nouveau",
+   "position": "Plan d'investissement massif dans le nucléaire de nouvelle génération, refusant la baisse de la part du nucléaire à 50 % dès 2030."
+  },
+  {
+   "ref": "energie-climat/controle-public-energie",
+   "position": "Rétablir un monopole public dans l'électricité et l'énergie, et empêcher l'ouverture à la concurrence des concessions de barrages."
+  },
+  {
+   "ref": "energie-climat/vehicules-electriques",
+   "position": "Préserver la voiture thermique au-delà de 2035."
+  },
+  {
+   "ref": "energie-climat/marche-europeen-energie",
+   "position": "Quitter le marché européen de l'électricité pour des règles nationales, avec un prix divisé par trois."
+  },
+  {
+   "ref": "energie-climat/precarite-energetique",
+   "position": "Réaliser 5 Md€ d'économies par an sur le soutien aux énergies alternatives et le bouclier énergétique."
+  },
+  {
+   "ref": "energie-climat/fret-rail-mobilites",
+   "position": "Rétablir les monopoles publics dans le rail et l'énergie."
+  },
+  {
+   "ref": "energie-climat/outre-mer",
+   "position": "Intégrer pleinement les Outre-mer dans les politiques de défense, d'énergie, d'agriculture et d'économie bleue."
+  }
+ ]
+}

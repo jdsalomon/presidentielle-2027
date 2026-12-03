@@ -1,0 +1,20 @@
+{
+ "examinees": [
+  "melenchon-lfi-003",
+  "melenchon-lfi-031"
+ ],
+ "partiels": [
+  {
+   "ref": "melenchon-lfi-003",
+   "couverture": "partielle",
+   "couvert": "Enveloppe d'ensemble de 37,5 milliards d'euros (dépenses d'urgence : relancer l'activité par les revenus des classes populaires, 10 mesures). Les lignes détaillées incluent la revalorisation de 10 % des APL (8 Md€, lfi-004) mais pas l'indexation sur l'inflation elle-même.",
+   "non_couvert": "Le coût de l'indexation sur l'inflation de toutes les pensions, allocations familiales et APL, qui n'a pas de ligne chiffrée propre dans le détail des mesures. Seule la revalorisation de 10 % des APL est chiffrée, pas l'indexation pérenne des pensions et des allocations familiales."
+  },
+  {
+   "ref": "melenchon-lfi-031",
+   "couverture": "partielle",
+   "couvert": "Chiffrage de la mesure : 3 milliards d'euros de coût pour l'abrogation des réformes Macron de l'assurance chômage (conditions d'accès, montant, durée, dégressivité).",
+   "non_couvert": "Le coût de la promesse d'aller plus loin que l'abrogation : indemniser les chômeurs en fonction de leurs derniers salaires, dès le premier jour de travail. Ce volet n'est pas chiffré."
+  }
+ ]
+}

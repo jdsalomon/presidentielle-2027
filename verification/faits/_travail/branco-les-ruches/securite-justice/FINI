@@ -1,0 +1,13 @@
+Les trois éléments sont vérifiés et le validateur donne zéro erreur. Je n'ai trouvé aucune incohérence ni omission sur ces trois éléments, donc je n'ai pas créé de dernier fichier.
+
+Les deux sources officielles principales étaient illisibles avec l'outil de lecture des pages : le PDF des Chiffres clés de la justice 2024 et la note du CEVIPOF. J'ai donc dû m'appuyer sur des sites privés et sur la presse. Pour cette raison, j'ai évité les verdicts `faux` ou `trompeur`, qui exigent une source officielle ou un institut.
+
+- **a002** (justice en « mort clinique ») : `approximatif`. Les délais relevés vont de 8,6 mois pour une affaire au fond devant le tribunal judiciaire (2025) à 12,2 mois pour le tribunal correctionnel, du parquet au premier jugement (2025, provisoire). « Mort clinique » est une appréciation que ces chiffres ne permettent pas de trancher. Je n'ai trouvé aucune donnée sur une « conflictualité croissante ».
+- **a003** (diffamation : « plusieurs années ») : `approximatif`. Je n'ai trouvé aucune statistique officielle propre à la diffamation. Un cabinet d'avocats estime environ 18 mois en pratique, et jusqu'à environ 50 mois avec appel et cassation. « Plusieurs années » n'est donc plausible qu'en comptant les recours.
+- **a004** (légitimité des forces de l'ordre) : `approximatif`. Selon le baromètre du CEVIPOF (enquête de janvier 2026, note d'octobre 2026), 73 % des personnes interrogées font confiance à la police et 45 % à la justice. Cela ne va pas dans le sens d'une légitimité « largement remise en question ». Je n'ai trouvé aucun indicateur officiel sur la « perte de contrôle » de territoires par des structures mafieuses.
+
+Les lignes sont dans `verification/faits/_travail/branco-les-ruches/securite-justice/f01.jsonl`.
+
+TERMINÉ 3 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/branco-les-ruches/securite-justice: 3/3 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

@@ -1,0 +1,15 @@
+Les 4 éléments sont vérifiés et le validateur indique zéro erreur. J'ai écrit un seul fichier, `f01.jsonl`, sans fichier d'incohérences, car je n'ai trouvé aucune incohérence ni omission sur ces 4 éléments.
+
+- **a003 (affaire du Gers) : approximatif.** Les faits de base sont confirmés par la presse (La Libre, 15 juin 2026). La fillette, Lyhanna, 11 ans, a disparu le 29 mai 2026 dans le Gers. Le suspect avait fait l'objet de plusieurs plaintes et signalements restés sans suite. Deux réserves : il est mis en examen et nie, et « jamais recoupés » doit encore être établi par l'inspection administrative annoncée. Je n'ai trouvé aucune source officielle sur ce point.
+- **a004 (justice exsangue, « des milliers » d'enfants et de familles) : invérifiable.** Aucune statistique ne compte les plaintes en attente pour ce périmètre. Le champ des sources est donc vide.
+- **a005 (130 dossiers par enquêteur en 2024) : approximatif.** Le rapport n° 1965 de l'Assemblée nationale donne 135 par enquêteur pour la filière investigation de la police nationale en 2024. Europe 1 cite environ 126 d'après la direction nationale de la police judiciaire. Le chiffre de 130 se situe entre les deux. Je n'ai pas pu ouvrir la page d'Europe 1, ce second chiffre vient donc d'un résumé de recherche.
+- **a028 (comparutions immédiates, prisons surpeuplées) : approximatif.**
+  - **2001 :** 31 213 procédures, d'après Vie-publique citant les Chiffres-clés de la Justice.
+  - **2021 :** je n'ai pas retrouvé le chiffre « près de 50 000 ». Vie-publique donne 60 348 pour 2023.
+  - **Prisons :** au 31 janvier 2024, la France est à 124 détenus pour 100 places, troisième derrière la Slovénie (134) et Chypre (132). Le lien de cause avec les seules comparutions immédiates n'est pas démontré.
+
+Plusieurs pages (Vie-publique, Conseil de l'Europe, PDF du ministère de la Justice) n'ont pas pu être ouvertes : erreur 403, page vide ou PDF illisible. Les extraits de a028 viennent donc des résumés de recherche, pas des pages. Je l'ai écrit dans l'explication de cette ligne. L'extrait de a003 est une légende d'article reprise par La Libre. Les dates des sources de a005 et a028 (« 2025 », « 2024 ») sont approximatives.
+
+TERMINÉ 4 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/cazeneuve-la-convention/securite-justice: 4/4 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

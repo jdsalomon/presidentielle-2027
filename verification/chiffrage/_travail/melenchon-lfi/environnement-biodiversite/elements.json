@@ -1,0 +1,85 @@
+{
+ "unite": "melenchon-lfi/environnement-biodiversite",
+ "a_chiffrer": [
+  {
+   "ref": "melenchon-lfi-124",
+   "texte": "[melenchon-lfi-124] Lancer un plan de dépollution de la Méditerranée, ainsi que des façades maritimes et fonds marins de l’Atlantique, de la mer du Nord, de l’océan Indien et du Pacifique — Dans le cadre d’un plan global de rénovation des infrastructures pour les adapter au changement climatique. | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/1-pour-une-bifurcation-ecologique-et-sociale-chapitre3.md (https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3)"
+  },
+  {
+   "ref": "melenchon-lfi-125",
+   "texte": "[melenchon-lfi-125] Rénover l’intégralité des réseaux d’eau et d’assainissement pour limiter les fuites et garantir le droit humain à l’eau et à l’assainissement | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/1-pour-une-bifurcation-ecologique-et-sociale-chapitre3.md (https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3)"
+  },
+  {
+   "ref": "melenchon-lfi-177",
+   "texte": "[melenchon-lfi-177] Créer un haut-commissariat dédié à la condition animale | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/1-pour-une-bifurcation-ecologique-et-sociale-chapitre3.md (https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3)"
+  },
+  {
+   "ref": "melenchon-lfi-183",
+   "texte": "[melenchon-lfi-183] Remplacer les zoos fermés où les animaux sont en captivité par des sanctuaires, lieux de découverte, de préservation d’espèces menacées et de recherche | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/1-pour-une-bifurcation-ecologique-et-sociale-chapitre3.md (https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3)"
+  },
+  {
+   "ref": "melenchon-lfi-185",
+   "texte": "[melenchon-lfi-185] Structurer un service public du réemploi, avec des formations à certains métiers (électricité, électronique, bâtiment, textile) | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/1-pour-une-bifurcation-ecologique-et-sociale-chapitre3.md (https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3)"
+  },
+  {
+   "ref": "melenchon-lfi-186",
+   "texte": "[melenchon-lfi-186] Organiser un maillage de mines urbaines, recycleries et ateliers de réparation dans tout le pays | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/1-pour-une-bifurcation-ecologique-et-sociale-chapitre3.md (https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3)"
+  },
+  {
+   "ref": "melenchon-lfi-190",
+   "texte": "[melenchon-lfi-190] Rendre obligatoires le réemploi, le compostage individuel ou collectif et le recyclage (dans cet ordre de priorité), et généraliser, financer et accélérer les filières de réemploi et de substitution aux matériaux d’origine fossile | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/1-pour-une-bifurcation-ecologique-et-sociale-chapitre3.md (https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3)"
+  },
+  {
+   "ref": "melenchon-lfi-477",
+   "texte": "[melenchon-lfi-477] Aider les victimes des pollutions et les lanceurs d’alerte grâce à un fonds abondé par les consommations polluantes | échéance : en quelques mois | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre1.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1) ; corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-478",
+   "texte": "[melenchon-lfi-478] Redonner à l’État et aux collectivités locales les moyens humains et financiers d’appliquer le triptyque « surveiller, contrôler, sanctionner » et réguler le libre marché | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre1.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1)"
+  },
+  {
+   "ref": "melenchon-lfi-483",
+   "texte": "[melenchon-lfi-483] Gérer les risques industriels avec la création d’une autorité de sûreté des risques industriels indépendante, davantage d’inspecteurs des installations classées (ICPE) et des sanctions renforcées en cas de non-respect de la réglementation | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre1.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1)"
+  },
+  {
+   "ref": "melenchon-lfi-484",
+   "texte": "[melenchon-lfi-484] Créer un centre national de régénération des charbons actifs destinés à la destruction des PFAS dans l’eau | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre1.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1)"
+  },
+  {
+   "ref": "melenchon-lfi-485",
+   "texte": "[melenchon-lfi-485] Lutter contre le cadmium dans les engrais et dans l’alimentation, lancer un plan de réduction de la pollution déjà présente et prendre en charge un réel suivi médical pour les personnes exposées | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre1.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1)"
+  },
+  {
+   "ref": "melenchon-lfi-491",
+   "texte": "[melenchon-lfi-491] Multiplier au moins par trois les effectifs de la police de l’eau et des inspecteurs de l’environnement, étendre leurs missions au contrôle de tout le cycle et garantir leur autonomie face aux préfets et au ministère de l’Agriculture | chiffres donnés : au moins par trois effectifs (cible) | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre1.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1)"
+  },
+  {
+   "ref": "melenchon-lfi-494",
+   "texte": "[melenchon-lfi-494] Garantir l’accès de tous à l’eau par la fin des coupures illégales et un maillage de fontaines, douches et sanitaires publics gratuits | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre1.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1)"
+  },
+  {
+   "ref": "melenchon-lfi-518",
+   "texte": "[melenchon-lfi-518] Organiser un ambitieux plan national de restauration des écosystèmes pour assurer la conservation de la biodiversité, le stockage du carbone et l’adaptation au changement climatique | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre1.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1)"
+  },
+  {
+   "ref": "melenchon-lfi-691",
+   "texte": "[melenchon-lfi-691] Lancer un programme international de dépollution des mers et de l’Océan (récupération des déchets plastiques, équipement des littoraux en stations d’épuration, etc.) en commençant par la Méditerranée et les Outre-mer français | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre5.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5)"
+  },
+  {
+   "ref": "melenchon-lfi-692",
+   "texte": "[melenchon-lfi-692] Augmenter le niveau de protection des aires marines protégées (AMP) et en créer de nouvelles, notamment en haute mer | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre5.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5)"
+  },
+  {
+   "ref": "melenchon-lfi-872",
+   "texte": "[melenchon-lfi-872] Mettre en place des Défenseurs de la nature, chargés de l'eau, de l'air, de la forêt, de la végétalisation et de la perméabilité des sols au niveau communal | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/5-fonder-la-6e-republique-chapitre3.md (https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3) ; corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/ruralite.md (https://melenchon2027.fr/programme/plans-thematiques/ruralite/)"
+  },
+  {
+   "ref": "melenchon-lfi-1016",
+   "texte": "[melenchon-lfi-1016] Mettre en place une structure commune de lutte contre les pollutions et de gestion de la dépollution de l'écosystème de la mer Méditerranée | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/6-un-monde-ordonne-chapitre3.md (https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3)"
+  },
+  {
+   "ref": "melenchon-lfi-1156",
+   "texte": "[melenchon-lfi-1156] Répondre à la surfréquentation touristique des sites naturels fragiles : sensibiliser les vacanciers, baliser et aménager les sites et organiser leur accès pour éviter leur saturation | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/ruralite.md (https://melenchon2027.fr/programme/plans-thematiques/ruralite/)"
+  }
+ ]
+}

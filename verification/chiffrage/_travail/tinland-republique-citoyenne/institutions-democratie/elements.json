@@ -1,0 +1,17 @@
+{
+ "unite": "tinland-republique-citoyenne/institutions-democratie",
+ "a_chiffrer": [
+  {
+   "ref": "tinland-republique-citoyenne-178",
+   "texte": "[tinland-republique-citoyenne-178] Organiser en amont de chaque vote participatif une campagne d'information objective avec débats participatifs montrant le positif comme le négatif | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/gouvernement.md (https://www.sergetinland2027.fr/gouvernement/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-188",
+   "texte": "[tinland-republique-citoyenne-188] Fermeture immédiate du Conseil économique, social et environnemental (CESE) — Institution jugée inutile, entretenant 140 représentants. | chiffres donnés : 140 représentants (reference) | échéance : immédiate | incidence estimée : economie | où : corpus/6-divers/tinland-republique-citoyenne/pages/vie-politique.md (https://www.sergetinland2027.fr/vie-politique/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-195",
+   "texte": "[tinland-republique-citoyenne-195] Interdire toute forme de financement des partis politiques par l'État | incidence estimée : economie | où : corpus/6-divers/tinland-republique-citoyenne/pages/vie-politique.md (https://www.sergetinland2027.fr/vie-politique/)"
+  }
+ ]
+}

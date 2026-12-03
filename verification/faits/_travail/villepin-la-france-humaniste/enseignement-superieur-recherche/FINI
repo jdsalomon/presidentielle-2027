@@ -1,0 +1,26 @@
+Les 9 éléments sont vérifiés et le validateur ne signale aucune erreur. Il reste 6 éléments sans verdict chiffré (voir plus bas). Les lignes sont dans `f01.jsonl` (9 éléments) et `f02.jsonl` (3 incohérences ou omissions).
+
+| Élément | Verdict | Remarque |
+|---|---|---|
+| a108 (liberté académique) | invérifiable | Constat sans indicateur officiel. |
+| a109 (près de la moitié d'une classe d'âge) | invérifiable | Les ordres de grandeur trouvés sont proches, mais je n'ai pas pu ouvrir les pages pour en recopier un extrait. |
+| a110 (près d'un quart de vacataires) | invérifiable | Le rapport IGÉSR d'avril 2025 donne environ 20 %, mais sa page a renvoyé une erreur 403. |
+| a111 (manque criant de moyens) | invérifiable | Constat qualitatif sans chiffre. |
+| a112 (Shanghai et Nobel) | invérifiable | Les pages officielles étaient inaccessibles (403). |
+| a113 (un peu plus de 2 % du PIB) | exact | L'Insee donne 2,19 % en 2023. Eurostat donne 3,1 % pour l'Allemagne. |
+| a114 (3 % du PIB avec 5 Md€) | sous-estimé | Voir le calcul ci-dessous. |
+| c025 (5 Md€ de crédits annuels) | sous-estimé | Même calcul que pour a114. |
+| c026 (financement du plan) | invérifiable | Aucun montant n'est donné pour chaque source de financement. |
+
+Calcul pour a114 et c025 : passer de 2,19 % à 3 % du PIB demande environ 0,81 point de PIB de plus. Avec un PIB 2025 de 2 991,1 Md€ (Insee), cela fait environ 24 Md€ par an, dont les 5 Md€ ne couvrent qu'un cinquième. Le programme ne chiffre aucun effet d'entraînement sur la dépense privée. C'est mon calcul à partir de données Insee, et je n'ai trouvé aucun chiffrage indépendant du programme.
+
+Incohérences et omission relevées :
+- **Écart objectif/budget :** l'objectif de 3 % (environ 24 Md€) et le plan de 5 Md€ ne concordent pas.
+- **Formulation de a109 :** le texte dit « la majorité » puis « près de la moitié » d'une classe d'âge.
+- **Omission :** le chiffrage de 5 Md€ ne couvre ni le statut d'attaché permanent, ni les chaires « jeunes professeurs », ni le Centre national de la recherche appliquée, ni les contrats CIFRE, ni la gratuité de la VAE, ni la réforme du Crédit impôt recherche.
+
+Plusieurs pages officielles ont renvoyé une erreur 403 (IGÉSR, MESR, info.gouv, OCDE) et deux PDF de notes SIES n'étaient pas lisibles. Je n'ai pas inventé d'extraits à leur place, d'où les verdicts « invérifiable » pour a109, a110 et a112. Les chiffres de l'OCDE, de l'OMPI (Corée du Sud, États-Unis) et du MESR (2,18 %) ne viennent que des résultats de recherche, sans extrait recopié.
+
+TERMINÉ 9 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste/enseignement-superieur-recherche: 9/9 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

@@ -1,0 +1,595 @@
+{
+ "positions": [
+  {
+   "sujet": "normes-simplification",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Suppression massive et zéro norme nouvelle",
+   "position": "Revue systématique des normes avec obligation de compensation : deux normes supprimées pour une créée. Garantit en outre des règles stables aux industriels pour qu'ils investissent et innovent.",
+   "mesures": [
+    "cazeneuve-la-convention-052",
+    "cazeneuve-la-convention-061"
+   ]
+  },
+  {
+   "sujet": "normes-simplification",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Réécrire les codes et mettre fin à la surtransposition",
+   "position": "Refonder le droit par la méthode « Code Napoléon » : codes du quotidien (environnement, urbanisme, travail) divisés par quatre, et fin des surtranspositions. Simplification administrative pour les PME négociée avec les organisations représentatives.",
+   "mesures": [
+    "villepin-la-france-humaniste-051",
+    "villepin-la-france-humaniste-245",
+    "villepin-la-france-humaniste-307"
+   ]
+  },
+  {
+   "sujet": "impots-production",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Baisse de 50 Md€ financée par la suppression d'aides",
+   "position": "Baisser les impôts de production au bénéfice de toute la chaîne productive (ETI, PME, TPE), financée par une réduction des aides fiscales.",
+   "mesures": [
+    "cazeneuve-la-convention-056"
+   ]
+  },
+  {
+   "sujet": "impots-production",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Supprimer les impôts de production",
+   "position": "Abolition des impôts de production.",
+   "mesures": [
+    "villepin-la-france-humaniste-231"
+   ]
+  },
+  {
+   "sujet": "aides-publiques",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Supprimer ou réduire les aides",
+   "position": "Réduire les aides fiscales pour financer la baisse des impôts de production.",
+   "mesures": [
+    "cazeneuve-la-convention-056"
+   ]
+  },
+  {
+   "sujet": "aides-publiques",
+   "candidat": "attal-renaissance",
+   "valeur": "Remplacer les subventions par la commande publique",
+   "position": "Remplacer la tradition de subvention par une politique de commande publique, y compris pour les 200 milliards d'euros de France 2040 et la défense : l'argent public achète des produits et services plutôt que de saupoudrer des aides.",
+   "mesures": [
+    "attal-renaissance-201"
+   ]
+  },
+  {
+   "sujet": "aides-publiques",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Conditionner les aides",
+   "position": "Contrats d'Intérêt Général avec les entreprises de plus de 1 000 salariés, intégrant toutes les aides et les conditionnant à des engagements sociaux, économiques et environnementaux (emploi des seniors, jeunes, handicap, alternance, carbone, R&D, cessions de titres).",
+   "mesures": [
+    "villepin-la-france-humaniste-309"
+   ]
+  },
+  {
+   "sujet": "cir-recherche",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Incitations fiscales ciblées",
+   "position": "Mettre en place des incitations fiscales ciblées sur la recherche et les investissements productifs.",
+   "mesures": [
+    "cazeneuve-la-convention-062"
+   ]
+  },
+  {
+   "sujet": "cir-recherche",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Recentrer le CIR",
+   "position": "Réserver le CIR à la France et le cibler sur la deeptech et l'innovation de rupture, avec deux options (taux élevé et contrôle approfondi, ou abattement plus faible semi-automatique). Porter la R&D à 3 % du PIB en fin de quinquennat, créer un Centre National de la Recherche Appliquée, réformer les SATT, 2 500 CIFRE, assouplir le statut JEI.",
+   "mesures": [
+    "villepin-la-france-humaniste-239",
+    "villepin-la-france-humaniste-240",
+    "villepin-la-france-humaniste-275",
+    "villepin-la-france-humaniste-281",
+    "villepin-la-france-humaniste-282",
+    "villepin-la-france-humaniste-283",
+    "villepin-la-france-humaniste-284"
+   ]
+  },
+  {
+   "sujet": "transmission-entreprises",
+   "candidat": "attal-renaissance",
+   "valeur": "Maintenir le Dutreil",
+   "position": "Loi de programmation votée dès 2027 garantissant pour dix ans la pérennité du CIR et du pacte Dutreil. Faciliter l'orientation de l'assurance-vie vers les PME face aux 500 000 PME à transmettre en dix ans.",
+   "mesures": [
+    "attal-renaissance-122",
+    "attal-renaissance-221"
+   ]
+  },
+  {
+   "sujet": "transmission-entreprises",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Exonérer la transmission",
+   "position": "Transmission d'entreprise de son vivant sans droits de succession (0 €) tant qu'il n'y a pas de revente, dans un cadre de sécurité juridique et fiscale.",
+   "mesures": [
+    "villepin-la-france-humaniste-229"
+   ]
+  },
+  {
+   "sujet": "reprise-salaries-ess",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Soutenir la reprise coopérative et l'ESS",
+   "position": "Créer un statut de coentreprise sociale associant association et entreprise, et généraliser le mécénat de compétence via une campagne nationale avec le MEDEF, les syndicats de branche et les fédérations.",
+   "mesures": [
+    "villepin-la-france-humaniste-197",
+    "villepin-la-france-humaniste-199"
+   ]
+  },
+  {
+   "sujet": "gouvernance-salaries",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Salariés au conseil d'administration",
+   "position": "30 % des sièges (un tiers) des conseils pour les entreprises de plus de 1 000 salariés, participation étendue aux entreprises de plus de 50 salariés avec incitations dès 10, un euro de participation pour deux euros de dividende, et actionnariat collectif généralisé.",
+   "mesures": [
+    "villepin-la-france-humaniste-115",
+    "villepin-la-france-humaniste-116",
+    "villepin-la-france-humaniste-179",
+    "villepin-la-france-humaniste-212"
+   ]
+  },
+  {
+   "sujet": "nationalisations-pole-public",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Fonds public d'actifs et régie des autoroutes",
+   "position": "Créer le Fonds France, caisse inaliénable de 1 200 à 1 500 Md€ d'actifs publics fusionnant les gestionnaires d'actifs, et reprendre les autoroutes en régie publique à l'échéance des concessions (2031 et 2036).",
+   "mesures": [
+    "villepin-la-france-humaniste-234",
+    "villepin-la-france-humaniste-236"
+   ]
+  },
+  {
+   "sujet": "etat-strategue",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "État stratège sur des filières prioritaires",
+   "position": "Sécuriser par l'État les filières stratégiques, garantir des règles stables aux industriels, une politique industrielle commune et une doctrine de concurrence moins dogmatique en Europe, et une vaste relance ancrée dans le plan École-Climat-Solidarité.",
+   "mesures": [
+    "cazeneuve-la-convention-060",
+    "cazeneuve-la-convention-061",
+    "cazeneuve-la-convention-114",
+    "cazeneuve-la-convention-115",
+    "cazeneuve-la-convention-131"
+   ]
+  },
+  {
+   "sujet": "etat-strategue",
+   "candidat": "attal-renaissance",
+   "valeur": "Politique de champions européens",
+   "position": "Une seule politique industrielle entre pays volontaires, avec commande publique massive, préférence européenne assumée et douze grands projets technologiques (de l'IA à l'espace et à la santé).",
+   "mesures": [
+    "attal-renaissance-226"
+   ]
+  },
+  {
+   "sujet": "etat-strategue",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "État stratège sur des filières prioritaires",
+   "position": "Un Plan sous l'autorité du Président : nouveau nucléaire, IA souveraine, sûre et sobre, avec retour des Grands Projets.",
+   "mesures": [
+    "villepin-la-france-humaniste-237"
+   ]
+  },
+  {
+   "sujet": "reindustrialisation",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Relocalisation et souveraineté par filières stratégiques",
+   "position": "Plan de réindustrialisation sur dix ans, territoires productifs (écoles de métiers, recherche appliquée, zones d'activité décarbonées), financements innovants avec les collectivités, filière du bâtiment écologique et politique industrielle commune européenne.",
+   "mesures": [
+    "cazeneuve-la-convention-059",
+    "cazeneuve-la-convention-068",
+    "cazeneuve-la-convention-069",
+    "cazeneuve-la-convention-080",
+    "cazeneuve-la-convention-114"
+   ]
+  },
+  {
+   "sujet": "reindustrialisation",
+   "candidat": "attal-renaissance",
+   "valeur": "Relocalisation et souveraineté par filières stratégiques",
+   "position": "Industrie décarbonée sur le territoire, réduction de la dépendance à la Chine par relocalisation partielle et diversification européenne des fournisseurs (matières rares, composants, médicaments), politique industrielle commune avec douze grands projets.",
+   "mesures": [
+    "attal-renaissance-007",
+    "attal-renaissance-020",
+    "attal-renaissance-226"
+   ]
+  },
+  {
+   "sujet": "reindustrialisation",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Objectif chiffré de part de l'industrie",
+   "position": "Porter l'industrie de 10 à 14 % de la valeur ajoutée, avec les investissements du Fonds France orientés vers la réindustrialisation et des contrats territoriaux de compétences dans 100 territoires pilotes.",
+   "mesures": [
+    "villepin-la-france-humaniste-238",
+    "villepin-la-france-humaniste-304",
+    "villepin-la-france-humaniste-305"
+   ]
+  },
+  {
+   "sujet": "foncier-projets",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Foncier industriel facilité et autorisations refondues",
+   "position": "Refonte radicale du régime d'autorisation des projets et foncières publiques régionales (10 milliards d'euros) achetant des terrains industriels pré-autorisés, mis à bail emphytéotique.",
+   "mesures": [
+    "villepin-la-france-humaniste-230",
+    "villepin-la-france-humaniste-303"
+   ]
+  },
+  {
+   "sujet": "libre-echange",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Réciprocité et renégociation",
+   "position": "Adopter en Europe une approche commerciale moins naïve.",
+   "mesures": [
+    "cazeneuve-la-convention-116"
+   ]
+  },
+  {
+   "sujet": "protectionnisme-douanes",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Défense commerciale et mesures miroirs",
+   "position": "Adopter en Europe une approche commerciale moins naïve.",
+   "mesures": [
+    "cazeneuve-la-convention-116"
+   ]
+  },
+  {
+   "sujet": "protectionnisme-douanes",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Renforcer le mécanisme d'ajustement carbone",
+   "position": "Étendre graduellement le périmètre et le niveau du MACF pour maîtriser l'empreinte carbone européenne et favoriser les industries décarbonées dans l'UE.",
+   "mesures": [
+    "villepin-la-france-humaniste-099"
+   ]
+  },
+  {
+   "sujet": "commande-publique",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Préférence européenne",
+   "position": "Commande publique durable avec exigences sanitaires, sociales et environnementales contre le « low-cost », et préférence aux productions nationales et continentales dans les coopérations de défense.",
+   "mesures": [
+    "cazeneuve-la-convention-078",
+    "cazeneuve-la-convention-105"
+   ]
+  },
+  {
+   "sujet": "commande-publique",
+   "candidat": "attal-renaissance",
+   "valeur": "Préférence européenne",
+   "position": "Préférence européenne assumée et commande publique massive ; part européenne accrue des achats de défense dès le premier budget ; règles simplifiées pour les TPE et PME de la défense ; commande publique à la place des subventions.",
+   "mesures": [
+    "attal-renaissance-076",
+    "attal-renaissance-156",
+    "attal-renaissance-201",
+    "attal-renaissance-226"
+   ]
+  },
+  {
+   "sujet": "commande-publique",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Préférence nationale et européenne",
+   "position": "Réserver les commandes publiques aux produits français voire européens.",
+   "mesures": [
+    "collovati-le-peuple-francais-141"
+   ]
+  },
+  {
+   "sujet": "commande-publique",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Préférence européenne",
+   "position": "Défendre un « Buy European Act » fondé sur des critères de souveraineté et de durabilité, et faciliter l'accès des PME à la commande publique.",
+   "mesures": [
+    "villepin-la-france-humaniste-100",
+    "villepin-la-france-humaniste-307"
+   ]
+  },
+  {
+   "sujet": "investissements-etrangers",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Protéger contre l'espionnage économique",
+   "position": "Créer une Direction Générale de la Protection des Entreprises pour défendre les entreprises françaises contre l'espionnage économique et industriel.",
+   "mesures": [
+    "villepin-la-france-humaniste-308"
+   ]
+  },
+  {
+   "sujet": "financement-epargne",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Financements innovants avec les collectivités",
+   "position": "Créer des financements innovants associant les collectivités pour la reconquête industrielle des territoires.",
+   "mesures": [
+    "cazeneuve-la-convention-069"
+   ]
+  },
+  {
+   "sujet": "financement-epargne",
+   "candidat": "attal-renaissance",
+   "valeur": "Fonds et épargne fléchés vers les entreprises",
+   "position": "Fonds d'investissement pour les fonds propres des entreprises de défense (modèle Ace Aero Partners) et orientation facilitée de l'assurance-vie vers les PME.",
+   "mesures": [
+    "attal-renaissance-108",
+    "attal-renaissance-221"
+   ]
+  },
+  {
+   "sujet": "financement-epargne",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Prêts de consolidation garantis pour les fermes",
+   "position": "Ouvrir les prêts de consolidation garantis par BPI France à toutes les fermes, y compris au micro-bénéfice agricole, sans caution personnelle excessive, avec report d'un an des annuités en capital.",
+   "mesures": [
+    "villepin-la-france-humaniste-297"
+   ]
+  },
+  {
+   "sujet": "tpe-pme-commerce",
+   "candidat": "attal-renaissance",
+   "valeur": "Allègements fiscaux et sociaux pour TPE et créateurs",
+   "position": "Statut Auto-TPE pour faciliter l'embauche du premier salarié, « test PME » obligatoire avant chaque nouvelle loi, et assurance-vie orientée vers les PME.",
+   "mesures": [
+    "attal-renaissance-176",
+    "attal-renaissance-177",
+    "attal-renaissance-221"
+   ]
+  },
+  {
+   "sujet": "tpe-pme-commerce",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Soutien public et crédit aux TPE",
+   "position": "Simplification administrative négociée, soutien à la trésorerie et aux fonds propres des PME, accès facilité à la commande publique, et plan 10 000 cafés des territoires (dont plus de 1 000 nouveaux) dans les communes de moins de 3 500 habitants sur cinq ans.",
+   "mesures": [
+    "villepin-la-france-humaniste-209",
+    "villepin-la-france-humaniste-307"
+   ]
+  },
+  {
+   "sujet": "prix-energie-industrie",
+   "candidat": "philippe-horizons",
+   "valeur": "Baisser le prix de l'électricité pour l'industrie",
+   "position": "Baisser le prix de l'électricité pour les industriels et réserver l'électricité décarbonée aux projets industriels localisés en France, avec engagements mesurables de production, emploi et formation.",
+   "mesures": [
+    "philippe-horizons-196",
+    "philippe-horizons-253"
+   ]
+  },
+  {
+   "sujet": "prix-energie-industrie",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Tarifs réglementés au coût de production",
+   "position": "Contrats pour différence garantissant pour 95 % de la facture des prix proches du coût de production du parc électrique français, pour les ménages (−15 % sur la facture) et pour les industriels.",
+   "mesures": [
+    "villepin-la-france-humaniste-128",
+    "villepin-la-france-humaniste-306"
+   ]
+  },
+  {
+   "sujet": "souverainete-numerique",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Investissement massif dans l'IA et les champions souverains",
+   "position": "Consortium européen de modèles frontières (un milliard d'euros par membre, capacité d'au moins 400 milliards d'euros au bout de cinq ans) pour une IA souveraine, sûre et sobre, et IA souveraine dans le Plan présidentiel.",
+   "mesures": [
+    "villepin-la-france-humaniste-041",
+    "villepin-la-france-humaniste-237"
+   ]
+  },
+  {
+   "sujet": "industrie-defense",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Préférence et coopération européennes",
+   "position": "Consolider l'industrie de défense et planifier les coopérations européennes avec préférence aux productions nationales et continentales.",
+   "mesures": [
+    "cazeneuve-la-convention-104",
+    "cazeneuve-la-convention-105"
+   ]
+  },
+  {
+   "sujet": "industrie-defense",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Préférence et coopération européennes",
+   "position": "Consolider les filières de défense : maîtrise des chaînes de valeur, innovations de rupture, donnée souveraine, financement de champions européens, avec un instrument discrétionnaire auprès de la DGA pour une filière drones.",
+   "mesures": [
+    "villepin-la-france-humaniste-053"
+   ]
+  },
+  {
+   "sujet": "matieres-premieres",
+   "candidat": "attal-renaissance",
+   "valeur": "Rouvrir les mines",
+   "position": "Rouvrir le dossier minier en France et en Europe, accélérer les projets de lithium stratégiques (Massif central, Alsace), viser 30 % des besoins couverts par recyclage et réutilisation, créer une filière européenne de recyclage et de raffinage des terres rares, et substituer les matières critiques.",
+   "mesures": [
+    "attal-renaissance-150",
+    "attal-renaissance-151",
+    "attal-renaissance-196",
+    "attal-renaissance-197",
+    "attal-renaissance-198"
+   ]
+  },
+  {
+   "sujet": "economie-circulaire",
+   "candidat": "attal-renaissance",
+   "valeur": "Développer réparation et recyclage",
+   "position": "Viser 30 % des besoins en matières premières couverts par réutilisation et recyclage, filière européenne de recyclage des métaux critiques, substitution des matières critiques et lutte contre les gaspillages.",
+   "mesures": [
+    "attal-renaissance-151",
+    "attal-renaissance-197",
+    "attal-renaissance-198"
+   ]
+  },
+  {
+   "sujet": "economie-circulaire",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Structurer la filière économie circulaire",
+   "position": "Créer un comité stratégique de filière de l'économie circulaire dans le cadre du Conseil National de l'Industrie.",
+   "mesures": [
+    "villepin-la-france-humaniste-299"
+   ]
+  },
+  {
+   "sujet": "formation-industrie",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Valoriser les métiers techniques et l'apprentissage",
+   "position": "Rendre leur dignité aux métiers manuels, techniques, industriels et à l'apprentissage, et développer des territoires productifs avec écoles de métiers.",
+   "mesures": [
+    "cazeneuve-la-convention-068",
+    "cazeneuve-la-convention-070"
+   ]
+  },
+  {
+   "sujet": "formation-industrie",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Apprentissage et lycées professionnels liés aux entreprises",
+   "position": "Contrats territoriaux de réindustrialisation par les compétences dans 100 territoires pilotes, internats d'excellence, filières d'excellence pour bacheliers professionnels et jusqu'à 2 500 contrats CIFRE.",
+   "mesures": [
+    "villepin-la-france-humaniste-267",
+    "villepin-la-france-humaniste-272",
+    "villepin-la-france-humaniste-282",
+    "villepin-la-france-humaniste-305"
+   ]
+  },
+  {
+   "sujet": "prix-marges",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Contrats écrits et de long terme dans les filières",
+   "position": "Étendre les contrats écrits d'EGalim aux céréales et fruits et légumes, et réunir chaque grande filière autour de contrats de long terme fixant volumes et prix selon les coûts de production.",
+   "mesures": [
+    "villepin-la-france-humaniste-132",
+    "villepin-la-france-humaniste-134"
+   ]
+  },
+  {
+   "sujet": "filieres-agro-bois-textile",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Soutien à l'investissement agro-industriel",
+   "position": "Financer par le fonds souverain la modernisation de l'outil agroalimentaire (abattoirs, légumeries de proximité), contrats de filière de long terme, extension d'EGalim, rayon bio et local obligatoire, statut d'exploitation exportatrice et prêts de consolidation.",
+   "mesures": [
+    "villepin-la-france-humaniste-131",
+    "villepin-la-france-humaniste-132",
+    "villepin-la-france-humaniste-134",
+    "villepin-la-france-humaniste-135",
+    "villepin-la-france-humaniste-295",
+    "villepin-la-france-humaniste-297"
+   ]
+  },
+  {
+   "sujet": "outre-mer",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Loi de programmation économique",
+   "position": "Nouvelle loi programme de développement de 15 ans pour les outre-mer, co-construite avec large autonomie de mise en œuvre, avec secteurs prioritaires et modulation de la défiscalisation selon collectivité et secteur.",
+   "mesures": [
+    "villepin-la-france-humaniste-091"
+   ]
+  },
+  {
+   "sujet": "decarbonation-rse",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Soutien à la décarbonation industrielle",
+   "position": "Zones d'activité décarbonées dans les territoires productifs, filière du bâtiment écologique et relance ancrée dans le plan École-Climat-Solidarité.",
+   "mesures": [
+    "cazeneuve-la-convention-068",
+    "cazeneuve-la-convention-080",
+    "cazeneuve-la-convention-131"
+   ]
+  },
+  {
+   "sujet": "decarbonation-rse",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Soutien à la décarbonation industrielle",
+   "position": "Électrification massive des usages, extension du MACF, Contrats d'Intérêt Général avec objectifs carbone, soutien aux entreprises à mission et comptabilité triple capital, double matérialité dans les normes comptables.",
+   "mesures": [
+    "villepin-la-france-humaniste-099",
+    "villepin-la-france-humaniste-242",
+    "villepin-la-france-humaniste-309",
+    "villepin-la-france-humaniste-310",
+    "villepin-la-france-humaniste-311"
+   ]
+  },
+  {
+   "sujet": "dividendes-finance",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Partage des dividendes avec les salariés",
+   "position": "Deux euros de dividende donnent lieu à un euro de participation salariale, dont la moitié pour la moitié la plus basse des salaires.",
+   "mesures": [
+    "villepin-la-france-humaniste-116"
+   ]
+  },
+  {
+   "sujet": "transparence-controle",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Double matérialité dans les normes comptables",
+   "position": "Transformer les normes comptables vers la double matérialité des risques environnementaux et promouvoir la responsabilité territoriale des entreprises.",
+   "mesures": [
+    "villepin-la-france-humaniste-311"
+   ]
+  },
+  {
+   "sujet": "investissement-productif",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Crédit d'impôt",
+   "position": "Incitations fiscales ciblées sur la recherche et les investissements productifs.",
+   "mesures": [
+    "cazeneuve-la-convention-062"
+   ]
+  },
+  {
+   "sujet": "concentration-medias",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Encadrer par la loi",
+   "position": "Fixer par la loi des limites à la concentration capitalistique des médias.",
+   "mesures": [
+    "cazeneuve-la-convention-048"
+   ]
+  },
+  {
+   "sujet": "concentration-medias",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Encadrer par la loi",
+   "position": "Contrôler les entreprises multimédia par la refonte des seuils de concentration sectoriels.",
+   "mesures": [
+    "villepin-la-france-humaniste-034"
+   ]
+  },
+  {
+   "sujet": "parite-dirigeants",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Quota de 40 % de chaque sexe",
+   "position": "Atteindre obligatoirement au moins 40 % de chaque sexe parmi les cadres dirigeants dès 2028, avec extension aux entreprises de 250 salariés et aux établissements publics.",
+   "mesures": [
+    "villepin-la-france-humaniste-251"
+   ]
+  },
+  {
+   "sujet": "infrastructures-concessions",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Régie publique à l'échéance des concessions",
+   "position": "Retour des autoroutes en régie publique à l'échéance des concessions (2031 et 2036).",
+   "mesures": [
+    "villepin-la-france-humaniste-236"
+   ]
+  },
+  {
+   "sujet": "fonds-souverain-actionnariat",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Créer un Fonds France",
+   "position": "Fonds France de 1 200 à 1 500 Md€ d'actifs publics en caisse inaliénable, chaque Français actionnaire, investi en priorité dans la réindustrialisation, avec foncières régionales (10 milliards d'euros), modernisation agroalimentaire et actionnariat collectif généralisé.",
+   "mesures": [
+    "villepin-la-france-humaniste-135",
+    "villepin-la-france-humaniste-212",
+    "villepin-la-france-humaniste-234",
+    "villepin-la-france-humaniste-303",
+    "villepin-la-france-humaniste-304"
+   ]
+  },
+  {
+   "sujet": "energie-production",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Nucléaire, éolien en mer et électrification des usages",
+   "position": "Plan présidentiel avec nouveau nucléaire, éolien en mer industrialisé avec 6 EPR2, et électrification massive des usages pour ménages et industrie.",
+   "mesures": [
+    "villepin-la-france-humaniste-237",
+    "villepin-la-france-humaniste-241",
+    "villepin-la-france-humaniste-242"
+   ]
+  }
+ ]
+}

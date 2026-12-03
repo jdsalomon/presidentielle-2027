@@ -1,0 +1,36 @@
+J'ai écrit les 15 lignes dans `e01.jsonl` et `e02.jsonl`. La validation finale passe sans erreur. Sur les 15, 12 sont chiffrées avec une fourchette et 3 sont marquées inestimables.
+
+| Mesure | Fourchette (Md€ par an) | Méthode et confiance |
+|---|---|---|
+| 160 Référent d'inclusion par établissement | 0,05 – 0,13 | Calcul, faible |
+| 222 Parcours humaniste de 3 à 18 ans | inestimable | Aucun volume horaire ni nombre de référents annoncé |
+| 254 Sanctuariser le budget (+20 % par élève) | 0,1 – 5,9 | Calcul, faible |
+| 255 Revalorisation d'au moins 10 % | 3,3 – 4,0 | Estimation de l'Institut Montaigne, moyenne |
+| 257 Classes à deux enseignants, remédiation, tutorat | 1,5 – 3,0 | Calcul, faible |
+| 258 Auxiliaires d'enseignement | 0,5 – 1,8 | Calcul, faible |
+| 262 Mixité sociale dans le privé | économie de 0,08 – 0,4 | Calcul, faible |
+| 264 Orientation précoce des élèves qui en ont le plus besoin | 0,06 – 0,25 | Calcul, faible |
+| 265 Présélection des enseignants au niveau du bac pour les boursiers | 0,03 – 0,11 | Calcul, faible |
+| 267 Internats d'excellence | 0,09 – 0,23 | Calcul, faible |
+| 268 Pratique artistique, sciences, 30 minutes de sport | 1,0 – 3,0 | Calcul, faible |
+| 270 Objectif de +20 points PISA | inestimable | Objectif d'ensemble, non additionnable |
+| 271 Maisons des Arts, du Lien, des Sciences et du Sport | inestimable | Ni nombre de maisons ni statut précisés |
+| 273 Coordinateur de bien-être et de protection | 0,15 – 0,3 | Calcul, faible |
+| 274 Enseignants spécialisés référents et personnels pérennes | 0,4 – 0,9 | Calcul, faible |
+
+- **Mesure 254 :** le plafond de 5,9 Md€ vient d'un budget relevé de 3 %. Il faut ce relèvement pour passer de +16,6 % (budget constant, baisse de 14,2 % des élèves) à +20 % par élève. J'ai indiqué dans `hypotheses` que l'économie non réalisée par la baisse des effectifs (environ 28 Md€) n'est pas comptée.
+- **Recouvrements :** les mesures 257 et 258 peuvent se recouper, et le référent d'inclusion de la 160 est compté à part de la 274. Je ne les ai pas retranchés, donc leur somme est sans doute un peu surestimée.
+- **Hypothèses propres à moi :** pour la plupart des calculs, les effectifs visés et les quotités sont mes hypothèses, écrites dans `hypotheses`. Le coût d'un ETP d'enseignant (50 k€) est tiré du chiffrage du dédoublement par la Cour des comptes (800 M€ pour 15 987 ETP).
+- **Sources non lues en intégralité :** plusieurs pages (DEPP, vie-publique.fr, Cour des comptes) ont refusé le téléchargement ou renvoyé une page vide. Pour la DEPP, le Sénat et la Cour des comptes, certains extraits viennent des résultats de recherche ou de citations reprises par la Banque des Territoires, pas d'une lecture directe de la page.
+
+TERMINÉ 12 mesures chiffrées
+
+Sources principales :
+- [Institut Montaigne : revaloriser les salaires des enseignants de 10 %](https://www.institutmontaigne.org/presidentielle-2022/legislatives-2022/ensemble/revaloriser-les-salaires-des-enseignants-de-10)
+- [Banque des Territoires : baisse des effectifs scolaires (DEPP)](https://www.banquedesterritoires.fr/baisse-des-effectifs-scolaires-des-previsions-dix-ans-preoccupantes)
+- [Banque des Territoires : inclusion scolaire (Cour des comptes)](https://www.banquedesterritoires.fr/handicap-lecole-la-cour-des-comptes-dresse-un-bilan-contraste-de-linclusion-scolaire)
+- [Banque des Territoires : dédoublement des classes (Cour des comptes)](https://www.banquedesterritoires.fr/dedoublement-de-classes-un-dispositif-peu-efficace)
+- [Banque des Territoires : enseignement privé (Cour des comptes)](https://www.banquedesterritoires.fr/enseignement-prive-la-cour-des-comptes-veut-moduler-les-moyens-selon-la-composition-sociale-des)
+- [DEPP : 197,1 Md€ consacrés à l'éducation en 2024](https://www.education.gouv.fr/depp/en-2024-1971-milliards-d-euros-consacres-l-education-soit-68-du-pib-452853)
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/villepin-la-france-humaniste/ecole: 15/15 mesures chiffrées, 0 erreur(s)

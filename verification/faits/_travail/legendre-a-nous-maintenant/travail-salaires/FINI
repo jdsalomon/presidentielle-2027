@@ -1,0 +1,16 @@
+Je suis arrivé au bout des quatre éléments, et le validateur complet donne 0 erreur. Les lignes sont dans `f01.jsonl`. Je n'ai pas créé de fichier d'incohérences, car je n'ai trouvé aucune incohérence ni omission entre ces éléments.
+
+| Élément | Verdict | Raison principale |
+|---|---|---|
+| a033 | trompeur | Le temps de travail a baissé de 1975 à 2003, mais « ceux qui travaillent le moins » dépend de l'indicateur retenu. À temps complet, la France est sous la moyenne européenne (1 664 h contre 1 784 h en 2024), mais tous salariés confondus elle dépasse l'Allemagne (1 545 h contre 1 518 h). |
+| a044 | trompeur | Le pouvoir d'achat par unité de consommation a progressé de 0,5 % par an en moyenne depuis 2010 (Insee). La croissance est lente mais pas nulle, et seule la France a été vérifiée. |
+| a060 | trompeur | La durée annuelle du travail a baissé de 1975 à 2003, puis « n'évolue plus depuis » (Insee). « N'a fait que décroître depuis 60 ans » ignore vingt ans de stabilité. |
+| a073 | approximatif | Le taux de 8,2 % au 3ᵉ trimestre 2026 correspond bien aux « 8 % ». Le nombre de chômeurs, lui, est d'environ 2,63 millions, contre 2 millions annoncés. |
+
+- **a044 :** la hausse d'environ 23 % entre 2000 et 2024 vient du résumé d'une recherche, pas d'une page Insee rouverte. Je l'ai signalée comme telle dans la ligne.
+- **a073 :** le chiffre de 2,63 millions de chômeurs vient de la presse qui reprend l'Insee. Seul le taux a été relu sur la page Insee.
+- **a060 :** je n'ai pas vérifié le volume total d'heures travaillées, qui dépend aussi du nombre d'emplois. Je n'ai pas non plus vérifié l'« augmentation permanente des taux » de prélèvement.
+
+TERMINÉ 4 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/legendre-a-nous-maintenant/travail-salaires: 4/4 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

@@ -1,0 +1,27 @@
+Le validateur passe sans erreur : 11 mesures sur 11, 0 erreur. Cela ne vérifie que la forme des fichiers.
+
+Sur ces 11 mesures, 7 ont une fourchette et 4 sont `inestimable`. Les fourchettes reposent sur des hypothèses fortes, donc la confiance est `faible` partout.
+
+| Réf. | Résultat (Md€/an) | Base du calcul |
+|---|---|---|
+| 111 | 0,03–0,08 | Résidences dans 98 instituts plus une agence, sur le modèle de la subvention de l'Institut français (25,5 M€) |
+| 112 | 0,01–0,05 | 10 000 mobilités à 1 000–5 000 € chacune, d'après les barèmes de bourse Erasmus+ |
+| 204 | 0,2–0,8 | 573 Maisons Sport-Santé, plus un forfait pour les plans enfants, adolescentes et sédentarité |
+| 207 | 0,1–0,3 | 1 707 bassins de vie, un directeur et un budget de fonctionnement par maison, net des structures existantes |
+| 269 | 0,02–0,08 | 5 000 résidences à 3 600–15 000 € (taux horaire de 60 € d'un appel à candidatures de l'académie de Strasbourg) |
+| 315 | 0,3–1,5 | Complément jusqu'à 12 000 €/an pour 50 000 à 150 000 artistes admis |
+| 316 | 0,2–0,5 | 1 707 maisons à 200 000–300 000 €, net de 30 à 40 % de bassins qui ont déjà un équipement culturel |
+
+- **101, 113, 205, 313 (inestimables) :** il manque le périmètre, le taux ou l'enveloppe. Pour 113, la taxe streaming française (9,3 M€ en 2024) est donnée comme simple repère. Pour 205, la Cour des comptes juge l'accessibilité des équipements sportifs « mal documentée ». Pour 313, la rémunération des auteurs serait payée par les fournisseurs d'IA.
+- **Fragilités :**
+  - Plusieurs extraits viennent de résumés de recherche, faute de pages lisibles : la page du ministère de la Culture sur les artistes-auteurs en 2018 ne donne pas le revenu médian de 15 800 €, et le rapport du Sénat sur l'Institut français était un PDF illisible.
+  - Le coût d'un directeur vient d'un salaire de 2015, et les parts de structures déjà existantes sont supposées.
+  - La source officielle qui a fait passer le validateur pour 112 est une page du ministère de l'Enseignement supérieur sur les bourses étudiantes, qui ne concerne pas des artistes.
+- **Recoupements :**
+  - 205 est marquée doublon de 204, dont la loi la prévoit.
+  - 113 recoupe en partie le chiffrage c037 du candidat, déjà exclu.
+  - 316 ne recompte ni 269 ni 315.
+
+TERMINÉ 7 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/villepin-la-france-humaniste/culture-medias-sport: 11/11 mesures chiffrées, 0 erreur(s)

@@ -1,0 +1,21 @@
+TERMINÉ 182 affirmations, 134 chiffrages
+
+Le validateur donne 0 erreur sur les dix fichiers (a01 à a06, b01 à b04).
+
+**Ce que les documents fournissent**
+- **Contre-budget 2027 :** c'est le seul document chiffré. Ses fiches d'annexe donnent le calcul de la plupart des mesures et des sources nominatives (Cour des comptes, CAE, DREES, PLF, note de l'Institut Avant-Garde). Le document dit lui-même qu'il n'est pas un chiffrage du programme sur cinq ans.
+- **« L'essentiel » :** aucun chiffrage. Il annonce un chiffrage complet « à venir ». Il apporte surtout des constats avec références entre parenthèses, des bibliographies, des encadrés « Pour s'inspirer » et quelques financements. J'ai relevé les références des encadrés comme sources.
+- **Manifeste :** presque aucun fait vérifiable, d'où seulement 6 affirmations.
+
+**Doutes et passages peu lisibles**
+- Le graphique des fraudes de 2023 (contre-budget, p. 26) mélange les montants : je n'ai pas pu attribuer 80 à 120, 13, 2 et 18 milliards à la fraude fiscale ou sociale. L'affirmation a035 le signale.
+- Le graphique de l'empreinte carbone par revenu (a045) est ambigu : je n'ai relevé que les extrêmes, 7,0 et 11,6 tonnes.
+- Le chiffrage des billets d'avion contient un OCR cassé (« Barème 5: Md€ »), noté dans la valeur de la ligne b02.
+- Dans l'annexe du contre-budget, les colonnes se mélangent par endroits. Le rattachement de certaines sources à leur mesure reste donc incertain :
+  - la source « Assurance maladie, Charges et produits pour 2027, §4.4 et §5.1 » : je ne l'ai pas relevée ;
+  - la source du « domicile du futur » : je l'ai rattachée à la mesure 223, mais elle pourrait viser la 226.
+- Dans « L'essentiel », la référence « (Ifop, 2025) » et le chiffre « 73 % attachés à leur commune » sont rattachés à AMF-CEVIPOF 2025 : c'est une lecture de la phrase suivante, la référence étant placée après elle.
+- Le manifeste porte la mention « Novembre 2023 » et parle des européennes de 2024. Je l'ai tout de même classé `programme-2027`, puisque le fichier est daté d'août 2026 et ne porte pas la mention « REPÈRE-pas-2027 ».
+- Le « +300 €/mois » du revenu carbone (a140) est une lecture de l'infographie : un couple avec deux enfants à +75 € par personne.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/2-gauche/mikolajczak-equinoxe/p1: 182 affirmations, 134 chiffrages, 0 erreur(s)

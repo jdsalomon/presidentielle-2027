@@ -1,0 +1,37 @@
+{
+ "unite": "philippot-les-patriotes/finances-publiques-fiscalite",
+ "a_chiffrer": [
+  {
+   "ref": "philippot-les-patriotes-033",
+   "texte": "[philippot-les-patriotes-033] Mettre un terme aux plans d'austérité imposés via les critères de Maastricht | incidence estimée : depense | où : corpus/5-extreme-droite/philippot-les-patriotes/2026-09-projet-pour-la-france.md, p. 4 (https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf)"
+  },
+  {
+   "ref": "philippot-les-patriotes-093",
+   "texte": "[philippot-les-patriotes-093] Réduire le train de vie de l'État, en ciblant les ministères non régaliens — Présenté comme la première source de redressement des finances publiques, avec la sortie de l'UE et l'abandon de l'euro, tout en maintenant les investissements nécessaires. | incidence estimée : economie | où : corpus/5-extreme-droite/philippot-les-patriotes/2026-09-projet-pour-la-france.md, p. 8 (https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf)"
+  },
+  {
+   "ref": "philippot-les-patriotes-095",
+   "texte": "[philippot-les-patriotes-095] Supprimer les dépenses inutiles dans l'administration et les aides mal employées ou mal ciblées | incidence estimée : economie | où : corpus/5-extreme-droite/philippot-les-patriotes/2026-09-projet-pour-la-france.md, p. 8 (https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf)"
+  },
+  {
+   "ref": "philippot-les-patriotes-098",
+   "texte": "[philippot-les-patriotes-098] Stimuler l'investissement dans les infrastructures et dans la production | incidence estimée : depense | où : corpus/5-extreme-droite/philippot-les-patriotes/2026-09-projet-pour-la-france.md, p. 8 (https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf)"
+  },
+  {
+   "ref": "philippot-les-patriotes-102",
+   "texte": "[philippot-les-patriotes-102] Rétablir la justice fiscale pour soulager les classes moyennes | incidence estimée : baisse-recettes | où : corpus/5-extreme-droite/philippot-les-patriotes/2026-09-projet-pour-la-france.md, p. 9 (https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf)"
+  },
+  {
+   "ref": "philippot-les-patriotes-103",
+   "texte": "[philippot-les-patriotes-103] Alléger les taxes et impôts pour les indépendants et les petites entreprises | incidence estimée : baisse-recettes | où : corpus/5-extreme-droite/philippot-les-patriotes/2026-09-projet-pour-la-france.md, p. 9 (https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf)"
+  },
+  {
+   "ref": "philippot-les-patriotes-104",
+   "texte": "[philippot-les-patriotes-104] Lutter contre l'optimisation fiscale des grands groupes | incidence estimée : hausse-recettes | où : corpus/5-extreme-droite/philippot-les-patriotes/2026-09-projet-pour-la-france.md, p. 9 (https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf)"
+  },
+  {
+   "ref": "philippot-les-patriotes-105",
+   "texte": "[philippot-les-patriotes-105] Moins taxer les petits héritages | incidence estimée : baisse-recettes | où : corpus/5-extreme-droite/philippot-les-patriotes/2026-09-projet-pour-la-france.md, p. 9 (https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf)"
+  }
+ ]
+}

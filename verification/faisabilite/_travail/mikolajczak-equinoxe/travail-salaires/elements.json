@@ -1,0 +1,45 @@
+{
+ "unite": "mikolajczak-equinoxe/travail-salaires",
+ "a_examiner": [
+  {
+   "ref": "travail-salaires/emplois",
+   "position": "Développer l'insertion par l'activité économique : +8 % d'emplois aidés (0,05 Md€, 2027)."
+  },
+  {
+   "ref": "travail-salaires/apprentissage-jeunes",
+   "position": "Valoriser les voies technologiques et professionnelles, stages et ateliers pratiques, soutenir l'apprentissage aux premiers niveaux, bonifier celui des formations aux compétences de demain."
+  },
+  {
+   "ref": "travail-salaires/cotisations",
+   "position": "Réduire les exonérations (environ 80 Md€) : intégrer intéressement et participation dans la réduction générale (3,7 Md€), prolonger le gel des allègements (2,8 Md€), plafonner l'exonération des indemnités de rupture à 48 000 € (0,8 Md€), en 2027."
+  },
+  {
+   "ref": "travail-salaires/formation",
+   "position": "Financer la formation aux métiers industriels (0,2 Md€), démultiplier les capacités de formation des secteurs vitaux, accompagner la reconversion des secteurs en déclin, faciliter la VAE, orienter vers les métiers essentiels."
+  },
+  {
+   "ref": "travail-salaires/fp-salaires",
+   "position": "+100 € net par mois pour infirmiers et aides-soignants des établissements publics et privés non lucratifs (1,1 Md€), +200 € net pour les enseignants du premier degré (1,1 Md€), dès 2027."
+  },
+  {
+   "ref": "travail-salaires/sante-securite",
+   "position": "Aménager les horaires et arrêter les chantiers en vigilance rouge, salariés indemnisés par l'activité partielle, et indemniser les parents quand l'école ferme à cause de la chaleur (1,2 Md€, 2027)."
+  },
+  {
+   "ref": "travail-salaires/chomage",
+   "position": "Plafonner les grandes allocations : salaire de référence à environ 2,5 plafonds de la Sécurité sociale, allocation maximale de 8 000 à 5 600 € par mois (0,3 Md€, 2027)."
+  },
+  {
+   "ref": "travail-salaires/penibilite-retraite",
+   "position": "Porter une attention particulière aux conditions de travail et à la pénibilité dans les retraites pour les métiers des secteurs vitaux et stratégiques."
+  },
+  {
+   "ref": "travail-salaires/prix",
+   "position": "Baisser l'accise sur l'électricité des ménages de 18 €/MWh (4,6 Md€, 2027)."
+  },
+  {
+   "ref": "travail-salaires/arrets-maladie",
+   "position": "Limiter les durées de prescription et de renouvellement, accompagner les arrêts longs (0,2 Md€ d'économies, 2027)."
+  }
+ ]
+}

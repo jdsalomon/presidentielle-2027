@@ -1,0 +1,19 @@
+Les deux éléments sont vérifiés et le validateur ne signale aucune erreur.
+
+- **a019, recettes (verdict : approximatif).** L'impôt sur les sociétés à 62 Mds correspond à la loi de finances 2026 (61,6 Md€). L'impôt sur le revenu à 90 Mds est inférieur aux montants publiés pour 2026, qui vont de 96,8 à 104,0 Md€ selon la version. Les autres recettes ne sont pas chiffrées.
+- **a020, budget par administration (verdict : sous-estime).** Pour 2025, l'Insee donne 607,7 Md€ de dépenses pour l'État, 335,5 pour les collectivités et 803,2 pour la sécurité sociale. Les chiffres du candidat (300, 150 et 120 Mds) sont nettement plus bas, et il ne précise pas leur périmètre.
+
+Les deux sources de référence sont le rapport du Sénat sur le projet de loi de finances 2026 et le tableau de l'Insee sur les dépenses par administration. Les montants de la loi de finances initiale et du projet de loi de fin de gestion viennent de sites de presse ou de suivi budgétaire (DépensesPubliques.fr, Daf-mag). Je ne les ai pas ouverts, donc je ne les ai pas recopiés comme extraits dans les fichiers.
+
+J'ai relevé 5 incohérences ou omissions :
+- Les économies chiffrées totalisent environ 343 à 373 Mds, soit plus que les 300 Mds annoncés pour le budget de l'État. Le poste « subventions aux entreprises » seul en représente 200.
+- Le budget affiche 570 Mds de dépenses contre 152 Mds de recettes chiffrées, sans total ni solde.
+- Les baisses d'impôts et de cotisations n'ont aucun montant.
+- Plusieurs dépenses nouvelles ne sont pas chiffrées : drones, Canadair, dessalement, contrôles aux frontières.
+- Le calendrier est contradictoire : un effet sur le pouvoir d'achat est annoncé pour fin 2027, alors que la mise en œuvre est prévue pour novembre 2027.
+
+Les fichiers sont `f01.jsonl` (les deux éléments) et `f02.jsonl` (les incohérences), dans `verification/faits/_travail/collovati-le-peuple-francais/budget/`.
+
+TERMINÉ 2 éléments vérifiés, 5 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/collovati-le-peuple-francais/budget: 2/2 éléments vérifiés, 5 incohérence(s), 0 erreur(s)

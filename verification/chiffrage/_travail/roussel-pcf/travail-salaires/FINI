@@ -1,0 +1,28 @@
+J'ai traité les 10 mesures dans `e01.jsonl`, et la validation finale passe avec zéro erreur. Quatre sont chiffrées, six sont déclarées inestimables.
+
+**Chiffrées**
+
+| Mesure | Fourchette (Md€ par an) | Méthode | Confiance |
+|---|---|---|---|
+| 093, réduction du temps de travail | 16,8 à 26,4 | Chiffrage de l'Institut Montaigne (2022), fonction publique plus aide aux entreprises | faible |
+| 161, sanctions handicap | 0,2 à 0,55 (recette) | Calcul : doublement des contributions actuelles | faible |
+| 163, statut de salarié en ESAT | 1,0 à 1,8 | Calcul : environ 125 000 travailleurs × écart au Smic | faible |
+| 257, statut et salaires en EHPAD | 0,8 à 1,6 | Calcul : environ 391 600 ETP × revalorisation de 5 à 10 % | faible |
+
+- **093 (temps de travail)** : le texte ne fixe pas la durée. J'ai supposé la semaine de 32 heures, que Roussel défendait en 2022.
+- **161 (sanctions handicap)** : le texte ne dit pas de combien les sanctions augmentent. J'ai retenu un doublement.
+- **163 (ESAT)** : je n'ai pas pu ouvrir les pages qui donnent les effectifs (DREES) et la rémunération moyenne actuelle (rapport IGAS de 2019). Ces deux chiffres viennent de résultats de recherche et sont à vérifier. Le fichier le signale.
+- **257 (EHPAD)** : le taux de 5 à 10 % est mon hypothèse. Le coût moyen par salarié (environ 40 000 €) vient d'une source secondaire non vérifiée.
+
+**Inestimables**
+
+- **030 (formation)** : aucun effectif, filière ni calendrier.
+- **038 (vacances)** : pas de dispositif ni de public précis. Le billet de train est déjà couvert par le chiffrage de 8 Md€ du candidat sur les transports (c042).
+- **088 (santé au travail)** : aucune action ni enveloppe. Le transfert AT-MP vers la branche maladie est interne à la Sécurité sociale, donc ce n'est pas une dépense nouvelle.
+- **092 (Sécurité-Emploi-Formation)** : revenu garanti, durée et nombre de bénéficiaires non précisés.
+- **340 (CARSAT)** : aucun effectif ni budget indiqué.
+- **352 (cotisations patronales modulées)** : barème et seuils non précisés, le solde peut être nul.
+
+TERMINÉ 4 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/roussel-pcf/travail-salaires: 10/10 mesures chiffrées, 0 erreur(s)

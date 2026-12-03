@@ -1,0 +1,20 @@
+Les 9 éléments ont chacun leur ligne, et la validation finale passe sans erreur. f01 et f02 étaient déjà valides, j'ai écrit f03 pour les six éléments restants.
+
+Verdicts de f03 (a182, a196, a197, a199, a200, a201) :
+- **a182 (Europe à 27) : approximatif.** L'unanimité est exigée pour l'harmonisation fiscale, mais pas pour toute décision européenne. Je n'ai pas pu ouvrir la page EUR-Lex : l'extrait vient du texte de l'article 115 repris dans les résultats de recherche, et la ligne le signale.
+- **a196 (Brexit, PIB et commerce) : approximatif.** L'OBR estime l'effet à environ 4 % de PIB et 15 % de commerce à long terme, mais « la croissance n'est jamais venue » est trop absolu. Les sites de l'OBR ont renvoyé une erreur 403, donc l'extrait vient d'Euronews qui rapporte l'OBR.
+- **a197 (Britanniques et Brexit) : exact.** 57 à 58 % des Britanniques jugent le Brexit une mauvaise décision (YouGov, juin et novembre 2026). Le volet « l'Europe y a aussi perdu » n'a pas été vérifié.
+- **a199 (avoirs russes gelés) : exact.** Environ 210 milliards d'euros sont gelés, dont environ 185 milliards chez Euroclear en Belgique. Ces chiffres viennent de la presse, faute de source officielle ouverte.
+- **a200 (les Européens financent l'Ukraine) : approximatif.** L'Europe est le premier donneur selon le Kiel Institute, mais les États-Unis restent un donneur important.
+- **a201 (chute de l'Ukraine) : invérifiable.** C'est un scénario hypothétique ; je n'ai trouvé que les chiffres Eurostat sur les réfugiés ukrainiens.
+
+Les trois incohérences et omissions de f02 restent en place :
+- **Défense et investissements européens :** aucun montant dans le chiffrage d'ensemble.
+- **Droits de douane sur les produits chinois :** ils semblent contredire l'engagement « aucun impôt n'augmente ».
+- **« Année blanche » :** elle semble contradictoire avec ce même engagement si elle gèle le barème de l'impôt sur le revenu.
+
+Pour a037, un point d'attention déjà noté dans f01 : l'extrait ne vient que d'un article de presse, sans source officielle sur la « domination des technologies d'avenir ».
+
+TERMINÉ 9 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/europe-international: 9/9 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

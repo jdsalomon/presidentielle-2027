@@ -1,0 +1,13 @@
+Les 21 fichiers de la partie 1 sont lus et relevés, et le validateur donne 0 erreur.
+
+TERMINÉ 99 affirmations, 23 chiffrages
+
+- **Sources citées par le candidat :** il en cite très peu. Seules la Banque de France (256 € par tonne évitée), l'OCDE (six générations pour sortir de la pauvreté), le CESE (objectif de 2,5 % du budget de l'État pour les associations) et « les études récentes » apparaissent. Les autres chiffres, sondages compris, n'ont pas de source indiquée, donc `source_citee` est à `null`.
+- **Pages :** les documents sont des pages web, donc toutes les `page` sont à `null`.
+- **Chiffrage d'ensemble :** je n'ai trouvé aucun chiffrage global du programme, donc aucune affirmation de type `budget-global`.
+- **Sommaire :** il n'apporte que la méthode du programme (5 000 comptes rendus, 150 auditions) et un constat démographique. Le reste est la liste des 258 propositions, sans chiffrage.
+- **Mesures liées :** j'ai rattaché les affirmations aux ids de `mesures/`. Quelques rattachements sont approximatifs, car la numérotation du programme (1 à 258) diffère de celle des mesures extraites (1 à 327).
+- **Passage abîmé :** chapitre 17, un caractère illisible dans « 750�000 » (personnes en « mort sociale »). Je n'ai pas relevé ce chiffre.
+- **Chiffres non rattachés :** « ×2 la croissance potentielle » (programme économique) est relevé comme prévision sans mesure liée. Les ids de mesures cités au passage 105 à 121 du chapitre 12 ont été faits d'après les intitulés.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/6-divers/villepin-la-france-humaniste/p1: 99 affirmations, 23 chiffrages, 0 erreur(s)

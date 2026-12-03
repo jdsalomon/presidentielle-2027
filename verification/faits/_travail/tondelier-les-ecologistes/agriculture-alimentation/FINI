@@ -1,0 +1,21 @@
+Les 9 éléments sont vérifiés et le validateur indique zéro erreur. Seuls 4 verdicts s'appuient sur une source officielle, et aucun n'a pu être tranché par les données publiques les plus fines.
+
+- **a022 et a023 (pêche) :** invérifiables. Seule l'association BLOOM donne des chiffres proches (environ 4 % de la flotte, environ la moitié des captures). Aucune donnée officielle lisible ne répartit les captures par taille de navire. L'équivalent de « 15 ans de pêche » n'a aucune source.
+- **a024 (forêts) :** approximatif. Le SDES donne 17,6 millions d'hectares en métropole (2024) et 8,2 millions en outre-mer, contre 17 et 9 dans le programme.
+- **a025 (ONF) :** approximatif. Les effectifs sont passés d'environ 12 500 à 8 000 agents en vingt ans, selon la presse relayant la Cour des comptes. Je n'ai pas pu lire le rapport de la Cour des comptes lui-même, et les suppressions ont été suspendues en 2023-2024.
+- **a027 :** approximatif. Le 43 % vient d'un rapport de Terre de liens (association), pas d'une statistique officielle. Le 71 % pour les fruits est introuvable : les sources donnent un tiers des fruits et légumes importés, ou environ 50 % d'importations en 2020.
+- **a030 :** approximatif. La moitié des exploitations (et non des agriculteurs, 43 %) ont un dirigeant de 55 ans ou plus (Agreste, 2020). Les 5 millions d'hectares à transmettre d'ici 2030 sont une projection de Terre de liens.
+- **a031 :** approximatif. Le chiffre de 16 % est celui du Crédoc (enquête de novembre 2022), mesuré par déclaration. Il couvre les personnes qui disent ne pas manger assez, pas uniquement pour des raisons financières.
+- **a035 :** invérifiable. Je n'ai trouvé que des données anciennes ou européennes sur la concentration des aides.
+- **c008 (chiffrage) :** approximatif. Sur 6,7 Md€ de paiements directs, 15 % font environ 1 Md€ par an. Le programme ne définit ni l'assiette ni le montant, et la PAC est déjà soumise à la conditionnalité.
+- **Incohérence relevée :** l'assiette des « aides versées sans conditionnalité environnementale » (c008) n'est pas identifiable.
+
+**Limites :**
+- Les PDF (Bloom, Ifremer, Agreste, Crédoc, FranceAgriMer) étaient illisibles via WebFetch, et je n'avais pas le droit d'utiliser d'autre outil pour les lire.
+- J'ai gardé les verdicts sur la pêche en « invérifiable ».
+- J'ai ramené a027 de « trompeur » à « approximatif », car le validateur refuse un verdict dur appuyé sur une source associative.
+- Plusieurs extraits viennent de pages HTML fetchées, l'extrait Terre de liens de a030 vient d'un résumé de recherche.
+
+TERMINÉ 9 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/tondelier-les-ecologistes/agriculture-alimentation: 9/9 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

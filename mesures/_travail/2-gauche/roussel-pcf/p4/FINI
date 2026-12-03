@@ -1,0 +1,12 @@
+TERMINÉ 97 mesures
+
+Le validateur donne 0 erreur et 0 avertissement. Le document n'a pas de numérotation officielle, donc aucun numéro ne peut manquer. Les mesures sont dans `01.jsonl` (001-040), `02.jsonl` (041-065) et `03.jsonl` (066-097), sous `mesures/_travail/2-gauche/roussel-pcf/p4/`.
+
+- **Passages non extraits.** Les parties 1 et 2 (pages 5 à 36) et les pages 60 de fin sont de l'analyse et du diagnostic, sans engagements. J'en ai seulement tiré l'« Europe à géométrie choisie » de la page 35. Je n'ai pas ouvert le PDF original, car le texte OCR était lisible là où il y avait des mesures.
+- **Mesures déduites d'exemples.** Les mesures 077 (frégates plutôt que nouveau porte-avions) et 078 (moderniser le Mirage 2000 et le camion R180) viennent d'exemples donnés à l'appui d'un argument, pas d'une liste de propositions. Je les ai gardées par précaution, à vous de les écarter si vous préférez.
+- **Fusions de sources.** Plusieurs mesures regroupent deux pages : TNP et TIAN (pages 41 et 58), base industrielle de défense (pages 43 et 55), sortie de l'OTAN (pages 43 et 52) et budget de la défense (pages 52 et 55). Dans chaque cas la citation vient de la première page indiquée pour le TNP, le TIAN, l'OTAN et le budget, et de la page 55 pour la base industrielle.
+- **Dépendance de la citation à une page.** La mesure 094 (dissuasion indépendante, refus de l'association avec le nucléaire britannique) est sourcée sur la seule page 59. La phrase commence page 58 et finit page 59, et je n'ai cité que la partie page 59.
+- **Doublons possibles.** Le texte reprend peut-être des positions déjà traitées dans les autres cahiers du candidat (Europe, OTAN, aide publique au développement).
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/roussel-pcf/p4: 97 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : europe-international 57, defense 27, entreprises-industrie 5, finances-publiques-fiscalite 3, enseignement-superieur-recherche 2, securite-justice 1, outre-mer 1, egalite-droits-libertes 1

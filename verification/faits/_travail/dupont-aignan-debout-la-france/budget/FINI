@@ -1,0 +1,34 @@
+Les quatre éléments sont vérifiés et le validateur final ne signale aucune erreur. Les lignes sont dans `f01.jsonl`. Les 12 incohérences et omissions sont dans `f02.jsonl`.
+
+| Élément | Verdict | Point principal |
+|---|---|---|
+| a026 | surestime | L'arithmétique tient : 100 + 40 = 140, et 140 − 90 = 50. Les rendements supposés dépassent les références officielles. Le HCFiPS estime toute la fraude sociale à 14 Md€ en 2025, contre 20 Md€ d'économies attendues. La sortie de l'UE est comptée 15 Md€, alors que le solde net était de −9,5 Md€ selon un rapport du Sénat. Les deux livres cités ne sont pas dans le corpus, donc la source est `introuvable`. |
+| a027 | approximatif | Les soustractions tiennent. Les dépenses annoncées diffèrent de la somme de leurs blocs de 0,1 à 0,4 Md€ sur quatre des cinq années, d'où `calcul: erreur`. L'« excédent » est le solde des seules mesures nouvelles. Le déficit public reste de −67 Md€ en 2032. |
+| a028 | approximatif | Le tableau est cohérent en interne. Le début de trajectoire est proche des prévisions officielles. La croissance de 2,0 % par an de 2030 à 2032 dépasse toutes les prévisions que j'ai trouvées. |
+| a029 | approximatif | Le tableau donne −2,85 % en 2030 (affiché −2,9 %). C'est une projection qui dépend de l'hypothèse de croissance et de 50 Md€ de recettes non évaluées par un institut. |
+
+Sur les sources de vérification :
+- Les extraits des PDF du HCFP et du PLF n'ont pas pu être lus.
+- J'ai donc cité l'Insee et Public Sénat pour la croissance et le déficit prévus.
+- L'extrait du PLF sur le prélèvement UE vient du résumé de la recherche, pas d'une lecture de la page.
+- Le chiffre HCFiPS de 14 Md€ vient d'un site de presse spécialisé qui le reprend.
+- Le solde net de −9,5 Md€ vient d'un rapport du Sénat que je n'ai pas ouvert.
+
+Les incohérences et omissions retenues :
+- **Ukraine :** les 7 Md€ d'économies ne sont pas dans le total de 100 Md€.
+- **Réduction du déficit :** le texte annonce environ 100 Md€ (50 + 50), le tableau macro en donne 111.
+- **Écarts de totaux :** les dépenses annuelles ne sont pas la somme de leurs blocs.
+- **Fonds de relocalisation :** 10 Md€ dans un résumé, 4 Md€ partout ailleurs.
+- **Participation gaullienne :** 2 % d'actionnariat salarié par point d'IS dans un livret, 5 % dans les autres.
+- **Aides sociales :** « 5 ans de travail légal » dans le cahier rouge, « 5 ans de résidence » ailleurs.
+- **Congé parental :** deux versions incompatibles.
+- **Défense :** 2,5 % du PIB dans un livret, 2,3 % dans le cahier rouge.
+- **Omissions de coût :**
+  - la réindexation des pensions et des traitements publics, ainsi que la division par deux du prix de l'électricité ;
+  - la sortie de la PAC ;
+  - les crèches, le logement et les prestations familiales ;
+  - les recrutements dans la police et l'administration pénitentiaire.
+
+TERMINÉ 4 éléments vérifiés, 12 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/dupont-aignan-debout-la-france/budget: 4/4 éléments vérifiés, 12 incohérence(s), 0 erreur(s)

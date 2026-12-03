@@ -1,0 +1,551 @@
+{
+ "positions": [
+  {
+   "sujet": "pol-effectifs",
+   "candidat": "attal-renaissance",
+   "valeur": "Sanctuariser les budgets et effectifs du régalien",
+   "position": "Exclut l'Intérieur, la Justice, l'Éducation nationale et les Armées de la baisse des effectifs de l'État, l'effort portant sur les administrations où l'IA apporte des gains de productivité. Il veut aussi réduire les niveaux hiérarchiques et renforcer l'autonomie des chefs de terrain, évalués sur leurs résultats.",
+   "mesures": [
+    "attal-renaissance-187",
+    "attal-renaissance-212"
+   ]
+  },
+  {
+   "sujet": "pol-proximite",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Rétablir la police de proximité",
+   "position": "Met en place une police de proximité dotée d'effectifs dédiés et formés.",
+   "mesures": [
+    "cazeneuve-la-convention-019"
+   ]
+  },
+  {
+   "sujet": "pol-proximite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Contrat local de sécurité obligatoire",
+   "position": "Rend obligatoire le rattachement à un Contrat local de sécurité, politique territoriale pluriannuelle sous la responsabilité conjointe du maire et du préfet, appuyée par des écoles de formation régionales intercommunales pour former les policiers municipaux.",
+   "mesures": [
+    "villepin-la-france-humaniste-078"
+   ]
+  },
+  {
+   "sujet": "pol-municipales",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Renforcer les polices municipales par des contrats locaux",
+   "position": "Renforce les polices municipales par des contrats locaux systématisés État-collectivités financés sur base pluriannuelle, avec filières de recrutement refondées et nouvelles compétences de police judiciaire si les maires le demandent. Rattachement obligatoire à un Contrat local de sécurité et écoles de formation régionales intercommunales.",
+   "mesures": [
+    "villepin-la-france-humaniste-040",
+    "villepin-la-france-humaniste-078"
+   ]
+  },
+  {
+   "sujet": "pol-judiciaire",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Restaurer les capacités d'investigation",
+   "position": "Veut restaurer les capacités d'investigation : temps long, spécialisation, recoupement patient des signaux faibles, en citant 130 dossiers par enquêteur en moyenne en 2024.",
+   "mesures": [
+    "cazeneuve-la-convention-009"
+   ]
+  },
+  {
+   "sujet": "pol-judiciaire",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Secrétariat d'État à la Police Judiciaire",
+   "position": "Crée un Secrétariat d'État à la Police Judiciaire pour améliorer le fonctionnement et la gestion de carrière de ses personnels.",
+   "mesures": [
+    "villepin-la-france-humaniste-028"
+   ]
+  },
+  {
+   "sujet": "renseignement",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Agence de renseignement contre le narcotrafic",
+   "position": "Crée une agence de renseignement contre le narcotrafic sur le modèle de la DEA, réunissant enquête, renseignement financier et coopération internationale pour démanteler les têtes de réseau et saisir les avoirs.",
+   "mesures": [
+    "villepin-la-france-humaniste-072"
+   ]
+  },
+  {
+   "sujet": "narco-enquetes",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Unités spécialisées, coopération européenne et gel des avoirs",
+   "position": "Prévoit des unités spécialisées et des peines réellement exécutées contre les trafics, d'abord de drogue. Il veut renforcer la coopération européenne, élargir les compétences du Parquet européen, geler les avoirs et traquer les financements des réseaux.",
+   "mesures": [
+    "cazeneuve-la-convention-021",
+    "cazeneuve-la-convention-022",
+    "cazeneuve-la-convention-023"
+   ]
+  },
+  {
+   "sujet": "narco-enquetes",
+   "candidat": "philippe-horizons",
+   "valeur": "Renseignement, saisie des avoirs et pression internationale",
+   "position": "Mobilise la DGSI contre les narcotrafiquants, crée un service de renseignement économique et financier à Bercy, une « fiche S financière » et la saisie des biens et avoirs. Il publie une liste noire européenne des pays non coopératifs, crible les fonctions sensibles contre la corruption, aligne l'exécution des peines des grands narcotrafiquants sur celle des terroristes et lutte contre le narcotrafic en outre-mer.",
+   "mesures": [
+    "philippe-horizons-009",
+    "philippe-horizons-010",
+    "philippe-horizons-011",
+    "philippe-horizons-012",
+    "philippe-horizons-021",
+    "philippe-horizons-025",
+    "philippe-horizons-255"
+   ]
+  },
+  {
+   "sujet": "narco-enquetes",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Brigades spécialisées et agence type DEA",
+   "position": "Crée environ 75 brigades spécialisées de terrain (1 000 fonctionnaires expérimentés), des audiences délocalisées de comparution immédiate avec le parquet national spécialisé et des équipes d'investigation renforcées. Il crée aussi une agence type DEA pour viser les têtes de réseau et saisir les avoirs.",
+   "mesures": [
+    "villepin-la-france-humaniste-071",
+    "villepin-la-france-humaniste-072"
+   ]
+  },
+  {
+   "sujet": "narco-exception",
+   "candidat": "philippe-horizons",
+   "valeur": "État d'urgence ciblé contre le narcotrafic",
+   "position": "Instaure un « état d'urgence narco » limité dans le temps et l'espace : interpellations de nuit à domicile, assignation à résidence, gardes à vue étendues, reconnaissance faciale ciblée, sous contrôle du juge. Il prévoit aussi une action contre le narcotrafic en outre-mer.",
+   "mesures": [
+    "philippe-horizons-006",
+    "philippe-horizons-255"
+   ]
+  },
+  {
+   "sujet": "narco-exception",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Dispositifs policiers et judiciaires spéciaux",
+   "position": "Crée des dispositifs policiers et judiciaires spéciaux dans les territoires touchés : environ 75 brigades spécialisées (1 000 fonctionnaires), audiences délocalisées de comparution immédiate, équipes d'investigation renforcées et postes de prévention.",
+   "mesures": [
+    "villepin-la-france-humaniste-071"
+   ]
+  },
+  {
+   "sujet": "narco-prevention",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Investir dans la prévention",
+   "position": "Veut investir dans la prévention : école, structures de prévention et seconde chance.",
+   "mesures": [
+    "cazeneuve-la-convention-020"
+   ]
+  },
+  {
+   "sujet": "narco-prevention",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "EPIDE et médiateurs sociaux",
+   "position": "Ajoute 5 000 places en EPIDE contre les décrochages sociaux, scolaires et judiciaires. Il donne aux communes les crédits pour doubler les médiateurs sociaux dans les quartiers prioritaires, avec formation des éducateurs spécialisés.",
+   "mesures": [
+    "villepin-la-france-humaniste-079",
+    "villepin-la-france-humaniste-081"
+   ]
+  },
+  {
+   "sujet": "peines-severite",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Sortir du tout-comparution immédiate et de la prison par défaut",
+   "position": "Veut sortir du tout-comparution immédiate (de 31 000 affaires en 2001 à près de 50 000 en 2021) et de la prison par défaut, dans des prisons parmi les plus surpeuplées d'Europe.",
+   "mesures": [
+    "cazeneuve-la-convention-047"
+   ]
+  },
+  {
+   "sujet": "peines-severite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Peines courtes exécutées",
+   "position": "Systématise les incarcérations courtes en centres d'accueil pénitentiaires à sécurité réduite pour qu'aucune peine ne reste sans exécution. Il ouvre des places en semi-liberté et développe le bracelet électronique en complément.",
+   "mesures": [
+    "villepin-la-france-humaniste-030"
+   ]
+  },
+  {
+   "sujet": "amenagements-peines",
+   "candidat": "attal-renaissance",
+   "valeur": "Supprimer les remises de peine et le JAP",
+   "position": "Supprime le juge de l'application des peines, dont les postes s'ajoutent aux recrutements de magistrats et greffiers. Il supprime aussi les remises de peine et aménagements automatiques, à commencer par la libération sous contrainte.",
+   "mesures": [
+    "attal-renaissance-179",
+    "attal-renaissance-216"
+   ]
+  },
+  {
+   "sujet": "places-prison",
+   "candidat": "attal-renaissance",
+   "valeur": "Construire de nouvelles places de prison",
+   "position": "Fait construire de nouvelles places de prison par une loi d'exception sur le modèle de Notre-Dame : délais contraints, procédures allégées, opérations d'intérêt national. Il accorde des incitations renforcées aux communes qui accueillent une prison.",
+   "mesures": [
+    "attal-renaissance-217",
+    "attal-renaissance-218"
+   ]
+  },
+  {
+   "sujet": "alternatives-peines",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Sortir de la prison par défaut",
+   "position": "Veut sortir du tout-comparution immédiate et de la prison par défaut, en citant la hausse des comparutions immédiates et la surpopulation carcérale.",
+   "mesures": [
+    "cazeneuve-la-convention-047"
+   ]
+  },
+  {
+   "sujet": "alternatives-peines",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "TIG, courtes peines et bracelet",
+   "position": "Crée un Répertoire central des peines de réparation pour affecter immédiatement des TIG en audience. Il systématise les incarcérations courtes en centres à sécurité réduite, ouvre des places en semi-liberté et développe le bracelet électronique.",
+   "mesures": [
+    "villepin-la-france-humaniste-029",
+    "villepin-la-france-humaniste-030"
+   ]
+  },
+  {
+   "sujet": "justice-mineurs",
+   "candidat": "attal-renaissance",
+   "valeur": "Durcir la réponse pénale aux mineurs",
+   "position": "Instaure la comparution immédiate pour les mineurs récidivistes et atténue l'excuse de minorité pour les actes les plus graves et les récidives, quitte à modifier la Constitution. Il impose un traitement en moins de trois mois et développe TIG et sanctions éducatives pour les mineurs.",
+   "mesures": [
+    "attal-renaissance-077",
+    "attal-renaissance-159",
+    "attal-renaissance-181",
+    "attal-renaissance-215"
+   ]
+  },
+  {
+   "sujet": "justice-mineurs",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Structures éducatives fermées",
+   "position": "Crée 15 000 places dans des structures éducatives fermées nouvelle génération pour les primo-délinquants, sous tutelle conjointe Justice-Éducation nationale, comme alternative sérieuse à l'incarcération.",
+   "mesures": [
+    "villepin-la-france-humaniste-080"
+   ]
+  },
+  {
+   "sujet": "parents-responsabilite",
+   "candidat": "attal-renaissance",
+   "valeur": "Responsabiliser les parents",
+   "position": "Fait assumer aux parents les dégradations de leurs enfants, y compris le parent sans la garde, solidaire financièrement. Il veut tenir les deux parents responsables des actes de leurs enfants mineurs en faisant évoluer le cadre constitutionnel.",
+   "mesures": [
+    "attal-renaissance-182",
+    "attal-renaissance-219"
+   ]
+  },
+  {
+   "sujet": "justice-moyens",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Donner des moyens à la justice",
+   "position": "Veut donner des moyens à une justice jugée exsangue et rappeler les magistrats retraités volontaires pour reprendre les dossiers en souffrance.",
+   "mesures": [
+    "cazeneuve-la-convention-008",
+    "cazeneuve-la-convention-043"
+   ]
+  },
+  {
+   "sujet": "justice-moyens",
+   "candidat": "attal-renaissance",
+   "valeur": "3 000 magistrats et greffiers, IA et zéro papier",
+   "position": "Recrute 3 000 magistrats et greffiers supplémentaires, d'abord là où le manque est criant. Il généralise l'IA dans le traitement judiciaire, vise le zéro papier dans les juridictions et sanctuarise les effectifs de la Justice.",
+   "mesures": [
+    "attal-renaissance-178",
+    "attal-renaissance-113",
+    "attal-renaissance-213",
+    "attal-renaissance-187"
+   ]
+  },
+  {
+   "sujet": "justice-moyens",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Accélérer le recrutement de magistrats",
+   "position": "Accélère le recrutement de magistrats pour décupler les capacités de traitement des tribunaux et rattraper en dix ans la moyenne européenne de magistrats par habitant.",
+   "mesures": [
+    "villepin-la-france-humaniste-019"
+   ]
+  },
+  {
+   "sujet": "acces-justice",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Rapprocher la justice des citoyens",
+   "position": "Veut rapprocher la justice des citoyens, confrontés à des délais inacceptables et à un accès difficile.",
+   "mesures": [
+    "cazeneuve-la-convention-046"
+   ]
+  },
+  {
+   "sujet": "acces-justice",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Juges de paix bénévoles et aide juridictionnelle élargie",
+   "position": "Développe des juges de paix bénévoles pour les litiges de proximité ou de masse, sur liste d'honorabilité. Il élargit l'aide juridictionnelle en relevant plafonds de ressources et barème.",
+   "mesures": [
+    "villepin-la-france-humaniste-020",
+    "villepin-la-france-humaniste-022"
+   ]
+  },
+  {
+   "sujet": "independance-justice",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Renforcer l'indépendance de la justice",
+   "position": "Reconnaît l'indépendance de la justice et protège les magistrats contre les intimidations. Il clarifie les missions : protéger l'ordre collectif au pénal, servir les droits de chacun au civil.",
+   "mesures": [
+    "cazeneuve-la-convention-044",
+    "cazeneuve-la-convention-045"
+   ]
+  },
+  {
+   "sujet": "independance-justice",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Procureur Général de la Nation élu",
+   "position": "Élit un Procureur Général de la Nation au suffrage universel indirect pour 6 ans, indépendant de l'exécutif et chargé de la politique pénale. Celle-ci se concentre sur des priorités : violences sexuelles, narcotrafic, délinquance des mineurs, corruption.",
+   "mesures": [
+    "villepin-la-france-humaniste-026",
+    "villepin-la-france-humaniste-027"
+   ]
+  },
+  {
+   "sujet": "jures-citoyens",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Viols jugés aux assises avec jurés populaires",
+   "position": "Réattribue les affaires de viols aux cours d'assises avec jurés populaires, en supprimant les ordonnances sur requête rendues sans que le défendeur soit entendu.",
+   "mesures": [
+    "villepin-la-france-humaniste-023"
+   ]
+  },
+  {
+   "sujet": "procedure-penale",
+   "candidat": "attal-renaissance",
+   "valeur": "Réécrire le Code de procédure pénale",
+   "position": "Réécrit entièrement le Code de procédure pénale pour simplifier les procédures et réduire les délais, avec moins d'annulations pour nullité et des enquêteurs et magistrats recentrés sur l'enquête et le jugement.",
+   "mesures": [
+    "attal-renaissance-214"
+   ]
+  },
+  {
+   "sujet": "procedure-penale",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Réviser le code par un comité de juristes",
+   "position": "Fait réviser et simplifier le code de procédure pénale par un comité de juristes de haut niveau, pour qu'il garantisse impartialité, contradictoire et droits de la défense.",
+   "mesures": [
+    "villepin-la-france-humaniste-021"
+   ]
+  },
+  {
+   "sujet": "magistrats-formation",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Rappeler les magistrats retraités",
+   "position": "Rappelle les magistrats retraités volontaires, autant qu'il le faudra, pour reprendre les dossiers en souffrance.",
+   "mesures": [
+    "cazeneuve-la-convention-008"
+   ]
+  },
+  {
+   "sujet": "magistrats-formation",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Accélérer le recrutement de magistrats",
+   "position": "Accélère le programme de recrutement de magistrats pour rattraper en dix ans la moyenne européenne de magistrats par habitant.",
+   "mesures": [
+    "villepin-la-france-humaniste-019"
+   ]
+  },
+  {
+   "sujet": "justice-economique",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Juge professionnel aux prud'hommes",
+   "position": "Assure la présence d'un juge professionnel dans toute formation prud'homale, aux côtés de deux conseillers issus des organisations syndicales et patronales.",
+   "mesures": [
+    "villepin-la-france-humaniste-024"
+   ]
+  },
+  {
+   "sujet": "probite-elus",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Délit pour l'entreprise recrutant illégalement un agent public",
+   "position": "Crée un délit sanctionnant aussi l'entreprise qui recrute illégalement un agent public.",
+   "mesures": [
+    "villepin-la-france-humaniste-070"
+   ]
+  },
+  {
+   "sujet": "violences-femmes",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Lutter contre les violences et féminicides",
+   "position": "Veut lutter contre les violences et les féminicides, le féminisme devenant inspiration des grandes politiques publiques. Il relève un féminicide tous les trois jours, des plaintes sans suite, des hébergements manquants et des dispositifs d'alerte saturés.",
+   "mesures": [
+    "cazeneuve-la-convention-010"
+   ]
+  },
+  {
+   "sujet": "violences-femmes",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Loi de programmation de 3 Md€ par an",
+   "position": "Adosse une politique générale à une loi de programmation de 3 milliards d'euros par an jusqu'en 2032. Elle prévoit évaluation du risque de féminicide (protection en 24h, logement en 72h), repérage en suivi gynécologique, contrôle coercitif, Parquet National, Pôles Protection Famille, prévention et suivi de soins obligatoire des auteurs. Les viols sont rattribués aux assises avec jurés.",
+   "mesures": [
+    "villepin-la-france-humaniste-073",
+    "villepin-la-france-humaniste-074",
+    "villepin-la-france-humaniste-075",
+    "villepin-la-france-humaniste-076",
+    "villepin-la-france-humaniste-077",
+    "villepin-la-france-humaniste-217",
+    "villepin-la-france-humaniste-218",
+    "villepin-la-france-humaniste-023"
+   ]
+  },
+  {
+   "sujet": "protection-enfance",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Signalement obligatoire et plaintes sans suite zéro",
+   "position": "Crée un dispositif national de signalement avec réponse obligatoire sous délai fixe et traçabilité. Aucune plainte pour violences faites à un enfant ne restera sans réponse.",
+   "mesures": [
+    "cazeneuve-la-convention-006",
+    "cazeneuve-la-convention-007"
+   ]
+  },
+  {
+   "sujet": "protection-enfance",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Règles simples via réforme du code pénal",
+   "position": "Lutte contre la pédocriminalité et les viols en adoptant des règles simples liées à la réforme du code pénal.",
+   "mesures": [
+    "collovati-le-peuple-francais-136"
+   ]
+  },
+  {
+   "sujet": "protection-enfance",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Loi de programmation de 3 Md€ et contrôle des adultes",
+   "position": "Adosse la lutte contre les violences faites aux femmes et aux enfants à 3 milliards d'euros par an jusqu'en 2032, avec Parquet National, Pôles Protection Famille, prévention et suivi de soins des auteurs. Il généralise l'écoute et le repérage, fixe un taux d'encadrement plancher périscolaire (pas un seul adulte avec un enfant de moins de 12 ans) avec vérification des antécédents, et crée un coordinateur de protection par établissement scolaire. Il traite aussi l'adoption internationale.",
+   "mesures": [
+    "villepin-la-france-humaniste-073",
+    "villepin-la-france-humaniste-077",
+    "villepin-la-france-humaniste-157",
+    "villepin-la-france-humaniste-163",
+    "villepin-la-france-humaniste-165",
+    "villepin-la-france-humaniste-217",
+    "villepin-la-france-humaniste-218",
+    "villepin-la-france-humaniste-273"
+   ]
+  },
+  {
+   "sujet": "aide-victimes",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Parquet National et parcours d'accompagnement des victimes",
+   "position": "Crée un Parquet National contre les violences faites aux femmes et aux enfants, des Pôles Protection Famille et un parcours multidisciplinaire d'accompagnement des victimes.",
+   "mesures": [
+    "villepin-la-france-humaniste-077"
+   ]
+  },
+  {
+   "sujet": "securite-civile-resilience",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Réserve citoyenne nationale et résilience",
+   "position": "Crée une réserve citoyenne nationale locale de volontaires, avec registre communal de compétences. Il rend systématique la formation aux premiers secours et à la santé mentale, associe les associations aux plans de résilience communaux et protège les opérateurs d'intérêt vital agroalimentaires.",
+   "mesures": [
+    "villepin-la-france-humaniste-168",
+    "villepin-la-france-humaniste-189",
+    "villepin-la-france-humaniste-201",
+    "villepin-la-france-humaniste-298"
+   ]
+  },
+  {
+   "sujet": "etrangers-delinquants",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Fermeté contre l'immigration irrégulière",
+   "position": "Pose un principe de fermeté : lutte sans faiblesse contre l'immigration irrégulière et démantèlement des filières criminelles.",
+   "mesures": [
+    "cazeneuve-la-convention-122"
+   ]
+  },
+  {
+   "sujet": "etrangers-delinquants",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Centres de rétention spécialisés pour OQTF troublant l'ordre public",
+   "position": "Spécialise la moitié des Centres de Rétention Administrative dans l'accueil de personnes sous OQTF considérées comme un trouble à l'ordre public, avec sécurité renforcée, suivi psychologique et partage des profils entre services.",
+   "mesures": [
+    "villepin-la-france-humaniste-056"
+   ]
+  },
+  {
+   "sujet": "frontieres",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Trois préfets maritimes outre-mer",
+   "position": "Crée trois préfets maritimes (Atlantique, océan Indien, Pacifique) à Fort-de-France, Saint-Denis et Papeete pour l'action de l'État en mer, notamment contre trafics de drogue et immigration illégale.",
+   "mesures": [
+    "villepin-la-france-humaniste-093"
+   ]
+  },
+  {
+   "sujet": "passeurs",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Démanteler les filières criminelles",
+   "position": "Lutte sans faiblesse contre l'immigration irrégulière et démantèle les filières criminelles.",
+   "mesures": [
+    "cazeneuve-la-convention-122"
+   ]
+  },
+  {
+   "sujet": "squat-expulsions",
+   "candidat": "attal-renaissance",
+   "valeur": "Expulsion rapide des occupations illégales de terrains",
+   "position": "Crée un délit de maintien illicite avec expulsion ordonnée par le préfet et impose au juge de statuer sous 48 heures. Amendes forfaitaires et saisies, facturation de l'occupation, constat des raccordements sauvages, responsable par convoi, dossier administratif strict et registre national des groupes de plus de 20 caravanes.",
+   "mesures": [
+    "attal-renaissance-042",
+    "attal-renaissance-043",
+    "attal-renaissance-044",
+    "attal-renaissance-085",
+    "attal-renaissance-086",
+    "attal-renaissance-091",
+    "attal-renaissance-105",
+    "attal-renaissance-220"
+   ]
+  },
+  {
+   "sujet": "squat-expulsions",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Justice du logement en trois mois",
+   "position": "Prévoit une justice du logement rendue en trois mois.",
+   "mesures": [
+    "villepin-la-france-humaniste-233"
+   ]
+  },
+  {
+   "sujet": "justice-environnement",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Juridiction spécialisée pour les biens communs",
+   "position": "Crée une juridiction spécialisée pour les biens communs et les contentieux de l'eau, l'air, le sol et le vivant, associant chambres administratives, civiles et pénales.",
+   "mesures": [
+    "villepin-la-france-humaniste-025"
+   ]
+  },
+  {
+   "sujet": "cyber",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Résilience des opérateurs agroalimentaires vitaux",
+   "position": "Identifie les Opérateurs d'intérêt Vital du domaine agroalimentaire, notamment les infrastructures d'acheminement, de stockage et de distribution exposées aux cyberattaques, et garantit leur résilience.",
+   "mesures": [
+    "villepin-la-france-humaniste-298"
+   ]
+  },
+  {
+   "sujet": "ecole-securite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Coordinateur de protection par établissement",
+   "position": "Désigne dans chaque établissement un coordinateur de bien-être et de protection indépendant, avec contractuels plutôt que vacataires, vérifications judiciaires régulières et formations obligatoires.",
+   "mesures": [
+    "villepin-la-france-humaniste-273"
+   ]
+  },
+  {
+   "sujet": "ingerence-etrangere",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Direction Générale de la Protection des Entreprises",
+   "position": "Défend les entreprises françaises contre l'espionnage économique et industriel en créant une Direction Générale de la Protection des Entreprises.",
+   "mesures": [
+    "villepin-la-france-humaniste-308"
+   ]
+  },
+  {
+   "sujet": "constitution-securite",
+   "candidat": "attal-renaissance",
+   "valeur": "Réviser le cadre constitutionnel sur la responsabilité des parents",
+   "position": "Veut tenir les deux parents responsables des actes de leurs enfants mineurs en faisant évoluer le cadre constitutionnel, des dispositions adoptées sous son gouvernement ayant été censurées.",
+   "mesures": [
+    "attal-renaissance-219"
+   ]
+  }
+ ]
+}

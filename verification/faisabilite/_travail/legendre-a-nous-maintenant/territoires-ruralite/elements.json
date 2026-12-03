@@ -1,0 +1,25 @@
+{
+ "unite": "legendre-a-nous-maintenant/territoires-ruralite",
+ "a_examiner": [
+  {
+   "ref": "territoires-ruralite/amenagement",
+   "position": "Ministère de la Relocalisation Verte, encouragement de l'exode citadin pour repeupler villages et recréation d'un tissu économique rural."
+  },
+  {
+   "ref": "territoires-ruralite/sp",
+   "position": "Recréer un tissu économique et social dans les campagnes, à l'inverse des fermetures de commerces, écoles, Poste et maternités."
+  },
+  {
+   "ref": "territoires-ruralite/securite",
+   "position": "Ouvrir des commissariats dans les villes ou villages qui en auront besoin."
+  },
+  {
+   "ref": "territoires-ruralite/industrie",
+   "position": "Redonner vie à des sites industriels éloignés des villes avec les pouvoirs publics."
+  },
+  {
+   "ref": "territoires-ruralite/entreprises",
+   "position": "Chambres de commerce régionales en première ligne pour conseiller les entreprises en difficulté."
+  }
+ ]
+}

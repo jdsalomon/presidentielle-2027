@@ -1,0 +1,69 @@
+{
+ "unite": "tinland-republique-citoyenne/etat-services-publics",
+ "a_examiner": [
+  {
+   "ref": "etat-services-publics/organisation-gouvernement",
+   "position": "Abolir les préfets, créer une instance nationale de régulation de l'eau et un gouvernement participatif de non-professionnels de la politique, mandat d'un an."
+  },
+  {
+   "ref": "etat-services-publics/effectifs",
+   "position": "Passer la DGCCRF de 3 000 à 10 000 agents dès avril 2027 et créer 120 000 postes à l'hôpital public avec un plan d'emploi massif."
+  },
+  {
+   "ref": "etat-services-publics/remuneration",
+   "position": "Aligner les salaires des hauts fonctionnaires sur le privé à fonction égale, supprimer les avantages parallèles, mettre fin à l'indexation outre-mer, doubler les salaires minimums hospitaliers et revaloriser le métier d'enseignant."
+  },
+  {
+   "ref": "etat-services-publics/simplification-normes",
+   "position": "Supprimer les charges et contraintes administratives et refondre le Code du travail pour le clarifier et le simplifier."
+  },
+  {
+   "ref": "etat-services-publics/nationalisations",
+   "position": "Fin des privatisations et de l'ouverture à la concurrence de l'énergie dès 2027, contrôle public de l'eau, de l'énergie, de la santé et des transports, abrogation des directives européennes."
+  },
+  {
+   "ref": "etat-services-publics/depense-publique",
+   "position": "Fermer immédiatement les travaux inutiles, par exemple le projet Fonsante dans le Var."
+  },
+  {
+   "ref": "etat-services-publics/evaluation-pilotage",
+   "position": "Audit comptable exhaustif de tous les ministères et services dans un premier temps."
+  },
+  {
+   "ref": "etat-services-publics/investissement-services",
+   "position": "120 000 lits supplémentaires en un an, modernisation des hôpitaux, doublement des salaires minimums hospitaliers, relance de la recherche, de l'éducation et de l'énergie, sauver les MDPH."
+  },
+  {
+   "ref": "etat-services-publics/statut-contractuels",
+   "position": "Mettre en place des fonctionnaires ultramarins permanents, non issus de la métropole."
+  },
+  {
+   "ref": "etat-services-publics/conseil-externalisation",
+   "position": "Interdire la privatisation et la sous-traitance du bio-nettoyage à l'hôpital public."
+  },
+  {
+   "ref": "etat-services-publics/haute-fonction-publique",
+   "position": "Fermeture immédiate de l'ENA et de Sciences Po."
+  },
+  {
+   "ref": "etat-services-publics/deontologie",
+   "position": "Interdire tout conflit d'intérêt dans les institutions et mettre fin à la pression des lobbyistes au gouvernement."
+  },
+  {
+   "ref": "etat-services-publics/fraude-controles",
+   "position": "Passer les effectifs de la DGCCRF de 3 000 à 10 000 inspecteurs et contrôleurs dès avril 2027."
+  },
+  {
+   "ref": "etat-services-publics/outre-mer-international",
+   "position": "Fin de l'indexation des salaires des fonctionnaires dans les DOM-TOM et fonctionnaires ultramarins permanents, non venus de métropole."
+  },
+  {
+   "ref": "etat-services-publics/moyens-justice-securite",
+   "position": "Très forte augmentation des moyens en personnel de la justice pour traiter les dossiers dans les délais les plus courts."
+  },
+  {
+   "ref": "etat-services-publics/nouveaux-services",
+   "position": "Augmentation très importante des modes de garde publics."
+  }
+ ]
+}

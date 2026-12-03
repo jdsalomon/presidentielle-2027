@@ -1,0 +1,57 @@
+{
+ "unite": "lassalle-resistons/sante",
+ "a_examiner": [
+  {
+   "ref": "sante/couverture-remboursement",
+   "position": "Fait couvrir toutes les dépenses de santé par la Sécurité sociale, en généralisant le système d'Alsace-Moselle (document antérieur)."
+  },
+  {
+   "ref": "sante/deserts-medicaux",
+   "position": "Finance les études des étudiants qui s'engagent 6 ans dans les territoires déficitaires (document antérieur)."
+  },
+  {
+   "ref": "sante/hopital-capacites",
+   "position": "Un hôpital à moins de 40 min partout et 20 000 lits rouverts avec leur personnel (documents antérieurs)."
+  },
+  {
+   "ref": "sante/sante-scolaire-jeunes",
+   "position": "Généralise le repérage des troubles dès l'entrée en maternelle (document antérieur)."
+  },
+  {
+   "ref": "sante/personnels-soignants",
+   "position": "Recrute 100 000 infirmiers et aides-soignants sur le mandat et revoit les statuts des professionnels de santé avec rémunération réévaluée (documents antérieurs)."
+  },
+  {
+   "ref": "sante/acces-delais-urgences",
+   "position": "Un hôpital à moins de 40 min de route partout, désenclavement des campagnes (services de santé) et lutte contre les inégalités territoriales de santé (documents antérieurs)."
+  },
+  {
+   "ref": "sante/formation-medecins",
+   "position": "Plus de places en faculté de médecine réparties sur le territoire, critères de sélection revus, études financées contre 6 ans en territoires déficitaires (documents antérieurs)."
+  },
+  {
+   "ref": "sante/pandemies-crises",
+   "position": "Crée une unité de gestion des crises sanitaires associant spécialistes, travailleurs et usagers, en lien avec préfets et élus (document antérieur)."
+  },
+  {
+   "ref": "sante/recherche-sante",
+   "position": "Appels d'offres pour la recherche pharmaceutique sur les maladies orphelines et le cancer à la place des crédits d'impôts, résultats appartenant aux pouvoirs publics (document antérieur)."
+  },
+  {
+   "ref": "sante/regulation-pharma",
+   "position": "Commission habilitée à lever les brevets vitaux et Agence européenne du médicament indépendante des laboratoires (documents antérieurs)."
+  },
+  {
+   "ref": "sante/agences-administration",
+   "position": "Remplace les ARS par des Directions départementales des affaires sanitaires et sociales (document antérieur)."
+  },
+  {
+   "ref": "sante/drogues",
+   "position": "Légalise le cannabis avec vente strictement encadrée et une grande part des recettes dédiée à la lutte contre l'addiction (document antérieur)."
+  },
+  {
+   "ref": "sante/professions-sante",
+   "position": "Revoit le fonctionnement des ordres et les statuts des professionnels de santé avec rémunération réévaluée (documents antérieurs)."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+Les 25 mesures ont chacune une ligne dans `e01.jsonl`, `e02.jsonl` et `e03.jsonl`, et la validation finale passe sans erreur. Seules 14 ont une fourchette chiffrée. Les 11 autres sont marquées `inestimable` : elles n'ont ni cible ni montant unitaire.
+
+- **Fourchettes chiffrées :**
+  - **Recettes :** hausse d'un point de CSG rendue progressive, 8 à 18 Md€ (FIPECO).
+  - **Retour sur les réformes :** abrogation et indexation de l'assurance chômage, 2 à 5 Md€ (Unédic).
+  - **Minima sociaux :** garantie d'autonomie, 3 à 7 Md€, et AAH +250 €, 3,5 à 5 Md€.
+  - **Grand âge :**
+    - APA à domicile : 0,4 à 1,1 Md€.
+    - SSIAD et SAAD : 0,5 à 2 Md€.
+    - Établissements publics de dépendance : 0,3 à 1,5 Md€.
+    - Ehpad : 1,5 à 4 Md€.
+    - Salaires des auxiliaires de vie : 0,4 à 1,5 Md€.
+  - **Autres :**
+    - Cantines et tarification sociale : 0,3 à 1,5 Md€.
+    - Crédit d'impôt énergie : 0,2 à 0,8 Md€.
+    - Gratuité des premiers m³ d'eau : 0,5 à 2,6 Md€.
+    - Coopératives funéraires : 1,2 à 3,1 Md€.
+- **Inestimables :** assurance chômage européenne, suppression des 15 heures, droit opposable à l'accompagnement social, plan du travail social, travail pair, aller-vers, pair-aidance, bilan social à la retraite, Pass activités, statut des aidants, structures de répit, accompagnement du deuil. Le champ `calcul` de chaque ligne dit ce qui manque.
+- **Sources :** plusieurs extraits (DREES sur l'APA, CNSA sur l'avenant 43, Assemblée nationale sur l'eau, Ipsos/Solidarités sur les cantines) sont repris des résumés de recherche. Je n'ai pas pu ouvrir les pages d'origine, souvent des PDF illisibles par l'outil. Ceux de FIPECO, de l'Unédic, du Sénat (Ehpad) et du ministère de l'Économie ont été lus sur la page.
+- **Confiance :** elle est `faible` pour 12 des 14 mesures chiffrées. Ce sont des ordres de grandeur fondés sur des hypothèses que j'ai posées : taux de revalorisation, part prise en charge par l'État, extension de l'offre. Seules la CSG et l'AAH sont en `moyenne`.
+- **Doublons déclarés :** « travail pair » (460) avec la pair-aidance (480), et les structures de répit (511) avec le statut des aidants (509).
+
+TERMINÉ 14 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/tondelier-les-ecologistes/protection-sociale: 25/25 mesures chiffrées, 0 erreur(s)

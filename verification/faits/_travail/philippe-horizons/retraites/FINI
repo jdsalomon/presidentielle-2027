@@ -1,0 +1,26 @@
+J'ai vérifié les 7 éléments du thème « retraites » et trouvé 2 incohérences ou omissions. Le validateur passe sans erreur sur `f01.jsonl` (les 7 éléments) et `f02.jsonl` (les 2 incohérences).
+
+| Élément | Verdict |
+|---|---|
+| a011 (transition en moins de dix ans) | approximatif |
+| a012 (un Français sur trois avant 65 ans) | invérifiable |
+| a061 (plus importante réforme depuis 30 ans) | approximatif |
+| a064 (sauver les retraites tant qu'on le peut) | approximatif |
+| a065 (impossible avec un départ à 60 ans) | exact |
+| a066 (capitalisation des fonctionnaires) | approximatif |
+| c006 (500 € par jeune actif) | approximatif |
+
+**Limites de la vérification**
+- **PDF illisibles :** les PDF du COR et de la DREES n'ont pas pu être lus par l'outil. Les extraits du COR viennent d'une reprise de presse (Public Sénat), pas du rapport lui-même.
+- **a012 :** je n'ai trouvé aucune statistique lisible sur la part des départs avant 65 ans. Ce point reste donc invérifiable.
+- **a061 :** la comparaison porte seulement sur l'âge légal (de 62 à 65 ans, contre deux ans en 2023 et en 2010). Je n'ai pas vérifié la réforme de 1993.
+- **a066 :** je n'ai pas ouvert de source officielle (ERAFP) sur le rendement du régime des fonctionnaires.
+- **c006 :** le coût (0,35 à 0,4 Md€ par an) repose sur un flux de 700 000 à 800 000 jeunes par an, tiré d'un site non officiel. Je n'ai pas trouvé ce chiffre à l'Insee ni au Cereq.
+
+**Incohérences et omissions**
+- **Omission :** l'abondement de 500 € n'apparaît dans aucune ligne de chiffrage des près de 150 Md€ d'économies.
+- **Incohérence :** le livret parle d'un plan « abondé de 500 € », la page du site d'un « premier versement de 500 € ». On ne sait pas si c'est un versement unique ou récurrent. Cette dépense nouvelle s'ajoute à un redressement annoncé « par une moindre dépense ».
+
+TERMINÉ 7 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/philippe-horizons/retraites: 7/7 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

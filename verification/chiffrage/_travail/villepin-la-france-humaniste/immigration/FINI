@@ -1,0 +1,16 @@
+Je termine. Les quatre mesures sont écrites dans `e01.jsonl` et le validateur ne signale aucune erreur, en mode partiel comme en mode final. Je n'ai trouvé aucune estimation officielle ni indépendante pour ces mesures. Les quatre lignes sont donc des calculs d'ordre de grandeur, tous avec une confiance « faible ».
+
+| Mesure | Fourchette (Md€ par an) | Base du calcul |
+|---|---|---|
+| 055, diplomatie migratoire de réadmission | 0,10 à 0,35 | Coût direct de la rétention de 265 M€ pour 30 115 placements en 2024 (rapport du Sénat), soit environ 8 800 € par placement. J'y ajoute 10 000 à 30 000 éloignements supplémentaires et 5 000 à 15 000 aides au retour supplémentaires. |
+| 056, moitié des CRA spécialisés | 0,01 à 0,05 | Moitié du coût direct (environ 132 M€), avec un surcoût supposé de 10 à 35 %. Le Sénat note que 86 % des retenus relèvent déjà d'un profil de trouble à l'ordre public, donc la population accueillie change peu. |
+| 057, enregistrement biométrique obligatoire | 0,02 à 0,10 | Au moins 465 208 bénéficiaires de l'AME de droit commun fin 2024 (Sénat), une population totale de 0,5 à 1 million et un coût unitaire supposé de 100 à 300 €, lissé sur 5 ans. S'y ajoutent les frais de fonctionnement du fichier. |
+| 059, Autorité de l'information migratoire | 0,01 à 0,03 | 2 à 6 % du programme 220 de l'INSEE (485,1 M€ de crédits de paiement au PLF 2026). |
+
+Les hypothèses clés (nombre d'éloignements, coûts unitaires, taille de l'autorité) sont les miennes. Je les ai écrites dans le champ `hypotheses` de chaque ligne. Pour 055, les aides à l'investissement local ne sont pas chiffrables. Je n'ai compté que le niveau actuel des aides au retour, plus les éloignements supplémentaires. Le montant de ces aides (jusqu'à 3 500 €) vient d'un article de presse, cité comme piste.
+
+Les PDF du Sénat n'étaient pas lisibles par l'outil. Les extraits viennent donc de la version HTML du rapport r25-004 et des résultats de recherche.
+
+TERMINÉ 4 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/villepin-la-france-humaniste/immigration: 4/4 mesures chiffrées, 0 erreur(s)

@@ -1,0 +1,37 @@
+{
+ "unite": "lisnard-nouvelle-energie/protection-sociale",
+ "a_examiner": [
+  {
+   "ref": "protection-sociale/remboursement-soins",
+   "position": "Supprimer l'AME et la remplacer par une aide d'urgence limitée aux soins vitaux (700 M€ d'économies réaffectés aux déserts médicaux)."
+  },
+  {
+   "ref": "protection-sociale/fraude",
+   "position": "Renforcer la lutte contre la fraude avec la carte Vitale biométrique et un contrôle automatisé ciblé."
+  },
+  {
+   "ref": "protection-sociale/garantie-emploi",
+   "position": "Charges patronales négatives pour l'embauche de personnes au RSA depuis plus de 2 ans."
+  },
+  {
+   "ref": "protection-sociale/handicap-droits",
+   "position": "Droit acquis permanent sans renouvellement et suppression de la présence physique en mairie pour les personnes lourdement handicapées."
+  },
+  {
+   "ref": "protection-sociale/acces-droits",
+   "position": "Verser automatiquement toute prestation dont l'éligibilité est vérifiable sur données existantes, sans demande annuelle (non-recours de 30 à 50 %)."
+  },
+  {
+   "ref": "protection-sociale/etrangers",
+   "position": "Supprimer l'AME au profit d'une aide d'urgence (700 M€ d'économies) et conditionner les prestations non contributives à cinq ans de résidence régulière."
+  },
+  {
+   "ref": "protection-sociale/aah",
+   "position": "Droit acquis permanent pour les handicaps définitivement reconnus : aucun renouvellement de dossier si la situation médicale n'a pas évolué."
+  },
+  {
+   "ref": "protection-sociale/minimum-vieillesse",
+   "position": "Socle de pension minimale par répartition dès 65 ans sans condition, complété par un minimum vieillesse de 1 000 €/mois."
+  }
+ ]
+}

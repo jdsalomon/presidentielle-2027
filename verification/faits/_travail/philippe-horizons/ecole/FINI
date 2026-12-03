@@ -1,0 +1,17 @@
+Les quatre éléments du thème « école » sont vérifiés et le validateur donne zéro erreur. Les fichiers sont `f01.jsonl` (4 lignes de vérification) et `f02.jsonl` (1 incohérence, 1 omission).
+
+| Réf. | Verdict | Résumé |
+|---|---|---|
+| a016 | exact | À 15 ans d'expérience, le salaire est de 53 100 $ en France, contre 61 200 $ en moyenne UE et 63 900 $ en moyenne OCDE. L'écart avec l'OCDE est de −18 % en milieu de carrière, contre −2 % en début de carrière. Le chiffre UE vient d'un article de presse qui reprend les données OCDE. |
+| a073 | exact | Selon la DREES, 64 % des 6-15 ans accompagnés par le médico-social sont scolarisés en milieu ordinaire fin 2022, contre 47 % fin 2010. |
+| a074 | approximatif | Les AESH précaires sont confirmés : 86 % étaient à 70 % de temps ou moins à la rentrée 2022. Le déficit de formation est confirmé par un rapport de 2026, sans chiffre. Je n'ai trouvé aucune source sur l'accessibilité des bâtiments. |
+| a075 | invérifiable | Aucune source ne décrit un institut médico-éducatif (IME) intégré à une école rénovée au Havre, ni le rôle d'Édouard Philippe dans sa construction. |
+
+- **Pages inaccessibles :** les pages de l'OCDE et du ministère de l'Éducation nationale ont renvoyé une erreur 403. Je n'ai donc recopié aucun extrait de ces deux sources, et les chiffres reposent sur la DREES et sur des relais de presse. Le PDF IGAS-IGÉSR sur les AESH n'était pas lisible.
+- **Incohérence (a009 et a010) :** le livret dit que le redressement ne passe pas par des prélèvements. Il réserve pourtant un quart de l'effort à « la croissance et l'emploi », qui n'est pas une moindre dépense.
+- **Omission (a016 et a008) :** la hausse des salaires d'enseignants et la reconnaissance du métier d'AESH n'apparaissent pas dans le chiffrage d'ensemble. Je n'ai pas calculé leur coût.
+- **Éléments de contexte :** je n'ai pas vérifié a008, a009 et a010, comme demandé.
+
+TERMINÉ 4 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/philippe-horizons/ecole: 4/4 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

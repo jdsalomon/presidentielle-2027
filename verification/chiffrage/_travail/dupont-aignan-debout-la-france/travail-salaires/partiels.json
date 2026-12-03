@@ -1,0 +1,22 @@
+{
+ "examinees": [
+  "dupont-aignan-debout-la-france-018",
+  "dupont-aignan-debout-la-france-023",
+  "dupont-aignan-debout-la-france-024",
+  "dupont-aignan-debout-la-france-029"
+ ],
+ "partiels": [
+  {
+   "ref": "dupont-aignan-debout-la-france-023",
+   "couverture": "partielle",
+   "couvert": "Enveloppe d'ensemble de 16 milliards d'euros (baisses d'impôts et charges, soutien aux entreprises qui produisent en France), rattachée à la mesure.",
+   "non_couvert": "L'exonération de charges patronales de trois mois pour le premier CDI d'un jeune de moins de 26 ans n'est pas détaillée dans cette enveloppe, qui couvre charges, bonus fiscal et subventions aux relocalisations. Son coût propre reste à chiffrer."
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-024",
+   "couverture": "partielle",
+   "couvert": "Enveloppe d'ensemble de 16 milliards d'euros (baisses d'impôts et charges, soutien aux entreprises qui produisent en France), rattachée à la mesure.",
+   "non_couvert": "L'exonération de charges patronales de deux ans pour le CDI d'un chômeur de longue durée (5 ans) n'est pas détaillée dans cette enveloppe. Son coût propre reste à chiffrer."
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+Les 15 mesures ont chacune une ligne chiffrée, et le validateur ne signale aucune erreur.
+
+- **Lignes déjà présentes :** j'ai relu `e01.jsonl` et `e02.jsonl`. J'y ai ajouté le champ `operation_financiere: false` que le validateur réclamait. Je n'ai pas modifié leurs montants.
+- **Mesure 375 refaite :** elle est dans `e03.jsonl`. Le milliard d'euros d'investissement est traité comme une dépense ponctuelle et lissé sur les cinq ans du quinquennat, soit **0,2 Md€ par an**. J'ai retenu un point (bas et haut égaux). La confiance est moyenne.
+- **Source de la mesure 375 :** le Sénat donne 882,7 M€ de crédits de paiement en 2026 pour le programme « Sécurité civile », ce qui sert de repère. Le texte exact de l'extrait recopié ne vient pas d'une page lue en entier : l'outil de lecture ne m'en a renvoyé que des morceaux. Le chiffre de 994,9 M€ est celui de la ligne.
+- **Hypothèses de la mesure 375 :** le milliard est supposé s'ajouter aux crédits actuels, sans remplacer des dépenses existantes. S'il était dépensé sur 2 ou 3 ans, le coût annuel serait de 0,3 à 0,5 Md€ pendant ces années.
+
+TERMINÉ 15 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/glucksmann-place-publique-ps/securite-justice: 15/15 mesures chiffrées, 0 erreur(s)

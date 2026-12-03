@@ -1,0 +1,19 @@
+Les quatre mesures sont écrites dans `e01.jsonl` et la validation finale passe sans erreur. Trois ont une fourchette, mais toutes les fourchettes reposent sur des hypothèses de ma part, avec une confiance « faible ». La quatrième est « inestimable ».
+
+| Mesure | Résultat | Méthode |
+|---|---|---|
+| 041, consortium européen de modèles frontières | 1 à 5 Md€ en une fois, opération financière | Calcul |
+| 042, quantique | 0,2 à 1,0 Md€ par an en plus des crédits existants | Calcul |
+| 043, autorité de sûreté de l'IA | 0,05 à 0,3 Md€ par an | Calcul |
+| 183, CSG sur les tokens d'IA | Inestimable | Aucune |
+
+- **041 :** le bas de la fourchette est la dotation française de 1 Md€ annoncée par le candidat. Le haut (5 Md€) est mon hypothèse, sans source. La cible de 400 Md€ n'est pas un coût pour la France. Je la compare à InvestAI (200 Md€ mobilisés, dont 20 Md€ pour les gigafactories d'IA), source : Commission européenne.
+- **042 :** la nouvelle enveloppe de 1 Md€ sur 2026-2030, soit 0,2 Md€ par an, est déjà prévue et n'est pas comptée. La fourchette est mon hypothèse d'un effort supplémentaire, car le programme ne donne aucun montant. La source officielle est un communiqué de la Direction générale des entreprises. Je l'ai ajoutée parce que le validateur refusait la presse seule (Clubic).
+- **043 :** la référence est l'institut britannique AI Security Institute, qui dispose de 66 M£ par an. L'INESIA n'a pas de budget propre. Le programme ne donne ni effectifs ni budget, et la fourchette est mon hypothèse.
+- **183 :** il manque l'assiette (aucune statistique officielle sur les dépenses de tokens des entreprises) et le taux de CSG applicable. Je n'ai donc pas inventé de chiffre, et la ligne n'a pas de source.
+
+Plusieurs pages officielles étaient inaccessibles (403 ou PDF illisibles). Les extraits sont ceux que j'ai pu lire, ce qui explique l'usage de Clubic pour les chiffres de la Cour des comptes.
+
+TERMINÉ 4 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/villepin-la-france-humaniste/numerique-ia: 4/4 mesures chiffrées, 0 erreur(s)

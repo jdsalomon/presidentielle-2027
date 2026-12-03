@@ -1,0 +1,565 @@
+{
+ "positions": [
+  {
+   "sujet": "institutions-ue",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Supprimer l'unanimité",
+   "position": "Met fin à la règle de l'unanimité au profit de décisions à la majorité, la lettre soulignant que les traités l'imposent de moins en moins.",
+   "mesures": [
+    "cazeneuve-la-convention-119"
+   ]
+  },
+  {
+   "sujet": "institutions-ue",
+   "candidat": "attal-renaissance",
+   "valeur": "Europe fédérale",
+   "position": "Bâtir dès le premier jour les États-Unis d'Europe avec un noyau de pays volontaires, un Parlement issu des députés européens des pays participants et un président élu au suffrage universel ; dépasser l'unanimité par une Europe des coalitions, les compétences régaliennes restant aux États.",
+   "mesures": [
+    "attal-renaissance-223",
+    "attal-renaissance-224",
+    "attal-renaissance-225",
+    "attal-renaissance-228",
+    "attal-renaissance-229",
+    "attal-renaissance-231"
+   ]
+  },
+  {
+   "sujet": "institutions-ue",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Pacte de souveraineté européen",
+   "position": "Conclure un Pacte de souveraineté créant un conseil de sécurité européen avec l'Allemagne, l'Espagne, l'Italie et la Pologne, qui votent en commun sur les enjeux de souveraineté, avec minorité de blocage si deux le demandent et voix prépondérante.",
+   "mesures": [
+    "villepin-la-france-humaniste-096"
+   ]
+  },
+  {
+   "sujet": "primaute-droit-surtransposition",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Interdire la surtransposition",
+   "position": "Mettre fin aux surtranspositions, dans une synthèse économique prévoyant aussi des codes divisés par quatre.",
+   "mesures": [
+    "villepin-la-france-humaniste-245"
+   ]
+  },
+  {
+   "sujet": "budget-ue",
+   "candidat": "attal-renaissance",
+   "valeur": "Dette commune pour le climat",
+   "position": "Bâtir un « éco-continent » (interconnexions, stockage, sécurité d'approvisionnement, économie circulaire) financé notamment par une dette commune pour l'adaptation au dérèglement climatique.",
+   "mesures": [
+    "attal-renaissance-227"
+   ]
+  },
+  {
+   "sujet": "bce-monnaie",
+   "candidat": "attal-renaissance",
+   "valeur": "Union bancaire et des marchés de capitaux",
+   "position": "Construire entre pays volontaires une union bancaire, une union des marchés de capitaux, un régulateur et un produit d'épargne européens.",
+   "mesures": [
+    "attal-renaissance-225"
+   ]
+  },
+  {
+   "sujet": "regles-budgetaires-ue",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Réformer les règles budgétaires",
+   "position": "Réformer les règles budgétaires européennes, jugées ordolibérales et produisant un édifice qui se contracte quand il devrait s'affirmer.",
+   "mesures": [
+    "cazeneuve-la-convention-113"
+   ]
+  },
+  {
+   "sujet": "elargissement-ue",
+   "candidat": "attal-renaissance",
+   "valeur": "Préparer la réadhésion du Royaume-Uni",
+   "position": "Ouvrir une nouvelle étape UE-Royaume-Uni pour préparer une future réadhésion, voulue par les Britanniques et respectant les règles de l'Union.",
+   "mesures": [
+    "attal-renaissance-230"
+   ]
+  },
+  {
+   "sujet": "elargissement-ue",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Adhésion graduelle de l'Ukraine",
+   "position": "Initiative pour un cadre durable de rapprochement de l'Ukraine avec l'UE menant à une adhésion à droits graduels, avec jalons et seuils.",
+   "mesures": [
+    "villepin-la-france-humaniste-107"
+   ]
+  },
+  {
+   "sujet": "libre-echange",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Approche commerciale moins naïve",
+   "position": "Adopter en Europe une approche commerciale moins naïve.",
+   "mesures": [
+    "cazeneuve-la-convention-116"
+   ]
+  },
+  {
+   "sujet": "protection-commerciale",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Approche commerciale moins naïve",
+   "position": "Adopter en Europe une approche commerciale moins naïve.",
+   "mesures": [
+    "cazeneuve-la-convention-116"
+   ]
+  },
+  {
+   "sujet": "protection-commerciale",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Renforcer le MACF",
+   "position": "Augmenter graduellement l'extension et le niveau du MACF et proposer d'y assujettir les modèles d'IA étrangers, après transparence sur leur consommation énergétique et leur contenu carbone.",
+   "mesures": [
+    "villepin-la-france-humaniste-045",
+    "villepin-la-france-humaniste-099"
+   ]
+  },
+  {
+   "sujet": "preference-europeenne",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Préférence européenne conditionnée (défense)",
+   "position": "Planifier les coopérations européennes de défense avec préférence aux productions nationales et continentales.",
+   "mesures": [
+    "cazeneuve-la-convention-105"
+   ]
+  },
+  {
+   "sujet": "preference-europeenne",
+   "candidat": "attal-renaissance",
+   "valeur": "Préférence européenne",
+   "position": "Augmenter la part européenne des achats de défense dès le premier budget et la défendre comme condition des financements communs ; politique industrielle entre pays volontaires avec commande publique massive et préférence européenne assumée.",
+   "mesures": [
+    "attal-renaissance-156",
+    "attal-renaissance-226"
+   ]
+  },
+  {
+   "sujet": "preference-europeenne",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Préférence européenne",
+   "position": "Défendre un « Buy European Act » orientant la commande publique selon des critères de souveraineté et de durabilité.",
+   "mesures": [
+    "villepin-la-france-humaniste-100"
+   ]
+  },
+  {
+   "sujet": "politique-industrielle",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Politique industrielle commune et concurrence moins dogmatique",
+   "position": "Mettre en place une politique industrielle commune en Europe et adopter une doctrine de la concurrence moins dogmatique.",
+   "mesures": [
+    "cazeneuve-la-convention-114",
+    "cazeneuve-la-convention-115"
+   ]
+  },
+  {
+   "sujet": "politique-industrielle",
+   "candidat": "attal-renaissance",
+   "valeur": "Politique industrielle commune entre pays volontaires",
+   "position": "Une seule politique industrielle entre pays volontaires (douze grands projets, commande publique), réduction de la dépendance à la Chine, DARPA européenne, investissements communs en IA, quantique et énergies propres, fusion nucléaire, recyclage des métaux critiques.",
+   "mesures": [
+    "attal-renaissance-020",
+    "attal-renaissance-021",
+    "attal-renaissance-089",
+    "attal-renaissance-110",
+    "attal-renaissance-197",
+    "attal-renaissance-226"
+   ]
+  },
+  {
+   "sujet": "politique-industrielle",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Innovation et grands réseaux européens",
+   "position": "Déployer une DARPA européenne à pilotage pluriannuel autonome et une stratégie « Grands réseaux » avec l'UE pour moderniser les infrastructures (électricité, eau, communications, gaz).",
+   "mesures": [
+    "villepin-la-france-humaniste-098",
+    "villepin-la-france-humaniste-319"
+   ]
+  },
+  {
+   "sujet": "pac-agriculture",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Statut d'exploitation exportatrice",
+   "position": "Créer un statut d'exploitation commerciale à vocation exportatrice : exploitations plus grandes, filières d'export, obligations et contrôles phytosanitaires différenciés, pour la souveraineté alimentaire.",
+   "mesures": [
+    "villepin-la-france-humaniste-295"
+   ]
+  },
+  {
+   "sujet": "energie-ue",
+   "candidat": "attal-renaissance",
+   "valeur": "Éco-continent énergétique",
+   "position": "Interconnexions et stockage de l'énergie, sécurité des approvisionnements, économie circulaire et dette commune dans un « éco-continent ».",
+   "mesures": [
+    "attal-renaissance-227"
+   ]
+  },
+  {
+   "sujet": "numerique-ia",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Données en Europe et IA publique sans attendre l'UE",
+   "position": "Stocker les données des Français en Europe sous droit européen et garantir dès aujourd'hui dans les services publics ce que l'UE remet à demain en matière d'IA.",
+   "mesures": [
+    "cazeneuve-la-convention-125",
+    "cazeneuve-la-convention-129"
+   ]
+  },
+  {
+   "sujet": "numerique-ia",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Souveraineté européenne et régulation de l'IA",
+   "position": "Consortium européen de modèles frontières (1 Md€ par membre, capacité d'au moins 400 Md€ en cinq ans), quantique comme axe majeur avec marché européen, et assujettissement des IA étrangères au MACF.",
+   "mesures": [
+    "villepin-la-france-humaniste-041",
+    "villepin-la-france-humaniste-042",
+    "villepin-la-france-humaniste-045"
+   ]
+  },
+  {
+   "sujet": "otan",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Rester dans l'OTAN",
+   "position": "Rester dans l'OTAN sans rien y abdiquer et contribuer à l'Europe de la défense sans s'y substituer.",
+   "mesures": [
+    "cazeneuve-la-convention-106"
+   ]
+  },
+  {
+   "sujet": "otan",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Réformer l'OTAN avec un pilier européen",
+   "position": "Réformer l'OTAN pour y inscrire un pilier de défense européen, membre immédiat, avec état-major européen et interopérabilité maîtrisée par les Européens pour toute mission sur le sol européen.",
+   "mesures": [
+    "villepin-la-france-humaniste-097"
+   ]
+  },
+  {
+   "sujet": "defense-europeenne",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Renforcer la défense européenne",
+   "position": "Planifier les coopérations de défense avec préférence aux productions nationales et continentales, coordonner l'antimissile, réfléchir à la dissuasion dans l'architecture européenne (y compris avec le Royaume-Uni), tout en restant dans l'OTAN.",
+   "mesures": [
+    "cazeneuve-la-convention-105",
+    "cazeneuve-la-convention-106",
+    "cazeneuve-la-convention-107",
+    "cazeneuve-la-convention-108",
+    "cazeneuve-la-convention-117"
+   ]
+  },
+  {
+   "sujet": "defense-europeenne",
+   "candidat": "attal-renaissance",
+   "valeur": "Renforcer la défense européenne",
+   "position": "Diviser au moins par deux la dépendance logistique extra-européenne, dôme de fer européen avec coalition de volontaires, plus d'achats européens dès le premier budget, parapluie nucléaire français étendu à l'Europe.",
+   "mesures": [
+    "attal-renaissance-088",
+    "attal-renaissance-090",
+    "attal-renaissance-156",
+    "attal-renaissance-199"
+   ]
+  },
+  {
+   "sujet": "defense-europeenne",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Renforcer la défense européenne",
+   "position": "Pacte de souveraineté avec conseil de sécurité européen (Allemagne, Espagne, Italie, Pologne) et pilier de défense européen dans l'OTAN avec état-major européen.",
+   "mesures": [
+    "villepin-la-france-humaniste-096",
+    "villepin-la-france-humaniste-097"
+   ]
+  },
+  {
+   "sujet": "dissuasion-desarmement",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Réflexion sur la dissuasion européenne",
+   "position": "Engager une réflexion sur l'apport de la dissuasion à l'architecture européenne de sécurité, y compris avec le Royaume-Uni.",
+   "mesures": [
+    "cazeneuve-la-convention-107"
+   ]
+  },
+  {
+   "sujet": "dissuasion-desarmement",
+   "candidat": "attal-renaissance",
+   "valeur": "Dissuasion étendue à l'Europe",
+   "position": "Étendre le parapluie nucléaire français à l'Europe ; la dissuasion reste exclusivement française et couvre ce que la France décide de couvrir.",
+   "mesures": [
+    "attal-renaissance-199"
+   ]
+  },
+  {
+   "sujet": "dissuasion-desarmement",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Interdire les armes létales autonomes",
+   "position": "Porter à la Convention sur certaines armes classiques un projet collectif d'interdiction de l'utilisation et du commerce des systèmes d'armes létaux autonomes.",
+   "mesures": [
+    "villepin-la-france-humaniste-108"
+   ]
+  },
+  {
+   "sujet": "armes-exportations",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Interdire les armes létales autonomes",
+   "position": "Projet collectif d'interdiction de l'utilisation et du commerce des systèmes d'armes létaux autonomes, avec encadrement strict des autres.",
+   "mesures": [
+    "villepin-la-france-humaniste-108"
+   ]
+  },
+  {
+   "sujet": "ukraine-soutien",
+   "candidat": "attal-renaissance",
+   "valeur": "Soutenir l'Ukraine",
+   "position": "Continuer sans relâche à soutenir l'Ukraine et saisir les avoirs russes gelés (210 Md€) pour financer ce soutien et la reconstruction.",
+   "mesures": [
+    "attal-renaissance-015",
+    "attal-renaissance-232"
+   ]
+  },
+  {
+   "sujet": "ukraine-soutien",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Soutenir l'Ukraine",
+   "position": "Pérenniser le soutien financier et de défense à l'Ukraine via une initiative dans le Conseil de sécurité européen.",
+   "mesures": [
+    "villepin-la-france-humaniste-107"
+   ]
+  },
+  {
+   "sujet": "ukraine-paix",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Ukraine dans l'UE",
+   "position": "Cadre durable de rapprochement avec l'UE menant à une adhésion à droits graduels, avec jalons et seuils, et soutien pérenne.",
+   "mesures": [
+    "villepin-la-france-humaniste-107"
+   ]
+  },
+  {
+   "sujet": "russie",
+   "candidat": "attal-renaissance",
+   "valeur": "Saisir les avoirs russes gelés",
+   "position": "Saisir les avoirs russes gelés (210 Md€) pour que la Russie paie le coût de la guerre, finançant soutien à l'Ukraine et reconstruction.",
+   "mesures": [
+    "attal-renaissance-232"
+   ]
+  },
+  {
+   "sujet": "palestine-etat",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "État palestinien",
+   "position": "Ne renoncer ni à la sécurité pour Israël ni à exiger un État pour les Palestiniens.",
+   "mesures": [
+    "cazeneuve-la-convention-002"
+   ]
+  },
+  {
+   "sujet": "palestine-etat",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Conférence de mise en œuvre de la paix",
+   "position": "Proposer dès 2027 une conférence de mise en œuvre de la paix en Palestine avec les partenaires européens, en conditionnant l'Accord d'Association UE-Israël aux avancées concrètes.",
+   "mesures": [
+    "villepin-la-france-humaniste-106"
+   ]
+  },
+  {
+   "sujet": "israel-pression",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Conditionner l'accord UE-Israël",
+   "position": "Conditionner le maintien des clauses de l'Accord d'Association UE-Israël aux avancées concrètes de la paix, dans une conférence proposée dès 2027.",
+   "mesures": [
+    "villepin-la-france-humaniste-106"
+   ]
+  },
+  {
+   "sujet": "onu-reforme",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Réformer l'ONU",
+   "position": "Réformer le Conseil de sécurité, jugé paralysé et dont la réforme ne peut plus être différée.",
+   "mesures": [
+    "cazeneuve-la-convention-111"
+   ]
+  },
+  {
+   "sujet": "droit-international-justice",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Faire appliquer le droit international",
+   "position": "Défendre l'ordre international fondé sur le droit.",
+   "mesures": [
+    "cazeneuve-la-convention-110"
+   ]
+  },
+  {
+   "sujet": "droit-international-justice",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Déclaration des droits cognitifs",
+   "position": "Porter une Déclaration universelle des droits cognitifs au Palais de Chaillot le 10 décembre 2028, dans le cadre de l'ONU et de l'Unesco.",
+   "mesures": [
+    "villepin-la-france-humaniste-103"
+   ]
+  },
+  {
+   "sujet": "puissances-alignement",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Diversifier les partenariats",
+   "position": "Construire un nouveau partenariat avec les pays du Sud global, débarrassé du paternalisme.",
+   "mesures": [
+    "cazeneuve-la-convention-112"
+   ]
+  },
+  {
+   "sujet": "afrique",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Partenariat d'égal à égal",
+   "position": "Nouveau partenariat avec le Sud global, débarrassé du paternalisme.",
+   "mesures": [
+    "cazeneuve-la-convention-112"
+   ]
+  },
+  {
+   "sujet": "aide-developpement",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "0,7 % du RNB",
+   "position": "Renouer avec une ambition d'aide au développement, par des actions pérennes et co-construites, avec des moyens durablement à 0,7 % du PIB.",
+   "mesures": [
+    "villepin-la-france-humaniste-110"
+   ]
+  },
+  {
+   "sujet": "francophonie",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Renforcer la francophonie",
+   "position": "Faire de la francophonie le premier espace de coopération internationale : alliance francophone de l'IA et des langues, mobilité des jeunes, francophonie sportive, coopérations scientifiques en français.",
+   "mesures": [
+    "villepin-la-france-humaniste-114"
+   ]
+  },
+  {
+   "sujet": "diplomatie-influence",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Diplomatie culturelle du dialogue",
+   "position": "Transformer les 98 Instituts français en laboratoires de co-création sous une agence artistique internationale et lancer un Erasmus mondial de la culture (10 000 mobilités par an d'ici 2030).",
+   "mesures": [
+    "villepin-la-france-humaniste-111",
+    "villepin-la-france-humaniste-112"
+   ]
+  },
+  {
+   "sujet": "asile-ue",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Politique migratoire continentale",
+   "position": "Penser la politique migratoire à l'échelle du continent.",
+   "mesures": [
+    "cazeneuve-la-convention-118"
+   ]
+  },
+  {
+   "sujet": "migrations-pays-origine",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Diplomatie migratoire de réadmission",
+   "position": "Traités bilatéraux d'équilibre pour augmenter fortement la réadmission des personnes sous OQTF, avec visas et laissez-passer consulaires réciproques, priorité aux OQTF troublant l'ordre public et aides au retour volontaire.",
+   "mesures": [
+    "villepin-la-france-humaniste-055"
+   ]
+  },
+  {
+   "sujet": "environnement-international",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Organisation des énergies fossiles",
+   "position": "Soutenir une organisation internationale d'exportation et d'importation d'énergies fossiles, producteurs et consommateurs, fixant des niveaux annuels de production cohérents avec 1,5-2 °C, avec compensations financières.",
+   "mesures": [
+    "villepin-la-france-humaniste-104"
+   ]
+  },
+  {
+   "sujet": "espace-poles",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Traité de l'Espace",
+   "position": "Porter un Traité de l'Espace prolongeant l'accord de 1967 : non-militarisation et non-appropriation de l'espace, bien commun de l'humanité.",
+   "mesures": [
+    "villepin-la-france-humaniste-105"
+   ]
+  },
+  {
+   "sujet": "droits-femmes-humains",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Conférence sur les violences faites aux femmes",
+   "position": "Accueillir avant la mi-mandat une conférence internationale sur les violences faites aux femmes et aux enfants (apartheid de genre, adoption internationale, risques migratoires, etc.).",
+   "mesures": [
+    "villepin-la-france-humaniste-109"
+   ]
+  },
+  {
+   "sujet": "social-ue",
+   "candidat": "attal-renaissance",
+   "valeur": "Rapprochement entre pays volontaires",
+   "position": "Rapprocher entre pays volontaires impôts, droit du travail, banques et télécoms pour une économie unique.",
+   "mesures": [
+    "attal-renaissance-224"
+   ]
+  },
+  {
+   "sujet": "social-ue",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Transparence des salaires",
+   "position": "Obligation de mettre en œuvre la directive européenne de 2023 sur la transparence des salaires.",
+   "mesures": [
+    "villepin-la-france-humaniste-252"
+   ]
+  },
+  {
+   "sujet": "securite-criminalite",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Renforcer la coopération judiciaire et policière",
+   "position": "Renforcer la coopération européenne et élargir les compétences du Parquet européen contre les trafics.",
+   "mesures": [
+    "cazeneuve-la-convention-022"
+   ]
+  },
+  {
+   "sujet": "education-recherche-europe",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "DARPA européenne",
+   "position": "Déployer une DARPA européenne à pilotage pluriannuel autonome pour l'innovation duale (IA, drones, quantique, spatial, biotech, nanotech).",
+   "mesures": [
+    "villepin-la-france-humaniste-098"
+   ]
+  },
+  {
+   "sujet": "environnement-climat-ue",
+   "candidat": "attal-renaissance",
+   "valeur": "Éco-continent",
+   "position": "Bâtir un « éco-continent » : interconnexions, stockage, sécurité d'approvisionnement, économie circulaire et dette commune pour financer l'adaptation climatique.",
+   "mesures": [
+    "attal-renaissance-227"
+   ]
+  },
+  {
+   "sujet": "culture-europeenne",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Statut de l'artiste et fonds de la création",
+   "position": "Statut européen de l'artiste avec portabilité des droits sociaux, fonds européen de la création alimenté par prélèvements sur plateformes, maisons de ventes et IA, et taxation à l'acte des contenus culturels générés par IA.",
+   "mesures": [
+    "villepin-la-france-humaniste-101",
+    "villepin-la-france-humaniste-113",
+    "villepin-la-france-humaniste-314"
+   ]
+  },
+  {
+   "sujet": "regulation-internationale-ia",
+   "candidat": "attal-renaissance",
+   "valeur": "Régulation internationale de l'IA",
+   "position": "Instaurer une régulation internationale de l'IA sur le modèle de la coopération nucléaire, avec des règles communes sans entraver l'innovation.",
+   "mesures": [
+    "attal-renaissance-202"
+   ]
+  },
+  {
+   "sujet": "regulation-internationale-ia",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Régulation internationale de l'IA",
+   "position": "Traité universel de sécurité de l'IA à l'ONU créant une agence sur le modèle de l'AIEA (inspection, « téléphone rouge », seuils de danger), à acter à Genève en juin 2027, et Déclaration des droits cognitifs le 10 décembre 2028.",
+   "mesures": [
+    "villepin-la-france-humaniste-102",
+    "villepin-la-france-humaniste-103"
+   ]
+  }
+ ]
+}

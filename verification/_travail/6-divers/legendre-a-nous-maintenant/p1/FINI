@@ -1,0 +1,10 @@
+TERMINÉ 103 affirmations, 8 chiffrages
+
+Le validateur donne 0 erreur sur a01 à a03 et b01. Le manifeste a été lu en entier (41 pages).
+
+- **Pas de chiffrage d'ensemble :** le manifeste ne contient ni coût, ni économies chiffrées, ni solde annoncé. Je n'ai donc écrit aucune affirmation `budget-global`. Les 8 chiffrages sont surtout des financements sans montant : des réductions de versements de l'État, des hausses d'impôts réservées aux hauts revenus, la taxation de la finance internationale. À cela s'ajoutent deux sources citées, la Cour des comptes avec le Sénat, et l'ONU.
+- **Incohérence sur la dette :** le texte donne 3500 milliards d'euros à la page 14 (a009) et 3000 milliards à la page 26 (a045). J'ai relevé les deux chiffres tels quels.
+- **Sources rares :** presque aucune affirmation chiffrée n'a de source. Seules l'IFOP (a001, a002), la DGEF (a068), la Cour des comptes avec le Sénat (a013) et l'ONU (a094) sont citées. Le reste (150 000 visas étudiants, 650 000 clandestins, 50 milliards de perte pour EDF, 70 000 défaillances, etc.) n'a pas de source.
+- **OCR :** les pages 25 à 27, 29 et 36 ont des mots éclatés sur plusieurs lignes. Toutes les citations de ces pages ont été retrouvées par le validateur, rien d'illisible.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/6-divers/legendre-a-nous-maintenant/p1: 103 affirmations, 8 chiffrages, 0 erreur(s)

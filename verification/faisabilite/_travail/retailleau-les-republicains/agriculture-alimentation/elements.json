@@ -1,0 +1,105 @@
+{
+ "unite": "retailleau-les-republicains/agriculture-alimentation",
+ "a_examiner": [
+  {
+   "ref": "agriculture-alimentation/commerce-international",
+   "position": "Contrôle renforcé des importations agricoles et clauses de réciprocité, et opposition à l'intégration de l'Ukraine au marché agricole européen."
+  },
+  {
+   "ref": "agriculture-alimentation/souverainete-alimentaire",
+   "position": "Fixer des objectifs mesurables par filière (part maximale d'importations, volumes, transformation) et mobiliser les aides couplées pour réduire la dépendance aux protéines importées et relocaliser engraissement et volailles."
+  },
+  {
+   "ref": "agriculture-alimentation/pac",
+   "position": "S'opposer à toute renationalisation de la PAC 2028 et la garder pleinement européenne ; assouplir les obligations environnementales, relever le seuil de dégressivité de 52 à 100 ha, porter le forfait petit agriculteur de 1 250 à 3 000 €, et réorienter des crédits (dont jusqu'à 700 M€ du bio) vers l'investissement productif et la souveraineté."
+  },
+  {
+   "ref": "agriculture-alimentation/bio-agroecologie",
+   "position": "Soutenir l'agriculture de conservation des sols et de nouvelles rémunérations (PSE, carbone, données), privilégier la diversification des cultures."
+  },
+  {
+   "ref": "agriculture-alimentation/installation-foncier",
+   "position": "Différer l'imposition à la cession lors des transmissions, dissocier foncier et outil de production avec portage SAFER, fonds de portage avec collectivités, salariat préalable et moyenne olympique sur huit ans."
+  },
+  {
+   "ref": "agriculture-alimentation/prix-planchers",
+   "position": "Sanctuariser la part matières premières, renforcer la contractualisation écrite, sanctionner remises, pénalités et services factices, avec date butoir du 31 décembre pour les négociations."
+  },
+  {
+   "ref": "agriculture-alimentation/etiquetage-information",
+   "position": "Origine obligatoire de tout ingrédient représentant 10 % ou plus du produit (amende de 150 000 €, un an de prison), réserver « viande », « steak » etc. aux produits animaux et déployer le Rémunéra-score."
+  },
+  {
+   "ref": "agriculture-alimentation/circuits-courts-transformation",
+   "position": "Encourager les revenus complémentaires : méthanisation, biocarburants, transformation à la ferme, circuits courts, notamment via les projets alimentaires territoriaux."
+  },
+  {
+   "ref": "agriculture-alimentation/pesticides",
+   "position": "Abandonner l'objectif uniforme de -50 % d'Ecophyto au profit d'autorisations au cas par cas, reconnaissance mutuelle automatique, retour de l'acétamipride, drones agricoles et simplification européenne."
+  },
+  {
+   "ref": "agriculture-alimentation/grande-distribution",
+   "position": "Déployer le Rémunéra-score, sanctuariser la part matières premières, sanctionner les contournements, rendre les enseignes responsables de leurs centrales d'achat européennes, suivre les marges par produit et renforcer DGCCRF et FranceAgriMer."
+  },
+  {
+   "ref": "agriculture-alimentation/fiscalite-dette",
+   "position": "Différer les droits de mutation jusqu'à la cession, nouvelle voie à côté du Dutreil, et appliquer à l'agroalimentaire la suppression d'impôts de production (-15 Md€)."
+  },
+  {
+   "ref": "agriculture-alimentation/elevage-conditions",
+   "position": "Réviser par ordonnance les seuils ICPE des élevages pour s'aligner sur le socle européen et recentrer les procédures lourdes sur les installations à fort impact."
+  },
+  {
+   "ref": "agriculture-alimentation/formation-recherche",
+   "position": "Hausse de 30 % des effectifs de l'enseignement technique agricole d'ici 2030, +75 % de vétérinaires et +30 % d'ingénieurs agronomes par rapport à 2017, Bachelor Agro et lycées agricoles dans la réforme de la voie professionnelle."
+  },
+  {
+   "ref": "agriculture-alimentation/eau-agricole",
+   "position": "Déclarer les retenues d'intérêt général majeur, supprimer les PTGE au profit d'une planification de bassin, remettre à plat la loi sur l'eau et réformer les agences de l'eau."
+  },
+  {
+   "ref": "agriculture-alimentation/restauration-collective",
+   "position": "Inciter les acheteurs publics à valoriser fraîcheur, saisonnalité et traçabilité sans clause d'origine illégale, allotir les marchés et ouvrir les marchés aux producteurs."
+  },
+  {
+   "ref": "agriculture-alimentation/artificialisation",
+   "position": "Supprimer le ZAN et sortir bâtiments agricoles et extensions des règles d'artificialisation, dès le début du quinquennat."
+  },
+  {
+   "ref": "agriculture-alimentation/intrants-energie",
+   "position": "Ne pas imposer la sortie du GNR sans alternatives viables, assouplir le plafond d'incorporation des biocarburants (environ 7 %) et encourager méthanisation et valorisation des coproduits."
+  },
+  {
+   "ref": "agriculture-alimentation/ogm-semences",
+   "position": "Intégrer pleinement les NGT à la stratégie agricole française."
+  },
+  {
+   "ref": "agriculture-alimentation/gouvernance-agricole",
+   "position": "Inscrire dans la Constitution les intérêts fondamentaux de la Nation dont l'agriculture, supprimer l'OFB, auditer et supprimer les agences militantes et lancer des campagnes de valorisation de l'agriculture."
+  },
+  {
+   "ref": "agriculture-alimentation/aleas-climatiques",
+   "position": "Renforcer et simplifier l'assurance multirisque climatique et la mutualisation des risques."
+  },
+  {
+   "ref": "agriculture-alimentation/simplification-normes",
+   "position": "Interdire la surtransposition par loi organique, évaluation préalable de toute norme avec compensation euro pour euro, présomption de bonne foi, silence valant acceptation, délais de recours raccourcis, révision des seuils ICPE élevage, suppression du principe de précaution et agrément restreint des associations."
+  },
+  {
+   "ref": "agriculture-alimentation/protection-sociale-agri",
+   "position": "Réforme de la MSA : simplifier assiettes et lisibilité des cotisations et renforcer l'accompagnement, sans alourdir les prélèvements."
+  },
+  {
+   "ref": "agriculture-alimentation/gaspillage",
+   "position": "Valoriser coproduits, invendus et résidus (alimentation animale, méthanisation, compostage, insectes) en levant les freins réglementaires, face à près de 10 millions de tonnes de pertes par an."
+  },
+  {
+   "ref": "agriculture-alimentation/biodiversite-chasse",
+   "position": "Supprimer l'OFB pour revenir à une AFB et un ONCFS, et confier la police de l'environnement hors chasse à la gendarmerie."
+  },
+  {
+   "ref": "agriculture-alimentation/modernisation-innovation",
+   "position": "Réorienter les financements publics vers l'investissement productif (précision, robotisation, bâtiments), autoriser les drones, soutenir la maîtrise des données par les agriculteurs et le sur-amortissement pour l'agro-industrie."
+  }
+ ]
+}

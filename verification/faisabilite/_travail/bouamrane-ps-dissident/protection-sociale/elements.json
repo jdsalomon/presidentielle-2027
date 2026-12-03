@@ -1,0 +1,17 @@
+{
+ "unite": "bouamrane-ps-dissident/protection-sociale",
+ "a_examiner": [
+  {
+   "ref": "protection-sociale/handicap-droits",
+   "position": "Protéger les personnes en situation de handicap."
+  },
+  {
+   "ref": "protection-sociale/alimentation",
+   "position": "Garantir la sécurité alimentaire pour tous, manger sainement comme droit fondamental, avec les filières agricoles."
+  },
+  {
+   "ref": "protection-sociale/dependance-organisation",
+   "position": "Préparer le système de santé au vieillissement et aux maladies chroniques et accompagner dignement les aînés en grande vieillesse."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+Les quatre éléments sont vérifiés et la validation finale passe sans erreur. Les lignes sont dans `f01.jsonl`, et `f02.jsonl` contient l'omission relevée.
+
+- **a030 (marketing contre R&D) : approximatif.** Les données trouvées portent sur les laboratoires américains cotés (USC Schaeffer, 1979-2018). Elles ne confirment pas la baisse annoncée de la part réinvestie en R&D, qui est passée de 4,6 % à 19 % du chiffre d'affaires. La publicité seule est passée de 6,1 % à 2,8 %. La comparaison avec la R&D ne tient que si l'on prend l'ensemble des frais commerciaux et généraux (21,5 % contre 19 %). J'aurais classé cet élément « trompeur », mais le validateur refuse ce verdict sans source officielle ou d'institut. Je n'ai pas pu ouvrir la page du CBO (accès refusé), qui aurait pu en tenir lieu. J'ai donc mis « approximatif » et gardé l'écart dans l'explication.
+- **a031 (recherche universitaire) : approximatif.** Pour la polio, le travail de Salk à l'université de Pittsburgh et l'absence de brevet sont attestés. Le financement venait pourtant de la fondation March of Dimes, pas seulement d'instituts universitaires. Je n'ai trouvé aucune page ouverte confirmant les cas de l'insuline et de la pénicilline.
+- **a032 (déserts médicaux) : approximatif.** En 2022, 15 % de la population vit dans une commune sous-dotée en médecins généralistes (Insee). C'est cohérent avec « des millions ». Je n'ai pas vérifié le lien avec les fermetures d'hôpitaux et de maternités.
+- **c005 (financement par les cotisations patronales) : invérifiable.** En 2024, les cotisations patronales font 38 % des recettes de la Sécurité sociale, la CSG 20 % et les impôts et taxes affectés 37 %. Je n'ai trouvé ni montants en euros, ni dépense des mutuelles, ni chiffrage indépendant, donc je n'ai pas pu faire le calcul. J'ai noté en omission que le document ne chiffre ni le taux de cotisation nécessaire, ni l'intégration des mutuelles, ni le remplacement de la CSG.
+
+Pour a032, la page DREES sur l'accessibilité aux soins ne donnait aucun nombre d'habitants concernés, d'où le recours à l'Insee. Je n'ai lu qu'une page Insee régionale, qui précise que le taux est le même au niveau métropolitain.
+
+TERMINÉ 4 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/kazib-revolution-permanente/sante: 4/4 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

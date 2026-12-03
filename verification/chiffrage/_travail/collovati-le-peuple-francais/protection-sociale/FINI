@@ -1,0 +1,16 @@
+Les deux mesures sont chiffrées dans `e01.jsonl`, et le validateur passe sans erreur.
+
+- **002, réduire l'AME :** 0,3 à 1,3 Md€ par an d'économie, méthode `estimation-officielle`, confiance moyenne.
+  - La dépense d'AME est de 1,159 Md€ exécutés en 2024 et 1,208 Md€ en loi de finances 2025 (Sénat).
+  - Le haut de la fourchette est la suppression totale. Le bas suppose une réduction d'un quart, hypothèse de ma part car le candidat ne dit pas de combien il réduit.
+  - Le candidat chiffre déjà la suppression de l'AME à 1,2 Md€ (mesure 116), donc il ne faut pas additionner les deux. `doublon_de` reste à `null`, car le validateur refuse un id absent de la liste. Le recoupement est écrit dans `hypotheses`.
+- **013, arrêt d'un mois des aides et pensions :** 0,2 à 15,5 Md€ par an, méthode `calcul`, confiance faible.
+  - Les prestations 2024 s'élèvent à 932,5 Md€ (DREES), soit 77,7 Md€ pour un mois. Cette économie ponctuelle est lissée sur 5 ans, ce qui donne 15,5 Md€ par an au plus haut.
+  - Le haut suppose que le mois n'est jamais rattrapé. Si les droits sont rétablis avec effet rétroactif, l'économie nette est proche de zéro.
+  - Le bas repose sur une hypothèse sans source de ma part : 1 % du mois suspendu correspondrait à des sommes indues.
+  - Le haut est un majorant, car les 932,5 Md€ incluent des prestations qui ne sont pas forcément dans le champ de la mesure, comme le chômage et les complémentaires.
+  - Je n'ai pas pu lire le rapport HCFiPS sur la fraude (PDF illisible), donc il n'est pas cité.
+
+TERMINÉ 2 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/collovati-le-peuple-francais/protection-sociale: 2/2 mesures chiffrées, 0 erreur(s)

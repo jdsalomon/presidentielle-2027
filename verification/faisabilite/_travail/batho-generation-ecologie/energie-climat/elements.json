@@ -1,0 +1,49 @@
+{
+ "unite": "batho-generation-ecologie/energie-climat",
+ "a_examiner": [
+  {
+   "ref": "energie-climat/mix-sortie-fossiles",
+   "position": "Investir dans la sortie des fossiles et la sobriété par la rénovation des logements et la réduction de la dépendance à la voiture."
+  },
+  {
+   "ref": "energie-climat/renovation-logements",
+   "position": "Investir dans la sortie des fossiles et la sobriété par la rénovation des logements."
+  },
+  {
+   "ref": "energie-climat/hydro-geo-autres-enr",
+   "position": "Développer massivement la géothermie et l'autoconsommation collective."
+  },
+  {
+   "ref": "energie-climat/financement-transition",
+   "position": "Instaurer la pluriannualité budgétaire pour la sortie des fossiles, l'adaptation et la souveraineté écologique, comme pour la défense."
+  },
+  {
+   "ref": "energie-climat/planification-trajectoire",
+   "position": "Placer la science au cœur des décisions et appliquer les recommandations du Haut Conseil pour le Climat, de la Cour des comptes et du Shift Project."
+  },
+  {
+   "ref": "energie-climat/chaleur-batiments-villes",
+   "position": "Assurer par l'adaptation la robustesse des écoles et hôpitaux et développer massivement la géothermie pour se rafraîchir l'été."
+  },
+  {
+   "ref": "energie-climat/assurance-indemnisation",
+   "position": "Engager la création d'une sécurité sociale climatique face aux inégalités liées aux dommages des catastrophes."
+  },
+  {
+   "ref": "energie-climat/incendies-securite-civile",
+   "position": "Créer un ministère régalien dédié à la sécurité civile."
+  },
+  {
+   "ref": "energie-climat/eau-agriculture",
+   "position": "Plan d'urgence pour l'eau : retenir l'eau par l'hydrologie régénérative, agir à la source des pollutions, conseils citoyens de l'eau."
+  },
+  {
+   "ref": "energie-climat/adaptation-gouvernance",
+   "position": "Donner aux collectivités les clés de l'adaptation avec des ressources autonomes, pluriannualité budgétaire, grands travaux de mise en sécurité climatique et infrastructures robustes."
+  },
+  {
+   "ref": "energie-climat/agriculture-biomasse-carbone",
+   "position": "Conditionner les aides publiques agricoles à l'agriculture biologique et à l'agroécologie régénérative au terme du quinquennat."
+  }
+ ]
+}

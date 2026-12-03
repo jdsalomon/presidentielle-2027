@@ -1,0 +1,29 @@
+{
+ "unite": "dupont-aignan-debout-la-france/energie-climat",
+ "a_chiffrer": [
+  {
+   "ref": "dupont-aignan-debout-la-france-001",
+   "texte": "[dupont-aignan-debout-la-france-001] Diviser par 2 le prix de l’électricité dès la première année — Sortie du marché européen de fixation du prix, rétablissement du monopole de production et de distribution d’EDF, tarif réglementé national garanti contractuellement (10 centimes/kWh dans le livret Économie, 11 centimes/kWh dans le programme et plan de financement). | chiffres donnés : 2 division du prix (cible) ; 10 centimes d’euro/kWh (100 € le MWh) tarif réglementé (cible) ; 11 centimes d’euro/kWh (110 € le MWh) tarif réglementé (cible) | échéance : dès la première année | incidence estimée : baisse-recettes | où : corpus/4-droite/dupont-aignan-debout-la-france/2026-11-livret-economie.md, p. 3 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/2026-11-programme-et-plan-de-financement-economique.md, p. 3 (https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-049",
+   "texte": "[dupont-aignan-debout-la-france-049] Accélérer les programmes de construction des EPR2 et de déploiement des petits réacteurs modulaires français pour remplacer les centrales en fin de vie | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/2026-11-livret-economie.md, p. 5 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/2026-11-programme-et-plan-de-financement-economique.md, p. 5 (https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-050",
+   "texte": "[dupont-aignan-debout-la-france-050] Lancer un vaste programme de recherche et développement sur les réacteurs à neutrons rapides et relancer le projet Astrid avec des moyens | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/2026-11-livret-economie.md, p. 5 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/2026-11-programme-et-plan-de-financement-economique.md, p. 5 (https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-051",
+   "texte": "[dupont-aignan-debout-la-france-051] Rénover les barrages hydroélectriques, améliorer leur puissance et les maintenir dans le giron d’EDF | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/2026-11-livret-economie.md, p. 5 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/2026-11-programme-et-plan-de-financement-economique.md, p. 5 (https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-127",
+   "texte": "[dupont-aignan-debout-la-france-127] Stopper les projets éoliens, qui produisent une énergie intermittente pour un coût faramineux (9 milliards d’euros en 2025) et défigurent campagnes et littoraux | chiffres donnés : 9 milliards d’euros coût (reference) | incidence estimée : economie | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2024-equilibre-du-territoire.md, p. 6 (https://www.debout-la-france.fr/wp-content/uploads/2025/01/Equilibre-du-territoire-2024_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-002",
+   "texte": "[dupont-aignan-debout-la-france-002] Baisser de 40 centimes le prix des carburants — Suppression des certificats d’économies d’énergie (17 centimes), suppression de la TVA sur la taxe (13 centimes, 4 milliards d’euros de coût), plafonnement des marges des raffineurs (10 centimes). | chiffres donnés : 40 centimes baisse du prix des carburants (cible) ; 4 milliards d’euros coût (cout) | incidence estimée : baisse-recettes | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2026-01-automobilistes-motards.md, p. 2 (https://www.debout-la-france.fr/wp-content/uploads/2026/01/Automobilistes-et-motards-2026_01-02_Livret.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/2026-11-livret-economie.md, p. 3 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf) | CHIFFRAGE PARTIEL du candidat : Le chiffrage c025 couvre uniquement la suppression de la TVA sur la taxe sur les carburants (13 centimes), pour 4 milliards d'euros de coût. L'enveloppe c019 (9 Md€ immédiatement, 12,5 Md€ en fin de quinquennat) est une enveloppe d'allègement d'impôts des particuliers qui cite les carburants. — À CHIFFRER ICI, SEULEMENT CETTE PARTIE : Restent à chiffrer la suppression des certificats d'économies d'énergie (17 centimes) et le plafonnement des marges des raffineurs (10 centimes). Ces deux volets ne figurent pas dans le chiffrage de 4 Md€ et n'ont pas de ligne détaillée propre."
+  }
+ ]
+}

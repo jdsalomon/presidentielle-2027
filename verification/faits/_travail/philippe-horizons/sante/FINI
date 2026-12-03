@@ -1,0 +1,16 @@
+J'ai vérifié l'élément `philippe-horizons-a063` (« mieux soigner en amont permet d'éviter des soins plus lourds »). Le verdict est `approximatif`, et le validateur ne signale aucune erreur.
+
+- **Ce que disent les données :** le rapport « Charges et Produits 2027 » de l'Assurance maladie (juillet 2026), réalisé avec l'OCDE, conclut qu'une stratégie de prévention cohérente « génère des gains sanitaires et économiques significatifs ». Il chiffre aussi 3,9 Md€ d'économies à trouver pour 2027.
+- **Pourquoi `approximatif` :** le principe est étayé, mais l'effet n'est ni automatique ni général. D'après la presse, l'étude OCDE évalue l'économie à environ 0,6 € par habitant et par an en moyenne sur 2026-2050. Ce chiffre est de seconde main : la page OCDE m'a renvoyé une erreur 403, donc je ne l'ai pas lu dans le rapport. Le candidat ne cite aucune source et ne chiffre pas l'économie attendue.
+- **Incohérences et omission** (fichier `f02.jsonl`) :
+  1. Le quart de l'effort attribué à la croissance, soit environ 37,5 Md€ sur les 150 Md€ annoncés, n'est pas une économie de dépense. L'économie proprement dite serait d'environ 112 Md€.
+  2. Le candidat dit ne pas vouloir réduire les dépenses de santé, mais classe les arrêts maladie dans l'effort sur les dépenses sociales et prévoit trois jours de carence. La part de la santé dans l'effort n'est pas chiffrée.
+  3. Omission : le chiffrage d'ensemble n'est ventilé par aucune mesure, donc la prévention en santé ne peut pas être rapprochée du total.
+
+TERMINÉ 1 éléments vérifiés, 3 incohérences
+
+Sources :
+- [Présentation du rapport « Charges et Produits pour 2027 »](https://www.assurance-maladie.ameli.fr/presse/2026-07-02-cp-presentation-rapport-charges-et-produits-2027)
+- [OCDE, Prévention des maladies chroniques en France](https://www.oecd.org/fr/publications/els-etudes-de-cas_3d36ce8e-fr/prevention-des-maladies-chroniques-en-france-impacts-sanitaires-et-economiques-a-long-terme_f72beff6-fr.html) (non ouverte, erreur 403)
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/philippe-horizons/sante: 1/1 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

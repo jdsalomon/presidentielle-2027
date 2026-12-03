@@ -1,0 +1,25 @@
+{
+ "unite": "asselineau-upr/energie-climat",
+ "a_examiner": [
+  {
+   "ref": "energie-climat/nucleaire-nouveau",
+   "position": "Lancer la construction de plusieurs nouvelles centrales et mettre fin au démembrement de la filière nucléaire."
+  },
+  {
+   "ref": "energie-climat/prix-electricite-gaz",
+   "position": "Geler les tarifs de l'électricité et du gaz pendant au moins les deux premières années du mandat."
+  },
+  {
+   "ref": "energie-climat/renovation-logements",
+   "position": "Amplifier les programmes d'isolation des bâtiments publics et privés et mettre en chantier 80 000 logements par an supplémentaires aux meilleures normes (documents antérieurs)."
+  },
+  {
+   "ref": "energie-climat/controle-public-energie",
+   "position": "Renationaliser ou cesser la privatisation de grandes entreprises de service public (dont EDF, Enedis, gaz) et mettre fin au projet Hercule."
+  },
+  {
+   "ref": "energie-climat/recherche-energies-futur",
+   "position": "Grands projets de recherche sur l'énergie propre, notamment la fusion, et budget de recherche multiplié par 5 pour atteindre 6 Md€ en fin de mandat (documents antérieurs)."
+  }
+ ]
+}

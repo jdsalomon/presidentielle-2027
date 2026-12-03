@@ -1,0 +1,65 @@
+{
+ "unite": "glucksmann-place-publique-ps/transports",
+ "a_chiffrer": [
+  {
+   "ref": "glucksmann-place-publique-ps-022",
+   "texte": "[glucksmann-place-publique-ps-022] Soutenir la filière française de la petite voiture électrique, légère, abordable et réparable, accessible aux classes moyennes et populaires | incidence estimée : depense | où : corpus/2-gauche/glucksmann-place-publique-ps/2025-06-projet-place-publique-acte-1.md, p. 16 (https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)"
+  },
+  {
+   "ref": "glucksmann-place-publique-ps-025",
+   "texte": "[glucksmann-place-publique-ps-025] Renforcer le réseau de bornes de recharge des voitures électriques | incidence estimée : depense | où : corpus/2-gauche/glucksmann-place-publique-ps/2025-06-projet-place-publique-acte-1.md, p. 16 (https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)"
+  },
+  {
+   "ref": "glucksmann-place-publique-ps-074",
+   "texte": "[glucksmann-place-publique-ps-074] Faire le Ticket climat : un titre de transport unique, à tarif fixe, abordable et valable à l’échelle nationale pour les transports du quotidien, d’abord réservé aux jeunes et aux publics précaires | incidence estimée : depense | où : corpus/2-gauche/glucksmann-place-publique-ps/2025-06-projet-place-publique-acte-1.md, p. 29 (https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)"
+  },
+  {
+   "ref": "glucksmann-place-publique-ps-075",
+   "texte": "[glucksmann-place-publique-ps-075] Développer les tramways, voies réservées aux bus, services express métropolitains, pistes cyclables et la tarification solidaire pour les jeunes et les ménages modestes | incidence estimée : depense | où : corpus/2-gauche/glucksmann-place-publique-ps/2025-06-projet-place-publique-acte-1.md, p. 29 (https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)"
+  },
+  {
+   "ref": "glucksmann-place-publique-ps-076",
+   "texte": "[glucksmann-place-publique-ps-076] Lancer un Plan Rail national en lien avec les régions, en démultipliant les aides à SNCF Réseau pour moderniser les infrastructures — Développer les trains légers en zones rurales, relancer les Trains d’Équilibre du Territoire, ouvrir de nouvelles liaisons intercommunales et inter-régionales, mettre en place un plan d’accessibilité des gares et trains. | incidence estimée : depense | où : corpus/2-gauche/glucksmann-place-publique-ps/2025-06-projet-place-publique-acte-1.md, p. 29 (https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)"
+  },
+  {
+   "ref": "glucksmann-place-publique-ps-077",
+   "texte": "[glucksmann-place-publique-ps-077] Soutenir le fret ferroviaire en modernisant les lignes, en développant des autoroutes ferroviaires connectées aux ports et en favorisant les solutions multimodales — Favoriser aussi les livraisons responsables. | incidence estimée : depense | où : corpus/2-gauche/glucksmann-place-publique-ps/2025-06-projet-place-publique-acte-1.md, p. 29 (https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)"
+  },
+  {
+   "ref": "glucksmann-place-publique-ps-078",
+   "texte": "[glucksmann-place-publique-ps-078] Relancer les trains de nuit, accélérer les LGV et les liaisons prioritaires pour faire l’Europe du Rail | incidence estimée : depense | où : corpus/2-gauche/glucksmann-place-publique-ps/2025-06-projet-place-publique-acte-1.md, p. 29 (https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)"
+  },
+  {
+   "ref": "glucksmann-place-publique-ps-079",
+   "texte": "[glucksmann-place-publique-ps-079] Créer un service public de transport rural pour désenclaver les territoires, unifiant les offres existantes — Adapter les véhicules et la fréquence aux besoins des habitants, avec accessibilité aux personnes âgées ou en situation de handicap. | incidence estimée : depense | où : corpus/2-gauche/glucksmann-place-publique-ps/2025-06-projet-place-publique-acte-1.md, p. 29 (https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)"
+  },
+  {
+   "ref": "glucksmann-place-publique-ps-080",
+   "texte": "[glucksmann-place-publique-ps-080] Favoriser un usage partagé de l’automobile en soutenant le covoiturage et l’autopartage | incidence estimée : depense | où : corpus/2-gauche/glucksmann-place-publique-ps/2025-06-projet-place-publique-acte-1.md, p. 29 (https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)"
+  },
+  {
+   "ref": "glucksmann-place-publique-ps-084",
+   "texte": "[glucksmann-place-publique-ps-084] Faire un moratoire sur les grands projets autoroutiers et routiers d’État pour les réexaminer à l’heure de l’urgence écologique | incidence estimée : economie | où : corpus/2-gauche/glucksmann-place-publique-ps/2025-06-projet-place-publique-acte-1.md, p. 29 (https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)"
+  },
+  {
+   "ref": "glucksmann-place-publique-ps-086",
+   "texte": "[glucksmann-place-publique-ps-086] Taxer les camions européens qui traversent le territoire sans payer aujourd’hui la moindre taxe | incidence estimée : hausse-recettes | où : corpus/2-gauche/glucksmann-place-publique-ps/2025-06-projet-place-publique-acte-1.md, p. 29 (https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)"
+  },
+  {
+   "ref": "glucksmann-place-publique-ps-087",
+   "texte": "[glucksmann-place-publique-ps-087] Doubler les déplacements à vélo en 10 ans grâce à un plan de développement d’infrastructures cyclables sûres et un soutien à la filière de fabrication, entretien et réparation de vélo | chiffres donnés : doubler déplacements à vélo (cible) ; 10 ans ans (duree) | échéance : en 10 ans | incidence estimée : depense | où : corpus/2-gauche/glucksmann-place-publique-ps/2025-06-projet-place-publique-acte-1.md, p. 29 (https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)"
+  },
+  {
+   "ref": "glucksmann-place-publique-ps-219",
+   "texte": "[glucksmann-place-publique-ps-219] Prioriser l’accessibilité des transports en commun pour garantir mobilité, emploi, soins et autonomie — Réduire les coûts élevés des solutions spécialisées actuelles. | incidence estimée : depense | où : corpus/2-gauche/glucksmann-place-publique-ps/2025-06-projet-place-publique-acte-1.md, p. 58 (https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf)"
+  },
+  {
+   "ref": "glucksmann-place-publique-ps-360",
+   "texte": "[glucksmann-place-publique-ps-360] Créer 5 000 lignes de covoiturage d’ici 2035, avec un premier appel à projets dès les 100 premiers jours | chiffres donnés : 5 000 lignes de covoiturage (cible) | échéance : d’ici 2035 | incidence estimée : depense | où : corpus/2-gauche/glucksmann-place-publique-ps/2026-11-livret-revolution-ecologique-100-jours.md, p. 13 (https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf)"
+  },
+  {
+   "ref": "glucksmann-place-publique-ps-362",
+   "texte": "[glucksmann-place-publique-ps-362] Mettre en place des incitations au report modal vers le ferroviaire et les mobilités douces, y compris pour les marchandises | incidence estimée : depense | où : corpus/2-gauche/glucksmann-place-publique-ps/2026-11-livret-revolution-ecologique-100-jours.md, p. 13 (https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf)"
+  }
+ ]
+}

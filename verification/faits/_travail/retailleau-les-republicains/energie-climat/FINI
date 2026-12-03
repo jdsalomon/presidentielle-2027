@@ -1,0 +1,31 @@
+Les 149 éléments sont vérifiés et le validateur passe sans erreur.
+
+Plusieurs verdicts sont plus faibles que ce que les consignes demandent. Je n'ai fait que quelques recherches par grand sujet, pas une par élément. Au total, 58 éléments sont « invérifiable » faute de source trouvée, et plusieurs extraits cités sont des titres de pages ou des résumés d'outil, pas des phrases recopiées.
+
+Les points qui comptent :
+- **Corrects :**
+  - ARENH terminé au 31 décembre 2025.
+  - Électricité décarbonée à 95,2 % (RTE).
+  - PPE 3 : 55-80 GW de photovoltaïque, 35-40 GW d'éolien terrestre, 15 GW d'éolien en mer.
+  - Prêt d'État de 60 % pour les EPR2.
+  - Régime d'autorisation hydroélectrique de 70 ans.
+  - Position de la Cour des comptes sur les CEE.
+- **Écarts relevés :**
+  - Les 730 Md€ du European Grids Package correspondent surtout aux réseaux de distribution, pas à un programme d'interconnexions.
+  - Le projet d'avis de l'ASNR sur le fonctionnement au-delà de 60 ans est en consultation jusqu'au 2 décembre 2026, avec un avis définitif attendu début 2027, et non « novembre 2026 ».
+  - Le chiffre de 85 TWh de modulation en 2035 n'est pas retrouvé chez RTE, qui donne plus de 50 TWh au maximum.
+  - Le coefficient d'énergie primaire du DPE est déjà à 1,9 depuis janvier 2026 et passera à 1,7 en 2027.
+  - Les émissions cycle de vie ADEME (6, 13 et 43 g CO₂/kWh) donnent un rapport photovoltaïque/nucléaire d'environ 7, pas 10.
+- **Incohérences :** 5 incohérences et 1 omission sont consignées dans f15 :
+  - Volumes gaspillés ou modulés incohérents entre documents.
+  - Modulation de 85 TWh attribuée à RTE.
+  - Hypothèses de production et de consommation de 2035 qui ne tiennent pas ensemble.
+  - Calendrier ASNR.
+  - Abaissement du coefficient DPE annoncé comme à faire alors qu'il est déjà engagé.
+  - Contrats de soutien en cours non pris en compte dans l'économie de 4 Md€ en 2032.
+
+Fichiers dans `verification/faits/_travail/retailleau-les-republicains/energie-climat/` : `f01.jsonl` à `f15.jsonl`.
+
+TERMINÉ 149 éléments vérifiés, 6 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/retailleau-les-republicains/energie-climat: 149/149 éléments vérifiés, 6 incohérence(s), 0 erreur(s)

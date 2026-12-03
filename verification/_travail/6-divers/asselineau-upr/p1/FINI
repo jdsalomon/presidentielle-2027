@@ -1,0 +1,10 @@
+TERMINÉ 96 affirmations, 10 chiffrages
+
+Le validateur donne 0 erreur. Les fichiers sont a01 à a03 et b01 dans `verification/_travail/6-divers/asselineau-upr/p1/`.
+
+- **Page 2027** (`page-programme-2027-a-venir.md`) : elle indique seulement que le programme 2027 sera publié prochainement. Je n'y ai relevé aucune affirmation ni aucun chiffrage.
+- **Programme 2022** (`programme-2022-REFERENCE-pas-2027.md`) : tout est relevé avec `document_statut: "ancien"`. Il contient un seul budget global, les 27 milliards d'euros d'économies par an. Il ne cite qu'une source d'étude : la Fondation ResPublica (étude de 2013), à l'appui de la mesure sur le million d'emplois.
+- **Chiffrages (b01)** : ce sont surtout des modes de financement. La plupart sont qualitatifs : récupération des fonds versés à l'Union européenne, écotaxe sur les poids lourds étrangers, Sécurité sociale, CAF, partage entre l'État et les collectivités. Je n'ai pas repris les montants déjà présents dans le champ `chiffres` des mesures.
+- **Citations OCR** : certaines gardent les fautes du texte brut, par exemple « consarés » et « XIX* ». Quelques passages sont tronqués par l'OCR : la déclaration d'engagement de la page 32 et deux puces de la page 33 (le « Frexit » et l'état de « mort cérébrale » de l'OTAN). Je ne les ai pas relevés.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/6-divers/asselineau-upr/p1: 96 affirmations, 10 chiffrages, 0 erreur(s)

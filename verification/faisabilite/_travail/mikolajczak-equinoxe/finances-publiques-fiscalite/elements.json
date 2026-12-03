@@ -1,0 +1,105 @@
+{
+ "unite": "mikolajczak-equinoxe/finances-publiques-fiscalite",
+ "a_examiner": [
+  {
+   "ref": "finances-publiques-fiscalite/sectoriel",
+   "position": "Financer en priorité par bonification l'apprentissage des formations de compétences de demain et réserver le solde de la taxe d'apprentissage aux établissements incluant le socle commun."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/aides-ent",
+   "position": "Conditions ex ante et ex post à l'octroi des aides, suramortissement de 40 % des investissements productifs des PME (0,2 Md€)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/is",
+   "position": "Lutte contre l'évasion des multinationales (2,6 Md€), prolongation de la contribution sur les armateurs (0,3 Md€) et contribution de 25 % sur la marge des raffineurs (0,7 Md€)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cotis",
+   "position": "Baisse progressive des pensions au-delà de 1 650 € net (25 Md€), intéressement dans la réduction générale (3,7 Md€), gel des allègements (2,8 Md€), plafond d'exonération des indemnités de rupture à 48 000 €."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cadre",
+   "position": "Définir dans un cadre pluriannuel les impôts, taxes et normes sur les immobilisations pour donner de la visibilité tout en permettant des adaptations."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/effectifs",
+   "position": "Reprend les économies du PLF 2027 (France Compétences 2,5 Md€, opérateurs 1,3 Md€), réduit de moitié le conseil, mutualise les fonctions support (0,5 Md€) et réduit les dépenses des chambres de commerce (0,4 Md€)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/successions",
+   "position": "Recentrer le Dutreil (75 % jusqu'à 2 M€, 50 % de 2 à 10 M€), assurance-vie au droit commun au-delà de 152 500 €, fin de l'effacement des plus-values latentes, démembrement réduit de moitié."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/energie",
+   "position": "Accise baissée de 18 €/MWh pour les ménages et 10 €/MWh pour les entreprises (4,6 Md€ chacun), fin progressive des tarifs réduits du gazole non routier (0,3 Md€), taxe sur les fossiles selon les émissions."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/banques",
+   "position": "Revoir le livret Développement durable pour financer la réindustrialisation écologique et faciliter le crédit des PME industrielles via la CNTE."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/trajectoire",
+   "position": "Reprend 6,9 Md€ d'économies du PLF 2027 (hors 0,4 Md€ non repris) et ramène les recettes publiques de 51 % à 53 % du PIB, soit 59 Md€ de recettes supplémentaires, en préservant ménages modestes et petites entreprises."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/fortune",
+   "position": "Rétablir l'ISF sur le patrimoine non professionnel au barème d'avant 2018 (5 Md€) et contribution de 0,3 % sur le patrimoine professionnel des 500 premières fortunes (5 Md€)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/fraude",
+   "position": "Lutte contre les prix de transfert abusifs (2,6 Md€), 2,2 Md€ de fraude fiscale recouvrés en plus, exit tax rétablie (0,07 Md€)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/local",
+   "position": "Gel exceptionnel des dotations de fonctionnement (5,6 Md€), péréquation renforcée, dotation unique libre d'emploi, taxe Territoire unique et progressive."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/invest",
+   "position": "Prêter 2 Md€ à EDF pour les EPR2 et 1,2 Md€ via Bpifrance pour la réindustrialisation, et affecter 20 % des bénéfices de la taxe carbone à une Caisse nationale de la transition énergétique."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/niches",
+   "position": "Faire repasser au taux normal de TVA les taux réduits injustifiés (0,5 Md€ en 2027)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ir",
+   "position": "Supprimer l'abattement de 10 % des retraités (4,7 Md€), aligner la CSG des pensions sur 9,2 % (1,2 Md€) et ne pas indexer le barème en 2027 (4 Md€)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/capital",
+   "position": "Assurance-vie au droit commun au-delà de 152 500 € (4 Md€), TTF de 0,4 à 0,5 %, PFU de 35 % sur dividendes exceptionnels, exit tax rétablie."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/tva",
+   "position": "Taux normal sur billets d'avion (0,3 Md€), TVA de 10 à 12 % sur restauration, hôtellerie, campings et travaux hors rénovation énergétique (2,2 Md€), taux normal sur autres taux réduits injustifiés (0,5 Md€)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ecotaxe",
+   "position": "Taxe sur billets d'avion selon la CCC (3 Md€), TVA normale sur billets, malus poids à 1 400 kg, taxe sur publicité polluante, carbone à 100 €/tCO2e en 2030 redistribué à 80 % aux ménages et 20 % à une caisse de la transition."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/immo",
+   "position": "Rétablir la taxe d'habitation pour les 20 % de ménages les plus aisés (9,3 Md€), fin de l'amortissement des meublés non professionnels, plus-values immobilières corrigées de l'inflation, taxe Territoire unique et progressive."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/sante",
+   "position": "Baisser les prix des produits de santé (1,3 Md€), dérembourser les médicaments à SMR faible, ramener à 15 % le remboursement du SMR modéré, fin des cures thermales, baisse des tarifs rentables, taxe santé et prix minimum de l'alcool."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cir",
+   "position": "Barème progressif : 30 % jusqu'à 2 M€, 20 % de 2 à 10 M€, 5 % de 10 à 100 M€, rien au-delà ; 3 Md€ de recettes, PME inchangées."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/impots-production",
+   "position": "Baisser la C3S de 0,16 % à 0,13 % du chiffre d'affaires, soit 1 Md€ de baisse d'impôt."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ecole-privee",
+   "position": "Réduire d'un tiers le financement public de la moitié des établissements sous contrat les moins mixtes à la rentrée 2027 (0,6 Md€ d'économies)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/autoroutes",
+   "position": "Taxe de 4,6 % à 12,2 % selon la rentabilité sur autoroutes concédées et grands aéroports (0,8 Md€ en 2027)."
+  }
+ ]
+}

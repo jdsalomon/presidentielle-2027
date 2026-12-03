@@ -1,0 +1,85 @@
+{
+ "unite": "tinland-republique-citoyenne/protection-sociale",
+ "a_chiffrer": [
+  {
+   "ref": "tinland-republique-citoyenne-019",
+   "texte": "[tinland-republique-citoyenne-019] Garantir à tous un revenu universel et inconditionnel de base, droit constitutionnel — Revenu mensuel de 1800 € par adulte et 900 € par mineur, de la naissance au décès, sans contrepartie, remplaçant les aides sociales, allocations chômage et aides au logement. Financé par la TVA (hausse sur les biens hors première nécessité), qui pourrait à terme devenir le seul impôt. | chiffres donnés : 1800 € par mois (montant) ; 900 € par mois (montant) | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/constitution-1ere-republique-citoyenne.md (https://www.sergetinland2027.fr/constitution-1ere-republique-citoyenne/) ; corpus/6-divers/tinland-republique-citoyenne/pages/social.md (https://www.sergetinland2027.fr/social/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-199",
+   "texte": "[tinland-republique-citoyenne-199] Déclarer la guerre à la pauvreté et l'éradiquer totalement sur le sol de France par un grand plan d'urgence nationale, présenté comme la solution au réchauffement climatique — Premier grand plan national à mettre en œuvre le plus rapidement possible dès avril 2027 ; les actions listées ensuite n'auraient plus lieu d'être si ce plan est mis en œuvre. | échéance : dès avril 2027 | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/grands-plans-nationaux.md (https://www.sergetinland2027.fr/grands-plans-nationaux/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-200",
+   "texte": "[tinland-republique-citoyenne-200] Une France accessible à tous : accessibilité des handicapés au travail et à l'ensemble des infrastructures publiques ou privées — Garantir la liberté fondamentale d'aller et venir ; accès au cadre bâti et aux transports. | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/grands-plans-nationaux.md (https://www.sergetinland2027.fr/grands-plans-nationaux/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-204",
+   "texte": "[tinland-republique-citoyenne-204] Porter l'allocation AAH pour les personnes handicapées à 1600 € net | chiffres donnés : 1600 € net (cible) | échéance : de suite | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/grands-plans-nationaux.md (https://www.sergetinland2027.fr/grands-plans-nationaux/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-269",
+   "texte": "[tinland-republique-citoyenne-269] Permettre aux citoyens de quitter à tout instant le régime de la Sécurité sociale, de l'URSSAF, de la CSG et du RSI et de choisir leur assurance santé — Une fois l'équilibre de la Sécurité sociale et des autres caisses rétabli, chaque Français ou étranger pourra choisir d'adhérer à tel ou tel régime de prestation santé. | incidence estimée : baisse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/politique-des-libertes-individuelles.md (https://www.sergetinland2027.fr/politique-des-libertes-individuelles/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-320",
+   "texte": "[tinland-republique-citoyenne-320] Développer des maisons de retraite dignes et humaines, accessibles à tous, sur l'ensemble du territoire | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/sante.md (https://www.sergetinland2027.fr/sante/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-321",
+   "texte": "[tinland-republique-citoyenne-321] Développer des maisons d'accueil pour enfants et adultes autistes avec un programme de formation de médecins et de personnel spécialisé — Le respect de la personne humaine est la priorité. | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/sante.md (https://www.sergetinland2027.fr/sante/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-324",
+   "texte": "[tinland-republique-citoyenne-324] Mettre aux normes sur l'ensemble du territoire les infrastructures permettant à toute personne en situation de handicap d'être une personne à part entière | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/sante.md (https://www.sergetinland2027.fr/sante/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-325",
+   "texte": "[tinland-republique-citoyenne-325] Prise en charge de la prestation de compensation du handicap (PCH) par l'État | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/sante.md (https://www.sergetinland2027.fr/sante/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-351",
+   "texte": "[tinland-republique-citoyenne-351] Engagement total de l'apurement de la dette de l'État vis-à-vis du régime général et du régime agricole — Premier moyen proposé pour rembourser la dette de la Sécurité sociale et rétablir son équilibre financier. | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/social.md (https://www.sergetinland2027.fr/social/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-355",
+   "texte": "[tinland-republique-citoyenne-355] Élargir l'assiette des cotisations patronales | incidence estimée : hausse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/social.md (https://www.sergetinland2027.fr/social/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-356",
+   "texte": "[tinland-republique-citoyenne-356] Assujettir aux cotisations les rémunérations indirectes telles que l'intéressement, la participation et les stock-options | incidence estimée : hausse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/social.md (https://www.sergetinland2027.fr/social/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-357",
+   "texte": "[tinland-republique-citoyenne-357] Développer le contrôle des entreprises par les Urssaf | incidence estimée : hausse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/social.md (https://www.sergetinland2027.fr/social/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-358",
+   "texte": "[tinland-republique-citoyenne-358] Supprimer la subvention de l'Assurance maladie aux entreprises | incidence estimée : economie | où : corpus/6-divers/tinland-republique-citoyenne/pages/social.md (https://www.sergetinland2027.fr/social/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-359",
+   "texte": "[tinland-republique-citoyenne-359] Modifier le principe d'attribution des prestations sociales, dont 50 % sont versées sans condition de ressources | chiffres donnés : 50 % des prestations sociales (reference) | incidence estimée : economie | où : corpus/6-divers/tinland-republique-citoyenne/pages/social.md (https://www.sergetinland2027.fr/social/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-366",
+   "texte": "[tinland-republique-citoyenne-366] Relever l'ensemble des minima sociaux, notamment le RSA — Constat cité : près de 4,3 millions de personnes allocataires de minima sociaux fin 2020, un peu plus de 7 millions de personnes au total en vivent. | chiffres donnés : 4,3 millions de personnes (reference) | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/social.md (https://www.sergetinland2027.fr/social/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-379",
+   "texte": "[tinland-republique-citoyenne-379] Préserver les droits des personnes handicapées en sauvant les MDPH : dossiers traités dans les temps et moyens des personnels renforcés | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/social.md (https://www.sergetinland2027.fr/social/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-380",
+   "texte": "[tinland-republique-citoyenne-380] Relever grandement les allocations pour les personnes handicapées afin qu'aucune ne se retrouve sous le seuil de pauvreté | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/social.md (https://www.sergetinland2027.fr/social/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-381",
+   "texte": "[tinland-republique-citoyenne-381] Augmentation du budget départemental et national destiné aux personnes âgées | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/social.md (https://www.sergetinland2027.fr/social/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-384",
+   "texte": "[tinland-republique-citoyenne-384] Augmentation et développement des aides aux associations d'aide et secours pour les plus précaires (pompiers, SAMU social, Croix-Rouge, Secours populaire…), avec pour objectif la disparition de la précarité, de la pauvreté et de la misère | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/social.md (https://www.sergetinland2027.fr/social/)"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+J'ai vérifié les 123 éléments, et la validation finale passe sans erreur. J'ai trouvé 10 incohérences ou omissions dans le plan.
+
+**Verdicts :** les chiffres de base sont plutôt corrects, les chiffrages de mesures moins.
+- **Exacts :** les chiffres de déficit et de dette (INSEE, IGF), les 465 niches fiscales à 91,8 Md€, le CIR à 8,07 Md€, la part de 57,5 % de non-résidents dans la dette, l'avis de la DG Trésor sur l'annulation de la dette par la BCE.
+- **Trompeurs :**
+  - Les 211 Md€ du Sénat sont présentés comme des aides aux grandes entreprises. Le rapport lui-même indique qu'aucun chiffre propre aux grandes entreprises n'existe.
+  - « Toutes les évaluations montrent l'absence d'effet sur l'emploi » : le comité de suivi du CICE estime environ 100 000 emplois sauvegardés ou créés.
+  - La baisse de 40 % des moyens de lutte contre la fraude fiscale depuis 2008 : la Cour des comptes donne −19 % sur 2015-2024.
+- **Approximatifs :** la plupart des chiffrages de recettes et d'économies. C'est le cas de la taxe Zucman (18,5 Md€, haut de la fourchette), de l'apprentissage (6 Md€, alors que la Cour chiffre environ 1 Md€) et du réajustement des tarifs de santé (2 Md€, contre environ 0,4 Md€ dans le plan de l'Assurance Maladie).
+- **Invérifiables :** 28 éléments. Les pages sources n'ont pas pu être ouvertes (OCDE, Cour des comptes 2019, CAE 2026) ou aucune estimation n'existe.
+
+**Principales incohérences et omissions :**
+- Le plan annonce 48 à 62 Md€, mais 22 + 26 à 44,5 donne 48 à 66,5 Md€.
+- La borne basse de 26 Md€ de recettes n'est pas le minimum des options (Zucman + dividende donne 24,5).
+- Le plan juge qu'il faut plus de 100 Md€ d'ajustement, pour 48 à 62 Md€ dégagés dont une partie est réinvestie.
+- Le déficit 2026 est de 5,4 % dans le plan, mais la trajectoire IGF part de 5,0 %.
+- Les « 15 Md€ par an » de charge de la dette contredisent son propre graphique (environ 11,5 Md€ par an).
+- Le dividende est à 4 % / 2 % dans le cahier écologie, à 2 % uniforme dans le plan.
+- Omissions : les 3 Md€ de plus-values immobilières et les 6 Md€ de contribution budgétaire des CEE n'apparaissent dans aucun total.
+
+**Limites :**
+- Plusieurs extraits sont des titres de page ou des phrases reprises de résumés de recherche, faute d'avoir pu ouvrir le texte intégral (PDF binaires, accès refusé à l'AFT).
+- Les verdicts « faux », « trompeur » et « surestime » ne reposent que sur des sources officielles ou d'instituts.
+- Quand la source n'a pas pu être relue, j'ai gardé « approximatif » ou « invérifiable ».
+
+Fichiers : `verification/faits/_travail/ruffin-debout/finances-publiques-fiscalite/f01.jsonl` à `f13.jsonl`.
+
+TERMINÉ 123 éléments vérifiés, 10 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/ruffin-debout/finances-publiques-fiscalite: 123/123 éléments vérifiés, 10 incohérence(s), 0 erreur(s)

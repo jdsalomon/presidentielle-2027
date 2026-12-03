@@ -1,0 +1,33 @@
+{
+ "unite": "legendre-a-nous-maintenant/energie-climat",
+ "a_examiner": [
+  {
+   "ref": "energie-climat/mix-sortie-fossiles",
+   "position": "Soutenir le nucléaire, seul système capable de suffire à la consommation électrique."
+  },
+  {
+   "ref": "energie-climat/prix-electricite-gaz",
+   "position": "Réduire les prix du gaz ou de l'électricité plutôt que donner des chèques énergie."
+  },
+  {
+   "ref": "energie-climat/planification-trajectoire",
+   "position": "Faire de la France l'exemple à suivre dans la décarbonation de nos activités."
+  },
+  {
+   "ref": "energie-climat/marche-europeen-energie",
+   "position": "Mettre fin au marché de l'électricité imposé par l'UE (ARENH, EPEX), qui revend 25 % de la production nucléaire."
+  },
+  {
+   "ref": "energie-climat/precarite-energetique",
+   "position": "Réduire les prix du gaz ou de l'électricité plutôt que donner des chèques énergie."
+  },
+  {
+   "ref": "energie-climat/sobriete-efficacite",
+   "position": "Consommer moins et mieux d'énergie : la meilleure énergie est celle qu'on ne consomme pas."
+  },
+  {
+   "ref": "energie-climat/forets-ecosystemes",
+   "position": "Faire de la France l'exemple à suivre dans la reforestation et la dé-bétonisation."
+  }
+ ]
+}

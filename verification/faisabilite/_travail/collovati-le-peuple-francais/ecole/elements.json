@@ -1,0 +1,29 @@
+{
+ "unite": "collovati-le-peuple-francais/ecole",
+ "a_examiner": [
+  {
+   "ref": "ecole/enseignements-nouveaux",
+   "position": "Mettre à l'honneur chaque jour un homme ou une femme célèbre de l'histoire de France."
+  },
+  {
+   "ref": "ecole/numerique",
+   "position": "Interdire le téléphone portable de l'entrée à la sortie des établissements."
+  },
+  {
+   "ref": "ecole/arts-sport",
+   "position": "Une demi-heure de sport par jour dès le primaire, renforcement musculaire et endurance au collège, découverte de nombreux sports au lycée."
+  },
+  {
+   "ref": "ecole/fondamentaux",
+   "position": "Rédiger tous les cours pour 2027-2028, cours rédigés par les professeurs et inspecteurs, dictées quotidiennes, histoire-géographie de la France dès le primaire."
+  },
+  {
+   "ref": "ecole/pilotage",
+   "position": "Faire rédiger tous les cours avec les académies pour la rentrée 2027-2028, via des chantiers pilotes de 2 mois."
+  },
+  {
+   "ref": "ecole/discipline",
+   "position": "Exclusion de 10 jours incompressibles pour mauvais comportement, retenues le samedi, contrôles aléatoires des sacs, dictées quotidiennes."
+  }
+ ]
+}

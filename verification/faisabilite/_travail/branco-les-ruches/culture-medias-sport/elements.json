@@ -1,0 +1,121 @@
+{
+ "unite": "branco-les-ruches/culture-medias-sport",
+ "a_examiner": [
+  {
+   "ref": "culture-medias-sport/fin-culture",
+   "position": "Politique de haute culture financant les œuvres classiques et le patrimoine, résidences d'artistes d'État déconcentrées, tutelle étatique sur les EPIC et programme de commandes publiques discrétionnaire avec budget ministériel dédié."
+  },
+  {
+   "ref": "culture-medias-sport/edu-artistique",
+   "position": "Fusionner écoles et conservatoires, consacrer l'après-midi aux activités artistiques et sportives en primaire et secondaire, et créer un dispositif El Sistema national à la place de Démos."
+  },
+  {
+   "ref": "culture-medias-sport/sport-ecole",
+   "position": "Après-midis consacrés au sport, à l'expression corporelle et à l'art en primaire et secondaire, et ouverture des établissements hors temps scolaire."
+  },
+  {
+   "ref": "culture-medias-sport/patrimoine",
+   "position": "Grand plan de restauration du patrimoine historique pris en charge par les compagnons, sous le patronage de la Présidence de la République."
+  },
+  {
+   "ref": "culture-medias-sport/aides-presse",
+   "position": "Supprimer toutes les aides à la presse et la niche fiscale des journalistes, et créer un plan de financement des médias citoyen abondé par une taxe sur les FAI."
+  },
+  {
+   "ref": "culture-medias-sport/audiovisuel-financement",
+   "position": "Réduire les financements des médias audiovisuels d'État, internaliser la production, mettre fin à la publicité sur les radios publiques, et financements complémentaires via taxe sur les FAI et choix sur la feuille d'impôts."
+  },
+  {
+   "ref": "culture-medias-sport/arcom",
+   "position": "Faire de l'Arcom une instance constituée populairement avec pouvoirs étendus à la presse écrite, réviser autorisations d'émettre et cahiers des charges, remettre en jeu les fréquences et retirer ses missions de droit d'auteur."
+  },
+  {
+   "ref": "culture-medias-sport/ecole-culture-histoire",
+   "position": "Créer des lycées d'humanités centrés sur les études classiques et créatives, avec trois baccalauréats humanistes."
+  },
+  {
+   "ref": "culture-medias-sport/cinema-streaming-musique",
+   "position": "Renforcer immédiatement les obligations de production et diffusion pour les acteurs étrangers, remettre en jeu les fréquences, autorisation préalable renforcée pour la VOD, réformer la chronologie des médias, licence globale et réforme du droit d'auteur."
+  },
+  {
+   "ref": "culture-medias-sport/concentration-medias",
+   "position": "Exproprier les propriétaires de médias oligarchiques, transformer les médias en SCOP, transparence totale de l'actionnariat et enquêtes sur leur intervention dans les contenus."
+  },
+  {
+   "ref": "culture-medias-sport/journalistes",
+   "position": "Infraction d'atteinte à l'indépendance des rédactions, prise illégale d'intérêt étendue aux publications, diffamation jugée en trois mois, référé à la place de l'instruction et fin des subventions aux écoles de journalisme."
+  },
+  {
+   "ref": "culture-medias-sport/orientation-culturelle",
+   "position": "Politique de haute culture centrée sur les œuvres classiques et l'exigence intellectuelle, concours général international et Académie française et Institut intégrés au système universitaire sous la Présidence de la République."
+  },
+  {
+   "ref": "culture-medias-sport/territoires-culture",
+   "position": "Retirer les compétences culturelles aux régions et départements, tout en multipliant des résidences d'État déconcentrées coordonnées par des Maisons des Arts départementales."
+  },
+  {
+   "ref": "culture-medias-sport/statut-artistes",
+   "position": "Fondre l'intermittence dans une réforme générale de l'intérim, avec rémunérations maximales encadrées et coefficient territorial pour la déconcentration culturelle."
+  },
+  {
+   "ref": "culture-medias-sport/ia-droit-auteur",
+   "position": "Instaurer la licence globale et une médiathèque nationale, réformer le droit d'auteur en réduisant les droits patrimoniaux et réarmer l'animation."
+  },
+  {
+   "ref": "culture-medias-sport/francophonie",
+   "position": "Créer une Union des Pays Francophones remplaçant l'OIF, sur le modèle du Commonwealth, soumise à référendum, et investir lourdement dans l'enseignement et la recherche francophones."
+  },
+  {
+   "ref": "culture-medias-sport/publicite",
+   "position": "Interdire la publicité pour les aliments transformés et la publicité alimentaire aux enfants, mettre fin à la publicité sur les radios publiques et restreindre le marché publicitaire dans l'espace public."
+  },
+  {
+   "ref": "culture-medias-sport/equipements-sportifs",
+   "position": "Politique de démocratisation accrue des installations sportives."
+  },
+  {
+   "ref": "culture-medias-sport/lieux-proximite",
+   "position": "Ouvrir les établissements scolaires hors temps scolaire et créer une agence citoyenne d'accès aux bâtiments de la République sous-exploités."
+  },
+  {
+   "ref": "culture-medias-sport/pass-culture",
+   "position": "Supprimer le Pass culture."
+  },
+  {
+   "ref": "culture-medias-sport/sport-pro",
+   "position": "Statut associatif pour tous les clubs professionnels et interdiction de prise de contrôle étrangère, statut du sportif de haut niveau rattaché à l'intermittence et renforcement de l'AFLD."
+  },
+  {
+   "ref": "culture-medias-sport/grands-projets",
+   "position": "Créer un Centre national de la photographie."
+  },
+  {
+   "ref": "culture-medias-sport/fiscalite-culture",
+   "position": "Supprimer les niches fiscales liées au mécénat."
+  },
+  {
+   "ref": "culture-medias-sport/diplo-culturelle",
+   "position": "Créer une chaîne de télévision méditerranéenne multilingue sur le modèle d'Arte."
+  },
+  {
+   "ref": "culture-medias-sport/langue-francaise",
+   "position": "Interdire la publication en langue étrangère, sauf autorisation explicite du ministère."
+  },
+  {
+   "ref": "culture-medias-sport/memoire-histoire",
+   "position": "Numériser les archives nationales, verser les archives de la défense et des affaires étrangères aux Archives nationales et rendre les documents publics accessibles après vingt-cinq ans."
+  },
+  {
+   "ref": "culture-medias-sport/fetes-distinctions",
+   "position": "Refondre les distinctions (révision des attributions passées, limitation aux plus méritants) et intégrer l'abeille à l'emblème national."
+  },
+  {
+   "ref": "culture-medias-sport/livre",
+   "position": "Réformer le marché du livre pour réduire la surproduction et créer des obligations de soutien par des taxes affectées sur le modèle du cinéma."
+  },
+  {
+   "ref": "culture-medias-sport/sondages-campagne",
+   "position": "Institut de sondage unique étatique, campagne présidentielle allongée avec équité puis égalité de temps de parole sur six mois."
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+L'élément c001 est jugé `approximatif`. Le validateur finit à zéro erreur.
+
+- **Chiffre de référence :** les droits de succession ont rapporté 16,1 Md€ en 2025 (21,1 Md€ avec les donations), selon Fipeco. L'Insee compte 643 905 naissances en 2025.
+- **Calcul fait ici :** 16,1 Md€ divisés par ces naissances donnent environ 25 000 € par enfant, avec le barème actuel.
+- **Ce qui manque au programme :** il ne chiffre ni le montant du livret, ni le rendement garanti, ni le coût de la garantie. Il prévoit aussi de réduire l'assiette (aucun droit sous 1 M€, transmission d'entreprise sans droits), sans estimer le rendement des successions après réforme.
+- **Source :** les chiffres viennent de Fipeco, un institut indépendant, et pas du PLF. Je n'ai pas trouvé en ligne le tableau officiel du PLF.
+- **Fichiers :** `f01.jsonl` contient la ligne de vérification. `f02.jsonl` contient une omission, sur l'assiette réduite et la garantie non chiffrées.
+
+TERMINÉ 1 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste-NON-DECLARE/retraites: 1/1 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

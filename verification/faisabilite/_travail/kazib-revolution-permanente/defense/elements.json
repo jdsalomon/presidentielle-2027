@@ -1,0 +1,21 @@
+{
+ "unite": "kazib-revolution-permanente/defense",
+ "a_examiner": [
+  {
+   "ref": "defense/budget-defense",
+   "position": "Refuse tout financement de la guerre (« pas un euro »), veut démanteler la machine de guerre française et redéployer le budget de l'armée vers des usages socialement utiles, notamment la coopération internationale."
+  },
+  {
+   "ref": "defense/service-national",
+   "position": "Refuse le SNU et la militarisation des écoles et des facs."
+  },
+  {
+   "ref": "defense/interventions-exterieures",
+   "position": "Retrait des troupes, fermeture des bases à l'étranger et fin des interventions, démantèlement de la machine de guerre."
+  },
+  {
+   "ref": "defense/afrique-bases-accords",
+   "position": "Fermeture de toutes les bases militaires à l'extérieur et fin de toutes les interventions."
+  }
+ ]
+}

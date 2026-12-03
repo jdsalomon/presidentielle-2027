@@ -1,0 +1,21 @@
+{
+ "unite": "bouamrane-ps-dissident/travail-salaires",
+ "a_examiner": [
+  {
+   "ref": "travail-salaires/emplois",
+   "position": "Transition écologique juste : rénover les logements des familles modestes et créer des emplois durables dans les territoires."
+  },
+  {
+   "ref": "travail-salaires/apprentissage-jeunes",
+   "position": "Permettre à chaque jeune d'accéder à une formation menant à un emploi choisi et non subi."
+  },
+  {
+   "ref": "travail-salaires/formation",
+   "position": "Permettre à chaque jeune d'accéder à une formation menant à un emploi choisi et non subi."
+  },
+  {
+   "ref": "travail-salaires/hausse-salaires",
+   "position": "Faire en sorte que travailler paye et permette de vivre dignement, en reconnaissant le travail des ouvriers, employés, soignants, livreurs, agriculteurs."
+  }
+ ]
+}

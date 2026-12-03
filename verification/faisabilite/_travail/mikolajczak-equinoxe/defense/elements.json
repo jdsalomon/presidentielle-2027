@@ -1,0 +1,21 @@
+{
+ "unite": "mikolajczak-equinoxe/defense",
+ "a_examiner": [
+  {
+   "ref": "defense/budget-defense",
+   "position": "Inclut la hausse de 6,4 Md€ prévue par la LPM en 2027 (munitions, drones, effectifs, nouvelles générations de matériel)."
+  },
+  {
+   "ref": "defense/production-armement-souverain",
+   "position": "Privilégier la souveraineté par la commande publique française et européenne, et classer les secteurs stratégiques en trois niveaux dont la défense au niveau vital."
+  },
+  {
+   "ref": "defense/preference-europeenne-achats",
+   "position": "Privilégier la souveraineté par la commande publique française et européenne, notamment pour la défense."
+  },
+  {
+   "ref": "defense/cyberdefense",
+   "position": "Financer la cybersécurité (0,2 Md€ en 2027)."
+  }
+ ]
+}

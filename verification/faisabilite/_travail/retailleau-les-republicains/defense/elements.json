@@ -1,0 +1,41 @@
+{
+ "unite": "retailleau-les-republicains/defense",
+ "a_examiner": [
+  {
+   "ref": "defense/production-armement-souverain",
+   "position": "Publier dès le début du mandat une liste des solutions critiques extra-européennes à remplacer en priorité dans le régalien, avec calendrier de substitution."
+  },
+  {
+   "ref": "defense/service-national",
+   "position": "Réduire les dépenses d'emploi et jeunesse, dont service civique et SNU (1,0 Md€ d'économies)."
+  },
+  {
+   "ref": "defense/drones-robotique-ia-militaire",
+   "position": "Multiplier par cinq les moyens de l'IA de défense (de 0,13 à 0,65 Md€ par an) et commander en priorité aux entreprises françaises et européennes."
+  },
+  {
+   "ref": "defense/armee-securite-interieure",
+   "position": "Mobiliser les Armées en appui aux frontières."
+  },
+  {
+   "ref": "defense/preference-europeenne-achats",
+   "position": "Préférences d'achat européennes dans les marchés publics de défense et commande prioritaire aux entreprises françaises et européennes des briques critiques de défense fondées sur l'IA."
+  },
+  {
+   "ref": "defense/cyberdefense",
+   "position": "Plan Vauban numérique (0,8 Md€), renforcement ANSSI et AMIAD, stress tests, inspection générale du numérique, NIS 2, recrutement, coupure maîtrisée des OIV, parapluie cyber allié."
+  },
+  {
+   "ref": "defense/cloud-souverain-donnees",
+   "position": "Sanctuariser l'hébergement des usages sensibles sur des offres SecNumCloud sous juridiction européenne et basculer rapidement les hébergements sensibles vers le cloud souverain."
+  },
+  {
+   "ref": "defense/armes-autonomes-regulation",
+   "position": "Refuse les doctrines qui désarment la France unilatéralement, y compris sur les armes autonomes létales ; lignes rouges selon les intérêts vitaux, le droit et la doctrine nationale."
+  },
+  {
+   "ref": "defense/guerre-informationnelle-hybride",
+   "position": "Tripler effectifs et budget de VIGINUM (0,4 Md€), riposte informationnelle fondée sur les faits."
+  }
+ ]
+}

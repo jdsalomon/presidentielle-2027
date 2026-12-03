@@ -1,0 +1,23 @@
+J'ai écrit les 7 lignes dans `e01.jsonl`, et le validateur final passe avec zéro erreur. Deux mesures sont marquées « inestimable » faute de chiffre exploitable, donc seules 5 ont un montant.
+
+| Mesure | Fourchette (Md€/an) | Méthode | Confiance |
+|---|---|---|---|
+| 064, répertoire des solutions écologiques | inestimable | aucun chiffre trouvé, et les plafonds de prix ne sont pas définis | faible |
+| 088, animaux de compagnie | 0,003 à 0,03 | calcul à partir de deux enveloppes publiques : 3 M€ (fonds 2024, chats errants) et 30 M€ (associations, 2020-2021) | faible |
+| 093, abattoirs | 0,03 à 0,07 | estimation officielle : plan de modernisation à 130 M€ (FranceAgriMer), étalé sur 5 ans ou sur 2 ans | moyenne |
+| 095, trafic d'espèces protégées | inestimable | aucun budget dédié trouvé (« renforcer » sans nombre de postes) | faible |
+| 121, Pacte Bleu | 0,1 à 0,6 | estimation du Sénat (2014) : 100 M€ pour l'État, plus 500 M€ d'investissements associés | faible |
+| 123, eau | 2,0 à 4,2 | estimation indépendante : déficit d'investissement de l'UIE (4,2 Md€, Sénat 2023) et besoin des agences de l'eau (2 Md€) | faible |
+| 126, tarification sociale de l'eau | 0,01 à 0,15 | calcul : plus d'un million de foyers × aide de 10 à 150 €/an | moyenne |
+
+- **Pacte Bleu (121)** : l'estimation du Sénat est ancienne. Elle ne couvre ni l'indemnisation des pêcheurs ni les pertes de recettes liées à l'exclusion des pêches destructrices.
+- **Eau (123)** : c'est un besoin d'investissement, pas une dépense de l'État certaine. Une partie serait financée par les factures d'eau.
+- **Extraits (121)** : les extraits cités pour 121 sont des fragments de phrases, car les phrases complètes dépassaient la limite de citation de l'outil.
+- **Extraits (088)** : les extraits de 088 viennent de la réponse du ministère à la question n° 1076. Sa date exacte n'est pas dans la page, j'ai mis « 2025 ».
+- **Source non retenue (126)** : la Banque des Territoires n'a pas été acceptée comme source officielle par le validateur. J'ai ajouté le bilan 2019 du ministère de la Transition écologique (aide médiane de 49 €/an par foyer).
+- **Source ajoutée (093)** : j'ai ajouté une page du ministère de l'Agriculture (plan à 115 M€) pour la même raison.
+- **Sources non lues** : le PDF de la stratégie nationale pour les aires marines protégées (170 M€/an), l'étude de Smets sur le chèque eau et le rapport de l'Assemblée sur la tarification de l'eau n'étaient pas lisibles. Je ne les ai donc pas utilisés.
+
+TERMINÉ 5 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/glucksmann-place-publique-ps/environnement-biodiversite: 7/7 mesures chiffrées, 0 erreur(s)

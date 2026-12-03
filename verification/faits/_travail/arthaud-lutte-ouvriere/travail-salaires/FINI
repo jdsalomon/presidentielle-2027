@@ -1,0 +1,24 @@
+Les 17 éléments du thème « travail-salaires » sont vérifiés pour Nathalie Arthaud. Le validateur finit à zéro erreur, avec 3 incohérences ou omissions signalées.
+
+Verdicts :
+- **exact** : a002 (décès et incapacités au travail, d'après l'Assurance Maladie 2024).
+- **trompeur** : a001 (les salaires, le Smic et les pensions de base augmentent moins vite que les prix, mais ne sont pas gelés) et a017 (l'écart entre inflation perçue et mesurée existe, mais ne prouve pas que l'indice sous-estime).
+- **approximatif** : a003, a008, a009, a018, a051, a054, a060, c001 et c002.
+- **invérifiable** : a016, a019, a021, a023 et a053.
+
+Points à connaître :
+- **a018** : j'ai ramené le verdict de « trompeur » à « approximatif », car le validateur refuse « trompeur » appuyé sur la CGT et la presse seules, et je n'ai pas pu ouvrir la page de la Dares (page de vérification Cegedim.cloud). La source citée est marquée déformée : la CGT compte 546 plans cumulés depuis septembre 2023 et 126 233 emplois menacés ou supprimés, pas 200 000 à 300 000.
+- **c001 et c002** : mon calcul est une hypothèse de ma part, pas un chiffre publié. Je suppose 10 millions de salariés qui gagneraient en moyenne 400 € net de plus par mois, soit environ 48 Md€ par an, à comparer aux 97,5 Md€ de bénéfices du CAC 40 en 2025.
+- **a051** : la page de service-public.gouv.fr ouverte ne dit pas ce que financent les cotisations. Les taux patronaux viennent de sites secondaires (Cleiss, Dairia).
+- **Sources non retrouvées** : l'extrait de l'Insee (note de juin 2026) sur les salaires n'a pas pu être recopié, le PDF étant illisible par WebFetch. Les chiffres sur les pensions (+0,9 %) et sur la baisse de pouvoir d'achat (Dares) restent donc des sources secondaires.
+
+Incohérences et omissions relevées (f03) :
+- **a016 / c001** : « 300 à 500 € de hausse » contre un objectif de 2 200 € net, qui représente +722 € pour le Smic (+49 %).
+- **a018** : le nombre d'emplois cité est environ le double de celui de la source.
+- **c001 / c002** : aucun chiffrage du coût du Smic à 2 200 € ni du partage du travail (omission).
+
+Fichiers dans `verification/faits/_travail/arthaud-lutte-ouvriere/travail-salaires/` : `f01.jsonl`, `f02.jsonl`, `f03.jsonl`.
+
+TERMINÉ 17 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/arthaud-lutte-ouvriere/travail-salaires: 17/17 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

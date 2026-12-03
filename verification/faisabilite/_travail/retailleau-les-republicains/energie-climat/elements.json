@@ -1,0 +1,97 @@
+{
+ "unite": "retailleau-les-republicains/energie-climat",
+ "a_examiner": [
+  {
+   "ref": "energie-climat/eolien-solaire",
+   "position": "Mettre fin aux soutiens publics au solaire et à l'éolien en métropole, abroger le volet électricité de la PPE3, déclarer infructueux les appels d'offres non attribués, reporter les projets autorisés si surcapacité ; régime ultramarin conservé."
+  },
+  {
+   "ref": "energie-climat/mix-sortie-fossiles",
+   "position": "Abroger immédiatement le volet électricité de la PPE3 (près de 700 TWh en 2035, 15 à 20 Md€ de charges annuelles)."
+  },
+  {
+   "ref": "energie-climat/nucleaire-nouveau",
+   "position": "Suivre les six EPR2 (premier réacteur d'ici 2038, 72,8 Md€ en valeur 2020) et confirmer huit EPR2 supplémentaires dans les deux premières années si l'avancement est satisfaisant ; loi de programmation, filière européenne, réacteur à neutrons rapides en 2045."
+  },
+  {
+   "ref": "energie-climat/prix-electricite-gaz",
+   "position": "Remplacer le VNU par des contrats de 15 ans EDF-fournisseurs (jusqu'à 30 TWh) et un CfD bidirectionnel (100 à 130 TWh), sortir l'électricité des CEE, baisser le TURPE de 5 à 10 %, élargir les heures creuses ; baisse de 5 à 10 % de la facture à partir de 2030 et jusqu'à 10 % pour l'industrie."
+  },
+  {
+   "ref": "energie-climat/renovation-logements",
+   "position": "Réduire la dépense MaPrimeRénov' (2 Md€ d'économies), mettre fin aux CEE, stabiliser la RE2020 sans les paliers 2028 et 2031 ; relais de MaPrimeRénov' et TVA sur les certificats."
+  },
+  {
+   "ref": "energie-climat/hydro-geo-autres-enr",
+   "position": "Moderniser les 26 GW existants (+4 GW possibles, dont 2 GW dès 2035), relancer la STEP de Redenat (1 100 MW), accélérer les Micro-STEP, et passer des concessions à un régime d'autorisation de 70 ans avec ouverture d'au moins 40 % des capacités à des tiers."
+  },
+  {
+   "ref": "energie-climat/controle-public-energie",
+   "position": "Remplacer les concessions hydroélectriques par une autorisation de 70 ans avec ouverture d'au moins 40 % des capacités à des tiers, sûreté des ouvrages préservée ; transférer les obligations d'achat d'EDF à RTE et Enedis."
+  },
+  {
+   "ref": "energie-climat/fiscalite-carbone-fossiles",
+   "position": "Ne pas imposer la sortie progressive du gazole non routier sans alternatives viables."
+  },
+  {
+   "ref": "energie-climat/chaleur-batiments-villes",
+   "position": "Maintenir la RE2020 sans les paliers de 2028 et 2031 et la revoir pour mieux prendre en compte le confort d'été."
+  },
+  {
+   "ref": "energie-climat/marche-europeen-energie",
+   "position": "Refuser toute dilution de l'avantage électrique français, bloquer l'European Grid Package (730 Md€), restreindre les interconnexions en cas de priorité nucléaire, coalition d'États pronucléaires, saisine de la CJUE, partenariats avec Belgique, Suisse et Italie."
+  },
+  {
+   "ref": "energie-climat/nucleaire-existant",
+   "position": "Prolonger les réacteurs jusqu'à 80 ans si la sûreté le permet, viser 400 TWh par an et interdire par la loi l'arrêt forcé pour demande insuffisante (priorité de dispatch)."
+  },
+  {
+   "ref": "energie-climat/industrie-relocalisation",
+   "position": "Concentrer les financements publics sur sept secteurs (dont nucléaire de nouvelle génération, batteries), programme européen sur les batteries avec préférence d'achat, filière française d'onduleurs."
+  },
+  {
+   "ref": "energie-climat/commerce-carbone-frontieres",
+   "position": "Renforcer le MACF et l'étendre aux produits transformés."
+  },
+  {
+   "ref": "energie-climat/assurance-indemnisation",
+   "position": "Renforcer et simplifier les dispositifs d'assurance multirisque climatique et de mutualisation des risques."
+  },
+  {
+   "ref": "energie-climat/reseau-stockage",
+   "position": "Ramener la trajectoire de RTE et Enedis (près de 200 Md€ d'ici 2040) aux besoins réels, baisser le TURPE de 5 à 10 %, bloquer l'European Grid Package, élargir les heures creuses, flexibilité via Linky, développer STEP et micro-STEP et neutraliser les risques des onduleurs chinois."
+  },
+  {
+   "ref": "energie-climat/datacenters",
+   "position": "Capacité souveraine d'environ 1 GW d'ici 2030 puis 4 GW pour l'IA en 2035-2038, raccordement en dix-huit mois, foncier public près des parcs nucléaires, récupération de la chaleur fatale."
+  },
+  {
+   "ref": "energie-climat/eau-agriculture",
+   "position": "Reconnaître les projets de stockage d'eau agricole comme d'intérêt général majeur et remettre à plat la loi sur l'eau dans une planification territoriale pluriannuelle."
+  },
+  {
+   "ref": "energie-climat/nucleaire-surete-dechets",
+   "position": "Loi de programmation incluant usines du cycle, traitement-recyclage et fermeture du cycle ; porter les stocks stratégiques d'uranium naturel à cinq ans de consommation."
+  },
+  {
+   "ref": "energie-climat/location-passoires-dpe",
+   "position": "Mettre fin aux interdictions de louer liées au DPE (diagnostic informatif seulement) et abaisser le coefficient d'énergie primaire de 1,9 à 1,2."
+  },
+  {
+   "ref": "energie-climat/agriculture-biomasse-carbone",
+   "position": "Assouplir le plafond européen d'incorporation des biocarburants (environ 7 %), valoriser coproduits et résidus, encourager méthanisation et biocarburants à la ferme, soutenir l'agriculture de conservation et le stockage carbone rémunéré."
+  },
+  {
+   "ref": "energie-climat/outre-mer",
+   "position": "Conserver outre-mer les mécanismes de soutien aux renouvelables (l'État se retire en métropole) et défendre un mix batteries / Micro-STEP pour réduire la CSPE."
+  },
+  {
+   "ref": "energie-climat/mines-matieres",
+   "position": "Défendre un programme industriel européen sur les batteries (gigafactories, transformation des matières actives) avec préférences d'achat dans les marchés publics de défense et d'énergie."
+  },
+  {
+   "ref": "energie-climat/recherche-energies-futur",
+   "position": "Relancer immédiatement la recherche sur un démonstrateur de réacteur à neutrons rapides, avec un premier réacteur de puissance en 2045 et ses usines de combustible."
+  }
+ ]
+}

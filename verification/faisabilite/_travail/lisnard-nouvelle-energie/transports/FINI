@@ -1,0 +1,23 @@
+J'ai examiné les trois positions, et la validation finale donne 0 erreur. Les lignes sont dans `verification/faisabilite/_travail/lisnard-nouvelle-energie/transports/p01.jsonl`.
+
+| Position | Juridique | Politique |
+|---|---|---|
+| Réseau ferroviaire | loi, possible | une majorité suffit |
+| Aménagement et bloc communal | loi, sous conditions | d'autres acteurs sont nécessaires |
+| Routes et grands projets | loi, possible | une majorité suffit |
+
+- **Financement :** c'est la principale contrainte identifiée pour les plans d'investissement. La Cour des comptes (16 novembre 2026) projette une impasse qui pourrait dépasser 20 Md€ sur dix ans.
+- **Bloc communal :** le programme veut caler les communes urbaines sur les aires urbaines, sans dire si le redécoupage serait volontaire ou imposé. Je n'ai trouvé aucune prise de position sur une fusion imposée de ce type.
+
+Points à vérifier à la relecture :
+
+- **Charte européenne de l'autonomie locale :** l'extrait de l'article 5 vient du moteur de recherche. Je n'ai pas pu lire la page de la question parlementaire citée, et la ligne le signale dans le titre de la source.
+- **Ratification de la Charte :** je ne l'ai vue que dans un résultat de recherche.
+- **Extraits web :** la plupart ont été relevés par l'outil de lecture, qui résume les pages. Seul le communiqué de la Cour des comptes a été lu directement dans le PDF.
+- **Loi-cadre transports :** les pages consultées ne montrent pas de vote en séance à l'Assemblée. Son état actuel est à confirmer.
+- **Précédents écartés :** l'évaluation espagnole de l'AIReF sur la grande vitesse et la revue de l'ESRI sur les effets régionaux des transports ne sont plus dans le fichier. Le validateur ne reconnaît pas leurs sites comme officiels ou de recherche, alors qu'elles semblent pertinentes. Toutes deux nuançaient l'effet de désenclavement des infrastructures : vous pourriez ajouter `airef.es` et `esri.ie` à `outils/sources.py` et les réintégrer.
+- **Effet de ce retrait :** pour l'aménagement, le seul précédent restant sur les infrastructures est une modélisation européenne favorable (réduction des écarts entre régions). Le bilan de la ligne est donc plus favorable qu'avec les deux sources écartées.
+
+TERMINÉ 3 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/lisnard-nouvelle-energie/transports: 3/3 positions examinées, 0 erreur(s)

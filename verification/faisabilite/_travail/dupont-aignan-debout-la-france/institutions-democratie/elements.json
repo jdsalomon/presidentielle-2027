@@ -1,0 +1,101 @@
+{
+ "unite": "dupont-aignan-debout-la-france/institutions-democratie",
+ "a_examiner": [
+  {
+   "ref": "institutions-democratie/ric",
+   "position": "RIC portant sur la loi ou la Constitution dès qu'un million d'inscrits soutiennent la pétition, précédé d'un débat équitable de six mois."
+  },
+  {
+   "ref": "institutions-democratie/referendum-usage",
+   "position": "Recourt au référendum pour tous les choix structurants : droit du sol, peine de mort pour les meurtres d'enfants, nouveau Code de procédure pénale sous six mois."
+  },
+  {
+   "ref": "institutions-democratie/probite",
+   "position": "Casier judiciaire vierge obligatoire pour tous les élus."
+  },
+  {
+   "ref": "institutions-democratie/reforme-ue",
+   "position": "Reconstruit avec les États volontaires une Europe des Nations libres et des coopérations à la carte ; référendum après un moratoire d'un an."
+  },
+  {
+   "ref": "institutions-democratie/echelons",
+   "position": "Supprime l'échelon régional, le mandat de conseiller régional et les intercommunalités inutiles ; redonne au département sa clause de compétence générale ; fusions volontaires de communes et départements."
+  },
+  {
+   "ref": "institutions-democratie/statut-elus",
+   "position": "Statut de l'élu (formation, retour à l'emploi, retraite), meilleur statut des maires, indemnités des parlementaires réduites de 25 %, rémunération selon la présence, fin du cumul de rémunération."
+  },
+  {
+   "ref": "institutions-democratie/competences-locales",
+   "position": "Redonne au département sa clause de compétence générale, en liaison avec l'État."
+  },
+  {
+   "ref": "institutions-democratie/vote-blanc",
+   "position": "Si le vote blanc est majoritaire, le scrutin est reporté et les candidats battus ne peuvent pas se représenter."
+  },
+  {
+   "ref": "institutions-democratie/modalites-scrutin",
+   "position": "Augmente le nombre de bureaux de vote à l'étranger et révise le scrutin électronique avec garanties de sécurité et de transparence."
+  },
+  {
+   "ref": "institutions-democratie/communes-epci",
+   "position": "Commune avec clause de compétence générale, retour de la liberté de choix d'intercommunalité (abrogation de la loi NOTRe), fusions forcées interdites, seuil de représentation des petites communes, fusions volontaires."
+  },
+  {
+   "ref": "institutions-democratie/outre-mer-corse",
+   "position": "Met un terme à la création de collectivités à statut particulier, qui minent le caractère unitaire du pays."
+  },
+  {
+   "ref": "institutions-democratie/immigration-constitution",
+   "position": "Supprime le droit du sol par référendum, vote annuel d'un plafond de naturalisations, interdiction des mariages avec étrangers en situation irrégulière."
+  },
+  {
+   "ref": "institutions-democratie/senat-parlementaires",
+   "position": "Passe de 577 à 500 députés et de 348 à 300 sénateurs."
+  },
+  {
+   "ref": "institutions-democratie/cumul-mandats",
+   "position": "Supprime le cumul de rémunération des élus."
+  },
+  {
+   "ref": "institutions-democratie/droit-europeen",
+   "position": "Rétablit par référendum dans la Constitution la primauté du droit français sur toute norme européenne (CJUE, CEDH) et réexamine la protection subsidiaire."
+  },
+  {
+   "ref": "institutions-democratie/mandat-presidentiel",
+   "position": "Retour au septennat avec référendum révocatoire d'initiative citoyenne à mi-mandat."
+  },
+  {
+   "ref": "institutions-democratie/vote-etrangers",
+   "position": "Limite le droit de vote aux personnes de nationalité française."
+  },
+  {
+   "ref": "institutions-democratie/referendum-revision",
+   "position": "Référendum obligatoire pour toute modification affectant la Constitution, l'indépendance nationale ou l'intégrité du territoire ; rétablit par référendum la primauté du droit français sur les normes européennes."
+  },
+  {
+   "ref": "institutions-democratie/cese-ceser",
+   "position": "Supprime l'échelon régional, le CESE et les intercommunalités inutiles, pour 10 Md€ d'économies par an au terme de 3 ans."
+  },
+  {
+   "ref": "institutions-democratie/avantages-sommet",
+   "position": "Supprime les privilèges et avantages indus des anciens présidents et autres élus."
+  },
+  {
+   "ref": "institutions-democratie/sortie-ue",
+   "position": "Sortir de l'UE (économie de 15 Md€ de solde contributeur) pour une Europe des Nations à la carte ; après un moratoire d'un an, référendum sur la sortie et le nouveau traité de coopération."
+  },
+  {
+   "ref": "institutions-democratie/revocation",
+   "position": "Retour au septennat avec possibilité d'un référendum révocatoire d'initiative citoyenne à mi-mandat."
+  },
+  {
+   "ref": "institutions-democratie/jures-juges",
+   "position": "Rétablit la cour d'assises avec jurys populaires systématiques et supprime les cours criminelles départementales."
+  },
+  {
+   "ref": "institutions-democratie/vote-obligatoire",
+   "position": "Conditionne l'activation de la carte Vitale à la participation au vote."
+  }
+ ]
+}

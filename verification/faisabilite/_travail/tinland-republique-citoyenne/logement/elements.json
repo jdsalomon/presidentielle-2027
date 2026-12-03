@@ -1,0 +1,53 @@
+{
+ "unite": "tinland-republique-citoyenne/logement",
+ "a_examiner": [
+  {
+   "ref": "logement/renovation-energetique-aides",
+   "position": "Réhabiliter au minimum 600 000 logements par an, en plus de 150 000 logements sociaux construits."
+  },
+  {
+   "ref": "logement/logement-social-production",
+   "position": "Construire au minimum 800 000 logements sociaux sur 5 ans (160 000/an) ou 150 000 par an, en réhabilitant 600 000 autres logements par an, avec l'aide aux maires pour atteindre 30 % des permis."
+  },
+  {
+   "ref": "logement/fiscalite-immobiliere",
+   "position": "Taxe foncière annuelle proportionnelle à la superficie, entièrement reversée à la commune ; interdiction de la taxe d'habitation et de séjour ; statut de résident corse contre la spéculation."
+  },
+  {
+   "ref": "logement/logements-vacants",
+   "position": "Réquisitionner tous les logements vides, taxe fortement relevée, et mise à disposition immédiate de 350 000 à 390 000 logements aux personnes précaires."
+  },
+  {
+   "ref": "logement/sans-abrisme-hebergement",
+   "position": "Débloquer de suite 350 000 logements inoccupés et 390 000 logements mis gratuitement à disposition des personnes précaires."
+  },
+  {
+   "ref": "logement/encadrement-loyers",
+   "position": "Encadrement strict pour que le loyer ne dépasse pas 15 % du revenu des ménages."
+  },
+  {
+   "ref": "logement/normes-materiaux-filiere",
+   "position": "Sanctionner fortement les promoteurs de maisons qui ne respectent pas délais, prix et règles de l'art, jusqu'à l'interdiction d'exercer en cas de récidive."
+  },
+  {
+   "ref": "logement/foncier",
+   "position": "Statut de résident corse contre la spéculation foncière et fiscale."
+  },
+  {
+   "ref": "logement/expulsions-squat-impayes",
+   "position": "Interdire totalement les coupures d'eau et d'électricité pour les familles fragiles ainsi que les expulsions pour loyers impayés."
+  },
+  {
+   "ref": "logement/renovation-urbaine-quartiers",
+   "position": "Détruire les HLM et barres d'immeuble les plus anciens pour réhabiliter les quartiers défavorisés."
+  },
+  {
+   "ref": "logement/droit-au-logement",
+   "position": "Consacrer le logement comme un droit inaliénable de tous."
+  },
+  {
+   "ref": "logement/role-maires-incitations",
+   "position": "Aider les maires à construire des logements sociaux à hauteur de 30 % des permis, notamment très sociaux pour revenus sous 1 000 € par mois."
+  }
+ ]
+}

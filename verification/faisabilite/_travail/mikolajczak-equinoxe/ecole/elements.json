@@ -1,0 +1,49 @@
+{
+ "unite": "mikolajczak-equinoxe/ecole",
+ "a_examiner": [
+  {
+   "ref": "ecole/enseignements-nouveaux",
+   "position": "Heure du territoire, socle sur les transitions (économie circulaire, santé environnementale, IA), santé dans tous les programmes, éducation à l'alimentation et jardins pédagogiques."
+  },
+  {
+   "ref": "ecole/numerique",
+   "position": "Socle de compétences incluant l'utilisation éclairée de l'IA."
+  },
+  {
+   "ref": "ecole/salaires",
+   "position": "Augmenter de 200 € net par mois (environ +250 € brut) les enseignants du premier degré, public et privé sous contrat, dès 2027 ; 366 000 enseignants, coût 1,1 Md€."
+  },
+  {
+   "ref": "ecole/voie-pro",
+   "position": "Valoriser les voies technologiques et professionnelles, soutenir l'apprentissage (CAP, bac pro), stages réguliers, formations agricoles plus pratiques."
+  },
+  {
+   "ref": "ecole/sante",
+   "position": "Intégrer la « santé partout » dans les programmes de formation, notamment la santé mentale."
+  },
+  {
+   "ref": "ecole/arts-sport",
+   "position": "Intégrer la mobilité quotidienne à la maternelle et au primaire pour que les enfants ne restent pas assis presque toute la journée."
+  },
+  {
+   "ref": "ecole/orientation",
+   "position": "Stages et ateliers plus réguliers, CIO mettant l'accent sur les métiers agricoles, du soin et de l'industrie, professionnalisation présentée comme orientation porteuse, présentations des métiers de la santé."
+  },
+  {
+   "ref": "ecole/prive",
+   "position": "Réduire d'un tiers le financement public de la moitié des établissements privés les moins mixtes dès la rentrée 2027 (0,6 Md€ d'économies)."
+  },
+  {
+   "ref": "ecole/carte-mixite",
+   "position": "Réduire d'un tiers le financement public de la moitié des privés les moins mixtes dès 2027."
+  },
+  {
+   "ref": "ecole/batiments",
+   "position": "2 Md€ en 2027 pour brasseurs d'air, stores et végétalisation, 1 Md€ pour végétaliser environ 5 000 cours, 2 Md€ de pompes à chaleur dans les lieux sensibles, activité partielle des parents en cas de fermeture (1,2 Md€)."
+  },
+  {
+   "ref": "ecole/cantine",
+   "position": "Éducation à l'alimentation et jardins pédagogiques à l'école primaire."
+  }
+ ]
+}

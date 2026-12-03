@@ -1,0 +1,21 @@
+{
+ "unite": "zemmour-reconquete/logement",
+ "a_examiner": [
+  {
+   "ref": "logement/renovation-energetique-aides",
+   "position": "Supprimer l'Anah (6 Md€ par an)."
+  },
+  {
+   "ref": "logement/sans-abrisme-hebergement",
+   "position": "Interdire l'hébergement d'urgence aux étrangers en situation irrégulière (0,7 Md€ par an)."
+  },
+  {
+   "ref": "logement/etrangers-logement",
+   "position": "Réserver le logement social aux Français et interdire l'hébergement d'urgence aux étrangers en situation irrégulière (0,7 Md€ par an)."
+  },
+  {
+   "ref": "logement/attribution-parc-social",
+   "position": "Réserver le logement social aux Français."
+  }
+ ]
+}

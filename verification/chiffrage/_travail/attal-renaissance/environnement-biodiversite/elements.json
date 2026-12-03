@@ -1,0 +1,29 @@
+{
+ "unite": "attal-renaissance/environnement-biodiversite",
+ "a_chiffrer": [
+  {
+   "ref": "attal-renaissance-064",
+   "texte": "[attal-renaissance-064] Instaurer un bouclier tarifaire garantissant aux familles un prix bas sur l’eau du quotidien — Fait partie du plan eau en sept points, financé à euro constant. | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/bouclier-tarifaire-eau.md (https://attalpresident.fr/programme/mesures/bouclier-tarifaire-eau) ; corpus/3-centre/attal-renaissance/mesures/plan-eau-a-euro-constant.md (https://attalpresident.fr/programme/mesures/plan-eau-a-euro-constant)"
+  },
+  {
+   "ref": "attal-renaissance-087",
+   "texte": "[attal-renaissance-087] Rendre automatique le dépistage des PFAS dans tous les captages d’eau potable — Le dépistage ne dépend plus d’un signalement ; le principe pollueur-payeur s’applique, avec des sanctions dissuasives contre ceux qui déversent et violent les règles. | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/depistage-pfas-captages.md (https://attalpresident.fr/programme/mesures/depistage-pfas-captages) ; corpus/3-centre/attal-renaissance/mesures/ministere-de-l-eau.md (https://attalpresident.fr/programme/mesures/ministere-de-l-eau)"
+  },
+  {
+   "ref": "attal-renaissance-126",
+   "texte": "[attal-renaissance-126] Créer un ministère de l’Eau chargé de coordonner tous les acteurs et de piloter le plan eau — Du plan de réparation des 500 réseaux les plus vétustes à la qualité de l’eau et au dépistage des PFAS dans les captages. | chiffres donnés : 500 réseaux (cible) | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/ministere-de-l-eau.md (https://attalpresident.fr/programme/mesures/ministere-de-l-eau) ; corpus/3-centre/attal-renaissance/mesures/plan-eau-a-euro-constant.md (https://attalpresident.fr/programme/mesures/plan-eau-a-euro-constant)"
+  },
+  {
+   "ref": "attal-renaissance-133",
+   "texte": "[attal-renaissance-133] Financer le plan Eau en sept chantiers à euro constant, sans dépense nouvelle ni hausse d’impôts, par le redéploiement de 600 millions d’euros de crédits existants et des prêts à très long terme de la Banque des Territoires — 600 millions redéployés : 400 millions du Plan eau et 200 millions du Fonds vert. | chiffres donnés : 600 millions d’euros € (montant) ; 400 millions € (montant) ; 200 millions € (montant) | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/plan-eau-a-euro-constant.md (https://attalpresident.fr/programme/mesures/plan-eau-a-euro-constant) ; corpus/3-centre/attal-renaissance/mesures/reparer-cinq-cents-reseaux-eau.md (https://attalpresident.fr/programme/mesures/reparer-cinq-cents-reseaux-eau)"
+  },
+  {
+   "ref": "attal-renaissance-134",
+   "texte": "[attal-renaissance-134] Développer la réutilisation des eaux usées (chantier du plan Eau) | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/plan-eau-a-euro-constant.md (https://attalpresident.fr/programme/mesures/plan-eau-a-euro-constant)"
+  },
+  {
+   "ref": "attal-renaissance-170",
+   "texte": "[attal-renaissance-170] Lancer un plan massif de réparation des fuites, en commençant par les 500 réseaux d’eau les plus vétustes, pour économiser 1 000 milliards de litres d’eau par an d’ici 2035 — Équivalent de 400 000 piscines olympiques ; un litre d’eau sur cinq n’arrive jamais au robinet. | chiffres donnés : 500 réseaux (cible) ; 1 000 milliards de litres par an litres par an (cible) | échéance : d’ici 2035 | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/reparer-cinq-cents-reseaux-eau.md (https://attalpresident.fr/programme/mesures/reparer-cinq-cents-reseaux-eau) ; corpus/3-centre/attal-renaissance/mesures/plan-eau-a-euro-constant.md (https://attalpresident.fr/programme/mesures/plan-eau-a-euro-constant)"
+  }
+ ]
+}

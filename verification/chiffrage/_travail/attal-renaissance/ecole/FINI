@@ -1,0 +1,16 @@
+Les 17 mesures ont chacune une ligne et le validateur final renvoie zéro erreur. Les lignes e01 et e02 existaient déjà. J'y ai ajouté le champ `operation_financiere: false`, qui manquait. J'ai écrit e03.jsonl pour les mesures 205, 206, 208 et 209.
+
+Trois d'entre elles sont à lire avec prudence :
+- **205 (contrat lycéen professionnel)** : marquée inestimable. Le candidat ne dit pas si les entreprises reçoivent une aide, donc aucun montant unitaire n'est possible.
+- **206 (fermeture de 100 collèges)** : marquée inestimable. Les élèves sont déplacés, pas supprimés. Seuls les coûts de structure sont évités, et le transport peut les compenser. Je n'ai pas trouvé de source donnant ces coûts.
+- **208 (corps professionnel AESH)** : estimée à 0,15–0,5 Md€ par an. L'estimation repose sur une hypothèse de +5 à +15 % de masse salariale, que j'ai fixée moi-même.
+
+Pour 209 (revalorisation des AESH), j'estime 0,2–0,45 Md€ par an. Je suppose une hausse de 50 à 100 € nets, du même ordre que celle déjà obtenue. Elle recoupe 208 et 011.
+
+Pour 208 et 209, le chiffre de 3,16 Md€ pour les AESH vient d'un résultat de recherche attribué au Sénat. Je n'ai pas pu le retrouver dans la page elle-même. Les extraits cités sont ceux que j'ai bien lus (4,74 Md€ pour l'école inclusive, 139 993 personnes), mais le 3,16 Md€ et le chiffre de +287 € nets restent à confirmer.
+
+Au total, 13 mesures sont chiffrées, 4 sont inestimables (011, 066, 183, 205) et 206 est classée inestimable aussi.
+
+TERMINÉ 17 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/attal-renaissance/ecole: 17/17 mesures chiffrées, 0 erreur(s)

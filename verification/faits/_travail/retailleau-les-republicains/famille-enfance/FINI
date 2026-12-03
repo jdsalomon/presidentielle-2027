@@ -1,0 +1,24 @@
+Les 93 éléments sont vérifiés et le validateur passe sans aucune erreur. Les lignes sont dans `f01.jsonl` à `f10.jsonl`, avec 7 incohérences ou omissions à la fin de `f10`. Le validateur n'en compte que 6, car l'omission sur les dons familiaux n'est pas comptée comme incohérence.
+
+Les principaux écarts que j'ai relevés :
+- **Bonification du 3ᵉ enfant :** le livret annonce 1,5 Md€ dans le texte et dans la fiche de la mesure, mais son propre calcul en note de bas de page donne 3,05 Md€.
+- **« Budget constant » :** le solde du Revenu familial n'est que de +0,7 Md€ (41 − 40,3). Avec la bonification, il devient −0,8 ou −2,3 Md€, selon le chiffre retenu.
+- **Congé de naissance :** le coût de 700 M€ est cohérent avec les hypothèses du candidat à environ 10 % près (682 M€ avec ses paramètres).
+- **Comptes publics :** la fiche ne prévoit que 3,0 Md€ pour « familles et transmission d'entreprises ». Les coûts du livret font déjà 3,0 à 4,5 Md€, sans la transmission d'entreprises.
+- **Dons familiaux :** l'exonération jusqu'à 150 000 € n'est chiffrée nulle part. La comparaison « près de cinq fois plus » ne compte que le don familial (31 865 €), pas les abattements qui s'y ajoutent.
+- **Aide à l'embauche des jeunes :** 7 000 € dans une fiche, 6 000 € dans un autre livret pour le même pré-apprentissage.
+- **Chiffres de contexte :**
+  - Le « 2,3 enfants souhaités » est l'idéal de famille de l'Ined. Il est comparé à l'indicateur de fécondité (1,56), ce qui est trompeur.
+  - Le « 7 000 enfants » attribué à la Ciivise est une extrapolation des rapporteurs de l'Assemblée.
+  - Le plafond d'exonération de 2 421 € est périmé : il est de 2 591 € en 2026.
+  - Les « 150 000 sorties sans qualification » valent environ le double du chiffre de la DEPP (76 000 en 2021).
+
+Limites de la vérification :
+- Plusieurs PDF officiels (revue IGF-IGAS, Drees, Onape) étaient illisibles par l'outil.
+- Plusieurs extraits viennent de résumés de recherche et non de la page elle-même.
+- Une quinzaine d'éléments sont donc `invérifiable`, par exemple les gains de gestion de 600 à 800 M€, les 900 000 jeunes non suivis, les taux d'emploi des mères et le coût des mesures de garde d'enfants.
+- Le « 41 Md€ » est seulement retrouvé en additionnant 24,5 Md€ de prestations Cnaf (2024) et environ 16,5 Md€ de quotient familial (2021). Le détail des 12 dispositifs n'est pas publié.
+
+TERMINÉ 93 éléments vérifiés, 7 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/retailleau-les-republicains/famille-enfance: 93/93 éléments vérifiés, 6 incohérence(s), 0 erreur(s)

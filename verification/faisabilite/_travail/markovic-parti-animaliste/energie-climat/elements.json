@@ -1,0 +1,33 @@
+{
+ "unite": "markovic-parti-animaliste/energie-climat",
+ "a_examiner": [
+  {
+   "ref": "energie-climat/eolien-solaire",
+   "position": "Référendum local et veto des maires pour les éoliennes à moins de 5 km des habitations, interdiction à 5 km des zones de libre évolution, fin de la présomption d'intérêt public majeur, recherche sur l'impact sur oiseaux et chauves-souris, lutte contre le bruit."
+  },
+  {
+   "ref": "energie-climat/mix-sortie-fossiles",
+   "position": "Grand débat national et référendum sur les grands choix énergétiques (nucléaire, renouvelables, véhicules thermiques)."
+  },
+  {
+   "ref": "energie-climat/fiscalite-carbone-fossiles",
+   "position": "Inclure l'élevage dans le projet de taxe carbone européen (document antérieur)."
+  },
+  {
+   "ref": "energie-climat/agriculture-biomasse-carbone",
+   "position": "Réduction nette de 50 % du cheptel par exploitation d'ici 2035 dans le plan climat de l'UE et élevage inclus dans la taxe carbone européenne (documents antérieurs)."
+  },
+  {
+   "ref": "energie-climat/sobriete-efficacite",
+   "position": "Directive européenne sur la sobriété, réduction de 20 % de la consommation finale de l'UE d'ici 2030, objectifs contraignants et sanctions, campagnes d'information et financement de l'éclairage public sobre (documents antérieurs)."
+  },
+  {
+   "ref": "energie-climat/democratie-referendum",
+   "position": "Grand débat national et référendum sur les choix énergétiques (nucléaire, renouvelables, véhicules thermiques) (document antérieur)."
+  },
+  {
+   "ref": "energie-climat/consommation-publicite",
+   "position": "Actions de sensibilisation sur l'impact de la consommation de protéines animales sur le climat, les animaux et la santé (document antérieur)."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+Les six éléments sont vérifiés et écrits dans `f01.jsonl`. Les deux incohérences sont dans `f02.jsonl`. Le validateur final ne signale aucune erreur.
+
+Les extraits viennent de pages secondaires, pas des sources officielles. Les PDF de l'OCDE, de la DEPP et de Santé publique France étaient illisibles ou bloqués. C'est pourquoi aucun verdict ne qualifie une erreur de « faux » ou de « trompeur ».
+
+| Élément | Verdict | Constat principal |
+|---|---|---|
+| a103 | approximatif | PISA 2022 : -21 points en maths entre 2018 et 2022, soit environ un an d'éducation. Aucune source ne compare « seconde » et « quatrième ». La période mesurée n'est pas « depuis le début du quinquennat ». |
+| a104 | exact | Le statut socio-économique explique 21 % de la variation des résultats en maths en France, contre 15 % pour l'OCDE. |
+| a105 | approximatif | 30,9 % des lycéennes en 2022. Les données 2024 sont en baisse : 20 % de l'ensemble des lycéens. Le chiffre est donc daté. |
+| a106 | approximatif | Environ 5 % d'une génération obtenait le bac vers 1950. C'est une classe d'âge, pas la population entière. |
+| a107 | approximatif | Les effectifs baisseraient de 14,2 % d'ici 2035 (DEPP). À budget réel constant, cela donne environ +16,6 % de dépense par élève, pas +20 %. |
+| c024 | approximatif | Même calcul que a107, arithmétiquement juste mais avec un résultat d'environ 17 %. |
+
+Dans `f02.jsonl`, j'ai relevé deux points. Le premier est une omission : la revalorisation de 10 % des métiers pédagogiques, les 5 000 artistes résidents, les internats et les auxiliaires d'enseignement ne sont pas chiffrés par rapport à l'enveloppe à budget constant. Le second est l'écart entre le +20 % annoncé et les +16,6 % calculés.
+
+Pour a105, la part des lycéennes en 2024 (environ un quart) vient d'une recherche et n'est pas confirmée par un extrait de la page.
+
+TERMINÉ 6 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste/ecole: 6/6 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

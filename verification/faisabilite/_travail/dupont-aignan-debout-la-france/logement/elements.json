@@ -1,0 +1,101 @@
+{
+ "unite": "dupont-aignan-debout-la-france/logement",
+ "a_examiner": [
+  {
+   "ref": "logement/renovation-energetique-aides",
+   "position": "Régime réel sans engagement pour les bailleurs faisant des travaux d'isolation, et « Maison à 1 euro » avec fonds de réhabilitation en zone rurale."
+  },
+  {
+   "ref": "logement/logement-social-production",
+   "position": "Autoriser les communes à construire directement du logement social sur des terrains municipaux."
+  },
+  {
+   "ref": "logement/fiscalite-immobiliere",
+   "position": "Fin des droits de mutation pour primo-accédants, exonération de plus-values après 10 ans, donations exonérées plus élevées, résidence principale hors IFI, régime réel sans engagement, avantage type Pinel et alignement de l'abattement des locations touristiques."
+  },
+  {
+   "ref": "logement/logements-vacants",
+   "position": "Simplifier la réhabilitation, avantage fiscal aux propriétaires louant à des familles, et « Maison à 1 euro » avec fonds national pour le million de logements inoccupés en zone rurale."
+  },
+  {
+   "ref": "logement/normes-materiaux-filiere",
+   "position": "Revoir les modifications de la directive européenne sur la performance énergétique des bâtiments, qui durcissent les normes et renchérissent les coûts."
+  },
+  {
+   "ref": "logement/foncier",
+   "position": "Valoriser le foncier des établissements publics et collectivités pour le logement étudiant, et autoriser les communes à construire du logement social sur terrains municipaux."
+  },
+  {
+   "ref": "logement/sru",
+   "position": "Inclure l'accession sociale dans le quota SRU ; au-delà de 50 % de logements sociaux, seule la location-accession sociale serait possible pour les nouveaux logements."
+  },
+  {
+   "ref": "logement/expulsions-squat-impayes",
+   "position": "Revitaliser la police administrative (amendes, expulsions locatives, retrait de titres, couvre-feu pour mineurs)."
+  },
+  {
+   "ref": "logement/zan-etalement-densification",
+   "position": "Moratoire sur les dispositions ZAN et plus de liberté des communes sur la constructibilité des PLU."
+  },
+  {
+   "ref": "logement/logement-jeunes-etudiants",
+   "position": "Offre de logement abordable pour les étudiants en valorisant le foncier des établissements publics et collectivités."
+  },
+  {
+   "ref": "logement/meubles-touristiques",
+   "position": "Harmoniser l'abattement fiscal avec les locations standards et donner davantage de pouvoirs aux maires."
+  },
+  {
+   "ref": "logement/construction-volume",
+   "position": "Relancer la construction avec 400 000 logements supplémentaires par an pour passer de 57 % à 75 % de propriétaires en vingt ans, avec un avantage fiscal type Pinel et un accent sur les logements familiaux."
+  },
+  {
+   "ref": "logement/aides-personnelles-logement",
+   "position": "Maintenir et indexer les APL sur l'inflation, et réintroduire une APL Accession selon les revenus."
+  },
+  {
+   "ref": "logement/passoires-dpe",
+   "position": "Abandonner l'interdiction de location fondée sur le DPE pour remettre sur le marché les petits logements."
+  },
+  {
+   "ref": "logement/urbanisme-procedures",
+   "position": "Plus de liberté aux communes sur les zones constructibles (moratoire ZAN) et permis de construire à destinations multiples."
+  },
+  {
+   "ref": "logement/logement-seniors",
+   "position": "Inciter aux immeubles intergénérationnels, baisser la TVA sur les travaux d'aménagement pour le maintien à domicile et créer un guichet unique en préfecture."
+  },
+  {
+   "ref": "logement/attribution-parc-social",
+   "position": "Priorité aux familles avec enfants selon stabilité et ancienneté en France, présidence de la commission par le maire, mobilité facilitée à loyer au m² constant, sortie du parc des nouveaux propriétaires sous un an et résiliation du bail en cas de délinquance."
+  },
+  {
+   "ref": "logement/accession-propriete",
+   "position": "Passer de 57 % à 75 % de propriétaires : fin des droits de mutation pour primo-accédants, PTZ élargi et renforcé pour jeunes couples, PAP, APL Accession, location-accession, exonération de taxe foncière pour familles nombreuses."
+  },
+  {
+   "ref": "logement/financement-epargne-credit",
+   "position": "Droit au crédit immobilier permettant aux Français de l'étranger d'acheter en France sans majoration de taux, avec l'hypothèque du bien comme garantie."
+  },
+  {
+   "ref": "logement/reconversion-friches-bureaux",
+   "position": "Permettre la conversion de bureaux en logements même si le PLU ne le permet pas, et créer un permis de construire à destinations multiples."
+  },
+  {
+   "ref": "logement/garantie-loyers",
+   "position": "Garantie universelle des loyers impayés financée par les locataires à hauteur de 1 % du loyer mensuel."
+  },
+  {
+   "ref": "logement/logement-salaries-agents",
+   "position": "Augmenter le parc de logements du ministère des armées, notamment à Paris, pour compenser les difficultés liées à la mobilité des militaires."
+  },
+  {
+   "ref": "logement/habitat-alternatif-partage",
+   "position": "Inciter à la construction d'immeubles intergénérationnels pour la cohabitation entre seniors et jeunes ménages."
+  },
+  {
+   "ref": "logement/vente-deconventionnement-hlm",
+   "position": "Généraliser la location-accession en réformant le PSLA et en doublant la décote sur le prix de vente par année de location (aujourd'hui 1 %)."
+  }
+ ]
+}

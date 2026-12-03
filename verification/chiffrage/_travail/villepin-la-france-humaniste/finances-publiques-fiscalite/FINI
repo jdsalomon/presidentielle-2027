@@ -1,0 +1,17 @@
+Les 4 mesures sont chiffrées dans `e01.jsonl`, et la validation finale passe sans erreur. Les montants sont tous des estimations à confiance moyenne ou faible : aucune estimation officielle de ces mesures n'existe.
+
+| Mesure | Sens | Montant (Md€/an) | Méthode | Confiance |
+|---|---|---|---|---|
+| 011, rétablir l'ISF (impôt unique dès 2,2 M€) | recette nette | 1,0 à 3,0 | calcul | faible |
+| 195, chèque fiscal associatif de 30 € | coût | 0,5 à 1,3 | calcul | moyenne |
+| 198, loterie solidaire | recette | 0,02 à 0,1 | calcul | faible |
+| 202, exonération de 100 000 € pour les successions hors famille | perte de recette | 0,1 à 0,4 | calcul | faible |
+
+- **ISF (011) :** je pars de l'ISF 2017, qui a rapporté 4,23 Md€ pour 358 198 foyers. Je retire les foyers entre 1,3 et 2,2 M€, j'applique une fourchette sur l'évolution des patrimoines depuis 2017, puis je déduis l'IFI qu'il remplace (1,9 Md€ en 2023). Les taux de 0,7 % à 1,5 % du barème 2016 viennent de ma mémoire, car aucune page ouverte ne les confirmait. Le candidat chiffre 33 Md€ pour l'héritage et l'impôt sur la fortune ensemble, sans les séparer. Je n'ai pas utilisé ce chiffre et j'ai signalé le risque de doublon dans les hypothèses.
+- **Chèque associatif (195) :** 42,1 millions de foyers ayant déclaré leurs revenus (DGFiP) multipliés par 30 €, soit 1,26 Md€ au maximum. La borne basse suppose 40 % d'utilisation, hypothèse de ma part. Je n'ai pas déduit le financement par les niches fiscales, car le candidat compte déjà 35 Md€ d'extinction des niches (049).
+- **Loterie (198) :** je me suis appuyé sur le Loto du patrimoine, qui a collecté plus de 28 M€ en 2023 et près de 155 M€ depuis 2018 (ministère de la Culture). La fourchette repose sur mon hypothèse d'une loterie du même ordre ou 3 à 4 fois plus grande. Le produit est reversé aux associations, pas à l'État.
+- **Successions hors famille (202) :** les droits de mutation à titre gratuit ont rapporté 19,4 Md€ en 2023, et le taux de 60 % après 1 594 € d'abattement est confirmé par service-public. Je n'ai trouvé aucune statistique récente sur la part des non-parents, donc j'ai supposé 1 à 3 % des droits.
+
+TERMINÉ 4 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/villepin-la-france-humaniste/finances-publiques-fiscalite: 4/4 mesures chiffrées, 0 erreur(s)

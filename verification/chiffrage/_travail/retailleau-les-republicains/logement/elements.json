@@ -1,0 +1,41 @@
+{
+ "unite": "retailleau-les-republicains/logement",
+ "a_chiffrer": [
+  {
+   "ref": "retailleau-les-republicains-278",
+   "texte": "[retailleau-les-republicains-278] Supprimer progressivement le droit au logement opposable (DALO) — Renvoie au livret Logement. | incidence estimée : economie | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-05-famille.md, p. 15 (https://republicains.fr/wp-content/uploads/2026/05/LR_Famille_vFinale.pdf) ; corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-05-logement.md, p. 43 (https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-281",
+   "texte": "[retailleau-les-republicains-281] Permettre aux familles ayant des enfants mineurs à charge de déduire de leur impôt sur le revenu une quote-part des intérêts d'emprunt de leur résidence principale : 50 % des intérêts pour un enfant, 75 % pour deux, 100 % pour trois ou plus — Réduction d'impôt annuelle plafonnée à 400 euros, majorés de 400 euros par enfant mineur à charge ; s'applique à l'achat d'un terrain, d'un logement ou à des travaux de construction ou d'agrandissement, pour la seule résidence principale. Exemple : une famille de deux enfants avec 3 300 euros d'intérêts annuels bénéficie d'une réduction de 1 200 euros. | chiffres donnés : 50 %, 75 %, 100 % des intérêts déduits selon 1, 2 ou 3 enfants et plus (taux) ; 400 euros plafond annuel de réduction, + 400 euros par enfant mineur (montant) ; 50 % des intérêts d'emprunt (taux) ; 75 % des intérêts d'emprunt (taux) ; 100 % des intérêts d'emprunt (taux) ; 50 % % des intérêts (taux) ; 75 % % des intérêts (taux) ; 100 % % des intérêts (taux) ; 400 euros € (montant) ; 100 % des intérêts déductibles (taux) | incidence estimée : baisse-recettes | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-05-famille.md, p. 9 (https://republicains.fr/wp-content/uploads/2026/05/LR_Famille_vFinale.pdf) ; corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-05-famille.md, p. 16 (https://republicains.fr/wp-content/uploads/2026/05/LR_Famille_vFinale.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-299",
+   "texte": "[retailleau-les-republicains-299] Reverser à la commune une fraction forfaitaire de TVA de 9 000 euros pour chaque logement neuf — Versement automatique pour compenser le financement des équipements publics (écoles, voirie, réseaux) ; aucun impôt nouveau, le dispositif étant financé par les recettes de TVA supplémentaires issues de la reprise de la construction. | chiffres donnés : 9 000 euros de TVA par logement neuf (montant) ; 9 000 euros par logement neuf (montant) | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-05-logement.md, p. 15 (https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf) ; corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-05-logement.md, p. 8 (https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-329",
+   "texte": "[retailleau-les-republicains-329] Exécuter toute décision judiciaire d'expulsion dans un délai maximal de trente jours, avec indemnisation automatique du propriétaire équivalente au loyer à défaut — L'indemnisation est versée jusqu'à la restitution effective du logement. | chiffres donnés : trente jours délai maximal d'exécution (duree) ; trente jours jours (cible) | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-05-logement.md, p. 36 (https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf) ; corpus/4-droite/retailleau-les-republicains/mesures/accelerer-les-expulsions-pour-squat-ou-impayes.md (https://www.avecretailleau.fr/projet/mesure/accelerer-les-expulsions-pour-squat-ou-impayes)"
+  },
+  {
+   "ref": "retailleau-les-republicains-333",
+   "texte": "[retailleau-les-republicains-333] Plafonner la concentration du logement social : les territoires dépassant 30 % de logements sociaux ne bénéficieront plus d'aides publiques ni d'avantages fiscaux pour de nouvelles opérations | chiffres donnés : 30 % de logements sociaux (taux) ; 30 % % de logements sociaux (cible) | incidence estimée : economie | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-05-logement.md, p. 39 (https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf) ; corpus/4-droite/retailleau-les-republicains/mesures/construire-des-logements-sociaux-selon-les-besoins-locaux.md (https://www.avecretailleau.fr/projet/mesure/construire-des-logements-sociaux-selon-les-besoins-locaux)"
+  },
+  {
+   "ref": "retailleau-les-republicains-615",
+   "texte": "[retailleau-les-republicains-615] Plafonner les intérêts d'emprunt déductibles au taux d'emprunt le plus favorable constaté sur le marché, publié chaque année par l'administration fiscale, pour écarter tout effet d'aubaine bancaire — Le dispositif est indexé sur le nombre d'enfants et non sur le revenu. | incidence estimée : hausse-recettes | où : corpus/4-droite/retailleau-les-republicains/mesures/reduire-le-cout-du-credit-des-familles.md (https://www.avecretailleau.fr/projet/mesure/reduire-le-cout-du-credit-des-familles)"
+  },
+  {
+   "ref": "retailleau-les-republicains-715",
+   "texte": "[retailleau-les-republicains-715] Créer un statut du bailleur privé applicable à l'ensemble des revenus locatifs, nu comme meublé, ancien comme neuf, avec amortissement de la valeur du bâti à 4 % par an, taux bonifié pour les loyers modérés et cadre stable pour dix ans, sans zonage ni conditionnalité administrative | chiffres donnés : 4 % par an (taux) ; dix ans (duree) | incidence estimée : baisse-recettes | où : corpus/4-droite/retailleau-les-republicains/themes-avecretailleau/logement.md (https://www.avecretailleau.fr/projet/theme/logement)"
+  },
+  {
+   "ref": "retailleau-les-republicains-716",
+   "texte": "[retailleau-les-republicains-716] Appliquer une tolérance zéro contre le squat et les impayés : expulsion accélérée en dix jours maximum et indemnisation automatique de l'État si l'expulsion n'intervient pas dans trente jours | chiffres donnés : dix jours (duree) ; trente jours (duree) | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/themes-avecretailleau/logement.md (https://www.avecretailleau.fr/projet/theme/logement)"
+  },
+  {
+   "ref": "retailleau-les-republicains-318",
+   "texte": "[retailleau-les-republicains-318] Bonifier le taux d'amortissement pour les bailleurs pratiquant des loyers modérés et harmoniser les taux entre neuf et ancien — Pour encourager l'offre intermédiaire et orienter l'investissement vers la rénovation du parc existant en zones tendues. | incidence estimée : baisse-recettes | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-05-logement.md, p. 33 (https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf) | CHIFFRAGE PARTIEL du candidat : Le chiffrage rattaché (c193) est le gain net de 1,9 Md€ du statut général d'amortissement à 4 % (baisse d'impôt sur les loyers compensée par les recettes induites). — À CHIFFRER ICI, SEULEMENT CETTE PARTIE : Le coût de la bonification du taux pour les loyers modérés et celui de l'harmonisation des taux entre neuf et ancien ne sont pas chiffrés. Le 1,9 Md€ ne les porte pas clairement."
+  }
+ ]
+}

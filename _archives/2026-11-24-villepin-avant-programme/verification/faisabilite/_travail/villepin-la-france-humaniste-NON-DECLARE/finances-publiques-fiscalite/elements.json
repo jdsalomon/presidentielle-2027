@@ -1,0 +1,65 @@
+{
+ "unite": "villepin-la-france-humaniste-NON-DECLARE/finances-publiques-fiscalite",
+ "a_examiner": [
+  {
+   "ref": "finances-publiques-fiscalite/cotis",
+   "position": "Basculer plus de 200 Md€ de cotisations vers une CSG universelle (+200 € nets par mois en moyenne), pilier de capitalisation publique, CSG sur les dépenses d'IA, exonérations liées à la qualité au travail."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cadre",
+   "position": "Loi de finances de cinq ans (déficit sous 3 % en 2031), neuf impôts dans un code de quarante pages, majorité des trois cinquièmes pour créer impôt ou niche."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/successions",
+   "position": "Transmission d'entreprise sans droits tant qu'il n'y a pas de revente, aucun droit sous 1 M€ transmis de son vivant (progressifs au-delà), redistribution aux enfants nés dans l'année."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/energie",
+   "position": "Contrats d'électricité universels au coût réel de production pour −15 % sur la facture et fin des quasi-taxes."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/banques",
+   "position": "Créer une banque publique du logement."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/trajectoire",
+   "position": "Une loi de finances pour cinq ans avec déficit sous 3 % en 2031, trajectoire opposable à chaque budget annuel."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/fortune",
+   "position": "Impôt unique, fortement progressif, sur le patrimoine des 1 % dès 2,2 M€."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/local",
+   "position": "Une compétence, une collectivité, un impôt voté localement, les maires en première ligne."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/invest",
+   "position": "Créer un Fonds France de 1 200 à 1 500 Md€ d'actifs publics dans une caisse inaliénable, chaque Français actionnaire."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/niches",
+   "position": "Supprimer toutes les niches fiscales par paliers sur cinq ans."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ecotaxe",
+   "position": "Instaurer un dividende climatique."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/immo",
+   "position": "Taxe locale sur le foncier nu : bâtir et rénover ne coûtent plus d'impôt."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/logement",
+   "position": "Créer une banque publique du logement."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cir",
+   "position": "Réserver le crédit d'impôt recherche à la France."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/impots-production",
+   "position": "Abolition des impôts de production."
+  }
+ ]
+}

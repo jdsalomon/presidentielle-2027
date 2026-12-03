@@ -1,0 +1,61 @@
+{
+ "unite": "villepin-la-france-humaniste-NON-DECLARE/travail-salaires",
+ "a_examiner": [
+  {
+   "ref": "travail-salaires/apprentissage-jeunes",
+   "position": "Pacte pluriannuel pour l'emploi, le logement, la santé mentale et les droits civiques des jeunes ; service d'orientation et de mentorat pour lycéens et étudiants."
+  },
+  {
+   "ref": "travail-salaires/cotisations",
+   "position": "Basculer plus de 200 Md€ de cotisations vers une CSG universelle (+200 € nets par mois en moyenne, +100 € au Smic) ; conditionner les exonérations à la qualité au travail."
+  },
+  {
+   "ref": "travail-salaires/formation",
+   "position": "Revenu de transition jusqu'à deux ans pour les personnes en reconversion, droit à la requalification adossé au CPF, négocier reconversions et partage des gains de productivité de l'IA."
+  },
+  {
+   "ref": "travail-salaires/hausse-salaires",
+   "position": "Basculer plus de 200 Md€ de cotisations vers une CSG universelle : +200 € nets par mois en moyenne, +100 € au Smic."
+  },
+  {
+   "ref": "travail-salaires/duree",
+   "position": "Laisser davantage de latitude sur la négociation du temps de travail."
+  },
+  {
+   "ref": "travail-salaires/smic",
+   "position": "Transférer la revalorisation annuelle du SMIC aux partenaires sociaux."
+  },
+  {
+   "ref": "travail-salaires/code-travail",
+   "position": "Garantir aux partenaires sociaux des compétences propres et une négociation préalable aux grandes réformes sociales ; inscrire une charte des droits sociaux dans la Constitution."
+  },
+  {
+   "ref": "travail-salaires/democratie-entreprise",
+   "position": "Un tiers des sièges des conseils pour les salariés dans les entreprises d'au moins 1 000 salariés ; rétablir CHSCT et délégués du personnel ; syndicalisation et réforme du financement syndical."
+  },
+  {
+   "ref": "travail-salaires/sante-securite",
+   "position": "Viser zéro accident mortel en 2032 avec une conférence sociale dès 2027, conférence sur le bien-être au travail, renforcer la prévention, rétablir les CHSCT et délégués du personnel."
+  },
+  {
+   "ref": "travail-salaires/immigration",
+   "position": "Mieux réguler l'immigration de travail par une loi pluriannuelle ; faire de l'emploi des femmes immigrées une priorité."
+  },
+  {
+   "ref": "travail-salaires/penibilite-retraite",
+   "position": "Confier aux partenaires sociaux la gestion des retraites."
+  },
+  {
+   "ref": "travail-salaires/egalite-fh",
+   "position": "Inscrire l'égalité réelle entre femmes et hommes et le droit à l'égalité salariale à l'article 1er de la Constitution."
+  },
+  {
+   "ref": "travail-salaires/numerique-ia",
+   "position": "Rendez-vous technologique dans les Conseils sociaux des entreprises ; négocier les transformations technologiques et reconversions et partager les gains de productivité de l'IA."
+  },
+  {
+   "ref": "travail-salaires/partage-valeur",
+   "position": "Généraliser l'actionnariat collectif, élargir l'accès à la participation, garantir 1 € de participation pour 2 € de dividendes."
+  }
+ ]
+}

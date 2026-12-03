@@ -1,0 +1,93 @@
+{
+ "unite": "tinland-republique-citoyenne/sante",
+ "a_examiner": [
+  {
+   "ref": "sante/couverture-remboursement",
+   "position": "Santé totalement gratuite pour les patients, droit inaliénable à la prise en charge par la Sécu ; permettrait aussi de quitter le régime de Sécu pour choisir son assurance une fois l'équilibre rétabli."
+  },
+  {
+   "ref": "sante/deserts-medicaux",
+   "position": "Vise un meilleur système de garde et une répartition de l'offre sur le territoire, une meilleure coordination hôpital/médico-social et une médecine générale plus attractive, notamment par sa rémunération."
+  },
+  {
+   "ref": "sante/hopital-capacites",
+   "position": "Crée au plus vite 120 000 lits supplémentaires, modernise tous les hôpitaux publics, en construit de nouveaux, équipe contre les pandémies, vise 2 000 IRM et interdit la sous-traitance du bio-nettoyage."
+  },
+  {
+   "ref": "sante/prevention",
+   "position": "Campagne de prévention axée sur les techniques naturelles de santé, sport gratuit, sensibilisation à l'allaitement, et abolition des examens annuels sur bien portants (dépistages systématiques)."
+  },
+  {
+   "ref": "sante/sante-scolaire-jeunes",
+   "position": "Programme de massage à l'école et organisations de parents aidant avec l'école les élèves en difficulté psychologique."
+  },
+  {
+   "ref": "sante/sante-mentale",
+   "position": "Secteurs spéciaux pour les personnes en fragilité psychiatrique et organisations de parents collaborant avec l'école."
+  },
+  {
+   "ref": "sante/personnels-soignants",
+   "position": "Crée au plus vite 120 000 postes et lits à l'hôpital public, avec doublement des salaires minimums des personnels hospitaliers et un plan d'emploi massif pour les urgences."
+  },
+  {
+   "ref": "sante/alimentation",
+   "position": "Sensibilise l'ensemble de la population aux bienfaits d'une nourriture saine et accessible à tous."
+  },
+  {
+   "ref": "sante/financement-hopital",
+   "position": "Supprime la T2A et annule la totalité des emprunts toxiques des hôpitaux publics."
+  },
+  {
+   "ref": "sante/dependance-ehpad",
+   "position": "Développe des maisons de retraite dignes et humaines, accessibles à tous, sur l'ensemble du territoire."
+  },
+  {
+   "ref": "sante/pilotage-strategie",
+   "position": "Abroge la loi Touraine et la loi santé 2021 et propose un nouveau plan santé inspiré de ce qui se faisait de mieux en 1980."
+  },
+  {
+   "ref": "sante/acces-delais-urgences",
+   "position": "Meilleur système de garde et répartition de l'offre de soins, avec 2 000 IRM (30 par million d'habitants)."
+  },
+  {
+   "ref": "sante/sante-environnement",
+   "position": "Interdit totalement OGM, perturbateurs endocriniens et néonicotinoïdes, réglemente strictement les insecticides, dépollue les sites contaminés aux frais des pollueurs, lutte contre pollutions de l'air et de l'eau et nuisances sonores."
+  },
+  {
+   "ref": "sante/pandemies-crises",
+   "position": "Dote tous les hôpitaux publics des outils et matériels pour lutter contre de futures pandémies ou catastrophes."
+  },
+  {
+   "ref": "sante/recherche-sante",
+   "position": "Combat contre autisme, cancer, sida et Alzheimer ; met fin au plan cancer 2014 et aux essais thérapeutiques payés par la Sécu, reconnaît la maladie de Lyme et ouvre un centre de recherche sur le chanvre."
+  },
+  {
+   "ref": "sante/regulation-pharma",
+   "position": "Guerre aux profiteurs de crise, remboursement de 2 Md€ par les laboratoires d'analyses à la CNAM et fin des lobbies de l'industrie chimique."
+  },
+  {
+   "ref": "sante/sante-femmes-reproductive",
+   "position": "Renforce la PMI et ses aides, notamment à domicile pour parents isolés, et encadre strictement la PMA et la GPA."
+  },
+  {
+   "ref": "sante/drogues",
+   "position": "Dépénalise le cannabis thérapeutique et le légalise dans un cadre régulé (plus de 2 Md€ de recettes par an), avec fin programmée des politiques répressives et centre de recherche sur le chanvre."
+  },
+  {
+   "ref": "sante/handicap",
+   "position": "Développe des maisons d'accueil pour enfants et adultes autistes avec formation de médecins et de personnel spécialisé."
+  },
+  {
+   "ref": "sante/economies-assurance-maladie",
+   "position": "Maîtrise les dépenses avec remboursement de la dette de la Sécu et équilibre financier ; fait rembourser 2 Md€ par les laboratoires d'analyses à la CNAM."
+  },
+  {
+   "ref": "sante/secteur-prive-financiarisation",
+   "position": "Interdit les LBO dans la santé, met fin à la loi permettant au capital d'entrer à 25 % minimum et stoppe les privatisations de services publics dont la santé."
+  },
+  {
+   "ref": "sante/tabac-alcool",
+   "position": "Taxation très forte du tabac et de l'alcool (paquet jusqu'à 50 €), interdiction de vente aux mineurs et de publicité, interdiction de fumer en lieux publics extérieurs et en voiture, e-cigarette à 30 € maximum et aide au sevrage."
+  }
+ ]
+}

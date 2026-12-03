@@ -1,0 +1,13 @@
+J'ai chiffré les 5 mesures dans `e01.jsonl`. La validation finale passe avec 0 erreur. Je n'ai lancé que la commande finale, sans la passe `--partiel` après le fichier. Voici ce que contient chaque ligne :
+
+- **122 (fiscalité de production, près de 15 Md€)** : 12,4 à 14,3 Md€ de perte de recette. La borne haute est le total brut du candidat (C3S 5,3, CVAE 4,3, forfait social 2,8, CFE 1,9). La borne basse applique les coûts nets du Conseil des prélèvements obligatoires (CPO) pour la C3S (4,4) et la CVAE (3,3). Elle garde 2,8 et 1,9 pour le forfait social et la CFE, faute de coût net trouvé. Le candidat chiffre déjà ces quatre postes, donc je la marque comme doublon de la 698.
+- **127 (40 Md€ sur 67 Md€)** : 40 Md€, également marquée doublon de la 698. Je n'ai pas retrouvé le chiffre de 67 Md€ dans une source officielle, donc la confiance est faible. Le Sénat ne confirme qu'un écart de prélèvements avec l'UE, par exemple huit points de valeur ajoutée pour les impôts de production de l'industrie.
+- **165 (droits de mutation différés sur les entreprises)** : 1,8 à 3,6 Md€, en effet de trésorerie sur les premières années, avec une confiance faible.
+  - La borne basse vient de la dépense fiscale du pacte Dutreil estimée par la Cour des comptes (5,5 Md€ en 2024). Avec une exonération de 75 %, les droits théoriques sont de 7,3 Md€, donc 1,8 Md€ restent dus.
+  - La borne haute double ce chiffre pour les transmissions hors pacte Dutreil. Ce doublement est une hypothèse de ma part, sans donnée officielle derrière.
+- **283 (dons familiaux exonérés à 150 000 et 100 000 €)** : inestimable. L'évaluation préalable du budget juge un relèvement analogue « non chiffrable en 2027 ». Il manque le nombre et la valeur des donations aux moins de 40 ans. Je cite en repère le dispositif temporaire de 2004-2005, qui avait rapporté environ 1,1 Md€ selon le ministre.
+- **698 (réduire de 60 % le handicap fiscal)** : seule la partie non chiffrée par le candidat est comptée, soit 0,1 à 1,0 Md€. Le total visé est d'environ 40 Md€. Le candidat chiffre déjà 14,3 Md€ de fiscalité de production et 25 Md€ de coût du travail (15 Md€ de baisse de cotisations employeurs et 10 Md€ de seuil zéro cotisation). Il reste environ 0,7 Md€, lié aux « plus de » et « près de » de l'énoncé.
+
+TERMINÉ 5 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/retailleau-les-republicains/finances-publiques-fiscalite: 5/5 mesures chiffrées, 0 erreur(s)

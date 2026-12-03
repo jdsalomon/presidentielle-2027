@@ -1,0 +1,13 @@
+{
+ "unite": "philippe-horizons/enseignement-superieur-recherche",
+ "a_chiffrer": [
+  {
+   "ref": "philippe-horizons-123",
+   "texte": "[philippe-horizons-123] Fermer les formations du supérieur aux faibles taux de diplomation et d'insertion | incidence estimée : economie | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 25 ; corpus/3-centre/philippe-horizons/themes/ecole.md (https://www.edouardphilippe.fr/programme/ecole)"
+  },
+  {
+   "ref": "philippe-horizons-202",
+   "texte": "[philippe-horizons-202] Faire passer le nombre d'ingénieurs formés chaque année de 40 000 à 100 000 en cinq ans — La France aura besoin de ces talents pour gagner la course à l'intelligence artificielle et relancer son industrie. | chiffres donnés : 100 000 ingénieurs par an (cible) ; 40 000 ingénieurs par an (reference) | échéance : en cinq ans | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 7 ; corpus/3-centre/philippe-horizons/themes/intelligence-artificielle.md (https://www.edouardphilippe.fr/programme/intelligence-artificielle)"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "unite": "cheve-la-france-adulte/institutions-democratie",
+ "a_verifier": [
+  {
+   "ref": "cheve-la-france-adulte-a001",
+   "texte": "[cheve-la-france-adulte-a001] AFFIRMATION (constat) : Le projet de remontée citoyenne a été trouvé intéressant par des personnes de sensibilités politiques très diverses, y compris des personnes allergiques à la politique | source citée par le candidat : aucune | citation : « Il a été trouvé intéressant, à la même tablée, par des personnes aux idées capitalistes et d′autres aux idées anticapitalistes, des sensibilités de droite, de gauche, du centre, écolo et même des personnes qui sont plutôt allergiques à la politique. » | où : corpus/6-divers/cheve-la-france-adulte/page-projet.md (https://www.lafranceadulte.fr/projet/)"
+  },
+  {
+   "ref": "cheve-la-france-adulte-a002",
+   "texte": "[cheve-la-france-adulte-a002] AFFIRMATION (constat) : Le projet de Remontée Citoyenne a été soumis aux députés, à l'Élysée et aux partis politiques, sans aucun retour à ce jour | source citée par le candidat : aucune | citation : « À ce jour, aucun retour. » | où : corpus/6-divers/cheve-la-france-adulte/resume-projet-2026-11.md, p. 2 (https://www.lafranceadulte.fr/projet/resume-projet-la-france-adulte.pdf)"
+  },
+  {
+   "ref": "cheve-la-france-adulte-a003",
+   "texte": "[cheve-la-france-adulte-a003] AFFIRMATION (constat) : La science et les recommandations politiques appuient le projet de Remontée Citoyenne | source citée par le candidat : aucune | citation : « La science et les » | où : corpus/6-divers/cheve-la-france-adulte/resume-projet-2026-11.md, p. 2 (https://www.lafranceadulte.fr/projet/resume-projet-la-france-adulte.pdf)"
+  },
+  {
+   "ref": "cheve-la-france-adulte-a004",
+   "texte": "[cheve-la-france-adulte-a004] AFFIRMATION (prevision) : La Remontée Citoyenne ne requiert pas de budget extravagant, s'appuie sur des infrastructures existantes et coûte moins cher que les référendums et grandes concertations nationales | source citée par le candidat : aucune | citation : « La Remontée Citoyenne ne requiert pas de budget extravagant : elle s'appuie » | où : corpus/6-divers/cheve-la-france-adulte/resume-projet-2026-11.md, p. 5 (https://www.lafranceadulte.fr/projet/resume-projet-la-france-adulte.pdf)"
+  },
+  {
+   "ref": "cheve-la-france-adulte-a005",
+   "texte": "[cheve-la-france-adulte-a005] AFFIRMATION (prevision) : L'investissement est marginal au regard du budget de l'État, et chaque euro dépensé produit un retour démocratique mesurable | source citée par le candidat : aucune | citation : « chaque euro dépensé produit un retour démocratique mesurable. » | où : corpus/6-divers/cheve-la-france-adulte/resume-projet-2026-11.md, p. 5 (https://www.lafranceadulte.fr/projet/resume-projet-la-france-adulte.pdf)"
+  },
+  {
+   "ref": "cheve-la-france-adulte-a006",
+   "texte": "[cheve-la-france-adulte-a006] AFFIRMATION (constat) : Les briques technologiques nécessaires (identification sécurisée, base de données citoyenne, acheminement des requêtes) existent et sont éprouvées ; aucun obstacle physique ou technologique ne bloque le déploiement | source citée par le candidat : aucune | citation : « L'outil est matériellement réalisable aujourd'hui : les briques » | où : corpus/6-divers/cheve-la-france-adulte/resume-projet-2026-11.md, p. 5 (https://www.lafranceadulte.fr/projet/resume-projet-la-france-adulte.pdf)"
+  },
+  {
+   "ref": "cheve-la-france-adulte-a007",
+   "texte": "[cheve-la-france-adulte-a007] AFFIRMATION (constat) : Les citoyens demandent davantage de participation entre les élections, et la défiance envers les institutions progresse là où aucune réponse n'est apportée aux remontées des administrés | source citée par le candidat : études en sciences politiques et rapports d'institutions publiques | citation : « Les études en sciences politiques et les rapports d'institutions publiques » | où : corpus/6-divers/cheve-la-france-adulte/resume-projet-2026-11.md, p. 5 (https://www.lafranceadulte.fr/projet/resume-projet-la-france-adulte.pdf)"
+  },
+  {
+   "ref": "cheve-la-france-adulte-a008",
+   "texte": "[cheve-la-france-adulte-a008] AFFIRMATION (constat) : Des outils du même ordre ont déjà existé mais tous ont échoué, et plusieurs plateformes de démocratie numérique ont échoué à produire un impact réel | source citée par le candidat : aucune | citation : « Des outils du même ordre ont déjà existé. Mais tous ont échoué. » | où : corpus/6-divers/cheve-la-france-adulte/resume-projet-2026-11.md, p. 6 (https://www.lafranceadulte.fr/projet/resume-projet-la-france-adulte.pdf)"
+  },
+  {
+   "ref": "cheve-la-france-adulte-a009",
+   "texte": "[cheve-la-france-adulte-a009] AFFIRMATION (constat) : La séparation des pouvoirs en trois (législatif, exécutif, judiciaire) n'a jamais eu de signification unique ni stable | chiffres : trois pouvoirs | source citée par le candidat : aucune | citation : « n'a jamais eu » | où : corpus/6-divers/cheve-la-france-adulte/resume-projet-2026-11.md, p. 6 (https://www.lafranceadulte.fr/projet/resume-projet-la-france-adulte.pdf)"
+  },
+  {
+   "ref": "cheve-la-france-adulte-a010",
+   "texte": "[cheve-la-france-adulte-a010] AFFIRMATION (constat) : La République n'est actuellement pas structurée pour accueillir de tels modèles démocratiques | source citée par le candidat : aucune | citation : « pas structurée pour accueillir de tels modèles démocratiques. » | où : corpus/6-divers/cheve-la-france-adulte/resume-projet-2026-11.md, p. 6 (https://www.lafranceadulte.fr/projet/resume-projet-la-france-adulte.pdf)"
+  },
+  {
+   "ref": "cheve-la-france-adulte-a011",
+   "texte": "[cheve-la-france-adulte-a011] AFFIRMATION (constat) : L'architecture à quatre pouvoirs dessine un triptyque inédit que de nombreux partis et personnes appellent de leurs vœux | source citée par le candidat : aucune | citation : « se dessine un triptyque inédit » | où : corpus/6-divers/cheve-la-france-adulte/resume-projet-2026-11.md, p. 7 (https://www.lafranceadulte.fr/projet/resume-projet-la-france-adulte.pdf)"
+  },
+  {
+   "ref": "cheve-la-france-adulte-c001",
+   "texte": "[cheve-la-france-adulte-c001] CHIFFRAGE (financement) : infrastructures existantes (plateforme sécurisée, agents aiguilleurs) — mise en œuvre de la Remontée Citoyenne, sans montant chiffré | mesures : Mettre en œuvre un système national de « Remontée Citoyenne » pour coordonner la voix du peuple | citation : « La Remontée Citoyenne ne requiert pas de budget extravagant : elle s'appuie » | où : corpus/6-divers/cheve-la-france-adulte/resume-projet-2026-11.md, p. 5 (https://www.lafranceadulte.fr/projet/resume-projet-la-france-adulte.pdf)"
+  },
+  {
+   "ref": "cheve-la-france-adulte-c002",
+   "texte": "[cheve-la-france-adulte-c002] CHIFFRAGE (source) : Rapport de faisabilité 2025 destiné aux députés — faisabilité de la Remontée Citoyenne (simple lien listé, contenu non repris) | mesures : Mettre en œuvre un système national de « Remontée Citoyenne » pour coordonner la voix du peuple | source citée par le candidat : Rapport de faisabilité 2025 destiné aux députés | citation : « Rapport de faisabilité 2025 destiné aux députés » | où : corpus/6-divers/cheve-la-france-adulte/resume-projet-2026-11.md, p. 8 (https://www.lafranceadulte.fr/projet/resume-projet-la-france-adulte.pdf)"
+  },
+  {
+   "ref": "cheve-la-france-adulte-c003",
+   "texte": "[cheve-la-france-adulte-c003] CHIFFRAGE (source) : Exemples de travaux scientifiques soutenant les principes du projet — fondements scientifiques du projet (lien listé, travaux non nommés) | mesures : Mettre en œuvre un système national de « Remontée Citoyenne » pour coordonner la voix du peuple ; Séparer le pouvoir exécutif en deux pour établir une République à quatre pouvoirs | source citée par le candidat : Exemples de travaux scientifiques soutenant les principes du projet | citation : « Exemples de travaux scientifiques soutenant les principes du projet » | où : corpus/6-divers/cheve-la-france-adulte/resume-projet-2026-11.md, p. 8 (https://www.lafranceadulte.fr/projet/resume-projet-la-france-adulte.pdf)"
+  }
+ ],
+ "contexte": [],
+ "refs_contexte": [
+  "cheve-la-france-adulte-001",
+  "cheve-la-france-adulte-002",
+  "cheve-la-france-adulte-003",
+  "cheve-la-france-adulte-004",
+  "cheve-la-france-adulte-005",
+  "cheve-la-france-adulte-006",
+  "cheve-la-france-adulte-007",
+  "cheve-la-france-adulte-008",
+  "cheve-la-france-adulte-009",
+  "cheve-la-france-adulte-010",
+  "cheve-la-france-adulte-011",
+  "cheve-la-france-adulte-012",
+  "cheve-la-france-adulte-013",
+  "cheve-la-france-adulte-a001",
+  "cheve-la-france-adulte-a002",
+  "cheve-la-france-adulte-a003",
+  "cheve-la-france-adulte-a004",
+  "cheve-la-france-adulte-a005",
+  "cheve-la-france-adulte-a006",
+  "cheve-la-france-adulte-a007",
+  "cheve-la-france-adulte-a008",
+  "cheve-la-france-adulte-a009",
+  "cheve-la-france-adulte-a010",
+  "cheve-la-france-adulte-a011",
+  "cheve-la-france-adulte-c001",
+  "cheve-la-france-adulte-c002",
+  "cheve-la-france-adulte-c003"
+ ]
+}

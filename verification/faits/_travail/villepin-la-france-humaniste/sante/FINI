@@ -1,0 +1,12 @@
+Les trois éléments sont vérifiés dans `f01.jsonl`, et le validateur donne zéro erreur. Je n'ai pas écrit de dernier fichier d'incohérences : je n'en ai trouvé aucune dans les éléments examinés.
+
+- **a076 (ALD) : approximatif.** Les chiffres 22 %, 67 % et 72 % correspondent à l'étude de la DREES d'octobre 2026 (données 2025).
+  - Les 72 % portent sur le surcroît de prise en charge lié à l'exonération du ticket modérateur, de 11,5 à 19,7 Md€ en euros courants. Ils ne portent pas sur toute la dépense des personnes en ALD.
+  - Les 22 % sont une part des assurés, pas des « patients ».
+  - Je n'ai pas pu ouvrir la page de la DREES. Les extraits recopiés viennent d'Egora et de What's up Doc, qui relaient l'étude.
+- **a077 (hôpital et médecine de ville) : invérifiable.** L'affirmation est qualitative et tournée vers l'avenir (« au risque de »). Les rapports de la Cour des comptes et de la DREES sont des PDF que je n'ai pas pu lire.
+- **a078 (financement de l'assurance-maladie) : invérifiable.** Elle mêle un constat général et un jugement de répartition, sans chiffre. Le PDF des comptes de la santé n'était pas lisible non plus.
+
+TERMINÉ 3 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste/sante: 3/3 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

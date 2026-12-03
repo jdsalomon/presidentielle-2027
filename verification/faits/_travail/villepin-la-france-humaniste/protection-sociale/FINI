@@ -1,0 +1,21 @@
+J'ai vérifié les neuf éléments de Villepin sur la protection sociale, et le validateur ne signale aucune erreur. Les lignes sont dans `f01.jsonl`, et l'incohérence est dans `f02.jsonl`.
+
+| Réf. | Verdict | Raison |
+|---|---|---|
+| a066 | trompeur | La redistribution réduit bien les inégalités. Mais le Gini 2024 de la France (0,304) est au-dessus des moyennes de l'UE (0,292) et de la zone euro (0,298). La France est en position intermédiaire, pas parmi les plus basses. |
+| a079 | exact | Le taux de pauvreté est de 15,4 % en 2024 (13,8 % en 2017). 22,4 % des enfants sont pauvres. Les femmes sont à 15,8 % contre 14,9 % pour les hommes. Le taux de 2012 n'a pas été récupéré, donc « à nouveau » n'est pas vérifié. |
+| a080 | approximatif | L'aide alimentaire et le mal-logement vont dans le sens annoncé. Je n'ai pas trouvé d'indicateur officiel de la très grande pauvreté. |
+| a081 | approximatif | Le ministère retient 9,3 millions d'aidants, dont 500 000 enfants et jeunes. Le chiffre de 11 millions est le haut de la fourchette de réponses ministérielles. |
+| a082 | invérifiable | Une promesse de Sarkozy en 2007 est documentée. Un objectif chiffré a été abandonné en 2013. Rien ne permet de conclure sur chaque présidence. |
+| a088 | trompeur | Le 32 % additionne les isolés (11 %) et ceux qui n'ont qu'un seul réseau de sociabilité. Le 24 % de solitude ressentie est conforme. |
+| a089 | exact | Le baromètre 2025 des Petits Frères des Pauvres compte 2 millions de seniors isolés des cercles familiaux et amicaux. |
+| a090 | invérifiable | Je n'ai pas retrouvé l'enquête. Le chiffre le plus proche est de l'Ifop (janvier 2024) : 62 % des 18-24 ans se sentent régulièrement seuls. |
+| a091 | invérifiable | Je n'ai pas retrouvé ce sondage. Ipsos donne 93 % qui jugent « important » de renforcer le lien social. |
+
+Plusieurs extraits viennent des résumés de recherche, faute de page lisible. Les PDF de la Fondation de France, du CREDOC et des Petits Frères des Pauvres sont revenus illisibles. Les pages vie-publique, Ifop et Slate n'ont pas pu être ouvertes. Cela concerne surtout a088, a089 et a090. Les chiffres de la Fondation pour le logement (4,2 millions de mal-logés, environ 350 000 sans domicile) ne sont cités que dans `realite` de a080, sans extrait.
+
+L'incohérence relevée oppose a066 (inégalités parmi les plus basses) à a079 (pauvreté aggravée). Elle est faible : les deux constats ne se contredisent pas strictement, mais le Gini est en hausse et le taux de pauvreté est élevé.
+
+TERMINÉ 9 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste/protection-sociale: 9/9 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

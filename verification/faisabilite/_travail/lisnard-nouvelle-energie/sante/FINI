@@ -1,0 +1,22 @@
+Les 22 positions sont examinées et écrites dans `p01.jsonl`, `p02.jsonl` et `p03.jsonl`, sous `verification/faisabilite/_travail/lisnard-nouvelle-energie/sante/`. La validation finale passe avec 0 erreur ; elle contrôle le format et le type des sources, pas l'exactitude du contenu.
+
+Points à relire avant de publier :
+
+- **Références non vérifiées sur une page ouverte**, contrairement à la règle des consignes :
+  - articles 107 et 108 du traité sur le fonctionnement de l'UE ;
+  - articles 9 et 22 du règlement sur la protection des données, et mention du règlement sur l'IA ;
+  - article 38 de la Constitution ;
+  - article 8 de la Convention européenne des droits de l'homme ;
+  - rattachement du règlement (UE) 2017/745 aux dispositifs médicaux.
+- **Extraits recopiés via l'outil web** : la plupart viennent de son résumé de la page, pas d'une lecture directe du texte. Certains sont tronqués.
+- **Sources de second rang** :
+  - les articles L1111-15 et L6146-2 du code de la santé publique sont cités d'après une traduction anglaise privée ;
+  - le chapitre de la Cour des comptes sur le dossier médical partagé vient d'une copie hébergée par un syndicat ;
+  - plusieurs points reposent sur la presse, des cabinets privés ou le résumé d'une ONG (décision du Comité européen des droits sociaux).
+- **Dates de remplacement** : quand une page n'affichait pas de date, j'ai mis la date de consultation (2026-12-03) ou seulement l'année.
+- **Positions d'acteurs** : pour plusieurs mesures, je n'ai pas trouvé ou pas cherché en détail ce qu'en disent les ordres, syndicats et fédérations hospitalières. Les lignes concernées le signalent en général.
+- **Verdict politique** : toutes les positions sont classées « majorité suffit », sauf trois : le consortium et les dispositifs médicaux (« autres acteurs », à cause de l'Europe) et la santé mentale (« sans objet », trop générale).
+
+TERMINÉ 22 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/lisnard-nouvelle-energie/sante: 22/22 positions examinées, 0 erreur(s)

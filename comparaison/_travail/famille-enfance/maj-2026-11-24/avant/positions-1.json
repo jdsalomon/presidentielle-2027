@@ -1,0 +1,3004 @@
+{
+ "positions": [
+  {
+   "sujet": "allocations-familiales",
+   "candidat": "roussel-pcf",
+   "valeur": "Allocations dès le premier enfant",
+   "position": "Défend une politique familiale universelle, avec une allocation familiale dès le premier enfant et des allocations augmentées pour le deuxième. Veut aussi rendre aux organisations syndicales et aux élus la gestion locale des fonds d'action sociale des CAF.",
+   "mesures": [
+    "roussel-pcf-128",
+    "roussel-pcf-334",
+    "roussel-pcf-336"
+   ]
+  },
+  {
+   "sujet": "allocations-familiales",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Allocations dès le premier enfant",
+   "position": "Veut un même montant d'allocation familiale dès le premier enfant et la simplification des allocations pour lutter contre le non-recours. Rétablit la majoration des allocations dès 14 ans.",
+   "mesures": [
+    "tondelier-les-ecologistes-483",
+    "tondelier-les-ecologistes-484"
+   ]
+  },
+  {
+   "sujet": "allocations-familiales",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Allocations dès le premier enfant",
+   "position": "Soutient la natalité par des allocations familiales dès le premier enfant, plafonnées au-delà du cinquième enfant.",
+   "mesures": [
+    "becht-sans-etiquette-064"
+   ]
+  },
+  {
+   "sujet": "allocations-familiales",
+   "candidat": "philippe-horizons",
+   "valeur": "Allocation unique dégressive",
+   "position": "Verse 350 € par mois dès le premier enfant aux plus modestes, dégressifs avec le revenu. Fusionne les aides existantes en une allocation familiale unique dégressive.",
+   "mesures": [
+    "philippe-horizons-184",
+    "philippe-horizons-185"
+   ]
+  },
+  {
+   "sujet": "allocations-familiales",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Allocations universelles revalorisées",
+   "position": "Rétablit l'universalité des allocations familiales sans condition de revenu, les revalorise immédiatement et les indexe sur l'inflation. Ramène quotient familial, allocations et PAJE au niveau de 2012.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-072",
+    "dupont-aignan-debout-la-france-336",
+    "dupont-aignan-debout-la-france-337"
+   ]
+  },
+  {
+   "sujet": "allocations-familiales",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Allocations financières et quotient familial déplafonné",
+   "position": "Relance la politique familiale par des allocations financières, notamment le déplafonnement du quotient familial.",
+   "mesures": [
+    "lisnard-nouvelle-energie-155"
+   ]
+  },
+  {
+   "sujet": "allocations-familiales",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Revenu familial unique de 240 €",
+   "position": "Instaure un Revenu familial de 240 € par mois et par enfant dès le premier enfant, jusqu'à 18 ans, qui remplace 12 dispositifs (40,3 Md€, à budget constant), doublé à 480 € pour le troisième enfant. Il est géré via la DGFiP, conditionné à 5 ans de résidence et d'activité pour les étrangers et suspendable par la justice. PAJE, ASF, APL et AEEH sont conservées.",
+   "mesures": [
+    "retailleau-les-republicains-270",
+    "retailleau-les-republicains-271",
+    "retailleau-les-republicains-272",
+    "retailleau-les-republicains-273",
+    "retailleau-les-republicains-274",
+    "retailleau-les-republicains-662",
+    "retailleau-les-republicains-663"
+   ]
+  },
+  {
+   "sujet": "allocations-familiales",
+   "candidat": "le-pen-rn",
+   "valeur": "Prestations réservées aux familles françaises",
+   "position": "Réserve les prestations familiales aux familles dont au moins un parent est français, si nécessaire par référendum constitutionnel.",
+   "mesures": [
+    "le-pen-rn-115"
+   ]
+  },
+  {
+   "sujet": "allocations-familiales",
+   "candidat": "asselineau-upr",
+   "valeur": "Allocations dès le premier enfant",
+   "position": "Donne accès aux allocations familiales dès le premier enfant à charge. Revalorise de 10 % les allocations du deuxième enfant et de 15 % celles du troisième.",
+   "mesures": [
+    "asselineau-upr-128",
+    "asselineau-upr-129"
+   ]
+  },
+  {
+   "sujet": "allocations-familiales",
+   "candidat": "branco-les-ruches",
+   "valeur": "Fusion en un revenu minimal universel",
+   "position": "Fusionne les prestations (AF, PAJE, RSA, AAH, AEEH…) en un système universel garantissant un revenu minimal modulé par l'âge, le handicap et les personnes à charge, avec transfert de droits pour les femmes au foyer.",
+   "mesures": [
+    "branco-les-ruches-290"
+   ]
+  },
+  {
+   "sujet": "allocations-familiales",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Relèvement des prestations familiales",
+   "position": "Relève les prestations familiales et verse une prime de 1000 € à chaque naissance.",
+   "mesures": [
+    "tinland-republique-citoyenne-164",
+    "tinland-republique-citoyenne-170"
+   ]
+  },
+  {
+   "sujet": "fiscalite-familles",
+   "candidat": "melenchon-lfi",
+   "valeur": "Crédit d'impôt par enfant",
+   "position": "Crée un crédit d'impôt par enfant pour toutes les familles, met fin au quotient conjugal et défiscalise les pensions alimentaires.",
+   "mesures": [
+    "melenchon-lfi-240",
+    "melenchon-lfi-241",
+    "melenchon-lfi-411"
+   ]
+  },
+  {
+   "sujet": "fiscalite-familles",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Défiscalisation des pensions alimentaires",
+   "position": "Défiscalise les pensions alimentaires pour ceux qui les reçoivent et calcule la taxe foncière sur le patrimoine net d'emprunt.",
+   "mesures": [
+    "tondelier-les-ecologistes-197"
+   ]
+  },
+  {
+   "sujet": "fiscalite-familles",
+   "candidat": "attal-renaissance",
+   "valeur": "Défiscalisation des pensions alimentaires",
+   "position": "Sort les pensions alimentaires reçues pour les enfants du revenu imposable du parent qui en a la charge, ce qui abaisse le revenu fiscal de référence.",
+   "mesures": [
+    "attal-renaissance-083"
+   ]
+  },
+  {
+   "sujet": "fiscalite-familles",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Avantage fiscal aux foyers recomposés",
+   "position": "Favorise fiscalement, par une loi, les foyers qui se recomposent autour d'un même toit pour élever des enfants ou aider un proche dépendant.",
+   "mesures": [
+    "becht-sans-etiquette-065"
+   ]
+  },
+  {
+   "sujet": "fiscalite-familles",
+   "candidat": "philippe-horizons",
+   "valeur": "Allègement d'impôt les trois premières années de l'enfant",
+   "position": "Supprime l'impôt sur le revenu des classes moyennes (4e au début du 7e décile) pendant les trois premières années de l'enfant. Accorde aux familles plus aisées qui travaillent une réduction de 3 000 € par an sur la même période.",
+   "mesures": [
+    "philippe-horizons-186",
+    "philippe-horizons-187"
+   ]
+  },
+  {
+   "sujet": "fiscalite-familles",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Quotient familial renforcé",
+   "position": "Rétablit le quotient familial et le revalorise à 3 000 € par demi-part. Accorde une part complète pour un enfant handicapé et rétablit l'exonération des compléments de retraite des parents de trois enfants et plus.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-072",
+    "dupont-aignan-debout-la-france-091",
+    "dupont-aignan-debout-la-france-338",
+    "dupont-aignan-debout-la-france-339"
+   ]
+  },
+  {
+   "sujet": "fiscalite-familles",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Quotient familial renforcé",
+   "position": "Relance la politique familiale notamment par le déplafonnement du quotient familial.",
+   "mesures": [
+    "lisnard-nouvelle-energie-155"
+   ]
+  },
+  {
+   "sujet": "fiscalite-familles",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Allègement de la fiscalité des familles",
+   "position": "Allège la fiscalité des familles et de la transmission d'entreprises (3,0 Md€ rendus aux ménages). Permet de déduire de l'impôt 50 %, 75 % ou 100 % des intérêts d'emprunt de la résidence principale selon 1, 2 ou 3 enfants et plus, avec une réduction plafonnée à 400 € majorés de 400 € par enfant.",
+   "mesures": [
+    "retailleau-les-republicains-067",
+    "retailleau-les-republicains-281"
+   ]
+  },
+  {
+   "sujet": "fiscalite-familles",
+   "candidat": "le-pen-rn",
+   "valeur": "Part fiscale pleine dès le deuxième enfant",
+   "position": "Instaure une part fiscale pleine dès le deuxième enfant (2,86 Md€) et généralise la demi-part pour les veuves et veufs (1 Md€).",
+   "mesures": [
+    "le-pen-rn-172",
+    "le-pen-rn-173"
+   ]
+  },
+  {
+   "sujet": "fiscalite-familles",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Animaux de compagnie dans le quotient familial",
+   "position": "Intègre dans le calcul du quotient familial les animaux de compagnie identifiés, avec un nombre maximum et un barème à fixer.",
+   "mesures": [
+    "markovic-parti-animaliste-482"
+   ]
+  },
+  {
+   "sujet": "fiscalite-familles",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Quotient familial renforcé",
+   "position": "Relève le quotient familial.",
+   "mesures": [
+    "tinland-republique-citoyenne-166"
+   ]
+  },
+  {
+   "sujet": "conge-parental",
+   "candidat": "melenchon-lfi",
+   "valeur": "Congé d'accueil de l'enfant égal et obligatoire",
+   "position": "Remplace les congés maternité et paternité par un congé d'accueil identique et obligatoire de 20 semaines pour chaque parent.",
+   "mesures": [
+    "melenchon-lfi-426"
+   ]
+  },
+  {
+   "sujet": "conge-parental",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Congé parental partagé entre les parents",
+   "position": "Réforme le congé parental pour plus d'égalité entre hommes et femmes et pour mieux concilier vie professionnelle et familiale.",
+   "mesures": [
+    "glucksmann-place-publique-ps-300"
+   ]
+  },
+  {
+   "sujet": "conge-parental",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Congé d'accueil de l'enfant égal et obligatoire",
+   "position": "Rend obligatoire et aligne le congé d'accueil de l'enfant entre la mère et le second parent, avec 16 semaines payées à 100 %. Relève l'indemnisation du congé supplémentaire de naissance à 80 % et l'étend à trois mois par parent.",
+   "mesures": [
+    "tondelier-les-ecologistes-487",
+    "tondelier-les-ecologistes-488"
+   ]
+  },
+  {
+   "sujet": "conge-parental",
+   "candidat": "philippe-horizons",
+   "valeur": "Temps partiel parental",
+   "position": "Crée un temps partiel parental : le parent qui reprend après un congé parental travaille à 80 % payé 100 % pendant deux mois.",
+   "mesures": [
+    "philippe-horizons-189"
+   ]
+  },
+  {
+   "sujet": "conge-parental",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Congé parental partagé entre les parents",
+   "position": "Crée un congé parental paritaire et rémunéré, en plus des congés maternité et paternité. Deux versions : 360 jours à environ 50 % du salaire (plafond 3 000 € nets, 1,5 Md€ par an), ou trois ans à 75 % du SMIC avec au moins 9 mois par parent.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-073",
+    "dupont-aignan-debout-la-france-265",
+    "dupont-aignan-debout-la-france-344"
+   ]
+  },
+  {
+   "sujet": "conge-parental",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Congé de naissance jusqu'aux six mois de l'enfant",
+   "position": "Étend le congé de naissance jusqu'aux six mois de l'enfant, facultatif, ouvert à l'un ou l'autre parent et indemnisé à 70 % du salaire dans la limite du plafond de la Sécurité sociale (environ 700 M€). Le congé maternité actuel reste inchangé.",
+   "mesures": [
+    "retailleau-les-republicains-284"
+   ]
+  },
+  {
+   "sujet": "conge-parental",
+   "candidat": "asselineau-upr",
+   "valeur": "Congé parental rémunéré par la CAF",
+   "position": "Fait rémunérer par la CAF le congé parental d'éducation pour les trois premiers enfants, à hauteur d'une année par enfant.",
+   "mesures": [
+    "asselineau-upr-130"
+   ]
+  },
+  {
+   "sujet": "conge-parental",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Maintien du congé parental actuel",
+   "position": "Maintient les trois années de prestation de congé parental : 6 mois pour un premier enfant et 3 ans pour un second.",
+   "mesures": [
+    "tinland-republique-citoyenne-169"
+   ]
+  },
+  {
+   "sujet": "petite-enfance",
+   "candidat": "melenchon-lfi",
+   "valeur": "Service public de la petite enfance",
+   "position": "Crée un service public de la petite enfance avec 500 000 places supplémentaires et des crèches publiques gratuites. Gèle les ouvertures du privé lucratif et lui retire les aides publiques. Veut un ratio de 5 enfants par adulte, de meilleurs salaires et une meilleure formation des professionnelles.",
+   "mesures": [
+    "melenchon-lfi-227",
+    "melenchon-lfi-442",
+    "melenchon-lfi-443",
+    "melenchon-lfi-444",
+    "melenchon-lfi-446",
+    "melenchon-lfi-447",
+    "melenchon-lfi-448",
+    "melenchon-lfi-449",
+    "melenchon-lfi-450"
+   ]
+  },
+  {
+   "sujet": "petite-enfance",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Service public et droit opposable à une place",
+   "position": "Investit dans le service public de la petite enfance et crée un droit opposable à la garde. Encadre strictement les crèches privées par un statut « sous contrat » et fait appliquer sans délai le socle d'encadrement.",
+   "mesures": [
+    "glucksmann-place-publique-ps-208",
+    "glucksmann-place-publique-ps-212",
+    "glucksmann-place-publique-ps-301"
+   ]
+  },
+  {
+   "sujet": "petite-enfance",
+   "candidat": "roussel-pcf",
+   "valeur": "Service public de la petite enfance",
+   "position": "Crée un service public gratuit de la petite enfance et met fin aux dérives des crèches privées.",
+   "mesures": [
+    "roussel-pcf-335"
+   ]
+  },
+  {
+   "sujet": "petite-enfance",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Service public de la petite enfance",
+   "position": "Soutient le service public de la petite enfance avec un mode de garde de proximité garanti et la revalorisation des métiers. Interdit aux fonds d'investissement de contrôler des structures d'accueil, crée des crèches universitaires et un statut de famille monoparentale pour l'accès aux modes de garde.",
+   "mesures": [
+    "tondelier-les-ecologistes-316",
+    "tondelier-les-ecologistes-432",
+    "tondelier-les-ecologistes-482",
+    "tondelier-les-ecologistes-489"
+   ]
+  },
+  {
+   "sujet": "petite-enfance",
+   "candidat": "attal-renaissance",
+   "valeur": "Livret d'épargne garde d'enfant et formation de professionnels",
+   "position": "Crée un livret d'épargne garde d'enfant sur le modèle du livret A pour financer des places en crèche (3 milliards d'euros). Forme 200 000 professionnels de la petite enfance d'ici 2030.",
+   "mesures": [
+    "attal-renaissance-025",
+    "attal-renaissance-026"
+   ]
+  },
+  {
+   "sujet": "petite-enfance",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Développer l'offre de garde de proximité",
+   "position": "Tisse avec les collectivités un maillage de crèches, relais d'assistantes maternelles et périscolaires. Propose un pacte intergénérationnel où de jeunes retraités gardent des enfants en échange de la prise en charge de leur dépendance.",
+   "mesures": [
+    "becht-sans-etiquette-067",
+    "becht-sans-etiquette-101"
+   ]
+  },
+  {
+   "sujet": "petite-enfance",
+   "candidat": "philippe-horizons",
+   "valeur": "Développer l'offre de garde de proximité",
+   "position": "Lance un plan Marshall pour la garde d'enfants afin que chacun ait une solution accessible près de chez lui.",
+   "mesures": [
+    "philippe-horizons-188"
+   ]
+  },
+  {
+   "sujet": "petite-enfance",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Chèque garde universel et plan de crèches",
+   "position": "Crée un chèque garde d'enfant universel modulé selon les revenus, utilisable pour une assistante maternelle, une crèche ou une garde à domicile. Lance un plan de 100 000 places de crèches en 5 ans.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-342",
+    "dupont-aignan-debout-la-france-343"
+   ]
+  },
+  {
+   "sujet": "petite-enfance",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Développer l'offre de garde de proximité",
+   "position": "Investit dans les structures d'accueil et mène une politique du logement familial.",
+   "mesures": [
+    "lisnard-nouvelle-energie-156"
+   ]
+  },
+  {
+   "sujet": "petite-enfance",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Assouplir les normes et inciter les entreprises à financer la garde",
+   "position": "Aligne les micro-crèches sur le régime des MAM et permet à la PMI d'autoriser une micro-crèche en entreprise en moins de six mois. Supprime le plafond du crédit d'impôt famille, relève à 7 000 € l'exonération de la participation de l'employeur à la garde, et revalorise les professionnels.",
+   "mesures": [
+    "retailleau-les-republicains-285",
+    "retailleau-les-republicains-286",
+    "retailleau-les-republicains-287",
+    "retailleau-les-republicains-288",
+    "retailleau-les-republicains-289",
+    "retailleau-les-republicains-683",
+    "retailleau-les-republicains-684"
+   ]
+  },
+  {
+   "sujet": "petite-enfance",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Crèches adaptées au handicap",
+   "position": "Crée davantage de places en crèches aménagées pour les tout-petits en situation de handicap, avec du personnel formé et des équipements adaptés.",
+   "mesures": [
+    "philippot-les-patriotes-058"
+   ]
+  },
+  {
+   "sujet": "petite-enfance",
+   "candidat": "asselineau-upr",
+   "valeur": "Plan de création de places de crèches",
+   "position": "Lance un « plan crèches » de 150 000 places en 5 ans, financé pour moitié par l'État et pour moitié par les collectivités (30 000 places par an).",
+   "mesures": [
+    "asselineau-upr-131"
+   ]
+  },
+  {
+   "sujet": "petite-enfance",
+   "candidat": "branco-les-ruches",
+   "valeur": "Service public et droit opposable à une place",
+   "position": "Instaure un droit opposable à la place en crèche et crée un réseau public de structures d'accueil de la petite enfance.",
+   "mesures": [
+    "branco-les-ruches-457",
+    "branco-les-ruches-559"
+   ]
+  },
+  {
+   "sujet": "petite-enfance",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Plus de modes de garde publics et d'aides",
+   "position": "Augmente très fortement les modes de garde publics et relève les aides à la garde des enfants.",
+   "mesures": [
+    "tinland-republique-citoyenne-168",
+    "tinland-republique-citoyenne-172"
+   ]
+  },
+  {
+   "sujet": "monoparentalite",
+   "candidat": "melenchon-lfi",
+   "valeur": "Statut ou carte famille monoparentale",
+   "position": "Crée un statut « famille monoparentale » ouvrant droit à des réductions dans les transports et les services publics. Déconjugalise et revalorise l'ASF.",
+   "mesures": [
+    "melenchon-lfi-410",
+    "melenchon-lfi-413"
+   ]
+  },
+  {
+   "sujet": "monoparentalite",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Statut ou carte famille monoparentale",
+   "position": "Instaure un statut de famille monoparentale ouvrant des droits dans l'accès à des modes de garde à horaires flexibles et incite à des tarifs avantageux. Soutient aussi ces familles via le Pass'Sport et le soutien scolaire gratuit.",
+   "mesures": [
+    "tondelier-les-ecologistes-482",
+    "tondelier-les-ecologistes-607"
+   ]
+  },
+  {
+   "sujet": "monoparentalite",
+   "candidat": "attal-renaissance",
+   "valeur": "Statut ou carte famille monoparentale",
+   "position": "Crée une carte « famille monoparentale » (transports, loisirs, culture, vacances, accès facilité à la garde) et un droit au répit pour les parents seuls, avec des heures de garde mobilisables en soirée, le week-end ou en urgence.",
+   "mesures": [
+    "attal-renaissance-069",
+    "attal-renaissance-098"
+   ]
+  },
+  {
+   "sujet": "monoparentalite",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Aide aux familles monoparentales via les Maisons de Vie",
+   "position": "Intègre parmi les missions des Maisons de Vie une aide aux familles monoparentales, notamment pour la garde.",
+   "mesures": [
+    "becht-sans-etiquette-282"
+   ]
+  },
+  {
+   "sujet": "separation-justice-familiale",
+   "candidat": "melenchon-lfi",
+   "valeur": "Défiscalisation des pensions et justice familiale plus rapide",
+   "position": "Défiscalise les pensions alimentaires et réduit les délais de la justice familiale.",
+   "mesures": [
+    "melenchon-lfi-411",
+    "melenchon-lfi-412"
+   ]
+  },
+  {
+   "sujet": "separation-justice-familiale",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Défiscalisation des pensions et justice familiale plus rapide",
+   "position": "Défiscalise les pensions alimentaires pour ceux qui les perçoivent et incite à la médiation familiale. Vise 3 à 6 mois de délai pour les décisions de justice familiale et regroupe les contentieux familiaux dans une même juridiction.",
+   "mesures": [
+    "tondelier-les-ecologistes-197",
+    "tondelier-les-ecologistes-491",
+    "tondelier-les-ecologistes-492",
+    "tondelier-les-ecologistes-493"
+   ]
+  },
+  {
+   "sujet": "separation-justice-familiale",
+   "candidat": "attal-renaissance",
+   "valeur": "Pension alimentaire versée automatiquement",
+   "position": "Verse automatiquement la pension alimentaire dès la séparation et la sort du revenu imposable du parent qui a la charge de l'enfant. Offre dans chaque CAF un accompagnement du parcours de séparation.",
+   "mesures": [
+    "attal-renaissance-036",
+    "attal-renaissance-083",
+    "attal-renaissance-128"
+   ]
+  },
+  {
+   "sujet": "separation-justice-familiale",
+   "candidat": "branco-les-ruches",
+   "valeur": "Réforme de la justice familiale et procédures gratuites",
+   "position": "Rend gratuites les procédures civiles courantes (divorce, conflit locatif). Réforme la justice aux affaires familiales : audiences enregistrées, formation dès l'ENM, appel devant une instance citoyenne.",
+   "mesures": [
+    "branco-les-ruches-174",
+    "branco-les-ruches-561"
+   ]
+  },
+  {
+   "sujet": "separation-justice-familiale",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Garde des animaux tranchée par le juge aux affaires familiales",
+   "position": "Donne compétence au juge aux affaires familiales pour statuer sur la garde des animaux de compagnie en cas de divorce ou séparation, avec maintien du lien et contribution aux frais.",
+   "mesures": [
+    "markovic-parti-animaliste-487"
+   ]
+  },
+  {
+   "sujet": "natalite-demographie",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Soutien à la natalité par les allocations",
+   "position": "Soutient la natalité par des allocations familiales dès le premier enfant, plafonnées au-delà du cinquième.",
+   "mesures": [
+    "becht-sans-etiquette-064"
+   ]
+  },
+  {
+   "sujet": "natalite-demographie",
+   "candidat": "le-pen-rn",
+   "valeur": "Prêt à taux zéro converti en subvention au 3e enfant",
+   "position": "Crée un prêt public à taux zéro transformé en subvention pour les couples qui ont un troisième enfant.",
+   "mesures": [
+    "le-pen-rn-047"
+   ]
+  },
+  {
+   "sujet": "natalite-demographie",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Études et consultations sur l'avenir démographique",
+   "position": "Lance des études puis des consultations sur l'avenir démographique pour dégager des orientations face au vieillissement et à la faible natalité.",
+   "mesures": [
+    "egger-solution-democratique-034"
+   ]
+  },
+  {
+   "sujet": "natalite-demographie",
+   "candidat": "rohou-mei",
+   "valeur": "Pas d'incitation à la natalité, population stabilisée",
+   "position": "Supprime les incitations financières à la natalité, sans préjudice des aides aux familles en difficulté. Vise une population stable (croît naturel nul, solde migratoire équilibré) et ne fait pas de la croissance démographique un objectif.",
+   "mesures": [
+    "rohou-mei-019",
+    "rohou-mei-021",
+    "rohou-mei-094"
+   ]
+  },
+  {
+   "sujet": "natalite-demographie",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Prime de naissance de 1000 €",
+   "position": "Verse une prime de 1000 € par naissance et veut réfléchir aux moyens de réguler la population tout en assurant le renouvellement des générations.",
+   "mesures": [
+    "tinland-republique-citoyenne-170",
+    "tinland-republique-citoyenne-173"
+   ]
+  },
+  {
+   "sujet": "pma-gpa-filiation",
+   "candidat": "melenchon-lfi",
+   "valeur": "PMA élargie, refus de la GPA",
+   "position": "Refuse la GPA et fait de la reconnaissance le mode de filiation par défaut. Renforce les moyens de la PMA, y compris pour les personnes trans, réforme le don de gamètes, crée une adoption sociale et un statut de beau-parent.",
+   "mesures": [
+    "melenchon-lfi-355",
+    "melenchon-lfi-414",
+    "melenchon-lfi-415",
+    "melenchon-lfi-416",
+    "melenchon-lfi-420"
+   ]
+  },
+  {
+   "sujet": "pma-gpa-filiation",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Filiation alignée pour les couples LGBTQIA+",
+   "position": "Aligne les droits de filiation des couples LGBTQIA+ sur ceux des couples hétérosexuels. Veut un règlement européen sur la reconnaissance transfrontalière des filiations et l'harmonisation des législations sur la PMA.",
+   "mesures": [
+    "glucksmann-place-publique-ps-306",
+    "glucksmann-place-publique-ps-308"
+   ]
+  },
+  {
+   "sujet": "pma-gpa-filiation",
+   "candidat": "roussel-pcf",
+   "valeur": "Opposition à la GPA",
+   "position": "S'oppose à la gestation pour autrui.",
+   "mesures": [
+    "roussel-pcf-011"
+   ]
+  },
+  {
+   "sujet": "pma-gpa-filiation",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "PMA accessible, filiation des enfants nés de GPA reconnue",
+   "position": "Fait de la PMA un droit accessible, y compris pour les personnes trans, et autorise la ROPA et les dons de sperme dirigés. Reconnaît les droits des enfants nés de GPA à l'étranger et garantit aux mineurs en questionnement de genre l'accès à l'accompagnement, aux soins et aux traitements de transition.",
+   "mesures": [
+    "tondelier-les-ecologistes-570",
+    "tondelier-les-ecologistes-571",
+    "tondelier-les-ecologistes-574",
+    "tondelier-les-ecologistes-577"
+   ]
+  },
+  {
+   "sujet": "pma-gpa-filiation",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Adoption assouplie",
+   "position": "Assouplit les critères de l'adoption.",
+   "mesures": [
+    "becht-sans-etiquette-066"
+   ]
+  },
+  {
+   "sujet": "pma-gpa-filiation",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Refus de la GPA et interdiction des transitions médicales des mineurs",
+   "position": "Refuse catégoriquement la GPA et interdit définitivement les transitions de genre médicales chez les mineurs, au profit d'un accompagnement psychologique.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-350",
+    "dupont-aignan-debout-la-france-351"
+   ]
+  },
+  {
+   "sujet": "pma-gpa-filiation",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Accélérer le plan Fertilité 2026 (PMA)",
+   "position": "Poursuit et accélère la mise en œuvre du plan Fertilité 2026 concernant la PMA.",
+   "mesures": [
+    "collovati-le-peuple-francais-056"
+   ]
+  },
+  {
+   "sujet": "pma-gpa-filiation",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Encadrement strict de la PMA et de la GPA, adoption facilitée",
+   "position": "Encadre strictement la PMA et la GPA et facilite grandement l'adoption sur le territoire sans attendre des années.",
+   "mesures": [
+    "tinland-republique-citoyenne-167",
+    "tinland-republique-citoyenne-171"
+   ]
+  },
+  {
+   "sujet": "gouvernance-protection-enfance",
+   "candidat": "melenchon-lfi",
+   "valeur": "Recentralisation de la protection de l'enfance par l'État",
+   "position": "Recentralise la protection de l'enfance avec plus de moyens, constitutionnalise la CIDE et crée un Code de l'enfance. Crée un contrôleur général des lieux de placement, ajoute 2 Md€ contre les violences faites aux enfants et prévoit un plan de rattrapage pour l'Outre-mer.",
+   "mesures": [
+    "melenchon-lfi-019",
+    "melenchon-lfi-358",
+    "melenchon-lfi-361",
+    "melenchon-lfi-362",
+    "melenchon-lfi-364",
+    "melenchon-lfi-367"
+   ]
+  },
+  {
+   "sujet": "gouvernance-protection-enfance",
+   "candidat": "bouamrane-ps-dissident",
+   "valeur": "Protection des enfants grande cause nationale",
+   "position": "Fait de la protection des enfants la grande cause nationale, contre la misère, la violence et l'abandon.",
+   "mesures": [
+    "bouamrane-ps-dissident-011"
+   ]
+  },
+  {
+   "sujet": "gouvernance-protection-enfance",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Co-pilotage État-départements avec contrôle indépendant",
+   "position": "Renforce le co-pilotage État-départements (objectifs territorialisés, financements ciblés) et instaure un contrôle indépendant des départements défaillants, avec aides ou sanctions.",
+   "mesures": [
+    "glucksmann-place-publique-ps-207",
+    "glucksmann-place-publique-ps-214"
+   ]
+  },
+  {
+   "sujet": "gouvernance-protection-enfance",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "1 Md€ supplémentaire pour les départements",
+   "position": "Ajoute 1 Md€ dès 2027 pour les départements : places d'accueil (0,4), éducateurs et assistants familiaux (0,4), accompagnement des jeunes majeurs (0,2).",
+   "mesures": [
+    "mikolajczak-equinoxe-059"
+   ]
+  },
+  {
+   "sujet": "gouvernance-protection-enfance",
+   "candidat": "roussel-pcf",
+   "valeur": "Service public unifié de la protection de l'enfance",
+   "position": "Inscrit la protection de l'enfance dans la Constitution et crée un service public unifié, 100 % public et gratuit, avec des moyens massifs.",
+   "mesures": [
+    "roussel-pcf-077",
+    "roussel-pcf-078"
+   ]
+  },
+  {
+   "sujet": "gouvernance-protection-enfance",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Ministère de l'Enfance et contrôle indépendant",
+   "position": "Crée un ministère de l'Enfance de plein exercice et un Contrôleur général des établissements sociaux et médico-sociaux. Réforme les ressources des départements avec un fonds de péréquation pour la protection de l'enfance et prévoit des institutions de protection à Mayotte.",
+   "mesures": [
+    "tondelier-les-ecologistes-201",
+    "tondelier-les-ecologistes-546",
+    "tondelier-les-ecologistes-552",
+    "tondelier-les-ecologistes-637"
+   ]
+  },
+  {
+   "sujet": "gouvernance-protection-enfance",
+   "candidat": "philippe-horizons",
+   "valeur": "Inspection nationale de l'enfance",
+   "position": "Crée une Inspection nationale de l'enfance qui contrôle tous les lieux accueillant des mineurs au moins tous les trois ans, avec pouvoir de fermeture.",
+   "mesures": [
+    "philippe-horizons-038"
+   ]
+  },
+  {
+   "sujet": "gouvernance-protection-enfance",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Recentralisation de la protection de l'enfance par l'État",
+   "position": "Refonde l'ASE autour de l'intérêt de l'enfant en retirant la compétence aux départements. L'État reprend la responsabilité, avec contrôles renforcés, inspections inopinées et suivi individuel.",
+   "mesures": [
+    "philippot-les-patriotes-041"
+   ]
+  },
+  {
+   "sujet": "gouvernance-protection-enfance",
+   "candidat": "branco-les-ruches",
+   "valeur": "Recentralisation de la protection de l'enfance par l'État",
+   "position": "Met fin à la départementalisation et place l'ASE sous tutelle de l'État, avec commissions citoyennes de contrôle et un préfet délégué par département. Crée un Code de l'enfance et fusionne les structures nationales.",
+   "mesures": [
+    "branco-les-ruches-540",
+    "branco-les-ruches-541",
+    "branco-les-ruches-543",
+    "branco-les-ruches-547",
+    "branco-les-ruches-548",
+    "branco-les-ruches-549",
+    "branco-les-ruches-550",
+    "branco-les-ruches-551",
+    "branco-les-ruches-554",
+    "branco-les-ruches-558",
+    "branco-les-ruches-560"
+   ]
+  },
+  {
+   "sujet": "gouvernance-protection-enfance",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Remise à plat de l'ASE",
+   "position": "Revoit le fonctionnement de l'ASE et les fonctions des acteurs (famille d'accueil, département, État).",
+   "mesures": [
+    "collovati-le-peuple-francais-049"
+   ]
+  },
+  {
+   "sujet": "placement-ase",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Moyens pour les mineurs LGBTI victimes de violences familiales",
+   "position": "Demande des moyens massifs dans les structures d'accueil pour les mineurs LGBTI victimes de violences familiales.",
+   "mesures": [
+    "kazib-revolution-permanente-095"
+   ]
+  },
+  {
+   "sujet": "placement-ase",
+   "candidat": "melenchon-lfi",
+   "valeur": "Fin des placements à l'hôtel et plan de places",
+   "position": "Met fin aux lieux de placement indignes (hôtels, campings, Airbnb) par un plan pluriannuel de recrutement et d'ouverture de places.",
+   "mesures": [
+    "melenchon-lfi-363"
+   ]
+  },
+  {
+   "sujet": "placement-ase",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Encadrement renforcé et protection de l'enfance sans profit",
+   "position": "Fixe un nombre maximal de mesures par professionnel de l'ASE et revalorise les travailleurs sociaux. Sort la protection de l'enfance de la logique de profit en réservant l'argent public aux structures sans but lucratif.",
+   "mesures": [
+    "glucksmann-place-publique-ps-209",
+    "glucksmann-place-publique-ps-210",
+    "glucksmann-place-publique-ps-211"
+   ]
+  },
+  {
+   "sujet": "placement-ase",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Fin des placements à l'hôtel et plan de places",
+   "position": "Fixe « zéro exception » pour l'hébergement en hôtel et prend en charge les enfants placés jusqu'à 25 ans. Crée un centre de santé par département avec bilan annuel et fixe des taux d'encadrement minimum.",
+   "mesures": [
+    "tondelier-les-ecologistes-543",
+    "tondelier-les-ecologistes-545",
+    "tondelier-les-ecologistes-548"
+   ]
+  },
+  {
+   "sujet": "placement-ase",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Contrôle renforcé du placement des enfants handicapés",
+   "position": "Renforce le contrôle du placement des enfants handicapés issus de milieux familiaux fragiles, avec un suivi fondé sur l'intérêt de l'enfant.",
+   "mesures": [
+    "philippot-les-patriotes-061"
+   ]
+  },
+  {
+   "sujet": "placement-ase",
+   "candidat": "branco-les-ruches",
+   "valeur": "Moins de placements, plus d'encadrement et de soins",
+   "position": "Réduit les placements au profit d'une intervention renforcée dans les familles et met l'ASE sous tutelle de l'État. Construit des foyers, fixe un taux d'encadrement maximal et garantit un avocat et des soins psy gratuits pour chaque enfant placé, avec prise en charge jusqu'à 25 ans.",
+   "mesures": [
+    "branco-les-ruches-183",
+    "branco-les-ruches-542",
+    "branco-les-ruches-543",
+    "branco-les-ruches-544",
+    "branco-les-ruches-545",
+    "branco-les-ruches-546",
+    "branco-les-ruches-547",
+    "branco-les-ruches-552",
+    "branco-les-ruches-553",
+    "branco-les-ruches-555",
+    "branco-les-ruches-557"
+   ]
+  },
+  {
+   "sujet": "placement-ase",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Gestion humaine des orphelins",
+   "position": "Veut une gestion humaine et efficace des orphelins au sein des DDASS.",
+   "mesures": [
+    "tinland-republique-citoyenne-218"
+   ]
+  },
+  {
+   "sujet": "sortie-ase",
+   "candidat": "melenchon-lfi",
+   "valeur": "Accompagnement jusqu'à 25 ans",
+   "position": "Accompagne socialement et financièrement jusqu'à 25 ans les jeunes sortant de l'ASE.",
+   "mesures": [
+    "melenchon-lfi-365"
+   ]
+  },
+  {
+   "sujet": "sortie-ase",
+   "candidat": "roussel-pcf",
+   "valeur": "Logement garanti et insertion",
+   "position": "Garantit aux jeunes de l'ASE un logement social et des parcours d'insertion, avec un droit au logement opposable garanti par l'État dès la majorité.",
+   "mesures": [
+    "roussel-pcf-259",
+    "roussel-pcf-260"
+   ]
+  },
+  {
+   "sujet": "sortie-ase",
+   "candidat": "ruffin-debout",
+   "valeur": "Bourses automatiques pour les jeunes de l'ASE",
+   "position": "Automatise le versement des bourses pour les jeunes de l'ASE qui étudient, au montant maximal du socle et du complément logement, soit 1 100 €.",
+   "mesures": [
+    "ruffin-debout-461"
+   ]
+  },
+  {
+   "sujet": "sortie-ase",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Accompagnement jusqu'à 25 ans",
+   "position": "Rend obligatoire la prise en charge jusqu'à 25 ans (APJM), garantit le versement du pécule et des allocations de rentrée à la majorité et abolit l'obligation alimentaire enfant-parent en cas de défaillance parentale.",
+   "mesures": [
+    "tondelier-les-ecologistes-543",
+    "tondelier-les-ecologistes-544"
+   ]
+  },
+  {
+   "sujet": "sortie-ase",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Accompagnement jusqu'à 25 ans",
+   "position": "Prolonge l'aide sociale à l'enfance jusqu'à 25 ans au lieu de 18 ans.",
+   "mesures": [
+    "becht-sans-etiquette-072"
+   ]
+  },
+  {
+   "sujet": "sortie-ase",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Accompagnement vers l'autonomie",
+   "position": "Garantit à chaque sortant de l'ASE un logement, un suivi éducatif et sanitaire et un parcours de formation ou d'insertion.",
+   "mesures": [
+    "philippot-les-patriotes-043"
+   ]
+  },
+  {
+   "sujet": "sortie-ase",
+   "candidat": "branco-les-ruches",
+   "valeur": "Accompagnement jusqu'à 25 ans",
+   "position": "Oblige à la prise en charge socio-économique des enfants placés jusqu'à 25 ans, notamment via des contrats jeune majeur.",
+   "mesures": [
+    "branco-les-ruches-544"
+   ]
+  },
+  {
+   "sujet": "prevention-violences-enfants",
+   "candidat": "melenchon-lfi",
+   "valeur": "Plan de prévention, repérage et soins",
+   "position": "Ajoute 2 Md€ contre les violences faites aux enfants et lance un plan fondé sur les préconisations de la Ciivise. Renforce le repérage et l'accès aux soins du psychotraumatisme, mène des campagnes de sensibilisation et forme tous les personnels scolaires et périscolaires.",
+   "mesures": [
+    "melenchon-lfi-019",
+    "melenchon-lfi-1218",
+    "melenchon-lfi-357",
+    "melenchon-lfi-368",
+    "melenchon-lfi-371",
+    "melenchon-lfi-547"
+   ]
+  },
+  {
+   "sujet": "prevention-violences-enfants",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Formation et contrôle des professionnels, signalement simplifié",
+   "position": "Contrôle et forme mieux les professionnels en contact avec l'enfance, la santé ou l'éducation et simplifie la chaîne de protection pour les signalements.",
+   "mesures": [
+    "glucksmann-place-publique-ps-213"
+   ]
+  },
+  {
+   "sujet": "prevention-violences-enfants",
+   "candidat": "roussel-pcf",
+   "valeur": "Loi intégrale",
+   "position": "Exige l'adoption d'une loi intégrale pour protéger les enfants et lutter contre les violences sexuelles et sexistes faites aux femmes.",
+   "mesures": [
+    "roussel-pcf-009"
+   ]
+  },
+  {
+   "sujet": "prevention-violences-enfants",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Repérage systématique et signalement clarifié",
+   "position": "Questionne systématiquement les professionnels des espaces d'accueil et clarifie l'obligation de signalement des médecins. Crée un fonds d'indemnisation pour les violences scolaires, soutient les maisons des familles et protège les enfants dans la culture (psychologue, coordinateur d'intimité).",
+   "mesures": [
+    "tondelier-les-ecologistes-344",
+    "tondelier-les-ecologistes-345",
+    "tondelier-les-ecologistes-486",
+    "tondelier-les-ecologistes-530",
+    "tondelier-les-ecologistes-531"
+   ]
+  },
+  {
+   "sujet": "prevention-violences-enfants",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Plan de prévention de la maltraitance et du harcèlement scolaire",
+   "position": "Lance un plan national : formation des personnels éducatifs, meilleure coordination école-police-justice et réponse rapide aux signalements.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-349"
+   ]
+  },
+  {
+   "sujet": "prevention-violences-enfants",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Jamais d'adulte seul avec un enfant, signalement obligatoire du moindre doute",
+   "position": "Impose sans attendre qu'aucun adulte ne reste seul hors de vue avec un enfant, avec des locaux transparents. Prévoit une formation annuelle obligatoire, un référent protection de l'enfance formé par école et structure, et l'obligation de signaler le moindre doute, le silence étant sanctionné.",
+   "mesures": [
+    "retailleau-les-republicains-493",
+    "retailleau-les-republicains-626",
+    "retailleau-les-republicains-627"
+   ]
+  },
+  {
+   "sujet": "prevention-violences-enfants",
+   "candidat": "asselineau-upr",
+   "valeur": "Suivi renforcé des signalements",
+   "position": "Renforce le suivi des signalements de violences et exige une enquête après tout signalement de violence physique ou sexuelle sur un enfant.",
+   "mesures": [
+    "asselineau-upr-132",
+    "asselineau-upr-179"
+   ]
+  },
+  {
+   "sujet": "prevention-violences-enfants",
+   "candidat": "branco-les-ruches",
+   "valeur": "Médecine scolaire, soins gratuits et réparation",
+   "position": "Crée une plateforme de médecine scolaire et une filière d'infirmières scolaires pour détecter les violences. Rend gratuite la prise en charge psy des victimes de violences sexuelles (cinq ans renouvelables), crée une commission de réparation et informe systématiquement sur le traitement des signalements.",
+   "mesures": [
+    "branco-les-ruches-516",
+    "branco-les-ruches-555",
+    "branco-les-ruches-556",
+    "branco-les-ruches-565"
+   ]
+  },
+  {
+   "sujet": "prevention-violences-enfants",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Formation des professionnels et lien violences sur enfants et animaux",
+   "position": "Forme enseignants et professionnels au repérage des mauvais traitements et des parents à risque, y compris le lien avec la violence envers les animaux. Crée un guichet unique pour les violences intrafamiliales et une base de données commune avec la protection animale.",
+   "mesures": [
+    "markovic-parti-animaliste-248",
+    "markovic-parti-animaliste-249",
+    "markovic-parti-animaliste-252",
+    "markovic-parti-animaliste-254",
+    "markovic-parti-animaliste-260"
+   ]
+  },
+  {
+   "sujet": "prevention-violences-enfants",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Lutte contre toutes les violences",
+   "position": "Lutte contre toutes les formes de violence, notamment envers les femmes, enfants, personnes âgées et animaux.",
+   "mesures": [
+    "tinland-republique-citoyenne-209"
+   ]
+  },
+  {
+   "sujet": "pedocriminalite-penal",
+   "candidat": "melenchon-lfi",
+   "valeur": "Prolongation de la prescription de la non-dénonciation",
+   "position": "Prolonge le délai de prescription du délit de non-dénonciation de violences sexuelles sur mineur.",
+   "mesures": [
+    "melenchon-lfi-366"
+   ]
+  },
+  {
+   "sujet": "pedocriminalite-penal",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Imprescriptibilité des crimes sur mineurs",
+   "position": "Inscrit l'imprescriptibilité des crimes sur mineurs dans la loi et reconnaît le crime d'inceste. Permet de suspendre l'autorité parentale de l'agresseur présumé pendant l'enquête, aligne les peines de non-dénonciation et lance un plan contre la prostitution juvénile.",
+   "mesures": [
+    "tondelier-les-ecologistes-533",
+    "tondelier-les-ecologistes-535",
+    "tondelier-les-ecologistes-536",
+    "tondelier-les-ecologistes-537",
+    "tondelier-les-ecologistes-538"
+   ]
+  },
+  {
+   "sujet": "pedocriminalite-penal",
+   "candidat": "attal-renaissance",
+   "valeur": "Imprescriptibilité des crimes sur mineurs",
+   "position": "Rend imprescriptibles les crimes sexuels sur mineurs, crée un parquet national de lutte contre la pédocriminalité et un service de renseignement spécialisé. Instaure la perpétuité réelle pour les prédateurs les plus dangereux, une surveillance renforcée et des premiers actes d'enquête sous 48 heures.",
+   "mesures": [
+    "attal-renaissance-049",
+    "attal-renaissance-115",
+    "attal-renaissance-129",
+    "attal-renaissance-130",
+    "attal-renaissance-131",
+    "attal-renaissance-157",
+    "attal-renaissance-169"
+   ]
+  },
+  {
+   "sujet": "pedocriminalite-penal",
+   "candidat": "philippe-horizons",
+   "valeur": "Imprescriptibilité des crimes sur mineurs",
+   "position": "Rend imprescriptibles les crimes sur mineurs et déclenche une mesure d'éloignement immédiate dès toute plainte. Durcit la responsabilité pénale des plateformes pour la pédopornographie et fait fermer les sites de proxénétisme en ligne.",
+   "mesures": [
+    "philippe-horizons-036",
+    "philippe-horizons-037",
+    "philippe-horizons-043",
+    "philippe-horizons-046"
+   ]
+  },
+  {
+   "sujet": "pedocriminalite-penal",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Liste nationale et interdiction d'exercer au contact d'enfants",
+   "position": "Inscrit sur une liste nationale et interdit définitivement d'exercer un métier au contact d'enfants toute personne condamnée pour violence sexuelle sur mineur.",
+   "mesures": [
+    "retailleau-les-republicains-494"
+   ]
+  },
+  {
+   "sujet": "pedocriminalite-penal",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Peines alourdies et castration chimique en cas de récidive",
+   "position": "Fait de la lutte contre la pédocriminalité une grande cause nationale, alourdit les peines et rend la castration chimique automatique en cas de récidive. Renforce les moyens de police et de justice et suspend à titre préventif toute personne visée par un signalement.",
+   "mesures": [
+    "philippot-les-patriotes-038",
+    "philippot-les-patriotes-039",
+    "philippot-les-patriotes-040",
+    "philippot-les-patriotes-042"
+   ]
+  },
+  {
+   "sujet": "pedocriminalite-penal",
+   "candidat": "branco-les-ruches",
+   "valeur": "Plan national et renseignement spécifique contre la pédocriminalité",
+   "position": "Adopte une politique nationale avec une filière de renseignement dédiée et une autorisation administrative pour les postes liés à l'enfance. Concentre la lutte contre le proxénétisme sur les filières mineurs, avec présomption de responsabilité pénale, étend Pharos aux violences pédocriminelles.",
+   "mesures": [
+    "branco-les-ruches-218",
+    "branco-les-ruches-563",
+    "branco-les-ruches-564",
+    "branco-les-ruches-566",
+    "branco-les-ruches-567"
+   ]
+  },
+  {
+   "sujet": "pedocriminalite-penal",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Imprescriptibilité des crimes et délits sexuels",
+   "position": "Instaure l'imprescriptibilité des crimes et délits sexuels et soutient un centre européen contre les abus sexuels sur enfants.",
+   "mesures": [
+    "markovic-parti-animaliste-259",
+    "markovic-parti-animaliste-265"
+   ]
+  },
+  {
+   "sujet": "pedocriminalite-penal",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Cellule spéciale indépendante contre la pédocriminalité",
+   "position": "Crée une cellule spéciale et indépendante contre la pédocriminalité et rouvre le dossier Zandvoort pour démanteler les réseaux.",
+   "mesures": [
+    "tinland-republique-citoyenne-217"
+   ]
+  },
+  {
+   "sujet": "controle-honorabilite",
+   "candidat": "melenchon-lfi",
+   "valeur": "Attestation d'honorabilité étendue",
+   "position": "Étend l'attestation d'honorabilité à toutes les personnes travaillant dans les établissements scolaires.",
+   "mesures": [
+    "melenchon-lfi-372"
+   ]
+  },
+  {
+   "sujet": "controle-honorabilite",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Meilleur contrôle et formation des professionnels",
+   "position": "Contrôle et forme mieux les professionnels en contact avec l'enfance, la santé ou l'éducation.",
+   "mesures": [
+    "glucksmann-place-publique-ps-213"
+   ]
+  },
+  {
+   "sujet": "controle-honorabilite",
+   "candidat": "ruffin-debout",
+   "valeur": "Encadrement renforcé des animateurs",
+   "position": "Renforce l'encadrement des animateurs par les équipes pédagogiques pour améliorer la qualité et prévenir les violences sexuelles.",
+   "mesures": [
+    "ruffin-debout-377"
+   ]
+  },
+  {
+   "sujet": "controle-honorabilite",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Attestation d'honorabilité étendue",
+   "position": "Étend l'attestation d'honorabilité à tous les professionnels en contact régulier avec des enfants (sport, culture, loisirs, associations). Étend le contrôle des antécédents judiciaires à tout candidat à une activité auprès d'enfants et crée un droit de visite inopiné des parlementaires.",
+   "mesures": [
+    "tondelier-les-ecologistes-532",
+    "tondelier-les-ecologistes-547"
+   ]
+  },
+  {
+   "sujet": "controle-honorabilite",
+   "candidat": "attal-renaissance",
+   "valeur": "Attestation d'honorabilité étendue",
+   "position": "Rend l'attestation d'honorabilité obligatoire pour tous les employeurs publics et privés au contact de mineurs, avant l'embauche, et permet aux parents de l'exiger pour une baby-sitter.",
+   "mesures": [
+    "attal-renaissance-047",
+    "attal-renaissance-048"
+   ]
+  },
+  {
+   "sujet": "controle-honorabilite",
+   "candidat": "philippe-horizons",
+   "valeur": "Certificats d'honorabilité, droit de savoir et inspection",
+   "position": "Crée un « droit de savoir » pour les parents (sur le modèle de la Sarah's law) et une Inspection nationale de l'enfance. Déploie les certificats d'honorabilité dans le périscolaire, forme les encadrants, impose un responsable formé à chaque temps périscolaire et publie le parcours des éducateurs.",
+   "mesures": [
+    "philippe-horizons-035",
+    "philippe-horizons-038",
+    "philippe-horizons-039",
+    "philippe-horizons-040",
+    "philippe-horizons-041",
+    "philippe-horizons-042"
+   ]
+  },
+  {
+   "sujet": "controle-honorabilite",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Contrôle systématique des antécédents",
+   "position": "Instaure un criblage systématique et continu de tout adulte approchant un enfant, sur le modèle du Disclosure and Barring Service britannique, avec signalement obligatoire des adultes écartés. Interdit définitivement d'exercer au contact d'enfants les personnes condamnées et impose la règle de ne jamais laisser un adulte seul hors de vue d'un enfant. Veut aussi prioriser le recrutement de femmes dans l'animation de la petite enfance.",
+   "mesures": [
+    "retailleau-les-republicains-490",
+    "retailleau-les-republicains-491",
+    "retailleau-les-republicains-492",
+    "retailleau-les-republicains-493",
+    "retailleau-les-republicains-494",
+    "retailleau-les-republicains-625",
+    "retailleau-les-republicains-626"
+   ]
+  },
+  {
+   "sujet": "controle-honorabilite",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Contrôle systématique des antécédents",
+   "position": "Contrôle systématiquement, avant l'embauche puis périodiquement, les antécédents judiciaires des adultes travaillant auprès des enfants, professionnels ou bénévoles.",
+   "mesures": [
+    "philippot-les-patriotes-044"
+   ]
+  },
+  {
+   "sujet": "controle-honorabilite",
+   "candidat": "branco-les-ruches",
+   "valeur": "Enquêtes de personnalité et autorisation administrative",
+   "position": "Crée un service d'enquête de personnalité rapide à la PJJ pour les personnes impliquées dans la protection de l'enfance. Impose une autorisation administrative renouvelable et des enquêtes étendues pour tout poste lié à l'enfance.",
+   "mesures": [
+    "branco-les-ruches-557",
+    "branco-les-ruches-563"
+   ]
+  },
+  {
+   "sujet": "justice-mineurs",
+   "candidat": "melenchon-lfi",
+   "valeur": "Primauté de l'éducatif (ordonnance de 1945)",
+   "position": "Revient sur l'alignement de la justice des mineurs sur celle des adultes, rétablit les principes de l'ordonnance de 1945 et dote la PJJ de moyens.",
+   "mesures": [
+    "melenchon-lfi-359"
+   ]
+  },
+  {
+   "sujet": "justice-mineurs",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Prévention par équipes mobiles",
+   "position": "Lance un programme d'intervention rapide contre la délinquance avec des équipes mobiles (éducateurs, médiateurs) dans les quartiers prioritaires.",
+   "mesures": [
+    "glucksmann-place-publique-ps-221"
+   ]
+  },
+  {
+   "sujet": "justice-mineurs",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Primauté de l'éducatif (ordonnance de 1945)",
+   "position": "Réaffirme la primauté de l'éducatif, maintient l'irresponsabilité pénale à 13 ans et abroge la loi Attal de 2025. Suspend 20 nouveaux CEF et transforme les 51 existants en centres d'insertion, avec plus d'encadrement et de prévention du trafic.",
+   "mesures": [
+    "tondelier-les-ecologistes-710",
+    "tondelier-les-ecologistes-711",
+    "tondelier-les-ecologistes-712",
+    "tondelier-les-ecologistes-779",
+    "tondelier-les-ecologistes-794"
+   ]
+  },
+  {
+   "sujet": "justice-mineurs",
+   "candidat": "attal-renaissance",
+   "valeur": "Comparution immédiate des mineurs récidivistes",
+   "position": "Instaure la comparution immédiate pour les mineurs récidivistes, quitte à faire évoluer la Constitution. Impose le traitement des procédures en moins de trois mois et développe TIG et sanctions éducatives.",
+   "mesures": [
+    "attal-renaissance-077",
+    "attal-renaissance-159",
+    "attal-renaissance-181"
+   ]
+  },
+  {
+   "sujet": "justice-mineurs",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Écoles de la dernière chance et centres de redressement",
+   "position": "Crée des écoles de la dernière chance (peine commuée en obligation de scolarité) et des centres de redressement encadrés par des militaires pour les délinquants les plus durs.",
+   "mesures": [
+    "becht-sans-etiquette-143",
+    "becht-sans-etiquette-157"
+   ]
+  },
+  {
+   "sujet": "justice-mineurs",
+   "candidat": "philippe-horizons",
+   "valeur": "Fin de l'excuse de minorité pour le narcotrafic",
+   "position": "Lève l'excuse de minorité et crée la comparution immédiate des mineurs pour les faits de narcotrafic. Ouvre des établissements de réinsertion et de soin pour les mineurs condamnés.",
+   "mesures": [
+    "philippe-horizons-017",
+    "philippe-horizons-018",
+    "philippe-horizons-019"
+   ]
+  },
+  {
+   "sujet": "justice-mineurs",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Majorité pénale à 16 ans",
+   "position": "Abroge l'ordonnance de 1945 et baisse la majorité pénale à 16 ans. Applique aux mineurs violents des mesures coercitives limitées dans le temps et renforce la police administrative (couvre-feu, responsabilité parentale).",
+   "mesures": [
+    "dupont-aignan-debout-la-france-283",
+    "dupont-aignan-debout-la-france-299",
+    "dupont-aignan-debout-la-france-419",
+    "dupont-aignan-debout-la-france-420"
+   ]
+  },
+  {
+   "sujet": "justice-mineurs",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Majorité pénale à 16 ans",
+   "position": "Abaisse la majorité pénale à 16 ans et inverse le principe de l'excuse de minorité dès 13 ans. Étend la comparution immédiate dès 13 ans pour les cas graves, généralise les TIG, crée des internats disciplinaires fermés et un délit d'instrumentalisation de mineur.",
+   "mesures": [
+    "lisnard-nouvelle-energie-176",
+    "lisnard-nouvelle-energie-177",
+    "lisnard-nouvelle-energie-178",
+    "lisnard-nouvelle-energie-179",
+    "lisnard-nouvelle-energie-180",
+    "lisnard-nouvelle-energie-181",
+    "lisnard-nouvelle-energie-191"
+   ]
+  },
+  {
+   "sujet": "justice-mineurs",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Majorité pénale à 15 ans",
+   "position": "Abaisse la majorité pénale à quinze ans en l'inscrivant dans la Constitution et réforme l'excuse de minorité par référendum (printemps 2028). Crée au moins un établissement disciplinaire par académie pour les élèves exclus à répétition.",
+   "mesures": [
+    "retailleau-les-republicains-481",
+    "retailleau-les-republicains-504",
+    "retailleau-les-republicains-513"
+   ]
+  },
+  {
+   "sujet": "justice-mineurs",
+   "candidat": "le-pen-rn",
+   "valeur": "Majorité pénale à 16 ans",
+   "position": "Abaisse la majorité pénale à 16 ans et ouvre la possibilité de comparution immédiate (programme antérieur).",
+   "mesures": [
+    "le-pen-rn-024"
+   ]
+  },
+  {
+   "sujet": "justice-mineurs",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Fin de l'excuse de minorité",
+   "position": "Met fin à l'excuse de minorité automatique, applicable seulement si le juge la motive, et juge comme un adulte le mineur auteur d'un acte grave. Juge et sanctionne de façon concomitante.",
+   "mesures": [
+    "philippot-les-patriotes-129",
+    "philippot-les-patriotes-130",
+    "philippot-les-patriotes-131"
+   ]
+  },
+  {
+   "sujet": "justice-mineurs",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Fin de l'excuse de minorité",
+   "position": "Met fin à l'excuse de minorité.",
+   "mesures": [
+    "zemmour-reconquete-032"
+   ]
+  },
+  {
+   "sujet": "responsabilite-parents",
+   "candidat": "attal-renaissance",
+   "valeur": "Parents responsables financièrement des dégradations",
+   "position": "Fait assumer aux parents les dégradations commises par leurs enfants, y compris le parent qui n'a pas la garde.",
+   "mesures": [
+    "attal-renaissance-182"
+   ]
+  },
+  {
+   "sujet": "responsabilite-parents",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Écoles des parents",
+   "position": "Crée des écoles des parents pour les familles défaillantes.",
+   "mesures": [
+    "becht-sans-etiquette-144"
+   ]
+  },
+  {
+   "sujet": "responsabilite-parents",
+   "candidat": "philippe-horizons",
+   "valeur": "Amende de responsabilisation scolaire",
+   "position": "Crée une amende de responsabilisation scolaire pour les parents d'enfants harceleurs, perturbateurs ou absentéistes et les parents violents, prononcée par le maire sur proposition de l'équipe éducative.",
+   "mesures": [
+    "philippe-horizons-117"
+   ]
+  },
+  {
+   "sujet": "responsabilite-parents",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Suspension des prestations familiales",
+   "position": "Suspend les aides sociales des familles de mineurs délinquants. Fait payer aux parents les amendes de leurs enfants mineurs et renforce la police administrative (responsabilité parentale, couvre-feu).",
+   "mesures": [
+    "dupont-aignan-debout-la-france-283",
+    "dupont-aignan-debout-la-france-284",
+    "dupont-aignan-debout-la-france-422"
+   ]
+  },
+  {
+   "sujet": "responsabilite-parents",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Suspension des prestations familiales",
+   "position": "Rend obligatoires dans les communes de plus de 5 000 habitants des conseils des droits et devoirs des familles, pouvant réduire ou suspendre les allocations. Permet la suspension du Revenu familial par la justice et impose un contrat d'engagement scolaire aux familles.",
+   "mesures": [
+    "retailleau-les-republicains-488",
+    "retailleau-les-republicains-489",
+    "retailleau-les-republicains-663"
+   ]
+  },
+  {
+   "sujet": "responsabilite-parents",
+   "candidat": "le-pen-rn",
+   "valeur": "Suspension des prestations familiales",
+   "position": "Suspend les allocations familiales des parents de mineurs criminels ou délinquants récidivistes coupables de défaillance (programme antérieur).",
+   "mesures": [
+    "le-pen-rn-008"
+   ]
+  },
+  {
+   "sujet": "responsabilite-parents",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Suspension des prestations familiales",
+   "position": "Conditionne les prestations sociales des parents de mineurs récidivistes : suspension des aides, révision du logement social, voire expulsion de la famille dans les cas les plus graves.",
+   "mesures": [
+    "philippot-les-patriotes-132"
+   ]
+  },
+  {
+   "sujet": "responsabilite-parents",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Perte de trimestres de retraite pour les parents défaillants",
+   "position": "Refuse tout bénéfice de trimestres aux parents défaillants dans l'éducation si l'enfant mineur commet un méfait.",
+   "mesures": [
+    "collovati-le-peuple-francais-086"
+   ]
+  },
+  {
+   "sujet": "immigration-familles-mna",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Défense du droit au regroupement familial",
+   "position": "Défend le droit au regroupement familial (programme antérieur).",
+   "mesures": [
+    "kazib-revolution-permanente-088"
+   ]
+  },
+  {
+   "sujet": "immigration-familles-mna",
+   "candidat": "melenchon-lfi",
+   "valeur": "Protection des mineurs étrangers comme des enfants",
+   "position": "Met fin aux violations des droits des enfants étrangers, fait respecter l'interdiction d'expulser des enfants et abolit l'enfermement des mineurs et des familles en rétention.",
+   "mesures": [
+    "melenchon-lfi-370"
+   ]
+  },
+  {
+   "sujet": "immigration-familles-mna",
+   "candidat": "roussel-pcf",
+   "valeur": "Protection des mineurs étrangers comme des enfants",
+   "position": "Applique la directive internationale des droits de l'Homme sur la mise à l'abri des mineurs migrants non accompagnés.",
+   "mesures": [
+    "roussel-pcf-083"
+   ]
+  },
+  {
+   "sujet": "immigration-familles-mna",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Protection des mineurs étrangers comme des enfants",
+   "position": "Garantit aux mineurs étrangers le même accès aux droits que les enfants français, avec présomption de minorité, mise à l'abri et interdiction des tests osseux. Donne un titre de séjour jusqu'à 25 ans aux anciens mineurs pris en charge, rend effectif le regroupement familial et régularise sur critères objectifs.",
+   "mesures": [
+    "tondelier-les-ecologistes-549",
+    "tondelier-les-ecologistes-550",
+    "tondelier-les-ecologistes-551",
+    "tondelier-les-ecologistes-755",
+    "tondelier-les-ecologistes-756"
+   ]
+  },
+  {
+   "sujet": "immigration-familles-mna",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Restreindre le regroupement familial",
+   "position": "Encadre les titres de vie familiale et limite le regroupement familial hors Union européenne.",
+   "mesures": [
+    "becht-sans-etiquette-185"
+   ]
+  },
+  {
+   "sujet": "immigration-familles-mna",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Renvoi des mineurs isolés dans leur pays",
+   "position": "Remet sans délai les mineurs isolés ou non accompagnés aux autorités de leur pays d'origine pour organiser leur retour auprès de leurs parents.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-381"
+   ]
+  },
+  {
+   "sujet": "immigration-familles-mna",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Restreindre le regroupement familial",
+   "position": "Conditionne le regroupement familial à des critères de ressources et des tests d'intégration et limite strictement les titres « vie privée et familiale ».",
+   "mesures": [
+    "lisnard-nouvelle-energie-201"
+   ]
+  },
+  {
+   "sujet": "immigration-familles-mna",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Diviser par deux le regroupement familial",
+   "position": "Divise par deux le regroupement familial dès 2027 à droit constant (1,5 Md€ d'économies) et le durcit par référendum (été 2028). Vérifie la minorité des MNA, reprend l'évaluation de l'âge par l'État et négocie des accords de raccompagnement.",
+   "mesures": [
+    "retailleau-les-republicains-042",
+    "retailleau-les-republicains-044",
+    "retailleau-les-republicains-516",
+    "retailleau-les-republicains-637"
+   ]
+  },
+  {
+   "sujet": "immigration-familles-mna",
+   "candidat": "le-pen-rn",
+   "valeur": "Restreindre le regroupement familial",
+   "position": "Restreint le regroupement familial par le durcissement des conditions (emploi stable, ressources précisément définies) (programme antérieur).",
+   "mesures": [
+    "le-pen-rn-013"
+   ]
+  },
+  {
+   "sujet": "immigration-familles-mna",
+   "candidat": "asselineau-upr",
+   "valeur": "Référendum sur le regroupement familial",
+   "position": "Soumet à référendum la politique de regroupement familial (mesure antérieure à la campagne).",
+   "mesures": [
+    "asselineau-upr-171"
+   ]
+  },
+  {
+   "sujet": "immigration-familles-mna",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Fin du regroupement familial",
+   "position": "Met fin au regroupement familial, suspendu dès la prise de fonctions.",
+   "mesures": [
+    "collovati-le-peuple-francais-032"
+   ]
+  },
+  {
+   "sujet": "numerique-enfants",
+   "candidat": "melenchon-lfi",
+   "valeur": "Interdire la publicité ciblant les enfants",
+   "position": "Interdit la publicité alimentaire sur tous les supports à destination des enfants et adolescents.",
+   "mesures": [
+    "melenchon-lfi-655"
+   ]
+  },
+  {
+   "sujet": "numerique-enfants",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Interdire les réseaux sociaux aux moins de 15 ans",
+   "position": "Interdit les réseaux sociaux aux moins de 15 ans et crée une Autorité indépendante de protection des mineurs en ligne (vérification d'âge, classification des contenus).",
+   "mesures": [
+    "glucksmann-place-publique-ps-046",
+    "glucksmann-place-publique-ps-047"
+   ]
+  },
+  {
+   "sujet": "numerique-enfants",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Autorisation parentale pour les compagnons IA",
+   "position": "Soumet à autorisation parentale l'usage des compagnons IA par les moins de 16 ans.",
+   "mesures": [
+    "mikolajczak-equinoxe-228"
+   ]
+  },
+  {
+   "sujet": "numerique-enfants",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Interdire la publicité ciblant les enfants",
+   "position": "Interdit la publicité ciblant les enfants, y compris via les influenceurs, et régule l'addictivité des plateformes. Recommande l'interdiction des écrans avant trois ans, les interdit à l'école avant six ans, et interdit les loot boxes et le profilage publicitaire des mineurs.",
+   "mesures": [
+    "tondelier-les-ecologistes-099",
+    "tondelier-les-ecologistes-254",
+    "tondelier-les-ecologistes-255",
+    "tondelier-les-ecologistes-368"
+   ]
+  },
+  {
+   "sujet": "numerique-enfants",
+   "candidat": "attal-renaissance",
+   "valeur": "Interdire les réseaux sociaux aux moins de 15 ans",
+   "position": "Interdit les réseaux sociaux aux moins de 15 ans.",
+   "mesures": [
+    "attal-renaissance-009"
+   ]
+  },
+  {
+   "sujet": "numerique-enfants",
+   "candidat": "philippe-horizons",
+   "valeur": "Interdire les réseaux sociaux aux moins de 15 ans",
+   "position": "Fait réécrire la loi d'interdiction des réseaux sociaux aux moins de 15 ans par un groupe transpartisan. Interdit strictement le téléphone de l'école au lycée, durcit la responsabilité des plateformes et défend une régulation européenne de l'IA.",
+   "mesures": [
+    "philippe-horizons-043",
+    "philippe-horizons-044",
+    "philippe-horizons-045",
+    "philippe-horizons-113",
+    "philippe-horizons-205",
+    "philippe-horizons-206"
+   ]
+  },
+  {
+   "sujet": "numerique-enfants",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Éducation au numérique et à l'IA",
+   "position": "Lance un plan national d'éducation au numérique et à l'IA pour informer parents et enfants des risques liés aux écrans, dès l'école primaire.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-352"
+   ]
+  },
+  {
+   "sujet": "numerique-enfants",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Zéro écran à l'école primaire et téléphone interdit",
+   "position": "Instaure zéro écran à l'école primaire et interdit le téléphone dans les établissements jusqu'à la fin du lycée. Recentre la CNIL sur la protection des mineurs et des familles.",
+   "mesures": [
+    "retailleau-les-republicains-365",
+    "retailleau-les-republicains-486",
+    "retailleau-les-republicains-487"
+   ]
+  },
+  {
+   "sujet": "numerique-enfants",
+   "candidat": "branco-les-ruches",
+   "valeur": "Interdire la publicité ciblant les enfants",
+   "position": "Interdit la publicité alimentaire sur tous les supports à destination des enfants et adolescents.",
+   "mesures": [
+    "branco-les-ruches-621"
+   ]
+  },
+  {
+   "sujet": "numerique-enfants",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Compagnons IA jugés non nécessaires pour les mineurs",
+   "position": "Ne juge pas nécessaires les compagnons IA pour les mineurs, en raison du risque de dépendance et de coupure d'avec la famille.",
+   "mesures": [
+    "collovati-le-peuple-francais-112"
+   ]
+  },
+  {
+   "sujet": "numerique-enfants",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Éducation au numérique et à l'IA",
+   "position": "Veut enseigner l'usage positif des réseaux sociaux, son positionnement sur le sujet restant à décider.",
+   "mesures": [
+    "legendre-a-nous-maintenant-085"
+   ]
+  },
+  {
+   "sujet": "numerique-enfants",
+   "candidat": "villepin-la-france-humaniste-NON-DECLARE",
+   "valeur": "Interdire la publicité ciblant les enfants",
+   "position": "Interdit par la loi toute publicité ciblant enfants et jeunes pour des aliments trop gras, salés ou sucrés.",
+   "mesures": [
+    "villepin-la-france-humaniste-NON-DECLARE-049"
+   ]
+  },
+  {
+   "sujet": "sante-enfants-jeunes",
+   "candidat": "melenchon-lfi",
+   "valeur": "Pédopsychiatrie renforcée et psychothérapie remboursée",
+   "position": "Ouvre au moins 360 lits de pédopsychiatrie dès le début du mandat et renforce secteur, CMP/CMPP et prévention périnatale. Rembourse à 100 % 12 séances de psychothérapie par an pour les moins de 26 ans et vise une jeunesse zéro tabac.",
+   "mesures": [
+    "melenchon-lfi-1168",
+    "melenchon-lfi-1210",
+    "melenchon-lfi-1211",
+    "melenchon-lfi-1215",
+    "melenchon-lfi-1216",
+    "melenchon-lfi-1218",
+    "melenchon-lfi-369",
+    "melenchon-lfi-378",
+    "melenchon-lfi-676",
+    "melenchon-lfi-688"
+   ]
+  },
+  {
+   "sujet": "sante-enfants-jeunes",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Dépistage précoce et renforcement de la santé mentale",
+   "position": "Fait de la santé mentale des jeunes une priorité nationale avec dépistage précoce et suivi continu, et forme et recrute plus de spécialistes.",
+   "mesures": [
+    "glucksmann-place-publique-ps-195",
+    "glucksmann-place-publique-ps-196"
+   ]
+  },
+  {
+   "sujet": "sante-enfants-jeunes",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Prévention en santé",
+   "position": "Développe massivement la prévention (cancers, obésité, santé mentale) par des plans d'éducation, d'incitation économique et d'action sur l'environnement.",
+   "mesures": [
+    "tondelier-les-ecologistes-407"
+   ]
+  },
+  {
+   "sujet": "sante-enfants-jeunes",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Dépistage précoce et renforcement de la santé mentale",
+   "position": "Met en place une stratégie nationale de santé mentale : dépistage précoce, accès simplifié aux soins, renforcement massif de la pédopsychiatrie.",
+   "mesures": [
+    "lisnard-nouvelle-energie-031"
+   ]
+  },
+  {
+   "sujet": "sante-enfants-jeunes",
+   "candidat": "branco-les-ruches",
+   "valeur": "Médecine scolaire et soins psy gratuits",
+   "position": "Crée une plateforme de médecine scolaire et une filière d'infirmières scolaires pour détecter violences et troubles. Garantit des soins psy gratuits aux enfants placés ou en mesure éducative et aux victimes de violences sexuelles.",
+   "mesures": [
+    "branco-les-ruches-516",
+    "branco-les-ruches-552",
+    "branco-les-ruches-565"
+   ]
+  },
+  {
+   "sujet": "sante-enfants-jeunes",
+   "candidat": "lassalle-resistons",
+   "valeur": "Repérage des troubles dès la maternelle",
+   "position": "Généralise le repérage des troubles dès l'entrée en maternelle (mesure antérieure).",
+   "mesures": [
+    "lassalle-resistons-052"
+   ]
+  },
+  {
+   "sujet": "sante-enfants-jeunes",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Interdiction de vendre tabac et alcool aux mineurs",
+   "position": "Interdit totalement la vente de tabac et d'alcool aux mineurs, avec fermeture immédiate des établissements fautifs et contrôles systématiques, et informe intensivement dès le plus jeune âge.",
+   "mesures": [
+    "tinland-republique-citoyenne-327",
+    "tinland-republique-citoyenne-328"
+   ]
+  },
+  {
+   "sujet": "sante-enfants-jeunes",
+   "candidat": "villepin-la-france-humaniste-NON-DECLARE",
+   "valeur": "Prévention, santé mentale accessible et baisse de la mortalité infantile",
+   "position": "Crée un parcours de prévention et de détection, ouvre des lieux d'accueil gratuits pour les jeunes, rend les soins de santé mentale accessibles et vise une baisse d'un tiers de la mortalité infantile.",
+   "mesures": [
+    "villepin-la-france-humaniste-NON-DECLARE-026",
+    "villepin-la-france-humaniste-NON-DECLARE-043",
+    "villepin-la-france-humaniste-NON-DECLARE-045"
+   ]
+  },
+  {
+   "sujet": "autonomie-financiere-jeunes",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Allocation d'autonomie pour les jeunes",
+   "position": "Propose un revenu étudiant au niveau du SMIC financé par le patronat et une allocation d'autonomie pour tous les jeunes dès 16 ans.",
+   "mesures": [
+    "kazib-revolution-permanente-005",
+    "kazib-revolution-permanente-094"
+   ]
+  },
+  {
+   "sujet": "autonomie-financiere-jeunes",
+   "candidat": "melenchon-lfi",
+   "valeur": "Allocation d'autonomie pour les jeunes",
+   "position": "Avance vers une garantie d'autonomie portant le revenu des jeunes détachés du foyer fiscal parental au-dessus du seuil de pauvreté (1 337 €/mois, 9,5 Md€). Étend la Sécurité sociale à l'autonomie de la jeunesse, rétablit le repas à 1 € au Crous et supprime la CVEC.",
+   "mesures": [
+    "melenchon-lfi-007",
+    "melenchon-lfi-061",
+    "melenchon-lfi-293",
+    "melenchon-lfi-374",
+    "melenchon-lfi-583"
+   ]
+  },
+  {
+   "sujet": "autonomie-financiere-jeunes",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Extension d'un minimum social aux jeunes",
+   "position": "Ouvre une conférence sociale pour aller vers un minimum social unique accessible à tous, y compris aux moins de 25 ans.",
+   "mesures": [
+    "glucksmann-place-publique-ps-201"
+   ]
+  },
+  {
+   "sujet": "autonomie-financiere-jeunes",
+   "candidat": "roussel-pcf",
+   "valeur": "Allocation d'autonomie pour les jeunes",
+   "position": "Garantit à chaque jeune un emploi, un vrai salaire et une allocation d'autonomie pendant les études, et aide au logement, à la formation et à la sécurisation du revenu.",
+   "mesures": [
+    "roussel-pcf-031",
+    "roussel-pcf-337"
+   ]
+  },
+  {
+   "sujet": "autonomie-financiere-jeunes",
+   "candidat": "ruffin-debout",
+   "valeur": "Extension d'un minimum social aux jeunes",
+   "position": "Verse aux jeunes ni en emploi ni en formation une garantie jeune universelle sans condition (RSA mensuel et accompagnement intensif). Élargit les bourses, porte la bourse maximale à 1 114 €/mois et automatise les bourses des jeunes de l'ASE.",
+   "mesures": [
+    "ruffin-debout-456",
+    "ruffin-debout-457",
+    "ruffin-debout-461",
+    "ruffin-debout-463"
+   ]
+  },
+  {
+   "sujet": "autonomie-financiere-jeunes",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Prêt étudiant garanti par l'État",
+   "position": "Généralise un prêt étudiant garanti par l'État d'environ 50 000 € sur cinq ans, à taux très réduit, remboursable sur 15 ans selon les revenus.",
+   "mesures": [
+    "becht-sans-etiquette-087"
+   ]
+  },
+  {
+   "sujet": "autonomie-financiere-jeunes",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Hausse des bourses",
+   "position": "Augmente le nombre d'étudiants boursiers français et réaffirme la gratuité de l'enseignement supérieur en freinant les frais annexes.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-077",
+    "dupont-aignan-debout-la-france-356"
+   ]
+  },
+  {
+   "sujet": "autonomie-financiere-jeunes",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Aucun revenu public avant 25 ans sans contrepartie",
+   "position": "Conditionne tout revenu public avant 25 ans à une formation, un travail ou un service, avec un recentrage de 5 Md€ finançant un revenu d'engagement, un sas de pré-apprentissage et une prime à l'embauche de 7 000 €.",
+   "mesures": [
+    "retailleau-les-republicains-040"
+   ]
+  },
+  {
+   "sujet": "autonomie-financiere-jeunes",
+   "candidat": "le-pen-rn",
+   "valeur": "Complément de revenu pour les étudiants salariés",
+   "position": "Verse aux étudiants français qui travaillent un complément de 20 % de leur salaire (30 % pour les boursiers), plafonné à 200 € (300 €), sous réserve de validation des semestres.",
+   "mesures": [
+    "le-pen-rn-100"
+   ]
+  },
+  {
+   "sujet": "autonomie-financiere-jeunes",
+   "candidat": "asselineau-upr",
+   "valeur": "Hausse des bourses",
+   "position": "Réévalue les bourses de 25 % sur le quinquennat pour lutter contre la précarité étudiante.",
+   "mesures": [
+    "asselineau-upr-133"
+   ]
+  },
+  {
+   "sujet": "autonomie-financiere-jeunes",
+   "candidat": "branco-les-ruches",
+   "valeur": "Extension d'un minimum social aux jeunes",
+   "position": "Étend le RSA aux jeunes dès 18 ans, sans condition de ressources mais avec dissociation du foyer fiscal familial. Rétablit la gratuité réelle des études universitaires.",
+   "mesures": [
+    "branco-les-ruches-306",
+    "branco-les-ruches-407"
+   ]
+  },
+  {
+   "sujet": "autonomie-financiere-jeunes",
+   "candidat": "lassalle-resistons",
+   "valeur": "Extension d'un minimum social aux jeunes",
+   "position": "Étend le RSA aux jeunes sur critères de revenus et/ou de formation. Propose aussi une dotation pour les étudiants et un prêt de 20 000 € à taux zéro garanti par l'État (mesures antérieures).",
+   "mesures": [
+    "lassalle-resistons-073",
+    "lassalle-resistons-106",
+    "lassalle-resistons-107"
+   ]
+  },
+  {
+   "sujet": "logement-jeunes",
+   "candidat": "melenchon-lfi",
+   "valeur": "Plan de construction de logements pour les jeunes",
+   "position": "Relance la construction de logements sociaux pour étudiants et jeunes travailleurs (30 000 par an) et favorise la rénovation de l'existant.",
+   "mesures": [
+    "melenchon-lfi-375"
+   ]
+  },
+  {
+   "sujet": "logement-jeunes",
+   "candidat": "roussel-pcf",
+   "valeur": "Plan de construction de logements pour les jeunes",
+   "position": "Crée un plan de foyers de jeunes travailleurs cofinancé par l'État et Action Logement. Porte le parc Crous à au moins 700 000 places et aide prioritairement au logement les plus modestes.",
+   "mesures": [
+    "roussel-pcf-252",
+    "roussel-pcf-258",
+    "roussel-pcf-337"
+   ]
+  },
+  {
+   "sujet": "logement-jeunes",
+   "candidat": "ruffin-debout",
+   "valeur": "Plan de construction de logements pour les jeunes",
+   "position": "Produit 200 000 logements publics par an dont 40 000 pour étudiants et jeunes travailleurs. Lance un plan de 200 000 places à prix encadrés d'ici 2032 (150 000 étudiants, 50 000 jeunes actifs).",
+   "mesures": [
+    "ruffin-debout-257",
+    "ruffin-debout-258"
+   ]
+  },
+  {
+   "sujet": "logement-jeunes",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Plan de construction de logements pour les jeunes",
+   "position": "Construit 150 000 places en logements étudiants et foyers de jeunes travailleurs sur le quinquennat et rénove les anciens.",
+   "mesures": [
+    "tondelier-les-ecologistes-504"
+   ]
+  },
+  {
+   "sujet": "logement-jeunes",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Logement intergénérationnel et abordable pour étudiants",
+   "position": "Développe une offre abordable pour les étudiants en valorisant le foncier public et incite à la construction d'immeubles intergénérationnels.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-456",
+    "dupont-aignan-debout-la-france-461"
+   ]
+  },
+  {
+   "sujet": "logement-jeunes",
+   "candidat": "lassalle-resistons",
+   "valeur": "Logement intergénérationnel et abordable pour étudiants",
+   "position": "Développe les logements intergénérationnels (heures auprès de personnes âgées contre loyers préférentiels) et augmente les APL, notamment pour les jeunes (mesures antérieures).",
+   "mesures": [
+    "lassalle-resistons-111",
+    "lassalle-resistons-118"
+   ]
+  },
+  {
+   "sujet": "emploi-formation-jeunes",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Loisirs, bourses et CDI par réduction du temps de travail",
+   "position": "Pour les jeunes des quartiers : centres de loisirs, bourses d'études et CDI via la réduction du temps de travail avec hausse des salaires (mesure antérieure).",
+   "mesures": [
+    "kazib-revolution-permanente-079"
+   ]
+  },
+  {
+   "sujet": "emploi-formation-jeunes",
+   "candidat": "melenchon-lfi",
+   "valeur": "Emploi garanti pour les jeunes",
+   "position": "Crée un « emploi spécifique jeune » de cinq ans dans le non-marchand et le public pour éliminer le chômage des jeunes. Revalorise la rémunération des apprentis et alternants, intègre stages et apprentissage dans la Sécurité sociale professionnelle et lutte contre la précarité étudiante.",
+   "mesures": [
+    "melenchon-lfi-248",
+    "melenchon-lfi-350",
+    "melenchon-lfi-376",
+    "melenchon-lfi-377"
+   ]
+  },
+  {
+   "sujet": "emploi-formation-jeunes",
+   "candidat": "bouamrane-ps-dissident",
+   "valeur": "Formation menant à un emploi choisi",
+   "position": "Permet à chaque jeune d'accéder à une formation menant à un emploi choisi et non subi.",
+   "mesures": [
+    "bouamrane-ps-dissident-006"
+   ]
+  },
+  {
+   "sujet": "emploi-formation-jeunes",
+   "candidat": "roussel-pcf",
+   "valeur": "Emploi garanti pour les jeunes",
+   "position": "Garantit un emploi, un vrai salaire et une allocation d'autonomie pendant les études à chaque jeune.",
+   "mesures": [
+    "roussel-pcf-031"
+   ]
+  },
+  {
+   "sujet": "emploi-formation-jeunes",
+   "candidat": "ruffin-debout",
+   "valeur": "Emploi garanti pour les jeunes",
+   "position": "Crée une garantie d'emploi civique rémunérée au moins au Smic avec cotisations retraite. Lutte contre la précarité (intérim, CDI comme règle) et renforce les contrôles de sécurité, en abrogeant le décret Rebsamen de 2015.",
+   "mesures": [
+    "ruffin-debout-017",
+    "ruffin-debout-455",
+    "ruffin-debout-468",
+    "ruffin-debout-470",
+    "ruffin-debout-471"
+   ]
+  },
+  {
+   "sujet": "emploi-formation-jeunes",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Stages rémunérés et lutte contre le décrochage",
+   "position": "Crée une banque des stages et alternances, rémunère les stages quelle que soit la durée et les alternants de plus de deux ans au Smic. Soutient écoles de la deuxième chance et EPIDE et facilite la reprise d'études.",
+   "mesures": [
+    "tondelier-les-ecologistes-297",
+    "tondelier-les-ecologistes-501",
+    "tondelier-les-ecologistes-502"
+   ]
+  },
+  {
+   "sujet": "emploi-formation-jeunes",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Zéro jeune sans formation d'avenir",
+   "position": "Propose à chaque jeune sans diplôme une formation qualifiante avec emploi à la clé et un crédit d'études. Exonère de charges patronales pendant trois mois le premier CDI d'un jeune de moins de 26 ans.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-023",
+    "dupont-aignan-debout-la-france-032",
+    "dupont-aignan-debout-la-france-075"
+   ]
+  },
+  {
+   "sujet": "emploi-formation-jeunes",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Pré-apprentissage et parcours obligatoire pour les décrocheurs",
+   "position": "Instaure un pré-apprentissage obligatoire de six à douze mois pour les décrocheurs, avec revenu d'engagement de 500 € conditionné. Garantit qu'aucun jeune ne reste plus de 45 jours sans solution, fait des missions locales le pivot du dispositif et réserve les postes aux jeunes avant tout visa de travail. Réduit de 1,0 Md€ contrats aidés, service civique et SNU.",
+   "mesures": [
+    "retailleau-les-republicains-015",
+    "retailleau-les-republicains-040",
+    "retailleau-les-republicains-151",
+    "retailleau-les-republicains-152",
+    "retailleau-les-republicains-596",
+    "retailleau-les-republicains-597",
+    "retailleau-les-republicains-598",
+    "retailleau-les-republicains-599",
+    "retailleau-les-republicains-701"
+   ]
+  },
+  {
+   "sujet": "emploi-formation-jeunes",
+   "candidat": "le-pen-rn",
+   "valeur": "Chèque apprentissage et exonération fiscale des jeunes",
+   "position": "Pérennise l'apprentissage avec un chèque (5 700 € ou 8 000 €) partagé entre jeunes et entreprises. Supprime l'impôt sur le revenu des moins de 30 ans et exonère d'IS pendant 5 ans leurs entreprises créées.",
+   "mesures": [
+    "le-pen-rn-079",
+    "le-pen-rn-091",
+    "le-pen-rn-094"
+   ]
+  },
+  {
+   "sujet": "emploi-formation-jeunes",
+   "candidat": "branco-les-ruches",
+   "valeur": "Objectif de hausse du taux d'emploi des jeunes",
+   "position": "Fixe un objectif d'augmentation de 10 % du taux d'emploi des 15-24 ans.",
+   "mesures": [
+    "branco-les-ruches-331"
+   ]
+  },
+  {
+   "sujet": "emploi-formation-jeunes",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Plan d'investissement pour l'emploi des jeunes",
+   "position": "Lance un grand plan d'investissement pour l'emploi des jeunes via la valorisation de l'apprentissage, l'immersion en entreprise et la formation professionnelle.",
+   "mesures": [
+    "tinland-republique-citoyenne-211"
+   ]
+  },
+  {
+   "sujet": "service-national",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Refus du SNU et de la militarisation",
+   "position": "Refuse le SNU et la militarisation des écoles et des facs.",
+   "mesures": [
+    "kazib-revolution-permanente-030"
+   ]
+  },
+  {
+   "sujet": "service-national",
+   "candidat": "melenchon-lfi",
+   "valeur": "Service national obligatoire",
+   "position": "Instaure une conscription citoyenne écologique obligatoire de neuf mois avant 25 ans, rémunérée au SMIC revalorisé, avec formation militaire initiale et objection de conscience. Offre à chaque jeune bilan de santé, remise à niveau et permis de conduire.",
+   "mesures": [
+    "melenchon-lfi-379",
+    "melenchon-lfi-592"
+   ]
+  },
+  {
+   "sujet": "service-national",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Rite de passage républicain à la majorité",
+   "position": "Veut recréer un rite de passage républicain et universel autour de la majorité pour remplacer le service militaire.",
+   "mesures": [
+    "glucksmann-place-publique-ps-288"
+   ]
+  },
+  {
+   "sujet": "service-national",
+   "candidat": "roussel-pcf",
+   "valeur": "Refus du SNU et de la militarisation",
+   "position": "Refuse la militarisation de la jeunesse et défend une économie de paix.",
+   "mesures": [
+    "roussel-pcf-064"
+   ]
+  },
+  {
+   "sujet": "service-national",
+   "candidat": "ruffin-debout",
+   "valeur": "Service civique volontaire",
+   "position": "Met en place une garantie d'emploi civique pour les jeunes qui le souhaitent, rémunérée au moins au Smic avec cotisations retraite, dans des missions non marchandes.",
+   "mesures": [
+    "ruffin-debout-455"
+   ]
+  },
+  {
+   "sujet": "service-national",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Service civique volontaire",
+   "position": "Accroît le nombre de services civiques volontaires, renforce la formation et revalorise l'indemnité.",
+   "mesures": [
+    "tondelier-les-ecologistes-503"
+   ]
+  },
+  {
+   "sujet": "service-national",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Engagement citoyen de 10 mois au cours de la vie active",
+   "position": "Crée, à côté du service militaire volontaire, un engagement citoyen de 10 mois par Français au cours de sa vie active (armées, gendarmerie, police, pompiers ou sécurité civile).",
+   "mesures": [
+    "becht-sans-etiquette-234"
+   ]
+  },
+  {
+   "sujet": "service-national",
+   "candidat": "philippe-horizons",
+   "valeur": "Service national obligatoire",
+   "position": "Rétablit un service national obligatoire avec choix entre option militaire et plusieurs options civiles.",
+   "mesures": [
+    "philippe-horizons-071"
+   ]
+  },
+  {
+   "sujet": "service-national",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Service national obligatoire",
+   "position": "Rétablit un service civique obligatoire de 3 mois avec passage du permis de conduire, et une option militaire d'un an suivie de la réserve.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-062"
+   ]
+  },
+  {
+   "sujet": "service-national",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Réduction des dépenses du SNU et du service civique",
+   "position": "Réduit les dépenses d'emploi et jeunesse (contrats aidés, service civique, SNU) pour 1,0 Md€ d'économies.",
+   "mesures": [
+    "retailleau-les-republicains-015"
+   ]
+  },
+  {
+   "sujet": "service-national",
+   "candidat": "le-pen-rn",
+   "valeur": "Service volontaire",
+   "position": "Expérimente un Service national volontaire du patrimoine pour restaurer et protéger le patrimoine bâti et naturel (mesure antérieure).",
+   "mesures": [
+    "le-pen-rn-059"
+   ]
+  },
+  {
+   "sujet": "service-national",
+   "candidat": "branco-les-ruches",
+   "valeur": "Service national obligatoire",
+   "position": "Instaure un service d'État annuel, civil et militaire, universel, soumis à référendum, avec réserves obligatoires (durées variables selon les pages du programme).",
+   "mesures": [
+    "branco-les-ruches-039"
+   ]
+  },
+  {
+   "sujet": "service-national",
+   "candidat": "lassalle-resistons",
+   "valeur": "Service national obligatoire",
+   "position": "Crée un Service national universel, militaire ou civil, ouvert aux jeunes majeurs, du 15 septembre au 15 juin, avec formation et droits sociaux (mesure antérieure).",
+   "mesures": [
+    "lassalle-resistons-001"
+   ]
+  },
+  {
+   "sujet": "service-national",
+   "candidat": "rohou-mei",
+   "valeur": "Service national obligatoire",
+   "position": "Met en place un service civil de proximité de six mois, pour filles et garçons entre 16 et 25 ans, sans dérogation, dans des institutions publiques.",
+   "mesures": [
+    "rohou-mei-006"
+   ]
+  },
+  {
+   "sujet": "service-national",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Service volontaire",
+   "position": "Crée un service militaire civil non obligatoire de 6 mois minimum pour rompre avec la professionnalisation du métier.",
+   "mesures": [
+    "tinland-republique-citoyenne-254"
+   ]
+  },
+  {
+   "sujet": "citoyennete-jeunes",
+   "candidat": "melenchon-lfi",
+   "valeur": "Participation des enfants et des jeunes",
+   "position": "Permet aux enfants de pratiquer la démocratie dans leurs établissements et de faire entendre leur parole. Favorise l'accès des jeunes aux responsabilités associatives.",
+   "mesures": [
+    "melenchon-lfi-1125",
+    "melenchon-lfi-360"
+   ]
+  },
+  {
+   "sujet": "citoyennete-jeunes",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Droit de vote à 16 ans",
+   "position": "Ouvre le droit de vote à 16 ans et refonde la démocratie scolaire par un Acte III de la Vie Lycéenne et Collégienne.",
+   "mesures": [
+    "glucksmann-place-publique-ps-166",
+    "glucksmann-place-publique-ps-266"
+   ]
+  },
+  {
+   "sujet": "citoyennete-jeunes",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Soutien au tissu associatif",
+   "position": "Soutient le tissu associatif via la valorisation du bénévolat, du service civique et du volontariat.",
+   "mesures": [
+    "mikolajczak-equinoxe-224"
+   ]
+  },
+  {
+   "sujet": "citoyennete-jeunes",
+   "candidat": "ruffin-debout",
+   "valeur": "Droit de vote à 16 ans",
+   "position": "Abaisse le droit de vote à 16 ans pour toutes les élections avec un renforcement de la citoyenneté. Crée une Assemblée des Jeunesses de 577 membres de 16 à 25 ans tirés au sort, consultée sur les lois.",
+   "mesures": [
+    "ruffin-debout-483",
+    "ruffin-debout-486"
+   ]
+  },
+  {
+   "sujet": "citoyennete-jeunes",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Droit de vote à 16 ans",
+   "position": "Ouvre le droit de vote à 16 ans et transforme l'enseignement moral et civique en enseignement civique, professionnel et politique.",
+   "mesures": [
+    "tondelier-les-ecologistes-505"
+   ]
+  },
+  {
+   "sujet": "pilotage-politique-jeunesse",
+   "candidat": "melenchon-lfi",
+   "valeur": "Office pour l'autonomie des jeunes",
+   "position": "Crée un office pour l'autonomie des jeunes afin de donner une direction claire aux politiques de jeunesse, aujourd'hui dispersées entre 28 administrations.",
+   "mesures": [
+    "melenchon-lfi-373"
+   ]
+  },
+  {
+   "sujet": "pilotage-politique-jeunesse",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Guichet unique d'accès aux droits des jeunes",
+   "position": "Crée des guichets uniques jeunesse dans chaque territoire, avec un accompagnement gratuit et coordonné (emploi, logement, santé, droits).",
+   "mesures": [
+    "glucksmann-place-publique-ps-148"
+   ]
+  },
+  {
+   "sujet": "pilotage-politique-jeunesse",
+   "candidat": "ruffin-debout",
+   "valeur": "Guichet unique d'accès aux droits des jeunes",
+   "position": "Garantit un lieu de référence pour l'accès aux droits à moins de 20 km, ouvert jusqu'à 20 h. Assure une réponse avec au plus trois interlocuteurs en trois semaines maximum.",
+   "mesures": [
+    "ruffin-debout-487",
+    "ruffin-debout-488"
+   ]
+  },
+  {
+   "sujet": "pilotage-politique-jeunesse",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Plan de 1 Md€ par an pour la jeunesse",
+   "position": "Consacre 1 milliard d'euros par an à former les jeunes et à permettre leur bien-être.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-074"
+   ]
+  },
+  {
+   "sujet": "pilotage-politique-jeunesse",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Missions locales pivot unique",
+   "position": "Fait des missions locales le pivot unique du dispositif, sous la responsabilité des régions. Garantit par un dossier numérique unique qu'aucun jeune ne reste plus de 45 jours sans solution après le brevet.",
+   "mesures": [
+    "retailleau-les-republicains-597",
+    "retailleau-les-republicains-598"
+   ]
+  },
+  {
+   "sujet": "pilotage-politique-jeunesse",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Maintien des missions locales, MJC et centres sociaux",
+   "position": "Maintient et développe missions locales, MJC et centres sociaux sur tout le territoire.",
+   "mesures": [
+    "tinland-republique-citoyenne-382"
+   ]
+  },
+  {
+   "sujet": "pilotage-politique-jeunesse",
+   "candidat": "villepin-la-france-humaniste-NON-DECLARE",
+   "valeur": "Pacte pluriannuel pour la jeunesse",
+   "position": "Conclut un pacte pluriannuel pour l'emploi, le logement, la santé mentale et les droits civiques des jeunes.",
+   "mesures": [
+    "villepin-la-france-humaniste-NON-DECLARE-015"
+   ]
+  },
+  {
+   "sujet": "loisirs-vacances-sport-culture",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Centres de loisirs pour les jeunes des quartiers",
+   "position": "Veut de véritables centres de loisirs pour les jeunes des quartiers, avec bourses et CDI (mesure antérieure).",
+   "mesures": [
+    "kazib-revolution-permanente-079"
+   ]
+  },
+  {
+   "sujet": "loisirs-vacances-sport-culture",
+   "candidat": "melenchon-lfi",
+   "valeur": "Espaces jeunesse de proximité",
+   "position": "Crée ou rénove des espaces jeunesse de proximité (maisons des jeunes, foyers ruraux, auberges de jeunesse) avec des animateurs dédiés et des horaires adaptés.",
+   "mesures": [
+    "melenchon-lfi-1124"
+   ]
+  },
+  {
+   "sujet": "loisirs-vacances-sport-culture",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Droit aux vacances pour tous les enfants",
+   "position": "Crée un passeport pour l'émancipation citoyenne permettant à tous les enfants de partir en séjours au cours de la scolarité (classes découvertes, colonies, séjours dans l'UE).",
+   "mesures": [
+    "glucksmann-place-publique-ps-287"
+   ]
+  },
+  {
+   "sujet": "loisirs-vacances-sport-culture",
+   "candidat": "roussel-pcf",
+   "valeur": "Droit aux vacances pour tous les enfants",
+   "position": "Défend le droit aux vacances pour tous, avec billet de train bon marché et colonie de vacances pour les enfants.",
+   "mesures": [
+    "roussel-pcf-038"
+   ]
+  },
+  {
+   "sujet": "loisirs-vacances-sport-culture",
+   "candidat": "ruffin-debout",
+   "valeur": "Droit aux vacances pour tous les enfants",
+   "position": "Instaure un premier départ collectif automatique en colo financé pendant la scolarité et un guichet unique des aides aux vacances. Rend le BAFA gratuit, finance l'embauche d'animateurs, double les postes FONJEP, prend en charge la moitié des licences et abaisse l'encadrement périscolaire à 1 animateur pour 10 enfants.",
+   "mesures": [
+    "ruffin-debout-073",
+    "ruffin-debout-082",
+    "ruffin-debout-083",
+    "ruffin-debout-084",
+    "ruffin-debout-087",
+    "ruffin-debout-088",
+    "ruffin-debout-089",
+    "ruffin-debout-090",
+    "ruffin-debout-098",
+    "ruffin-debout-103",
+    "ruffin-debout-372",
+    "ruffin-debout-376"
+   ]
+  },
+  {
+   "sujet": "loisirs-vacances-sport-culture",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Droit aux vacances pour tous les enfants",
+   "position": "Reconnaît le droit à une semaine de vacances par an pour tous les enfants en élargissant le Pass Colo. Renforce le Pass Sport en réintégrant les 6-13 ans, avec 10 à 100 % de licences subventionnées.",
+   "mesures": [
+    "tondelier-les-ecologistes-371",
+    "tondelier-les-ecologistes-470"
+   ]
+  },
+  {
+   "sujet": "loisirs-vacances-sport-culture",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Périscolaire quasi gratuit",
+   "position": "Rend le périscolaire quasi gratuit, animé par des bénévoles formés, simplifie les normes des activités de jeunesse et soutient écoles de musique, danse et conservatoires.",
+   "mesures": [
+    "becht-sans-etiquette-068",
+    "becht-sans-etiquette-145",
+    "becht-sans-etiquette-312"
+   ]
+  },
+  {
+   "sujet": "loisirs-vacances-sport-culture",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Pass'Sport pour tous et plan piscine",
+   "position": "Crée un pass'Sport pour tous les 6-18 ans et déploie un plan piscine à 1 €.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-076",
+    "dupont-aignan-debout-la-france-083"
+   ]
+  },
+  {
+   "sujet": "loisirs-vacances-sport-culture",
+   "candidat": "asselineau-upr",
+   "valeur": "Cours de sport dans les installations scolaires",
+   "position": "Met à disposition des cours de sport pour enfants et adolescents dans les installations des établissements scolaires hors temps d'enseignement (mesure antérieure).",
+   "mesures": [
+    "asselineau-upr-135"
+   ]
+  },
+  {
+   "sujet": "loisirs-vacances-sport-culture",
+   "candidat": "branco-les-ruches",
+   "valeur": "Municipaliser les aides, supprimer le Pass culture",
+   "position": "Municipalise les VACAF, ALSH et aides BAFA, supprime le Pass culture et crée un dispositif El Sistema national à la place de Démos.",
+   "mesures": [
+    "branco-les-ruches-315",
+    "branco-les-ruches-645",
+    "branco-les-ruches-654"
+   ]
+  },
+  {
+   "sujet": "loisirs-vacances-sport-culture",
+   "candidat": "lassalle-resistons",
+   "valeur": "Séjours scolaires aidés et périscolaire",
+   "position": "Instaure des voyages linguistiques et séjours à la montagne ou à la campagne avec 500 € d'aide par élève et par an, et encourage les temps d'activités périscolaires (mesures antérieures).",
+   "mesures": [
+    "lassalle-resistons-050",
+    "lassalle-resistons-109"
+   ]
+  },
+  {
+   "sujet": "ecole-scolarite",
+   "candidat": "melenchon-lfi",
+   "valeur": "Gratuité de l'école publique",
+   "position": "Assure la gratuité réelle de l'éducation publique (cantine, transport, périscolaire, manuels, fournitures) et étend la scolarité obligatoire à 18 ans. Renforce la vie scolaire et les personnels sociaux et de santé contre le harcèlement et crée un statut de parents d'élèves délégués.",
+   "mesures": [
+    "melenchon-lfi-014",
+    "melenchon-lfi-525",
+    "melenchon-lfi-527",
+    "melenchon-lfi-540",
+    "melenchon-lfi-546",
+    "melenchon-lfi-558",
+    "melenchon-lfi-568"
+   ]
+  },
+  {
+   "sujet": "ecole-scolarite",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Mobilité quotidienne à l'école",
+   "position": "Intègre la mobilité quotidienne à l'école maternelle et primaire pour que les enfants ne restent plus assis presque toute la journée.",
+   "mesures": [
+    "mikolajczak-equinoxe-207"
+   ]
+  },
+  {
+   "sujet": "ecole-scolarite",
+   "candidat": "roussel-pcf",
+   "valeur": "Scolarité obligatoire jusqu'à 18 ans",
+   "position": "Rend l'école obligatoire jusqu'à 18 ans.",
+   "mesures": [
+    "roussel-pcf-136"
+   ]
+  },
+  {
+   "sujet": "ecole-scolarite",
+   "candidat": "ruffin-debout",
+   "valeur": "Rythmes scolaires adaptés à l'enfant",
+   "position": "Réaligne les rythmes scolaires sur la biologie de l'enfant (fondamentaux le matin, activités l'après-midi) et rend activités culturelles et sportives quasi gratuites selon le revenu. Développe le mentorat dans les territoires éloignés des métropoles.",
+   "mesures": [
+    "ruffin-debout-372",
+    "ruffin-debout-373",
+    "ruffin-debout-467"
+   ]
+  },
+  {
+   "sujet": "ecole-scolarite",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Tarification sociale de la cantine et lutte contre le harcèlement",
+   "position": "Généralise la tarification sociale dans la restauration publique et rétablit les cantines à 1 €. Mobilise la communauté éducative contre le harcèlement (plan pHARe, postes spécialisés), implique parents et enfants et prend en charge goûters et petits-déjeuners en QPV.",
+   "mesures": [
+    "tondelier-les-ecologistes-101",
+    "tondelier-les-ecologistes-298",
+    "tondelier-les-ecologistes-302",
+    "tondelier-les-ecologistes-607"
+   ]
+  },
+  {
+   "sujet": "ecole-scolarite",
+   "candidat": "attal-renaissance",
+   "valeur": "Rythmes scolaires adaptés à l'enfant",
+   "position": "Adapte les rythmes de l'école au rythme des jeunes et se soucie de la santé mentale de chacun.",
+   "mesures": [
+    "attal-renaissance-013"
+   ]
+  },
+  {
+   "sujet": "ecole-scolarite",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Retour à la semaine de cinq jours",
+   "position": "Revient à la semaine de cinq jours avec le mercredi matin, classe finissant à 15 h, et quatre après-midis d'une heure et demie de sport en clubs scolaires.",
+   "mesures": [
+    "becht-sans-etiquette-324"
+   ]
+  },
+  {
+   "sujet": "ecole-scolarite",
+   "candidat": "philippe-horizons",
+   "valeur": "Interdiction du téléphone et lutte contre le harcèlement",
+   "position": "Interdit strictement le téléphone portable de l'école au lycée et consolide les moyens du 3018 contre le harcèlement et le cyberharcèlement.",
+   "mesures": [
+    "philippe-horizons-113",
+    "philippe-horizons-118"
+   ]
+  },
+  {
+   "sujet": "ecole-scolarite",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Prévention du harcèlement et valeurs familiales à l'école",
+   "position": "Lance un plan national contre la maltraitance et le harcèlement scolaire et introduit des modules d'enseignement sur la famille, la responsabilité et la solidarité intergénérationnelle.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-349",
+    "dupont-aignan-debout-la-france-353"
+   ]
+  },
+  {
+   "sujet": "ecole-scolarite",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Éducation nationale recentrée sur 6-16 ans",
+   "position": "Recentre l'Éducation nationale sur le tronc commun obligatoire de 6 à 16 ans, l'éveil (1-6 ans) étant confié aux communes. Développe internats et externats d'excellence.",
+   "mesures": [
+    "lisnard-nouvelle-energie-120",
+    "lisnard-nouvelle-energie-121"
+   ]
+  },
+  {
+   "sujet": "ecole-scolarite",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Liberté de choix de l'école et discipline",
+   "position": "Réaffirme la liberté de choisir l'école, rend l'instruction en famille possible jusqu'à six ans et applique la règle que le harceleur part. Crée des établissements disciplinaires, impose un contrat d'engagement aux familles, instaure zéro écran en primaire et développe bourses au mérite et internats d'excellence.",
+   "mesures": [
+    "retailleau-les-republicains-451",
+    "retailleau-les-republicains-452",
+    "retailleau-les-republicains-471",
+    "retailleau-les-republicains-480",
+    "retailleau-les-republicains-481",
+    "retailleau-les-republicains-486",
+    "retailleau-les-republicains-488"
+   ]
+  },
+  {
+   "sujet": "ecole-scolarite",
+   "candidat": "asselineau-upr",
+   "valeur": "Repas à 1 € pérennisés",
+   "position": "Pérennise les repas à 1 € (mesure antérieure).",
+   "mesures": [
+    "asselineau-upr-134"
+   ]
+  },
+  {
+   "sujet": "ecole-scolarite",
+   "candidat": "branco-les-ruches",
+   "valeur": "Instruction en famille simplifiée",
+   "position": "Simplifie les conditions de l'instruction en famille et présente chaque année aux parents le déroulement de l'année scolaire, les programmes et les méthodes.",
+   "mesures": [
+    "branco-les-ruches-453",
+    "branco-les-ruches-454"
+   ]
+  },
+  {
+   "sujet": "ecole-scolarite",
+   "candidat": "lassalle-resistons",
+   "valeur": "Suivi psychologique des victimes de harcèlement",
+   "position": "Met en place un suivi psychologique et une insertion des élèves victimes de harcèlement (mesure antérieure).",
+   "mesures": [
+    "lassalle-resistons-108"
+   ]
+  },
+  {
+   "sujet": "ecole-scolarite",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Organisations de parents aidant l'école",
+   "position": "Crée des organisations spéciales de parents qui, avec l'école, aident les élèves à résoudre leurs problèmes psychologiques.",
+   "mesures": [
+    "tinland-republique-citoyenne-338"
+   ]
+  },
+  {
+   "sujet": "ecole-scolarite",
+   "candidat": "villepin-la-france-humaniste-NON-DECLARE",
+   "valeur": "Parcours humaniste de 3 à 18 ans",
+   "position": "Crée un parcours humaniste de 3 à 18 ans pour éduquer aux émotions, à l'altérité et à la coopération.",
+   "mesures": [
+    "villepin-la-france-humaniste-NON-DECLARE-035"
+   ]
+  },
+  {
+   "sujet": "mobilite-jeunes",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Transports gratuits ou à tarif réduit pour les jeunes",
+   "position": "Crée un Pass Mobilité Durable Jeunes à 1 € par jour pour les moins de 25 ans et un Ticket climat national à tarif fixe, d'abord réservé aux jeunes et publics précaires.",
+   "mesures": [
+    "glucksmann-place-publique-ps-074",
+    "glucksmann-place-publique-ps-361"
+   ]
+  },
+  {
+   "sujet": "mobilite-jeunes",
+   "candidat": "roussel-pcf",
+   "valeur": "Permis de conduire gratuit",
+   "position": "Rend le permis gratuit pour les moins de 25 ans (environ 1 Md€ financé par une taxe sur les concessionnaires d'autoroute) et généralise l'apprentissage du vélo à l'école.",
+   "mesures": [
+    "roussel-pcf-308",
+    "roussel-pcf-311"
+   ]
+  },
+  {
+   "sujet": "mobilite-jeunes",
+   "candidat": "ruffin-debout",
+   "valeur": "Transports gratuits ou à tarif réduit pour les jeunes",
+   "position": "Instaure un abonnement régional unique (bus, TER, transport scolaire) à tarif réduit pour les moins de 26 ans, développe les lignes de bus rurales et crée un fonds national d'aide au permis pour les jeunes des bourgs et des quartiers.",
+   "mesures": [
+    "ruffin-debout-478",
+    "ruffin-debout-479",
+    "ruffin-debout-480"
+   ]
+  },
+  {
+   "sujet": "mobilite-jeunes",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Transports gratuits ou à tarif réduit pour les jeunes",
+   "position": "Instaure un ticket climat mensuel à tarif unique avec gratuité ciblée pour les jeunes et ménages précaires, pour atteindre 25 % de part modale des transports collectifs d'ici 2030.",
+   "mesures": [
+    "tondelier-les-ecologistes-035"
+   ]
+  },
+  {
+   "sujet": "mobilite-jeunes",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Moitié du permis financée contre travail d'intérêt général",
+   "position": "Finance la moitié du coût du permis de conduire en échange d'un travail d'intérêt général dans une collectivité.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-320"
+   ]
+  },
+  {
+   "sujet": "mobilite-jeunes",
+   "candidat": "lassalle-resistons",
+   "valeur": "Transports gratuits ou à tarif réduit pour les jeunes",
+   "position": "Étend la gratuité des transports publics ou crée des tarifs préférentiels pour les jeunes (mesure antérieure).",
+   "mesures": [
+    "lassalle-resistons-110"
+   ]
+  },
+  {
+   "sujet": "logement-familles",
+   "candidat": "philippe-horizons",
+   "valeur": "Prêt à taux zéro à chaque naissance",
+   "position": "Crée un prêt à taux zéro « familles » : un droit à un nouveau PTZ à la naissance de chaque enfant.",
+   "mesures": [
+    "philippe-horizons-160"
+   ]
+  },
+  {
+   "sujet": "logement-familles",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Priorité aux familles pour le logement social et l'accession",
+   "position": "Donne la priorité du logement social aux familles avec enfants (critères de stabilité et d'ancienneté en France) et crée un PTZ renforcé pour les jeunes couples. Favorise l'accès à la propriété dès la première naissance, exonère temporairement de taxe foncière les familles nombreuses et encourage la transformation de logements vacants.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-357",
+    "dupont-aignan-debout-la-france-358",
+    "dupont-aignan-debout-la-france-359",
+    "dupont-aignan-debout-la-france-360",
+    "dupont-aignan-debout-la-france-361"
+   ]
+  },
+  {
+   "sujet": "logement-familles",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Politique du logement familial",
+   "position": "Mène une politique du logement familial et investit dans les structures d'accueil.",
+   "mesures": [
+    "lisnard-nouvelle-energie-156"
+   ]
+  },
+  {
+   "sujet": "logement-familles",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Priorité aux familles pour le logement social et l'accession",
+   "position": "Attribue le logement social en priorité aux actifs, avec priorité renforcée aux familles avec enfants, et réexamine la situation des locataires tous les cinq ans. Déduit une quote-part des intérêts d'emprunt pour les familles, refonde le PTZ pour les primo-accédants et facilite la mobilité (transfert de prêt, loyer garanti pour changer de logement).",
+   "mesures": [
+    "retailleau-les-republicains-275",
+    "retailleau-les-republicains-279",
+    "retailleau-les-republicains-280",
+    "retailleau-les-republicains-281",
+    "retailleau-les-republicains-282",
+    "retailleau-les-republicains-308",
+    "retailleau-les-republicains-682"
+   ]
+  },
+  {
+   "sujet": "transmission-patrimoine",
+   "candidat": "attal-renaissance",
+   "valeur": "Transmission aux petits-enfants et épargne à la naissance",
+   "position": "Permet aux grands-parents de transmettre à leurs petits-enfants comme à leurs enfants. Ouvre à chaque naissance un plan d'épargne retraite de 1 000 €, abondable jusqu'aux 18 ans de l'enfant avec avantage fiscal.",
+   "mesures": [
+    "attal-renaissance-054",
+    "attal-renaissance-068"
+   ]
+  },
+  {
+   "sujet": "transmission-patrimoine",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Exonération de succession via le Fonds Marianne",
+   "position": "Exonère de droits de succession le capital placé au Fonds Marianne s'il y reste 7 ans après la succession.",
+   "mesures": [
+    "becht-sans-etiquette-061"
+   ]
+  },
+  {
+   "sujet": "transmission-patrimoine",
+   "candidat": "philippe-horizons",
+   "valeur": "Relever les plafonds de donation",
+   "position": "Double les plafonds de donation aux enfants et petits-enfants pendant les trois premières années du quinquennat et les aligne. Pérennise la défiscalisation des donations pour un premier achat.",
+   "mesures": [
+    "philippe-horizons-161",
+    "philippe-horizons-190",
+    "philippe-horizons-191"
+   ]
+  },
+  {
+   "sujet": "transmission-patrimoine",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Fin des droits de succession sur la résidence principale et capital à la naissance",
+   "position": "Dote chaque nouveau-né de 10 000 € bloqués jusqu'à la retraite (environ 6 Md€ par an). Supprime les droits de succession sur la résidence principale et les 100 premiers hectares agricoles, réévalue l'abattement en ligne directe et double les plafonds de donation.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-017",
+    "dupont-aignan-debout-la-france-026",
+    "dupont-aignan-debout-la-france-027",
+    "dupont-aignan-debout-la-france-340",
+    "dupont-aignan-debout-la-france-341",
+    "dupont-aignan-debout-la-france-450"
+   ]
+  },
+  {
+   "sujet": "transmission-patrimoine",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Relever les plafonds de donation",
+   "position": "Organise un choc de transmission de trois ans relevant le plafond des dons exonérés à 150 000 € pour les moins de 30 ans et 100 000 € pour les moins de 40 ans. Allège la fiscalité des familles et permet aux grands-parents d'aider leurs petits-enfants.",
+   "mesures": [
+    "retailleau-les-republicains-067",
+    "retailleau-les-republicains-283",
+    "retailleau-les-republicains-685"
+   ]
+  },
+  {
+   "sujet": "transmission-patrimoine",
+   "candidat": "le-pen-rn",
+   "valeur": "Alléger les droits de succession",
+   "position": "Supprime les impôts sur l'héritage direct pour les familles modestes et les classes moyennes. Exonère les donations aux enfants et petits-enfants jusqu'à 100 000 € par descendant tous les 10 ans (mesures antérieures).",
+   "mesures": [
+    "le-pen-rn-055",
+    "le-pen-rn-056"
+   ]
+  },
+  {
+   "sujet": "transmission-patrimoine",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Alléger les droits de succession",
+   "position": "Taxe moins les petits héritages.",
+   "mesures": [
+    "philippot-les-patriotes-105"
+   ]
+  },
+  {
+   "sujet": "transmission-patrimoine",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Fin des droits de succession",
+   "position": "Supprime les droits de succession, pour faciliter la transmission des entreprises familiales.",
+   "mesures": [
+    "zemmour-reconquete-037"
+   ]
+  },
+  {
+   "sujet": "transmission-patrimoine",
+   "candidat": "asselineau-upr",
+   "valeur": "Alléger les droits de succession",
+   "position": "Diminue de 5 points l'ensemble des droits de succession en dessous de 300 000 € par héritier (mesure antérieure).",
+   "mesures": [
+    "asselineau-upr-038"
+   ]
+  },
+  {
+   "sujet": "transmission-patrimoine",
+   "candidat": "villepin-la-france-humaniste-NON-DECLARE",
+   "valeur": "Transmission de son vivant sans droits sous 1 M€",
+   "position": "Supprime les droits sur les transmissions de son vivant sous 1 M€, avec des droits progressifs au-delà. Redistribue les droits de succession aux enfants nés dans l'année.",
+   "mesures": [
+    "villepin-la-france-humaniste-NON-DECLARE-069",
+    "villepin-la-france-humaniste-NON-DECLARE-070"
+   ]
+  },
+  {
+   "sujet": "conciliation-aidants-deuil",
+   "candidat": "melenchon-lfi",
+   "valeur": "Congé de deuil allongé",
+   "position": "Ouvre un congé de 7 jours consécutifs pour le décès d'un proche (famille ou ami). Étend la solidarité aux liens amicaux avec un congé de proche aidant et un congé parentalité pour soutenir un ami.",
+   "mesures": [
+    "melenchon-lfi-417",
+    "melenchon-lfi-418"
+   ]
+  },
+  {
+   "sujet": "conciliation-aidants-deuil",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Statut des proches aidants",
+   "position": "Renforce les droits et le statut des proches aidants et crée un service de relais et de répit (baluchonnage).",
+   "mesures": [
+    "glucksmann-place-publique-ps-202"
+   ]
+  },
+  {
+   "sujet": "conciliation-aidants-deuil",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Congé de deuil allongé",
+   "position": "Porte à 4 jours les congés de deuil des salariés du privé et du public.",
+   "mesures": [
+    "tondelier-les-ecologistes-524"
+   ]
+  },
+  {
+   "sujet": "conciliation-aidants-deuil",
+   "candidat": "attal-renaissance",
+   "valeur": "Horaires adaptés à la situation personnelle",
+   "position": "Adapte les horaires entre employeur et salarié à la situation personnelle (garde alternée, proche dépendant), en maintenant les heures mensuelles.",
+   "mesures": [
+    "attal-renaissance-030"
+   ]
+  },
+  {
+   "sujet": "conciliation-aidants-deuil",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Télétravail et horaires favorables aux familles",
+   "position": "Encourage deux jours de télétravail par semaine pour les parents d'enfants de moins de 3 ans, allège les charges des entreprises aux horaires compatibles avec la vie de famille et crée un droit à la formation après un congé maternité ou parental.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-264",
+    "dupont-aignan-debout-la-france-345",
+    "dupont-aignan-debout-la-france-346"
+   ]
+  },
+  {
+   "sujet": "conciliation-aidants-deuil",
+   "candidat": "branco-les-ruches",
+   "valeur": "Statut des proches aidants",
+   "position": "Crée un statut de l'aidant, avec contrôle quinquennal par une commission citoyenne tirée au sort.",
+   "mesures": [
+    "branco-les-ruches-535"
+   ]
+  },
+  {
+   "sujet": "violences-femmes",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Hébergement et financement renforcés pour les victimes",
+   "position": "Demande des budgets conséquents pour ouvrir des refuges pour les victimes de violences, avec personnels qualifiés (mesure antérieure).",
+   "mesures": [
+    "kazib-revolution-permanente-091"
+   ]
+  },
+  {
+   "sujet": "violences-femmes",
+   "candidat": "melenchon-lfi",
+   "valeur": "Fonds pour les enfants de victimes de féminicides",
+   "position": "Crée un fonds dédié au dédommagement des enfants des victimes de féminicides.",
+   "mesures": [
+    "melenchon-lfi-433"
+   ]
+  },
+  {
+   "sujet": "violences-femmes",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Hébergement et financement renforcés pour les victimes",
+   "position": "Ajoute 1 Md€ en 2027 : hébergement et logements passerelles (0,25), maillage associatif (0,15), justice et police formées (0,3), prévention et éducation (0,3).",
+   "mesures": [
+    "mikolajczak-equinoxe-060"
+   ]
+  },
+  {
+   "sujet": "violences-femmes",
+   "candidat": "roussel-pcf",
+   "valeur": "Loi intégrale",
+   "position": "Exige le vote d'une loi intégrale protégeant les enfants et luttant contre les violences sexuelles et sexistes faites aux femmes.",
+   "mesures": [
+    "roussel-pcf-009"
+   ]
+  },
+  {
+   "sujet": "violences-femmes",
+   "candidat": "branco-les-ruches",
+   "valeur": "Hébergement et financement renforcés pour les victimes",
+   "position": "Étatise les foyers et dispositifs associatifs d'accompagnement des femmes victimes de violences, avec séjours allongés et suivi socio-éducatif renforcé.",
+   "mesures": [
+    "branco-les-ruches-562"
+   ]
+  },
+  {
+   "sujet": "violences-femmes",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Éloignement immédiat des hommes violents",
+   "position": "Éloigne immédiatement les hommes violents du domicile conjugal, femmes et enfants y restant, et donne aux femmes le statut de victime pour une mise en examen directe des agresseurs.",
+   "mesures": [
+    "tinland-republique-citoyenne-208",
+    "tinland-republique-citoyenne-227"
+   ]
+  },
+  {
+   "sujet": "accompagnement-parentalite",
+   "candidat": "melenchon-lfi",
+   "valeur": "Renforcement de la PMI et des lieux ressources",
+   "position": "Maille le territoire de centres de PMI et de lieux ressources pour les parents avec plus de moyens. Construit un service public de prévention périnatale jusqu'aux deux ans de l'enfant.",
+   "mesures": [
+    "melenchon-lfi-1215",
+    "melenchon-lfi-445"
+   ]
+  },
+  {
+   "sujet": "accompagnement-parentalite",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Maisons des familles",
+   "position": "Soutient et développe les maisons des familles (associations, avocats, travailleurs sociaux, thérapeutes). Développe l'aide à domicile en prévention, expérimente des crèches sociales et accroît les espaces d'accompagnement à la parentalité.",
+   "mesures": [
+    "tondelier-les-ecologistes-485",
+    "tondelier-les-ecologistes-486"
+   ]
+  },
+  {
+   "sujet": "accompagnement-parentalite",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Maisons de Vie et écoles des parents",
+   "position": "Crée partout des Maisons de Vie (collectivités, bénévolat, moyens constants), prolongées par des Maisons des Mentors. Crée des écoles des parents pour les familles défaillantes.",
+   "mesures": [
+    "becht-sans-etiquette-069",
+    "becht-sans-etiquette-071",
+    "becht-sans-etiquette-144"
+   ]
+  },
+  {
+   "sujet": "accompagnement-parentalite",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Maisons des familles",
+   "position": "Multiplie les Maisons de la Famille sur le territoire : guichet unique de soutien à la parentalité, accompagnement psychologique et information.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-348"
+   ]
+  },
+  {
+   "sujet": "accompagnement-parentalite",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Renforcement de la PMI et des lieux ressources",
+   "position": "Renforce la PMI à domicile pour les parents isolés en difficulté et augmente les aides aux PMI.",
+   "mesures": [
+    "tinland-republique-citoyenne-165",
+    "tinland-republique-citoyenne-383"
+   ]
+  },
+  {
+   "sujet": "accompagnement-parentalite",
+   "candidat": "villepin-la-france-humaniste-NON-DECLARE",
+   "valeur": "Lieux d'accueil gratuits pour jeunes et parents",
+   "position": "Ouvre des lieux d'accueil gratuits sans orientation préalable pour les jeunes et l'accompagnement à la parentalité, avec équipes de repérage et de pair aidance dans les lycées.",
+   "mesures": [
+    "villepin-la-france-humaniste-NON-DECLARE-043"
+   ]
+  },
+  {
+   "sujet": "cadre-politique-familiale",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Famille grande cause nationale et Code de la famille",
+   "position": "Fait de la famille une grande cause nationale (3 Md€ par an) en revenant sur les politiques jugées anti-familles. Crée un Code de la famille et de l'enfance unifiant les dispositifs de soutien, protection et médiation.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-071",
+    "dupont-aignan-debout-la-france-347"
+   ]
+  },
+  {
+   "sujet": "cadre-politique-familiale",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Prénoms issus du calendrier républicain",
+   "position": "À partir du 01/01/2028, les prénoms des enfants nés seraient choisis parmi ceux du calendrier républicain ou associés (par région) à des prénoms d'origine européenne.",
+   "mesures": [
+    "collovati-le-peuple-francais-052"
+   ]
+  },
+  {
+   "sujet": "cadre-politique-familiale",
+   "candidat": "lalanne-france-libre",
+   "valeur": "Pas d'intrusion de l'État dans la sphère privée",
+   "position": "Refuse l'intrusion de l'État dans la sphère privée : les enfants doivent être éduqués par leur famille, l'État n'étant là que pour les instruire.",
+   "mesures": [
+    "lalanne-france-libre-008"
+   ]
+  },
+  {
+   "sujet": "cadre-politique-familiale",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Politique familiale liée à l'intégration sociale",
+   "position": "Lie une vraie politique familiale à une vraie intégration sociale.",
+   "mesures": [
+    "tinland-republique-citoyenne-213"
+   ]
+  },
+  {
+   "sujet": "animaux-compagnie",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Animaux de compagnie dans le droit et la fiscalité des familles",
+   "position": "Intègre les animaux de compagnie dans le quotient familial, confie au juge aux affaires familiales leur garde en cas de séparation et crée un mandat de protection future. Propose une mutuelle animale à coût réduit et une base de données commune protection de l'enfance/protection animale.",
+   "mesures": [
+    "markovic-parti-animaliste-260",
+    "markovic-parti-animaliste-482",
+    "markovic-parti-animaliste-483",
+    "markovic-parti-animaliste-485",
+    "markovic-parti-animaliste-487"
+   ]
+  }
+ ]
+}

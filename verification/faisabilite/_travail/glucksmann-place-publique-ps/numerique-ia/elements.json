@@ -1,0 +1,77 @@
+{
+ "unite": "glucksmann-place-publique-ps/numerique-ia",
+ "a_examiner": [
+  {
+   "ref": "numerique-ia/ia-regulation",
+   "position": "Impulse un traité international de l'IA pour réguler les usages à très haut risque."
+  },
+  {
+   "ref": "numerique-ia/ia-strategie",
+   "position": "Crée une Agence industrielle du numérique et de l'IA financée par France 2030, la BPI et la taxe GAFAM, et un accélérateur pour les innovations de rupture."
+  },
+  {
+   "ref": "numerique-ia/education-numerique",
+   "position": "Enseigne dès le primaire le décryptage des médias, images et algorithmes, et instaure au lycée un module « Médias et Influence »."
+  },
+  {
+   "ref": "numerique-ia/taxation-numerique",
+   "position": "Hausse ciblée de la taxe GAFAM pour financer une agence du numérique et de l'IA et la presse, et travail sur une « taxe Amazon » pour le commerce de proximité."
+  },
+  {
+   "ref": "numerique-ia/ia-services-publics",
+   "position": "Investit massivement dans l'IA à fort impact social (santé, éducation, transition écologique)."
+  },
+  {
+   "ref": "numerique-ia/cyber",
+   "position": "Lance un programme « cyber sentinelle » : brigades spécialisées, centres régionaux, ANSSI renforcée et formation de professionnels."
+  },
+  {
+   "ref": "numerique-ia/defense-numerique",
+   "position": "Lance de grands programmes de drones et de modernisation spatiale et intègre l'IA dans la défense."
+  },
+  {
+   "ref": "numerique-ia/acces-internet",
+   "position": "Veut assurer une égalité des tarifs de télécommunication (et des livres) avec l'Hexagone."
+  },
+  {
+   "ref": "numerique-ia/ecrans-mineurs",
+   "position": "Interdit les réseaux sociaux aux moins de 15 ans, bannit TikTok, crée une autorité indépendante de protection des mineurs en ligne et combat les algorithmes toxiques."
+  },
+  {
+   "ref": "numerique-ia/dependance-gafam",
+   "position": "Sort de la dépendance aux GAFAM en 5 ans via un fonds souverain européen pour des alternatives libres et européennes, avec régulation renforcée et sanctions."
+  },
+  {
+   "ref": "numerique-ia/ia-formation",
+   "position": "Ouvre un campus international de l'IA pour former codeurs, juristes et scientifiques."
+  },
+  {
+   "ref": "numerique-ia/reg-plateformes",
+   "position": "Impose des règles dès la conception contre les algorithmes toxiques et crée un délit de désinformation organisée dans la loi de 1881."
+  },
+  {
+   "ref": "numerique-ia/datacenters",
+   "position": "Maîtrise les installations (impact environnemental, partage local de la valeur) et impose la récupération de la chaleur fatale."
+  },
+  {
+   "ref": "numerique-ia/plateformes-commerce",
+   "position": "Travaille à une « taxe Amazon » pour le commerce de proximité et régule davantage les meublés touristiques."
+  },
+  {
+   "ref": "numerique-ia/europe-numerique",
+   "position": "Crée un fonds souverain européen pour des alternatives numériques libres et un régulation renforcée contre les abus de position dominante, pour sortir des GAFAM en 5 ans."
+  },
+  {
+   "ref": "numerique-ia/ia-droit-auteur",
+   "position": "Renforce la protection du droit d'auteur face aux plateformes d'IA générative."
+  },
+  {
+   "ref": "numerique-ia/culture-numerique",
+   "position": "Finance de façon stable la presse et l'audiovisuel public via une taxe sur les géants du numérique."
+  },
+  {
+   "ref": "numerique-ia/prestations-algos",
+   "position": "Automatise l'accès aux droits avec un dossier social unique partagé entre tous les acteurs."
+  }
+ ]
+}

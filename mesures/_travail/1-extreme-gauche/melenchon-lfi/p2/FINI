@@ -1,0 +1,26 @@
+TERMINÉ 607 mesures
+
+Le validateur donne 0 erreur et 0 avertissement. Il n'y a aucun numéro officiel dans mes fichiers, donc aucun numéro manquant à signaler.
+
+**Reprise.** 01.jsonl et 02.jsonl (51 mesures, chapitre 1 de « Fonder la 6e République ») étaient valides et complets. J'ai continué à partir du chapitre 2. J'ai écrit 03 à 18, dont les ids se suivent de 052 à 609.
+
+**Contenu.**
+- **03–05 :** « Fonder la 6e République », chapitres 2 et 3.
+- **06–09 :** « Un monde ordonné ».
+- **10–11 :** plan thématique sur l'enseignement supérieur et la recherche.
+- **12–13 :** plan thématique sur la pauvreté.
+- **13–15 :** plan thématique sur la ruralité.
+- **15–18 :** plan thématique sur la santé.
+- **Aucune mesure :** `plans-thematiques-index.md`, `plans-investissement.md` et la page de présentation de la partie 6 ne contiennent que des présentations.
+
+**Doublons.** Les mesures présentes à plusieurs endroits sont fusionnées en une seule ligne avec toutes leurs sources. Quand les deux textes étaient identiques, j'ai supprimé les lignes redondantes. Les ids 425 et 426 n'existent donc plus. Les autres ids ne sont pas renumérotés.
+
+**Doutes et passages écartés.**
+- **Chapitre 1, « Un monde ordonné » :** quatre puces (« omnibus », « 28e régime », pacte migratoire, travailleurs détachés) sont des fragments sans verbe, sans début de phrase. Je ne les ai pas extraites : je ne peux pas savoir ce que le candidat s'engage à faire.
+- **Santé, section 3.2.14 (numérique et données de santé) :** le texte s'arrête sans liste de mesures. Rien n'est extrait.
+- **Plans thématiques :** les textes d'introduction et de diagnostic, la partie santé comprise, ne sont pas extraits.
+- **Pages web :** toutes les sources sont des pages web, donc `page` vaut `null`.
+- **Garantie d'autonomie :** celle des jeunes dans le plan sur l'enseignement supérieur et la recherche et celle du plan sur la pauvreté sont deux lignes distinctes (277 et 369). Elles recoupent en partie la même mesure. À regarder à la fusion avec les autres parties.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/1-extreme-gauche/melenchon-lfi/p2: 607 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : sante 111, enseignement-superieur-recherche 77, europe-international 67, securite-justice 38, institutions-democratie 27, culture-medias-sport 26, logement 24, protection-sociale 22, territoires-ruralite 21, egalite-droits-libertes 19, outre-mer 18, defense 18, etat-services-publics 17, environnement-biodiversite 16, agriculture-alimentation 16, immigration 16, transports 13, travail-salaires 11, ecole 10, numerique-ia 10, energie-climat 10, entreprises-industrie 10, finances-publiques-fiscalite 5, famille-enfance 5

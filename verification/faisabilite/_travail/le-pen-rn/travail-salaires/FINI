@@ -1,0 +1,15 @@
+J'ai écrit les 17 positions dans `p01.jsonl` (8), `p02.jsonl` (8) et `p03.jsonl` (1). La validation finale passe avec zéro erreur.
+
+**Limites à connaître**
+- **EUR-Lex** était inaccessible. Les références à l'article 45 TFUE et au règlement 492/2011 figurent donc dans les explications, sans extrait. C'est pour cela que la priorité nationale (`emplois`, `immigration`) est en `incertain` et non en `bloque-en-l-etat`. Aucun `bloque-en-l-etat` n'a été posé.
+- **Légifrance et EUR-Lex** : je n'ai pas pu y ouvrir de texte, et les extraits viennent donc d'autres pages. Pour l'article 47 de la loi de 2019 sur les 1 607 heures, la loi PACTE (art. L. 130-1) et le plafond de 7 500 € sur les heures supplémentaires, je n'ai que des pages secondaires, signalées comme telles dans les explications.
+- **Trois sources lues dans un PDF** : l'OFCE (apprentissage), l'IPP (loi TEPA) et le COR (carrières longues). Les extraits sont recopiés des pages lues.
+- **Date des sources** : `Constitution` est datée du 2026-11-20 (date de consultation). Les dates de la page France Travail et de la page Service-public sont approximatives (« 2026 »).
+- **`chomage`** : la « réforme de juillet 2024 » n'est jamais entrée en vigueur. Les règles actuelles viennent de la convention du 15 novembre 2024 et de l'avenant n° 2 d'avril 2026, d'où `incertain`.
+- **Sans analyse** : `formation`, `fp-salaires` et `sante-securite` sont classées `sans-objet`, sans précédent. Ce sont des conférences ou des intentions sans mesure précise.
+- **Règles propres aux lois de finances** (art. 47 de la Constitution) : je ne les ai pas détaillées, et les verdicts `majorite-suffit` en tiennent compte dans leur explication.
+- **Accords et composition des assemblées** : je n'ai trouvé aucune position datée des partenaires sociaux ni du Sénat sur ces mesures. Je n'ai pas pu relever la composition des assemblées.
+
+TERMINÉ 17 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/le-pen-rn/travail-salaires: 17/17 positions examinées, 0 erreur(s)

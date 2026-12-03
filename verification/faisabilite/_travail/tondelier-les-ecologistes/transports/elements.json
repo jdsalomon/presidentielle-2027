@@ -1,0 +1,105 @@
+{
+ "unite": "tondelier-les-ecologistes/transports",
+ "a_examiner": [
+  {
+   "ref": "transports/autoroutes",
+   "position": "Renationaliser progressivement les autoroutes pour investir dans les infrastructures de transport, ressources fléchées vers l'AFIT."
+  },
+  {
+   "ref": "transports/reseau-ferroviaire",
+   "position": "Loi de programmation des infrastructures ferroviaires à 10 ans pour que 90 % de la population vive à moins de 30 minutes d'une gare fortement desservie ; régénération des petites lignes et retour de personnel dans les gares."
+  },
+  {
+   "ref": "transports/fret-report-modal",
+   "position": "Couvrir 35 % du transport de marchandises par fret ferroviaire, fluvial et maritime en 2050, avec obligations par filière, éco-redevance poids lourds, raccordement obligatoire des plateformes logistiques ; moratoire sur certains grands projets dont le canal Seine-Nord."
+  },
+  {
+   "ref": "transports/transports-locaux",
+   "position": "Viser 25 % de part modale des transports collectifs d'ici 2030, Cars Express électriques sur les axes sans train, désenclavement des quartiers, trajets école-collège de moins de 30 minutes, alternatives à la voiture en zone rurale, parkings périphériques et ZFE réformées."
+  },
+  {
+   "ref": "transports/gratuite-tarification",
+   "position": "Ticket climat mensuel à tarif unique pour tous les transports en commun hors TGV, avec gratuité ciblée pour jeunes et ménages précaires, afin d'atteindre 25 % de part modale des transports collectifs d'ici 2030."
+  },
+  {
+   "ref": "transports/fiscalite-carburants",
+   "position": "Transformer les taux réduits sur les produits fossiles en aides forfaitaires et étendre la TIRUERT au maritime et aux carburants synthétiques."
+  },
+  {
+   "ref": "transports/secteur-public",
+   "position": "Renationaliser progressivement les autoroutes pour investir dans les infrastructures de transport."
+  },
+  {
+   "ref": "transports/voiture-electrique",
+   "position": "Leasing social d'un million de véhicules sur le quinquennat, favorisant les véhicules européens, objectif 100 % zéro émission en 2035 maintenu, parc social bas carbone rural en autopartage et réparabilité des batteries."
+  },
+  {
+   "ref": "transports/industrie-auto",
+   "position": "Leasing social d'un million de véhicules favorisant les véhicules européens ; aides conditionnées au score environnemental et à la relocalisation de 75 % des équipements en Europe ; soutien à la production de batteries."
+  },
+  {
+   "ref": "transports/maritime-ports",
+   "position": "Verdir le transport de passagers en mer : électrification des bateaux et quais, transport à la voile, ferries sous délégation de service public verdis, rééquilibrage de la fiscalité des énergies."
+  },
+  {
+   "ref": "transports/outre-mer",
+   "position": "Réglementer les tarifs de desserte aérienne, plan quinquennal d'investissement dans les infrastructures de transport ultramarines et plan de désenclavement routier et ferroviaire en Guyane."
+  },
+  {
+   "ref": "transports/fiscalite-vehicules",
+   "position": "Malus poids dès 1300 kg pour les thermiques et 1600 kg pour les électriques (hors familles nombreuses), suppression des niches fiscales défavorables au climat et réforme des barèmes kilométriques et des voitures de fonction."
+  },
+  {
+   "ref": "transports/velo",
+   "position": "Doubler en 3 ans le kilométrage de voies cyclables continues pour atteindre 120 000 km en 2032, maisons du vélo dans les gares, crédit d'impôt vélo à assistance électrique, vélos en prêt longue durée."
+  },
+  {
+   "ref": "transports/fiscalite-aerien",
+   "position": "Transformer les taux réduits sur le kérosène des vols intérieurs en aides forfaitaires."
+  },
+  {
+   "ref": "transports/securite-routiere",
+   "position": "Réduire la vitesse maximale des véhicules thermiques à 110 km/h sur autoroute."
+  },
+  {
+   "ref": "transports/routes-projets",
+   "position": "Moratoire sur les grands projets inutiles (Seine-Nord, A69, Lyon-Turin, extensions d'aéroport) et sur les nouvelles capacités routières, priorité à l'adaptation des routes existantes."
+  },
+  {
+   "ref": "transports/accessibilite",
+   "position": "Rendre systématiquement accessibles les transports en commun, dans l'adaptation des services publics au vieillissement."
+  },
+  {
+   "ref": "transports/organisation-ferroviaire",
+   "position": "Suspendre au niveau européen les obligations de mise en concurrence et redonner l'exploitation des lignes à la SNCF et aux autorités de transport métropolitaines ; appels d'offres européens pour les lignes inter-européennes, notamment les trains de nuit."
+  },
+  {
+   "ref": "transports/zfe",
+   "position": "Modifier les conditions des ZFE (dérogations pour petits rouleurs et professionnels), développer zones à trafic limité, alternatives et parkings périphériques, aide au changement de véhicule, et intégrer le poids dans les vignettes Crit'air."
+  },
+  {
+   "ref": "transports/covoiturage",
+   "position": "Parc social de voitures bas carbone en rural et périurbain via l'autopartage, et usage collectif de la voiture (covoiturage, autopartage, multipropriété) en zone rurale."
+  },
+  {
+   "ref": "transports/permis",
+   "position": "Prise en charge financière du permis pour tous les jeunes sortant sans qualification ou sous le niveau baccalauréat."
+  },
+  {
+   "ref": "transports/thermique-2035",
+   "position": "Interdire la vente de poids lourds thermiques neufs en 2040, avec obligation croissante de poids lourds électriques, hausse progressive de la taxe sur le gazole des camions, VECTO (-90 % d'émissions) et compensation partielle pour les PME."
+  },
+  {
+   "ref": "transports/vols-interieurs",
+   "position": "Interdire les vols intra-européens quand une alternative en train de moins de 4h30 existe, interdire l'atterrissage des jets privés et suspendre les extensions de capacités aéroportuaires."
+  },
+  {
+   "ref": "transports/aerien-regulation",
+   "position": "Suspendre l'accroissement des capacités aéroportuaires (Roissy-CDG), moratoire sur les extensions d'aéroport, budget carbone par aéroport, interdiction des jets privés et des vols avec alternative train de moins de 4h30."
+  },
+  {
+   "ref": "transports/stationnement",
+   "position": "Développer zones à trafic limité, offre de transports collectifs alternative et parkings en périphérie."
+  }
+ ]
+}

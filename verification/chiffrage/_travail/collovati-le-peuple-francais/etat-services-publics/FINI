@@ -1,0 +1,19 @@
+Les 3 mesures sont écrites dans `e01.jsonl`, et le validateur passe sans erreur, en mode partiel comme en mode complet.
+
+- **004, réduire le nombre d'agences : 0,54 à 2,2 Md€ par an d'économie.** C'est une estimation officielle tirée du rapport de la commission d'enquête du Sénat de 2025.
+  - La borne basse vient d'une réduction de 20 % des fonctions support, qui coûtent 2,7 Md€.
+  - La borne haute vient d'une baisse de 8 % des coûts de personnel et de fonctionnement des opérateurs, soit 2,2 Md€ à missions constantes.
+  - La ministre des Comptes publics avance 2 à 3 Md€ sans détailler son calcul.
+  - Je n'ai compté que les coûts de fonctionnement. Les suppressions déjà chiffrées par le candidat (ANAH, ADEME, ARS, AFD, CESE, France Travail) ne sont pas recomptées.
+  - Confiance moyenne.
+- **005, revoir à la baisse les coûts de diverses instances : inestimable.** Le programme ne dit ni quelles instances sont visées ni de combien leur coût baisserait. Je l'ai marquée doublon de la 004 pour qu'on ne l'additionne pas.
+- **012, grilles salariales plafonnées à 10 000 € : 0,5 à 2,0 Md€ par an d'économie.** C'est un calcul à confiance faible.
+  - Il s'appuie sur 5,80 millions d'agents publics (DGAFP, fin 2023). Le 1 % le mieux payé gagne en moyenne 9 626 € nets par mois (Siasp 2024).
+  - J'ai supposé un plafond de 10 000 € bruts, soit environ 8 000 € nets, avec un net égal à 80 % du brut. Cette conversion est mon hypothèse, elle n'est pas sourcée.
+  - Les praticiens hospitaliers, qui forment 57 % de ce 1 %, pèsent l'essentiel de la dépense.
+  - Les cotisations employeur sont exclues, ce qui sous-estime plutôt l'économie.
+  - La source du seuil et des moyennes est l'article de L'Essentiel de l'Éco, qui cite Siasp. Je n'ai pas trouvé le rapport officiel d'origine.
+
+TERMINÉ 3 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/collovati-le-peuple-francais/etat-services-publics: 3/3 mesures chiffrées, 0 erreur(s)

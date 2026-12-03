@@ -1,0 +1,49 @@
+{
+ "unite": "mikolajczak-equinoxe/environnement-biodiversite",
+ "a_examiner": [
+  {
+   "ref": "environnement-biodiversite/agriculture-modele",
+   "position": "Accompagner l'agriculture bio (crédit d'impôt porté à 6 000 €, 10 000 emplois aidés, 0,37 Md€) et soutenir les collectivités dans leurs politiques alimentaires et le foncier agroécologique."
+  },
+  {
+   "ref": "environnement-biodiversite/biodiversite-protection",
+   "position": "Investir un milliard d'euros dans un plan national de restauration (zones humides et cours d'eau, haies, tourbières et forêts, OFB, aires protégées, renaturation des villes)."
+  },
+  {
+   "ref": "environnement-biodiversite/pesticides",
+   "position": "Respecter les recommandations de l'Anses et les interdictions européennes, mettre fin aux dérogations d'urgence avec accompagnement de la transition, et financer la recherche d'alternatives (PARSADA, 0,03 Md€)."
+  },
+  {
+   "ref": "environnement-biodiversite/nature-en-ville",
+   "position": "Végétaliser et désimperméabiliser environ 5 000 cours d'école dès 2027 (1 Md€ en 2027, première tranche d'un programme de 3,4 Md€)."
+  },
+  {
+   "ref": "environnement-biodiversite/commerce-international",
+   "position": "Conditionner l'accès au marché européen à de fortes clauses de sauvegarde sanitaires, sociales et environnementales et privilégier les approvisionnements locaux."
+  },
+  {
+   "ref": "environnement-biodiversite/institutions-controle",
+   "position": "Instaurer, via le CESE, une Chambre citoyenne de 150 citoyens tirés au sort définissant des objectifs écologiques, avec un droit de veto obligeant au réexamen d'une loi contraire, sous condition de proposer un autre consensus."
+  },
+  {
+   "ref": "environnement-biodiversite/friches-urbanisme",
+   "position": "Financer des sites industriels clés en main en priorité sur friches (0,6 Md€, jusqu'à 1 500 ha) et installer les industries en coordination avec les élus."
+  },
+  {
+   "ref": "environnement-biodiversite/rep-ecoconception",
+   "position": "Afficher systématiquement l'éco-score pour informer tous les consommateurs."
+  },
+  {
+   "ref": "environnement-biodiversite/reduction-produits-animaux",
+   "position": "Porter à au moins deux repas végétariens par semaine la restauration collective, sans sacrifier les apports protéiques, en favorisant bio et local."
+  },
+  {
+   "ref": "environnement-biodiversite/education-env",
+   "position": "Constituer un socle commun de compétences nécessaires aux transitions (économie circulaire, santé environnementale, coopération) via un « France 2050 », avec ressources pédagogiques co-construites par des agences comme l'Ademe."
+  },
+  {
+   "ref": "environnement-biodiversite/sante-environnement",
+   "position": "Faire de la garantie d'un environnement sain une priorité nationale et nommer un Défenseur de la santé pouvant suspendre des projets aux répercussions sanitaires insuffisamment évaluées."
+  }
+ ]
+}

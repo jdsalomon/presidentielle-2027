@@ -1,0 +1,105 @@
+{
+ "unite": "tondelier-les-ecologistes/protection-sociale",
+ "a_chiffrer": [
+  {
+   "ref": "tondelier-les-ecologistes-101",
+   "texte": "[tondelier-les-ecologistes-101] Généraliser la tarification sociale dans la restauration publique (crèches, écoles, restauration à domicile) et rétablir le dispositif des « cantines à 1 euro » pour toutes les communes qui le souhaitent — Privilégier les produits sains, de saison et biologiques. | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 46"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-139",
+   "texte": "[tondelier-les-ecologistes-139] Refonder l'assurance chômage : abroger les réformes régressives des deux derniers quinquennats (notamment le calcul de l'ARE) et indexer le montant des allocations sur l'inflation | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 58"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-140",
+   "texte": "[tondelier-les-ecologistes-140] Créer une assurance-chômage européenne pour unifier progressivement les systèmes d'assurance chômage vers le haut | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 58"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-187",
+   "texte": "[tondelier-les-ecologistes-187] Supprimer le déficit de l'assurance-maladie en rendant progressive la CSG et en l'augmentant d'un point pour assurer l'équilibre à moyen terme de la CNAM | chiffres donnés : un point de CSG (taux) | incidence estimée : hausse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 67"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-452",
+   "texte": "[tondelier-les-ecologistes-452] Créer une garantie d'autonomie en remplacement du RSA, d'un montant de 50 % du Smic net indexé sur son évolution, accessible dès 18 ans pour les personnes indépendantes fiscalement | chiffres donnés : 50 % du Smic net (cible) ; 18 ans (cible) | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 119 ; corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 126"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-453",
+   "texte": "[tondelier-les-ecologistes-453] Supprimer la contrepartie de 15 heures d'activités hebdomadaires et ne sanctionner que les fraudes avérées | chiffres donnés : 15 heures d'activité hebdomadaires (reference) | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 119"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-457",
+   "texte": "[tondelier-les-ecologistes-457] Créer un droit opposable à l'accueil et à l'accompagnement social, avec des permanences physiques délocalisées et des dispositifs mobiles pour aller à la rencontre des publics | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 119"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-459",
+   "texte": "[tondelier-les-ecologistes-459] Améliorer le « service public de l'insertion » par un plan de recrutement et de revalorisation des métiers du travail social et un objectif de diviser par deux le travail administratif | chiffres donnés : diviser par deux (cible) | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 119"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-460",
+   "texte": "[tondelier-les-ecologistes-460] Développer le « travail pair » (embauche de personnes ayant connu la précarité, les discriminations, la prostitution…) pour partager leurs expériences et aider à sortir de la grande précarité | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 119"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-461",
+   "texte": "[tondelier-les-ecologistes-461] Remplacer les chèques énergie par un crédit d'impôt ciblé vers l'ensemble des personnes en situation de précarité et versé automatiquement, ouvert aux résidents de logements collectifs atypiques | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 119"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-463",
+   "texte": "[tondelier-les-ecologistes-463] Aider les collectivités territoriales à instaurer la gratuité des premiers mètres cubes d'eau | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 119"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-479",
+   "texte": "[tondelier-les-ecologistes-479] Renforcer les démarches d'aller-vers : encourager les initiatives de voisinage et soutenir celles qui vont vers les populations les plus fragiles (équipes de repérage des personnes âgées isolées, camions dans les villages, médiateurs dans les quartiers populaires, PMI mobiles) | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 122"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-480",
+   "texte": "[tondelier-les-ecologistes-480] Renforcer les dispositifs de pair-aidance : développer les postes de pair-aidants dans le travail social et les centres de santé et renforcer l'accompagnement psychologique des professions très isolées, en particulier agricoles | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 122"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-506",
+   "texte": "[tondelier-les-ecologistes-506] Préserver l'autonomie des personnes âgées en repérant les situations d'isolement avant le très grand âge (après 85 ans) grâce à un bilan social proposé au moment de la retraite — Le bilan prend en compte les liens de la personne avec son entourage (associations, amitiés, voisinage). | chiffres donnés : 85 ans (reference) | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 127"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-507",
+   "texte": "[tondelier-les-ecologistes-507] Instaurer un Pass activités (sport + culture) pour les personnes âgées, sous conditions de ressources | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 128"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-508",
+   "texte": "[tondelier-les-ecologistes-508] Revaloriser l'Allocation personnalisée d'Autonomie (« APA à domicile ») | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 128"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-509",
+   "texte": "[tondelier-les-ecologistes-509] Établir un statut reconnu pour les aidants familiaux, garantissant des droits précis et une couverture sociale — Formations adaptées aux besoins des personnes accompagnées ; temps de repos et de congés réguliers pour prévenir l'épuisement. | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 128"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-511",
+   "texte": "[tondelier-les-ecologistes-511] Mettre en place des structures de répit et de soutien pour les aidants sur l'ensemble du territoire, avec des solutions de remplacement lorsque l'aidant est indisponible ou malade | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 128"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-515",
+   "texte": "[tondelier-les-ecologistes-515] Développer les Services de Soin Infirmier à Domicile (SSIAD) et les Services d'Aide et d'Accompagnement à Domicile (SAAD) | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 128"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-516",
+   "texte": "[tondelier-les-ecologistes-516] Construire un service public de la dépendance : développer des établissements publics pour l'accueil de personnes âgées (type EHPAD), en gestion publique ou via l'économie sociale et solidaire, avec une tarification encadrée et progressive | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 128"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-518",
+   "texte": "[tondelier-les-ecologistes-518] Augmenter le nombre de places et améliorer la qualité de vie dans les Ehpad par un cahier des charges strict pour tous les établissements, une amélioration du taux d'encadrement et une revalorisation des rémunérations — Rénover les établissements pour prévenir les risques climatiques ; améliorer la médicalisation et la qualité des soins (rails de transferts, draps de glisse) ; faciliter les rencontres avec les proches. | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 128"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-521",
+   "texte": "[tondelier-les-ecologistes-521] Développer des coopératives funéraires pour éviter que le coût ne pèse sur les proches, en prenant en charge les frais funéraires et administratifs | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 130"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-523",
+   "texte": "[tondelier-les-ecologistes-523] Assurer un accompagnement psychologique et social du deuil : offrir un soutien aux familles et proches endeuillés et soutenir la création d'une coordination nationale pour socialiser les pertes de revenu liées à la mort d'un proche | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 130"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-578",
+   "texte": "[tondelier-les-ecologistes-578] Augmenter de 250 € l'Allocation aux Adultes Handicapés (AAH) et intégrer ces allocations dans la branche autonomie de la Sécurité Sociale (CNSA) | chiffres donnés : 250€ (montant) | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 143"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-582",
+   "texte": "[tondelier-les-ecologistes-582] Augmenter les accompagnements nécessaires pour l'assistance personnelle et améliorer les salaires et les conditions de travail des auxiliaires de vie | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 143"
+  }
+ ]
+}

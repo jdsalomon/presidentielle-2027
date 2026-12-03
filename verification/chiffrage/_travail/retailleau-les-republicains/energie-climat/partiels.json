@@ -1,0 +1,26 @@
+{
+ "examinees": [
+  "retailleau-les-republicains-011",
+  "retailleau-les-republicains-134",
+  "retailleau-les-republicains-236",
+  "retailleau-les-republicains-239",
+  "retailleau-les-republicains-240",
+  "retailleau-les-republicains-244",
+  "retailleau-les-republicains-676",
+  "retailleau-les-republicains-677"
+ ],
+ "partiels": [
+  {
+   "ref": "retailleau-les-republicains-239",
+   "couverture": "partielle",
+   "couvert": "500 M€ pour l'augmentation de puissance de la STEP de Montézic (de 920 à plus de 1 300 MW).",
+   "non_couvert": "La modernisation du parc hydroélectrique existant (26 GW) et les nouvelles capacités (les 4 GW qu'EDF dit pouvoir ajouter, dont 2 GW dès 2035). Seul Montézic est chiffré."
+  },
+  {
+   "ref": "retailleau-les-republicains-676",
+   "couverture": "partielle",
+   "couvert": "1 Md€ pour la seule STEP de Redenat (1 100 MW).",
+   "non_couvert": "La modernisation des installations existantes, les nouvelles capacités (4 GW, dont 2 GW dès 2035), l'accélération des Micro-STEP fabriquées en France, et la STEP de Montézic, chiffrée à part (500 M€) mais non rattachée à cette mesure."
+  }
+ ]
+}

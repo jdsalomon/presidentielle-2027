@@ -1,0 +1,15 @@
+Le validateur passe sans erreur, mais seules 2 mesures sur 5 ont un montant. Les trois autres sont classées `inestimable` : je n'ai trouvé aucune source officielle ou indépendante chiffrée, et les PDF de la DREES n'étaient pas lisibles par l'outil de lecture web.
+
+| Mesure | Résultat | Méthode |
+|---|---|---|
+| 201 – retraite agricole | Inestimable | Le niveau de pension visé n'est pas précisé. Le relèvement au SMIC est déjà chiffré par le candidat (c005). |
+| 336 – RSA et trimestres | Inestimable | 1,84 million de foyers au RSA fin 2025 (DREES), mais je n'ai pas de données sur la durée passée au RSA ni sur le financement des trimestres. |
+| 337 – fin des avantages fiscaux de la capitalisation | Recette de 1,8 à 2,5 Md€ par an | Estimation officielle : la Cour des comptes (novembre 2024) chiffre le coût à « au moins 1,8 Md€ en 2022 ». Le haut de fourchette est une majoration d'ordre de grandeur de ma part, sans source précise. |
+| 338 – compensation des exonérations | Coût de 2,2 à 5,5 Md€ par an | Estimation officielle : sous-compensation de 5,5 Md€ en 2024 (Cour des comptes, via le Sénat). Le bas correspond à la seule branche vieillesse (2,2 Md€). Ce chiffre de 2,2 Md€ vient d'un résumé de la Cour que je n'ai pas pu recopier sur la page ouverte. |
+| 340 – suppression de la décote | Inestimable | Je n'ai trouvé aucun chiffrage de cette mesure. Il manque la part des retraités concernés et la perte moyenne de pension. |
+
+Ligne finale :
+
+TERMINÉ 2 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/melenchon-lfi/retraites: 5/5 mesures chiffrées, 0 erreur(s)

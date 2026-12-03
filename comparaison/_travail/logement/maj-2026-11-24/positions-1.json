@@ -1,0 +1,244 @@
+{
+ "positions": [
+  {
+   "sujet": "construction-volume",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Relance sans objectif chiffré",
+   "position": "Propose un grand plan de constructions et de rénovations, à la fois social et écologique, pour faire baisser les prix, sans objectif chiffré.",
+   "mesures": [
+    "cazeneuve-la-convention-025"
+   ]
+  },
+  {
+   "sujet": "construction-volume",
+   "candidat": "attal-renaissance",
+   "valeur": "Relance sans objectif chiffré",
+   "position": "Veut une loi de programmation pour le logement sur cinq ans, avec trois objectifs : relancer la construction, mener une rénovation durable et former les futurs artisans du bâtiment.",
+   "mesures": [
+    "attal-renaissance-192"
+   ]
+  },
+  {
+   "sujet": "construction-volume",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "500 000 logements par an",
+   "position": "Planifie avec régions et communes une montée en charge sur le quinquennat pour produire 500 000 logements par an, dont 100 000 sociaux, en favorisant la densification en zones en tension plutôt que le neuf systématique.",
+   "mesures": [
+    "villepin-la-france-humaniste-118"
+   ]
+  },
+  {
+   "sujet": "logement-social-production",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Plan de construction de logements sociaux",
+   "position": "Propose un grand plan de constructions et de rénovations, à la fois social et écologique, pour faire baisser les prix.",
+   "mesures": [
+    "cazeneuve-la-convention-025"
+   ]
+  },
+  {
+   "sujet": "logement-social-production",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "100 000 logements sociaux par an",
+   "position": "Vise 100 000 logements sociaux par an sur le quinquennat, avec des chantiers nationaux et une réorientation des aides à la pierre vers l'adaptation de l'offre. Crée aussi un statut de logement social coopératif permettant de constituer un apport pour acheter plus tard dans le parc privé.",
+   "mesures": [
+    "villepin-la-france-humaniste-118",
+    "villepin-la-france-humaniste-119"
+   ]
+  },
+  {
+   "sujet": "garantie-loyers",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Garantie universelle des loyers",
+   "position": "Crée une Garantie Locative Universelle : un dispositif assurantiel obligatoire imposant à tout assureur habitation de couvrir tout bailleur contre les impayés, quel que soit le locataire.",
+   "mesures": [
+    "villepin-la-france-humaniste-123"
+   ]
+  },
+  {
+   "sujet": "expulsions-squat-impayes",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Justice du logement en trois mois",
+   "position": "Propose une justice du logement rendue en trois mois.",
+   "mesures": [
+    "villepin-la-france-humaniste-233"
+   ]
+  },
+  {
+   "sujet": "accession-propriete",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Mécanismes innovants d'accession",
+   "position": "Veut soutenir le plan de constructions par des mécanismes innovants d'accession à la propriété.",
+   "mesures": [
+    "cazeneuve-la-convention-026"
+   ]
+  },
+  {
+   "sujet": "accession-propriete",
+   "candidat": "philippe-horizons",
+   "valeur": "Supprimer les frais de notaire et pérenniser le PTZ",
+   "position": "Supprime les droits de mutation (« frais de notaire ») sur le premier achat des moins de 35 ans (7 000 € de gain pour 100 000 €), pérennise le PTZ et crée un PTZ « familles » à chaque naissance. Pérennise la défiscalisation des donations pour un premier achat et incite les seniors à vendre la nue-propriété.",
+   "mesures": [
+    "philippe-horizons-159",
+    "philippe-horizons-160",
+    "philippe-horizons-161",
+    "philippe-horizons-162",
+    "philippe-horizons-264"
+   ]
+  },
+  {
+   "sujet": "accession-propriete",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Banque publique du logement",
+   "position": "Crée une Banque publique du logement proposant des prêts viagers hypothécaires et des prêts hypothécaires sur la nue-propriété pour primo-accédants, notamment pour aider les seniors à adapter leurs logements.",
+   "mesures": [
+    "villepin-la-france-humaniste-122"
+   ]
+  },
+  {
+   "sujet": "fiscalite-immobiliere",
+   "candidat": "philippe-horizons",
+   "valeur": "Flat tax et allègements pour la location longue durée",
+   "position": "Applique la flat tax aux revenus locatifs, supprime l'IFI pour les logements loués en longue durée et permet déduction des charges et amortissement accéléré. Défiscalise 3 ans la transformation de bureaux vacants en logements, taxe plus ensuite les bureaux vacants et pérennise la défiscalisation des donations pour un premier achat.",
+   "mesures": [
+    "philippe-horizons-161",
+    "philippe-horizons-163",
+    "philippe-horizons-164",
+    "philippe-horizons-171",
+    "philippe-horizons-172",
+    "philippe-horizons-265"
+   ]
+  },
+  {
+   "sujet": "fiscalite-immobiliere",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Taxe sur le foncier nu et statut du bailleur privé",
+   "position": "Transforme la taxe foncière en taxe sur le foncier nu, avec forte péréquation entre communes, pour encourager la densification. Crée un statut unique du bailleur privé permettant l'amortissement fiscal des travaux de construction et de rénovation.",
+   "mesures": [
+    "villepin-la-france-humaniste-120",
+    "villepin-la-france-humaniste-121"
+   ]
+  },
+  {
+   "sujet": "renovation-energetique-aides",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Rénovation thermique massive",
+   "position": "Veut un grand plan de constructions et de rénovations, social et écologique, et une rénovation massive des logements, geste à la fois social et climatique.",
+   "mesures": [
+    "cazeneuve-la-convention-025",
+    "cazeneuve-la-convention-075"
+   ]
+  },
+  {
+   "sujet": "chauffage-energies",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "1 million de pompes à chaleur",
+   "position": "Propose 1 million de pompes à chaleur.",
+   "mesures": [
+    "villepin-la-france-humaniste-243"
+   ]
+  },
+  {
+   "sujet": "zan-etalement-densification",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Maintenir le ZAN",
+   "position": "Veut une mise en œuvre effective et solidaire du ZAN via un marché intercommunal des droits à artificialiser, avec transfert de droits contre renaturalisation ailleurs. Encourage la densification par une taxe sur le foncier nu.",
+   "mesures": [
+    "villepin-la-france-humaniste-292",
+    "villepin-la-france-humaniste-120"
+   ]
+  },
+  {
+   "sujet": "renovation-urbaine-quartiers",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Espaces communs non marchands",
+   "position": "Impose que renouvellement urbain et programmes de logement aidé prévoient des espaces communs ouverts, accessibles et gratuits (salle partagée, jardin, local associatif), avec un cadre juridique simplifié pour l'habitat partagé et intergénérationnel.",
+   "mesures": [
+    "villepin-la-france-humaniste-322"
+   ]
+  },
+  {
+   "sujet": "sans-abrisme-hebergement",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Logement d'abord",
+   "position": "Crée 30 000 places d'hébergement dans une stratégie « logement d'abord », avec habitat partagé et logement intergénérationnel à grande échelle, à partir de l'accès au logement pérenne.",
+   "mesures": [
+    "villepin-la-france-humaniste-152"
+   ]
+  },
+  {
+   "sujet": "logement-jeunes-etudiants",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Accompagner les sortants de l'ASE",
+   "position": "Crée une allocation d'autonomie pour les jeunes de l'ASE de 18 à 25 ans, fléchée vers le logement et la formation, avec référent durable. Propose aussi un pacte pluriannuel pour l'emploi, le logement, la santé mentale et les droits civiques des jeunes.",
+   "mesures": [
+    "villepin-la-france-humaniste-156",
+    "villepin-la-france-humaniste-213"
+   ]
+  },
+  {
+   "sujet": "logement-seniors",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "100 000 places d'EHPAD et logements intermédiaires",
+   "position": "Construit 100 000 places d'EHPAD et de logements intermédiaires pour le grand âge, programmées sur dix ans, et forme les professionnels à l'accompagnement de la fin de vie.",
+   "mesures": [
+    "villepin-la-france-humaniste-173"
+   ]
+  },
+  {
+   "sujet": "violences-conjugales-logement",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Protection en 24h et logement en 72h",
+   "position": "Met en place une évaluation systématique du danger et du risque de féminicide, déclenchant une protection en 24h et un logement en 72h.",
+   "mesures": [
+    "villepin-la-france-humaniste-074"
+   ]
+  },
+  {
+   "sujet": "discrimination-logement",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Sanction financière par le Défenseur des droits",
+   "position": "Donne au Défenseur des droits un pouvoir de sanction financière contre les discriminations, notamment dans l'accès au logement.",
+   "mesures": [
+    "villepin-la-france-humaniste-038"
+   ]
+  },
+  {
+   "sujet": "financement-epargne-credit",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Banque publique du logement",
+   "position": "Crée une Banque publique du logement, avec prêts viagers hypothécaires et prêts hypothécaires sur la nue-propriété pour primo-accédants, notamment pour adapter les logements de seniors.",
+   "mesures": [
+    "villepin-la-france-humaniste-122"
+   ]
+  },
+  {
+   "sujet": "habitat-alternatif-partage",
+   "candidat": "philippe-horizons",
+   "valeur": "Encourager l'habitat partagé et alternatif",
+   "position": "Crée 100 000 logements en habitat partagé et inclusif d'ici 2035 (appartement partagé, béguinage, intergénérationnel, etc.), centres-villes et centres-bourgs prioritaires.",
+   "mesures": [
+    "philippe-horizons-263"
+   ]
+  },
+  {
+   "sujet": "habitat-alternatif-partage",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Encourager l'habitat partagé et alternatif",
+   "position": "Développe à grande échelle l'habitat partagé et le logement intergénérationnel dans une stratégie « logement d'abord » de 30 000 places d'hébergement.",
+   "mesures": [
+    "villepin-la-france-humaniste-152"
+   ]
+  },
+  {
+   "sujet": "role-maires-incitations",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Planification avec régions et communes",
+   "position": "Planifie avec régions et communes la montée en charge vers 500 000 logements par an. Réforme la taxe foncière en taxe sur le foncier nu avec péréquation entre communes, et convertit des aides à la pierre en participations à la production aux côtés de bailleurs privés.",
+   "mesures": [
+    "villepin-la-france-humaniste-118",
+    "villepin-la-france-humaniste-120"
+   ]
+  }
+ ]
+}

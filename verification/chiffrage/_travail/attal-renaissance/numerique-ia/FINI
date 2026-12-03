@@ -1,0 +1,23 @@
+Les 7 mesures sont dans `e01.jsonl`, et le validateur ne signale aucune erreur, en mode partiel comme en mode final. Seules 3 de ces 7 lignes portent un montant. Les 4 autres sont `inestimable`.
+
+| Mesure | Montant (Md€ par an) | Méthode | Confiance |
+|---|---|---|---|
+| 032 – Former les Français à l'IA | 0,3 à 1,5 | Calcul : coût unitaire de formation de 609 € (France Compétences) multiplié par 0,5 à 2,5 millions de personnes | Faible |
+| 033 – Maîtriser la chaîne de l'IA | Aucun | Inestimable, doublon de la 137 | Faible |
+| 137 – 200 Md€ pour l'IA | 5 à 9,4 | Calcul : part publique de 100 Md€ sur dix ans, soit 10 Md€ par an, moins le repère de 0,655 Md€ ; marquée objectif global | Faible |
+| 153 – Politique IA européenne commune | Aucun | Inestimable : dépense portée par l'UE, quote-part française non précisée ; renvoyée à la 137 | Faible |
+| 154 – Mistral, SiPearl, Arago | Aucun | Inestimable : ni montant ni forme de soutien ; renvoyée à la 137 | Faible |
+| 186 – Former 20 millions de salariés | 1,0 à 3,0 | Calcul : 20 millions × 609 € = 12,2 Md€, lissé sur 4 ans (2027-2030) ; bas = un tiers financé par l'État | Faible |
+| 204 – Vérification de l'âge | Aucun | Inestimable : aucune estimation publique du coût pour l'État trouvée | Faible |
+
+- **Estimations officielles :** je n'en ai trouvé aucune pour ces mesures. Les trois fourchettes sont donc des calculs d'ordre de grandeur.
+- **Sources :**
+  - Pour la 137, le rapport de la Commission de l'IA (5 Md€ par an) n'est cité que par un article de presse, L'Info durable. Je n'ai pas pu lire le PDF du rapport.
+  - La page de la Commission européenne sur InvestAI (200 Md€ mobilisés, 20 Md€ pour les gigafactories) sert de repère comparatif.
+  - Les sources de la 032 et de la 186 sont France Compétences et l'INSEE.
+- **Correction pendant le travail :** le validateur a d'abord refusé la ligne 032, car France Compétences seul ne comptait pas comme source officielle. J'ai ajouté l'INSEE comme seconde source.
+- **Pas de double compte :** la 033, la 153 et la 154 sont marquées `doublon_de` la 137, et le volet salariés est compté à part dans la 186.
+
+TERMINÉ 3 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/attal-renaissance/numerique-ia: 7/7 mesures chiffrées, 0 erreur(s)

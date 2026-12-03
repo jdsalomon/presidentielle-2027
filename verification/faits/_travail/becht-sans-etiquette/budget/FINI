@@ -1,0 +1,18 @@
+Le travail est fini et le validateur ne signale aucune erreur. Les trois éléments sont vérifiés (`f01.jsonl`) et 13 incohérences ou omissions sont consignées (`f02.jsonl`).
+
+**Les trois éléments**
+- **a129 (100 Md€ de dépenses nouvelles) : invérifiable.** Aucune estimation indépendante ne chiffre ce total, et le document ne le détaille pas. Le constat de départ est exact : le déficit 2025 est de 152,5 Md€ et la dette de 3 460,5 Md€, soit 115,6 % du PIB (Insee).
+- **a138 (retour à l'équilibre en moins de 7 ans) : approximatif, calcul juste.** 50 + 50 + 70 + 25 = 195, moins 150 de déficit, donne bien 45. Mais le texte suppose une croissance proche de 3 % par an, alors que le consensus est de 0,7 à 0,9 % pour 2027. Les 20 Md€ de l'effet retour des normes sont comptés à la fois dans la croissance et dans les réformes. Les 15 Md€ de la strate territoriale sont dits « réinvestis dans les projets », donc non disponibles pour réduire le déficit.
+- **a139 (dette stable à 3 500 Md€, moins de 85 % en 10 ans) : sous-estimé, calcul erroné.** Tant que le déficit n'est pas nul, la dette continue de croître. Mon calcul propre, avec un déficit ramené de 150 à 0 en 7 ans, donne un stock de 3 800 à 4 000 Md€. Passer sous 85 % exigerait alors environ 4,5 % de croissance en valeur par an pendant 10 ans.
+
+**Incohérences et omissions**
+- **Incohérences (9) :** les doubles comptes dans les 70 Md€ de réformes, l'écart entre 100 Md€ de besoins et 45 Md€ dégagés, et le rabot « sur toutes les dépenses » alors que défense, santé et dépendance augmentent. S'y ajoutent « ni baisse d'impôt » face aux avantages fiscaux prévus, la garantie d'État du Fonds Marianne, les marges de la réforme des retraites affectées plusieurs fois et les Maisons de Vie « à moyens constants ».
+- **Omissions (4) :** défense, dépenses sociales, sécurité et frontières, prêt étudiant et salaires des enseignants.
+
+Deux limites :
+- La page du HCFP était inaccessible. J'ai repris ses chiffres de croissance dans l'article de Public Sénat qui cite son avis n° 2026-5.
+- Les calculs de trajectoire de dette de a139 sont mes estimations à partir des données de l'Insee, pas des chiffres d'un institut.
+
+TERMINÉ 3 éléments vérifiés, 13 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/becht-sans-etiquette/budget: 3/3 éléments vérifiés, 13 incohérence(s), 0 erreur(s)

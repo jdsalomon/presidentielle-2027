@@ -1,0 +1,23 @@
+{
+ "theme": "autre",
+ "mesures_lues": 2,
+ "ecartees": [],
+ "sujets": [
+  {
+   "slug": "politique-maritime",
+   "question": "Quelle politique mener pour la mer et l'espace maritime ?",
+   "description": "Orientations de l'action publique sur les océans, la mer et les activités maritimes.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-056"
+   ]
+  },
+  {
+   "slug": "transformation-sociale-oppressions",
+   "question": "Faut-il supprimer les bases économiques des oppressions et de l'exploitation, et par quels moyens ?",
+   "description": "Vision globale de transformation sociale visant à abolir l'exploitation et les oppressions qui en découlent.",
+   "mesures": [
+    "kazib-revolution-permanente-036"
+   ]
+  }
+ ]
+}

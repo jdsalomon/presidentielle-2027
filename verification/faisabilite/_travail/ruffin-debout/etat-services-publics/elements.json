@@ -1,0 +1,93 @@
+{
+ "unite": "ruffin-debout/etat-services-publics",
+ "a_examiner": [
+  {
+   "ref": "etat-services-publics/effectifs",
+   "position": "Réinternalisation de compétences publiques et recrutements ciblés : +20 000 pompiers professionnels d'ici 2030, retour aux effectifs 2007 de la DGCCRF, renfort des douanes, inspecteurs du travail, 60 000 contrats aidés, personnels administratifs dans les écoles, plus de postes aux concours."
+  },
+  {
+   "ref": "etat-services-publics/remuneration",
+   "position": "Hausse pérenne de la grille des enseignants sans contreparties, en ciblant le milieu de carrière, et +10 % pour les sapeurs-pompiers professionnels."
+  },
+  {
+   "ref": "etat-services-publics/agences-operateurs",
+   "position": "Créer une Haute Autorité à la Probité fusionnant les organes d'éthique, un Commissariat général à la planification, et annuler la fusion ASN-IRSN."
+  },
+  {
+   "ref": "etat-services-publics/nationalisations",
+   "position": "Obliger l'État à utiliser son expertise interne pour préparer toute privatisation et publier les montants versés aux conseils."
+  },
+  {
+   "ref": "etat-services-publics/decentralisation",
+   "position": "État moins jacobin co-construisant avec les élus locaux, ingénierie locale en urbanisme, et délocalisation progressive de formations et emplois publics hors métropoles."
+  },
+  {
+   "ref": "etat-services-publics/simplification-demarches",
+   "position": "Guichet unique des subventions, des aides aux vacances et de l'accompagnement des jeunes, une seule aide à la rénovation, réponse aux jeunes en trois semaines maximum."
+  },
+  {
+   "ref": "etat-services-publics/proximite",
+   "position": "Garantir aux jeunes un lieu de référence pour l'accès aux droits à moins de 20 km, ouvert jusqu'à 20 heures."
+  },
+  {
+   "ref": "etat-services-publics/transparence",
+   "position": "Publier toute mission de conseil commandée par l'État (objet, cabinet, montant, durée, suites)."
+  },
+  {
+   "ref": "etat-services-publics/ia-administration",
+   "position": "Maintenir l'interdiction des algorithmes décisionnels pour attribuer des droits ou contrôler les allocataires."
+  },
+  {
+   "ref": "etat-services-publics/souverainete-numerique",
+   "position": "Fabrique et Forge des communs numériques, réinternalisation de compétences informatiques, LaSuite, DINUM renforcée, SecNumCloud obligatoire pour les données de l'État."
+  },
+  {
+   "ref": "etat-services-publics/investissement-services",
+   "position": "Planifier la rénovation des bâtiments publics, climatisation des écoles, hôpitaux et Ehpad (3 Md€), +1 Md€ par an pour les travaux énergétiques de l'État d'ici 2030, adaptation des infrastructures, moyens aux pompiers et aux missions locales."
+  },
+  {
+   "ref": "etat-services-publics/statut-contractuels",
+   "position": "Renforcer le statut, réserver les emplois supérieurs aux fonctionnaires de carrière, créer un statut d'AESH, un statut pour les ATSEM et assistants d'éducation, et réduire le recours aux contractuels en lycée pro (18 % contre 5 %)."
+  },
+  {
+   "ref": "etat-services-publics/conseil-externalisation",
+   "position": "Cabinets possibles seulement si aucune compétence interne n'existe, réinternalisation, publication de toute mission et exclusion temporaire des cabinets fautifs."
+  },
+  {
+   "ref": "etat-services-publics/haute-fonction-publique",
+   "position": "Réserver à nouveau les emplois supérieurs aux fonctionnaires de carrière et nommer les dirigeants d'établissements par procédure publique et collégiale."
+  },
+  {
+   "ref": "etat-services-publics/commande-publique",
+   "position": "« Buy French Act » visant 80 % de commande publique localisée en France, produits locaux dans cantines et hôpitaux, flottes de véhicules fabriqués en France."
+  },
+  {
+   "ref": "etat-services-publics/gestion-hopital-ecole",
+   "position": "Retirer les tâches administratives qui rognent le temps d'enseignement (contrôle des 108 heures, autorisations d'absence, enquêtes redondantes, saisies ONDE)."
+  },
+  {
+   "ref": "etat-services-publics/deontologie",
+   "position": "Haute Autorité à la Probité, refroidissement de dix ans pour ministres et équipes, droit de regard de 5 ans, interdiction du rétro-pantouflage et des passages directs lobby-État."
+  },
+  {
+   "ref": "etat-services-publics/acces-droits",
+   "position": "Guichet unique des aides aux vacances avec notification automatique des droits, et contact des jeunes sans emploi ni formation 3 à 4 mois après le secondaire."
+  },
+  {
+   "ref": "etat-services-publics/fraude-controles",
+   "position": "Retrouver au moins les effectifs 2007 de la DGCCRF, renforcer les douanes et les moyens contre la fraude fiscale (7 Md€ par an à terme)."
+  },
+  {
+   "ref": "etat-services-publics/planification",
+   "position": "Fusionner le SGPE et le Haut-commissariat au Plan en un Commissariat général à la planification rattaché au Premier ministre."
+  },
+  {
+   "ref": "etat-services-publics/nouveaux-services",
+   "position": "Police intercommunale du logement avec moyens humains socles garantis par l'État (75 % du besoin d'ETP)."
+  },
+  {
+   "ref": "etat-services-publics/humain-dematerialisation",
+   "position": "Droit à l'humain : pour toute démarche, l'usager choisit un agent en chair et en os, l'IA ne pouvant que compléter l'accueil."
+  }
+ ]
+}

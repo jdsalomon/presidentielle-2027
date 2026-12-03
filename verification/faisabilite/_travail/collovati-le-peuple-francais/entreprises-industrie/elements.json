@@ -1,0 +1,29 @@
+{
+ "unite": "collovati-le-peuple-francais/entreprises-industrie",
+ "a_examiner": [
+  {
+   "ref": "entreprises-industrie/reindustrialisation",
+   "position": "Crée des filières permettant de s'affranchir des marchés extérieurs."
+  },
+  {
+   "ref": "entreprises-industrie/etat-strategue",
+   "position": "Dresse l'état des lieux des secteurs économiques et industriels de chaque territoire pour les favoriser."
+  },
+  {
+   "ref": "entreprises-industrie/protectionnisme-douanes",
+   "position": "Taxe à 100 % toutes les commandes effectuées hors du territoire."
+  },
+  {
+   "ref": "entreprises-industrie/aides-publiques",
+   "position": "Supprime les subventions aux entreprises, notamment du CAC40, ainsi que celles à la presse écrite et au MEDEF."
+  },
+  {
+   "ref": "entreprises-industrie/industrie-defense",
+   "position": "Programme de construction de drones tactiques et d'attaque en nombre, équipés d'IA."
+  },
+  {
+   "ref": "entreprises-industrie/etiquetage-origine",
+   "position": "Privilégier le « Fabriqué » en France et inciter les consommateurs vers ces produits."
+  }
+ ]
+}

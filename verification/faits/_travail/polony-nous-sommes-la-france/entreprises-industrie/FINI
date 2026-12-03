@@ -1,0 +1,15 @@
+Verdict pour l'élément a004 : **approximatif**. Le validateur ne signale aucune erreur.
+
+- **Ce qui est juste :** le recul de l'industrie est réel. Selon l'Insee, le poids de l'industrie manufacturière dans la valeur ajoutée est « divisé par deux, passant de 22,3 % en 1970 à 11,2 % en 2014 ». Le solde extérieur manufacturier est déficitaire depuis 2007.
+- **Ce qui ne se mesure pas :** « méthodiquement » suppose une action délibérée. L'Insee décrit surtout des causes structurelles : gains de productivité, externalisation vers les services, concurrence étrangère. Les données ne permettent ni de confirmer ni d'infirmer l'intention.
+- **Limites de la vérification :**
+  - La page Insee ouverte s'arrête à 2014.
+  - Le chiffre 2010-2020 (11,5 % à 10,4 %) vient des résultats de recherche. Je ne l'ai pas rouvert à la source.
+  - Le candidat ne cite aucune source.
+- **Incohérences et omissions :** je n'en ai trouvé aucune. Avec un seul élément, il n'y avait rien à recouper, donc je n'ai pas créé de dernier fichier pour elles. La validation finale passe sans ce fichier.
+
+Le fichier est `verification/faits/_travail/polony-nous-sommes-la-france/entreprises-industrie/f01.jsonl`.
+
+TERMINÉ 1 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/polony-nous-sommes-la-france/entreprises-industrie: 1/1 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

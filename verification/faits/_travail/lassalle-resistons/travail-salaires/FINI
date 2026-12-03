@@ -1,0 +1,12 @@
+Les trois éléments sont vérifiés et le validateur final ne signale aucune erreur. J'ai écrit `f01.jsonl` (les trois éléments) et `f02.jsonl` (une omission).
+
+- **a015 (SMIC +8 % et consommation) : approximatif.** L'OFCE confirme que les salariés au SMIC consomment une part élevée de leur revenu supplémentaire. Elle note aussi que le petit nombre de bénéficiaires limite l'effet sur la consommation globale. Je n'ai trouvé aucune source qui chiffre un effet sur l'hôtellerie-restauration. Le SMIC net est de 1 477,93 € depuis juin 2026 (service-public.gouv.fr), au-dessus des 1 400 € du programme de 2022.
+- **c003 (aide de l'État aux TPE et PMI pour embaucher des apprentis) : invérifiable.** Le programme ne donne ni montant ni effectif visé. Une aide existe déjà : 5 000 € maximum pour les moins de 250 salariés.
+- **c004 (défiscalisation pour les grandes entreprises) : invérifiable.** Le programme ne précise ni le mécanisme ni le taux. L'aide actuelle pour les 250 salariés et plus est une aide directe de 2 000 € maximum, pas une défiscalisation.
+- **Omission signalée.** Aucune des trois mesures n'apparaît dans un chiffrage d'ensemble.
+
+Deux limites : la page officielle info.gouv.fr sur le SMIC 2026 m'a renvoyé une erreur 403, donc j'ai pris l'extrait sur service-public.gouv.fr. L'évaluation OFCE porte sur un SMIC à 1 600 €, pas sur 1 400 €, et je n'ai pas trouvé d'évaluation de France Stratégie sur le sujet.
+
+TERMINÉ 3 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/lassalle-resistons/travail-salaires: 3/3 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

@@ -1,0 +1,12 @@
+Les 17 positions sont écrites dans `p01.jsonl`, `p02.jsonl` et `p03.jsonl`, et la validation finale passe sans erreur (17/17).
+
+Réserves à garder en tête :
+- **EUR-Lex vide :** EUR-Lex a renvoyé des pages vides au téléchargement, donc je n'ai pas pu recopier les directives 2003/86, 2003/109 et 2013/32, le code des visas ni le code frontières. Les explications le signalent par « à vérifier ». Plusieurs verdicts « incertain » ou « sous-conditions » en découlent.
+- **Extraits de recherche :** plusieurs extraits proviennent des résumés de la recherche et non d'une page ouverte. Ils portent la mention « extrait relevé via résultat de recherche » : l'arrêt Achughbabian, la source Justice.fr sur le titre de séjour pour soins, l'étude espagnole sur l'AME, le compte rendu du vote du 30 octobre 2025, les sources GAO, Public Sénat et Agence Europe.
+- **Deux verdicts « bloque-en-l-etat » :** je les ai retenus pour les prestations sociales et la priorité nationale, appuyés sur 2024-6 RIP, 89-269 DC et 93-325 DC. Le Conseil constitutionnel a jugé sur le fond la condition de cinq ans de résidence ou trente mois d'activité (2024-6 RIP). La censure de 2023-863 DC portait au contraire sur la procédure (cavaliers), pas sur le fond.
+- **Précédents :** peu de précédents évalués (Espagne pour l'AME, États-Unis pour les sanctions contre les employeurs, Eurostat pour les retours). Pour les autres positions, c'est « aucun précédent comparable trouvé » ou « pas d'évaluation trouvée ».
+- **Chiffrages :** les chiffrages du programme (1,11 Md€, 6,1 Md€, etc.) n'ont pas été vérifiés.
+
+TERMINÉ 17 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/le-pen-rn/immigration: 17/17 positions examinées, 0 erreur(s)

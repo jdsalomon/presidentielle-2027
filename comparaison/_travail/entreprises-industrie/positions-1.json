@@ -1,0 +1,4369 @@
+{
+ "positions": [
+  {
+   "sujet": "normes-simplification",
+   "candidat": "batho-generation-ecologie",
+   "valeur": "Stabilité des normes",
+   "position": "Propose une règle d'or de la constance pour que les normes ne changent pas en permanence.",
+   "mesures": [
+    "batho-generation-ecologie-021"
+   ]
+  },
+  {
+   "sujet": "normes-simplification",
+   "candidat": "bouamrane-ps-dissident",
+   "valeur": "Alléger les normes et les contraintes",
+   "position": "Veut alléger les normes qui paralysent l'initiative et l'efficacité.",
+   "mesures": [
+    "bouamrane-ps-dissident-025"
+   ]
+  },
+  {
+   "sujet": "normes-simplification",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Suppression massive et zéro norme nouvelle",
+   "position": "Revue systématique des normes avec obligation de compensation : deux normes supprimées pour une créée. Garantit en outre des règles stables aux industriels pour qu'ils investissent et innovent.",
+   "mesures": [
+    "cazeneuve-la-convention-052",
+    "cazeneuve-la-convention-061"
+   ]
+  },
+  {
+   "sujet": "normes-simplification",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Stabilité des normes",
+   "position": "Veut définir dans un cadre pluriannuel les impôts, taxes et normes sur les immobilisations, pour donner de la visibilité aux acteurs.",
+   "mesures": [
+    "mikolajczak-equinoxe-145"
+   ]
+  },
+  {
+   "sujet": "normes-simplification",
+   "candidat": "attal-renaissance",
+   "valeur": "Silence vaut accord et test PME",
+   "position": "Inscrit dans la Constitution un délai maximal de deux mois pour répondre aux porteurs de projets (silence vaut accord), rend obligatoire un « test PME » avant chaque loi et prévoit une loi de programmation décennale des règles économiques, fiscales et énergétiques dès 2027.",
+   "mesures": [
+    "attal-renaissance-084",
+    "attal-renaissance-122",
+    "attal-renaissance-177"
+   ]
+  },
+  {
+   "sujet": "normes-simplification",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Réduire de moitié le stock de normes",
+   "position": "Supprime la moitié des normes et procédures en 2 ans (plus de 400 000 normes, près de 80 Md€ gagnés par les entreprises), passe à une logique de résultat et de confiance, cesse la surtransposition systématique, réduit décrets et circulaires et impose une visite de terrain avant toute décision de l'État.",
+   "mesures": [
+    "becht-sans-etiquette-009",
+    "becht-sans-etiquette-010",
+    "becht-sans-etiquette-011",
+    "becht-sans-etiquette-265",
+    "becht-sans-etiquette-266"
+   ]
+  },
+  {
+   "sujet": "normes-simplification",
+   "candidat": "philippe-horizons",
+   "valeur": "Suppression massive et zéro norme nouvelle",
+   "position": "Supprime massivement des normes anciennes (loi annuelle de suppression), s'engage sur « zéro norme nouvelle » pendant le quinquennat, verrouille la surtransposition, passe de l'autorisation à la déclaration, divise par deux les délais des projets, supprime le code des marchés publics et stabilise les normes du logement 5 ans (suspension des paliers RE2020 2028 et 2031).",
+   "mesures": [
+    "philippe-horizons-137",
+    "philippe-horizons-138",
+    "philippe-horizons-139",
+    "philippe-horizons-140",
+    "philippe-horizons-141",
+    "philippe-horizons-142",
+    "philippe-horizons-143",
+    "philippe-horizons-169",
+    "philippe-horizons-170"
+   ]
+  },
+  {
+   "sujet": "normes-simplification",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Réduire de moitié le stock de normes",
+   "position": "Divise par 2 les normes administratives qui entravent les entreprises (suppression des ZFE et du seuil DPE pour louer) et promet zéro taxe et zéro norme supplémentaire pour les TPE/PME.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-005",
+    "dupont-aignan-debout-la-france-006",
+    "dupont-aignan-debout-la-france-109"
+   ]
+  },
+  {
+   "sujet": "normes-simplification",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Réduire de moitié le stock de normes",
+   "position": "Divise par deux les contraintes administratives, gèle les normes dès le premier jour (moratoire), impose une étude d'impact contraignante, la règle « une norme créée, deux supprimées », interdit la surtransposition (dont CSRD, COFRAC) et allège plusieurs régimes sectoriels (Qualiopi, CACES, anti-blanchiment, sanctions).",
+   "mesures": [
+    "lisnard-nouvelle-energie-096",
+    "lisnard-nouvelle-energie-100",
+    "lisnard-nouvelle-energie-214",
+    "lisnard-nouvelle-energie-215",
+    "lisnard-nouvelle-energie-219",
+    "lisnard-nouvelle-energie-227",
+    "lisnard-nouvelle-energie-230",
+    "lisnard-nouvelle-energie-239",
+    "lisnard-nouvelle-energie-240",
+    "lisnard-nouvelle-energie-241",
+    "lisnard-nouvelle-energie-242",
+    "lisnard-nouvelle-energie-243",
+    "lisnard-nouvelle-energie-261",
+    "lisnard-nouvelle-energie-282",
+    "lisnard-nouvelle-energie-286",
+    "lisnard-nouvelle-energie-289",
+    "lisnard-nouvelle-energie-291",
+    "lisnard-nouvelle-energie-293"
+   ]
+  },
+  {
+   "sujet": "normes-simplification",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Purge du stock et encadrement strict des normes nouvelles",
+   "position": "Supprime ou recentre dès le lendemain de l'élection les 50 (puis 100) règles les plus pénalisantes, une loi annuelle de simplification, et encadre le flux : évaluation préalable opposable, test PME, « un pour un » en valeur, autorité de veto, interdiction de surtransposition par loi organique, seuil de 50 à 100 salariés, déjudiciarisation et suppression du principe de précaution par référendum.",
+   "mesures": [
+    "retailleau-les-republicains-083",
+    "retailleau-les-republicains-091",
+    "retailleau-les-republicains-092",
+    "retailleau-les-republicains-093",
+    "retailleau-les-republicains-096",
+    "retailleau-les-republicains-097",
+    "retailleau-les-republicains-098",
+    "retailleau-les-republicains-099",
+    "retailleau-les-republicains-101",
+    "retailleau-les-republicains-102",
+    "retailleau-les-republicains-103",
+    "retailleau-les-republicains-109",
+    "retailleau-les-republicains-110",
+    "retailleau-les-republicains-111",
+    "retailleau-les-republicains-112",
+    "retailleau-les-republicains-113",
+    "retailleau-les-republicains-114",
+    "retailleau-les-republicains-115",
+    "retailleau-les-republicains-116",
+    "retailleau-les-republicains-117",
+    "retailleau-les-republicains-118",
+    "retailleau-les-republicains-119",
+    "retailleau-les-republicains-120",
+    "retailleau-les-republicains-128",
+    "retailleau-les-republicains-522",
+    "retailleau-les-republicains-654",
+    "retailleau-les-republicains-697",
+    "retailleau-les-republicains-703"
+   ]
+  },
+  {
+   "sujet": "normes-simplification",
+   "candidat": "le-pen-rn",
+   "valeur": "Simplification concertée soumise au Parlement",
+   "position": "Lance dès les premiers mois une simplification avec État, entreprises et syndicats (400 000 normes), soumise au vote du Parlement, et étend à toutes les règles le délai de carence de 5 ans après un franchissement de seuil social.",
+   "mesures": [
+    "le-pen-rn-083",
+    "le-pen-rn-085"
+   ]
+  },
+  {
+   "sujet": "normes-simplification",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Alléger les normes et les contraintes",
+   "position": "Simplifie drastiquement les procédures administratives pour les créateurs d'activité.",
+   "mesures": [
+    "philippot-les-patriotes-026"
+   ]
+  },
+  {
+   "sujet": "normes-simplification",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Fin de la surtransposition",
+   "position": "Met fin à la surtransposition des normes européennes qui pénalise les agriculteurs.",
+   "mesures": [
+    "zemmour-reconquete-053"
+   ]
+  },
+  {
+   "sujet": "normes-simplification",
+   "candidat": "asselineau-upr",
+   "valeur": "Supprimer des réglementations européennes",
+   "position": "Mène un choc de simplification en supprimant le plus grand nombre possible de réglementations européennes non pertinentes (environ 40 Md€ d'économies estimées).",
+   "mesures": [
+    "asselineau-upr-009"
+   ]
+  },
+  {
+   "sujet": "normes-simplification",
+   "candidat": "branco-les-ruches",
+   "valeur": "Alléger les normes et les contraintes",
+   "position": "Abroge les normes créant une contrainte excessive sur collectivités et PME, épure normes et certifications (calibrage des fruits et légumes), simplifie l'URSSAF et crée un service public de la comptabilité.",
+   "mesures": [
+    "branco-les-ruches-268",
+    "branco-les-ruches-279",
+    "branco-les-ruches-341",
+    "branco-les-ruches-591"
+   ]
+  },
+  {
+   "sujet": "normes-simplification",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Stabilité des normes",
+   "position": "Veut que l'état de droit protège ceux qui travaillent, entreprennent ou investissent contre les revirements de législation et les excès de bureaucratie.",
+   "mesures": [
+    "egger-solution-democratique-019"
+   ]
+  },
+  {
+   "sujet": "normes-simplification",
+   "candidat": "lassalle-resistons",
+   "valeur": "Alléger les normes et les contraintes",
+   "position": "Veut lutter contre le poids des normes et des surréglementations.",
+   "mesures": [
+    "lassalle-resistons-059"
+   ]
+  },
+  {
+   "sujet": "normes-simplification",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Alléger les normes et les contraintes",
+   "position": "Supprime les charges et contraintes administratives.",
+   "mesures": [
+    "tinland-republique-citoyenne-093"
+   ]
+  },
+  {
+   "sujet": "normes-simplification",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Réécrire les codes et mettre fin à la surtransposition",
+   "position": "Refonder le droit par la méthode « Code Napoléon » : codes du quotidien (environnement, urbanisme, travail) divisés par quatre, et fin des surtranspositions. Simplification administrative pour les PME négociée avec les organisations représentatives.",
+   "mesures": [
+    "villepin-la-france-humaniste-051",
+    "villepin-la-france-humaniste-245",
+    "villepin-la-france-humaniste-307"
+   ]
+  },
+  {
+   "sujet": "impots-production",
+   "candidat": "melenchon-lfi",
+   "valeur": "Rétablir la CVAE",
+   "position": "Rétablit la CVAE sur les plus grandes entreprises (3 Md€).",
+   "mesures": [
+    "melenchon-lfi-036"
+   ]
+  },
+  {
+   "sujet": "impots-production",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Baisse de 50 Md€ financée par la suppression d'aides",
+   "position": "Baisser les impôts de production au bénéfice de toute la chaîne productive (ETI, PME, TPE), financée par une réduction des aides fiscales.",
+   "mesures": [
+    "cazeneuve-la-convention-056"
+   ]
+  },
+  {
+   "sujet": "impots-production",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Baisser la C3S",
+   "position": "Baisse le taux de la C3S de 0,16 % à 0,13 % du chiffre d'affaires en 2027 (1 Md€ de baisse d'impôt).",
+   "mesures": [
+    "mikolajczak-equinoxe-111"
+   ]
+  },
+  {
+   "sujet": "impots-production",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Rétablir la CVAE",
+   "position": "Rétablit la CVAE pour un financement autonome des collectivités et augmente le pouvoir de taux de la TASCOM.",
+   "mesures": [
+    "tondelier-les-ecologistes-203"
+   ]
+  },
+  {
+   "sujet": "impots-production",
+   "candidat": "attal-renaissance",
+   "valeur": "Supprimer la CVAE",
+   "position": "Poursuit la baisse des impôts de production et mène à terme la suppression de la CVAE.",
+   "mesures": [
+    "attal-renaissance-052",
+    "attal-renaissance-123"
+   ]
+  },
+  {
+   "sujet": "impots-production",
+   "candidat": "philippe-horizons",
+   "valeur": "Baisse de 50 Md€ financée par la suppression d'aides",
+   "position": "Baisse de 50 Md€ les impôts de production sur le quinquennat, en supprimant 50 Md€ d'aides publiques.",
+   "mesures": [
+    "philippe-horizons-136"
+   ]
+  },
+  {
+   "sujet": "impots-production",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Baisser les impôts de production",
+   "position": "Baisse les impôts de production (3,2 % du PIB), chiffrée à 5 Md€ par an.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-007"
+   ]
+  },
+  {
+   "sujet": "impots-production",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Réduire de moitié les impôts de production",
+   "position": "Supprime la C3S et, le cas échéant, la CVAE (11,5 Md€) pour diviser par deux les impôts de production, de 2 % à 1 % du PIB.",
+   "mesures": [
+    "lisnard-nouvelle-energie-137"
+   ]
+  },
+  {
+   "sujet": "impots-production",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Supprimer les impôts de production",
+   "position": "Allège de près de 15 Md€ la fiscalité de production : suppression de la C3S (5,3 Md€) et de la CVAE (4,3 Md€), exonération de la part industrielle de la CFE (1,9 Md€), refonte du forfait social ; stabilité sur le quinquennat.",
+   "mesures": [
+    "retailleau-les-republicains-070",
+    "retailleau-les-republicains-122",
+    "retailleau-les-republicains-123",
+    "retailleau-les-republicains-124",
+    "retailleau-les-republicains-126",
+    "retailleau-les-republicains-127",
+    "retailleau-les-republicains-217",
+    "retailleau-les-republicains-698",
+    "retailleau-les-republicains-699"
+   ]
+  },
+  {
+   "sujet": "impots-production",
+   "candidat": "le-pen-rn",
+   "valeur": "Ramener au niveau moyen européen",
+   "position": "Ramène les impôts de production au niveau moyen européen dès le premier quinquennat : suppression de la CFE (8,8 Md€) et de la CVAE (2,6 Md€), suppression de la C3S dans des zones de revitalisation.",
+   "mesures": [
+    "le-pen-rn-074",
+    "le-pen-rn-076",
+    "le-pen-rn-123",
+    "le-pen-rn-199"
+   ]
+  },
+  {
+   "sujet": "impots-production",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Supprimer les impôts de production",
+   "position": "Abolition des impôts de production.",
+   "mesures": [
+    "villepin-la-france-humaniste-231"
+   ]
+  },
+  {
+   "sujet": "cout-travail",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Réduire les exonérations de cotisations",
+   "position": "Réduit les exonérations (environ 80 Md€) : prise en compte de l'intéressement et de la participation dans la réduction générale (3,7 Md€) et prolongation du gel des allègements généraux (2,8 Md€) en 2027.",
+   "mesures": [
+    "mikolajczak-equinoxe-026",
+    "mikolajczak-equinoxe-027"
+   ]
+  },
+  {
+   "sujet": "cout-travail",
+   "candidat": "roussel-pcf",
+   "valeur": "Réduire les exonérations de cotisations",
+   "position": "Supprime progressivement les exonérations de cotisations patronales (80 Md€) et conditionne les aides à la création d'emplois et au développement des territoires.",
+   "mesures": [
+    "roussel-pcf-350"
+   ]
+  },
+  {
+   "sujet": "cout-travail",
+   "candidat": "ruffin-debout",
+   "valeur": "Lisser les exonérations près du Smic",
+   "position": "Lisse les réductions de cotisations : moins fortes près du Smic et plus progressives pour « désmicardiser » les salaires (5 Md€ dès 2027).",
+   "mesures": [
+    "ruffin-debout-303"
+   ]
+  },
+  {
+   "sujet": "cout-travail",
+   "candidat": "philippe-horizons",
+   "valeur": "Exonérer les cotisations patronales au-delà de la 37e heure",
+   "position": "Supprime les cotisations patronales au-delà de la 37e heure (plus de 1 000 € par an pour un salarié au Smic).",
+   "mesures": [
+    "philippe-horizons-131"
+   ]
+  },
+  {
+   "sujet": "cout-travail",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Étudier une TVA compétitivité",
+   "position": "Étudie une TVA « Compétitivité / Relocalisation » pour baisser les charges sur les salaires ; question non tranchée.",
+   "mesures": [
+    "lisnard-nouvelle-energie-141"
+   ]
+  },
+  {
+   "sujet": "cout-travail",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Alléger les charges patronales",
+   "position": "Allège de plus de 25 Md€ le coût du travail : seuil « zéro cotisation » à 1 623 heures par an (10 Md€ autofinancés, -35 % du coût horaire) et baisse directe des cotisations patronales (15 Md€), dans la réduction de 60 % du handicap de 67 Md€.",
+   "mesures": [
+    "retailleau-les-republicains-041",
+    "retailleau-les-republicains-069",
+    "retailleau-les-republicains-071",
+    "retailleau-les-republicains-121",
+    "retailleau-les-republicains-127",
+    "retailleau-les-republicains-630",
+    "retailleau-les-republicains-698"
+   ]
+  },
+  {
+   "sujet": "cout-travail",
+   "candidat": "le-pen-rn",
+   "valeur": "Exonération temporaire liée aux hausses de salaire",
+   "position": "Permet aux entreprises d'augmenter les salaires de 10 % en les exonérant de la hausse de cotisations pendant 3 à 5 ans, pour les salaires jusqu'à 3 Smic.",
+   "mesures": [
+    "le-pen-rn-099"
+   ]
+  },
+  {
+   "sujet": "cout-travail",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Alléger les charges patronales",
+   "position": "Baisse les impôts et allège les charges des entreprises pour rapprocher le net du brut.",
+   "mesures": [
+    "zemmour-reconquete-039"
+   ]
+  },
+  {
+   "sujet": "cout-travail",
+   "candidat": "asselineau-upr",
+   "valeur": "Alléger les charges patronales",
+   "position": "Diminue de 50 % les charges patronales des PME (moins de 50 M€ de CA) et ajoute 5 % d'abattement pour l'égalité salariale.",
+   "mesures": [
+    "asselineau-upr-006",
+    "asselineau-upr-011"
+   ]
+  },
+  {
+   "sujet": "cout-travail",
+   "candidat": "branco-les-ruches",
+   "valeur": "Réduire les exonérations de cotisations",
+   "position": "Supprime les exonérations issues du CICE (RGDU).",
+   "mesures": [
+    "branco-les-ruches-371"
+   ]
+  },
+  {
+   "sujet": "cout-travail",
+   "candidat": "lassalle-resistons",
+   "valeur": "Alléger les charges patronales",
+   "position": "Exonère les TPE et PMI de charges sociales pour l'embauche des deux premiers salariés.",
+   "mesures": [
+    "lassalle-resistons-066"
+   ]
+  },
+  {
+   "sujet": "cout-travail",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Baisser les charges et réviser les exonérations",
+   "position": "Veut baisser les charges des entreprises le plus vite possible, tout en mettant fin aux exonérations (« cadeaux fiscaux »), en mieux les gérant et en élargissant l'assiette des cotisations patronales.",
+   "mesures": [
+    "tinland-republique-citoyenne-086",
+    "tinland-republique-citoyenne-349",
+    "tinland-republique-citoyenne-352",
+    "tinland-republique-citoyenne-355"
+   ]
+  },
+  {
+   "sujet": "fiscalite-societes",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "IS à 50 % minimum",
+   "position": "Majore l'impôt sur les sociétés à 50 % minimum.",
+   "mesures": [
+    "kazib-revolution-permanente-068"
+   ]
+  },
+  {
+   "sujet": "fiscalite-societes",
+   "candidat": "labib-npa-revolutionnaires",
+   "valeur": "Taxer les profits",
+   "position": "S'en prend aux profits des multinationales pour financer ses mesures.",
+   "mesures": [
+    "labib-npa-revolutionnaires-009"
+   ]
+  },
+  {
+   "sujet": "fiscalite-societes",
+   "candidat": "melenchon-lfi",
+   "valeur": "Taxer superprofits et multinationales, réformer l'IS",
+   "position": "Réforme l'IS (barème progressif, fin de l'écart PME/grandes entreprises), taxe universelle sur les multinationales (5 Md€), taxe sur les superprofits (5 Md€), hausse de la taxation des rachats d'actions (2,5 Md€) et remplacement de la CVAE.",
+   "mesures": [
+    "melenchon-lfi-039",
+    "melenchon-lfi-040",
+    "melenchon-lfi-042",
+    "melenchon-lfi-044",
+    "melenchon-lfi-247"
+   ]
+  },
+  {
+   "sujet": "fiscalite-societes",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Taxer les superprofits",
+   "position": "Instaure un mécanisme automatique de taxation des superprofits des multinationales et supprime les avantages fiscaux inefficaces profitant aux grandes entreprises.",
+   "mesures": [
+    "glucksmann-place-publique-ps-340",
+    "glucksmann-place-publique-ps-342"
+   ]
+  },
+  {
+   "sujet": "fiscalite-societes",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Lutter contre l'évasion et taxer certains surprofits",
+   "position": "Renforce contrôles et documentation sur les prix de transfert (2,6 Md€), prolonge la contribution sur les grands armateurs (0,3 Md€) et crée une contribution de 25 % sur la marge exceptionnelle des raffineurs (0,7 Md€).",
+   "mesures": [
+    "mikolajczak-equinoxe-028",
+    "mikolajczak-equinoxe-031",
+    "mikolajczak-equinoxe-033"
+   ]
+  },
+  {
+   "sujet": "fiscalite-societes",
+   "candidat": "roussel-pcf",
+   "valeur": "Taxer les profits",
+   "position": "Taxe les profits et combat l'optimisation fiscale des groupes de défense.",
+   "mesures": [
+    "roussel-pcf-091",
+    "roussel-pcf-430"
+   ]
+  },
+  {
+   "sujet": "fiscalite-societes",
+   "candidat": "ruffin-debout",
+   "valeur": "Taxer les superprofits",
+   "position": "Crée une contribution exceptionnelle sur les surprofits pétroliers et du raffinage (environ 2 Md€).",
+   "mesures": [
+    "ruffin-debout-507"
+   ]
+  },
+  {
+   "sujet": "fiscalite-societes",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Impôt minimal sur les multinationales et IS modulé",
+   "position": "Impôt minimal sur les sociétés de plus d'un milliard de CA, modulation de l'IS selon l'affectation des bénéfices (contre le rachat d'actions) et ajustement à la baisse du taux réduit pour TPE, PME et associations.",
+   "mesures": [
+    "tondelier-les-ecologistes-124",
+    "tondelier-les-ecologistes-169",
+    "tondelier-les-ecologistes-170"
+   ]
+  },
+  {
+   "sujet": "fiscalite-societes",
+   "candidat": "attal-renaissance",
+   "valeur": "Maintenir l'IS à 25 %",
+   "position": "Maintient le taux de l'impôt sur les sociétés à 25 %.",
+   "mesures": [
+    "attal-renaissance-124"
+   ]
+  },
+  {
+   "sujet": "fiscalite-societes",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Incitations à l'IS et taxation des multinationales",
+   "position": "Crédit d'impôt production pour les bénéfices réinvestis en France (4 Md€ par an), baisse d'IS jusqu'à 10 points via la « participation gaullienne », et imposition du bénéfice consolidé des multinationales au prorata du CA (10 Md€ après 5 ans).",
+   "mesures": [
+    "dupont-aignan-debout-la-france-009",
+    "dupont-aignan-debout-la-france-029",
+    "dupont-aignan-debout-la-france-043"
+   ]
+  },
+  {
+   "sujet": "fiscalite-societes",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "IS partagé entre État et bloc communal",
+   "position": "Concilie compétitivité fiscale et autonomie du bloc communal, par exemple par une part nationale et locale de l'IS.",
+   "mesures": [
+    "lisnard-nouvelle-energie-139"
+   ]
+  },
+  {
+   "sujet": "fiscalite-societes",
+   "candidat": "le-pen-rn",
+   "valeur": "Taxer les superprofits",
+   "position": "Taxe à 33 % les profits exceptionnels de crise, crée des taxes sur superdividendes (0,75 Md€) et rachats d'actions (8,4 Md€), exempte les ETI du « super-IS » et plaide pour un taux minimal mondial de 25 % au lieu de 15 %.",
+   "mesures": [
+    "le-pen-rn-127",
+    "le-pen-rn-137",
+    "le-pen-rn-164",
+    "le-pen-rn-165",
+    "le-pen-rn-197"
+   ]
+  },
+  {
+   "sujet": "fiscalite-societes",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Lutter contre l'optimisation fiscale",
+   "position": "Lutte contre l'optimisation fiscale des grands groupes et crée un système fiscal favorable à la production nationale qui taxe la concurrence déloyale.",
+   "mesures": [
+    "philippot-les-patriotes-104",
+    "philippot-les-patriotes-106"
+   ]
+  },
+  {
+   "sujet": "fiscalite-societes",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Alléger les entreprises et taxer les grands groupes",
+   "position": "Allège la fiscalité des entreprises, instaure une taxe annuelle sur les machines et l'IA (TAMIA), taxe les grands groupes internationaux et combat les profiteurs de crise.",
+   "mesures": [
+    "tinland-republique-citoyenne-051",
+    "tinland-republique-citoyenne-091",
+    "tinland-republique-citoyenne-206",
+    "tinland-republique-citoyenne-364"
+   ]
+  },
+  {
+   "sujet": "aides-publiques",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Supprimer ou réduire les aides",
+   "position": "Supprime les aides publiques aux grandes entreprises et récupère l'argent versé à celles qui licencient.",
+   "mesures": [
+    "kazib-revolution-permanente-013",
+    "kazib-revolution-permanente-064"
+   ]
+  },
+  {
+   "sujet": "aides-publiques",
+   "candidat": "melenchon-lfi",
+   "valeur": "Conditionner les aides",
+   "position": "Conditionne les aides à des contreparties écologiques et sociales avec remboursement en cas de non-respect, rend publiques les aides aux grandes entreprises et crée une commission d'enquête.",
+   "mesures": [
+    "melenchon-lfi-057",
+    "melenchon-lfi-1228",
+    "melenchon-lfi-245"
+   ]
+  },
+  {
+   "sujet": "aides-publiques",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Supprimer ou réduire les aides",
+   "position": "Réduire les aides fiscales pour financer la baisse des impôts de production.",
+   "mesures": [
+    "cazeneuve-la-convention-056"
+   ]
+  },
+  {
+   "sujet": "aides-publiques",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Supprimer ou réduire les aides",
+   "position": "Supprime les avantages fiscaux inefficaces ou injustifiés, notamment ceux des grandes entreprises.",
+   "mesures": [
+    "glucksmann-place-publique-ps-340"
+   ]
+  },
+  {
+   "sujet": "aides-publiques",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Conditionner les aides",
+   "position": "Conditionne les aides à des critères ex ante (pas de condamnation, activité en France) et ex post (emploi, brevets) ; réduit de 0,4 Md€ les dépenses des chambres de commerce.",
+   "mesures": [
+    "mikolajczak-equinoxe-010",
+    "mikolajczak-equinoxe-159"
+   ]
+  },
+  {
+   "sujet": "aides-publiques",
+   "candidat": "roussel-pcf",
+   "valeur": "Conditionner les aides",
+   "position": "Conditionne et contrôle l'argent public via des commissions de travailleurs et d'élus, supprime les exonérations fiscales des grandes entreprises, supprime progressivement les exonérations patronales (80 Md€) et conditionne les crédits de R&D.",
+   "mesures": [
+    "roussel-pcf-074",
+    "roussel-pcf-090",
+    "roussel-pcf-350",
+    "roussel-pcf-436"
+   ]
+  },
+  {
+   "sujet": "aides-publiques",
+   "candidat": "ruffin-debout",
+   "valeur": "Conditionner les aides",
+   "position": "Conditionne l'argent public au maintien des emplois, à l'investissement et à la formation sous peine de remboursement, cible les aides sur PME et ETI industrielles, utilise les aides d'État européennes pour les secteurs menacés et rationalise les niches (10 Md€ dès 2027).",
+   "mesures": [
+    "ruffin-debout-277",
+    "ruffin-debout-282",
+    "ruffin-debout-283",
+    "ruffin-debout-298",
+    "ruffin-debout-301",
+    "ruffin-debout-302",
+    "ruffin-debout-500"
+   ]
+  },
+  {
+   "sujet": "aides-publiques",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Conditionner les aides",
+   "position": "Conditionne les aides à des critères environnementaux et sociaux avec sanctions et remboursement, et à des contrats de transition (plans de transition pour plus de 250 salariés).",
+   "mesures": [
+    "tondelier-les-ecologistes-154",
+    "tondelier-les-ecologistes-177",
+    "tondelier-les-ecologistes-238",
+    "tondelier-les-ecologistes-277"
+   ]
+  },
+  {
+   "sujet": "aides-publiques",
+   "candidat": "attal-renaissance",
+   "valeur": "Remplacer les subventions par la commande publique",
+   "position": "Remplacer la tradition de subvention par une politique de commande publique, y compris pour les 200 milliards d'euros de France 2040 et la défense : l'argent public achète des produits et services plutôt que de saupoudrer des aides.",
+   "mesures": [
+    "attal-renaissance-201"
+   ]
+  },
+  {
+   "sujet": "aides-publiques",
+   "candidat": "philippe-horizons",
+   "valeur": "Supprimer ou réduire les aides",
+   "position": "Supprime 50 Md€ d'aides publiques pour baisser d'autant les impôts de production.",
+   "mesures": [
+    "philippe-horizons-136"
+   ]
+  },
+  {
+   "sujet": "aides-publiques",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Réorienter les aides vers la production",
+   "position": "Audite France 2030 et la French Tech pour un patriotisme économique et rétablit les primes à l'aménagement du territoire pour zones fragiles.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-197",
+    "dupont-aignan-debout-la-france-471"
+   ]
+  },
+  {
+   "sujet": "aides-publiques",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Réorienter les aides vers la production",
+   "position": "Sanctuarise le CIR et les aides aux secteurs fragiles, oriente les financements vers des partenariats industriels à résultats mesurables et redéploie des aides agricoles vers l'investissement productif.",
+   "mesures": [
+    "retailleau-les-republicains-129",
+    "retailleau-les-republicains-160",
+    "retailleau-les-republicains-188"
+   ]
+  },
+  {
+   "sujet": "aides-publiques",
+   "candidat": "asselineau-upr",
+   "valeur": "Supprimer ou réduire les aides",
+   "position": "Supprime le CICE pour les très grandes entreprises (10 Md€ d'économies).",
+   "mesures": [
+    "asselineau-upr-008"
+   ]
+  },
+  {
+   "sujet": "aides-publiques",
+   "candidat": "branco-les-ruches",
+   "valeur": "Supprimer ou réduire les aides",
+   "position": "Supprime les exonérations issues du CICE (RGDU) et tient compte du patrimoine et des revenus dans l'attribution des aides.",
+   "mesures": [
+    "branco-les-ruches-370",
+    "branco-les-ruches-371"
+   ]
+  },
+  {
+   "sujet": "aides-publiques",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Supprimer ou réduire les aides",
+   "position": "Supprime les subventions aux entreprises, notamment du CAC40, ainsi que celles à la presse écrite et au MEDEF.",
+   "mesures": [
+    "collovati-le-peuple-francais-081",
+    "collovati-le-peuple-francais-125"
+   ]
+  },
+  {
+   "sujet": "aides-publiques",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Supprimer ou réduire les aides",
+   "position": "Réduit les aides diverses aux entreprises.",
+   "mesures": [
+    "legendre-a-nous-maintenant-014"
+   ]
+  },
+  {
+   "sujet": "aides-publiques",
+   "candidat": "polony-nous-sommes-la-france",
+   "valeur": "Réorienter les aides vers la production",
+   "position": "Oriente l'argent public vers ceux qui investissent, forment et produisent en France.",
+   "mesures": [
+    "polony-nous-sommes-la-france-007"
+   ]
+  },
+  {
+   "sujet": "aides-publiques",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Supprimer ou réduire les aides",
+   "position": "Met fin aux exonérations fiscales et de cotisations, refuse CIR et CICE aux entreprises qui suppriment des emplois et supprime la subvention de l'Assurance maladie aux entreprises.",
+   "mesures": [
+    "tinland-republique-citoyenne-086",
+    "tinland-republique-citoyenne-098",
+    "tinland-republique-citoyenne-358"
+   ]
+  },
+  {
+   "sujet": "aides-publiques",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Conditionner les aides",
+   "position": "Contrats d'Intérêt Général avec les entreprises de plus de 1 000 salariés, intégrant toutes les aides et les conditionnant à des engagements sociaux, économiques et environnementaux (emploi des seniors, jeunes, handicap, alternance, carbone, R&D, cessions de titres).",
+   "mesures": [
+    "villepin-la-france-humaniste-309"
+   ]
+  },
+  {
+   "sujet": "cir-recherche",
+   "candidat": "melenchon-lfi",
+   "valeur": "Supprimer le CIR",
+   "position": "Supprime le CIR (8 Md€) au profit de dotations récurrentes aux universités et instituts de recherche.",
+   "mesures": [
+    "melenchon-lfi-577"
+   ]
+  },
+  {
+   "sujet": "cir-recherche",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Incitations fiscales ciblées",
+   "position": "Mettre en place des incitations fiscales ciblées sur la recherche et les investissements productifs.",
+   "mesures": [
+    "cazeneuve-la-convention-062"
+   ]
+  },
+  {
+   "sujet": "cir-recherche",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Recentrer le CIR",
+   "position": "Refonde le CIR en le plafonnant pour les grands groupes et en le recentrant sur PME, ETI industrielles et jeunes entreprises innovantes.",
+   "mesures": [
+    "glucksmann-place-publique-ps-052"
+   ]
+  },
+  {
+   "sujet": "cir-recherche",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Recentrer le CIR",
+   "position": "Barème progressif : 30 % jusqu'à 2 M€ de dépenses, 20 % de 2 à 10 M€, 5 % de 10 à 100 M€, rien au-delà (3 Md€ de recettes en 2027).",
+   "mesures": [
+    "mikolajczak-equinoxe-029"
+   ]
+  },
+  {
+   "sujet": "cir-recherche",
+   "candidat": "roussel-pcf",
+   "valeur": "Conditionner le CIR à la localisation",
+   "position": "Conditionne strictement les crédits publics de R&D à des investissements réels en local, avec critères environnementaux et sociétaux.",
+   "mesures": [
+    "roussel-pcf-436"
+   ]
+  },
+  {
+   "sujet": "cir-recherche",
+   "candidat": "ruffin-debout",
+   "valeur": "Recentrer le CIR",
+   "position": "Recentre le CIR sur PME et ETI industrielles et le conditionne à la localisation des emplois (3 Md€ dès 2027) ; conditionne CIR et crédit d'impôt innovation du conseil informatique aux communs numériques.",
+   "mesures": [
+    "ruffin-debout-304",
+    "ruffin-debout-423"
+   ]
+  },
+  {
+   "sujet": "cir-recherche",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Recentrer le CIR",
+   "position": "Recentre et verdit le CIR sur PME et ETI, et réforme la propriété intellectuelle, les bureaux de transfert, les clusters, les instituts Carnot et la transparence des partenariats privés.",
+   "mesures": [
+    "tondelier-les-ecologistes-180",
+    "tondelier-les-ecologistes-331",
+    "tondelier-les-ecologistes-332",
+    "tondelier-les-ecologistes-333",
+    "tondelier-les-ecologistes-335",
+    "tondelier-les-ecologistes-802"
+   ]
+  },
+  {
+   "sujet": "cir-recherche",
+   "candidat": "attal-renaissance",
+   "valeur": "Maintenir le CIR",
+   "position": "Garantit la pérennité du CIR dans une loi de programmation de dix ans votée dès 2027.",
+   "mesures": [
+    "attal-renaissance-122"
+   ]
+  },
+  {
+   "sujet": "cir-recherche",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Refonder le financement public de la recherche",
+   "position": "Refonde la recherche dans un cadre DEF-I-TECH concentré sur les priorités technologiques et crée un statut de chercheur-entrepreneur.",
+   "mesures": [
+    "becht-sans-etiquette-030",
+    "becht-sans-etiquette-032"
+   ]
+  },
+  {
+   "sujet": "cir-recherche",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Investir dans la recherche",
+   "position": "Investit 3 Md€ dans la recherche pour convertir les inventions en innovations industrielles.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-055"
+   ]
+  },
+  {
+   "sujet": "cir-recherche",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Rapprocher recherche et industrie",
+   "position": "Crée un consortium national de recherche et d'innovation public-privé, des clusters de biotechnologie et favorise l'investissement en capital.",
+   "mesures": [
+    "lisnard-nouvelle-energie-045",
+    "lisnard-nouvelle-energie-049",
+    "lisnard-nouvelle-energie-140"
+   ]
+  },
+  {
+   "sujet": "cir-recherche",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Maintenir le CIR",
+   "position": "Sanctuarise le CIR et renforce les contrôles contre ses dérives ; ne finance que la recherche avec débouché industriel, facilite la circulation des talents et redéploie jusqu'à 2 000 emplois de chercheurs vers les sciences et technologies.",
+   "mesures": [
+    "retailleau-les-republicains-129",
+    "retailleau-les-republicains-158",
+    "retailleau-les-republicains-159",
+    "retailleau-les-republicains-160",
+    "retailleau-les-republicains-161",
+    "retailleau-les-republicains-162",
+    "retailleau-les-republicains-356"
+   ]
+  },
+  {
+   "sujet": "cir-recherche",
+   "candidat": "le-pen-rn",
+   "valeur": "Maintenir le CIR",
+   "position": "Pérennise et simplifie le CIR et le crédit d'impôt innovation, en évitant leur détournement par des entreprises qui délocalisent.",
+   "mesures": [
+    "le-pen-rn-086"
+   ]
+  },
+  {
+   "sujet": "cir-recherche",
+   "candidat": "branco-les-ruches",
+   "valeur": "Supprimer le CIR",
+   "position": "Supprime le CIR pour financer une hausse de 30 % de la R&D publique (doublement du budget du CNRS), réoriente les financements « Startup nation » et développe la recherche appliquée universitaire.",
+   "mesures": [
+    "branco-les-ruches-377",
+    "branco-les-ruches-390",
+    "branco-les-ruches-405"
+   ]
+  },
+  {
+   "sujet": "cir-recherche",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Recentrer le CIR",
+   "position": "Réserver le CIR à la France et le cibler sur la deeptech et l'innovation de rupture, avec deux options (taux élevé et contrôle approfondi, ou abattement plus faible semi-automatique). Porter la R&D à 3 % du PIB en fin de quinquennat, créer un Centre National de la Recherche Appliquée, réformer les SATT, 2 500 CIFRE, assouplir le statut JEI.",
+   "mesures": [
+    "villepin-la-france-humaniste-239",
+    "villepin-la-france-humaniste-240",
+    "villepin-la-france-humaniste-275",
+    "villepin-la-france-humaniste-281",
+    "villepin-la-france-humaniste-282",
+    "villepin-la-france-humaniste-283",
+    "villepin-la-france-humaniste-284"
+   ]
+  },
+  {
+   "sujet": "transmission-entreprises",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Recentrer ou durcir le Dutreil",
+   "position": "Exonération de 75 % jusqu'à 2 M€ transmis par bénéficiaire, 50 % de 2 à 10 M€, rien au-delà (2,5 Md€ de recettes en 2027).",
+   "mesures": [
+    "mikolajczak-equinoxe-035"
+   ]
+  },
+  {
+   "sujet": "transmission-entreprises",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Recentrer ou durcir le Dutreil",
+   "position": "Plafonne l'abattement Dutreil à 50 % au-delà de 50 M€, supprime l'abattement assurance-vie et la niche Copé, réforme l'assiette et la durée de conservation.",
+   "mesures": [
+    "tondelier-les-ecologistes-168"
+   ]
+  },
+  {
+   "sujet": "transmission-entreprises",
+   "candidat": "attal-renaissance",
+   "valeur": "Maintenir le Dutreil",
+   "position": "Loi de programmation votée dès 2027 garantissant pour dix ans la pérennité du CIR et du pacte Dutreil. Faciliter l'orientation de l'assurance-vie vers les PME face aux 500 000 PME à transmettre en dix ans.",
+   "mesures": [
+    "attal-renaissance-122",
+    "attal-renaissance-221"
+   ]
+  },
+  {
+   "sujet": "transmission-entreprises",
+   "candidat": "philippe-horizons",
+   "valeur": "Maintenir le Dutreil",
+   "position": "Maintient le pacte Dutreil pour la transmission des entreprises familiales.",
+   "mesures": [
+    "philippe-horizons-147"
+   ]
+  },
+  {
+   "sujet": "transmission-entreprises",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Exonérer la transmission",
+   "position": "Exonère de 90 % la valeur des titres d'une entreprise transmise (75 % aujourd'hui).",
+   "mesures": [
+    "dupont-aignan-debout-la-france-028"
+   ]
+  },
+  {
+   "sujet": "transmission-entreprises",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Réformer les droits de succession sur les entreprises",
+   "position": "Propose de réformer les droits de succession sur les entreprises, sans détail.",
+   "mesures": [
+    "lisnard-nouvelle-energie-138"
+   ]
+  },
+  {
+   "sujet": "transmission-entreprises",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Différer l'impôt jusqu'à la cession",
+   "position": "Différer automatiquement les droits de mutation sur les entreprises à activité réelle jusqu'à la cession, nouvelle voie à côté du Dutreil, y compris pour les exploitations agricoles.",
+   "mesures": [
+    "retailleau-les-republicains-067",
+    "retailleau-les-republicains-165",
+    "retailleau-les-republicains-194"
+   ]
+  },
+  {
+   "sujet": "transmission-entreprises",
+   "candidat": "le-pen-rn",
+   "valeur": "Exonérer la transmission",
+   "position": "Supprime la fiscalité sur les transmissions de TPE/PME/ETI contre une détention d'au moins 10 ans, sur le modèle du Dutreil élargi.",
+   "mesures": [
+    "le-pen-rn-095",
+    "le-pen-rn-195"
+   ]
+  },
+  {
+   "sujet": "transmission-entreprises",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Exonérer la transmission",
+   "position": "Supprime les droits de succession, notamment pour faciliter la transmission des entreprises familiales.",
+   "mesures": [
+    "zemmour-reconquete-037"
+   ]
+  },
+  {
+   "sujet": "transmission-entreprises",
+   "candidat": "branco-les-ruches",
+   "valeur": "Recentrer ou durcir le Dutreil",
+   "position": "Réforme le Dutreil : imposition différenciée selon la durée de thésaurisation dans les holdings et la nature de l'actif, taxation des plus-values latentes, fin du cumul avec d'autres défiscalisations.",
+   "mesures": [
+    "branco-les-ruches-302"
+   ]
+  },
+  {
+   "sujet": "transmission-entreprises",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Exonérer la transmission",
+   "position": "Transmission d'entreprise de son vivant sans droits de succession (0 €) tant qu'il n'y a pas de revente, dans un cadre de sécurité juridique et fiscale.",
+   "mesures": [
+    "villepin-la-france-humaniste-229"
+   ]
+  },
+  {
+   "sujet": "reprise-salaries-ess",
+   "candidat": "melenchon-lfi",
+   "valeur": "Droit de préemption des salariés",
+   "position": "Crée un droit de préemption pour reprendre l'entreprise en coopérative et un droit de reprise préférentiel ; généralise l'ESS, favorise SCIC, Scop et CAE et donne priorité aux structures non lucratives sur certaines activités.",
+   "mesures": [
+    "melenchon-lfi-101",
+    "melenchon-lfi-1148",
+    "melenchon-lfi-218",
+    "melenchon-lfi-226",
+    "melenchon-lfi-227",
+    "melenchon-lfi-228",
+    "melenchon-lfi-232"
+   ]
+  },
+  {
+   "sujet": "reprise-salaries-ess",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Soutenir la reprise coopérative et l'ESS",
+   "position": "Soutient la reprise d'entreprises par les salariés en Scop et crée une agence de financement de l'ESS.",
+   "mesures": [
+    "glucksmann-place-publique-ps-015",
+    "glucksmann-place-publique-ps-135"
+   ]
+  },
+  {
+   "sujet": "reprise-salaries-ess",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Soutenir la reprise coopérative et l'ESS",
+   "position": "Finance la stratégie nationale de l'ESS de juillet 2026 (0,05 Md€ en 2027).",
+   "mesures": [
+    "mikolajczak-equinoxe-062"
+   ]
+  },
+  {
+   "sujet": "reprise-salaries-ess",
+   "candidat": "roussel-pcf",
+   "valeur": "Droit de préemption des salariés",
+   "position": "Instaure un droit de préemption des salariés et collectivités sur les entreprises menacées, mobilise l'épargne salariale pour les reprises en Scop/Scic, soutient l'ESS et les CAE et repense le rôle des banques.",
+   "mesures": [
+    "roussel-pcf-098",
+    "roussel-pcf-124",
+    "roussel-pcf-355",
+    "roussel-pcf-358",
+    "roussel-pcf-360",
+    "roussel-pcf-362"
+   ]
+  },
+  {
+   "sujet": "reprise-salaries-ess",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Soutenir la reprise coopérative et l'ESS",
+   "position": "Facilite la reprise en Scop ou Scic, crée un fonds pour les salariés repreneurs et un droit de préemption sur les machines-outils en cas de fermeture d'usine.",
+   "mesures": [
+    "tondelier-les-ecologistes-151",
+    "tondelier-les-ecologistes-210",
+    "tondelier-les-ecologistes-236"
+   ]
+  },
+  {
+   "sujet": "reprise-salaries-ess",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Incitation fiscale à la reprise, sans obligation d'information",
+   "position": "Abroge l'obligation d'information préalable des salariés (loi Hamon) et la remplace par une exonération de plus-values du cédant en cas de cession à un véhicule de reprise salarié.",
+   "mesures": [
+    "lisnard-nouvelle-energie-238"
+   ]
+  },
+  {
+   "sujet": "reprise-salaries-ess",
+   "candidat": "asselineau-upr",
+   "valeur": "Soutenir la reprise coopérative et l'ESS",
+   "position": "Favorise les reprises par des coopératives salariales des sites que les multinationales veulent fermer.",
+   "mesures": [
+    "asselineau-upr-005"
+   ]
+  },
+  {
+   "sujet": "reprise-salaries-ess",
+   "candidat": "branco-les-ruches",
+   "valeur": "Droit de préemption des salariés",
+   "position": "Crée un droit de préemption de l'État et des salariés sur toute fermeture ou vente, obligatoirement en coopérative, et une loi programmatique réduisant l'imposition des Scop.",
+   "mesures": [
+    "branco-les-ruches-309",
+    "branco-les-ruches-310",
+    "branco-les-ruches-311"
+   ]
+  },
+  {
+   "sujet": "reprise-salaries-ess",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Soutenir la reprise coopérative et l'ESS",
+   "position": "Soutient l'autogestion, les coopératives et les pratiques démocratiques dans les entreprises.",
+   "mesures": [
+    "tinland-republique-citoyenne-055"
+   ]
+  },
+  {
+   "sujet": "reprise-salaries-ess",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Soutenir la reprise coopérative et l'ESS",
+   "position": "Créer un statut de coentreprise sociale associant association et entreprise, et généraliser le mécénat de compétence via une campagne nationale avec le MEDEF, les syndicats de branche et les fédérations.",
+   "mesures": [
+    "villepin-la-france-humaniste-197",
+    "villepin-la-france-humaniste-199"
+   ]
+  },
+  {
+   "sujet": "gouvernance-salaries",
+   "candidat": "melenchon-lfi",
+   "valeur": "Salariés au conseil d'administration",
+   "position": "Veto suspensif du comité d'entreprise sur licenciements et cessions, un tiers au moins de représentants des salariés dans les instances des grandes entreprises, vote de défiance, délégué au travail réel.",
+   "mesures": [
+    "melenchon-lfi-219",
+    "melenchon-lfi-220",
+    "melenchon-lfi-221",
+    "melenchon-lfi-224",
+    "melenchon-lfi-315"
+   ]
+  },
+  {
+   "sujet": "gouvernance-salaries",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Salariés au conseil d'administration",
+   "position": "Intègre davantage de représentants des salariés dans les conseils d'administration dès 100 salariés et renforce leur pouvoir pour la transition écologique.",
+   "mesures": [
+    "glucksmann-place-publique-ps-137",
+    "glucksmann-place-publique-ps-380"
+   ]
+  },
+  {
+   "sujet": "gouvernance-salaries",
+   "candidat": "roussel-pcf",
+   "valeur": "Nouveaux pouvoirs des salariés sur la gestion",
+   "position": "Donne de nouveaux pouvoirs aux salariés sur la gestion, avec des critères d'efficacité sociale et écologique opposés à la rentabilité financière, y compris dans la défense.",
+   "mesures": [
+    "roussel-pcf-354",
+    "roussel-pcf-359",
+    "roussel-pcf-434"
+   ]
+  },
+  {
+   "sujet": "gouvernance-salaries",
+   "candidat": "ruffin-debout",
+   "valeur": "Salariés au conseil d'administration",
+   "position": "Un tiers de salariés au conseil d'administration et une demi-journée par mois de discussion sur le travail sans hiérarchie.",
+   "mesures": [
+    "ruffin-debout-146",
+    "ruffin-debout-410",
+    "ruffin-debout-411"
+   ]
+  },
+  {
+   "sujet": "gouvernance-salaries",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Salariés au conseil d'administration",
+   "position": "Postes de droit au conseil : 2 postes au-delà de 250 salariés, un tiers au-delà de 1 000, la moitié au-delà de 5 000 ; renforce le rôle des CSE (avis conforme sur la RSE, commissions, formation doublée).",
+   "mesures": [
+    "tondelier-les-ecologistes-149",
+    "tondelier-les-ecologistes-150"
+   ]
+  },
+  {
+   "sujet": "gouvernance-salaries",
+   "candidat": "attal-renaissance",
+   "valeur": "Développer l'actionnariat et l'intéressement",
+   "position": "Étend l'intéressement aux petites structures.",
+   "mesures": [
+    "attal-renaissance-117"
+   ]
+  },
+  {
+   "sujet": "gouvernance-salaries",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Développer l'actionnariat et l'intéressement",
+   "position": "Renforce intéressement et participation jusqu'à l'actionnariat salarié, sans droit de vote en assemblée mais avec une voix au conseil d'administration.",
+   "mesures": [
+    "becht-sans-etiquette-033"
+   ]
+  },
+  {
+   "sujet": "gouvernance-salaries",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Développer l'actionnariat et l'intéressement",
+   "position": "« Participation gaullienne » (baisse d'IS jusqu'à 10 points selon l'actionnariat salarié), label de participation et baisse d'IS pour les entreprises accordant des sièges délibératifs aux salariés.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-029",
+    "dupont-aignan-debout-la-france-030",
+    "dupont-aignan-debout-la-france-031"
+   ]
+  },
+  {
+   "sujet": "gouvernance-salaries",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Développer l'actionnariat et l'intéressement",
+   "position": "Supprime la contribution patronale sur actions gratuites, BSPCE et stock-options (0,5 Md€) et sécurise l'imposition en plus-value des gains des salariés et dirigeants.",
+   "mesures": [
+    "retailleau-les-republicains-362",
+    "retailleau-les-republicains-363"
+   ]
+  },
+  {
+   "sujet": "gouvernance-salaries",
+   "candidat": "asselineau-upr",
+   "valeur": "Développer l'actionnariat et l'intéressement",
+   "position": "Relance et approfondit les dispositifs de participation des salariés au capital.",
+   "mesures": [
+    "asselineau-upr-004"
+   ]
+  },
+  {
+   "sujet": "gouvernance-salaries",
+   "candidat": "branco-les-ruches",
+   "valeur": "Salariés au conseil d'administration",
+   "position": "Adopte une loi de participation et de représentation obligatoire des salariés aux conseils d'administration.",
+   "mesures": [
+    "branco-les-ruches-308"
+   ]
+  },
+  {
+   "sujet": "gouvernance-salaries",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Salariés au conseil d'administration",
+   "position": "30 % des sièges (un tiers) des conseils pour les entreprises de plus de 1 000 salariés, participation étendue aux entreprises de plus de 50 salariés avec incitations dès 10, un euro de participation pour deux euros de dividende, et actionnariat collectif généralisé.",
+   "mesures": [
+    "villepin-la-france-humaniste-115",
+    "villepin-la-france-humaniste-116",
+    "villepin-la-france-humaniste-179",
+    "villepin-la-france-humaniste-212"
+   ]
+  },
+  {
+   "sujet": "nationalisations-pole-public",
+   "candidat": "arthaud-lutte-ouvriere",
+   "valeur": "Expropriation sans indemnité",
+   "position": "Exproprie sans indemnité ni rachat les actionnaires, en commençant par le pétrole et les industries de guerre.",
+   "mesures": [
+    "arthaud-lutte-ouvriere-010"
+   ]
+  },
+  {
+   "sujet": "nationalisations-pole-public",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Expropriation sans indemnité",
+   "position": "Exproprie banques et secteurs stratégiques (énergie, transports, santé), renationalise les secteurs privatisés et nationalise sans indemnité les entreprises qui ferment ou licencient, sous contrôle des travailleurs.",
+   "mesures": [
+    "kazib-revolution-permanente-011",
+    "kazib-revolution-permanente-014",
+    "kazib-revolution-permanente-060",
+    "kazib-revolution-permanente-069",
+    "kazib-revolution-permanente-071",
+    "kazib-revolution-permanente-074",
+    "kazib-revolution-permanente-075"
+   ]
+  },
+  {
+   "sujet": "nationalisations-pole-public",
+   "candidat": "labib-npa-revolutionnaires",
+   "valeur": "Expropriation sans indemnité",
+   "position": "Exproprie les milliardaires et les grandes entreprises pour que les travailleurs décident de la production.",
+   "mesures": [
+    "labib-npa-revolutionnaires-001",
+    "labib-npa-revolutionnaires-002"
+   ]
+  },
+  {
+   "sujet": "nationalisations-pole-public",
+   "candidat": "melenchon-lfi",
+   "valeur": "Nationalisations et pôles publics étendus",
+   "position": "Pôles publics dans les secteurs stratégiques (médicament, énergie, armement, satellite, banque), nationalise ArcelorMittal France, ArianeGroup et certaines filiales critiques, renationalise Engie, revient sur les privatisations et rend effectif le droit de réquisition.",
+   "mesures": [
+    "melenchon-lfi-102",
+    "melenchon-lfi-103",
+    "melenchon-lfi-164",
+    "melenchon-lfi-209",
+    "melenchon-lfi-210",
+    "melenchon-lfi-213",
+    "melenchon-lfi-646",
+    "melenchon-lfi-703",
+    "melenchon-lfi-723",
+    "melenchon-lfi-749",
+    "melenchon-lfi-750",
+    "melenchon-lfi-929",
+    "melenchon-lfi-946"
+   ]
+  },
+  {
+   "sujet": "nationalisations-pole-public",
+   "candidat": "roussel-pcf",
+   "valeur": "Nationalisations et pôles publics étendus",
+   "position": "Nationalise banques et industries stratégiques comme Total et les autoroutes, crée un pôle public de l'énergie et un pôle public de défense.",
+   "mesures": [
+    "roussel-pcf-004",
+    "roussel-pcf-029",
+    "roussel-pcf-043",
+    "roussel-pcf-309",
+    "roussel-pcf-438"
+   ]
+  },
+  {
+   "sujet": "nationalisations-pole-public",
+   "candidat": "ruffin-debout",
+   "valeur": "Nationalisations ciblées",
+   "position": "Rend l'État majoritaire dans des pôles ciblés (santé, défense, numérique), pôle public du médicament, nationalisations possibles pour les entreprises stratégiques, et encadre les privatisations futures.",
+   "mesures": [
+    "ruffin-debout-064",
+    "ruffin-debout-068",
+    "ruffin-debout-306",
+    "ruffin-debout-307",
+    "ruffin-debout-308"
+   ]
+  },
+  {
+   "sujet": "nationalisations-pole-public",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Nationalisations ciblées",
+   "position": "Protège les entreprises industrielles stratégiques, avec gestion publique exceptionnelle en cas de nécessité et renforcement du décret Montebourg.",
+   "mesures": [
+    "tondelier-les-ecologistes-235"
+   ]
+  },
+  {
+   "sujet": "nationalisations-pole-public",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Nationalisations ciblées",
+   "position": "Renationalise les autoroutes sans indemnité et maintient les barrages hydroélectriques dans le giron d'EDF.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-051",
+    "dupont-aignan-debout-la-france-321"
+   ]
+  },
+  {
+   "sujet": "nationalisations-pole-public",
+   "candidat": "le-pen-rn",
+   "valeur": "Golden share",
+   "position": "Achète une golden share dans ATOS, Arcelor et Opella (0,496 Md€ en 2026).",
+   "mesures": [
+    "le-pen-rn-201"
+   ]
+  },
+  {
+   "sujet": "nationalisations-pole-public",
+   "candidat": "asselineau-upr",
+   "valeur": "Nationalisations et pôles publics étendus",
+   "position": "Renationalise ou stoppe la privatisation des grands services publics (énergie, eau, EDF, La Poste, autoroutes, RATP, SNCF) et crée un pôle public pharmaceutique.",
+   "mesures": [
+    "asselineau-upr-040",
+    "asselineau-upr-081"
+   ]
+  },
+  {
+   "sujet": "nationalisations-pole-public",
+   "candidat": "branco-les-ruches",
+   "valeur": "Nationalisations et pôles publics étendus",
+   "position": "Interdit les cessions de patrimoine public hors référendum, crée un pôle public de l'armement, nationalise MBDA, électricité, eau, poste, télécoms, STMicro et exproprie CMA CGM et les autoroutes.",
+   "mesures": [
+    "branco-les-ruches-018",
+    "branco-les-ruches-233",
+    "branco-les-ruches-234",
+    "branco-les-ruches-380",
+    "branco-les-ruches-385",
+    "branco-les-ruches-391",
+    "branco-les-ruches-395",
+    "branco-les-ruches-402",
+    "branco-les-ruches-477",
+    "branco-les-ruches-610",
+    "branco-les-ruches-661",
+    "branco-les-ruches-673",
+    "branco-les-ruches-674",
+    "branco-les-ruches-696"
+   ]
+  },
+  {
+   "sujet": "nationalisations-pole-public",
+   "candidat": "lalanne-france-libre",
+   "valeur": "Nationalisations ciblées",
+   "position": "Nationalise les entreprises à vocation sociale assurant un profit à l'État et récupère le patrimoine national cédé au privé.",
+   "mesures": [
+    "lalanne-france-libre-017",
+    "lalanne-france-libre-018"
+   ]
+  },
+  {
+   "sujet": "nationalisations-pole-public",
+   "candidat": "lassalle-resistons",
+   "valeur": "Nationalisations ciblées",
+   "position": "Redonne à l'État l'initiative dans les secteurs clés, rachète des entreprises sensibles via la BPI et renationalise EDF, les autoroutes et des entreprises de défense.",
+   "mesures": [
+    "lassalle-resistons-062",
+    "lassalle-resistons-063",
+    "lassalle-resistons-064"
+   ]
+  },
+  {
+   "sujet": "nationalisations-pole-public",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Nationalisations ciblées",
+   "position": "Nationalise certaines banques et entreprises privées, stoppe la privatisation des aéroports et annule celle des autoroutes.",
+   "mesures": [
+    "tinland-republique-citoyenne-085",
+    "tinland-republique-citoyenne-103",
+    "tinland-republique-citoyenne-105"
+   ]
+  },
+  {
+   "sujet": "nationalisations-pole-public",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Fonds public d'actifs et régie des autoroutes",
+   "position": "Créer le Fonds France, caisse inaliénable de 1 200 à 1 500 Md€ d'actifs publics fusionnant les gestionnaires d'actifs, et reprendre les autoroutes en régie publique à l'échéance des concessions (2031 et 2036).",
+   "mesures": [
+    "villepin-la-france-humaniste-234",
+    "villepin-la-france-humaniste-236"
+   ]
+  },
+  {
+   "sujet": "etat-strategue",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Planification publique",
+   "position": "Veut une production planifiée démocratiquement, au service des besoins et de l'environnement.",
+   "mesures": [
+    "kazib-revolution-permanente-034"
+   ]
+  },
+  {
+   "sujet": "etat-strategue",
+   "candidat": "labib-npa-revolutionnaires",
+   "valeur": "Planification publique",
+   "position": "Planifie à l'échelle mondiale ressources, besoins et production.",
+   "mesures": [
+    "labib-npa-revolutionnaires-012"
+   ]
+  },
+  {
+   "sujet": "etat-strategue",
+   "candidat": "melenchon-lfi",
+   "valeur": "Planification publique",
+   "position": "Plans d'investissement public pour la bifurcation écologique et la souveraineté, comités stratégiques de filières réformés et stratégie industrielle votée chaque année au Parlement.",
+   "mesures": [
+    "melenchon-lfi-048",
+    "melenchon-lfi-097",
+    "melenchon-lfi-098"
+   ]
+  },
+  {
+   "sujet": "etat-strategue",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "État stratège sur des filières prioritaires",
+   "position": "Sécuriser par l'État les filières stratégiques, garantir des règles stables aux industriels, une politique industrielle commune et une doctrine de concurrence moins dogmatique en Europe, et une vaste relance ancrée dans le plan École-Climat-Solidarité.",
+   "mesures": [
+    "cazeneuve-la-convention-060",
+    "cazeneuve-la-convention-061",
+    "cazeneuve-la-convention-114",
+    "cazeneuve-la-convention-115",
+    "cazeneuve-la-convention-131"
+   ]
+  },
+  {
+   "sujet": "etat-strategue",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Politique de champions européens",
+   "position": "Revient sur le dogme de la concurrence libre et non faussée pour favoriser des champions européens dans les secteurs stratégiques.",
+   "mesures": [
+    "glucksmann-place-publique-ps-017"
+   ]
+  },
+  {
+   "sujet": "etat-strategue",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "État stratège sur des filières prioritaires",
+   "position": "Classe les secteurs stratégiques en trois niveaux et organise six conventions sectorielles.",
+   "mesures": [
+    "mikolajczak-equinoxe-170",
+    "mikolajczak-equinoxe-174"
+   ]
+  },
+  {
+   "sujet": "etat-strategue",
+   "candidat": "roussel-pcf",
+   "valeur": "Planification publique",
+   "position": "Planification démocratique pour réindustrialiser, filières stratégiques définies par l'État et souveraineté industrielle sur trois niveaux.",
+   "mesures": [
+    "roussel-pcf-005",
+    "roussel-pcf-100",
+    "roussel-pcf-433"
+   ]
+  },
+  {
+   "sujet": "etat-strategue",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Planification publique",
+   "position": "Organise un Grenelle de l'industrie pour une loi d'orientation et de programmation industrielle, et réforme le droit de la concurrence et les aides d'État au niveau européen.",
+   "mesures": [
+    "tondelier-les-ecologistes-234",
+    "tondelier-les-ecologistes-277"
+   ]
+  },
+  {
+   "sujet": "etat-strategue",
+   "candidat": "attal-renaissance",
+   "valeur": "Politique de champions européens",
+   "position": "Une seule politique industrielle entre pays volontaires, avec commande publique massive, préférence européenne assumée et douze grands projets technologiques (de l'IA à l'espace et à la santé).",
+   "mesures": [
+    "attal-renaissance-226"
+   ]
+  },
+  {
+   "sujet": "etat-strategue",
+   "candidat": "philippe-horizons",
+   "valeur": "État stratège sur des filières prioritaires",
+   "position": "Lance le plan Horizon 2050 succédant à France 2030, avec un euro public pour un euro privé, concentré sur les fonds propres des acteurs technologiques critiques.",
+   "mesures": [
+    "philippe-horizons-194"
+   ]
+  },
+  {
+   "sujet": "etat-strategue",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Commissariat au Plan",
+   "position": "Réhabilite un vrai commissariat au Plan pour créer de nouvelles filières industrielles (robotique, quantique, IA).",
+   "mesures": [
+    "dupont-aignan-debout-la-france-047"
+   ]
+  },
+  {
+   "sujet": "etat-strategue",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "État stratège sur des filières prioritaires",
+   "position": "Met en place des clusters ou filières d'avenir autour des pépites françaises (robotique, énergie, cybersécurité, IA).",
+   "mesures": [
+    "lisnard-nouvelle-energie-147"
+   ]
+  },
+  {
+   "sujet": "etat-strategue",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Commissariat au Plan",
+   "position": "Concentre les financements sur sept secteurs stratégiques et confie à un Commissariat au Plan la feuille de route de chacun.",
+   "mesures": [
+    "retailleau-les-republicains-163",
+    "retailleau-les-republicains-164"
+   ]
+  },
+  {
+   "sujet": "etat-strategue",
+   "candidat": "le-pen-rn",
+   "valeur": "État stratège sur des filières prioritaires",
+   "position": "Arbitre les relations interentreprises dans les filières stratégiques en cas de fragilisation d'un maillon.",
+   "mesures": [
+    "le-pen-rn-130"
+   ]
+  },
+  {
+   "sujet": "etat-strategue",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Planification publique",
+   "position": "Développe une planification économique souveraine, un protectionnisme intelligent et de grands projets portés par l'État stratège.",
+   "mesures": [
+    "philippot-les-patriotes-022",
+    "philippot-les-patriotes-024"
+   ]
+  },
+  {
+   "sujet": "etat-strategue",
+   "candidat": "asselineau-upr",
+   "valeur": "État stratège sur des filières prioritaires",
+   "position": "Fait reprendre à l'État son rôle d'acteur stratégique dans les investissements d'avenir.",
+   "mesures": [
+    "asselineau-upr-076"
+   ]
+  },
+  {
+   "sujet": "etat-strategue",
+   "candidat": "branco-les-ruches",
+   "valeur": "Commissariat au Plan",
+   "position": "Plan quinquennal industriel et énergétique par loi organique via le Commissaire au Plan, fusion des structures redondantes, contrôle constitutionnel de la souveraineté, filières intégrées par branches.",
+   "mesures": [
+    "branco-les-ruches-011",
+    "branco-les-ruches-101",
+    "branco-les-ruches-338",
+    "branco-les-ruches-658",
+    "branco-les-ruches-660"
+   ]
+  },
+  {
+   "sujet": "etat-strategue",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "État stratège sur des filières prioritaires",
+   "position": "Dresse l'état des lieux des secteurs économiques et industriels de chaque territoire pour les favoriser.",
+   "mesures": [
+    "collovati-le-peuple-francais-073"
+   ]
+  },
+  {
+   "sujet": "etat-strategue",
+   "candidat": "lassalle-resistons",
+   "valeur": "État stratège sur des filières prioritaires",
+   "position": "Redonne à l'État l'initiative dans les secteurs clés de l'économie.",
+   "mesures": [
+    "lassalle-resistons-062"
+   ]
+  },
+  {
+   "sujet": "etat-strategue",
+   "candidat": "polony-nous-sommes-la-france",
+   "valeur": "Planification publique",
+   "position": "Fait de l'État un stratège qui planifie les investissements essentiels et protège infrastructures et filières vitales.",
+   "mesures": [
+    "polony-nous-sommes-la-france-006"
+   ]
+  },
+  {
+   "sujet": "etat-strategue",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "État stratège sur des filières prioritaires",
+   "position": "Un Plan sous l'autorité du Président : nouveau nucléaire, IA souveraine, sûre et sobre, avec retour des Grands Projets.",
+   "mesures": [
+    "villepin-la-france-humaniste-237"
+   ]
+  },
+  {
+   "sujet": "reindustrialisation",
+   "candidat": "melenchon-lfi",
+   "valeur": "Relocalisation et souveraineté par filières stratégiques",
+   "position": "Agence des relocalisations, plan de reconstruction industrielle (semi-conducteurs, médicaments), reprise de sites en difficulté, acier décarboné via nationalisation d'ArcelorMittal France et rattrapage en robotique (400 robots pour 10 000 salariés).",
+   "mesures": [
+    "melenchon-lfi-095",
+    "melenchon-lfi-096",
+    "melenchon-lfi-102",
+    "melenchon-lfi-103",
+    "melenchon-lfi-109",
+    "melenchon-lfi-110"
+   ]
+  },
+  {
+   "sujet": "reindustrialisation",
+   "candidat": "batho-generation-ecologie",
+   "valeur": "Industrie d'économie circulaire",
+   "position": "Stratégie industrielle d'économie circulaire (recyclage, réparation, réemploi), pouvant créer 1 million d'emplois non délocalisables.",
+   "mesures": [
+    "batho-generation-ecologie-037"
+   ]
+  },
+  {
+   "sujet": "reindustrialisation",
+   "candidat": "bouamrane-ps-dissident",
+   "valeur": "Relocalisation et souveraineté par filières stratégiques",
+   "position": "Rendre la France souveraine sur l'alimentation, le calcul, l'énergie et l'industrie.",
+   "mesures": [
+    "bouamrane-ps-dissident-029"
+   ]
+  },
+  {
+   "sujet": "reindustrialisation",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Relocalisation et souveraineté par filières stratégiques",
+   "position": "Plan de réindustrialisation sur dix ans, territoires productifs (écoles de métiers, recherche appliquée, zones d'activité décarbonées), financements innovants avec les collectivités, filière du bâtiment écologique et politique industrielle commune européenne.",
+   "mesures": [
+    "cazeneuve-la-convention-059",
+    "cazeneuve-la-convention-068",
+    "cazeneuve-la-convention-069",
+    "cazeneuve-la-convention-080",
+    "cazeneuve-la-convention-114"
+   ]
+  },
+  {
+   "sujet": "reindustrialisation",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Relocalisation et souveraineté par filières stratégiques",
+   "position": "Stratégie de relocalisation et de maintien industriel dans les secteurs stratégiques, coordonnée au niveau européen, avec 1,2 Md€ de prêts Bpifrance en 2027.",
+   "mesures": [
+    "mikolajczak-equinoxe-110",
+    "mikolajczak-equinoxe-167"
+   ]
+  },
+  {
+   "sujet": "reindustrialisation",
+   "candidat": "roussel-pcf",
+   "valeur": "Relocalisation et souveraineté par filières stratégiques",
+   "position": "Planification démocratique et nouveau pacte industriel sous contrôle public, reconquête de la chimie, métallurgie et sidérurgie, relocalisation des productions nécessaires et souveraineté sur trois niveaux.",
+   "mesures": [
+    "roussel-pcf-005",
+    "roussel-pcf-096",
+    "roussel-pcf-100",
+    "roussel-pcf-103",
+    "roussel-pcf-433"
+   ]
+  },
+  {
+   "sujet": "reindustrialisation",
+   "candidat": "ruffin-debout",
+   "valeur": "Relocalisation et souveraineté par filières stratégiques",
+   "position": "Plan « 100 produits » à relocaliser, éolien, électrification des fours verriers, aides ciblées contre la concurrence déloyale et fabrication locale exigée dans les renouvelables.",
+   "mesures": [
+    "ruffin-debout-203",
+    "ruffin-debout-217",
+    "ruffin-debout-219",
+    "ruffin-debout-282",
+    "ruffin-debout-297"
+   ]
+  },
+  {
+   "sujet": "reindustrialisation",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Fonds public de réindustrialisation",
+   "position": "Fonds souverain adossé à un « livret industrie », Grenelle de l'industrie avec loi de programmation, diagnostic préalable des ressources et remise en état des friches.",
+   "mesures": [
+    "tondelier-les-ecologistes-094",
+    "tondelier-les-ecologistes-233",
+    "tondelier-les-ecologistes-234"
+   ]
+  },
+  {
+   "sujet": "reindustrialisation",
+   "candidat": "attal-renaissance",
+   "valeur": "Relocalisation et souveraineté par filières stratégiques",
+   "position": "Industrie décarbonée sur le territoire, réduction de la dépendance à la Chine par relocalisation partielle et diversification européenne des fournisseurs (matières rares, composants, médicaments), politique industrielle commune avec douze grands projets.",
+   "mesures": [
+    "attal-renaissance-007",
+    "attal-renaissance-020",
+    "attal-renaissance-226"
+   ]
+  },
+  {
+   "sujet": "reindustrialisation",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Relocalisation et souveraineté par filières stratégiques",
+   "position": "Autonomie dans cinq domaines vitaux (se nourrir, se soigner, se défendre, se déplacer, se loger), « économie de la Vie », trois grands projets industriels outre-mer, retour dans les cinq premières puissances économiques.",
+   "mesures": [
+    "becht-sans-etiquette-002",
+    "becht-sans-etiquette-003",
+    "becht-sans-etiquette-022",
+    "becht-sans-etiquette-023",
+    "becht-sans-etiquette-315"
+   ]
+  },
+  {
+   "sujet": "reindustrialisation",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Objectif chiffré de part de l'industrie",
+   "position": "Industrie manufacturière à 15 % du PIB en 10 ans (20 % en 20 ans), 1 million d'emplois relocalisés et 1 million créés, fonds de relocalisation de 4 Md€ par an.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-008",
+    "dupont-aignan-debout-la-france-099",
+    "dupont-aignan-debout-la-france-201"
+   ]
+  },
+  {
+   "sujet": "reindustrialisation",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Soutien aux filières d'avenir",
+   "position": "Facilite les filières d'avenir : protéines végétales, bois, chimie verte.",
+   "mesures": [
+    "lisnard-nouvelle-energie-068"
+   ]
+  },
+  {
+   "sujet": "reindustrialisation",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Fonds public de réindustrialisation",
+   "position": "Fonds France Production de 600 M€ par an piloté par les régions, financements concentrés sur sept secteurs stratégiques et relance d'une filière d'onduleurs.",
+   "mesures": [
+    "retailleau-les-republicains-144",
+    "retailleau-les-republicains-163",
+    "retailleau-les-republicains-269"
+   ]
+  },
+  {
+   "sujet": "reindustrialisation",
+   "candidat": "le-pen-rn",
+   "valeur": "Objectif chiffré de part de l'industrie",
+   "position": "Dimensionne le parc électrique pour une industrie manufacturière à 20 % du PIB entre 2045 et 2050, soutient relocalisations et commande publique locale, protège les secteurs d'excellence.",
+   "mesures": [
+    "le-pen-rn-070",
+    "le-pen-rn-098",
+    "le-pen-rn-138"
+   ]
+  },
+  {
+   "sujet": "reindustrialisation",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Fonds public de réindustrialisation",
+   "position": "Réindustrialise l'économie et crée une Caisse nationale pour l'équipement et la réindustrialisation (crédit productif public).",
+   "mesures": [
+    "philippot-les-patriotes-014",
+    "philippot-les-patriotes-018"
+   ]
+  },
+  {
+   "sujet": "reindustrialisation",
+   "candidat": "asselineau-upr",
+   "valeur": "Relocalisation et souveraineté par filières stratégiques",
+   "position": "Investit dans les composants électroniques et rapatrie la production grâce au contrôle des mouvements de marchandises et de capitaux.",
+   "mesures": [
+    "asselineau-upr-071",
+    "asselineau-upr-104"
+   ]
+  },
+  {
+   "sujet": "reindustrialisation",
+   "candidat": "branco-les-ruches",
+   "valeur": "Relocalisation et souveraineté par filières stratégiques",
+   "position": "Relance la production nationale par relocalisation et filières intégrées, robotisation et électrification, filière robotique et fabrication locale pour les énergies alternatives.",
+   "mesures": [
+    "branco-les-ruches-372",
+    "branco-les-ruches-394",
+    "branco-les-ruches-667"
+   ]
+  },
+  {
+   "sujet": "reindustrialisation",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Relocalisation et souveraineté par filières stratégiques",
+   "position": "Crée des filières permettant de s'affranchir des marchés extérieurs.",
+   "mesures": [
+    "collovati-le-peuple-francais-079"
+   ]
+  },
+  {
+   "sujet": "reindustrialisation",
+   "candidat": "lassalle-resistons",
+   "valeur": "Relocalisation et souveraineté par filières stratégiques",
+   "position": "Définit un plan Marshall pour la réindustrialisation.",
+   "mesures": [
+    "lassalle-resistons-060"
+   ]
+  },
+  {
+   "sujet": "reindustrialisation",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Relocalisation et souveraineté par filières stratégiques",
+   "position": "Démondialisation : relocalisation, hausse des volumes produits en France, autonomie sur médicaments, masques, engrais, semences, redonne vie à des sites industriels.",
+   "mesures": [
+    "legendre-a-nous-maintenant-025",
+    "legendre-a-nous-maintenant-035",
+    "legendre-a-nous-maintenant-047",
+    "legendre-a-nous-maintenant-048",
+    "legendre-a-nous-maintenant-049"
+   ]
+  },
+  {
+   "sujet": "reindustrialisation",
+   "candidat": "polony-nous-sommes-la-france",
+   "valeur": "Relocalisation et souveraineté par filières stratégiques",
+   "position": "Redonne à la France sa puissance industrielle d'ici dix ans et produit les machines et technologies dont dépend sa souveraineté.",
+   "mesures": [
+    "polony-nous-sommes-la-france-001",
+    "polony-nous-sommes-la-france-004"
+   ]
+  },
+  {
+   "sujet": "reindustrialisation",
+   "candidat": "rohou-mei",
+   "valeur": "Relocalisation et souveraineté par filières stratégiques",
+   "position": "Relocalise l'économie : retour des productions de biens de base comme objectif de politique économique.",
+   "mesures": [
+    "rohou-mei-001"
+   ]
+  },
+  {
+   "sujet": "reindustrialisation",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Objectif chiffré de part de l'industrie",
+   "position": "Porter l'industrie de 10 à 14 % de la valeur ajoutée, avec les investissements du Fonds France orientés vers la réindustrialisation et des contrats territoriaux de compétences dans 100 territoires pilotes.",
+   "mesures": [
+    "villepin-la-france-humaniste-238",
+    "villepin-la-france-humaniste-304",
+    "villepin-la-france-humaniste-305"
+   ]
+  },
+  {
+   "sujet": "foncier-projets",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Réutiliser les friches",
+   "position": "Finance des sites clés en main (jusqu'à 1 500 ha, 0,6 Md€) en priorité sur les friches, en coordination avec les élus.",
+   "mesures": [
+    "mikolajczak-equinoxe-107",
+    "mikolajczak-equinoxe-160"
+   ]
+  },
+  {
+   "sujet": "foncier-projets",
+   "candidat": "ruffin-debout",
+   "valeur": "Réutiliser les friches",
+   "position": "L'État prend en charge 100 % des surcoûts de remobilisation des friches (environ 1 Md€ par an) et encadre entrepôts, plateformes et data centers.",
+   "mesures": [
+    "ruffin-debout-270",
+    "ruffin-debout-305"
+   ]
+  },
+  {
+   "sujet": "foncier-projets",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Réutiliser les friches",
+   "position": "Diagnostic préalable des ressources, priorité à la réimplantation d'activités productives et plan de remise en état des friches.",
+   "mesures": [
+    "tondelier-les-ecologistes-094"
+   ]
+  },
+  {
+   "sujet": "foncier-projets",
+   "candidat": "attal-renaissance",
+   "valeur": "Accélérer les procédures et limiter les recours",
+   "position": "Un seul recours par projet portant sur sa globalité, décision définitive sous dix-huit mois maximum.",
+   "mesures": [
+    "attal-renaissance-132"
+   ]
+  },
+  {
+   "sujet": "foncier-projets",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Foncier industriel facilité et ZAN assoupli",
+   "position": "Déroge au ZAN pour les nouvelles activités et libère des terrains non agricoles pour des usines, dans l'esprit de Notre-Dame.",
+   "mesures": [
+    "becht-sans-etiquette-021",
+    "becht-sans-etiquette-026"
+   ]
+  },
+  {
+   "sujet": "foncier-projets",
+   "candidat": "philippe-horizons",
+   "valeur": "Accélérer les procédures et limiter les recours",
+   "position": "Divise par deux les délais des projets et supprime la Commission nationale du débat public.",
+   "mesures": [
+    "philippe-horizons-143",
+    "philippe-horizons-144"
+   ]
+  },
+  {
+   "sujet": "foncier-projets",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Foncier industriel facilité et ZAN assoupli",
+   "position": "Sort l'industrie du ZAN, facilite les extensions de sites (environ 10 000 ha), registre national des friches, délai d'instruction opposable de neuf mois, sociétés foncières publiques (1 000 ha disponibles), malus et crédit d'impôt de 30 % pour les friches.",
+   "mesures": [
+    "retailleau-les-republicains-113",
+    "retailleau-les-republicains-146",
+    "retailleau-les-republicains-147",
+    "retailleau-les-republicains-148",
+    "retailleau-les-republicains-305",
+    "retailleau-les-republicains-519",
+    "retailleau-les-republicains-538",
+    "retailleau-les-republicains-611",
+    "retailleau-les-republicains-612",
+    "retailleau-les-republicains-613",
+    "retailleau-les-republicains-705"
+   ]
+  },
+  {
+   "sujet": "foncier-projets",
+   "candidat": "branco-les-ruches",
+   "valeur": "Accélérer les procédures et limiter les recours",
+   "position": "Guichet unique pour les sites industriels (étude en six mois, recours en trois mois) et plan de reconversion des sols durcissant le ZAN et réorientant les friches.",
+   "mesures": [
+    "branco-les-ruches-368",
+    "branco-les-ruches-689"
+   ]
+  },
+  {
+   "sujet": "foncier-projets",
+   "candidat": "lassalle-resistons",
+   "valeur": "Zones franches fiscales",
+   "position": "Zones franches dans les communes de moins de 15 000 habitants, sans taxe foncière ni IS.",
+   "mesures": [
+    "lassalle-resistons-065"
+   ]
+  },
+  {
+   "sujet": "foncier-projets",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Réutiliser les friches",
+   "position": "Redonne vie à des sites industriels éloignés des villes avec les pouvoirs publics.",
+   "mesures": [
+    "legendre-a-nous-maintenant-025"
+   ]
+  },
+  {
+   "sujet": "foncier-projets",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Foncier industriel facilité et autorisations refondues",
+   "position": "Refonte radicale du régime d'autorisation des projets et foncières publiques régionales (10 milliards d'euros) achetant des terrains industriels pré-autorisés, mis à bail emphytéotique.",
+   "mesures": [
+    "villepin-la-france-humaniste-230",
+    "villepin-la-france-humaniste-303"
+   ]
+  },
+  {
+   "sujet": "libre-echange",
+   "candidat": "melenchon-lfi",
+   "valeur": "Suspendre ou sortir des accords",
+   "position": "Moratoire sur les accords de libre-échange et la libre circulation des marchandises et capitaux, inventaire des accords, renégociation de l'OMC.",
+   "mesures": [
+    "melenchon-lfi-115",
+    "melenchon-lfi-123",
+    "melenchon-lfi-914",
+    "melenchon-lfi-917",
+    "melenchon-lfi-987"
+   ]
+  },
+  {
+   "sujet": "libre-echange",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Réciprocité et renégociation",
+   "position": "Adopter en Europe une approche commerciale moins naïve.",
+   "mesures": [
+    "cazeneuve-la-convention-116"
+   ]
+  },
+  {
+   "sujet": "libre-echange",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Réciprocité et renégociation",
+   "position": "Impose des mesures miroirs dans les accords commerciaux et sort des logiques de libre-échange.",
+   "mesures": [
+    "glucksmann-place-publique-ps-371"
+   ]
+  },
+  {
+   "sujet": "libre-echange",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Réciprocité et renégociation",
+   "position": "Suspend ou renégocie au cas par cas les traités pour assurer le respect des clauses de sauvegarde.",
+   "mesures": [
+    "mikolajczak-equinoxe-165"
+   ]
+  },
+  {
+   "sujet": "libre-echange",
+   "candidat": "roussel-pcf",
+   "valeur": "Réciprocité et renégociation",
+   "position": "Conclut des traités de maîtrise du commerce et du partage des technologies avec protections sociales et écologiques, et active les instruments contre l'extraterritorialité américaine.",
+   "mesures": [
+    "roussel-pcf-061",
+    "roussel-pcf-401"
+   ]
+  },
+  {
+   "sujet": "libre-echange",
+   "candidat": "ruffin-debout",
+   "valeur": "Suspendre ou sortir des accords",
+   "position": "Sort des traités avec les pays ne respectant pas les exigences sociales et environnementales, refuse le CETA, stoppe les négociations en cours et déclenche les sauvegardes du Mercosur.",
+   "mesures": [
+    "ruffin-debout-108",
+    "ruffin-debout-278",
+    "ruffin-debout-279",
+    "ruffin-debout-280"
+   ]
+  },
+  {
+   "sujet": "libre-echange",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Réciprocité et renégociation",
+   "position": "Dénonce puis renégocie l'accord UE-États-Unis du 27 juillet 2025 pour imposer la réciprocité et intègre des clauses OIT contraignantes.",
+   "mesures": [
+    "tondelier-les-ecologistes-243",
+    "tondelier-les-ecologistes-903"
+   ]
+  },
+  {
+   "sujet": "libre-echange",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Suspendre ou sortir des accords",
+   "position": "Rompt les accords déloyaux (CETA, Nouvelle-Zélande, Kenya, Ukraine, Mercosur), rétablit le veto de la France et renégocie tous les accords en sortant de l'UE.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-012",
+    "dupont-aignan-debout-la-france-302",
+    "dupont-aignan-debout-la-france-444"
+   ]
+  },
+  {
+   "sujet": "libre-echange",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Réciprocité et renégociation",
+   "position": "Porte au niveau européen des clauses de réciprocité systématiques dans tous les accords commerciaux.",
+   "mesures": [
+    "retailleau-les-republicains-138"
+   ]
+  },
+  {
+   "sujet": "libre-echange",
+   "candidat": "le-pen-rn",
+   "valeur": "Refuser les nouveaux accords risqués",
+   "position": "Défend le juste échange et la régionalisation des chaînes de valeur et refuse les accords faisant peser un risque sur les filières stratégiques.",
+   "mesures": [
+    "le-pen-rn-132",
+    "le-pen-rn-134"
+   ]
+  },
+  {
+   "sujet": "libre-echange",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Suspendre ou sortir des accords",
+   "position": "Se libère des accords de libre-échange signés par l'UE.",
+   "mesures": [
+    "philippot-les-patriotes-023"
+   ]
+  },
+  {
+   "sujet": "libre-echange",
+   "candidat": "branco-les-ruches",
+   "valeur": "Refuser les nouveaux accords risqués",
+   "position": "Bloque les négociations de traités de libre-échange et reprend le contrôle de la politique commerciale selon des critères écologiques, sanitaires et sociaux.",
+   "mesures": [
+    "branco-les-ruches-342",
+    "branco-les-ruches-712"
+   ]
+  },
+  {
+   "sujet": "libre-echange",
+   "candidat": "lassalle-resistons",
+   "valeur": "Refuser les nouveaux accords risqués",
+   "position": "Retire à la Commission la représentation de la France dans les traités de protection des investissements et interrompt leur négociation (CETA…).",
+   "mesures": [
+    "lassalle-resistons-141",
+    "lassalle-resistons-142"
+   ]
+  },
+  {
+   "sujet": "libre-echange",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Refuser les nouveaux accords risqués",
+   "position": "Refuse l'adhésion au traité transatlantique et l'inclusion de droits spécifiques pour les investisseurs.",
+   "mesures": [
+    "tinland-republique-citoyenne-289",
+    "tinland-republique-citoyenne-290"
+   ]
+  },
+  {
+   "sujet": "protectionnisme-douanes",
+   "candidat": "melenchon-lfi",
+   "valeur": "Protectionnisme assumé (droits de douane, quotas, taxes)",
+   "position": "Taxe kilométrique aux frontières, mesures antidumping d'urgence (sidérurgie, automobile, pharmacie), bouclier douanier outre-mer et clause de sauvegarde sanitaire.",
+   "mesures": [
+    "melenchon-lfi-085",
+    "melenchon-lfi-113",
+    "melenchon-lfi-117",
+    "melenchon-lfi-118",
+    "melenchon-lfi-914",
+    "melenchon-lfi-928"
+   ]
+  },
+  {
+   "sujet": "protectionnisme-douanes",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Défense commerciale et mesures miroirs",
+   "position": "Adopter en Europe une approche commerciale moins naïve.",
+   "mesures": [
+    "cazeneuve-la-convention-116"
+   ]
+  },
+  {
+   "sujet": "protectionnisme-douanes",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Défense commerciale et mesures miroirs",
+   "position": "Renforce la défense commerciale (clauses de protection, antidumping, filtrage), le MACF, le devoir de vigilance et impose des mesures miroirs.",
+   "mesures": [
+    "glucksmann-place-publique-ps-018",
+    "glucksmann-place-publique-ps-338",
+    "glucksmann-place-publique-ps-370",
+    "glucksmann-place-publique-ps-371"
+   ]
+  },
+  {
+   "sujet": "protectionnisme-douanes",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Défense commerciale et mesures miroirs",
+   "position": "Rend la défense commerciale européenne plus réactive, conditionne l'accès au marché à des clauses de sauvegarde, instaure des prix minimum d'importation et une taxation selon l'empreinte carbone.",
+   "mesures": [
+    "mikolajczak-equinoxe-163",
+    "mikolajczak-equinoxe-164",
+    "mikolajczak-equinoxe-166",
+    "mikolajczak-equinoxe-177"
+   ]
+  },
+  {
+   "sujet": "protectionnisme-douanes",
+   "candidat": "roussel-pcf",
+   "valeur": "Défense commerciale et mesures miroirs",
+   "position": "Interdit à l'import toute production agricole ou industrielle interdite sur le territoire français ou européen.",
+   "mesures": [
+    "roussel-pcf-102"
+   ]
+  },
+  {
+   "sujet": "protectionnisme-douanes",
+   "candidat": "ruffin-debout",
+   "valeur": "Protectionnisme assumé (droits de douane, quotas, taxes)",
+   "position": "Protections aux frontières, quotas et barrières douanières ciblés sur 100 produits stratégiques, prix planchers à l'import, contrôle du MACF et renforcement de la DGCCRF et des douanes, sanctions dissuasives.",
+   "mesures": [
+    "ruffin-debout-106",
+    "ruffin-debout-128",
+    "ruffin-debout-276",
+    "ruffin-debout-284",
+    "ruffin-debout-286",
+    "ruffin-debout-287",
+    "ruffin-debout-288"
+   ]
+  },
+  {
+   "sujet": "protectionnisme-douanes",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Défense commerciale et mesures miroirs",
+   "position": "Protectionnisme écologique et social européen : clauses de sauvegarde, extension du MACF, protections dans les industries stratégiques, fin du dumping de l'e-commerce, rétablissement de 1 000 postes à la DGCCRF et dans les douanes.",
+   "mesures": [
+    "tondelier-les-ecologistes-158",
+    "tondelier-les-ecologistes-159",
+    "tondelier-les-ecologistes-241",
+    "tondelier-les-ecologistes-244"
+   ]
+  },
+  {
+   "sujet": "protectionnisme-douanes",
+   "candidat": "attal-renaissance",
+   "valeur": "Défense commerciale et mesures miroirs",
+   "position": "Taxes à l'importation ciblées sur les produits chinois vendus à perte (acier, voitures électriques, panneaux solaires) et exclusion européenne automatique des entreprises chinoises interdites de marchés publics.",
+   "mesures": [
+    "attal-renaissance-017",
+    "attal-renaissance-019"
+   ]
+  },
+  {
+   "sujet": "protectionnisme-douanes",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Défense commerciale et mesures miroirs",
+   "position": "Mesures miroirs dans chaque loi, contrôles aux frontières renforcés, taxe environnementale et sociale aux frontières et chambre dédiée au commerce électronique.",
+   "mesures": [
+    "becht-sans-etiquette-012",
+    "becht-sans-etiquette-013",
+    "becht-sans-etiquette-172",
+    "becht-sans-etiquette-352"
+   ]
+  },
+  {
+   "sujet": "protectionnisme-douanes",
+   "candidat": "philippe-horizons",
+   "valeur": "Défense commerciale et mesures miroirs",
+   "position": "Impose transferts de technologie, quotas et coentreprises face à la Chine, préférence européenne massive dans l'industrie et prix du carbone renforcé aux frontières.",
+   "mesures": [
+    "philippe-horizons-148",
+    "philippe-horizons-149",
+    "philippe-horizons-247"
+   ]
+  },
+  {
+   "sujet": "protectionnisme-douanes",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Protectionnisme assumé (droits de douane, quotas, taxes)",
+   "position": "Protectionnisme intelligent, contrôle des produits entrants, droits compensateurs, taxe antidumping (5 Md€ après 5 ans), droits élevés sur les véhicules extra-européens et lutte contre la contrefaçon.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-011",
+    "dupont-aignan-debout-la-france-012",
+    "dupont-aignan-debout-la-france-013",
+    "dupont-aignan-debout-la-france-045",
+    "dupont-aignan-debout-la-france-304",
+    "dupont-aignan-debout-la-france-335"
+   ]
+  },
+  {
+   "sujet": "protectionnisme-douanes",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Renforcer les contrôles des importations",
+   "position": "Contrôles prioritairement sur le marché avec au moins 50 % consacrés aux produits importés, clauses de réciprocité, renforcement du MACF et accès au marché européen conditionné à une production sur son sol.",
+   "mesures": [
+    "retailleau-les-republicains-138",
+    "retailleau-les-republicains-139",
+    "retailleau-les-republicains-140",
+    "retailleau-les-republicains-141",
+    "retailleau-les-republicains-142",
+    "retailleau-les-republicains-537",
+    "retailleau-les-republicains-547",
+    "retailleau-les-republicains-704"
+   ]
+  },
+  {
+   "sujet": "protectionnisme-douanes",
+   "candidat": "le-pen-rn",
+   "valeur": "Renforcer les contrôles des importations",
+   "position": "Contrôle les importations pour éviter la concurrence déloyale (renfort des douanes), responsabilise les distributeurs sur la conformité et supprime la taxe petit colis.",
+   "mesures": [
+    "le-pen-rn-121",
+    "le-pen-rn-122",
+    "le-pen-rn-174"
+   ]
+  },
+  {
+   "sujet": "protectionnisme-douanes",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Protectionnisme assumé (droits de douane, quotas, taxes)",
+   "position": "Protectionnisme ciblé, dont 10 % de droits supplémentaires sur la Chine, le Mercosur (7 Md€ par an), fiscalité taxant la concurrence déloyale et circuits courts.",
+   "mesures": [
+    "philippot-les-patriotes-022",
+    "philippot-les-patriotes-031",
+    "philippot-les-patriotes-063",
+    "philippot-les-patriotes-106",
+    "philippot-les-patriotes-107"
+   ]
+  },
+  {
+   "sujet": "protectionnisme-douanes",
+   "candidat": "asselineau-upr",
+   "valeur": "Rééquilibrer la balance commerciale",
+   "position": "Rétablit le solde commercial en 3 ans grâce à la baisse des charges des PME et à la fin de la surévaluation de la monnaie après l'abandon de l'euro.",
+   "mesures": [
+    "asselineau-upr-007"
+   ]
+  },
+  {
+   "sujet": "protectionnisme-douanes",
+   "candidat": "branco-les-ruches",
+   "valeur": "Protectionnisme assumé (droits de douane, quotas, taxes)",
+   "position": "Reprend le contrôle de la politique douanière sur critères écologiques et sociaux, taxe kilométrique, prohibition des importations superfétatoires, droits de douane sur l'informatique et contrainte douanière sur TSMC.",
+   "mesures": [
+    "branco-les-ruches-342",
+    "branco-les-ruches-344",
+    "branco-les-ruches-345",
+    "branco-les-ruches-346",
+    "branco-les-ruches-348",
+    "branco-les-ruches-349",
+    "branco-les-ruches-376",
+    "branco-les-ruches-392",
+    "branco-les-ruches-401",
+    "branco-les-ruches-711"
+   ]
+  },
+  {
+   "sujet": "protectionnisme-douanes",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Protectionnisme assumé (droits de douane, quotas, taxes)",
+   "position": "Taxe à 100 % toutes les commandes effectuées hors du territoire.",
+   "mesures": [
+    "collovati-le-peuple-francais-035"
+   ]
+  },
+  {
+   "sujet": "protectionnisme-douanes",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Protectionnisme assumé (droits de douane, quotas, taxes)",
+   "position": "Prône la démondialisation et le rapatriement des activités de base.",
+   "mesures": [
+    "legendre-a-nous-maintenant-047"
+   ]
+  },
+  {
+   "sujet": "protectionnisme-douanes",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Défense commerciale et mesures miroirs",
+   "position": "Interdit par mesures et clauses miroirs l'importation de produits testés sur animaux lorsque des alternatives existent.",
+   "mesures": [
+    "markovic-parti-animaliste-117"
+   ]
+  },
+  {
+   "sujet": "protectionnisme-douanes",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Protectionnisme assumé (droits de douane, quotas, taxes)",
+   "position": "Taxe le transport de marchandises selon la distance, protège les produits régionaux et nationaux et porte la DGCCRF de 3 000 à 10 000 agents dès avril 2027.",
+   "mesures": [
+    "tinland-republique-citoyenne-061",
+    "tinland-republique-citoyenne-072",
+    "tinland-republique-citoyenne-094"
+   ]
+  },
+  {
+   "sujet": "protectionnisme-douanes",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Renforcer le mécanisme d'ajustement carbone",
+   "position": "Étendre graduellement le périmètre et le niveau du MACF pour maîtriser l'empreinte carbone européenne et favoriser les industries décarbonées dans l'UE.",
+   "mesures": [
+    "villepin-la-france-humaniste-099"
+   ]
+  },
+  {
+   "sujet": "commande-publique",
+   "candidat": "melenchon-lfi",
+   "valeur": "Préférence nationale",
+   "position": "Critères de localisation de l'activité, marchés publics réservés en partie aux productions locales, pactes de commande avec les filières, révision du code des marchés en faveur de l'ESS et critères d'accidents du travail.",
+   "mesures": [
+    "melenchon-lfi-099",
+    "melenchon-lfi-114",
+    "melenchon-lfi-121",
+    "melenchon-lfi-283",
+    "melenchon-lfi-291",
+    "melenchon-lfi-330"
+   ]
+  },
+  {
+   "sujet": "commande-publique",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Préférence européenne",
+   "position": "Commande publique durable avec exigences sanitaires, sociales et environnementales contre le « low-cost », et préférence aux productions nationales et continentales dans les coopérations de défense.",
+   "mesures": [
+    "cazeneuve-la-convention-078",
+    "cazeneuve-la-convention-105"
+   ]
+  },
+  {
+   "sujet": "commande-publique",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Préférence nationale et européenne",
+   "position": "Oriente la commande publique vers le « Fabriqué en France » avec indice d'achat local et porte un Buy European Act ; flottes de l'État électriques fabriquées en France ou en Europe.",
+   "mesures": [
+    "glucksmann-place-publique-ps-013",
+    "glucksmann-place-publique-ps-014",
+    "glucksmann-place-publique-ps-377"
+   ]
+  },
+  {
+   "sujet": "commande-publique",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Préférence nationale et européenne",
+   "position": "Privilégie la souveraineté par la commande publique française et européenne (défense, énergie, numérique) et facilite l'accès des PME locales.",
+   "mesures": [
+    "mikolajczak-equinoxe-157",
+    "mikolajczak-equinoxe-158"
+   ]
+  },
+  {
+   "sujet": "commande-publique",
+   "candidat": "ruffin-debout",
+   "valeur": "Préférence nationale",
+   "position": "Buy French Act visant 80 % de commande publique localisée, près de 100 % de fabrication française pour la défense, SecNumCloud renforcé et exclusion des cabinets de conseil en conflit d'intérêts.",
+   "mesures": [
+    "ruffin-debout-046",
+    "ruffin-debout-289",
+    "ruffin-debout-290",
+    "ruffin-debout-436",
+    "ruffin-debout-441"
+   ]
+  },
+  {
+   "sujet": "commande-publique",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Préférence européenne",
+   "position": "« Buy green and european act » : 50 à 80 % de produits européens dans les marchés publics, avec conditionnalités environnementales ; critères de commande publique favorables à l'ESS.",
+   "mesures": [
+    "tondelier-les-ecologistes-151",
+    "tondelier-les-ecologistes-160"
+   ]
+  },
+  {
+   "sujet": "commande-publique",
+   "candidat": "attal-renaissance",
+   "valeur": "Préférence européenne",
+   "position": "Préférence européenne assumée et commande publique massive ; part européenne accrue des achats de défense dès le premier budget ; règles simplifiées pour les TPE et PME de la défense ; commande publique à la place des subventions.",
+   "mesures": [
+    "attal-renaissance-076",
+    "attal-renaissance-156",
+    "attal-renaissance-201",
+    "attal-renaissance-226"
+   ]
+  },
+  {
+   "sujet": "commande-publique",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Préférence européenne",
+   "position": "Instaure une préférence européenne dans la commande publique de médicaments et de matériel de santé.",
+   "mesures": [
+    "becht-sans-etiquette-141"
+   ]
+  },
+  {
+   "sujet": "commande-publique",
+   "candidat": "philippe-horizons",
+   "valeur": "Préférence européenne",
+   "position": "Préférence européenne dans l'armement et l'industrie, « Buy European Tech Act » et suppression du code français des marchés publics à l'entrée en vigueur du règlement européen.",
+   "mesures": [
+    "philippe-horizons-078",
+    "philippe-horizons-140",
+    "philippe-horizons-149",
+    "philippe-horizons-198"
+   ]
+  },
+  {
+   "sujet": "commande-publique",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Préférence nationale",
+   "position": "« Buy French Act » : commande publique (200 Md€) réservée aux produits fabriqués en France jusqu'à 75 % en 5 ans, priorité nationale en IA, cloud et cybersécurité, préférence européenne militaire conditionnée.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-014",
+    "dupont-aignan-debout-la-france-182",
+    "dupont-aignan-debout-la-france-194",
+    "dupont-aignan-debout-la-france-195"
+   ]
+  },
+  {
+   "sujet": "commande-publique",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Préférence européenne",
+   "position": "Mobilise la commande publique comme levier industriel compatible avec le droit européen, « Buy European First » pour le numérique, préférences d'achat européennes (batteries, défense), interface unique pour les PME et marchés alimentaires en lots.",
+   "mesures": [
+    "retailleau-les-republicains-143",
+    "retailleau-les-republicains-266",
+    "retailleau-les-republicains-388",
+    "retailleau-les-republicains-392",
+    "retailleau-les-republicains-393",
+    "retailleau-les-republicains-394",
+    "retailleau-les-republicains-521",
+    "retailleau-les-republicains-602"
+   ]
+  },
+  {
+   "sujet": "commande-publique",
+   "candidat": "le-pen-rn",
+   "valeur": "Préférence nationale",
+   "position": "Intègre la priorité nationale au code des marchés publics (localisation de l'activité comme critère) et simplifie l'accès des TPE, PME et ETI et leur protection en sous-traitance.",
+   "mesures": [
+    "le-pen-rn-093",
+    "le-pen-rn-096",
+    "le-pen-rn-097",
+    "le-pen-rn-138"
+   ]
+  },
+  {
+   "sujet": "commande-publique",
+   "candidat": "branco-les-ruches",
+   "valeur": "Préférence nationale",
+   "position": "Oblige l'État et les collectivités à réserver au moins 75 % de leurs appels d'offres à des entreprises nationales et accroît les obligations de provenance.",
+   "mesures": [
+    "branco-les-ruches-340",
+    "branco-les-ruches-375",
+    "branco-les-ruches-598"
+   ]
+  },
+  {
+   "sujet": "commande-publique",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Préférence nationale et européenne",
+   "position": "Réserver les commandes publiques aux produits français voire européens.",
+   "mesures": [
+    "collovati-le-peuple-francais-141"
+   ]
+  },
+  {
+   "sujet": "commande-publique",
+   "candidat": "lassalle-resistons",
+   "valeur": "Priorité aux PME locales",
+   "position": "Donne la priorité aux PME dans les appels d'offres des collectivités avant ouverture aux multinationales.",
+   "mesures": [
+    "lassalle-resistons-067"
+   ]
+  },
+  {
+   "sujet": "commande-publique",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Préférence européenne",
+   "position": "Défendre un « Buy European Act » fondé sur des critères de souveraineté et de durabilité, et faciliter l'accès des PME à la commande publique.",
+   "mesures": [
+    "villepin-la-france-humaniste-100",
+    "villepin-la-france-humaniste-307"
+   ]
+  },
+  {
+   "sujet": "investissements-etrangers",
+   "candidat": "melenchon-lfi",
+   "valeur": "Renforcer le contrôle des investissements étrangers",
+   "position": "Notification obligatoire, contrôle y compris a posteriori, actions spécifiques étendues au numérique et à l'IA, dépôt de garantie à la Banque de France et poursuites pour atteinte au patrimoine industriel.",
+   "mesures": [
+    "melenchon-lfi-119",
+    "melenchon-lfi-212",
+    "melenchon-lfi-263",
+    "melenchon-lfi-765"
+   ]
+  },
+  {
+   "sujet": "investissements-etrangers",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Renforcer le contrôle des investissements étrangers",
+   "position": "Étend le contrôle au numérique, à l'agroalimentaire et aux médias et impose aux entreprises étrangères implantées de partager leurs compétences.",
+   "mesures": [
+    "mikolajczak-equinoxe-161",
+    "mikolajczak-equinoxe-162"
+   ]
+  },
+  {
+   "sujet": "investissements-etrangers",
+   "candidat": "roussel-pcf",
+   "valeur": "Rachat public des entreprises critiques",
+   "position": "Crée un outil financier permettant à la Nation de racheter ou d'empêcher le rachat par des fonds étrangers des PME et start-up critiques.",
+   "mesures": [
+    "roussel-pcf-439"
+   ]
+  },
+  {
+   "sujet": "investissements-etrangers",
+   "candidat": "ruffin-debout",
+   "valeur": "Interdire les rachats étrangers d'entreprises stratégiques",
+   "position": "Interdit la vente à des fonds étrangers d'industries subventionnées ou stratégiques, étude publique pour chaque rachat, vote de la commission des affaires économiques, système d'alerte et nationalisations possibles.",
+   "mesures": [
+    "ruffin-debout-066",
+    "ruffin-debout-067",
+    "ruffin-debout-068",
+    "ruffin-debout-069",
+    "ruffin-debout-311"
+   ]
+  },
+  {
+   "sujet": "investissements-etrangers",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Renforcer le contrôle des investissements étrangers",
+   "position": "Renforce le décret Montebourg, gestion publique exceptionnelle si nécessaire et conditionne les investissements de plus de 100 M€ en Europe à des transferts de technologie et quotas.",
+   "mesures": [
+    "tondelier-les-ecologistes-235",
+    "tondelier-les-ecologistes-244"
+   ]
+  },
+  {
+   "sujet": "investissements-etrangers",
+   "candidat": "attal-renaissance",
+   "valeur": "Renforcer le contrôle des investissements étrangers",
+   "position": "Contrôle strictement les investissements chinois dans les infrastructures sensibles (ports, télécoms, centres de données).",
+   "mesures": [
+    "attal-renaissance-018"
+   ]
+  },
+  {
+   "sujet": "investissements-etrangers",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Interdire les rachats étrangers d'entreprises stratégiques",
+   "position": "Interdit le rachat des entreprises stratégiques par des puissances étrangères et renforce l'intelligence économique.",
+   "mesures": [
+    "becht-sans-etiquette-024",
+    "becht-sans-etiquette-025"
+   ]
+  },
+  {
+   "sujet": "investissements-etrangers",
+   "candidat": "philippe-horizons",
+   "valeur": "Imposer des contreparties aux investisseurs étrangers",
+   "position": "Impose dans les secteurs stratégiques des transferts de technologie, quotas de production et coentreprises face à la concurrence chinoise.",
+   "mesures": [
+    "philippe-horizons-148"
+   ]
+  },
+  {
+   "sujet": "investissements-etrangers",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Renforcer le contrôle des investissements étrangers",
+   "position": "Élargit le décret Montebourg à tous les secteurs avec actions préférentielles, renforce l'État dans la défense et protège les start-up IA via le SISSE.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-015",
+    "dupont-aignan-debout-la-france-181",
+    "dupont-aignan-debout-la-france-200"
+   ]
+  },
+  {
+   "sujet": "investissements-etrangers",
+   "candidat": "le-pen-rn",
+   "valeur": "Renforcer le contrôle des investissements étrangers",
+   "position": "Renforce les contrôles dans les secteurs stratégiques (fonds souverain mobilisable), lutte contre l'ingérence et le droit extraterritorial, golden share dans ATOS, Arcelor et Opella.",
+   "mesures": [
+    "le-pen-rn-128",
+    "le-pen-rn-129",
+    "le-pen-rn-201"
+   ]
+  },
+  {
+   "sujet": "investissements-etrangers",
+   "candidat": "asselineau-upr",
+   "valeur": "Renforcer le contrôle des investissements étrangers",
+   "position": "Contrôle les investissements étrangers en France et ceux des entreprises françaises à l'étranger.",
+   "mesures": [
+    "asselineau-upr-026",
+    "asselineau-upr-027"
+   ]
+  },
+  {
+   "sujet": "investissements-etrangers",
+   "candidat": "branco-les-ruches",
+   "valeur": "Renforcer le contrôle des investissements étrangers",
+   "position": "Stratégie de contrôle des investissements industriels centrée sur des dirigeants locaux, avec obligations réglementaires accrues (par ex. télécoms) sous menace d'expropriation.",
+   "mesures": [
+    "branco-les-ruches-369"
+   ]
+  },
+  {
+   "sujet": "investissements-etrangers",
+   "candidat": "lassalle-resistons",
+   "valeur": "Rachat public des entreprises critiques",
+   "position": "Fait acheter les entreprises sensibles et stratégiques par la BPI.",
+   "mesures": [
+    "lassalle-resistons-063"
+   ]
+  },
+  {
+   "sujet": "investissements-etrangers",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Lutter contre le démantèlement par les fonds",
+   "position": "Lutte contre le démantèlement de l'industrie au profit des fonds de pension.",
+   "mesures": [
+    "tinland-republique-citoyenne-097"
+   ]
+  },
+  {
+   "sujet": "investissements-etrangers",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Protéger contre l'espionnage économique",
+   "position": "Créer une Direction Générale de la Protection des Entreprises pour défendre les entreprises françaises contre l'espionnage économique et industriel.",
+   "mesures": [
+    "villepin-la-france-humaniste-308"
+   ]
+  },
+  {
+   "sujet": "financement-epargne",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Pôle bancaire public",
+   "position": "Monopole public du crédit par expropriation des banques et assurances sous contrôle des travailleurs, crédits à taux zéro pour les petits producteurs menacés.",
+   "mesures": [
+    "kazib-revolution-permanente-071",
+    "kazib-revolution-permanente-072"
+   ]
+  },
+  {
+   "sujet": "financement-epargne",
+   "candidat": "melenchon-lfi",
+   "valeur": "Pôle bancaire public",
+   "position": "Pôle public bancaire (CDC, Bpifrance, Banque postale, SFIL), centralisation de l'épargne réglementée jusqu'à 80 %, circuit du Trésor, séparation banques d'affaires et de détail, escompte à taux zéro pour les TPE-PME.",
+   "mesures": [
+    "melenchon-lfi-032",
+    "melenchon-lfi-049",
+    "melenchon-lfi-053",
+    "melenchon-lfi-120",
+    "melenchon-lfi-257",
+    "melenchon-lfi-260",
+    "melenchon-lfi-264",
+    "melenchon-lfi-287"
+   ]
+  },
+  {
+   "sujet": "financement-epargne",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Financements innovants avec les collectivités",
+   "position": "Créer des financements innovants associant les collectivités pour la reconquête industrielle des territoires.",
+   "mesures": [
+    "cazeneuve-la-convention-069"
+   ]
+  },
+  {
+   "sujet": "financement-epargne",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Fonds et épargne fléchés vers les entreprises",
+   "position": "Fonds régionaux pour entrer au capital d'entreprises clés et label européen de l'épargne finançant des projets en Europe.",
+   "mesures": [
+    "glucksmann-place-publique-ps-016",
+    "glucksmann-place-publique-ps-019"
+   ]
+  },
+  {
+   "sujet": "financement-epargne",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Fonds et épargne fléchés vers les entreprises",
+   "position": "1,2 Md€ de prêts Bpifrance pour la réindustrialisation, refonte du livret Développement durable et accès au crédit des PME industrielles via la CNTE.",
+   "mesures": [
+    "mikolajczak-equinoxe-110",
+    "mikolajczak-equinoxe-168",
+    "mikolajczak-equinoxe-169"
+   ]
+  },
+  {
+   "sujet": "financement-epargne",
+   "candidat": "roussel-pcf",
+   "valeur": "Pôle bancaire public",
+   "position": "Étend le pôle public bancaire, fonds d'avenir de 500 Md€, crédit bonifié à taux 0 pour les entreprises créant de l'emploi, fonds territoriaux et épargne salariale vers les Scop.",
+   "mesures": [
+    "roussel-pcf-026",
+    "roussel-pcf-104",
+    "roussel-pcf-351",
+    "roussel-pcf-355",
+    "roussel-pcf-356",
+    "roussel-pcf-360",
+    "roussel-pcf-439"
+   ]
+  },
+  {
+   "sujet": "financement-epargne",
+   "candidat": "ruffin-debout",
+   "valeur": "Fonds et épargne fléchés vers les entreprises",
+   "position": "Fonds propres patients pour ETI et PME manufacturières et avantages de l'assurance-vie conditionnés à au moins 5 % en fonds propres d'industries non cotées (70 Md€ mobilisables).",
+   "mesures": [
+    "ruffin-debout-301",
+    "ruffin-debout-312"
+   ]
+  },
+  {
+   "sujet": "financement-epargne",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Pôle bancaire public",
+   "position": "Oriente le pôle public bancaire vers la transition, crée un fonds souverain sur un « livret industrie », prêt long terme à taux zéro pour les PME-ETI et impose des plans de transition aux acteurs financiers.",
+   "mesures": [
+    "tondelier-les-ecologistes-148",
+    "tondelier-les-ecologistes-204",
+    "tondelier-les-ecologistes-209",
+    "tondelier-les-ecologistes-233"
+   ]
+  },
+  {
+   "sujet": "financement-epargne",
+   "candidat": "attal-renaissance",
+   "valeur": "Fonds et épargne fléchés vers les entreprises",
+   "position": "Fonds d'investissement pour les fonds propres des entreprises de défense (modèle Ace Aero Partners) et orientation facilitée de l'assurance-vie vers les PME.",
+   "mesures": [
+    "attal-renaissance-108",
+    "attal-renaissance-221"
+   ]
+  },
+  {
+   "sujet": "financement-epargne",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Fonds et épargne fléchés vers les entreprises",
+   "position": "Crée le « Fonds Marianne », accueillant un cinquième de l'épargne nationale, investi sur le sol français avec garantie de l'État.",
+   "mesures": [
+    "becht-sans-etiquette-060"
+   ]
+  },
+  {
+   "sujet": "financement-epargne",
+   "candidat": "philippe-horizons",
+   "valeur": "Fonds et épargne fléchés vers les entreprises",
+   "position": "Livret capital France, fonds de capitalisation collective, Union des marchés de capitaux et plan Horizon 2050 à un euro public pour un euro privé.",
+   "mesures": [
+    "philippe-horizons-145",
+    "philippe-horizons-146",
+    "philippe-horizons-151",
+    "philippe-horizons-194"
+   ]
+  },
+  {
+   "sujet": "financement-epargne",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Fonds et épargne fléchés vers les entreprises",
+   "position": "Fonds d'investissement et de relocalisation de 4 Md€ par an piloté par la CDC et Fonds souverain IA.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-008",
+    "dupont-aignan-debout-la-france-188"
+   ]
+  },
+  {
+   "sujet": "financement-epargne",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Fonds et épargne fléchés vers les entreprises",
+   "position": "Favorise l'investissement en capital dans les entreprises et stimule la recherche et l'innovation.",
+   "mesures": [
+    "lisnard-nouvelle-energie-140"
+   ]
+  },
+  {
+   "sujet": "financement-epargne",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Fonds et épargne fléchés vers les entreprises",
+   "position": "Réforme des produits d'épargne vers les fonds propres des entreprises, compte d'épargne retraite individuel (1 000 Md€ à terme) et compartiment IA de la BPI (1 Md€), co-investissement dans les opérateurs souverains.",
+   "mesures": [
+    "retailleau-les-republicains-166",
+    "retailleau-les-republicains-167",
+    "retailleau-les-republicains-368",
+    "retailleau-les-republicains-372",
+    "retailleau-les-republicains-706",
+    "retailleau-les-republicains-710"
+   ]
+  },
+  {
+   "sujet": "financement-epargne",
+   "candidat": "le-pen-rn",
+   "valeur": "Fonds et épargne fléchés vers les entreprises",
+   "position": "Crée un fonds souverain sous l'égide de la CDC pour flécher l'épargne vers les secteurs productifs, avec rendement minimum et garantie en capital.",
+   "mesures": [
+    "le-pen-rn-082"
+   ]
+  },
+  {
+   "sujet": "financement-epargne",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Pôle bancaire public",
+   "position": "Crée une Caisse nationale pour l'équipement et la réindustrialisation (crédit productif public).",
+   "mesures": [
+    "philippot-les-patriotes-018"
+   ]
+  },
+  {
+   "sujet": "financement-epargne",
+   "candidat": "asselineau-upr",
+   "valeur": "Séparer banques de dépôt et d'affaires",
+   "position": "Loi de séparation des banques de dépôt et d'affaires.",
+   "mesures": [
+    "asselineau-upr-141"
+   ]
+  },
+  {
+   "sujet": "financement-epargne",
+   "candidat": "branco-les-ruches",
+   "valeur": "Pôle bancaire public",
+   "position": "Établissements bancaires publics spécialisés après fusion BPI-CDC, obligations d'État pour les citoyens, contrôle des changes et capitaux, escompte public pour TPE-PME et séparation banques de dépôt et d'affaires.",
+   "mesures": [
+    "branco-les-ruches-263",
+    "branco-les-ruches-264",
+    "branco-les-ruches-265",
+    "branco-les-ruches-362",
+    "branco-les-ruches-363"
+   ]
+  },
+  {
+   "sujet": "financement-epargne",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Séparer banques de dépôt et d'affaires",
+   "position": "Sépare immédiatement banques de dépôt et d'affaires, tutelle provisoire de l'État sur banques et assurances en cas de sortie de l'Europe, et supprime les frais bancaires abusifs.",
+   "mesures": [
+    "tinland-republique-citoyenne-063",
+    "tinland-republique-citoyenne-284",
+    "tinland-republique-citoyenne-385"
+   ]
+  },
+  {
+   "sujet": "financement-epargne",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Prêts de consolidation garantis pour les fermes",
+   "position": "Ouvrir les prêts de consolidation garantis par BPI France à toutes les fermes, y compris au micro-bénéfice agricole, sans caution personnelle excessive, avec report d'un an des annuités en capital.",
+   "mesures": [
+    "villepin-la-france-humaniste-297"
+   ]
+  },
+  {
+   "sujet": "tpe-pme-commerce",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Soutien public et crédit aux TPE",
+   "position": "Priorité des aides et crédits aux petits producteurs, artisans et commerçants, avec crédits à taux zéro.",
+   "mesures": [
+    "kazib-revolution-permanente-070",
+    "kazib-revolution-permanente-072"
+   ]
+  },
+  {
+   "sujet": "tpe-pme-commerce",
+   "candidat": "melenchon-lfi",
+   "valeur": "Soutien public et crédit aux TPE",
+   "position": "Aides à l'installation des commerces de proximité, encadrement des GMS, sanctions des retards de paiement, caisse de péréquation, escompte à taux zéro, affacturage public, plafonnement des frais bancaires, encadrement des loyers commerciaux.",
+   "mesures": [
+    "melenchon-lfi-1143",
+    "melenchon-lfi-1144",
+    "melenchon-lfi-1145",
+    "melenchon-lfi-1147",
+    "melenchon-lfi-1148",
+    "melenchon-lfi-264",
+    "melenchon-lfi-279",
+    "melenchon-lfi-280",
+    "melenchon-lfi-281",
+    "melenchon-lfi-282",
+    "melenchon-lfi-283",
+    "melenchon-lfi-284",
+    "melenchon-lfi-285",
+    "melenchon-lfi-287",
+    "melenchon-lfi-288",
+    "melenchon-lfi-289",
+    "melenchon-lfi-290"
+   ]
+  },
+  {
+   "sujet": "tpe-pme-commerce",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Encadrer les grandes surfaces et soutenir le commerce de proximité",
+   "position": "Interdit les nouvelles méga-surfaces, soutient le commerce de proximité rural et les TPE-PME, étudie une taxe Amazon.",
+   "mesures": [
+    "glucksmann-place-publique-ps-066",
+    "glucksmann-place-publique-ps-141",
+    "glucksmann-place-publique-ps-142"
+   ]
+  },
+  {
+   "sujet": "tpe-pme-commerce",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Soutien public et crédit aux TPE",
+   "position": "Facilite l'accès des PME locales à la commande publique et le crédit des PME industrielles via la CNTE.",
+   "mesures": [
+    "mikolajczak-equinoxe-158",
+    "mikolajczak-equinoxe-169"
+   ]
+  },
+  {
+   "sujet": "tpe-pme-commerce",
+   "candidat": "roussel-pcf",
+   "valeur": "Soutien public et crédit aux TPE",
+   "position": "Crédit bancaire bonifié à taux 0 pour les TPE-PME et loi d'expérimentation « entreprise de territoire ».",
+   "mesures": [
+    "roussel-pcf-351",
+    "roussel-pcf-357"
+   ]
+  },
+  {
+   "sujet": "tpe-pme-commerce",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Soutien public et crédit aux TPE",
+   "position": "Dispositifs ciblés (ajustement du taux réduit d'IS), prêt à taux zéro, suspension des cotisations patronales sur les premiers salariés des entreprises nouvelles pendant deux ans, soutien aux quartiers populaires, aux cafés et aux petites communes.",
+   "mesures": [
+    "tondelier-les-ecologistes-124",
+    "tondelier-les-ecologistes-148",
+    "tondelier-les-ecologistes-153",
+    "tondelier-les-ecologistes-473",
+    "tondelier-les-ecologistes-612",
+    "tondelier-les-ecologistes-620"
+   ]
+  },
+  {
+   "sujet": "tpe-pme-commerce",
+   "candidat": "attal-renaissance",
+   "valeur": "Allègements fiscaux et sociaux pour TPE et créateurs",
+   "position": "Statut Auto-TPE pour faciliter l'embauche du premier salarié, « test PME » obligatoire avant chaque nouvelle loi, et assurance-vie orientée vers les PME.",
+   "mesures": [
+    "attal-renaissance-176",
+    "attal-renaissance-177",
+    "attal-renaissance-221"
+   ]
+  },
+  {
+   "sujet": "tpe-pme-commerce",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Incubateurs d'entreprises en banlieue",
+   "position": "Crée des « Incubateurs des Cités » pour aider les jeunes à créer leur entreprise, tournés vers l'Afrique.",
+   "mesures": [
+    "becht-sans-etiquette-278",
+    "becht-sans-etiquette-279"
+   ]
+  },
+  {
+   "sujet": "tpe-pme-commerce",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Encadrer les grandes surfaces et soutenir le commerce de proximité",
+   "position": "Zéro taxe et zéro norme supplémentaire pour les TPE/PME, fonds pour les territoires, hausse de la TASCOM pour financer les commerces ruraux et autorisation au-delà de 1 000 m².",
+   "mesures": [
+    "dupont-aignan-debout-la-france-006",
+    "dupont-aignan-debout-la-france-078",
+    "dupont-aignan-debout-la-france-116",
+    "dupont-aignan-debout-la-france-117"
+   ]
+  },
+  {
+   "sujet": "tpe-pme-commerce",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Allègements fiscaux et sociaux pour TPE et créateurs",
+   "position": "Exonère de CFE et de cotisations URSSAF toute entreprise nouvelle pendant douze mois, puis cotisations sur revenus effectifs.",
+   "mesures": [
+    "lisnard-nouvelle-energie-250"
+   ]
+  },
+  {
+   "sujet": "tpe-pme-commerce",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Faciliter l'accès aux marchés publics",
+   "position": "Interface unique d'accès aux appels d'offres européens, outillée par l'IA, pour les PME (0,2 Md€).",
+   "mesures": [
+    "retailleau-les-republicains-393"
+   ]
+  },
+  {
+   "sujet": "tpe-pme-commerce",
+   "candidat": "le-pen-rn",
+   "valeur": "Allègements fiscaux et sociaux pour TPE et créateurs",
+   "position": "Exonère d'IS pendant 5 ans les entreprises créées par un jeune de moins de 30 ans, délai de carence de 5 ans sur les seuils sociaux, préserve ACRE, JEI et Madelin, simplifie la commande publique et protège la sous-traitance.",
+   "mesures": [
+    "le-pen-rn-083",
+    "le-pen-rn-094",
+    "le-pen-rn-096",
+    "le-pen-rn-097",
+    "le-pen-rn-188",
+    "le-pen-rn-189",
+    "le-pen-rn-194"
+   ]
+  },
+  {
+   "sujet": "tpe-pme-commerce",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Allègements fiscaux et sociaux pour TPE et créateurs",
+   "position": "Politique sociale et fiscale très avantageuse pour les créateurs, simplification des procédures et allègement des impôts des indépendants et petites entreprises.",
+   "mesures": [
+    "philippot-les-patriotes-025",
+    "philippot-les-patriotes-026",
+    "philippot-les-patriotes-103"
+   ]
+  },
+  {
+   "sujet": "tpe-pme-commerce",
+   "candidat": "asselineau-upr",
+   "valeur": "Allègements fiscaux et sociaux pour TPE et créateurs",
+   "position": "Diminue de 50 % les charges patronales des PME et instaure un moratoire de 5 ans sur les zones commerciales périphériques des villes de moins de 30 000 habitants.",
+   "mesures": [
+    "asselineau-upr-006",
+    "asselineau-upr-110"
+   ]
+  },
+  {
+   "sujet": "tpe-pme-commerce",
+   "candidat": "branco-les-ruches",
+   "valeur": "Soutien public et crédit aux TPE",
+   "position": "Moratoire impositif de trois ans pour les entreprises nouvelles, paiement à 30 jours, garantie de paiement par la CDC, escompte public, service public de comptabilité, Maisons de l'Artisanat et du Commerce, numerus clausus sur les franchises.",
+   "mesures": [
+    "branco-les-ruches-268",
+    "branco-les-ruches-278",
+    "branco-les-ruches-350",
+    "branco-les-ruches-351",
+    "branco-les-ruches-352",
+    "branco-les-ruches-354",
+    "branco-les-ruches-355",
+    "branco-les-ruches-363"
+   ]
+  },
+  {
+   "sujet": "tpe-pme-commerce",
+   "candidat": "lalanne-france-libre",
+   "valeur": "Allègements fiscaux et sociaux pour TPE et créateurs",
+   "position": "Baisse drastique des charges des TPE/PME et artisans et fin de la concurrence déloyale des multinationales.",
+   "mesures": [
+    "lalanne-france-libre-016"
+   ]
+  },
+  {
+   "sujet": "tpe-pme-commerce",
+   "candidat": "lassalle-resistons",
+   "valeur": "Allègements fiscaux et sociaux pour TPE et créateurs",
+   "position": "Aide à l'embauche d'apprentis, zones franches pour communes de moins de 15 000 habitants, exonération de charges pour les deux premiers salariés, priorité aux PME dans les appels d'offres locaux.",
+   "mesures": [
+    "lassalle-resistons-039",
+    "lassalle-resistons-065",
+    "lassalle-resistons-066",
+    "lassalle-resistons-067"
+   ]
+  },
+  {
+   "sujet": "tpe-pme-commerce",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Allègements fiscaux et sociaux pour TPE et créateurs",
+   "position": "Supprime les impôts et ne prélève que des charges sociales symboliques pendant les trois premières années d'une entreprise.",
+   "mesures": [
+    "legendre-a-nous-maintenant-036"
+   ]
+  },
+  {
+   "sujet": "tpe-pme-commerce",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Allègements fiscaux et sociaux pour TPE et créateurs",
+   "position": "Aides à la création d'entreprises de produits végétaux innovants : extension des exonérations de charges de 2 ans.",
+   "mesures": [
+    "markovic-parti-animaliste-541"
+   ]
+  },
+  {
+   "sujet": "tpe-pme-commerce",
+   "candidat": "rohou-mei",
+   "valeur": "Encadrer les grandes surfaces et soutenir le commerce de proximité",
+   "position": "Renforce les aides au développement des TPE et PME et met fin aux centres commerciaux périphériques.",
+   "mesures": [
+    "rohou-mei-002",
+    "rohou-mei-032"
+   ]
+  },
+  {
+   "sujet": "tpe-pme-commerce",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Allègements fiscaux et sociaux pour TPE et créateurs",
+   "position": "Refonte totale du RSI pour améliorer la compétitivité des entreprises.",
+   "mesures": [
+    "tinland-republique-citoyenne-092"
+   ]
+  },
+  {
+   "sujet": "tpe-pme-commerce",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Soutien public et crédit aux TPE",
+   "position": "Simplification administrative négociée, soutien à la trésorerie et aux fonds propres des PME, accès facilité à la commande publique, et plan 10 000 cafés des territoires (dont plus de 1 000 nouveaux) dans les communes de moins de 3 500 habitants sur cinq ans.",
+   "mesures": [
+    "villepin-la-france-humaniste-209",
+    "villepin-la-france-humaniste-307"
+   ]
+  },
+  {
+   "sujet": "prix-energie-industrie",
+   "candidat": "melenchon-lfi",
+   "valeur": "Tarifs réglementés au coût de production",
+   "position": "Rétablit des tarifs réglementés calculés sur les coûts de production pour particuliers, entreprises et collectivités, et des prix encadrés pour les entreprises.",
+   "mesures": [
+    "melenchon-lfi-163",
+    "melenchon-lfi-286"
+   ]
+  },
+  {
+   "sujet": "prix-energie-industrie",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Tarifs réglementés au coût de production",
+   "position": "Fixe une partie de la facture d'électricité des ménages, entreprises et industriels sur le coût de production du nucléaire et du renouvelable plutôt que sur le prix de marché.",
+   "mesures": [
+    "glucksmann-place-publique-ps-035"
+   ]
+  },
+  {
+   "sujet": "prix-energie-industrie",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Baisser l'accise sur l'électricité",
+   "position": "Baisse l'accise sur l'électricité des entreprises de 10 €/MWh (de 25,70 à 15,70 €/MWh), 4,6 Md€ en 2027.",
+   "mesures": [
+    "mikolajczak-equinoxe-117"
+   ]
+  },
+  {
+   "sujet": "prix-energie-industrie",
+   "candidat": "roussel-pcf",
+   "valeur": "Tarifs réglementés au coût de production",
+   "position": "Baisse de 30 % les tarifs de l'électricité et du gaz pour ménages et entreprises et sort du marché européen de l'électricité avec un pôle public de l'énergie.",
+   "mesures": [
+    "roussel-pcf-028",
+    "roussel-pcf-029"
+   ]
+  },
+  {
+   "sujet": "prix-energie-industrie",
+   "candidat": "ruffin-debout",
+   "valeur": "Tarifs réglementés au coût de production",
+   "position": "Électricité au coût de production via un service public, contrats de long terme avec acheteur unique public (70 % puis 85 % de la production), tarifs réseau au plus bas, subventions alignées sur l'Allemagne (environ 50 €/MWh) et priorité d'accès au réseau à l'industrie.",
+   "mesures": [
+    "ruffin-debout-190",
+    "ruffin-debout-283",
+    "ruffin-debout-313",
+    "ruffin-debout-314",
+    "ruffin-debout-316",
+    "ruffin-debout-434",
+    "ruffin-debout-491"
+   ]
+  },
+  {
+   "sujet": "prix-energie-industrie",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Contrats de long terme et prix ciblés pour l'industrie",
+   "position": "Établit un contrat pour différence garantissant un prix compétitif de l'électricité aux industries exposées pour décarboner.",
+   "mesures": [
+    "tondelier-les-ecologistes-239"
+   ]
+  },
+  {
+   "sujet": "prix-energie-industrie",
+   "candidat": "attal-renaissance",
+   "valeur": "Contrats de long terme et prix ciblés pour l'industrie",
+   "position": "Vise moins de 50 €/MWh pour les industriels exposés (75 € pour le nouveau nucléaire) et s'engage sur la stabilité des prix pour cinq ans.",
+   "mesures": [
+    "attal-renaissance-144",
+    "attal-renaissance-175"
+   ]
+  },
+  {
+   "sujet": "prix-energie-industrie",
+   "candidat": "philippe-horizons",
+   "valeur": "Baisser le prix de l'électricité pour l'industrie",
+   "position": "Baisser le prix de l'électricité pour les industriels et réserver l'électricité décarbonée aux projets industriels localisés en France, avec engagements mesurables de production, emploi et formation.",
+   "mesures": [
+    "philippe-horizons-196",
+    "philippe-horizons-253"
+   ]
+  },
+  {
+   "sujet": "prix-energie-industrie",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Tarifs réglementés au coût de production",
+   "position": "Divise par 2 le prix de l'électricité dès la première année (tarif réglementé de 10 à 11 c€/kWh, monopole EDF) et réduit de 20 % le prix du gaz.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-001",
+    "dupont-aignan-debout-la-france-003"
+   ]
+  },
+  {
+   "sujet": "prix-energie-industrie",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Contrats de long terme et prix ciblés pour l'industrie",
+   "position": "Remplace le VNU par un contrat de 15 ans de type Exeltium (jusqu'à 30 TWh), vise jusqu'à 10 % de baisse du prix pour l'industrie, baisse de 5 à 10 % du tarif d'acheminement et réduit l'investissement des réseaux ; régime d'autorisation pour l'hydroélectricité.",
+   "mesures": [
+    "retailleau-les-republicains-130",
+    "retailleau-les-republicains-133",
+    "retailleau-les-republicains-136",
+    "retailleau-les-republicains-250",
+    "retailleau-les-republicains-608"
+   ]
+  },
+  {
+   "sujet": "prix-energie-industrie",
+   "candidat": "branco-les-ruches",
+   "valeur": "Tarifs réglementés au coût de production",
+   "position": "Nationalise la distribution d'électricité et met fin à la concurrence dans l'énergie.",
+   "mesures": [
+    "branco-les-ruches-661"
+   ]
+  },
+  {
+   "sujet": "prix-energie-industrie",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Mettre fin à l'ARENH",
+   "position": "Met fin à l'accès régulé à l'électricité nucléaire historique dès 2027.",
+   "mesures": [
+    "tinland-republique-citoyenne-127"
+   ]
+  },
+  {
+   "sujet": "prix-energie-industrie",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Tarifs réglementés au coût de production",
+   "position": "Contrats pour différence garantissant pour 95 % de la facture des prix proches du coût de production du parc électrique français, pour les ménages (−15 % sur la facture) et pour les industriels.",
+   "mesures": [
+    "villepin-la-france-humaniste-128",
+    "villepin-la-france-humaniste-306"
+   ]
+  },
+  {
+   "sujet": "souverainete-numerique",
+   "candidat": "melenchon-lfi",
+   "valeur": "Maîtrise publique du numérique",
+   "position": "Contrôle public des infrastructures numériques, nationalisation des entreprises clés menacées, fonderie nationale de microprocesseurs, hébergement public des données, moratoire sur les data centers non souverains, actions spécifiques et filière quantique.",
+   "mesures": [
+    "melenchon-lfi-746",
+    "melenchon-lfi-749",
+    "melenchon-lfi-750",
+    "melenchon-lfi-754",
+    "melenchon-lfi-756",
+    "melenchon-lfi-757",
+    "melenchon-lfi-760",
+    "melenchon-lfi-765"
+   ]
+  },
+  {
+   "sujet": "souverainete-numerique",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Investissement massif dans l'IA et les champions souverains",
+   "position": "Agence industrielle du numérique et de l'IA, accélérateur de ruptures et fonds souverain européen pour sortir de la dépendance aux GAFAM en 5 ans.",
+   "mesures": [
+    "glucksmann-place-publique-ps-040",
+    "glucksmann-place-publique-ps-041",
+    "glucksmann-place-publique-ps-049"
+   ]
+  },
+  {
+   "sujet": "souverainete-numerique",
+   "candidat": "roussel-pcf",
+   "valeur": "Cloud et solutions souveraines nationales",
+   "position": "Investit pour un cloud souverain indépendant des GAFAM, entre autres lacunes capacitaires de défense.",
+   "mesures": [
+    "roussel-pcf-429"
+   ]
+  },
+  {
+   "sujet": "souverainete-numerique",
+   "candidat": "ruffin-debout",
+   "valeur": "Numérique ouvert et commun",
+   "position": "Politique industrielle open source et communs numériques, SecNumCloud réservé aux acteurs européens, Chips Act 2, régulation des data centers, LaSuite, standards ouverts et Volontariat national de l'IA.",
+   "mesures": [
+    "ruffin-debout-293",
+    "ruffin-debout-310",
+    "ruffin-debout-315",
+    "ruffin-debout-419",
+    "ruffin-debout-422",
+    "ruffin-debout-423",
+    "ruffin-debout-425",
+    "ruffin-debout-434",
+    "ruffin-debout-436",
+    "ruffin-debout-441",
+    "ruffin-debout-454"
+   ]
+  },
+  {
+   "sujet": "souverainete-numerique",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Régulation européenne et numérique sobre",
+   "position": "Numérique low tech et sobre, quadruplement des moyens de la Commission pour appliquer les règlements numériques et CHIPS Act 2 avec puce IA européenne.",
+   "mesures": [
+    "tondelier-les-ecologistes-221",
+    "tondelier-les-ecologistes-259"
+   ]
+  },
+  {
+   "sujet": "souverainete-numerique",
+   "candidat": "attal-renaissance",
+   "valeur": "Investissement massif dans l'IA et les champions souverains",
+   "position": "Porte l'effort IA à 200 Md€ à parité public-privé d'ici dix ans, soutient Mistral, Sipearl et Arago, crée un crédit d'impôt productivité IA, demande une révision de l'AI Act et forme 20 millions de salariés d'ici 2030.",
+   "mesures": [
+    "attal-renaissance-021",
+    "attal-renaissance-033",
+    "attal-renaissance-137",
+    "attal-renaissance-138",
+    "attal-renaissance-154",
+    "attal-renaissance-155",
+    "attal-renaissance-186"
+   ]
+  },
+  {
+   "sujet": "souverainete-numerique",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Investissement massif dans l'IA et les champions souverains",
+   "position": "Fait de la France un leader de l'ordinateur quantique et de la nouvelle génération d'IA, avec des « Airbus du numérique ».",
+   "mesures": [
+    "becht-sans-etiquette-028"
+   ]
+  },
+  {
+   "sujet": "souverainete-numerique",
+   "candidat": "philippe-horizons",
+   "valeur": "Investissement massif dans l'IA et les champions souverains",
+   "position": "Leader européen de la puissance de calcul et des data centers, « Buy European Tech Act » et soutien à Mistral.",
+   "mesures": [
+    "philippe-horizons-192",
+    "philippe-horizons-198",
+    "philippe-horizons-204"
+   ]
+  },
+  {
+   "sujet": "souverainete-numerique",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Cloud et solutions souveraines nationales",
+   "position": "Cloud souverain, label « IA Made in France », préférence nationale dans les marchés publics, Fonds souverain IA, centres de calcul, soutien aux start-up IA et protection contre les rachats hostiles.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-188",
+    "dupont-aignan-debout-la-france-189",
+    "dupont-aignan-debout-la-france-193",
+    "dupont-aignan-debout-la-france-194",
+    "dupont-aignan-debout-la-france-195",
+    "dupont-aignan-debout-la-france-197",
+    "dupont-aignan-debout-la-france-198",
+    "dupont-aignan-debout-la-france-199",
+    "dupont-aignan-debout-la-france-200",
+    "dupont-aignan-debout-la-france-215"
+   ]
+  },
+  {
+   "sujet": "souverainete-numerique",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Investissement massif dans l'IA et les champions souverains",
+   "position": "Data Spaces souverains, 1 GW de data centers souverains d'ici 2030 (4 GW à 2035-2038), compartiment IA de la BPI, « Buy European First », dérogations au RGPD et à l'AI Act, Starter Pack IA et aucune règle nationale au-delà de l'Europe.",
+   "mesures": [
+    "retailleau-les-republicains-349",
+    "retailleau-les-republicains-356",
+    "retailleau-les-republicains-364",
+    "retailleau-les-republicains-366",
+    "retailleau-les-republicains-367",
+    "retailleau-les-republicains-368",
+    "retailleau-les-republicains-369",
+    "retailleau-les-republicains-372",
+    "retailleau-les-republicains-374",
+    "retailleau-les-republicains-388",
+    "retailleau-les-republicains-392",
+    "retailleau-les-republicains-394",
+    "retailleau-les-republicains-410",
+    "retailleau-les-republicains-521",
+    "retailleau-les-republicains-710"
+   ]
+  },
+  {
+   "sujet": "souverainete-numerique",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Investissement massif dans l'IA et les champions souverains",
+   "position": "Doctrine numérique patriote reconstruisant une filière complète et soutien massif à l'IA française (recherche, entreprises, calcul).",
+   "mesures": [
+    "philippot-les-patriotes-071",
+    "philippot-les-patriotes-075"
+   ]
+  },
+  {
+   "sujet": "souverainete-numerique",
+   "candidat": "asselineau-upr",
+   "valeur": "Cloud et solutions souveraines nationales",
+   "position": "Investit dans les composants électroniques de haut niveau et accompagne l'administration et les entreprises publiques vers des solutions françaises ou libres.",
+   "mesures": [
+    "asselineau-upr-071",
+    "asselineau-upr-197"
+   ]
+  },
+  {
+   "sujet": "souverainete-numerique",
+   "candidat": "branco-les-ruches",
+   "valeur": "Maîtrise publique du numérique",
+   "position": "Acquisitions d'État dans le numérique, plan d'indépendance sur 20 ans, nationalisation des opérateurs télécoms et de STMicro, alternatives logicielles nationales, stockage souverain, satellites, fonderies et fabrication d'État.",
+   "mesures": [
+    "branco-les-ruches-374",
+    "branco-les-ruches-379",
+    "branco-les-ruches-385",
+    "branco-les-ruches-389",
+    "branco-les-ruches-390",
+    "branco-les-ruches-391",
+    "branco-les-ruches-395",
+    "branco-les-ruches-396",
+    "branco-les-ruches-397",
+    "branco-les-ruches-398",
+    "branco-les-ruches-400",
+    "branco-les-ruches-401",
+    "branco-les-ruches-402",
+    "branco-les-ruches-403",
+    "branco-les-ruches-404"
+   ]
+  },
+  {
+   "sujet": "souverainete-numerique",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Investissement massif dans l'IA et les champions souverains",
+   "position": "Consortium européen de modèles frontières (un milliard d'euros par membre, capacité d'au moins 400 milliards d'euros au bout de cinq ans) pour une IA souveraine, sûre et sobre, et IA souveraine dans le Plan présidentiel.",
+   "mesures": [
+    "villepin-la-france-humaniste-041",
+    "villepin-la-france-humaniste-237"
+   ]
+  },
+  {
+   "sujet": "industrie-defense",
+   "candidat": "melenchon-lfi",
+   "valeur": "Contrôle public de la défense",
+   "position": "Pôle public de l'armement et priorité aux « encapacitants » stratégiques (renseignement, communication, logistique).",
+   "mesures": [
+    "melenchon-lfi-943",
+    "melenchon-lfi-946"
+   ]
+  },
+  {
+   "sujet": "industrie-defense",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Préférence et coopération européennes",
+   "position": "Consolider l'industrie de défense et planifier les coopérations européennes avec préférence aux productions nationales et continentales.",
+   "mesures": [
+    "cazeneuve-la-convention-104",
+    "cazeneuve-la-convention-105"
+   ]
+  },
+  {
+   "sujet": "industrie-defense",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Montée en puissance de la production",
+   "position": "Accélère la production industrielle de défense avec des contrats de moyen et long terme pour un conflit de haute intensité.",
+   "mesures": [
+    "glucksmann-place-publique-ps-001"
+   ]
+  },
+  {
+   "sujet": "industrie-defense",
+   "candidat": "roussel-pcf",
+   "valeur": "Contrôle public de la défense",
+   "position": "Base industrielle de défense sous contrôle de la nation autour d'un pôle public, relocalisation des productions, intervention des travailleurs, application du TCA, lutte contre l'optimisation fiscale et coopérations européennes.",
+   "mesures": [
+    "roussel-pcf-043",
+    "roussel-pcf-388",
+    "roussel-pcf-426",
+    "roussel-pcf-429",
+    "roussel-pcf-430",
+    "roussel-pcf-431",
+    "roussel-pcf-434",
+    "roussel-pcf-438",
+    "roussel-pcf-440",
+    "roussel-pcf-441"
+   ]
+  },
+  {
+   "sujet": "industrie-defense",
+   "candidat": "ruffin-debout",
+   "valeur": "Contrôle public de la défense",
+   "position": "Monte au capital des entreprises de défense les plus subventionnées et vise près de 100 % de fabrication française des composants.",
+   "mesures": [
+    "ruffin-debout-290",
+    "ruffin-debout-308"
+   ]
+  },
+  {
+   "sujet": "industrie-defense",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Préférence et coopération européennes",
+   "position": "Reconstruit une coordination industrielle de défense européenne avec un chef de file industriel.",
+   "mesures": [
+    "tondelier-les-ecologistes-840"
+   ]
+  },
+  {
+   "sujet": "industrie-defense",
+   "candidat": "attal-renaissance",
+   "valeur": "Préférence et coopération européennes",
+   "position": "Simplifie la commande publique pour les TPE-PME de défense, divise par deux la dépendance logistique extra-européenne, fonds d'investissement et part européenne des achats accrue.",
+   "mesures": [
+    "attal-renaissance-076",
+    "attal-renaissance-088",
+    "attal-renaissance-108",
+    "attal-renaissance-156"
+   ]
+  },
+  {
+   "sujet": "industrie-defense",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Montée en puissance de la production",
+   "position": "Modernise les armées (Titan, SCAF, hypersonique, espace, cyber), industrie de drones et robots et filière nationale de munitions petits calibres.",
+   "mesures": [
+    "becht-sans-etiquette-222",
+    "becht-sans-etiquette-225",
+    "becht-sans-etiquette-227"
+   ]
+  },
+  {
+   "sujet": "industrie-defense",
+   "candidat": "philippe-horizons",
+   "valeur": "Montée en puissance de la production",
+   "position": "Grand plan munitions (de 100 000 à 700 000 obus), drones tactiques en masse et préférence européenne dans l'armement (1 % de la richesse nationale).",
+   "mesures": [
+    "philippe-horizons-075",
+    "philippe-horizons-076",
+    "philippe-horizons-078"
+   ]
+  },
+  {
+   "sujet": "industrie-defense",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Autonomie nationale de production",
+   "position": "Production autonome de l'ensemble des armements, deuxième porte-avions, 250 Rafale en 2030, sortie du SCAF et du drone MALE européen, État renforcé dans les groupes de défense.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-064",
+    "dupont-aignan-debout-la-france-167",
+    "dupont-aignan-debout-la-france-177",
+    "dupont-aignan-debout-la-france-178",
+    "dupont-aignan-debout-la-france-179",
+    "dupont-aignan-debout-la-france-180",
+    "dupont-aignan-debout-la-france-181",
+    "dupont-aignan-debout-la-france-182"
+   ]
+  },
+  {
+   "sujet": "industrie-defense",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Préférence et coopération européennes",
+   "position": "Commande en priorité aux entreprises françaises et européennes les briques critiques de défense fondées sur l'IA.",
+   "mesures": [
+    "retailleau-les-republicains-394"
+   ]
+  },
+  {
+   "sujet": "industrie-defense",
+   "candidat": "asselineau-upr",
+   "valeur": "Autonomie nationale de production",
+   "position": "Dote la défense des techniques d'armement modernes en revalorisant la filière française, en préservant la rusticité.",
+   "mesures": [
+    "asselineau-upr-208"
+   ]
+  },
+  {
+   "sujet": "industrie-defense",
+   "candidat": "branco-les-ruches",
+   "valeur": "Contrôle public de la défense",
+   "position": "Pôle public de l'armement, reprise en main des conseils d'administration de Dassault, Thalès, Airbus, nationalisation progressive de MBDA, manufactures d'armes nationales et plan d'urgence munitions.",
+   "mesures": [
+    "branco-les-ruches-232",
+    "branco-les-ruches-233",
+    "branco-les-ruches-234",
+    "branco-les-ruches-249"
+   ]
+  },
+  {
+   "sujet": "industrie-defense",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Montée en puissance de la production",
+   "position": "Programme de construction de drones tactiques et d'attaque en nombre, équipés d'IA.",
+   "mesures": [
+    "collovati-le-peuple-francais-059"
+   ]
+  },
+  {
+   "sujet": "industrie-defense",
+   "candidat": "lassalle-resistons",
+   "valeur": "Autonomie nationale de production",
+   "position": "Rebâtit l'industrie d'armement et d'équipement.",
+   "mesures": [
+    "lassalle-resistons-148"
+   ]
+  },
+  {
+   "sujet": "industrie-defense",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Préférence et coopération européennes",
+   "position": "Consolider les filières de défense : maîtrise des chaînes de valeur, innovations de rupture, donnée souveraine, financement de champions européens, avec un instrument discrétionnaire auprès de la DGA pour une filière drones.",
+   "mesures": [
+    "villepin-la-france-humaniste-053"
+   ]
+  },
+  {
+   "sujet": "medicament",
+   "candidat": "melenchon-lfi",
+   "valeur": "Pôle public du médicament",
+   "position": "Pôle public du médicament, relocalisation de 80 principes actifs en 5 ans, réserve stratégique, nationalisation de filiales critiques, réquisition, contrôle des prix, licences d'office et production publique de biomédicaments.",
+   "mesures": [
+    "melenchon-lfi-107",
+    "melenchon-lfi-1226",
+    "melenchon-lfi-1228",
+    "melenchon-lfi-640",
+    "melenchon-lfi-643",
+    "melenchon-lfi-644",
+    "melenchon-lfi-645",
+    "melenchon-lfi-646",
+    "melenchon-lfi-647",
+    "melenchon-lfi-648",
+    "melenchon-lfi-650"
+   ]
+  },
+  {
+   "sujet": "medicament",
+   "candidat": "roussel-pcf",
+   "valeur": "Pôle public du médicament",
+   "position": "Industrie pharmaceutique et biomédicale sous contrôle public et pôle public du médicament (78 % des médicaments produits à l'étranger).",
+   "mesures": [
+    "roussel-pcf-118",
+    "roussel-pcf-119"
+   ]
+  },
+  {
+   "sujet": "medicament",
+   "candidat": "ruffin-debout",
+   "valeur": "Pôle public du médicament",
+   "position": "Pôle public « à 2 étages » : production publique des médicaments essentiels et participation majoritaire dans des pôles de médicaments innovants.",
+   "mesures": [
+    "ruffin-debout-307"
+   ]
+  },
+  {
+   "sujet": "medicament",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Pôle public du médicament",
+   "position": "Développe le pôle public (modèle Ageps) pour les médicaments en rupture et sous licence obligatoire, et renforce au niveau européen stocks obligatoires (4 mois) et relocalisation.",
+   "mesures": [
+    "tondelier-les-ecologistes-436",
+    "tondelier-les-ecologistes-438"
+   ]
+  },
+  {
+   "sujet": "medicament",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Politique industrielle du médicament et de la recherche",
+   "position": "Nouvelle politique industrielle du médicament avec 20 Md€ de recherche en santé sur 7 ans, préférence européenne dans la commande publique, moyens aux laboratoires et biotechs.",
+   "mesures": [
+    "becht-sans-etiquette-105",
+    "becht-sans-etiquette-140",
+    "becht-sans-etiquette-141"
+   ]
+  },
+  {
+   "sujet": "medicament",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Relocaliser la production de médicaments",
+   "position": "Relocalise les productions critiques par allègements fiscaux et administratifs, consortium pharmaceutique européen, procédures allégées pour dispositifs médicaux à faible risque.",
+   "mesures": [
+    "lisnard-nouvelle-energie-046",
+    "lisnard-nouvelle-energie-048",
+    "lisnard-nouvelle-energie-242"
+   ]
+  },
+  {
+   "sujet": "medicament",
+   "candidat": "le-pen-rn",
+   "valeur": "Relocaliser la production de médicaments",
+   "position": "Lance un plan d'autonomie stratégique pour les médicaments.",
+   "mesures": [
+    "le-pen-rn-035"
+   ]
+  },
+  {
+   "sujet": "medicament",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Relocaliser la production de médicaments",
+   "position": "Relocalise la production des médicaments essentiels, par exemple le paracétamol.",
+   "mesures": [
+    "zemmour-reconquete-051"
+   ]
+  },
+  {
+   "sujet": "medicament",
+   "candidat": "asselineau-upr",
+   "valeur": "Pôle public du médicament",
+   "position": "Pôle public national de recherche et production pharmaceutique par regroupement et nationalisation de laboratoires, et autosuffisance en dix ans.",
+   "mesures": [
+    "asselineau-upr-081",
+    "asselineau-upr-082"
+   ]
+  },
+  {
+   "sujet": "medicament",
+   "candidat": "branco-les-ruches",
+   "valeur": "Pôle public du médicament",
+   "position": "Industrie pharmaceutique publique rattachée à un pôle public de recherche, avec prise de participation forcée dans les laboratoires, et souveraineté de production.",
+   "mesures": [
+    "branco-les-ruches-477",
+    "branco-les-ruches-478"
+   ]
+  },
+  {
+   "sujet": "medicament",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Relocaliser la production de médicaments",
+   "position": "Rétablit l'autonomie sur les dépendances stratégiques (médicaments, masques, vaccins, engrais, semences).",
+   "mesures": [
+    "legendre-a-nous-maintenant-048"
+   ]
+  },
+  {
+   "sujet": "medicament",
+   "candidat": "polony-nous-sommes-la-france",
+   "valeur": "Relocaliser la production de médicaments",
+   "position": "Produit en France les médicaments essentiels d'ici dix ans.",
+   "mesures": [
+    "polony-nous-sommes-la-france-003"
+   ]
+  },
+  {
+   "sujet": "matieres-premieres",
+   "candidat": "melenchon-lfi",
+   "valeur": "Sobriété et recyclage des métaux",
+   "position": "Réserve stratégique nationale d'acier et de minerai et stratégie nationale de sobriété métal.",
+   "mesures": [
+    "melenchon-lfi-104",
+    "melenchon-lfi-132"
+   ]
+  },
+  {
+   "sujet": "matieres-premieres",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Rouvrir les mines",
+   "position": "Ouvre de nouvelles mines et raffineries de métaux critiques sous normes strictes, en parallèle de la sobriété, du recyclage et de technologies alternatives.",
+   "mesures": [
+    "glucksmann-place-publique-ps-028"
+   ]
+  },
+  {
+   "sujet": "matieres-premieres",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Rouvrir les mines",
+   "position": "Privilégie les approvisionnements locaux (minerais, bois, sable) en mobilisant d'abord les ressources nationales.",
+   "mesures": [
+    "mikolajczak-equinoxe-156"
+   ]
+  },
+  {
+   "sujet": "matieres-premieres",
+   "candidat": "ruffin-debout",
+   "valeur": "Sobriété et recyclage des métaux",
+   "position": "Recyclage et raffinage européens ou nationaux des matériaux critiques des batteries, avec bonus électrique conditionné.",
+   "mesures": [
+    "ruffin-debout-295",
+    "ruffin-debout-521"
+   ]
+  },
+  {
+   "sujet": "matieres-premieres",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Sobriété et recyclage des métaux",
+   "position": "Stratégie européenne de sobriété métallique, modernisation du droit minier avec labellisation de projets durables et partenariats avec partage de la valeur ajoutée.",
+   "mesures": [
+    "tondelier-les-ecologistes-161",
+    "tondelier-les-ecologistes-240",
+    "tondelier-les-ecologistes-887"
+   ]
+  },
+  {
+   "sujet": "matieres-premieres",
+   "candidat": "attal-renaissance",
+   "valeur": "Rouvrir les mines",
+   "position": "Rouvrir le dossier minier en France et en Europe, accélérer les projets de lithium stratégiques (Massif central, Alsace), viser 30 % des besoins couverts par recyclage et réutilisation, créer une filière européenne de recyclage et de raffinage des terres rares, et substituer les matières critiques.",
+   "mesures": [
+    "attal-renaissance-150",
+    "attal-renaissance-151",
+    "attal-renaissance-196",
+    "attal-renaissance-197",
+    "attal-renaissance-198"
+   ]
+  },
+  {
+   "sujet": "matieres-premieres",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Rouvrir les mines",
+   "position": "« Mine verte » ouverte en 2 ans, diplomatie des métaux et société nationale de stocks stratégiques.",
+   "mesures": [
+    "becht-sans-etiquette-006",
+    "becht-sans-etiquette-007",
+    "becht-sans-etiquette-008"
+   ]
+  },
+  {
+   "sujet": "matieres-premieres",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Rouvrir les mines",
+   "position": "Autorise une extraction « décomplexée » de terres rares et matières premières sur le territoire et les fonds marins.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-202"
+   ]
+  },
+  {
+   "sujet": "matieres-premieres",
+   "candidat": "branco-les-ruches",
+   "valeur": "Rouvrir les mines",
+   "position": "Politique d'extraction minière avec droits de douane liés aux standards, et filières intégrées avec les pays francophones.",
+   "mesures": [
+    "branco-les-ruches-392",
+    "branco-les-ruches-393"
+   ]
+  },
+  {
+   "sujet": "economie-circulaire",
+   "candidat": "melenchon-lfi",
+   "valeur": "Durabilité, réparabilité et fin de l'obsolescence",
+   "position": "Abolit l'obsolescence programmée, allonge les garanties, impose écoconception et indice de durabilité, rend obligatoires réemploi et recyclage et réorganise les filières REP.",
+   "mesures": [
+    "melenchon-lfi-187",
+    "melenchon-lfi-190",
+    "melenchon-lfi-191",
+    "melenchon-lfi-192",
+    "melenchon-lfi-198"
+   ]
+  },
+  {
+   "sujet": "economie-circulaire",
+   "candidat": "batho-generation-ecologie",
+   "valeur": "Développer réparation et recyclage",
+   "position": "Stratégie industrielle d'économie circulaire (sobriété, recyclage, réparation, réemploi), pouvant créer 1 million d'emplois.",
+   "mesures": [
+    "batho-generation-ecologie-037"
+   ]
+  },
+  {
+   "sujet": "economie-circulaire",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Durabilité, réparabilité et fin de l'obsolescence",
+   "position": "Leader mondial de l'économie circulaire avec droit à la réparabilité, formation de techniciens, innovation frugale et loi contre la fast-fashion.",
+   "mesures": [
+    "glucksmann-place-publique-ps-020",
+    "glucksmann-place-publique-ps-021",
+    "glucksmann-place-publique-ps-027",
+    "glucksmann-place-publique-ps-070"
+   ]
+  },
+  {
+   "sujet": "economie-circulaire",
+   "candidat": "ruffin-debout",
+   "valeur": "Filières REP, réparation et consigne",
+   "position": "Fin de la concurrence entre éco-organismes, bonus réparation accru, taxe « balai », programme de recyclage, loi d'écoconception, consigne du verre et recharge des piles.",
+   "mesures": [
+    "ruffin-debout-207",
+    "ruffin-debout-209",
+    "ruffin-debout-212",
+    "ruffin-debout-214",
+    "ruffin-debout-215",
+    "ruffin-debout-216",
+    "ruffin-debout-218"
+   ]
+  },
+  {
+   "sujet": "economie-circulaire",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Durabilité, réparabilité et fin de l'obsolescence",
+   "position": "Écoconception, réparabilité des batteries, indices de durabilité avec note minimale, durées de mise à jour minimales, réforme de la REP, loi anti fast fashion, métiers de la réparation et sortie du plastique à usage unique en 2040.",
+   "mesures": [
+    "tondelier-les-ecologistes-216",
+    "tondelier-les-ecologistes-217",
+    "tondelier-les-ecologistes-218",
+    "tondelier-les-ecologistes-220",
+    "tondelier-les-ecologistes-221",
+    "tondelier-les-ecologistes-222",
+    "tondelier-les-ecologistes-229",
+    "tondelier-les-ecologistes-230",
+    "tondelier-les-ecologistes-231",
+    "tondelier-les-ecologistes-232",
+    "tondelier-les-ecologistes-405"
+   ]
+  },
+  {
+   "sujet": "economie-circulaire",
+   "candidat": "attal-renaissance",
+   "valeur": "Développer réparation et recyclage",
+   "position": "Viser 30 % des besoins en matières premières couverts par réutilisation et recyclage, filière européenne de recyclage des métaux critiques, substitution des matières critiques et lutte contre les gaspillages.",
+   "mesures": [
+    "attal-renaissance-151",
+    "attal-renaissance-197",
+    "attal-renaissance-198"
+   ]
+  },
+  {
+   "sujet": "economie-circulaire",
+   "candidat": "branco-les-ruches",
+   "valeur": "Limiter le plastique et généraliser la consigne",
+   "position": "Interdit les contenants plastique de consommation, crée des consignes pour les liquides, et plan d'écoconception des produits de consommation.",
+   "mesures": [
+    "branco-les-ruches-689",
+    "branco-les-ruches-707"
+   ]
+  },
+  {
+   "sujet": "economie-circulaire",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Durabilité, réparabilité et fin de l'obsolescence",
+   "position": "Met fin à l'obsolescence programmée par des durées de garantie, développe recyclage et réparation, élimine progressivement jetables et emballages non essentiels et impose les 5R à la grande distribution.",
+   "mesures": [
+    "legendre-a-nous-maintenant-030",
+    "legendre-a-nous-maintenant-032",
+    "legendre-a-nous-maintenant-033",
+    "legendre-a-nous-maintenant-054"
+   ]
+  },
+  {
+   "sujet": "economie-circulaire",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Limiter le plastique et généraliser la consigne",
+   "position": "Interdit les emballages plastiques à usage unique, taxe le plastique vierge, consigne du verre, recyclage à 50 % en 2030, interdiction de détruire les invendus textiles et TVA à 0 % pour produits 100 % recyclés fabriqués en France.",
+   "mesures": [
+    "markovic-parti-animaliste-136",
+    "markovic-parti-animaliste-138",
+    "markovic-parti-animaliste-139",
+    "markovic-parti-animaliste-140",
+    "markovic-parti-animaliste-141",
+    "markovic-parti-animaliste-222",
+    "markovic-parti-animaliste-542"
+   ]
+  },
+  {
+   "sujet": "economie-circulaire",
+   "candidat": "rohou-mei",
+   "valeur": "Développer réparation et recyclage",
+   "position": "Développe une économie de la réparation et de la durée : allonger la vie des produits, réparer, réutiliser, recycler.",
+   "mesures": [
+    "rohou-mei-090"
+   ]
+  },
+  {
+   "sujet": "economie-circulaire",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Développer réparation et recyclage",
+   "position": "Encourage les activités de réparation et de recyclage et les filières de pièces détachées.",
+   "mesures": [
+    "tinland-republique-citoyenne-054"
+   ]
+  },
+  {
+   "sujet": "economie-circulaire",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Structurer la filière économie circulaire",
+   "position": "Créer un comité stratégique de filière de l'économie circulaire dans le cadre du Conseil National de l'Industrie.",
+   "mesures": [
+    "villepin-la-france-humaniste-299"
+   ]
+  },
+  {
+   "sujet": "filiere-automobile",
+   "candidat": "melenchon-lfi",
+   "valeur": "Leasing social de voitures électriques",
+   "position": "Planifie des voitures électriques légères et abordables, diffusées par la commande publique et le leasing social.",
+   "mesures": [
+    "melenchon-lfi-105",
+    "melenchon-lfi-150"
+   ]
+  },
+  {
+   "sujet": "filiere-automobile",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Soutenir la petite voiture électrique produite en France",
+   "position": "Soutient la petite voiture électrique légère et abordable, relocalise les batteries avec protection douanière et électrifie les flottes de l'État avec des véhicules français ou européens.",
+   "mesures": [
+    "glucksmann-place-publique-ps-022",
+    "glucksmann-place-publique-ps-026",
+    "glucksmann-place-publique-ps-377"
+   ]
+  },
+  {
+   "sujet": "filiere-automobile",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Leasing social de voitures électriques",
+   "position": "Réserve le leasing social aux voitures fabriquées en France (ou dans l'UE pour les batteries) dès 2027.",
+   "mesures": [
+    "mikolajczak-equinoxe-119"
+   ]
+  },
+  {
+   "sujet": "filiere-automobile",
+   "candidat": "roussel-pcf",
+   "valeur": "Soutenir la petite voiture électrique produite en France",
+   "position": "Produit une petite voiture électrique abordable avec aide à l'achat et augmente la production de la filière, y compris des modèles thermiques aux plus hauts standards environnementaux.",
+   "mesures": [
+    "roussel-pcf-299",
+    "roussel-pcf-300"
+   ]
+  },
+  {
+   "sujet": "filiere-automobile",
+   "candidat": "ruffin-debout",
+   "valeur": "Leasing social de voitures électriques",
+   "position": "Leasing social de petites voitures électriques françaises pour 3 millions d'automobilistes, soutien au rétrofit, bonus conditionnés au recyclage des matériaux critiques et gestion des flottes publiques.",
+   "mesures": [
+    "ruffin-debout-179",
+    "ruffin-debout-180",
+    "ruffin-debout-295",
+    "ruffin-debout-296",
+    "ruffin-debout-520",
+    "ruffin-debout-521"
+   ]
+  },
+  {
+   "sujet": "filiere-automobile",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Leasing social de voitures électriques",
+   "position": "Leasing social d'un million de véhicules sur le quinquennat favorisant les véhicules européens (relocalisation de 75 % des composants), objectif 100 % zéro émission en 2035 maintenu, réparabilité des batteries.",
+   "mesures": [
+    "tondelier-les-ecologistes-028",
+    "tondelier-les-ecologistes-217"
+   ]
+  },
+  {
+   "sujet": "filiere-automobile",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Supprimer l'interdiction du thermique 2035",
+   "position": "Supprime l'interdiction des thermiques en 2035, informe sur la part « fabriqué en France », supprime la taxe sur les véhicules de société français et impose des droits de douane élevés sur les véhicules extra-européens.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-332",
+    "dupont-aignan-debout-la-france-333",
+    "dupont-aignan-debout-la-france-334",
+    "dupont-aignan-debout-la-france-335"
+   ]
+  },
+  {
+   "sujet": "filiere-automobile",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Assouplir les normes et soutenir les batteries",
+   "position": "Applique toute nouvelle norme automobile aux seuls nouveaux modèles et défend un programme européen de batteries avec préférences d'achat.",
+   "mesures": [
+    "retailleau-les-republicains-097",
+    "retailleau-les-republicains-266"
+   ]
+  },
+  {
+   "sujet": "filiere-automobile",
+   "candidat": "le-pen-rn",
+   "valeur": "Supprimer l'interdiction du thermique 2035",
+   "position": "Renonce à l'interdiction de vente des voitures thermiques en 2035 et incite les constructeurs français à développer des véhicules propres abordables.",
+   "mesures": [
+    "le-pen-rn-039"
+   ]
+  },
+  {
+   "sujet": "filiere-automobile",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Soutenir la petite voiture électrique produite en France",
+   "position": "Développe avec force les voitures hybrides et électriques accessibles à tous.",
+   "mesures": [
+    "tinland-republique-citoyenne-399"
+   ]
+  },
+  {
+   "sujet": "formation-industrie",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Valoriser les métiers techniques et l'apprentissage",
+   "position": "Rendre leur dignité aux métiers manuels, techniques, industriels et à l'apprentissage, et développer des territoires productifs avec écoles de métiers.",
+   "mesures": [
+    "cazeneuve-la-convention-068",
+    "cazeneuve-la-convention-070"
+   ]
+  },
+  {
+   "sujet": "formation-industrie",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Plan massif de formation aux métiers industriels",
+   "position": "Finance la formation d'opérateurs (0,2 Md€ en 2027) et démultiplie les capacités de formation dans les secteurs vitaux.",
+   "mesures": [
+    "mikolajczak-equinoxe-109",
+    "mikolajczak-equinoxe-187"
+   ]
+  },
+  {
+   "sujet": "formation-industrie",
+   "candidat": "roussel-pcf",
+   "valeur": "Plan massif de formation aux métiers industriels",
+   "position": "Effort national de formation d'ingénieurs, techniciens, ouvriers et soudeurs, et formations gratuites de reconversion vers la construction durable.",
+   "mesures": [
+    "roussel-pcf-030",
+    "roussel-pcf-220"
+   ]
+  },
+  {
+   "sujet": "formation-industrie",
+   "candidat": "ruffin-debout",
+   "valeur": "Formation de proximité et alternance ciblée",
+   "position": "Plus de BTS dans les villes petites et moyennes, soutiens à l'alternance recentrés sur ouvriers et techniciens, doublement des formations de reconversion financées.",
+   "mesures": [
+    "ruffin-debout-317",
+    "ruffin-debout-318",
+    "ruffin-debout-319"
+   ]
+  },
+  {
+   "sujet": "formation-industrie",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Formation aux métiers de l'économie circulaire",
+   "position": "Campagne et formations qualifiantes aux métiers de la réparation et intégration de la circularité dans les cursus.",
+   "mesures": [
+    "tondelier-les-ecologistes-229"
+   ]
+  },
+  {
+   "sujet": "formation-industrie",
+   "candidat": "attal-renaissance",
+   "valeur": "Valoriser les métiers techniques et former à l'IA",
+   "position": "Valorise les métiers manuels, techniques et industriels et forme 20 millions de salariés à l'IA d'ici 2030.",
+   "mesures": [
+    "attal-renaissance-024",
+    "attal-renaissance-186"
+   ]
+  },
+  {
+   "sujet": "formation-industrie",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Plan massif de formation aux métiers industriels",
+   "position": "Plan Ingénieurs (de 45 000 à 90 000 par an en 7 ans) et plan Techniciens (plus de 1,5 million formés par l'apprentissage en entreprise).",
+   "mesures": [
+    "becht-sans-etiquette-057",
+    "becht-sans-etiquette-058"
+   ]
+  },
+  {
+   "sujet": "formation-industrie",
+   "candidat": "philippe-horizons",
+   "valeur": "Plan massif de formation aux métiers industriels",
+   "position": "Passe de 40 000 à 100 000 ingénieurs formés par an en cinq ans.",
+   "mesures": [
+    "philippe-horizons-202"
+   ]
+  },
+  {
+   "sujet": "formation-industrie",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Apprentissage et lycées professionnels liés aux entreprises",
+   "position": "Dope l'apprentissage en valorisant les filières professionnelles et en simplifiant l'accès aux entreprises.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-355"
+   ]
+  },
+  {
+   "sujet": "formation-industrie",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Apprentissage et lycées professionnels liés aux entreprises",
+   "position": "Renforce lycées professionnels et CFA liés aux entreprises, avec ouverture ou fermeture des formations décidée localement et apprentissage massif.",
+   "mesures": [
+    "lisnard-nouvelle-energie-122"
+   ]
+  },
+  {
+   "sujet": "formation-industrie",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Apprentissage et lycées professionnels liés aux entreprises",
+   "position": "Gouvernance partagée de la formation avec les entreprises, lycées professionnels confiés aux régions et entreprises et convergeant vers les CFA, apprentissage sanctuarisé dans l'industrie et financé sur ses résultats, référentiels écrits avec les branches.",
+   "mesures": [
+    "retailleau-les-republicains-149",
+    "retailleau-les-republicains-154",
+    "retailleau-les-republicains-155",
+    "retailleau-les-republicains-156",
+    "retailleau-les-republicains-157",
+    "retailleau-les-republicains-436",
+    "retailleau-les-republicains-440",
+    "retailleau-les-republicains-534",
+    "retailleau-les-republicains-546",
+    "retailleau-les-republicains-564",
+    "retailleau-les-republicains-565",
+    "retailleau-les-republicains-566",
+    "retailleau-les-republicains-567",
+    "retailleau-les-republicains-700",
+    "retailleau-les-republicains-701",
+    "retailleau-les-republicains-702"
+   ]
+  },
+  {
+   "sujet": "formation-industrie",
+   "candidat": "le-pen-rn",
+   "valeur": "Apprentissage et lycées professionnels liés aux entreprises",
+   "position": "Recentre les aides à l'apprentissage sur les filières aux besoins les plus forts et lance des assises de la formation professionnelle avec les branches.",
+   "mesures": [
+    "le-pen-rn-080",
+    "le-pen-rn-081"
+   ]
+  },
+  {
+   "sujet": "formation-industrie",
+   "candidat": "branco-les-ruches",
+   "valeur": "Plan massif de formation aux métiers industriels",
+   "position": "Grand plan de formation industrielle (chaudronniers, soudeurs, électriciens…) et lycées polytechniques avec trois baccalauréats polytechniques.",
+   "mesures": [
+    "branco-les-ruches-373",
+    "branco-les-ruches-438"
+   ]
+  },
+  {
+   "sujet": "formation-industrie",
+   "candidat": "lassalle-resistons",
+   "valeur": "Apprentissage et lycées professionnels liés aux entreprises",
+   "position": "Développe les stages en entreprise et les enseignements concrets, aide les TPE-PMI à embaucher des apprentis et défiscalise l'embauche d'apprentis par les grandes entreprises.",
+   "mesures": [
+    "lassalle-resistons-038",
+    "lassalle-resistons-039",
+    "lassalle-resistons-040"
+   ]
+  },
+  {
+   "sujet": "formation-industrie",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Apprentissage et lycées professionnels liés aux entreprises",
+   "position": "Contrats territoriaux de réindustrialisation par les compétences dans 100 territoires pilotes, internats d'excellence, filières d'excellence pour bacheliers professionnels et jusqu'à 2 500 contrats CIFRE.",
+   "mesures": [
+    "villepin-la-france-humaniste-267",
+    "villepin-la-france-humaniste-272",
+    "villepin-la-france-humaniste-282",
+    "villepin-la-france-humaniste-305"
+   ]
+  }
+ ]
+}

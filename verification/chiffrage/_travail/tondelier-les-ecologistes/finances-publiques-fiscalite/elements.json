@@ -1,0 +1,105 @@
+{
+ "unite": "tondelier-les-ecologistes/finances-publiques-fiscalite",
+ "a_chiffrer": [
+  {
+   "ref": "tondelier-les-ecologistes-093",
+   "texte": "[tondelier-les-ecologistes-093] Donner aux collectivités les moyens de préserver les terres agricoles et le droit au logement : taxe additionnelle à la THRS majorant celle-ci jusqu'à +25 % au profit des EPFL, et hausse de la taxe sur les plus-values de terrains nus devenus constructibles — Découpler la taxe foncière de la taxe d'habitation sur les résidences secondaires. | chiffres donnés : +25 % (taux) | incidence estimée : hausse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 44"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-164",
+   "texte": "[tondelier-les-ecologistes-164] Mettre en place une taxe Zucman de 2 % au-delà de 100 millions d'euros de patrimoine | chiffres donnés : 2 % (taux) ; 100 millions d'euros de patrimoine (cible) | incidence estimée : hausse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 66"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-165",
+   "texte": "[tondelier-les-ecologistes-165] Étendre les conditions de l'exit tax afin de maintenir une contribution fiscale des émigrés fiscaux établissant leur domicile fiscal hors de France | incidence estimée : hausse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 66"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-166",
+   "texte": "[tondelier-les-ecologistes-166] Rétablir l'Impôt sur la Fortune (ISF) en lui ajoutant une composante climatique pour orienter le patrimoine vers des actifs verts | incidence estimée : hausse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 66"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-167",
+   "texte": "[tondelier-les-ecologistes-167] Simplifier et rendre progressive la fiscalité sur l'héritage avec un barème progressif unique et deux tranches supplémentaires pour le 1 % le plus riche (au-delà de 4 millions d'euros) et le 0,1 % le plus riche (au-delà de 13 millions) | chiffres donnés : 4 millions d'euros (cible) ; 13 millions d'euros (cible) | incidence estimée : hausse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 66"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-168",
+   "texte": "[tondelier-les-ecologistes-168] Supprimer l'abattement spécifique aux assurances-vies et la niche Copé, et plafonner l'abattement Dutreil à 50 % au-delà de 50 millions d'euros — Réformer l'assiette et la durée de conservation des titres pour le Dutreil. | chiffres donnés : 50 % (taux) ; 50 millions d'euros (cible) | incidence estimée : hausse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 66"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-169",
+   "texte": "[tondelier-les-ecologistes-169] Adopter un impôt minimal sur les bénéfices des sociétés dont le chiffre d'affaires dépasse un milliard d'euros, à proportion de l'activité réalisée en France — Renforcer les obligations déclaratives des multinationales (activité et bénéfices pays par pays, holdings). | chiffres donnés : un milliard d'euros de chiffre d'affaires (cible) | incidence estimée : hausse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 66"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-174",
+   "texte": "[tondelier-les-ecologistes-174] Créer un nouveau fonds d'investissement « France Verte 2040 » et adopter une taxe exceptionnelle sur les superprofits de l'industrie pétrogazière et du commerce maritime | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 66"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-175",
+   "texte": "[tondelier-les-ecologistes-175] Diminuer les niches fiscales fossiles en transformant les taux réduits sur les produits fossiles en aides forfaitaires (biocarburants, kérosène sur les vols intérieurs) et étendre la TIRUERT au transport maritime et aux carburants synthétiques | incidence estimée : hausse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 66"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-177",
+   "texte": "[tondelier-les-ecologistes-177] Créer une taxe sur les bouteilles en plastique et subordonner les aides aux entreprises de plus de 250 salariés au respect de plans de transition | incidence estimée : hausse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 67"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-179",
+   "texte": "[tondelier-les-ecologistes-179] Diminuer et conditionner les subventions à l'enseignement privé | incidence estimée : economie | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 67"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-180",
+   "texte": "[tondelier-les-ecologistes-180] Recentrer et verdir le Crédit Impôt Recherche sur les PME et ETI et mutualiser les achats publics | chiffres donnés : 50 % (taux) ; 18 mois (duree) | incidence estimée : economie | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 67 ; corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 97"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-181",
+   "texte": "[tondelier-les-ecologistes-181] Supprimer les niches fiscales défavorables au climat et réformer les barèmes kilométriques et le régime fiscal des voitures de fonction | incidence estimée : hausse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 67"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-184",
+   "texte": "[tondelier-les-ecologistes-184] Renforcer la lutte contre la fraude, l'évasion fiscale et les paradis fiscaux et soutenir la Convention-cadre de l'ONU sur la coopération fiscale internationale en défendant un taux minimum d'imposition de 25 % sans dérogations pour les multinationales — Capacités d'enquête, de contrôle et de coopération internationale de l'administration fiscale accrues ; transparence généralisée sur les bénéficiaires effectifs. | chiffres donnés : 25 % (taux) | incidence estimée : hausse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 67"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-186",
+   "texte": "[tondelier-les-ecologistes-186] Engager un réexamen systématique des 125 conventions fiscales bilatérales pour identifier celles qui limitent abusivement les droits d'imposition des pays partenaires, et supprimer les clauses exemptant d'impôts les investissements fossiles ou extractivistes | chiffres donnés : 125 conventions fiscales bilatérales (autre) | incidence estimée : hausse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 67"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-191",
+   "texte": "[tondelier-les-ecologistes-191] Rationaliser les exonérations de cotisations sociales : nominaliser et désindexer leur montant, supprimer les exonérations supérieures à 1,6 smic ou concernant les heures supplémentaires — Conditionner les exonérations restantes à une augmentation de salaires pour les personnes gagnant moins de 2000 € dans les deux ans suivant l'embauche et aux branches qui revalorisent leurs grilles. | chiffres donnés : 1,6 smic (cible) | incidence estimée : hausse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 67"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-192",
+   "texte": "[tondelier-les-ecologistes-192] Augmenter la taxe sur les transactions financières à 0,7 % et étendre son assiette à un plus grand nombre d'instruments spéculatifs — Abaisser le seuil de capitalisation ; élargir la coopération européenne ; développer les outils de contrôle des flux financiers transfrontaliers ; registre européen des actifs financiers. | chiffres donnés : 0,7 % (taux) | incidence estimée : hausse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 68"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-193",
+   "texte": "[tondelier-les-ecologistes-193] Augmenter le taux de CSG sur les revenus du capital de 3 points, avec maintien des exonérations pour les livrets A et Développement Durable | chiffres donnés : 3 points de CSG (taux) | incidence estimée : hausse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 68"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-194",
+   "texte": "[tondelier-les-ecologistes-194] Augmenter la flat tax (Prélèvement Forfaitaire Unique) de 3 points et taxer progressivement les plus-values en fonction de la durée de détention des titres de propriété | chiffres donnés : 3 points (taux) | incidence estimée : hausse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 68"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-195",
+   "texte": "[tondelier-les-ecologistes-195] Réformer l'impôt sur le revenu : diminuer l'impôt pour les tranches les plus basses et créer une nouvelle tranche à 60 % au-delà de 250 000 € annuels | chiffres donnés : 60 % (taux) ; 250 000€ annuels (cible) | incidence estimée : hausse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 68"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-196",
+   "texte": "[tondelier-les-ecologistes-196] Plafonner le montant total des niches fiscales par foyer et limiter l'ensemble des avantages fiscaux à deux logements par déclaration fiscale | chiffres donnés : deux logements par déclaration fiscale (cible) | incidence estimée : hausse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 68"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-197",
+   "texte": "[tondelier-les-ecologistes-197] Défiscaliser les pensions alimentaires pour les personnes qui les reçoivent et calculer la taxe foncière sur le patrimoine net d'emprunt | incidence estimée : baisse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 68 ; corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 124"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-818",
+   "texte": "[tondelier-les-ecologistes-818] Augmenter les ressources fiscales propres du budget communautaire via un renforcement du MACF, une taxation des grandes entreprises technologiques, une taxe sur les déchets électroniques et la mise en commun d'une taxe sur les entreprises réalisant plus de 100 millions de chiffre d'affaires | chiffres donnés : 100 millions de chiffre d'affaires (cible) | incidence estimée : hausse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 190"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-819",
+   "texte": "[tondelier-les-ecologistes-819] Créer un emprunt commun européen pour des investissements de long terme (Grands Travaux Européens Écologiques : intégration ferroviaire, énergétique et numérique ; adaptation des régions les plus exposées au réchauffement ; doublement des moyens de la recherche et de l'innovation) | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 190"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-896",
+   "texte": "[tondelier-les-ecologistes-896] [Europe] Augmenter d'un centime la taxe sur les boissons avec sucre ajouté pour l'affecter à la lutte contre la malnutrition infantile | chiffres donnés : un centime (montant) | incidence estimée : hausse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 205"
+  }
+ ]
+}

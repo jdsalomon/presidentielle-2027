@@ -1,0 +1,45 @@
+{
+ "unite": "retailleau-les-republicains/retraites",
+ "a_examiner": [
+  {
+   "ref": "retraites/age-legal",
+   "position": "Taux plein à 65 ans pour tous, avec départ possible dès 63 ans moyennant une décote de 7 % par année manquante, ou à taux plein dès 63 ans pour carrière complète. Âges indexés sur l'espérance de vie, identiques pour public et privé, 67 ans supprimé, application progressive jusqu'en 2031 ; maintien de 62 ans pour inaptes et invalides et de 55 ans pour handicapés."
+  },
+  {
+   "ref": "retraites/penibilite-carrieres-longues",
+   "position": "Traiter la pénibilité branche par branche par les partenaires sociaux, chaque branche finançant des aménagements de fin de carrière dès 63 ans, avec l'enveloppe des carrières longues. Maintien du départ à 62 ans pour inaptes et invalides et dès 55 ans pour handicapés."
+  },
+  {
+   "ref": "retraites/pension-minimale",
+   "position": "Maintenir à dix ans le délai de carence pour le minimum vieillesse, contre cinq ans pour les autres prestations non contributives."
+  },
+  {
+   "ref": "retraites/capitalisation",
+   "position": "Capitalisation pour tous avec cotisation dédiée de 1 % du salaire brut, compte d'épargne retraite pour chaque actif sans se substituer à la répartition, gestion par les partenaires sociaux. Fléchage par défaut de l'intéressement et de la participation, déduction PER portée à 50 000 euros, doublement de la RAFP sur les primes."
+  },
+  {
+   "ref": "retraites/emploi-seniors-cumul",
+   "position": "Zéro cotisation senior anticipé avant l'âge légal (+300 € nets par mois) pour ceux qui ont tous leurs trimestres ; après, cumul emploi-retraite rénové sans cotisations hors CSG-CRDS, pension minorée de 30 % du salaire, 24 heures par semaine, sans carence. Surcote de 5 % par an après 65 ans et exonération dès 43 années cotisées avant 63 ans."
+  },
+  {
+   "ref": "retraites/duree-cotisation",
+   "position": "Taux plein garanti à 65 ans quels que soient les trimestres, la durée cotisée continuant de fixer le montant de la pension. Taux plein dès 63 ans pour carrière complète, et suppression des cotisations retraite et chômage pour qui a 43 années cotisées avant 63 ans et continue de travailler."
+  },
+  {
+   "ref": "retraites/gouvernance",
+   "position": "Confier la gestion des comptes aux partenaires sociaux sur le modèle de l'Agirc-Arrco, sans intervention de l'État."
+  },
+  {
+   "ref": "retraites/regimes",
+   "position": "Fermer les régimes spéciaux restants (3,0 Md€ d'économies), aligner sur l'Agirc-Arrco (7,2 Md€) et appliquer les mêmes âges (63 et 65 ans) au privé et au public."
+  },
+  {
+   "ref": "retraites/calcul-pension",
+   "position": "Départ dès 63 ans avec décote d'environ 7 % par année avant 65 ans (86 % à 63 ans, 93 % à 64 ans). Surcote de 5 % par année travaillée après 65 ans pour carrière complète."
+  },
+  {
+   "ref": "retraites/retraites-etranger",
+   "position": "Maintenir à dix ans le délai de carence du minimum vieillesse, généraliser la condition de quinze ans de cotisation pour les retraités à l'étranger, fermer les droits au départ durable et vérifier biométriquement les certificats d'existence."
+  }
+ ]
+}

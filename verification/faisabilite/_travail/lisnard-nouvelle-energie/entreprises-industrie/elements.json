@@ -1,0 +1,69 @@
+{
+ "unite": "lisnard-nouvelle-energie/entreprises-industrie",
+ "a_examiner": [
+  {
+   "ref": "entreprises-industrie/reindustrialisation",
+   "position": "Facilite les filières d'avenir : protéines végétales, bois, chimie verte."
+  },
+  {
+   "ref": "entreprises-industrie/tpe-pme-commerce",
+   "position": "Exonère de CFE et de cotisations URSSAF toute entreprise nouvelle pendant douze mois, puis cotisations sur revenus effectifs."
+  },
+  {
+   "ref": "entreprises-industrie/etat-strategue",
+   "position": "Met en place des clusters ou filières d'avenir autour des pépites françaises (robotique, énergie, cybersécurité, IA)."
+  },
+  {
+   "ref": "entreprises-industrie/financement-epargne",
+   "position": "Favorise l'investissement en capital dans les entreprises et stimule la recherche et l'innovation."
+  },
+  {
+   "ref": "entreprises-industrie/normes-simplification",
+   "position": "Divise par deux les contraintes administratives, gèle les normes dès le premier jour (moratoire), impose une étude d'impact contraignante, la règle « une norme créée, deux supprimées », interdit la surtransposition (dont CSRD, COFRAC) et allège plusieurs régimes sectoriels (Qualiopi, CACES, anti-blanchiment, sanctions)."
+  },
+  {
+   "ref": "entreprises-industrie/cir-recherche",
+   "position": "Crée un consortium national de recherche et d'innovation public-privé, des clusters de biotechnologie et favorise l'investissement en capital."
+  },
+  {
+   "ref": "entreprises-industrie/formation-industrie",
+   "position": "Renforce lycées professionnels et CFA liés aux entreprises, avec ouverture ou fermeture des formations décidée localement et apprentissage massif."
+  },
+  {
+   "ref": "entreprises-industrie/fiscalite-societes",
+   "position": "Concilie compétitivité fiscale et autonomie du bloc communal, par exemple par une part nationale et locale de l'IS."
+  },
+  {
+   "ref": "entreprises-industrie/cout-travail",
+   "position": "Étudie une TVA « Compétitivité / Relocalisation » pour baisser les charges sur les salaires ; question non tranchée."
+  },
+  {
+   "ref": "entreprises-industrie/medicament",
+   "position": "Relocalise les productions critiques par allègements fiscaux et administratifs, consortium pharmaceutique européen, procédures allégées pour dispositifs médicaux à faible risque."
+  },
+  {
+   "ref": "entreprises-industrie/decarbonation-rse",
+   "position": "Développer des filières d'excellence (captage de CO2, électrolyse, hydrogène, piles à combustible) et interdire la surtransposition de la CSRD, avec seuil de 250 salariés et exonération des entreprises de moins de 50 salariés."
+  },
+  {
+   "ref": "entreprises-industrie/impots-production",
+   "position": "Supprime la C3S et, le cas échéant, la CVAE (11,5 Md€) pour diviser par deux les impôts de production, de 2 % à 1 % du PIB."
+  },
+  {
+   "ref": "entreprises-industrie/transmission-entreprises",
+   "position": "Propose de réformer les droits de succession sur les entreprises, sans détail."
+  },
+  {
+   "ref": "entreprises-industrie/filieres-agro-bois-textile",
+   "position": "Maillage d'industries de première et deuxième transformation, circuits courts, filière d'engrais azotés décarbonés, filières d'avenir et statut unique d'entreprise rurale intégrée."
+  },
+  {
+   "ref": "entreprises-industrie/reprise-salaries-ess",
+   "position": "Abroge l'obligation d'information préalable des salariés (loi Hamon) et la remplace par une exonération de plus-values du cédant en cas de cession à un véhicule de reprise salarié."
+  },
+  {
+   "ref": "entreprises-industrie/droit-du-travail",
+   "position": "Simplifier le Code du travail et permettre à tout accord d'entreprise de déroger à la durée légale, à la hausse comme à la baisse, avec repos de 11 h et heures supplémentaires majorées de 10 % par défaut sans charges patronales supplémentaires."
+  }
+ ]
+}

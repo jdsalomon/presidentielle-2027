@@ -1,0 +1,81 @@
+{
+ "unite": "lassalle-resistons/ecole",
+ "a_examiner": [
+  {
+   "ref": "ecole/enseignements-nouveaux",
+   "position": "Créer une nouvelle discipline pour maîtriser les outils numériques."
+  },
+  {
+   "ref": "ecole/numerique",
+   "position": "Créer une discipline pour maîtriser les outils numériques avec un CAPES spécifique."
+  },
+  {
+   "ref": "ecole/salaires",
+   "position": "Revaloriser salaire et statut : un enseignant devrait toucher au moins 2 181 euros, avec négociations avec les syndicats."
+  },
+  {
+   "ref": "ecole/voie-pro",
+   "position": "Valoriser alternance et filières professionnelles, retour à l'apprentissage, stages et enseignements artisanaux, aide aux TPE-PMI, passerelles."
+  },
+  {
+   "ref": "ecole/sante",
+   "position": "Généraliser le repérage des troubles dès l'entrée en maternelle."
+  },
+  {
+   "ref": "ecole/arts-sport",
+   "position": "Voyages linguistiques et séjours à la montagne ou à la campagne, avec 500 euros d'aide par élève et par an."
+  },
+  {
+   "ref": "ecole/fondamentaux",
+   "position": "Alléger les programmes autour de lire, écrire, compter et enseigner une seconde langue dès le primaire."
+  },
+  {
+   "ref": "ecole/formation-ens",
+   "position": "Proposer une formation adaptée à chaque enseignant accueillant un élève en situation de handicap."
+  },
+  {
+   "ref": "ecole/pilotage",
+   "position": "Nommer une majorité d'enseignants au Conseil supérieur des programmes et créer des Collectifs de suivi pédagogique."
+  },
+  {
+   "ref": "ecole/orientation",
+   "position": "Développer stages en entreprises et enseignements artisanaux au collège et au lycée."
+  },
+  {
+   "ref": "ecole/handicap",
+   "position": "Repérage dès la maternelle, formation des enseignants, renforcement des RASED et des ULIS, accompagnants à 24 heures pour 1 700 € nets."
+  },
+  {
+   "ref": "ecole/civique-laicite",
+   "position": "Créer la Fête des Sports (21 septembre), de l'engagement (21 décembre) et du Savoir (21 mars)."
+  },
+  {
+   "ref": "ecole/recrutement",
+   "position": "Créer un CAPES spécifique pour la discipline numérique."
+  },
+  {
+   "ref": "ecole/lycee-bac",
+   "position": "Revenir sur la réforme Blanquer : bac rétabli comme diplôme national."
+  },
+  {
+   "ref": "ecole/superieur",
+   "position": "Réserver un quart des places en IUT et universités aux élèves de bacs professionnels."
+  },
+  {
+   "ref": "ecole/protection-enfance",
+   "position": "Suivi psychologique et insertion des élèves victimes de harcèlement."
+  },
+  {
+   "ref": "ecole/taille-classes",
+   "position": "Limiter le nombre d'élèves par classe dans le primaire et dans les collèges et lycées en REP-REP+."
+  },
+  {
+   "ref": "ecole/soutien-periscolaire",
+   "position": "Renforcer les RASED et multiplier les ULIS, encourager les temps d'activités périscolaires."
+  },
+  {
+   "ref": "ecole/ecoles-proximite",
+   "position": "Désenclaver les campagnes par le maintien ou la création d'écoles, transports et services."
+  }
+ ]
+}

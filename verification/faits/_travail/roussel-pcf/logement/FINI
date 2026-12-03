@@ -1,0 +1,30 @@
+Les 80 éléments sont vérifiés et le validateur final donne zéro erreur. Les lignes sont dans `f01.jsonl` à `f08.jsonl`, et les incohérences dans `f09.jsonl`.
+
+**Réserves sur la méthode**
+- Plusieurs extraits viennent de résumés de recherche et non d'une page ouverte (Légifrance, Insee et SDES sont des extraits recopiés). Je l'ai signalé dans l'explication quand c'était le cas.
+- Certains PDF (Insee 2012, Sénat sur le NPNRU) n'étaient pas lisibles par l'outil. Le rapport annuel de l'Assurance Maladie ouvert ne donnait pas le chiffre par secteur.
+- Deux verdicts ont été adoucis parce que le validateur n'acceptait pas les sources disponibles : « un mort par jour » dans le BTP (a129) et les 675 000 personnes « assignées à résidence » (a157) sont restés « approximatif ». Les explications disent que l'écart est net.
+
+**Verdicts notables**
+- **Faux :** la canicule de 2003 (a126) a fait environ 14 800 morts selon Santé publique France et l'Inserm, pas 10 000. La hausse d'un million de logements vacants en dix ans (a134) est contredite par l'Insee (+0,8 % par an depuis 2017).
+- **Trompeur :** la comparaison 143 000 (enquête Insee 2012) → 350 000 (estimation de la Fondation, 2025) sur les sans-domicile (a102). L'écart grandit « chaque année » sur les prix (a107) est aussi trompeur.
+- **Exact ou presque :**
+  - chantiers 2024 (a098) ;
+  - parc de 37,8 millions de logements (a099) ;
+  - 826 décès dans la rue en 2023 (a097) ;
+  - parc HLM de 5,367 millions de logements (a104) ;
+  - répartition 25 % DALO et 5 % fonctionnaires (a123) ;
+  - 91 000 rénovations d'ampleur en 2024 (a127).
+- **Invérifiable :** 21 éléments, surtout des chiffrages de financement sans montants et des chiffres sans source retrouvée (Biarritz 70 %, 4,76 % de taux d'emprunt, 77 000 emplois).
+
+**Incohérences et omission (f09)**
+- 350 000 et « plus de 330 000 » sans-domicile dans le même cahier (a102 et a124).
+- 258 000 et 350 000 logements par an pour le rythme de construction (a098 et a134).
+- 35 % et 40 % de la collecte du livret A non fléchée vers le logement social (a109 et a122).
+- ELAN chiffré à 20 % (a091) puis à 9 % (a153) pour le même effet.
+- « Toutes les politiques ont échoué » (a110) alors que la loi SRU est présentée comme un succès (a111 et a161).
+- Omission : le chiffrage d'ensemble fourni (a072) ne couvre que le volet scolaire, alors que les mesures logement se chiffrent en dizaines de milliards d'euros sans total.
+
+TERMINÉ 80 éléments vérifiés, 6 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/roussel-pcf/logement: 80/80 éléments vérifiés, 6 incohérence(s), 0 erreur(s)

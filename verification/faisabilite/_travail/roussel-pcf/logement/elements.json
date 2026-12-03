@@ -1,0 +1,129 @@
+{
+ "unite": "roussel-pcf/logement",
+ "a_examiner": [
+  {
+   "ref": "logement/renovation-energetique-aides",
+   "position": "Porter le budget de l'ANAH à 20 Md€/an pour tout le parc, prêts à taux zéro et subventions, réhabilitation de 500 000 logements sociaux par an, plan HLM, copropriétés dégradées à reste à charge zéro."
+  },
+  {
+   "ref": "logement/logement-social-production",
+   "position": "Construire 200 000 logements publics par an pendant 5 ans, financés par une aide à la pierre portée à 15 Md€/an, un FNAP abondé, la TVA à 5,5 %, le livret A et une dotation de 1 500 € par logement. Rénovation de 500 000 logements sociaux par an, fin de la RLS, foncier public dédié."
+  },
+  {
+   "ref": "logement/fiscalite-immobiliere",
+   "position": "Augmenter la fiscalité des revenus des meublés touristiques, avec taux supplémentaire décidé par les collectivités."
+  },
+  {
+   "ref": "logement/logements-vacants",
+   "position": "Fiscalité dissuasive sur vacants et résidences secondaires avec liberté de taux pour regagner au moins 1 million de logements, et droit de réquisition des maires."
+  },
+  {
+   "ref": "logement/sans-abrisme-hebergement",
+   "position": "Grand plan de places d'hébergement d'urgence, réquisition par les maires, taux obligatoire par commune avec pénalités, 15 000 places par an en pensions de famille et contrôle des hôtels."
+  },
+  {
+   "ref": "logement/encadrement-loyers",
+   "position": "Pérenniser l'encadrement et l'étendre à toutes les zones tendues, avec gel voire baisse possible, complément de loyer mieux défini, contrôle par les communes et moratoire national sur les hausses de loyers et charges."
+  },
+  {
+   "ref": "logement/normes-materiaux-filiere",
+   "position": "Remettre à plat les conditions de travail du bâtiment (travail détaché, dissimulé) et créer des formations gratuites à la construction durable et à la rénovation."
+  },
+  {
+   "ref": "logement/foncier",
+   "position": "Foncière publique d'État, interdiction de vendre les terrains publics au plus offrant (priorité au social), OFS-BRS massifs, réserves foncières dans les PLUI et référentiel foncier opposable aux promoteurs."
+  },
+  {
+   "ref": "logement/sru",
+   "position": "SRU acte 2 avec un taux de 30 % ; sanctions durcies jusqu'à l'inéligibilité des maires et la reprise en main des permis par la préfecture."
+  },
+  {
+   "ref": "logement/expulsions-squat-impayes",
+   "position": "Moratoire national sur les expulsions, relogement préalable à toute expulsion et interdiction des coupures d'eau et d'énergie."
+  },
+  {
+   "ref": "logement/logement-jeunes-etudiants",
+   "position": "Porter le parc Crous à au moins 700 000 places (174 077 aujourd'hui), plan de foyers de jeunes travailleurs, logement social et DALO garantis aux jeunes sortant de l'ASE, aide au logement des plus modestes."
+  },
+  {
+   "ref": "logement/meubles-touristiques",
+   "position": "Fiscalité plus élevée des meublés avec taux supplémentaire décidé par les collectivités, et fiscalité dissuasive sur les résidences secondaires."
+  },
+  {
+   "ref": "logement/construction-volume",
+   "position": "Annonce un grand plan logement pour relancer massivement la construction et la rénovation thermique, sans objectif chiffré de production."
+  },
+  {
+   "ref": "logement/aides-personnelles-logement",
+   "position": "Revaloriser les APL, prendre en compte toutes les charges et revoir les plafonds, pour un logement ne dépassant pas 20 % des revenus."
+  },
+  {
+   "ref": "logement/passoires-dpe",
+   "position": "Généraliser le permis de louer et créer un contrôle technique a priori des logements portant sur la qualité, le prix et la performance énergétique."
+  },
+  {
+   "ref": "logement/etrangers-logement",
+   "position": "Titre de séjour pour les étrangers en situation précaire présents dans l'hébergement, pour accéder au travail et sortir vers le logement."
+  },
+  {
+   "ref": "logement/logement-seniors",
+   "position": "Plan de construction d'EHPAD publics, foyers d'autonomie HLM et grille tarifaire plafonnée y compris dans le privé."
+  },
+  {
+   "ref": "logement/attribution-parc-social",
+   "position": "Réserver des logements accessibles aux demandeurs handicapés et prioriser les femmes victimes de violences et leurs enfants."
+  },
+  {
+   "ref": "logement/accession-propriete",
+   "position": "Propriété publique des sols via OFS et BRS, PTZ dézoné sur tout le territoire, clauses anti-spéculatives renforcées, crédits sélectifs favorisant l'accession sociale, audit des agences immobilières."
+  },
+  {
+   "ref": "logement/chauffage-energies",
+   "position": "Électrifier les usages dans le transport, l'agriculture et le logement."
+  },
+  {
+   "ref": "logement/financement-epargne-credit",
+   "position": "Fonds européen avec crédits BCE à taux zéro, livret A revalorisé et entièrement dédié au logement social, crédits sélectifs, titres publics rachetés par la Banque de France, « 1 % logement » porté à 2 % et réforme d'Action Logement."
+  },
+  {
+   "ref": "logement/accessibilite-handicap",
+   "position": "Abroger la loi ELAN pour revenir à 100 % de logements neufs accessibles (ascenseur dès le premier niveau), contrôles indépendants, revalorisation de la PCH et de Ma prime adapt', maintenance des ascenseurs et logements accessibles réservés dans le parc social."
+  },
+  {
+   "ref": "logement/garantie-loyers",
+   "position": "Abolir la caution par une garantie universelle de l'État avec caisse de solidarité (bailleurs, locataires, État, collectivités) ; assurances en partie gérées publiquement."
+  },
+  {
+   "ref": "logement/renovation-urbaine-quartiers",
+   "position": "Moratoire immédiat sur les démolitions de logements sociaux, ANRU recentrée sur la rénovation et démocratisée, consultation des habitants, État redevenu majoritaire dans le financement, plans climat dans les quartiers et plan pour les copropriétés dégradées."
+  },
+  {
+   "ref": "logement/habitat-indigne-controle",
+   "position": "Généraliser le permis de louer dans le privé et créer un contrôle technique a priori des nouvelles locations (qualité, prix, performance énergétique)."
+  },
+  {
+   "ref": "logement/logement-salaries-agents",
+   "position": "Porter le « 1 % logement » à 2 % de la masse salariale sans seuil, objectifs de logement des fonctionnaires en volume, droit au logement des agents hospitaliers, logements réservés aux agents des collectivités, foyers de jeunes travailleurs et logements saisonniers."
+  },
+  {
+   "ref": "logement/droit-au-logement",
+   "position": "Inscrire le droit au logement dans la Constitution, et garantir le DALO aux jeunes issus de l'ASE dès la majorité."
+  },
+  {
+   "ref": "logement/vente-deconventionnement-hlm",
+   "position": "Interdire la vente HLM."
+  },
+  {
+   "ref": "logement/violences-conjugales-logement",
+   "position": "20 000 places en foyers spécialisés, dispositif « Un toit pour elle » obligatoire pour les bailleurs, priorité d'attribution, éviction du conjoint violent après jugement et sensibilisation des personnels des bailleurs."
+  },
+  {
+   "ref": "logement/discrimination-logement",
+   "position": "Durcir les sanctions jusqu'au retrait des licences des agences, contrôles aléatoires plus fréquents et contrôle renforcé des plateformes en ligne."
+  },
+  {
+   "ref": "logement/gouvernance-locataires-service-public",
+   "position": "Service public national et décentralisé du logement sur trois pôles publics, livret blanc, un tiers des sièges des conseils des bailleurs sociaux aux locataires avec droit de veto, financement des élections, statut de l'élu associatif et formation de sept jours par an."
+  }
+ ]
+}

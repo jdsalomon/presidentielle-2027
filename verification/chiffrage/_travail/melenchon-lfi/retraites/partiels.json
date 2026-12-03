@@ -1,0 +1,21 @@
+{
+ "examinees": [
+  "melenchon-lfi-028",
+  "melenchon-lfi-029",
+  "melenchon-lfi-030"
+ ],
+ "partiels": [
+  {
+   "ref": "melenchon-lfi-029",
+   "couverture": "partielle",
+   "couvert": "L'enveloppe de 12 milliards d'euros « mise en sécurité sociale » (dépenses d'urgence) ne porte que sur l'abrogation immédiate de la réforme Borne (9 milliards d'euros), première étape.",
+   "non_couvert": "Le coût du retour complet à la retraite à 60 ans avec 40 annuités, qui monte en charge sur le mandat, au-delà de l'abrogation de la réforme à 64 ans, n'est pas chiffré."
+  },
+  {
+   "ref": "melenchon-lfi-030",
+   "couverture": "partielle",
+   "couvert": "Une enveloppe de 12 milliards d'euros « mise en sécurité sociale », dont le détail chiffré (9 milliards pour l'abrogation de la réforme Borne) ne comprend pas cette mesure.",
+   "non_couvert": "Le coût du relèvement de la pension minimum au SMIC pour une carrière complète (salariés, indépendants, agriculteurs) et du minimum vieillesse au seuil de pauvreté n'est pas chiffré."
+  }
+ ]
+}

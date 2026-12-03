@@ -1,0 +1,20 @@
+Les 7 lignes sont écrites dans `e01.jsonl`. La validation partielle et la validation finale ne signalent aucune erreur. Seules 3 des 7 mesures ont un montant. Les 4 autres sont marquées `inestimable`.
+
+| Mesure | Montant (Md€/an) | Méthode | Confiance |
+|---|---|---|---|
+| 038, sanction financière du Défenseur des droits | inestimable | aucun barème d'amende ni nombre de dossiers | faible |
+| 076, contrôle coercitif et formation | inestimable | aucun chiffrage de la formation trouvé | faible |
+| 189, réserve citoyenne | 0,3 à 0,5 (coût) | analogie avec la Garde nationale (310 M€ du gouvernement, 415 M€ pour la Fondation iFRAP) | faible |
+| 191, carte du citoyen engagé | inestimable | on ne sait pas si l'abattement de 10 % est conditionné à la carte, étendu ou maintenu | faible |
+| 192, plan « temps citoyen » | inestimable | plan-cadre sans volumes ni montants ; la réserve est chiffrée en 189 et l'infrastructure associative en 194 | faible |
+| 194, loi de programmation du lien social | 0,8 à 2,3 (coût) | calcul sur la hausse de la part du budget de l'État allant aux associations | faible |
+| 246, plan « Sororité » | 2,4 à 5,2 (coût) | chiffrage de la Fondation des femmes (2,6 à 5,4 Md€), moins les 184 M€ déjà dépensés par l'État | faible |
+
+- **194 :** la base de budget (environ 292 Md€) est déduite d'un ratio de la réponse ministérielle (9,5 Md€ pour 3,25 %), faute de total publié. Les sources divergent aussi sur la part actuelle : 1,7 % pour le CESE, 2,24 % pour le gouvernement.
+- **246 :** le chiffre de la Fondation des femmes vient d'une association, pas d'une source officielle. Il ne couvre que les violences faites aux femmes.
+- **Doublons :** aucun `doublon_de` n'est renseigné. Les hypothèses de 076 et 246 demandent de ne pas les additionner, car 076 recoupe en partie 246.
+- **Extraits :** les sources de 189, 191, 194 et 246 sont citées avec des extraits courts. Je n'ai pas pu ouvrir les PDF du CESE et de l'Assemblée. Les extraits viennent des pages HTML ou de passages relayés par WebFetch.
+
+TERMINÉ 7 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/villepin-la-france-humaniste/egalite-droits-libertes: 7/7 mesures chiffrées, 0 erreur(s)

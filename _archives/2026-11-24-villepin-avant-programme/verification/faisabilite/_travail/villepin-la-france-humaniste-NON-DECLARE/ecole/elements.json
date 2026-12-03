@@ -1,0 +1,21 @@
+{
+ "unite": "villepin-la-france-humaniste-NON-DECLARE/ecole",
+ "a_examiner": [
+  {
+   "ref": "ecole/enseignements-nouveaux",
+   "position": "Créer un parcours humaniste de 3 à 18 ans pour éduquer aux émotions, à l'altérité et à la coopération."
+  },
+  {
+   "ref": "ecole/sante",
+   "position": "Lieux d'accueil des jeunes, équipes de repérage et de pair aidance dans les lycées, soins de santé mentale accessibles dans les territoires, diagnostic annuel d'exposition aux risques de la sixième à la terminale."
+  },
+  {
+   "ref": "ecole/orientation",
+   "position": "Créer pour lycéens et étudiants un service d'orientation, d'accompagnement vers l'emploi et de mentorat."
+  },
+  {
+   "ref": "ecole/cantine",
+   "position": "Diagnostic annuel d'exposition aux risques, notamment alimentaires, de la sixième à la terminale."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "unite": "villepin-la-france-humaniste-NON-DECLARE/energie-climat",
+ "a_examiner": [
+  {
+   "ref": "energie-climat/eolien-solaire",
+   "position": "Un éolien en mer industrialisé."
+  },
+  {
+   "ref": "energie-climat/nucleaire-nouveau",
+   "position": "Construire 6 EPR2 dans un Plan sous l'autorité du Président (nouveau nucléaire, IA souveraine)."
+  },
+  {
+   "ref": "energie-climat/prix-electricite-gaz",
+   "position": "Contrats d'électricité universels au coût réel de production pour une baisse de 15 % de la facture, et fin des quasi-taxes."
+  },
+  {
+   "ref": "energie-climat/financement-transition",
+   "position": "Instaurer un dividende climatique."
+  },
+  {
+   "ref": "energie-climat/vehicules-electriques",
+   "position": "1 million de voitures électriques en leasing social."
+  },
+  {
+   "ref": "energie-climat/datacenters",
+   "position": "Plan sous l'autorité du Président : nouveau nucléaire, IA souveraine, sûre et sobre."
+  },
+  {
+   "ref": "energie-climat/electrification-chauffage",
+   "position": "Électrification massive des usages pour ménages et industrie, avec 1 million de pompes à chaleur."
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "unite": "le-pen-rn/finances-publiques-fiscalite",
+ "a_chiffrer": [
+  {
+   "ref": "le-pen-rn-055",
+   "texte": "[le-pen-rn-055] Supprimer les impôts sur l'héritage direct pour les familles modestes et les classes moyennes | incidence estimée : baisse-recettes | où : corpus/5-extreme-droite/le-pen-rn/2024-06-programme-legislatives-REFERENCE-pas-2027.md, p. 11 (https://rassemblementnational.fr/documents/202406-programme.pdf) | document ANTÉRIEUR à la campagne 2027"
+  },
+  {
+   "ref": "le-pen-rn-056",
+   "texte": "[le-pen-rn-056] Exonérer les donations des parents et des grands-parents à leurs enfants et petits-enfants jusqu'à 100 000 € par descendant tous les 10 ans | chiffres donnés : 100 000 € par descendant (cible) ; 10 ans périodicité (duree) | incidence estimée : baisse-recettes | où : corpus/5-extreme-droite/le-pen-rn/2024-06-programme-legislatives-REFERENCE-pas-2027.md, p. 11 (https://rassemblementnational.fr/documents/202406-programme.pdf) | document ANTÉRIEUR à la campagne 2027"
+  },
+  {
+   "ref": "le-pen-rn-076",
+   "texte": "[le-pen-rn-076] Ramener les impôts de production au niveau moyen européen, dès le premier quinquennat — Le programme de 2024 évoque de poursuivre la baisse des impôts de production (CVAE). | échéance : dès le premier quinquennat | incidence estimée : baisse-recettes | où : corpus/5-extreme-droite/le-pen-rn/2025-04-livret-entreprise-groupe-rn.md, p. 11 (https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf) ; corpus/5-extreme-droite/le-pen-rn/2024-06-programme-legislatives-REFERENCE-pas-2027.md, p. 8 (https://rassemblementnational.fr/documents/202406-programme.pdf)"
+  },
+  {
+   "ref": "le-pen-rn-091",
+   "texte": "[le-pen-rn-091] Supprimer l'impôt sur le revenu des jeunes de moins de 30 ans, afin de favoriser leur installation durable en France, professionnelle et familiale — Mesure présentée contre la fuite des talents. | chiffres donnés : 30 ans âge (cible) | incidence estimée : baisse-recettes | où : corpus/5-extreme-droite/le-pen-rn/2025-04-livret-entreprise-groupe-rn.md, p. 16 (https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf) ; corpus/5-extreme-droite/le-pen-rn/2024-06-programme-legislatives-REFERENCE-pas-2027.md, p. 10 (https://rassemblementnational.fr/documents/202406-programme.pdf)"
+  },
+  {
+   "ref": "le-pen-rn-095",
+   "texte": "[le-pen-rn-095] Supprimer la fiscalité sur les transmissions de TPE/PME/ETI en contrepartie d'une détention d'au moins 10 ans — Inspirée du pacte Dutreil, la disposition sera élargie au secteur agricole et à tous les secteurs dont le maintien de la production en France est jugé critique. | chiffres donnés : 10 ans détention minimale (duree) | incidence estimée : baisse-recettes | où : corpus/5-extreme-droite/le-pen-rn/2025-04-livret-entreprise-groupe-rn.md, p. 17 (https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf) ; corpus/5-extreme-droite/le-pen-rn/2024-06-programme-legislatives-REFERENCE-pas-2027.md, p. 10 (https://rassemblementnational.fr/documents/202406-programme.pdf)"
+  },
+  {
+   "ref": "le-pen-rn-114",
+   "texte": "[le-pen-rn-114] Mettre en œuvre un grand plan de réduction de la dépense publique pour faire baisser le taux de prélèvements obligatoires de 46 à 40 % du PIB à moyen terme — Un tiers des économies ira à la réduction des déficits, un tiers aux baisses d'impôts pour les ménages, un tiers aux baisses des prélèvements sur les entreprises. | chiffres donnés : 46 % du PIB (reference) ; 40 % du PIB (cible) ; un tiers des économies (autre) | échéance : à moyen terme | incidence estimée : economie | où : corpus/5-extreme-droite/le-pen-rn/2025-04-livret-entreprise-groupe-rn.md, p. 25 (https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf)"
+  },
+  {
+   "ref": "le-pen-rn-120",
+   "texte": "[le-pen-rn-120] Créer un ministère dédié à la lutte contre les fraudes — Il couvrira toutes les formes de fraude : fiscales, sociales, abus, ententes et infractions aux règles de concurrence, droits intellectuels et contrefaçons. | incidence estimée : depense | où : corpus/5-extreme-droite/le-pen-rn/2025-04-livret-entreprise-groupe-rn.md, p. 26 (https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf) ; corpus/5-extreme-droite/le-pen-rn/2024-06-programme-legislatives-REFERENCE-pas-2027.md, p. 7 (https://rassemblementnational.fr/documents/202406-programme.pdf)"
+  },
+  {
+   "ref": "le-pen-rn-127",
+   "texte": "[le-pen-rn-127] Taxer à hauteur de 33 % les profits exceptionnels liés à des paramètres purement conjoncturels en cas de crise — L'État pourra décider de taxer à 33 % les profits exorbitants dégagés dans de telles circonstances. | chiffres donnés : 33 % taux (taux) | incidence estimée : hausse-recettes | où : corpus/5-extreme-droite/le-pen-rn/2025-04-livret-entreprise-groupe-rn.md, p. 27 (https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf)"
+  }
+ ]
+}

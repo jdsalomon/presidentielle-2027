@@ -1,0 +1,16 @@
+Verdict sur l'élément `mathieu-sans-etiquette-a001` : approximatif. Le validateur ne signale aucune erreur.
+
+- **Calcul :** les additions sont justes (17 + 150 = 167 ; 33 + 220 = 253).
+- **Référendum :** la fourchette de 150 à 220 M€ est proche de l'évaluation du ministre de l'Intérieur en mai 2025 (100 à 200 M€). Le référendum de 2005 avait coûté environ 130,6 M€, soit près de 180 M€ en euros actuels. La borne haute dépasse l'estimation officielle.
+- **Convention :** la fourchette de 17 à 33 M€ est cohérente avec un changement d'échelle par rapport à la Convention citoyenne pour le climat, qui avait coûté 5 974 675 € pour 150 membres. Aucune estimation publique ne la confirme.
+- **Source citée :** les « documents de chiffrage préparatoires » restent introuvables.
+
+Deux points relevés à part :
+- **Incohérence :** le programme prévoit deux votes nationaux, au début puis à la fin du processus. Le chiffrage ne porte que sur « un référendum ». Avec deux scrutins au même coût, le total serait d'environ 317 à 473 M€.
+- **Omission :** les consultations et les rencontres territoriales, le comité, le secrétariat et l'équipe juridique, ainsi que le budget détaillé et l'évaluation indépendante, n'ont aucun chiffrage propre. Le programme ne dit pas s'ils sont inclus dans les 17 à 33 M€.
+
+Fichiers produits dans `verification/faits/_travail/mathieu-sans-etiquette/budget/` : `f01.jsonl` (la vérification) et `f02.jsonl` (l'incohérence et l'omission).
+
+TERMINÉ 1 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/mathieu-sans-etiquette/budget: 1/1 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

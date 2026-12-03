@@ -1,0 +1,21 @@
+{
+ "unite": "retailleau-les-republicains/outre-mer",
+ "a_examiner": [
+  {
+   "ref": "outre-mer/developpement-economique",
+   "position": "Sanctuariser les aides aux secteurs fragiles ou stratégiques, dont l'outre-mer."
+  },
+  {
+   "ref": "outre-mer/octroi-fiscalite",
+   "position": "Sanctuariser les aides aux secteurs fragiles ou stratégiques, dont l'outre-mer, avec le crédit d'impôt recherche."
+  },
+  {
+   "ref": "outre-mer/energie",
+   "position": "Déployer les Micro-STEP (10 MW) avec batteries pour équilibrer solaire et éolien et réduire la CSPE, et conserver les soutiens spécifiques aux renouvelables outre-mer."
+  },
+  {
+   "ref": "outre-mer/immigration-controle",
+   "position": "Négocier dans les cent premiers jours un centre de retour en Afrique de l'Est pour Mayotte et un pour la Guyane, avec trois publics prioritaires, financés sur le budget de l'éloignement."
+  }
+ ]
+}

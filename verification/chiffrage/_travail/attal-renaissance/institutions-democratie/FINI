@@ -1,0 +1,12 @@
+La journée référendaire annuelle (attal-renaissance-119) est chiffrée à **0,1 à 0,2 Md€ par an**, et la validation finale passe sans erreur. Le fichier est `e01.jsonl`.
+
+- **Méthode :** estimation officielle, avec une confiance « moyenne ». Elle repose sur une déclaration ministérielle de 2025, rapportée par la presse. La seule source strictement officielle date de 2005.
+- **Source de 2025 :** en mai 2025, le ministre de l'Intérieur a évalué à 100–200 M€ le coût d'un référendum national. Cela fait environ 200 M€ en vote papier et 100 M€ en vote dématérialisé. La source est [franceinfo](https://www.franceinfo.fr/politique/l-organisation-d-un-referendum-coute-entre-100-et-200-millions-d-euros-declare-bruno-retailleau_7240977.html).
+- **Source de 2005 :** une réponse du ministère de l'Intérieur publiée au [Sénat](https://www.senat.fr/questions/base/2005/qSEQ050618259.html) évalue à 130,6 M€ la dépense de l'État pour le référendum de 2005. Elle sert de repère et tombe dans la fourchette.
+- **Calcul :** une seule journée par an, avec plusieurs questions sur le même scrutin et sans surcoût par question. Cela donne 1 × (0,1 à 0,2) Md€.
+- **Doublon :** aucun des chiffrages déjà donnés par le candidat ne couvre cette mesure, donc tout le montant est compté ici.
+- **Hors périmètre :** les consultations préalables avec les partis et les partenaires sociaux, jugées négligeables. J'ai aussi exclu la facilitation des référendums locaux, que le programme ne précise pas.
+
+TERMINÉ 1 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/attal-renaissance/institutions-democratie: 1/1 mesures chiffrées, 0 erreur(s)

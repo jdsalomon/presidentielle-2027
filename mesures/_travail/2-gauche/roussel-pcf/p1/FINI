@@ -1,0 +1,18 @@
+Je n'ai pas pu lancer le validateur, donc l'extraction n'est pas terminée. Bash est refusé dans ce mode (« don't ask mode »). La commande `python3 -I outils/valider_mesures.py mesures/_travail/2-gauche/roussel-pcf/p1` n'a donc jamais tourné. Je n'annonce pas « TERMINÉ » tant qu'elle n'a pas donné zéro erreur.
+
+**Ce qui est fait**
+- J'ai lu `mesures/CONSIGNES.md` et tout le fichier du congrès (39 pages).
+- J'ai écrit `mesures/_travail/2-gauche/roussel-pcf/p1/01.jsonl`, avec 22 mesures (`roussel-pcf-001` à `022`).
+- Le document est un compte rendu de congrès (discours, rapports, résumés de journées), pas un programme chiffré. Il contient peu de propositions. J'ai écarté le bilan d'activité, les rapports financiers et de candidatures, la liste du Conseil national et les remerciements.
+- Il n'y a pas de numéros officiels dans ce document, donc la vérification des numéros manquants est sans objet.
+
+**Risques à vérifier avec le validateur**
+- Aux pages 3 à 12, le texte du corpus est coupé en deux colonnes mélangées. Mes citations pour ces pages sont donc de courts fragments pris sur une seule ligne. J'en ai contrôlé quelques-unes avec Grep (lignes 446, 462, 644, 912, 1170, 1224, 1276, 1390, 1398, 2013). Les autres, surtout aux pages 16, 19, 23 et 38 (texte propre, sur plusieurs lignes), n'ont pas été contrôlées.
+- Les mesures 007 (nucléaire et renouvelable), 008 (gratuité des transports) et 009 (loi intégrale) ont des citations courtes, peu parlantes seules.
+- Je n'ai pas extrait la nationalisation d'ArcelorMittal. Le texte du corpus est trop haché pour en tirer une citation fiable.
+
+**Pour terminer**
+Autorisez Bash pour la commande du validateur, ou lancez-la vous-même et donnez-moi le résultat. Je corrigerai ensuite les erreurs éventuelles.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/roussel-pcf/p1: 22 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : europe-international 6, egalite-droits-libertes 4, entreprises-industrie 2, energie-climat 2, defense 2, retraites 1, protection-sociale 1, travail-salaires 1, transports 1, institutions-democratie 1, territoires-ruralite 1

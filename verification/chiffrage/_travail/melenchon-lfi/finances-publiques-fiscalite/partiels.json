@@ -1,0 +1,26 @@
+{
+ "examinees": [
+  "melenchon-lfi-001",
+  "melenchon-lfi-033",
+  "melenchon-lfi-034",
+  "melenchon-lfi-035",
+  "melenchon-lfi-036",
+  "melenchon-lfi-037",
+  "melenchon-lfi-039",
+  "melenchon-lfi-040",
+  "melenchon-lfi-041",
+  "melenchon-lfi-042",
+  "melenchon-lfi-043",
+  "melenchon-lfi-044",
+  "melenchon-lfi-045",
+  "melenchon-lfi-046"
+ ],
+ "partiels": [
+  {
+   "ref": "melenchon-lfi-034",
+   "couverture": "partielle",
+   "couvert": "Taxe Zucman, soit 2 % sur les patrimoines de plus de 100 M€ : 15 Md€ de recettes (chiffrage c013).",
+   "non_couvert": "Le volet climatique visant à taxer les gros pollueurs n'est pas chiffré. Le rétablissement d'un ISF renforcé au-delà des patrimoines de plus de 100 M€ ne l'est pas non plus."
+  }
+ ]
+}

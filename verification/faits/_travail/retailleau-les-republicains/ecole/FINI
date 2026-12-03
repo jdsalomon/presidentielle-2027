@@ -1,0 +1,27 @@
+Les 60 éléments sont vérifiés et le validateur final indique zéro erreur. Les fichiers sont dans `verification/faits/_travail/retailleau-les-republicains/ecole/` (f01 à f06 pour les éléments, f07 pour les incohérences).
+
+**Limites de la vérification**
+- Les pages de `education.gouv.fr` et de l'OCDE ont répondu « 403 » ou étaient illisibles. La plupart des extraits sont donc recopiés à partir de résumés de recherche ou de relais (Café pédagogique, franceinfo, Maire-info), pas de la page officielle elle-même.
+- Quelques extraits sont de simples titres de document, notamment ceux de a426, a429, a431 et c182.
+- Le coût de la revalorisation repose sur une hypothèse de 200 € nets par mois en moyenne pour environ 888 800 enseignants, soit à peu près 2,1 Md€ avant cotisations employeur. Cette hypothèse est la mienne, pas celle du candidat.
+
+**Principaux écarts constatés**
+- Faux : l'Italie n'engage pas 10 à 12 Md€ par an dans « École 4.0 ». Le plan italien représente 2,1 Md€ au total.
+- Surestimés : les « treize heures par semaine » rendues par l'IA (a388, c186). TALIS 2024 compte environ 14 h par semaine pour la préparation, la correction et l'administratif.
+- Trompeurs : le retard de 15 à 20 % sur les salaires européens, qui ne vaut que pour le milieu de carrière (écart de 2 % au début, selon l'OCDE 2026), et l'équivalence « quinze ans = treize ans en 2015 ».
+- Non retrouvés : 940 000 jeunes adultes en difficulté, la fourchette de 70 000 à 81 000 exclusions du Sénat, et le chiffre de 63 % de décisions prises dans les établissements de l'OCDE.
+- Erronés ou datés : 7 % de professeurs se sentant reconnus (TALIS donne 4 %), « près de 4 000 » postes vacants (le ministère en compte 3 185), et les rangs PISA cités (la France est 34e en mathématiques en 2025).
+- Confirmés : 7 ministres depuis 2022, environ 50 000 enfants sans accompagnant, AESH deuxième métier du ministère, six générations pour atteindre le revenu moyen, huit internats tremplin.
+
+**Incohérences et omission (f07)**
+- L'IA « sans suppression de poste » s'oppose à 7,5 Md€ de masse salariale non remplacée.
+- Les 3 Md€ libérés « à taux d'encadrement constant » reposent sur des postes non reconduits, alors que le livret promet « pas un centime d'économie sur l'école ».
+- La revalorisation démarre « dès la première paie », mais ses économies n'arrivent qu'en fin de quinquennat.
+- Le financement est dit « intégral » par la décrue, puis en partie assuré par une revue des primes.
+- L'écart de 15 à 20 % contredit le calibrage à 135 € nets en début de carrière.
+- Dans le document sur les comptes publics, les trois lignes 56 + 32 + 8 Md€ font 96 Md€, pas 146.
+- Omission : aucun coût n'est chiffré pour les AESH à temps plein, le sur-amortissement de la voie professionnelle, les 1 000 établissements innovants et les établissements disciplinaires.
+
+TERMINÉ 60 éléments vérifiés, 7 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/retailleau-les-republicains/ecole: 60/60 éléments vérifiés, 7 incohérence(s), 0 erreur(s)

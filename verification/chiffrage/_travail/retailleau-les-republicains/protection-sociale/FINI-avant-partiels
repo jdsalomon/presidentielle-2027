@@ -1,0 +1,17 @@
+J'ai chiffré les 7 mesures dans `e01.jsonl` et le validateur ne signale aucune erreur. Quatre estimations reposent sur des hypothèses fortes (confiance « faible »).
+
+| Mesure | Résultat | Méthode |
+|---|---|---|
+| 053 – identité certifiée, carte Vitale biométrique fusionnée avec le titre de séjour | coût de 0,07 à 0,24 Md€ par an | Estimation indépendante : Institut Montaigne, soit 70 M€ par an (1,3 Md€ sur 20 ans), pour la borne basse. La borne haute vient d'un chiffrage de mission IGAS-IGF de 2023 d'environ 1,2 Md€ sur 5 ans, que je n'ai pas relu à la source. |
+| 089 – revue des aides sociales | inestimable | Mesure de méthode, annoncée « en complément » du Compte social unique que le candidat chiffre déjà à 10 Md€. |
+| 341 – plafond de 18 mois pour l'hébergement d'urgence | économie de 0,1 à 0,4 Md€ par an | Calcul à partir des 2,15 Md€ du programme 177 (Sénat, PLF 2026). La part de séjours de plus de 18 mois est une hypothèse que je n'ai pas pu sourcer. |
+| 358 – suspension des indemnités en cas de refus d'une offre après reconversion | inestimable | Aucune donnée sur le nombre de refus. |
+| 477 – places pour enfants handicapés, en priorité là où les familles vont en Belgique | coût de 0,07 à 0,2 Md€ par an | Calcul : 1 250 enfants en Belgique (Sénat) à environ 56 000 € par place. Ce coût par place vient de Yanous, qui cite la Cour des comptes. Je n'ai pas pu confirmer le chiffre à la source. La borne haute suppose 2 000 places à 100 000 €. |
+| 573 – même mesure que 358 | inestimable | Marquée doublon de 358. |
+| 624 – rechargement des droits à 9 ou 12 mois | économie de 0,1 à 0,3 Md€ par an | Scénarios Unédic rapportés par Public Sénat en 2024 : 2,3 Md€ pour 12 mois. Seul l'écart au-dessus de la fourchette de 1 à 2 Md€ que le candidat chiffre déjà est compté. |
+
+Pour la 624, le scénario Unédic porte sur la durée d'affiliation et non sur le rechargement lui-même, et je ne l'ai pas lu à la source (document interne rapporté par la presse). Pour la 341, plusieurs sites officiels (IGAS, Unédic) n'ont pas pu être lus (503 ou PDF illisible).
+
+TERMINÉ 7 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/retailleau-les-republicains/protection-sociale: 7/7 mesures chiffrées, 0 erreur(s)

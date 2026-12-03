@@ -1,0 +1,117 @@
+{
+ "unite": "tinland-republique-citoyenne/environnement-biodiversite",
+ "a_examiner": [
+  {
+   "ref": "environnement-biodiversite/agriculture-modele",
+   "position": "Développer l'agriculture bio, éradiquer les exploitations aux méthodes polluantes et combattre l'impact de la production intensive de viande."
+  },
+  {
+   "ref": "environnement-biodiversite/biodiversite-protection",
+   "position": "Instaurer un tiers du territoire comme sanctuaire pour la biodiversité et protéger totalement abeilles et bourdons."
+  },
+  {
+   "ref": "environnement-biodiversite/pesticides",
+   "position": "Abolir totalement les néonicotinoïdes, réglementer très strictement les insecticides, éradiquer les exploitations aux méthodes polluantes et protéger totalement abeilles et bourdons."
+  },
+  {
+   "ref": "environnement-biodiversite/eau-prelevements-stockage",
+   "position": "Interdire les lavages automatiques à eau et les remplacer par du lavage à sec."
+  },
+  {
+   "ref": "environnement-biodiversite/eau-gouvernance",
+   "position": "Nationaliser l'eau potable, créer une instance nationale de régulation et faire payer la dépollution par les pollueurs."
+  },
+  {
+   "ref": "environnement-biodiversite/condition-elevage",
+   "position": "Éradiquer définitivement les violences contre les animaux dans l'élevage et l'abattage."
+  },
+  {
+   "ref": "environnement-biodiversite/nature-en-ville",
+   "position": "Aménager végétalement tous les établissements scolaires avec espace arboré et fleuri et potager entretenu par élèves et enseignants."
+  },
+  {
+   "ref": "environnement-biodiversite/ocean-protection",
+   "position": "Protection totale des ressources de la vie marine sur l'ensemble du littoral français."
+  },
+  {
+   "ref": "environnement-biodiversite/reemploi-reparation",
+   "position": "Encourager et promouvoir réparation, recyclage et filières de pièces détachées pour éviter de produire inutilement."
+  },
+  {
+   "ref": "environnement-biodiversite/eolien",
+   "position": "Mettre fin aux implantations de parcs éoliens et démanteler les parcs existants."
+  },
+  {
+   "ref": "environnement-biodiversite/mines",
+   "position": "Interdire totalement l'exploitation du gaz de schiste et développer les ressources minières et maritimes des DOM-TOM."
+  },
+  {
+   "ref": "environnement-biodiversite/ogm-semences",
+   "position": "Interdire totalement les OGM et libéraliser les semences universelles et anciennes pour permettre à chacun de replanter ses graines."
+  },
+  {
+   "ref": "environnement-biodiversite/peche",
+   "position": "Protection totale des ressources de la vie marine sur l'ensemble du littoral français."
+  },
+  {
+   "ref": "environnement-biodiversite/pfas-chimiques",
+   "position": "Interdiction totale des perturbateurs endocriniens."
+  },
+  {
+   "ref": "environnement-biodiversite/zfe-air",
+   "position": "Lutter contre les pollutions (pesticides, particules fines du diesel, polluants de l'air et de l'eau) et développer des parkings en périphérie en limitant ou interdisant les voitures en centre-ville."
+  },
+  {
+   "ref": "environnement-biodiversite/chasse",
+   "position": "Interdire la chasse d'animaux en captivité, les engrillagements privatifs et chasses en enclos, les chasses dites culturelles, et la chasse le mercredi et le week-end."
+  },
+  {
+   "ref": "environnement-biodiversite/statut-institutions-animaux",
+   "position": "Protection totale de tout le règne animal, interdiction d'abattre les espèces réintroduites (ours, loups) et sanctions très dures contre les maltraitances."
+  },
+  {
+   "ref": "environnement-biodiversite/reduction-produits-animaux",
+   "position": "Mettre en place dans la restauration des collectivités une alimentation naturelle, locale, végétale et de saison."
+  },
+  {
+   "ref": "environnement-biodiversite/eau-tarif-acces",
+   "position": "Considérer l'eau potable comme un bien universel dont l'accès est un droit inaliénable."
+  },
+  {
+   "ref": "environnement-biodiversite/experimentation-animale",
+   "position": "Mettre fin aux expérimentations animales."
+  },
+  {
+   "ref": "environnement-biodiversite/captivite-faune-sauvage",
+   "position": "Fermer les zoos qui ne sont pas des parcs naturels et interdire les cirques ayant des animaux en captivité."
+  },
+  {
+   "ref": "environnement-biodiversite/transport-mobilite",
+   "position": "Développer transports publics, covoiturage, bus hybrides, fret ferroviaire et parkings périphériques en limitant voire interdisant les voitures en centre-ville."
+  },
+  {
+   "ref": "environnement-biodiversite/depollution-victimes",
+   "position": "Décontaminer sols, rivières et air, dépolluer les 400 000 sites contaminés aux frais des pollueurs et leur faire payer la dépollution de l'eau."
+  },
+  {
+   "ref": "environnement-biodiversite/bruit-lumiere",
+   "position": "Fin de l'éclairage disproportionné, extinction des enseignes de 1 h à 6 h, niveau maximal de 0.6 pour les antennes WiFi et lutte contre les nuisances sonores subies par plus de 9 millions de Français."
+  },
+  {
+   "ref": "environnement-biodiversite/publicite",
+   "position": "Extinction des enseignes la nuit de 1 h à 6 h, régulation et limitation des campagnes publicitaires avec pour objectif la fin annoncée de la publicité extérieure."
+  },
+  {
+   "ref": "environnement-biodiversite/abattage",
+   "position": "Éradiquer définitivement les violences contre les animaux dans l'élevage et l'abattage du bétail."
+  },
+  {
+   "ref": "environnement-biodiversite/risques-climat",
+   "position": "Faire respecter dans sa totalité la loi littoral sur l'ensemble du territoire."
+  },
+  {
+   "ref": "environnement-biodiversite/cohabitation-faune",
+   "position": "Interdiction d'abattre les espèces réintroduites (ours, loups) et protection de toutes les espèces animales du territoire."
+  }
+ ]
+}

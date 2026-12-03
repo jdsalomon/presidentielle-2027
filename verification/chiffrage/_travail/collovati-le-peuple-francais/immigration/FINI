@@ -1,0 +1,21 @@
+Les 9 mesures sont dans `e01.jsonl` et le validateur passe sans erreur. Sur les 9, 7 ont un montant et 2 sont déclarées inestimables. Plusieurs montants reposent sur des sources secondaires ou sur des hypothèses que j'ai dû poser moi-même.
+
+| Mesure | Résultat (Md€/an) | Méthode et réserves |
+|---|---|---|
+| 014 pensions des étrangers à l'étranger | économie de 2,2 à 6,5 | Calcul à partir de 6,5 Md€ versés à l'étranger, tous régimes (Cour des comptes, chiffre de 2015, non actualisé). Je n'ai pas trouvé la part des étrangers parmi ces retraités. La fourchette basse (un tiers) est donc une hypothèse. |
+| 015 contrôles aux frontières | inestimable | Aucune source ne chiffre un contrôle systématique de toutes les frontières. |
+| 023 frais d'accouchement | recette de 0,05 à 0,26 | 87 936 naissances de deux parents étrangers (Insee, 2025) × 2 000 à 3 000 € par accouchement. Le coût unitaire vient d'un guide d'assurance, pas d'une source officielle. |
+| 027 départ de tous les irréguliers | coût de 0,26 à 1,22 | Environ 296 000 personnes à éloigner × 4 414 € (éloignement seul) ou 20 614 € (avec rétention), lissé sur 5 ans. Les 320 000 sont une estimation du rapporteur spécial à l'Assemblée. Les coûts unitaires viennent de la Cour des comptes via l'Ifrap. |
+| 028 OQTF | coût de 0,08 à 0,36 | Même méthode, sur environ 88 000 OQTF non exécutées. Marquée doublon de 027, donc à ne pas additionner. |
+| 029 détenus étrangers | économie de 0,17 à 1,0 | 21 329 détenus étrangers (ministère de la Justice) × 117 à 130 € par jour. Le coût journalier vient d'une question parlementaire que je n'ai pas pu vérifier. |
+| 031 fin du droit d'asile | économie de 0,8 à 1,3 | Action asile du programme 303 : 1,3 Md€ sur 1,8 Md€ (PLF 2026). Le chiffre vient de l'exposé sommaire d'un amendement, car le PDF du budget était illisible. La fourchette basse est une hypothèse. |
+| 032 regroupement familial | inestimable | Le flux est connu (12 885 titres en 2023), mais aucune source ne chiffre le coût public net par arrivant. |
+| 033 étudiants étrangers | économie de 0,5 à 1,0 | Estimation officielle : la Cour des comptes (mars 2025) évalue le coût net à environ 1 Md€. Le candidat annonce déjà 14 Md€ pour cette mesure, soit bien plus que ce net. |
+
+Le validateur a refusé la source de presse que j'avais d'abord utilisée pour la ligne 033. Je l'ai remplacée par la page de la Cour des comptes.
+
+Plusieurs PDF officiels (Cnav, Sénat, PAP 2026) étaient illisibles par l'outil. Pour les retraites versées à l'étranger, je n'ai donc pas pu recopier de phrase de la Cnav et je me suis rabattu sur la Cour des comptes 2015.
+
+TERMINÉ 9 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/collovati-le-peuple-francais/immigration: 9/9 mesures chiffrées, 0 erreur(s)

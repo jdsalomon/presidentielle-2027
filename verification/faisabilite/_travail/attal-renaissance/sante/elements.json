@@ -1,0 +1,29 @@
+{
+ "unite": "attal-renaissance/sante",
+ "a_examiner": [
+  {
+   "ref": "sante/sante-scolaire-jeunes",
+   "position": "Adapte les rythmes de l'école au rythme des jeunes et se soucie de la santé mentale de chacun."
+  },
+  {
+   "ref": "sante/sante-mentale",
+   "position": "Adapte les rythmes de l'école et se soucie de la santé mentale de chacun."
+  },
+  {
+   "ref": "sante/sante-environnement",
+   "position": "Rend automatique le dépistage des PFAS dans tous les captages d'eau potable, avec pollueur-payeur et sanctions dissuasives."
+  },
+  {
+   "ref": "sante/numerique-ia-donnees",
+   "position": "Un assistant médical IA pour chaque Français en appui des médecins, commandé à des entreprises privées."
+  },
+  {
+   "ref": "sante/arrets-maladie",
+   "position": "Lance un plan contre la dérive des arrêts maladie."
+  },
+  {
+   "ref": "sante/chaleur-climat",
+   "position": "Sanctuarise l'isolation et le rafraîchissement dans les bâtiments accueillant les publics les plus fragiles."
+  }
+ ]
+}

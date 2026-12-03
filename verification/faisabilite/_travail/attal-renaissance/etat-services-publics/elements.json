@@ -1,0 +1,41 @@
+{
+ "unite": "attal-renaissance/etat-services-publics",
+ "a_examiner": [
+  {
+   "ref": "etat-services-publics/organisation-gouvernement",
+   "position": "Créer un ministère de l'Eau pour piloter le plan eau."
+  },
+  {
+   "ref": "etat-services-publics/effectifs",
+   "position": "Supprimer 100 000 postes dans l'État et les collectivités sans licenciement, par départs volontaires avec prime et non-remplacement partiel des retraites, en épargnant Éducation, Armées, Justice et Intérieur."
+  },
+  {
+   "ref": "etat-services-publics/simplification-normes",
+   "position": "Remplacer le Code du travail par une Constitution du travail d'une cinquantaine de pages, test PME avant chaque loi, alléger les règles de géothermie."
+  },
+  {
+   "ref": "etat-services-publics/ia-administration",
+   "position": "Recourir massivement à l'IA dans les administrations pour compenser la baisse des effectifs."
+  },
+  {
+   "ref": "etat-services-publics/haute-fonction-publique",
+   "position": "Réformer les règles de nomination aux hautes fonctions et instaurer un spoil system par la Constitution."
+  },
+  {
+   "ref": "etat-services-publics/commande-publique",
+   "position": "Simplifier drastiquement les règles de la commande publique pour les TPE et PME de la défense dès les premiers mois."
+  },
+  {
+   "ref": "etat-services-publics/acces-droits",
+   "position": "Écrire à chaque Français éligible à une aide pour qu'aucun ne passe à côté de ses droits."
+  },
+  {
+   "ref": "etat-services-publics/confiance-erreur",
+   "position": "Délai maximal de deux mois inscrit dans la Constitution, silence valant accord, un seul recours par projet avec décision en dix-huit mois, réponse aux demandes de subvention géoénergie en 90 jours."
+  },
+  {
+   "ref": "etat-services-publics/moyens-justice-securite",
+   "position": "Recruter 3 000 magistrats et greffiers supplémentaires, d'abord dans les juridictions les plus chargées."
+  }
+ ]
+}

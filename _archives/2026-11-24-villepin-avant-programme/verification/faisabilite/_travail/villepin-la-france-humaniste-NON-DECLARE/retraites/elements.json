@@ -1,0 +1,21 @@
+{
+ "unite": "villepin-la-france-humaniste-NON-DECLARE/retraites",
+ "a_examiner": [
+  {
+   "ref": "retraites/penibilite-carrieres-longues",
+   "position": "Refonder les retraites avec les partenaires sociaux, avec un système par points, plus de liberté et une meilleure reconnaissance de la pénibilité."
+  },
+  {
+   "ref": "retraites/capitalisation",
+   "position": "Créer un pilier de capitalisation publique."
+  },
+  {
+   "ref": "retraites/gouvernance",
+   "position": "Confier aux partenaires sociaux la gestion des retraites et refonder le système avec eux."
+  },
+  {
+   "ref": "retraites/systeme-points-repartition",
+   "position": "Refonder les retraites avec les partenaires sociaux et rétablir l'équilibre par un système par points."
+  }
+ ]
+}

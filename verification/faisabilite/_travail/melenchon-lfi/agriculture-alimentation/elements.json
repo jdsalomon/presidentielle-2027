@@ -1,0 +1,129 @@
+{
+ "unite": "melenchon-lfi/agriculture-alimentation",
+ "a_examiner": [
+  {
+   "ref": "agriculture-alimentation/commerce-international",
+   "position": "Protectionnisme écologique avec clause de sauvegarde et prix minimum d'entrée, rupture avec le Mercosur, interdiction d'importer des produits contenant pesticides interdits, refus des OGM et interdiction d'exporter les pesticides interdits en Europe."
+  },
+  {
+   "ref": "agriculture-alimentation/souverainete-alimentaire",
+   "position": "Soutenir les circuits courts et l'autonomie alimentaire des bassins de vie, faire des Outre-mer des territoires pilotes de planification écologique avec autosuffisance alimentaire, et réformer la FAO."
+  },
+  {
+   "ref": "agriculture-alimentation/pac",
+   "position": "Refondre la PAC pour orienter les aides vers la production écologiquement soutenable, l'intensité en main-d'œuvre et les protéines végétales, et cesser de favoriser l'agriculture industrielle."
+  },
+  {
+   "ref": "agriculture-alimentation/bio-agroecologie",
+   "position": "Contrats de transition agroécologique pluriannuels avec accompagnement public, et agriculture relocalisée et écologique créant 500 000 emplois agricoles."
+  },
+  {
+   "ref": "agriculture-alimentation/installation-foncier",
+   "position": "Réforme agraire pour créer des exploitations à taille humaine, avec renforcement de la préemption en faveur de l'installation."
+  },
+  {
+   "ref": "agriculture-alimentation/prix-planchers",
+   "position": "Garantir des prix rémunérateurs par des prix planchers et créer une caisse de défaisance reprenant les dettes des exploitants convertis au 100 % bio."
+  },
+  {
+   "ref": "agriculture-alimentation/etiquetage-information",
+   "position": "Nutri-Score obligatoire et sanctuarisation des moyens de l'INAO pour protéger AOP et IGP."
+  },
+  {
+   "ref": "agriculture-alimentation/circuits-courts-transformation",
+   "position": "Appuyer circuits courts, coopératives à taille humaine, marchés ruraux et petites structures de transformation, et structurer les filières lin, chanvre et miscanthus."
+  },
+  {
+   "ref": "agriculture-alimentation/pesticides",
+   "position": "Réduction progressive des doses, interdiction immédiate des plus dangereux (glyphosate, néonicotinoïdes), des importations de produits en contenant et de l'export de pesticides interdits, zone tampon autour des habitations et écoles."
+  },
+  {
+   "ref": "agriculture-alimentation/grande-distribution",
+   "position": "Plafonner les prix alimentaires par des coefficients multiplicateurs et encadrer les marges de l'agroalimentaire et de la grande distribution."
+  },
+  {
+   "ref": "agriculture-alimentation/fiscalite-dette",
+   "position": "Caisse de défaisance reprenant les dettes agricoles des exploitants convertis au 100 % bio."
+  },
+  {
+   "ref": "agriculture-alimentation/elevage-conditions",
+   "position": "Interdire les fermes-usines et pratiques cruelles, fixer de nouvelles normes d'élevage, limiter le transport d'animaux vivants puis en finir avec les exportations."
+  },
+  {
+   "ref": "agriculture-alimentation/formation-recherche",
+   "position": "Augmenter le nombre de lycées professionnels et agricoles publics, leurs moyens (priorité aux déserts d'enseignement) et la formation aux métiers de l'écologie et de la pêche durable."
+  },
+  {
+   "ref": "agriculture-alimentation/eau-agricole",
+   "position": "Moratoire immédiat sur les mégabassines et fin de l'accaparement de l'eau."
+  },
+  {
+   "ref": "agriculture-alimentation/restauration-collective",
+   "position": "Restauration collective et scolaire à 100 % bio et locale, avec plus de protéines végétales et option végétarienne quotidienne."
+  },
+  {
+   "ref": "agriculture-alimentation/nutrition-sante",
+   "position": "Interdire d'urgence les additifs dangereux, fixer des taux maximaux de sel, sucre et acides gras saturés et créer une heure hebdomadaire d'éducation à la nutrition."
+  },
+  {
+   "ref": "agriculture-alimentation/foret-gestion",
+   "position": "Interdire les coupes rases sauf impasse sanitaire, gestion à couvert continu, 25 % de forêt en libre évolution, aides conditionnées au climat et renforcement de la lutte contre les feux."
+  },
+  {
+   "ref": "agriculture-alimentation/artificialisation",
+   "position": "Plan de protection généralisée du foncier agricole, forestier et naturel pour le zéro artificialisation nette."
+  },
+  {
+   "ref": "agriculture-alimentation/ogm-semences",
+   "position": "Refuser les OGM et les nouvelles techniques génomiques."
+  },
+  {
+   "ref": "agriculture-alimentation/gouvernance-agricole",
+   "position": "Créer un ministère de la Production alimentaire."
+  },
+  {
+   "ref": "agriculture-alimentation/aleas-climatiques",
+   "position": "Mieux adapter les exploitations agricoles face aux sécheresses."
+  },
+  {
+   "ref": "agriculture-alimentation/reduction-conso-animale",
+   "position": "Réduire de 50 % la consommation moyenne de protéines animales et porter la restauration collective à 100 % bio et local avec option végétarienne quotidienne."
+  },
+  {
+   "ref": "agriculture-alimentation/protection-sociale-agri",
+   "position": "Garantir une retraite digne par une réforme de la protection sociale agricole et renforcer l'écoute et la prévention du mal-être."
+  },
+  {
+   "ref": "agriculture-alimentation/outre-mer",
+   "position": "Tendre vers l'autosuffisance alimentaire des Outre-mer par l'agriculture paysanne écologique et les filières locales, avec analyses des sols des jardins créoles."
+  },
+  {
+   "ref": "agriculture-alimentation/prix-alimentation-consommateurs",
+   "position": "Bloquer et encadrer les prix des produits de première nécessité dès le début du mandat, interdire la réduflation, plafonner via coefficients multiplicateurs, garantir cinq fruits et légumes de saison à prix bloqués et créer des stocks tampons."
+  },
+  {
+   "ref": "agriculture-alimentation/peche",
+   "position": "Lutter contre la pêche illégale et destructrice, interdire la pêche électrique, réserver les 12 milles côtiers à la pêche artisanale, quotas selon critères sociaux et environnementaux et formation des marins."
+  },
+  {
+   "ref": "agriculture-alimentation/filiere-bois",
+   "position": "Reconstituer les capacités productives près des massifs, relocaliser la transformation, hiérarchiser les usages (bois d'œuvre d'abord), stopper les projets d'énergie bois et améliorer les conditions de travail."
+  },
+  {
+   "ref": "agriculture-alimentation/pollution-eau-sols",
+   "position": "Lutter contre le cadmium dans les engrais et l'alimentation avec suivi médical, et faciliter les analyses de sols des jardins créoles."
+  },
+  {
+   "ref": "agriculture-alimentation/aquaculture",
+   "position": "Moratoire sur les élevages de saumons et interdiction préventive des élevages de céphalopodes."
+  },
+  {
+   "ref": "agriculture-alimentation/foret-propriete-onf",
+   "position": "Augmenter les moyens de l'ONF et stopper sa privatisation, étendre les forêts publiques par la préemption et réhabiliter les communs forestiers."
+  },
+  {
+   "ref": "agriculture-alimentation/securite-sociale-alimentation",
+   "position": "Expérimenter une garantie universelle d'accès à des aliments choisis et soutenir les expérimentations locales."
+  }
+ ]
+}

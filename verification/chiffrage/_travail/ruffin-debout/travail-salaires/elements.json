@@ -1,0 +1,85 @@
+{
+ "unite": "ruffin-debout/travail-salaires",
+ "a_chiffrer": [
+  {
+   "ref": "ruffin-debout-001",
+   "texte": "[ruffin-debout-001] Créer un statut des travailleuses et travailleurs essentiels, avec un revenu digne du service rendu à la collectivité — Concerne en priorité les salariés du secteur privé sans statut (métiers du lien, du soin, de l'entretien, etc.) ; les agents du secteur public feront l'objet d'un prochain cahier. L'État ne doit pas tout renvoyer à la négociation collective. | chiffres donnés : 7 millions personnes (effectif) | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/01-travailleurs-essentiels.md, p. 12 (https://nouspresident.fr/wp-content/uploads/2026/04/Debout-Livret-Campagne_Web.pdf) ; corpus/2-gauche/ruffin-debout/cahiers-de-campagne/01-travailleurs-essentiels.md, p. 10 (https://nouspresident.fr/wp-content/uploads/2026/04/Debout-Livret-Campagne_Web.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-002",
+   "texte": "[ruffin-debout-002] Instaurer un principe du « broyeur-payeur » pour augmenter le coût du mal-travail pour les employeurs qui imposent des conditions de travail dégradées — Sur le modèle du « pollueur-payeur » : les employeurs doivent assumer le coût social (burn-out, arrêts maladie, troubles musculo-squelettiques) aujourd'hui supporté d'abord par la Sécurité sociale. | incidence estimée : hausse-recettes | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/01-travailleurs-essentiels.md, p. 13 (https://nouspresident.fr/wp-content/uploads/2026/04/Debout-Livret-Campagne_Web.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-012",
+   "texte": "[ruffin-debout-012] Déployer un plan de formation national des travailleuses et travailleurs essentiels — Pour soutenir la promotion interne au sein des branches et des entreprises. | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/01-travailleurs-essentiels.md, p. 20 (https://nouspresident.fr/wp-content/uploads/2026/04/Debout-Livret-Campagne_Web.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-013",
+   "texte": "[ruffin-debout-013] Créer un droit opposable à se former avec maintien intégral du salaire pour acquérir le niveau Bac après 5 ans au sein d'un métier essentiel — Rendre plus ferme l'obligation de formation des employeurs. | chiffres donnés : 5 ans ancienneté dans un métier essentiel (duree) | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/01-travailleurs-essentiels.md, p. 20 (https://nouspresident.fr/wp-content/uploads/2026/04/Debout-Livret-Campagne_Web.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-017",
+   "texte": "[ruffin-debout-017] En finir avec l'usage abusif de l'intérim : contrôler et menacer de pénalités les entreprises qui renouvellent incessamment les contrats d'intérim, en recrutant suffisamment d'inspecteurs du travail — Vise surtout l'industrie et les renouvellements de contrats d'intérim de 3x6 mois ; la loi existe mais doit être rendue effective. | chiffres donnés : 3x6 mois renouvellements de contrats d'intérim (reference) | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/01-travailleurs-essentiels.md, p. 21 (https://nouspresident.fr/wp-content/uploads/2026/04/Debout-Livret-Campagne_Web.pdf) ; corpus/2-gauche/ruffin-debout/cahiers-de-campagne/01-travailleurs-essentiels.md, p. 14 (https://nouspresident.fr/wp-content/uploads/2026/04/Debout-Livret-Campagne_Web.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-021",
+   "texte": "[ruffin-debout-021] Porter le SMIC à 1 600 € — Présenté comme une mesure forte du programme, dans la continuité des acquis du Nouveau Front Populaire. | chiffres donnés : 1 600 € euros (cible) | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/01-travailleurs-essentiels.md, p. 23 (https://nouspresident.fr/wp-content/uploads/2026/04/Debout-Livret-Campagne_Web.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-134",
+   "texte": "[ruffin-debout-134] Généraliser le dispositif « Territoires zéro chômeur de longue durée » (TZCLD) dans tous les territoires, axé sur les travaux écologiques — Emploi à durée indéterminée et à temps choisi pour les personnes en recherche d'emploi depuis plus d'un an, dans des structures à but d'emploi, notamment les Maisons de la Réparation et du Réemploi, l'énergie, les transports, la rénovation et la préservation des espaces naturels. | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/05-travaillisme-ecologique.md, p. 20 (https://nouspresident.fr/wp-content/uploads/2026/09/Livret-Campagne-5-Travaillisme-Ecologique-VDEF.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-135",
+   "texte": "[ruffin-debout-135] Lancer des campagnes de communication pour valoriser les métiers de la reconstruction écologique auprès des jeunes et des actifs — Métiers cités : maraîcher, pépiniériste, chauffagiste, réparatrice, cheminot. | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/05-travaillisme-ecologique.md, p. 20 (https://nouspresident.fr/wp-content/uploads/2026/09/Livret-Campagne-5-Travaillisme-Ecologique-VDEF.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-138",
+   "texte": "[ruffin-debout-138] Renforcer France Travail pour accompagner vers les métiers de la reconstruction écologique, avec un « Référent » transition écologique à chaque guichet — En complément de la garantie du droit à la reconversion professionnelle et de la sécurisation des parcours ; les agents seront formés à l'accompagnement vers ces métiers. | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/05-travaillisme-ecologique.md, p. 22 (https://nouspresident.fr/wp-content/uploads/2026/09/Livret-Campagne-5-Travaillisme-Ecologique-VDEF.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-140",
+   "texte": "[ruffin-debout-140] Reconnaître aux travailleurs de la reconstruction écologique le statut de travailleurs essentiels — Priorité d'accès aux fonds de formation professionnelle, accès prioritaire aux dispositifs d'aide au logement (1 % patronal) et trimestres supplémentaires pour les métiers exposés à la pénibilité. | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/05-travaillisme-ecologique.md, p. 22 (https://nouspresident.fr/wp-content/uploads/2026/09/Livret-Campagne-5-Travaillisme-Ecologique-VDEF.pdf) ; corpus/2-gauche/ruffin-debout/cahiers-de-campagne/05-travaillisme-ecologique.md, p. 65 (https://nouspresident.fr/wp-content/uploads/2026/09/Livret-Campagne-5-Travaillisme-Ecologique-VDEF.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-142",
+   "texte": "[ruffin-debout-142] Renforcer les contrôles et sanctions concernant la mise en œuvre des mesures de prévention de la chaleur par les employeurs | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/05-travaillisme-ecologique.md, p. 22 (https://nouspresident.fr/wp-content/uploads/2026/09/Livret-Campagne-5-Travaillisme-Ecologique-VDEF.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-143",
+   "texte": "[ruffin-debout-143] Reconnaître la canicule comme motif de chômage technique pour davantage de métiers — Aujourd'hui seul le secteur du BTP est concerné. | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/05-travaillisme-ecologique.md, p. 23 (https://nouspresident.fr/wp-content/uploads/2026/09/Livret-Campagne-5-Travaillisme-Ecologique-VDEF.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-206",
+   "texte": "[ruffin-debout-206] Lancer une campagne nationale de communication pour faire connaître et valoriser les métiers de la réparation et du réemploi — En insistant sur le fait que ces métiers encore peu féminisés sont ouverts à toutes et à tous. | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/05-travaillisme-ecologique.md, p. 43 (https://nouspresident.fr/wp-content/uploads/2026/09/Livret-Campagne-5-Travaillisme-Ecologique-VDEF.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-318",
+   "texte": "[ruffin-debout-318] Recentrer les soutiens à l'alternance sur les formations d'ouvriers qualifiés et de techniciens, en particulier dans l'industrie | incidence estimée : economie | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/07-industrie-100-produits-strategiques.md, p. 57 (https://nouspresident.fr/wp-content/uploads/2026/10/Debout-Livret-Campagne-7-Industrie-Vweb.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-319",
+   "texte": "[ruffin-debout-319] Doubler le nombre de formations de reconversion bénéficiant d'un financement public, pour rendre possibles les mutations professionnelles liées à la réindustrialisation et aux chantiers écologiques — Moins de 20 000 Projets de Transition Pro financés par an, contre plus de 40 000 Congés individuels de formation avant 2018 ; les travailleurs devraient pouvoir se reconvertir sans passer par le chômage ni dépendre de leur employeur. | chiffres donnés : x 2 (cible) ; 20 000 projets de transition pro par an (moins de) (reference) | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/07-industrie-100-produits-strategiques.md, p. 58 (https://nouspresident.fr/wp-content/uploads/2026/10/Debout-Livret-Campagne-7-Industrie-Vweb.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-402",
+   "texte": "[ruffin-debout-402] Créer un congé citoyen, avec maintien intégral du salaire, que l'État remboursera à l'employeur, pour participer aux États généraux | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/09-democratie-en-continu.md, p. 28 (https://nouspresident.fr/wp-content/uploads/2026/11/Debout-Livret-Campagne-9-Democratie-vWeb.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-455",
+   "texte": "[ruffin-debout-455] Mettre en place une garantie d'emploi civique pour les jeunes : tout jeune qui le souhaite a accès à un emploi civique rémunéré au Smic minimum, avec cotisations retraite — Selon ses disponibilités (semaine, week-end, vacances, année entière). Missions non remplies par le marché : s'occuper des plus jeunes (animateurs, tuteurs), des personnes âgées, et l'écologie (ateliers de réparation, aide à l'agriculture bio, chantiers de rénovation). Développée avec des structures à but non lucratif, par exemple des associations ; pourrait s'inspirer du service civique écologique ou des Civilian Climate Corps. | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/11-jeunesse.md, p. 31 (https://nouspresident.fr/wp-content/uploads/2026/11/Debout-Livret-Campagne-11-Jeunesses-vWeb.pdf) ; corpus/2-gauche/ruffin-debout/cahiers-de-campagne/11-jeunesse.md, p. 32 (https://nouspresident.fr/wp-content/uploads/2026/11/Debout-Livret-Campagne-11-Jeunesses-vWeb.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-469",
+   "texte": "[ruffin-debout-469] Harmoniser les conditions de rémunération et de cotisations des stages étudiants sur celles de l'apprentissage ; stages revalorisés et systématiquement rémunérés — Aujourd'hui les stages de moins de deux mois ne sont pas rémunérés et, au-delà, la gratification est de 4,50 € de l'heure sans cotisations retraite ; un apprenti de 18 ans ou plus en première année touche de 802,82 € bruts (18-20 ans) à 1 867 € bruts (26 ans ou plus) et valide des trimestres retraite. | chiffres donnés : 4,50 € de l'heure (reference) ; 802,82 € bruts par mois (reference) ; 1 867 € bruts par mois (reference) | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/11-jeunesse.md, p. 40 (https://nouspresident.fr/wp-content/uploads/2026/11/Debout-Livret-Campagne-11-Jeunesses-vWeb.pdf) ; corpus/2-gauche/ruffin-debout/cahiers-de-campagne/11-jeunesse.md, p. 39 (https://nouspresident.fr/wp-content/uploads/2026/11/Debout-Livret-Campagne-11-Jeunesses-vWeb.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-470",
+   "texte": "[ruffin-debout-470] Renforcer les contrôles de sécurité pour les emplois, stages et apprentissages exercés par des jeunes dans les secteurs dangereux (agriculture, industrie, manutention, construction…) — La fréquence des accidents du travail chez les moins de 25 ans est 2,5 fois plus élevée que dans le reste de la population ; 5 mineurs sont morts en 2025. | chiffres donnés : 2,5 fois fréquence des accidents du travail (reference) | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/11-jeunesse.md, p. 40 (https://nouspresident.fr/wp-content/uploads/2026/11/Debout-Livret-Campagne-11-Jeunesses-vWeb.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-472",
+   "texte": "[ruffin-debout-472] Renforcer le corps des inspecteurs du travail pour s'assurer que les règles de sécurité des jeunes soient effectivement appliquées | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/11-jeunesse.md, p. 40 (https://nouspresident.fr/wp-content/uploads/2026/11/Debout-Livret-Campagne-11-Jeunesses-vWeb.pdf)"
+  }
+ ]
+}

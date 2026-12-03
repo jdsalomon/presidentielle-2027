@@ -1,0 +1,41 @@
+{
+ "unite": "collovati-le-peuple-francais/energie-climat",
+ "a_examiner": [
+  {
+   "ref": "energie-climat/eolien-solaire",
+   "position": "Supprimer les subventions aux éoliennes (10 Md€)."
+  },
+  {
+   "ref": "energie-climat/mix-sortie-fossiles",
+   "position": "Assurer la souveraineté énergétique grâce aux centrales nucléaires."
+  },
+  {
+   "ref": "energie-climat/hydro-geo-autres-enr",
+   "position": "Développer la géothermie couplée à une pompe à chaleur à double sens sur tout le territoire, notamment pour les data centers, afin de se désengager du gaz."
+  },
+  {
+   "ref": "energie-climat/financement-transition",
+   "position": "Supprimer l'ADEME (3 Md€)."
+  },
+  {
+   "ref": "energie-climat/chaleur-batiments-villes",
+   "position": "Dessalement de l'eau de mer avec valorisation de la saumure, plus d'arbres, moins de bitume et de béton, solutions architecturales contre la canicule (géothermie, toits blancs à la chaux)."
+  },
+  {
+   "ref": "energie-climat/marche-europeen-energie",
+   "position": "Sortir du marché européen et faire payer la production française au juste prix aux autres membres de l'UE."
+  },
+  {
+   "ref": "energie-climat/nucleaire-existant",
+   "position": "Assurer la souveraineté énergétique grâce aux centrales nucléaires, maintenues au plus haut degré d'exigence, en tenant compte des fortes chaleurs sur le refroidissement."
+  },
+  {
+   "ref": "energie-climat/datacenters",
+   "position": "Géothermie couplée à une pompe à chaleur à double sens, notamment pour les data centers, au bénéfice des entreprises et des particuliers."
+  },
+  {
+   "ref": "energie-climat/eau-agriculture",
+   "position": "Usines de dessalement pour l'irrigation et les canicules, avec valorisation de la saumure (lithium, calcium, magnésium)."
+  }
+ ]
+}

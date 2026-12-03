@@ -1,0 +1,26 @@
+Les 11 éléments sont vérifiés et le validateur ne signale aucune erreur. Les fichiers sont `f01.jsonl` (10 éléments), `f02.jsonl` (c037) et `f03.jsonl` (3 incohérences ou omissions) dans `verification/faits/_travail/dupont-aignan-debout-la-france/logement/`.
+
+| Réf. | Verdict | Point clé |
+|---|---|---|
+| a152 | exact | Le logement est le premier poste de dépense : 27,3 % de la dépense de consommation des ménages en 2023 (Insee). |
+| a153 | invérifiable | Le repli de la construction est réel, mais aucune source consultée ne chiffre la part due à une politique donnée. |
+| a154 | invérifiable | Le coût « modique » n'est pas chiffré. Le PAP date de 1977 et a duré jusqu'en 1995. |
+| a155 | exact | Exonération d'impôt sur la plus-value après 22 ans. Les prélèvements sociaux restent dus jusqu'à 30 ans (service-public.gouv.fr). |
+| a156 | exact | Le prix de vente en PSLA est minoré de 1 % chaque année (note ADIL 94, 2026, car l'arrêté de 2004 n'a pas pu être ouvert). |
+| a157 | exact | Le délai de 15 ans est exact. L'extrait vient d'un cabinet privé, car les pages officielles n'ont pas pu être ouvertes. |
+| a158 | approximatif | Le mécanisme est documenté, mais aucune statistique officielle ne mesure combien de locataires âgés sont concernés. |
+| a159 | exact | Baisse de 5 € des APL en octobre 2017, puis réduction de loyer de solidarité (Sénat). |
+| a160 | approximatif | Environ 710 000 logements vacants hors unité urbaine en 2023 (Insee), contre « un million » annoncé. |
+| c036 | invérifiable | Aucun volume de prêts, taux ni durée n'est donné pour le PAP. |
+| c037 | sous-estime | Une cotisation de 1 % du loyer est inférieure au taux de sinistralité de 1,8 % retenu par l'IGF et le CGEDD en 2013. |
+
+Les 3 lignes d'incohérences portent sur :
+- **Délai entre donations :** le livret propose de passer de 15 à 10 ans, alors que le Cahier rouge annonce de « diviser par 2 » les durées, soit 7,5 ans.
+- **Mesures non chiffrées :** les autres mesures du livret (PTZ élargi, APL « Accession », indexation des APL, avantage type Pinel, exclusion de la résidence principale de l'IFI, 400 000 logements par an) ne figurent pas dans les dépenses du plan de financement. Seuls les droits de succession sur la résidence principale et les droits de mutation des primo-accédants y sont chiffrés.
+- **Recettes de mutation :** le PAP est présenté comme peu coûteux grâce aux droits de mutation, alors que ces droits sont supprimés pour les primo-accédants.
+
+Les verdicts a156 et a157 reposent sur des sources secondaires, pour les raisons indiquées dans leur ligne.
+
+TERMINÉ 11 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/dupont-aignan-debout-la-france/logement: 11/11 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

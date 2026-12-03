@@ -1,0 +1,61 @@
+{
+ "unite": "retailleau-les-republicains/ecole",
+ "a_chiffrer": [
+  {
+   "ref": "retailleau-les-republicains-157",
+   "texte": "[retailleau-les-republicains-157] Accorder un dispositif de sur-amortissement fiscal aux entreprises qui investissent dans l'équipement des plateaux techniques des lycées professionnels | incidence estimée : baisse-recettes | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-02-produire-plus-pour-vivre-mieux.md, p. 31 (https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf) ; corpus/4-droite/retailleau-les-republicains/mesures/confier-la-voie-professionnelle-aux-regions-et-aux-branches.md (https://www.avecretailleau.fr/projet/mesure/confier-la-voie-professionnelle-aux-regions-et-aux-branches)"
+  },
+  {
+   "ref": "retailleau-les-republicains-413",
+   "texte": "[retailleau-les-republicains-413] Instaurer des contrats de mission de cinq ans renouvelables, mieux rémunérés, pour affecter les professeurs selon leurs aptitudes sur des postes à profil et dans les territoires à besoins éducatifs particuliers — Aussi pour les missions de coordination, de tutorat ou de formation des pairs, qui comptent dans la carrière ; à leur terme, le professeur choisit son affectation ou renouvelle son engagement. Le barème et l'ancienneté ne commandent plus tout. | chiffres donnés : cinq ans durée des contrats de mission (duree) ; cinq ans ans (duree) | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-09-ecole.md, p. 9 (https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf) ; corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-09-ecole.md, p. 28 (https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-415",
+   "texte": "[retailleau-les-republicains-415] Verser une indemnité spécifique là où une discipline est rare ou un poste difficile à pourvoir, pour attirer et retenir les professeurs | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-09-ecole.md, p. 10 (https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf) ; corpus/4-droite/retailleau-les-republicains/mesures/concentrer-le-primaire-et-le-college-sur-les-savoirs.md (https://www.avecretailleau.fr/projet/mesure/concentrer-le-primaire-et-le-college-sur-les-savoirs)"
+  },
+  {
+   "ref": "retailleau-les-republicains-422",
+   "texte": "[retailleau-les-republicains-422] Rendre la formation continue obligatoire dans le second degré et porter ce socle à cinq jours minimum par an, hors du temps de classe — Les professeurs n'y consacrent aujourd'hui que trois jours et demi par an contre huit en moyenne dans l'OCDE ; dispositif appuyé sur de véritables formateurs disciplinaires (agrégés en exercice, enseignants chevronnés, inspecteurs, didacticiens). | chiffres donnés : cinq jours par an au minimum (cible) ; trois jours et demi par an (reference) | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-09-ecole.md, p. 12 (https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-428",
+   "texte": "[retailleau-les-republicains-428] Créer dans chaque école et chaque établissement une « Classe Culture », pilotée par les professeurs et dotée d'un budget propre — Sorties, ateliers et rencontres avec les artistes, pour offrir à chaque enfant l'accès aux œuvres et aux lieux de culture. | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-09-ecole.md, p. 15 (https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-441",
+   "texte": "[retailleau-les-republicains-441] Lancer un plan national « Numérique éducatif » pour combler les disparités d'accès et d'usage, avec parcours numériques adaptés cycle par cycle — Avec les collectivités et les entreprises, selon l'âge des élèves : équiper les établissements, former les maîtres, faire entrer le numérique dans les programmes, développer des ressources françaises. La France consacre 150 millions d'euros à ce poste, contre 550 pour l'Allemagne. | chiffres donnés : 150 millions d'euros effort actuel de la France (reference) | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-09-ecole.md, p. 20 (https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf) ; corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-09-ecole.md, p. 7 (https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-442",
+   "texte": "[retailleau-les-republicains-442] Former les professeurs à l'intelligence artificielle — Moins d'un enseignant sur cinq utilise l'IA en France contre un sur trois dans le monde, et presque aucun n'y a été formé. | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-09-ecole.md, p. 20 (https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-450",
+   "texte": "[retailleau-les-republicains-450] Mettre fin à la règle non écrite du « 80-20 » qui borne à 20 % les moyens publics accordés à l'enseignement privé — La dépense publique par élève y est inférieure de 46 % dans le second degré et de 55 % dans le premier degré à celle d'un élève du public (rapport Vannier-Weissberg, avril 2024). | chiffres donnés : 20 % des moyens publics (reference) | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-09-ecole.md, p. 23 (https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf) ; corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-09-ecole.md, p. 7 (https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-453",
+   "texte": "[retailleau-les-republicains-453] Créer une instance nationale d'évaluation, sur le modèle de l'Ofsted britannique, chargée d'évaluer et de certifier publiquement chaque établissement, public comme privé sous contrat, en remplacement du Conseil national d'évaluation de l'école supprimé — Rattachée au ministre et dirigée par un responsable nommé pour cinq ans ; la certification de la bonne gestion est confiée à des organismes spécialisés et indépendants ; les inspecteurs reviennent au conseil, à l'accompagnement et à l'évaluation des professeurs. | chiffres donnés : cinq ans durée du mandat du responsable (duree) | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-09-ecole.md, p. 24 (https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf) ; corpus/4-droite/retailleau-les-republicains/mesures/reconstruire-la-formation-et-le-recrutement-des-maitres.md (https://www.avecretailleau.fr/projet/mesure/reconstruire-la-formation-et-le-recrutement-des-maitres)"
+  },
+  {
+   "ref": "retailleau-les-republicains-467",
+   "texte": "[retailleau-les-republicains-467] Rétablir la distribution des prix au collège et au lycée et lancer un programme national de détection des talents, avec davantage de rencontres, concours et championnats | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-09-ecole.md, p. 27 (https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-471",
+   "texte": "[retailleau-les-republicains-471] Revaloriser les bourses au mérite et développer des internats d'excellence dans les quartiers comme dans les campagnes | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-09-ecole.md, p. 28 (https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-472",
+   "texte": "[retailleau-les-republicains-472] Donner aux AESH un employeur unique, l'État, sur la totalité du temps de l'enfant (classe et périscolaire réunis) : un seul contrat, un seul bulletin de paie, une carrière et une formation qualifiante — La réunion dans un contrat unique des heures payées séparément par l'État et les communes permet de proposer un temps complet à chaque AESH qui le souhaite. | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-09-ecole.md, p. 28 (https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf) ; corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-09-ecole.md, p. 29 (https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-481",
+   "texte": "[retailleau-les-republicains-481] Créer un réseau d'établissements disciplinaires, avec l'objectif d'au moins un par académie, pour les élèves exclus à répétition — Encadrement renforcé par des professeurs volontaires formés et mieux rémunérés par les contrats de mission, éducateurs, lien permanent avec la protection judiciaire de la jeunesse ; scolarité complète et internat ; affectation décidée par l'autorité académique sans que le refus des parents puisse y faire obstacle ; classes de dix à douze élèves, durée d'au moins une année scolaire, sortie progressive ; taux d'encadrement rendu public et évaluation indépendante publiée chaque année. | chiffres donnés : au moins un par académie établissement disciplinaire (cible) ; dix à douze élèves par classe (cible) ; au moins un internat par académie (cible) ; dix à douze élèves par classe (cible) | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-09-ecole.md, p. 32 (https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf) ; corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-09-ecole.md, p. 31 (https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-674",
+   "texte": "[retailleau-les-republicains-674] Mieux payer les professeurs, sur la fiche de paie | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/themes-avecretailleau/education.md (https://www.avecretailleau.fr/projet/theme/education)"
+  }
+ ]
+}

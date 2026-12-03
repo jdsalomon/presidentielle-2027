@@ -1,0 +1,26 @@
+Les 21 mesures sont écrites dans `e01.jsonl`, `e02.jsonl` et `e03.jsonl`, et la validation finale passe avec zéro erreur.
+
+Parmi elles, 12 ont un montant (souvent faible en confiance) et 9 sont `inestimable`. Les `inestimable` sont les mesures 006, 007, 008, 009, 010, 014, 016, 031, 234 et 235, soit 10 au total. 008 est de plus marquée comme doublon de 007.
+
+| Mesure | Sens | Montant (Md€/an) | Confiance |
+|---|---|---|---|
+| 002 recouvrement des amendes | recette | 0,04 à 0,15 | faible |
+| 003 suspension du RSA | économie | 0,06 à 0,5 | faible |
+| 004 polices municipales | coût | 0,1 à 0,6 | faible |
+| 011 saisie des avoirs des trafiquants | recette | 0,1 à 0,25 | faible |
+| 013 amende proportionnelle au revenu | recette | 0,02 à 0,09 | faible |
+| 019 établissements pour mineurs | coût | 0,06 à 0,2 | faible |
+| 023 peines courtes (fonctionnement) | coût | 0,5 à 1,4 | faible |
+| 026 30 000 places de prison | coût | 1,2 à 2,1 sur 5 ans | moyenne |
+| 027 juges de proximité | coût | 0,007 à 0,05 | faible |
+| 233 Canadair français | coût | 0,07 à 0,1 sur 10 ans | faible |
+| 236 premiers secours | coût | 0,25 à 0,41 sur 10 ans | faible |
+
+- **Prisons :** 026 compte la construction (6 à 10,5 Md€ au total, étalés sur 5 ans) et 023 le fonctionnement des places, pour éviter un double compte. Les 30 000 places sont supposées s'ajouter au plan de 15 000 places déjà engagé.
+- **Canadair :** le chiffre de 233 ne couvre que l'achat de 12 à 16 appareils au prix du DHC-515 (62 M€ TTC pièce). Le développement d'un avion français nouveau, très supérieur, n'est pas compté faute de source.
+- **RSA :** la part des allocataires du RSA parmi les condamnés n'est pas publiée dans les sources consultées. Le chiffre de 003 repose donc sur une hypothèse forte.
+- **Sources :** les extraits viennent de pages ouvertes avec WebFetch. Deux pages officielles (budget.gouv.fr pour les CEF, le rapport d'activité de l'AGRASC) n'ont pas pu être lues. Pour 019 et 011, j'ai utilisé à la place la Cour des comptes et le ministère de la Justice.
+
+TERMINÉ 11 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/philippe-horizons/securite-justice: 21/21 mesures chiffrées, 0 erreur(s)

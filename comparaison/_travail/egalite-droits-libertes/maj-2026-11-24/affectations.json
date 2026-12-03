@@ -1,0 +1,354 @@
+{
+ "nouveaux_sujets": [
+  {
+   "slug": "engagement-citoyen",
+   "question": "Quelle reconnaissance et quels avantages pour l'engagement citoyen et le bénévolat (service civique, réserve citoyenne, droits sociaux et fiscaux des bénévoles) ?",
+   "description": "Dispositifs de valorisation de l'engagement : réserve citoyenne, carte du citoyen engagé, trimestres de retraite associatifs, temps citoyen, lieux du lien social."
+  }
+ ],
+ "affectations": [
+  {
+   "id": "cazeneuve-la-convention-001",
+   "sujets": [
+    "racisme-plans-sanctions"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-010",
+   "sujets": [
+    "vss-plan-budget"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-011",
+   "sujets": [
+    "egalite-salariale"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-012",
+   "sujets": [
+    "egalite-salariale"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-013",
+   "sujets": [
+    "parite"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-090",
+   "sujets": [
+    "mixite-ecole"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-091",
+   "sujets": [
+    "mixite-ecole"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-092",
+   "sujets": [
+    "ecole-laicite"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-121",
+   "sujets": [
+    "asile-immigration"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-125",
+   "sujets": [
+    "donnees-numerique"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-126",
+   "sujets": [
+    "ia-biais"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-010",
+   "sujets": []
+  },
+  {
+   "id": "villepin-la-france-humaniste-011",
+   "sujets": []
+  },
+  {
+   "id": "villepin-la-france-humaniste-012",
+   "sujets": []
+  },
+  {
+   "id": "villepin-la-france-humaniste-022",
+   "sujets": [
+    "justice-garanties"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-031",
+   "sujets": [
+    "expression-presse"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-037",
+   "sujets": [
+    "racisme-plans-sanctions"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-038",
+   "sujets": [
+    "discriminations-outils"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-039",
+   "sujets": [
+    "discriminations-outils"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-063",
+   "sujets": [
+    "mixite-ecole"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-073",
+   "sujets": [
+    "vss-plan-budget"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-074",
+   "sujets": [
+    "vss-justice-protection",
+    "hebergement-victimes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-075",
+   "sujets": [
+    "sante-femmes",
+    "vss-justice-protection"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-076",
+   "sujets": [
+    "vss-justice-protection"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-077",
+   "sujets": [
+    "vss-justice-protection"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-103",
+   "sujets": [
+    "international-droits"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-109",
+   "sujets": [
+    "international-droits",
+    "vss-plan-budget"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-144",
+   "sujets": [
+    "sante-femmes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-157",
+   "sujets": [
+    "droits-enfants"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-178",
+   "sujets": []
+  },
+  {
+   "id": "villepin-la-france-humaniste-189",
+   "sujets": [
+    "engagement-citoyen"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-190",
+   "sujets": [
+    "engagement-citoyen"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-191",
+   "sujets": [
+    "engagement-citoyen"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-192",
+   "sujets": [
+    "engagement-citoyen"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-193",
+   "sujets": [
+    "engagement-citoyen"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-194",
+   "sujets": [
+    "associations"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-195",
+   "sujets": [
+    "associations"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-196",
+   "sujets": [
+    "associations"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-197",
+   "sujets": [
+    "associations"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-198",
+   "sujets": [
+    "associations"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-199",
+   "sujets": [
+    "associations"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-200",
+   "sujets": [
+    "associations"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-202",
+   "sujets": []
+  },
+  {
+   "id": "villepin-la-france-humaniste-210",
+   "sujets": [
+    "donnees-numerique",
+    "expression-presse"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-211",
+   "sujets": []
+  },
+  {
+   "id": "villepin-la-france-humaniste-217",
+   "sujets": [
+    "vss-plan-budget"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-218",
+   "sujets": [
+    "vss-justice-protection"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-219",
+   "sujets": [
+    "constitution-egalite",
+    "egalite-salariale"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-220",
+   "sujets": [
+    "handicap"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-223",
+   "sujets": [
+    "discriminations-outils"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-225",
+   "sujets": [
+    "egalite-salariale"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-246",
+   "sujets": [
+    "constitution-egalite"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-247",
+   "sujets": [
+    "egalite-salariale"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-248",
+   "sujets": [
+    "vss-justice-protection",
+    "sante-femmes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-250",
+   "sujets": [
+    "egalite-salariale"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-251",
+   "sujets": [
+    "parite"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-252",
+   "sujets": [
+    "egalite-salariale"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-262",
+   "sujets": [
+    "mixite-ecole",
+    "ecole-laicite"
+   ]
+  }
+ ]
+}

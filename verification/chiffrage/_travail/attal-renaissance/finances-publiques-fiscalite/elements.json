@@ -1,0 +1,37 @@
+{
+ "unite": "attal-renaissance/finances-publiques-fiscalite",
+ "a_chiffrer": [
+  {
+   "ref": "attal-renaissance-001",
+   "texte": "[attal-renaissance-001] Atteindre le zéro déficit en 10 ans maximum | chiffres donnés : 10 ans ans (duree) | échéance : en 10 ans maximum | incidence estimée : economie | où : corpus/3-centre/attal-renaissance/chantiers/dette-de-letat.md (https://attalpresident.fr/programme/dette-de-letat)"
+  },
+  {
+   "ref": "attal-renaissance-051",
+   "texte": "[attal-renaissance-051] Revenir sur plusieurs taxes décidées depuis la dissolution | incidence estimée : baisse-recettes | où : corpus/3-centre/attal-renaissance/mesures/aucune-hausse-impots.md (https://attalpresident.fr/programme/mesures/aucune-hausse-impots)"
+  },
+  {
+   "ref": "attal-renaissance-052",
+   "texte": "[attal-renaissance-052] Poursuivre la baisse des impôts de production | incidence estimée : baisse-recettes | où : corpus/3-centre/attal-renaissance/mesures/aucune-hausse-impots.md (https://attalpresident.fr/programme/mesures/aucune-hausse-impots)"
+  },
+  {
+   "ref": "attal-renaissance-054",
+   "texte": "[attal-renaissance-054] Permettre aux grands-parents de transmettre à leurs petits-enfants comme ils le font avec leurs enfants | incidence estimée : baisse-recettes | où : corpus/3-centre/attal-renaissance/mesures/aucune-hausse-impots.md (https://attalpresident.fr/programme/mesures/aucune-hausse-impots)"
+  },
+  {
+   "ref": "attal-renaissance-056",
+   "texte": "[attal-renaissance-056] Décréter une année blanche pour maîtriser les dépenses sociales | incidence estimée : economie | où : corpus/3-centre/attal-renaissance/mesures/aucune-hausse-impots.md (https://attalpresident.fr/programme/mesures/aucune-hausse-impots) ; corpus/3-centre/attal-renaissance/mesures/equilibre-securite-sociale.md (https://attalpresident.fr/programme/mesures/equilibre-securite-sociale)"
+  },
+  {
+   "ref": "attal-renaissance-123",
+   "texte": "[attal-renaissance-123] Mener à terme la suppression de la CVAE — Impôt de production qui pénalise les entreprises françaises face à leurs concurrentes allemandes. | incidence estimée : baisse-recettes | où : corpus/3-centre/attal-renaissance/mesures/loi-de-stabilite-fiscale.md (https://attalpresident.fr/programme/mesures/loi-de-stabilite-fiscale)"
+  },
+  {
+   "ref": "attal-renaissance-139",
+   "texte": "[attal-renaissance-139] Financer la part publique du plan IA par des économies structurelles sur les arrêts maladie et le gel des prestations sociales | incidence estimée : economie | où : corpus/3-centre/attal-renaissance/mesures/plan-france-2040.md (https://attalpresident.fr/programme/mesures/plan-france-2040)"
+  },
+  {
+   "ref": "attal-renaissance-189",
+   "texte": "[attal-renaissance-189] Faire voter dès les premières semaines du quinquennat une loi de finances rectificative engageant le redressement des comptes — Elle doit être soumise au Parlement dans les toutes premières semaines. | échéance : dans les premières semaines du quinquennat | incidence estimée : economie | où : corpus/3-centre/attal-renaissance/mesures/regle-d-or-constitution.md (https://attalpresident.fr/programme/mesures/regle-d-or-constitution) ; corpus/3-centre/attal-renaissance/mesures/zero-deficit-2037.md (https://attalpresident.fr/programme/mesures/zero-deficit-2037)"
+  }
+ ]
+}

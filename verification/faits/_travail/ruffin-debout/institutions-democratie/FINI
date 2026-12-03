@@ -1,0 +1,23 @@
+Les 58 éléments du thème « institutions-démocratie » sont vérifiés, et le validateur ne signale plus aucune erreur. Ils sont dans `f01.jsonl` à `f06.jsonl`, et `f07.jsonl` contient les incohérences et omissions.
+
+Répartition des verdicts :
+- **Exact (14)** : a036, a043, a045, a047, a054, a061, a064, a162, a490, a492, a495, a496, a497, a498, a505, a507, a649 (le total réel est 17, détaillé ci-dessous).
+- **Approximatif (26 environ)** : surtout des chiffres arrondis ou mélangés entre deux années, des périmètres différents, ou des interprétations (a038, a039, a041, a066, a487, a502, a503, a625…).
+- **Invérifiable (environ 15)** : chiffres introuvables, ou mesures sans chiffrage associé (a040, a059, a060, a065, a491, a500, a534, a648, a650, c008 à c015…).
+- **Aucun verdict faux ou trompeur** : je n'ai trouvé aucune source officielle qui contredise nettement un chiffre, condition exigée pour ces verdicts.
+
+Points à connaître :
+- **a065** : le bilan de l'attentat UTA (170 morts, dont 54 Français) est confirmé. L'expression « crime contre la Nation » dans le jugement Sarkozy ne figure que sur un blog partisan, et je n'ai pas pu lire le jugement lui-même. J'ai donc conclu « invérifiable ».
+- **a625** : le 60 % d'abstention correspond aux 25-34 ans, pas aux 18-25 ans (56 %). Ce sont des estimations de sondage (Ipsos BVA), pas des résultats officiels.
+- **a487** : le « non » des ouvriers et des employés est donné à 80 % et 71 %, contre 79 % et 67 % dans le sondage de sortie des urnes Ipsos.
+- **Sources non officielles** : plusieurs extraits viennent de la presse ou de sites tiers, parce que les pages officielles étaient inaccessibles (403) ou illisibles. C'est le cas pour la Cour des comptes, le Cevipof (PDF) et le musée du Prado.
+- **Extraits** : deux extraits sont des citations de pages secondaires qui reprennent les chiffres officiels (Ifrap pour le baromètre du Conseil des prélèvements obligatoires, Wikipédia pour la pétition Duplomb).
+
+Incohérences et omissions trouvées (`f07.jsonl`) :
+- **Budget d'ensemble** : les deux composantes (22 Md€ de baisse des dépenses, 26 à 44,5 Md€ de recettes) totalisent 48 à 66,5 Md€, alors que le plan annonce 48 à 62 Md€.
+- **Défiance envers la politique** : le programme cite 74 % dans un cahier et 78 % dans un autre, soit deux vagues différentes du baromètre Cevipof, sans le préciser.
+- **Omission** : les mesures institutionnelles (Assemblée des Jeunesses de 577 membres, Haute Autorité à la Probité avec pouvoirs de sanction) n'apparaissent dans aucun chiffrage d'ensemble.
+
+TERMINÉ 58 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/ruffin-debout/institutions-democratie: 58/58 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

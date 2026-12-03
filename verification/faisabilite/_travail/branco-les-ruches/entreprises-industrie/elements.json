@@ -1,0 +1,141 @@
+{
+ "unite": "branco-les-ruches/entreprises-industrie",
+ "a_examiner": [
+  {
+   "ref": "entreprises-industrie/reindustrialisation",
+   "position": "Relance la production nationale par relocalisation et filières intégrées, robotisation et électrification, filière robotique et fabrication locale pour les énergies alternatives."
+  },
+  {
+   "ref": "entreprises-industrie/tpe-pme-commerce",
+   "position": "Moratoire impositif de trois ans pour les entreprises nouvelles, paiement à 30 jours, garantie de paiement par la CDC, escompte public, service public de comptabilité, Maisons de l'Artisanat et du Commerce, numerus clausus sur les franchises."
+  },
+  {
+   "ref": "entreprises-industrie/etat-strategue",
+   "position": "Plan quinquennal industriel et énergétique par loi organique via le Commissaire au Plan, fusion des structures redondantes, contrôle constitutionnel de la souveraineté, filières intégrées par branches."
+  },
+  {
+   "ref": "entreprises-industrie/protectionnisme-douanes",
+   "position": "Reprend le contrôle de la politique douanière sur critères écologiques et sociaux, taxe kilométrique, prohibition des importations superfétatoires, droits de douane sur l'informatique et contrainte douanière sur TSMC."
+  },
+  {
+   "ref": "entreprises-industrie/normes-simplification",
+   "position": "Abroge les normes créant une contrainte excessive sur collectivités et PME, épure normes et certifications (calibrage des fruits et légumes), simplifie l'URSSAF et crée un service public de la comptabilité."
+  },
+  {
+   "ref": "entreprises-industrie/financement-epargne",
+   "position": "Établissements bancaires publics spécialisés après fusion BPI-CDC, obligations d'État pour les citoyens, contrôle des changes et capitaux, escompte public pour TPE-PME et séparation banques de dépôt et d'affaires."
+  },
+  {
+   "ref": "entreprises-industrie/aides-publiques",
+   "position": "Supprime les exonérations issues du CICE (RGDU) et tient compte du patrimoine et des revenus dans l'attribution des aides."
+  },
+  {
+   "ref": "entreprises-industrie/cir-recherche",
+   "position": "Supprime le CIR pour financer une hausse de 30 % de la R&D publique (doublement du budget du CNRS), réoriente les financements « Startup nation » et développe la recherche appliquée universitaire."
+  },
+  {
+   "ref": "entreprises-industrie/nationalisations-pole-public",
+   "position": "Interdit les cessions de patrimoine public hors référendum, crée un pôle public de l'armement, nationalise MBDA, électricité, eau, poste, télécoms, STMicro et exproprie CMA CGM et les autoroutes."
+  },
+  {
+   "ref": "entreprises-industrie/investissements-etrangers",
+   "position": "Stratégie de contrôle des investissements industriels centrée sur des dirigeants locaux, avec obligations réglementaires accrues (par ex. télécoms) sous menace d'expropriation."
+  },
+  {
+   "ref": "entreprises-industrie/souverainete-numerique",
+   "position": "Acquisitions d'État dans le numérique, plan d'indépendance sur 20 ans, nationalisation des opérateurs télécoms et de STMicro, alternatives logicielles nationales, stockage souverain, satellites, fonderies et fabrication d'État."
+  },
+  {
+   "ref": "entreprises-industrie/industrie-defense",
+   "position": "Pôle public de l'armement, reprise en main des conseils d'administration de Dassault, Thalès, Airbus, nationalisation progressive de MBDA, manufactures d'armes nationales et plan d'urgence munitions."
+  },
+  {
+   "ref": "entreprises-industrie/libre-echange",
+   "position": "Bloque les négociations de traités de libre-échange et reprend le contrôle de la politique commerciale selon des critères écologiques, sanitaires et sociaux."
+  },
+  {
+   "ref": "entreprises-industrie/commande-publique",
+   "position": "Oblige l'État et les collectivités à réserver au moins 75 % de leurs appels d'offres à des entreprises nationales et accroît les obligations de provenance."
+  },
+  {
+   "ref": "entreprises-industrie/formation-industrie",
+   "position": "Grand plan de formation industrielle (chaudronniers, soudeurs, électriciens…) et lycées polytechniques avec trois baccalauréats polytechniques."
+  },
+  {
+   "ref": "entreprises-industrie/cout-travail",
+   "position": "Supprime les exonérations issues du CICE (RGDU)."
+  },
+  {
+   "ref": "entreprises-industrie/gouvernance-salaries",
+   "position": "Adopte une loi de participation et de représentation obligatoire des salariés aux conseils d'administration."
+  },
+  {
+   "ref": "entreprises-industrie/prix-energie-industrie",
+   "position": "Nationalise la distribution d'électricité et met fin à la concurrence dans l'énergie."
+  },
+  {
+   "ref": "entreprises-industrie/medicament",
+   "position": "Industrie pharmaceutique publique rattachée à un pôle public de recherche, avec prise de participation forcée dans les laboratoires, et souveraineté de production."
+  },
+  {
+   "ref": "entreprises-industrie/transmission-entreprises",
+   "position": "Réforme le Dutreil : imposition différenciée selon la durée de thésaurisation dans les holdings et la nature de l'actif, taxation des plus-values latentes, fin du cumul avec d'autres défiscalisations."
+  },
+  {
+   "ref": "entreprises-industrie/foncier-projets",
+   "position": "Guichet unique pour les sites industriels (étude en six mois, recours en trois mois) et plan de reconversion des sols durcissant le ZAN et réorientant les friches."
+  },
+  {
+   "ref": "entreprises-industrie/economie-circulaire",
+   "position": "Interdit les contenants plastique de consommation, crée des consignes pour les liquides, et plan d'écoconception des produits de consommation."
+  },
+  {
+   "ref": "entreprises-industrie/decarbonation-rse",
+   "position": "Créer l'équivalent de bad banks industrielles pour les industries les plus polluantes, et augmenter le nombre d'inspecteurs ICPE avec un plafond d'amende relevé à 500 000 € (contre 15 000 €)."
+  },
+  {
+   "ref": "entreprises-industrie/filieres-agro-bois-textile",
+   "position": "Dispositif étatique à la place des coopératives, plan de robotisation agricole, plan forêt avec ONF rétabli, scieries, meubles et papeteries nationales, plan quinquennal agro-industriel, suppression des normes de calibrage."
+  },
+  {
+   "ref": "entreprises-industrie/outre-mer",
+   "position": "Crée des zones franches dans les outre-mer."
+  },
+  {
+   "ref": "entreprises-industrie/reprise-salaries-ess",
+   "position": "Crée un droit de préemption de l'État et des salariés sur toute fermeture ou vente, obligatoirement en coopérative, et une loi programmatique réduisant l'imposition des Scop."
+  },
+  {
+   "ref": "entreprises-industrie/matieres-premieres",
+   "position": "Politique d'extraction minière avec droits de douane liés aux standards, et filières intégrées avec les pays francophones."
+  },
+  {
+   "ref": "entreprises-industrie/prix-marges",
+   "position": "Mesures de contrainte contre l'oligopole des quatre centrales d'achat et répression des ventes à perte."
+  },
+  {
+   "ref": "entreprises-industrie/transparence-controle",
+   "position": "Lancer des enquêtes et poursuites sur la spoliation de biens nationaux (Alcatel, Arcelor, Alstom…)."
+  },
+  {
+   "ref": "entreprises-industrie/licenciements-sous-traitance",
+   "position": "Adopte des lois sur la précarité et la sous-traitance et réprime la fraude des plateformes."
+  },
+  {
+   "ref": "entreprises-industrie/etiquetage-origine",
+   "position": "Obligations de provenance accrues dans les codes de la consommation et de la commande publique, et traçabilité de l'origine de toutes les productions agricoles et industrielles, y compris intermédiaires, à trois ans."
+  },
+  {
+   "ref": "entreprises-industrie/justice-commerciale",
+   "position": "Instaurer une taxation d'office pour les entreprises défaillantes au-dessus d'un certain seuil de chiffre d'affaires."
+  },
+  {
+   "ref": "entreprises-industrie/monnaie-change",
+   "position": "Reprendre le contrôle de la politique monétaire avec un contrôle des changes et des capitaux, en orientant la création monétaire vers le financement direct de l'appareil productif, avec des dispositifs de conversion d'actifs pour les citoyens concernés."
+  },
+  {
+   "ref": "entreprises-industrie/spatial-naval",
+   "position": "Renforcer EUTELSAT et Arianespace pour une offre satellitaire concurrente de Starlink avec couverture souveraine à très haut débit."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+Les 6 mesures sont chiffrées dans `verification/chiffrage/_travail/philippe-horizons/defense/e01.jsonl`, et le validateur ne signale aucune erreur. Cinq mesures ont une fourchette, la dissuasion est classée inestimable, et aucune des six n'est couverte par un chiffrage du candidat.
+
+| Mesure | Fourchette (Md€/an) | Méthode et confiance |
+|---|---|---|
+| 071 – Service national obligatoire | 3,6 à 6,2 | Calcul, confiance moyenne |
+| 073 – Réservistes à 250 000 | 1,2 à 2,5 | Calcul, confiance faible |
+| 074 – LPM de massification | 7,2 à 10 | Calcul, confiance faible |
+| 075 – Plan munitions | 1,3 à 2,0 | Calcul, confiance faible |
+| 076 – Drones tactiques | 0,1 à 0,3 | Calcul, confiance faible |
+| 077 – Dissuasion nucléaire | non chiffrée | Inestimable |
+
+- **071 (service national) :** le haut vient du chiffrage de la Cour des comptes (septembre 2024), 3,5 à 5 Md€ de fonctionnement par an, auxquels j'ajoute 6 Md€ d'investissement lissés sur 5 ans. Le bas vient d'un chiffrage de 2018 repris par le Sénat, 2,4 à 3,1 Md€ par an, avec le même ajout. Je n'ai pas pu ouvrir le site de la Cour des comptes. La source citée pour son chiffre est donc un article de presse (Weka). La source officielle de la ligne est le rapport du Sénat.
+- **073 (réservistes) :** le coût unitaire d'environ 6 100 € par réserviste vient de mes recherches sur le PLF 2026 (319 M€ pour environ 52 000 contrats). Je n'ai pas rouvert ce document. Le haut de fourchette double ce coût, par hypothèse, pour l'équipement et l'encadrement.
+- **074 (LPM) :** c'est un objectif d'ensemble, donné pour information, et il n'est pas additionné aux autres mesures. Le repère est l'actualisation de la LPM : 36 Md€ sur 2026-2030 pour le gouvernement, 50 Md€ dans la version du Sénat.
+- **075 (munitions) :** je compte 600 000 obus de plus (700 000 − 100 000). Le prix de 2 210 € l'obus vient d'un contrat espagnol avec Rheinmetall (208 M€ pour 94 200 obus), rapporté par la presse spécialisée. C'est un ordre de grandeur seulement.
+- **076 (drones) :** je suppose l'achat de 300 000 drones sur le quinquennat, à 2 300 à 5 000 $ pièce, avec un dollar assimilé à un euro. Ces prix viennent de la presse américaine (Military.com).
+- **077 (dissuasion) :** la dissuasion coûte déjà 7,4 Md€ en 2026 (Sénat). La préserver et la moderniser est financé par la LPM actuelle, donc l'effet net est proche de zéro. Le candidat ne dit rien du rehaussement de l'arsenal annoncé le 2 mars 2026.
+
+TERMINÉ 6 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/philippe-horizons/defense: 6/6 mesures chiffrées, 0 erreur(s)

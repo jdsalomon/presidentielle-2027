@@ -1,0 +1,22 @@
+Le travail est terminé et le validateur final passe à zéro erreur. Les fichiers sont `f01.jsonl` (6 éléments) et `f02.jsonl` (5 incohérences), dans `verification/faits/_travail/zemmour-reconquete/protection-sociale/`.
+
+**Verdicts**
+- **a010 (AME et clandestins) :** exact. L'AME est financée par le budget de l'État et réservée aux étrangers en situation irrégulière résidant en France depuis au moins trois mois.
+- **a036 (1,2 Md€ par an) :** approximatif. 1,2 Md€ correspond au plafond de crédits de 2026 (1 208,3 M€). La dépense réelle a été de 1 387 M€ en 2024.
+- **a037 (fraude à la carte Vitale) :** approximatif. Le gouvernement reconnaît l'usage abusif de cartes en surnombre. Il indique aussi qu'il n'y en a plus depuis avril 2024, et aucun montant officiel propre à la carte Vitale n'existe.
+- **003 (prestations réservées aux Français, 15 à 20 Md€) :** invérifiable. Je n'ai trouvé aucun chiffrage officiel. Les estimations indirectes sont plus basses, de l'ordre de 6 à 9 Md€, mais elles ne sont pas officielles et leurs périmètres diffèrent.
+- **004 (RSA limité à trois ans, 4,8 Md€) :** invérifiable. Les pages officielles de la Cnaf et de la DREES étaient illisibles, donc je n'ai pas pu poser de calcul.
+- **005 (fraude sociale, 2 à 3 Md€) :** invérifiable. Aucune estimation indépendante de la mesure n'existe.
+
+Pour 003, 004 et 005, l'absence de verdict chiffré vient surtout du fait que je n'ai pas pu lire ces pages officielles. Le chiffre peut être confirmé ou infirmé avec les publications Cnaf et DREES en texte intégral. Les chiffres RSA et fraude sociale que je cite dans `realite` viennent de résultats de recherche, pas d'extraits recopiés.
+
+**Incohérences trouvées**
+- **Coût de l'AME :** 1,2 Md€ dans le tract santé, 1 Md€ dans le tract pouvoir d'achat, 1,3 Md€ dans le plan Knafo.
+- **Écarts entre le tract à 80 Md€ et le plan à 140 Md€ :** subventions à 16 Md€ contre 1,3 à 2,3 Md€, aide au développement à 15 contre 14, et le regroupement ARS/Ademe/ANAH/CESE/Arcom/France Travail à 8–12 contre environ 15,5.
+- **Total du plan :** la somme des 24 lignes va de 138,4 à 145,4 Md€. Le « minimum de 140 Md€ » n'est donc pas couvert par le détail.
+- **Double comptage possible :** les mesures 3 et 4 portent en partie sur les mêmes allocataires du RSA.
+- **Site cité :** le tract renvoie à budget2026.fr, alors que le plan est hébergé sur budget2027.fr.
+
+TERMINÉ 6 éléments vérifiés, 5 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/zemmour-reconquete/protection-sociale: 6/6 éléments vérifiés, 5 incohérence(s), 0 erreur(s)

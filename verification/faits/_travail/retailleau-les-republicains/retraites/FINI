@@ -1,0 +1,28 @@
+J'ai vérifié les 52 éléments de Bruno Retailleau sur les retraites, et le validateur passe sans erreur. Le fichier f01 compte 11 lignes, alors que vous demandiez au plus 10 par fichier. Le validateur l'accepte. J'ai ajouté a457 à la fin de f01 parce que je l'avais oublié en première passe.
+
+**Limites de la vérification**
+- Beaucoup de sources officielles sont des PDF illisibles par l'outil (COR, ERAFP, Insee, Cour des comptes). Certains extraits viennent donc de pages HTML ou de sites qui reprennent ces documents, et non du texte officiel.
+- L'OCDE m'a renvoyé une erreur 403. Son extrait (Italie 33,0 %, France 27,8 %) vient d'un résumé de recherche, pas de la page.
+- Aucun verdict `faux`, `surestime` ou `sous-estime` ne repose sur ces extraits seuls : chacun s'appuie sur au moins un calcul que j'ai refait.
+
+**Résultats principaux**
+- **a063 (faux)** : l'emploi des 60-64 ans est d'environ 44 % en 2025 et la moyenne UE d'environ 55 %, non 36 % et 60 %. Le chiffre UE vient d'une analyse de la Dares reprise par un site tiers.
+- **a010 et a494 (trompeur)** : le déficit du système mesuré par le COR est d'environ 5 Md€ en 2025. Les 40 Md€ reposent sur une convention que la Cour des comptes réfute.
+- **a496** : « record mondial » des cotisations est contredit par l'OCDE, qui place l'Italie (33,0 %) et la Tchéquie (31,3 %) devant la France (27,8 %).
+- **a498 (trompeur)** : le lien avec l'espérance de vie de la loi Fillon portait sur la durée d'assurance, et il a été appliqué.
+- **c019 (surestime) et 025 (surestime)** : 7,5 Md€ de produits financiers en 2032 supposent environ 178 Md€ de réserves au rendement de 4,2 %. Les 4,3 Md€ de la RAFP doublée représentent presque le double des 2,25 Md€ de cotisations RAFP 2024.
+- **Sept éléments invérifiables** : a066, a455, a673, c021, c022, c213 et c297. Les lignes 027 et 028 reprennent les mêmes chiffres que c022 et c021 et sont aussi invérifiables.
+
+**Incohérences et omission**
+J'ai relevé 8 incohérences et 1 omission :
+- 12,0 Md€ contre 9 Md€ pour la même réforme des âges.
+- Des écarts internes sur les gains de l'exonération des cotisations (450 contre 400 € par mois, 13 % contre 14 %).
+- 1,6 contre 1,7 cotisant par retraité.
+- « Aucune cotisation nouvelle » contre la cotisation de 1 %.
+- Les 30 Md€ de baisse de cotisations possiblement comptés deux fois.
+- La fiche « 42 Md€ » ne couvre pas le manque de 40 Md€ : 17,8 Md€ viennent de la capitalisation, qui ne réduit pas le déficit, et les économies de dépenses n'atteignent que 24,2 Md€.
+- La suppression du forfait social n'apparaît dans aucun chiffrage.
+
+TERMINÉ 52 éléments vérifiés, 9 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/retailleau-les-republicains/retraites: 52/52 éléments vérifiés, 9 incohérence(s), 0 erreur(s)

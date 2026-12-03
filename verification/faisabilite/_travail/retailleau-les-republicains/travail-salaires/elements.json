@@ -1,0 +1,93 @@
+{
+ "unite": "retailleau-les-republicains/travail-salaires",
+ "a_examiner": [
+  {
+   "ref": "travail-salaires/emplois",
+   "position": "Réduire les dépenses d'emploi et jeunesse (contrats aidés, service civique, SNU) : 1,0 Md€ d'économies."
+  },
+  {
+   "ref": "travail-salaires/apprentissage-jeunes",
+   "position": "Réorienter les aides vers les niveaux Bac+2 et infra, financer l'apprentissage sur ses résultats, apprentissage dès quatorze ans, lycées professionnels confiés aux Régions, aucun revenu public avant 25 ans sans formation, travail ou service, pré-apprentissage obligatoire."
+  },
+  {
+   "ref": "travail-salaires/cotisations",
+   "position": "Restituer 30 Md€ (15 Md€ aux salariés, 15 Md€ aux entreprises), seuil « zéro cotisation » à 1 623 heures par an, allègement de plus de 25 Md€ du coût du travail, exonérations pour seniors ayant leurs trimestres."
+  },
+  {
+   "ref": "travail-salaires/formation",
+   "position": "Former plusieurs millions d'actifs à l'IA en deux ans (socle de 20 h, CPF cofinancé à 20 % par l'employeur), tripler l'effort de formation des actifs en transition, réduire la dépense de formation (6 Md€ d'économies), gouvernance partagée de France Compétences."
+  },
+  {
+   "ref": "travail-salaires/fp-salaires",
+   "position": "Aligner le début de carrière des professeurs sur la moyenne européenne (+135 € nets) et combler la moitié de l'écart en cœur de carrière (+300 € nets), sur le traitement, sans impôt nouveau (3 Md€ par an) ; revoir les primes, indemnité pour postes difficiles, contrats de mission, employeur unique pour les AESH, revalorisation de la petite enfance."
+  },
+  {
+   "ref": "travail-salaires/hausse-salaires",
+   "position": "Restituer les 30 Md€ d'économies chômage-solidarité (15 Md€ aux salariés, 15 Md€ aux employeurs) et réduire les cotisations salariales dès le premier euro (15 Md€), soit environ 500 € nets par an au salaire médian."
+  },
+  {
+   "ref": "travail-salaires/duree",
+   "position": "1 623 heures effectives dans la fonction publique ; seuil « zéro cotisation » à 1 623 heures par an avec annualisation du temps de travail ; vacances scolaires ramenées de seize à quatorze semaines."
+  },
+  {
+   "ref": "travail-salaires/code-travail",
+   "position": "Code du travail refondé sur 50 principes fondamentaux, supplétif en dehors du socle, accord collectif prioritaire ; supprimer le principe de non-régression, seuil de 50 à 100 salariés, obligation de moyens, branche recentrée, juge recentré, inspection du travail qui accompagne avant de sanctionner."
+  },
+  {
+   "ref": "travail-salaires/conges",
+   "position": "Étendre le congé de naissance jusqu'aux six mois de l'enfant, facultatif, ouvert à l'un ou l'autre parent, indemnisé à 70 % de la rémunération (plafond Sécurité sociale), environ 700 M€."
+  },
+  {
+   "ref": "travail-salaires/precarite",
+   "position": "Instaurer la flagrance sociale et des groupes d'intervention contre le travail dissimulé, en encaissant la moitié des redressements."
+  },
+  {
+   "ref": "travail-salaires/democratie-entreprise",
+   "position": "Relever à 50 salariés le seuil du CSE (suppression du CSE « réduit » des 11-49), supprimer la BDESE sous 250 salariés, dès le lendemain de l'élection."
+  },
+  {
+   "ref": "travail-salaires/sante-securite",
+   "position": "Transformer l'obligation de sécurité de résultat en obligation de moyens ; inspection du travail qui conseille avant de sanctionner."
+  },
+  {
+   "ref": "travail-salaires/chomage",
+   "position": "Appliquer les règles de juin 2024 (15 mois max), limiter à six mois l'indemnisation après rupture conventionnelle, suspendre l'indemnité au troisième refus d'offre raisonnable, plafonner et rendre dégressive l'allocation, revenu d'incitation à l'activité fusionnant RSA, prime d'activité et ASS avec 15 h d'activité."
+  },
+  {
+   "ref": "travail-salaires/immigration",
+   "position": "Limiter l'immigration de travail aux talents et saisonniers avec un système à points, titres temporaires, fermer les régularisations par le travail, aucun visa sans proposer d'abord le poste aux jeunes présents, sanctions aggravées contre les employeurs de clandestins, suspendre les accords bilatéraux avec les États défaillants."
+  },
+  {
+   "ref": "travail-salaires/penibilite-retraite",
+   "position": "Pénibilité traitée branche par branche à partir de 63 ans avec l'enveloppe des carrières longues ; exonérations de cotisations pour seniors ayant tous leurs trimestres, cumul emploi-retraite rénové, majoration de 5 % par année travaillée après 65 ans."
+  },
+  {
+   "ref": "travail-salaires/numerique-ia",
+   "position": "Former plusieurs millions d'actifs à l'IA en deux ans (socle de 20 h, 1,5 Md€ sur cinq ans), Observatoire de l'emploi face à l'IA."
+  },
+  {
+   "ref": "travail-salaires/partage-valeur",
+   "position": "Flécher par défaut intéressement et participation vers la capitalisation retraite, supprimer le forfait social (en le maintenant à 20 % sur la participation légale obligatoire) ; supprimer la contribution patronale sur actions gratuites, BSPCE et stock-options."
+  },
+  {
+   "ref": "travail-salaires/heures-sup",
+   "position": "Seuil « zéro cotisation » à 1 623 h/an : heures au-delà exonérées de toutes cotisations (seule la CSG-CRDS reste due), exonération d'IR des heures supplémentaires maintenue."
+  },
+  {
+   "ref": "travail-salaires/horaires",
+   "position": "Supprimer le minimum légal de 24 h hebdomadaires de temps partiel, sauf accord collectif."
+  },
+  {
+   "ref": "travail-salaires/plateformes",
+   "position": "Statut de co-entrepreneur (quasi-EURL, organisation libre, stock-options, assurance chômage d'indépendant portable) pour les dirigeants salariés au-delà de 100 000 € bruts annuels."
+  },
+  {
+   "ref": "travail-salaires/arrets-maladie",
+   "position": "Trois jours de carence dans la fonction publique (3 Md€), un jour de carence d'ordre public dans le privé, non rachetable (0,6 Md€)."
+  },
+  {
+   "ref": "travail-salaires/revenus-sociaux",
+   "position": "Revenu d'incitation à l'activité (socle 300 €, 250 € avec 15 h d'activité) fusionnant RSA, prime d'activité et ASS ; aucun revenu public avant 25 ans sans formation, travail ou service ; Compte social unique ; plafond des aides à 70 % du SMIC net par adulte ; Revenu familial conditionné à cinq ans d'activité."
+  }
+ ]
+}

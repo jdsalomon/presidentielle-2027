@@ -1,0 +1,14 @@
+Les trois éléments sont vérifiés et le validateur final ne signale aucune erreur.
+
+- **a033** (si l'Ukraine tombe, Poutine attaquera la Pologne, les pays baltes puis la France) : `invérifiable`. C'est une prévision sur les intentions russes. Les évaluations de renseignement parlent d'une opération limitée contre un État de l'OTAN d'ici 2029, sans lien établi avec la chute de l'Ukraine. Mon seul extrait vient d'un article de presse (L'Express, repris par Orange).
+- **a037** (la Chine produit trop, inonde les marchés et domine les technologies d'avenir) : `approximatif`. Les surcapacités et la poussée des exportations sont étayées : excédent d'environ 1 190 Md$ en 2025, et exportations vers l'Europe en hausse de 27,8 % début 2026. La domination de toutes les technologies d'avenir est une généralisation. Les PDF du HCSP et du Sénat étaient illisibles, donc l'extrait recopié vient seulement du Grand Continent. Le point sur les technologies n'a pas de source officielle.
+- **a038** (les États-Unis ont réactivé la guerre commerciale) : `exact`. Le taux effectif des droits de douane américains est passé de 1,4 % en 2017 à 9,7 % en septembre 2025 (Banque de France). La part du commerce mondial aux conditions de la nation la plus favorisée est de 72 % fin juillet 2026, contre 80 % début 2025 (OMC).
+
+J'ai relevé trois points dans le chiffrage d'ensemble (a071), listés dans f02.jsonl :
+- **Omission :** le réarmement et les investissements européens annoncés dans « Frontières » n'ont aucun montant dans le chiffrage d'ensemble.
+- **Incohérence :** les taxes à l'importation sur les produits chinois sont de nouveaux prélèvements, alors que l'engagement est « aucun impôt n'augmente ».
+- **Incohérence :** l'« année blanche » peut augmenter l'impôt sur le revenu si elle gèle le barème, alors que les économies sont censées remplacer les impôts. Le document ne dit pas si elle porte sur le barème.
+
+TERMINÉ 3 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/europe-international: 3/3 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

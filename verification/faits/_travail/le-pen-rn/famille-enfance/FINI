@@ -1,0 +1,17 @@
+Les trois éléments sont vérifiés et le validateur donne zéro erreur. Les fichiers sont `f01.jsonl` (les trois éléments) et `f02.jsonl` (les incohérences et omissions).
+
+- **le-pen-rn-c002 (priorité nationale et dépense sociale) :** `invérifiable`. Le programme ne chiffre aucune économie et je n'ai trouvé aucune estimation officielle.
+- **le-pen-rn-172 (part fiscale pleine dès le deuxième enfant, 2,86 Md€) :** `sous-estime`. L'Institut Montaigne chiffre la même mesure à 3,4 Md€ en 2024, avec le modèle LexImpact, soit environ 0,54 Md€ de plus.
+- **le-pen-rn-173 (demi-part pour les veuves et veufs, 1 Md€) :** `invérifiable`. Je n'ai trouvé aucune estimation officielle d'une généralisation à tous les veufs et veuves. Le PDF de la revue IGF/IGAS de juin 2026 était illisible, donc je n'ai pas pu en recopier d'extrait. Un résumé de recherche donne moins de 100 M€ pour la demi-part existante, qui concerne un périmètre plus étroit.
+
+Pour les deux chiffrages du contre-budget, j'ai relu les lignes du tableau annexe du corpus : 2,860 et 1,000 correspondent bien aux lignes « part fiscale pleine » et « demi-part ». Les PDF de la Cour des comptes et de l'IGF n'ont pas été extraits par WebFetch. Le seul extrait recopié vient de la page de l'Institut Montaigne.
+
+J'ai relevé 4 incohérences ou omissions :
+- **Total des dépenses et recettes :** le détail des baisses de dépenses et hausses de recettes fait 88,42 Md€, contre 88,274 Md€ annoncés dans le tableau annexe. L'écart est d'environ 0,15 Md€.
+- **Total des baisses de recettes et hausses de dépenses :** le détail fait 52,798 Md€, contre 52,674 Md€ annoncés. L'écart est d'environ 0,12 Md€.
+- **Poste de 4 Md€ de « besoin de financement » :** il est compté parmi les 57 Md€ de baisses de dépenses, mais c'est un poste d'ajustement, pas une économie identifiée.
+- **Omission :** aucun document ne relie l'économie attendue de la priorité nationale sur les prestations familiales aux coûts familiaux de 2,86 Md€ et 1 Md€.
+
+TERMINÉ 3 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/le-pen-rn/famille-enfance: 3/3 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

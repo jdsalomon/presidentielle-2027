@@ -1,0 +1,22 @@
+Les 6 éléments sont vérifiés et le validateur ne signale aucune erreur. Les fichiers `f01.jsonl` (6 lignes) et `f02.jsonl` (2 incohérences) sont dans `verification/faits/_travail/retailleau-les-republicains/territoires-ruralite/`.
+
+| Élément | Verdict | Point principal |
+|---|---|---|
+| a049 | faux | 335 Md€ exact (335,5 Md€ en 2025). Le déficit local est d'environ 0,5 point de PIB, pas 2,2. Le 151 Md€ date du PLF 2025 (155 à 156 Md€ ensuite). |
+| a050 | invérifiable | Le rapport OFGL 2026 n'a pas pu être lu, donc ni les 90 Md€ ni les 4 % par an ne sont confirmés. |
+| a051 | approximatif | Aucune estimation indépendante. Le chiffre revient à ralentir la croissance à environ 2,4 % par an au lieu de 4 %. |
+| a394 | approximatif | Les chiffres 90 % et 73 % correspondent au rapport, mais le libellé de la source est « n'ont pas expérimenté et ne prévoient rien en 2026 », pas « aucun projet ». |
+| a550 | approximatif | Le constat des trois quarts de quartiers à impact nul est conforme. Mais l'effet est significatif dans le quart le plus démoli, et l'étude porte sur 497 quartiers, pas « près de mille ». |
+| 063 | approximatif | Aucun chiffrage indépendant. Les 2 232 collectivités ne sont confirmées par aucune source. |
+
+Les deux incohérences :
+- **Trajectoire (a687 / a014) :** les lignes 56, 32 et 8 Md€ totalisent 96 Md€, soit 50 Md€ de moins que les 146 Md€ annoncés. Le détail est peut-être dans d'autres fiches, que je n'ai pas rapprochées.
+- **Assiette (a049, a051, 063) :** le titre « 10 Md€ sur 335 Md€ » rapporte l'économie à toutes les dépenses locales. La mesure ne vise que le fonctionnement hors personnel, plus de 90 Md€ selon la fiche, soit une assiette environ quatre fois plus étroite.
+
+Limites de la vérification :
+- **Cour des comptes :** son site était inaccessible (connexion refusée), donc je n'ai pas pu ouvrir le rapport cité en a049. Le verdict « faux » repose sur l'Insee et Fipeco. Une autre définition du déficit n'est pas exclue.
+- **PDF illisibles :** plusieurs PDF officiels (OFGL, rapport IGF-IGAS-IGA) n'ont pas pu être lus. Pour a394, les chiffres viennent de comptes rendus et l'extrait recopié est partiel.
+
+TERMINÉ 6 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/retailleau-les-republicains/territoires-ruralite: 6/6 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

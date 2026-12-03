@@ -1,0 +1,41 @@
+{
+ "unite": "tinland-republique-citoyenne/enseignement-superieur-recherche",
+ "a_examiner": [
+  {
+   "ref": "enseignement-superieur-recherche/bourses-revenu",
+   "position": "Bourses gratifiantes pour les étudiants passionnés de science et d'espace afin qu'ils restent en France après leur doctorat."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/droits-inscription",
+   "position": "Éducation ouverte à tous et totalement gratuite, du primaire à l'université."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/recherche-sante",
+   "position": "Combat contre autisme, cancer, sida et Alzheimer, centre de recherche sur l'huile de chanvre thérapeutique, reconnaissance et recherche sur la maladie de Lyme."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/carrieres-personnels",
+   "position": "Doublement des salaires minimums dans les services publics dont la recherche et l'éducation; agrégation à l'université pour la Corse."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/energie-nucleaire",
+   "position": "Centres de recherche modernes pour trouver une énergie alternative aux fossiles et au nucléaire, horizon 2050."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/accueil-talents",
+   "position": "Bourses gratifiantes pour inciter les étudiants passionnés de science et d'espace à rester en France après le doctorat."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/organisation-cursus",
+   "position": "Priorité à l'information et à l'éducation scientifiques, astronomiques et spatiales à tous les niveaux."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/espace-mer",
+   "position": "Politique spatiale française avec centres de recherche de pointe, colonisation de la Lune et de Mars, propulseurs nouvelle génération, plan de défense spatiale et centre de recherche de vie intelligente extraterrestre."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/experimentation-animale",
+   "position": "Mettre fin aux expérimentations animales."
+  }
+ ]
+}

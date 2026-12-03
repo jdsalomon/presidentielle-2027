@@ -1,0 +1,18 @@
+Les 4 éléments sont vérifiés, 4 incohérences ou omissions sont relevées, et le validateur ne signale aucune erreur.
+
+- **a007 (792 agences, dont 434 opérateurs) : invérifiable.** Le chiffre de 434 opérateurs est exact (loi de finances 2025, 431 prévus en 2026). Je n'ai trouvé aucun décompte officiel qui donne 792. Le Sénat compte 103 agences, 434 opérateurs et 317 organismes consultatifs, soit 854 au total.
+- **a024 (469 000 départs, 10 à 40 Mds€) : approximatif.** La DGAFP compte 144 000 départs par an en 2025. Les 469 000 départs représentent donc environ trois ans, sans horizon précisé, et incluent les versants territorial et hospitalier. Ceux-ci sont hors du budget de l'État.
+- **c004 (chiffrage 10 à 40 Mds€) : surestime.** La Cour des comptes (2015) estime le non-remplacement d'un départ sur deux à environ 750 M€ par an. Cela donne de l'ordre de 12 à 15 Mds€ pour 469 000 postes. La borne basse est cohérente avec ce calcul. La borne haute de 40 Mds€ suppose environ 85 000 € d'économie par poste, soit 2,5 à 3,5 fois le rendement observé par la Cour.
+- **107 (mesure de non-remplacement) : surestime.** Même raisonnement. Le non-remplacement serait ciblé selon les ministères, donc inférieur à 100 %, ce qui réduit encore l'économie.
+
+Les références chiffrées de la Cour des comptes datent de 2015 et n'ont pas été actualisées. Les PDF de la DGAFP étaient illisibles, j'ai donc repris le chiffre de 144 000 départs sur la page publique de la DGAFP.
+
+Incohérences et omissions (fichier f02) :
+1. L'AME est à 1,3 Md puis 1,2 Md, et l'AFD à 13,7 Mds puis 13 Mds, selon l'endroit du document. La mesure passe aussi de « réduire » à « supprimer ».
+2. Les économies listées (200 Mds de subventions aux entreprises, 40 Mds d'immigration illégale, 10 à 40 Mds de non-remplacement, etc.) atteignent ou dépassent les 300 Mds du budget de l'État annoncé.
+3. Les recettes sont données sans total (152 Mds chiffrés sur 570 Mds de budgets), avec plusieurs postes non chiffrés.
+4. Omission : les baisses d'impôts et de cotisations annoncées, les droits de succession et le retour aux 39 heures ne sont pas chiffrés.
+
+TERMINÉ 4 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/collovati-le-peuple-francais/etat-services-publics: 4/4 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

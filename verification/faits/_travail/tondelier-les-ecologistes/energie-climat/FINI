@@ -1,0 +1,20 @@
+Les 12 éléments sont vérifiés. Le validateur final passe à zéro erreur. Les lignes sont dans `f01.jsonl` (10 éléments) et `f02.jsonl` (2 éléments et l'omission).
+
+| Verdict | Éléments |
+|---|---|
+| exact | a004 |
+| approximatif | a008, a009, a010, a011 |
+| trompeur | a018 |
+| invérifiable | a006, a019, a020, c001, c002, c004 |
+
+- **a004 :** « sept limites sur neuf » est exact d'après le Stockholm Resilience Centre (2025). Le rapport du Club de Rome de 1972, cité par le candidat, ne porte pas ce décompte, donc la source citée est marquée `deformee`.
+- **a018 :** les chiffres +2,7 °C en 2050 et +4 °C en 2100 sont ceux de la trajectoire officielle (TRACC). Elle repose sur un réchauffement mondial de +3 °C en 2100, ce qui est au-delà de l'accord de Paris et non son respect, comme le dit le programme.
+- **a019 :** les pages officielles n'ont pas pu être ouvertes (PDF illisible, erreur 503). Je n'ai donc pas d'extrait à recopier et je n'ai pas tranché.
+- **Pages non consultées directement :** le PDF de RTE (illisible) et la page Eurostat (inaccessible). Pour a008, a010 et a011, je m'appuie donc sur des relais : Toute l'Europe, France 24 et la Sfen. Ces trois verdicts sont tous `approximatif`, qui n'exige pas de source officielle.
+- **a020 :** le chiffre « 10 à 20 % » ne correspond à aucune publication trouvée. Les données de France Assureurs portent sur d'autres périodes et d'autres grandeurs.
+- **Chiffrages (c001, c002, c004) :** les trois sont `invérifiable` faute de montant, d'assiette ou de taux dans le programme.
+- **Omission signalée :** ces trois mesures n'ont aucun montant chiffré, alors que le programme prévoit une sortie du nucléaire sur une vingtaine d'années. Seul le plan d'adaptation (7 Md€ par an d'ici 2032) est chiffré.
+
+TERMINÉ 12 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/tondelier-les-ecologistes/energie-climat: 12/12 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

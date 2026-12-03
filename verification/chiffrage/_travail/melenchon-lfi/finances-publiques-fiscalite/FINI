@@ -1,0 +1,10 @@
+Les 16 mesures ont une ligne et la validation finale passe sans erreur.
+
+- **Reprise :** j'ai ajouté `operation_financiere` aux 15 lignes de `e01.jsonl` et `e02.jsonl`. J'ai mis `true` pour la socialisation des banques de détail (264), qui serait une prise de participation, et `false` ailleurs.
+- **Mesure 034 :** elle est dans `e03.jsonl`. Je ne compte que l'ISF sous 100 M€, entre 1 et 5 Md€ de recettes par an. Le repère est un rendement de l'ISF de 4,2 Md€ en 2017 (rapport du Sénat). La taxe Zucman (15 Md€) est déjà chiffrée par le candidat. Je ne chiffre pas le volet climatique, faute d'assiette et de taux dans le programme. Confiance faible.
+- **Mesures avec une fourchette (8) :** 117, 237, 238, 240, 277, 411, 868 et 034.
+- **Mesures déclarées inestimables (8) :** 032, 120, 239, 247, 264, 266, 896 et 1113. Il manque dans chaque cas un barème, une assiette ou le montant passant par le budget de l'État. La 1113 est de plus marquée `objectif_global`.
+
+TERMINÉ 16 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/melenchon-lfi/finances-publiques-fiscalite: 16/16 mesures chiffrées, 0 erreur(s)

@@ -1,0 +1,16 @@
+J'ai vérifié les deux éléments sur l'école, et le validateur final ne signale aucune erreur.
+
+- **a007 (« effondrement du niveau », document de 2024)** : approximatif. Le niveau a bien baissé : à PISA 2022, la France perd 21 points en maths et 19 en lecture depuis 2018. Mais à PISA 2022, la France reste proche de la moyenne OCDE, et les scores de PIRLS 2021 (CM1, lecture) sont stables. TIMSS 2023 (CM1, maths et sciences) montre aussi une stabilité depuis 2019. Les données ne permettent pas d'attribuer la baisse à la « déconstruction » par les gouvernements successifs.
+- **a060 (« effondré dans l'ensemble des classements »)** : trompeur. Les classements divergent : proche de la moyenne à PISA, sous la moyenne européenne à PIRLS et à TIMSS. La dépense d'éducation est de 189,9 Md€ en 2023, soit 6,7 % du PIB, et elle recule de 0,5 % en volume.
+
+**Limites de la vérification :** plusieurs sites ont refusé l'accès (403 ou PDF illisibles), dont l'OCDE et le ministère. Pour PISA et TIMSS, j'ai donc recopié les extraits depuis le Café pédagogique, qui reprend les chiffres officiels, et non depuis la source primaire. Les extraits PIRLS (IH2EF) et dépense d'éducation (INSEE) viennent de pages officielles.
+
+**Incohérences et omission (f02.jsonl), tirées des éléments de chiffrage d'ensemble :**
+- **Impôts (a066 et a068) :** le contre-budget annonce 20 Md€ de baisses d'impôts d'un côté et 45 Md€ de l'autre, sans expliquer le passage de l'un à l'autre.
+- **Totaux du contre-budget (a067 à a073) :** les lignes détaillées s'écartent des totaux de moins de 0,2 Md€. Les baisses de dépenses font 57,4 Md€ pour 57 annoncés, et le tableau annexe donne 88,274 Md€ alors que la somme des lignes est de 88,42 Md€. Le solde de 35,6 Md€ tient.
+- **Livret entreprise et contre-budget (a041 et a066) :** la baisse de 46 à 40 % du PIB représente 6 points de PIB. Le contre-budget 2026 dégage environ 1,2 % du PIB (36 Md€) et n'a pas la même répartition.
+- **Omission :** la décomposition du contre-budget ne contient aucune ligne éducation identifiable.
+
+TERMINÉ 2 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/le-pen-rn/ecole: 2/2 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

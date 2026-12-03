@@ -1,0 +1,81 @@
+{
+ "unite": "glucksmann-place-publique-ps/enseignement-superieur-recherche",
+ "a_examiner": [
+  {
+   "ref": "enseignement-superieur-recherche/selection-parcoursup",
+   "position": "Repenser en profondeur Parcoursup par une concertation avec parents, étudiants, universités et acteurs de l'éducation."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/budget-esr",
+   "position": "Bilan de l'autonomie des universités pour un financement renforcé et durable, meilleure rémunération des chercheurs, et doublement du budget d'Horizon Europe."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/bourses-revenu",
+   "position": "Capital formation universel activable à tout moment de la vie et aide nationale pour les frais d'éloignement."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/formation-sante",
+   "position": "Former localement en incluant hôpitaux non universitaires et centres de soins dans le parcours de formation."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/recherche-sante",
+   "position": "Faire de la prévention et de la recherche une priorité face aux cancers, maladies cardiovasculaires et diabète."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/cir",
+   "position": "Refonder le CIR en le plafonnant pour les grands groupes et en le recentrant sur PME, ETI industrielles et jeunes entreprises innovantes."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/pilotage-recherche",
+   "position": "En finir avec les appels à projets court-termistes et instaurer un financement durable garantissant l'autonomie des laboratoires."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/carrieres-personnels",
+   "position": "Garantir une recherche libre et mieux rémunérer chercheurs, ingénieurs et techniciens de la recherche publique."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/energie-nucleaire",
+   "position": "Renforcer la recherche et l'innovation sur le traitement des déchets et le réemploi des matières."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/ia-numerique",
+   "position": "Accélérateur de financement des innovations de rupture dont une IA sûre dès sa conception, et campus international de l'IA."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/accueil-talents",
+   "position": "Programme « France Libertés » : visas et bourses pour chercheurs menacés, hébergement sécurisé de leurs données."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/formation-continue",
+   "position": "Capital formation universel, allocation activable à tout moment de la vie."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/maillage-territorial",
+   "position": "Aide nationale pour les frais d'éloignement et formations délocalisées."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/experimentation-animale",
+   "position": "Travailler à réduire et encadrer l'utilisation d'animaux dans la recherche."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/orientation",
+   "position": "Renforcer l'accompagnement personnalisé à l'orientation des élèves en amont."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/gouvernance-universites",
+   "position": "Grand bilan de l'autonomie des universités pour proposer un modèle de financement renforcé, durable et lisible."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/enseignement-prive",
+   "position": "Mieux encadrer le privé lucratif : transparence des financements, contrôle pédagogique renforcé, aides publiques conditionnées."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/immobilier",
+   "position": "Rénover bâtiments et campus, priorité à l'efficacité énergétique et à la biodiversité."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/ecoles-art",
+   "position": "Renforcer l'éducation aux arts et les écoles supérieures d'art, d'architecture et de formation professionnelle."
+  }
+ ]
+}

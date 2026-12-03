@@ -1,0 +1,22 @@
+Les 20 éléments sont vérifiés et le validateur final passe sans erreur. Plusieurs pages n'ont pas pu être ouvertes (rapports de la Cour des comptes et de l'IGAS, page DREES en 404, PDF du CAE et de la CCSS). Dix éléments restent donc « invérifiable », dont les laboratoires, le plan cancer et la dette de la Sécurité sociale. Le Sénat et le Quotidien du Médecin donnent les extraits de la T2A et des lits. Les chiffres de la Cour des comptes et de l'IGAS (laboratoires, plan cancer, dette) sont repris des résultats de recherche, sans extrait recopié. Pour le cannabis, le chiffre du CAE vient de Public Sénat, pas du CAE directement.
+
+Les fichiers `f01.jsonl`, `f02.jsonl` et `f03.jsonl` sont dans `verification/faits/_travail/tinland-republique-citoyenne/sante/`.
+
+**Verdicts**
+- **Exact (2) :** les 3 400 lits supprimés en 2019 (a085) et La Leche League France (c016).
+- **Trompeur (1) :** les cancers (a054). Le chiffre de 2012 est bon (355 000), mais celui de 1980 est de 170 000, pas 150 000. La hausse tient surtout à la croissance et au vieillissement de la population, et aucune part n'est attribuée aux polluants.
+- **Faux (1) :** le « seul but » de la loi Touraine (a086). Son texte porte sur la prévention, les parcours de santé, l'innovation et la démocratie sanitaire.
+- **Approximatif (6) :**
+  - T2A (a087) : l'origine est exacte, l'effet « au détriment du malade » est un jugement.
+  - Dépistages (a088) : la réserve sur le PSA correspond à la HAS (2013), mais la source citée, Duffy et Paci, est introuvable et semble conclure autrement pour le sein.
+  - Cannabis (a091, c024, 341) : le CAE donne 2 à 2,8 Md€ par an, pour une légalisation encadrée et non une dépénalisation thérapeutique.
+- **Invérifiable (10) :** les 2 Md€ des laboratoires (a084, c015, 298), les conflits d'intérêts et les lobbies (a089, a090), les principes généraux (a093, a106, a112), le plan cancer (a107), la dette de la Sécurité sociale (c018) et la référence Duffy/Paci (c017).
+
+**Incohérences et omissions (3) :**
+- Le cannabis est chiffré « un à deux milliards » sur la page santé, mais « plus de 2 Md€ » ailleurs.
+- La mesure parle d'usage thérapeutique, alors que les recettes supposent un marché régulé plus large.
+- Le remboursement total de la dette de la Sécurité sociale (environ 157,5 Md€) n'est pas financé par les seules recettes chiffrées, soit 2 Md€ (laboratoires) et 1 à 2 Md€ (cannabis).
+
+TERMINÉ 20 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/tinland-republique-citoyenne/sante: 20/20 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

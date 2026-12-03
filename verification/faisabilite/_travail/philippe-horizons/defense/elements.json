@@ -1,0 +1,49 @@
+{
+ "unite": "philippe-horizons/defense",
+ "a_examiner": [
+  {
+   "ref": "defense/production-armement-souverain",
+   "position": "Grand plan munitions : dépasser les 100 000 obus par an pour atteindre l'échelle des 700 000 de l'Allemagne."
+  },
+  {
+   "ref": "defense/service-national",
+   "position": "Rétablir un service national obligatoire avec option militaire ou civile, incluant un volet environnemental."
+  },
+  {
+   "ref": "defense/otan",
+   "position": "Affirme que l'Ukraine a vocation à intégrer l'OTAN et à être arrimée à l'Union européenne."
+  },
+  {
+   "ref": "defense/dissuasion-maintien",
+   "position": "Préserver et moderniser la dissuasion nucléaire, clé de voûte de la défense."
+  },
+  {
+   "ref": "defense/drones-robotique-ia-militaire",
+   "position": "Massifier production et achats de drones tactiques sur le modèle américain de 300 000 drones."
+  },
+  {
+   "ref": "defense/ukraine",
+   "position": "Soutenir pleinement l'Ukraine financièrement et opérationnellement ; l'Ukraine a vocation à rejoindre l'OTAN et l'UE."
+  },
+  {
+   "ref": "defense/reserve-garde-nationale",
+   "position": "Porter les réservistes de 45 000 à 250 000."
+  },
+  {
+   "ref": "defense/marine-espaces-maritimes",
+   "position": "Doubler le nombre de navires aux Antilles, et de même dans le Pacifique et l'océan Indien."
+  },
+  {
+   "ref": "defense/livre-blanc-lpm",
+   "position": "Adopter une loi de programmation militaire de massification : plus de soldats, de réservistes et d'armements."
+  },
+  {
+   "ref": "defense/preference-europeenne-achats",
+   "position": "Acheter des armements « made in Europe » ; obtenir qu'au moins 1 % de la richesse nationale des pays de l'UE aille à des équipements européens."
+  },
+  {
+   "ref": "defense/flotte-bombardiers-eau",
+   "position": "Construire en France un Canadair français pour protéger des incendies."
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "unite": "legendre-a-nous-maintenant/environnement-biodiversite",
+ "a_examiner": [
+  {
+   "ref": "environnement-biodiversite/pesticides",
+   "position": "Faire de la France l'exemple à suivre dans la réduction des produits phytosanitaires."
+  },
+  {
+   "ref": "environnement-biodiversite/zan",
+   "position": "Faire de la France l'exemple à suivre dans la reforestation et la dé-bétonisation."
+  },
+  {
+   "ref": "environnement-biodiversite/forets",
+   "position": "Faire de la France l'exemple à suivre dans la reforestation et la dé-bétonisation."
+  },
+  {
+   "ref": "environnement-biodiversite/plastique-consigne",
+   "position": "Généraliser la consigne des bouteilles en verre et éliminer progressivement produits jetables et emballages non essentiels."
+  },
+  {
+   "ref": "environnement-biodiversite/reemploi-reparation",
+   "position": "Développer recyclage, réparation et réutilisation, fabriquer des biens durables et mettre fin à l'obsolescence programmée par des durées de garantie."
+  },
+  {
+   "ref": "environnement-biodiversite/rep-ecoconception",
+   "position": "Obliger la grande distribution et les multinationales de l'alimentaire à s'engager dans les 5R (refuser, réduire, réparer, réutiliser, recycler)."
+  },
+  {
+   "ref": "environnement-biodiversite/dechets-traitement",
+   "position": "Obliger la grande distribution et les multinationales de l'alimentaire à s'engager dans les 5R."
+  },
+  {
+   "ref": "environnement-biodiversite/education-env",
+   "position": "Mettre au programme l'apprentissage d'une alimentation saine, de la lutte contre les addictions et du respect de la nature."
+  }
+ ]
+}

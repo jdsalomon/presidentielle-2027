@@ -1,0 +1,17 @@
+Le validateur donne zéro erreur sur les 8 lignes de `e01.jsonl`, mais seules 3 mesures ont un montant. Les 5 autres sont classées `inestimable`.
+
+| Mesure | Montant (Md€/an) | Méthode et base |
+|---|---|---|
+| 204 (rétention à 24 mois, plus de CRA) | coût de 0,4 à 1,1 | Calcul : 602 € par jour et par place (Cour des comptes, 2024) et 1 959 places (Sénat, PLF 2026). Je suppose 2 000 à 5 000 places en plus ; le coût de construction n'est pas compté. |
+| 209 (expulsions systématiques) | coût de 0,02 à 0,3 | Calcul : 4 414 € par éloignement forcé et environ 16 200 € avec la rétention (Cour des comptes). Je suppose 5 000 à 20 000 éloignements en plus, faute de donnée officielle sur le nombre de personnes concernées. |
+| 210 (prestations sociales après cinq ans de résidence) | économie de 0,3 à 2,5 | Estimation indépendante : l'Institut Montaigne chiffre à 2,5 Md€ une mesure voisine sur le programme Le Pen de 2022, retenue comme borne haute. La borne basse est mon ordre de grandeur. |
+
+La censure de la condition de cinq ans par le Conseil constitutionnel n'est pas prise en compte dans la mesure 210. De même, la durée de 24 mois de la mesure 204 dépasse le maximum de 18 mois de la directive européenne « retour » : l'effet juridique n'est pas intégré.
+
+Les mesures 198, 199, 201, 212 et 213 sont `inestimable`, car le programme ne précise ni volumes, ni seuils, ni dispositif. La 201 est marquée comme recoupant la 199.
+
+Les trois montants sont à confiance faible, car leurs hypothèses de volume sont fortes. Il manque un extrait officiel sur la mesure 210.
+
+TERMINÉ 3 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/lisnard-nouvelle-energie/immigration: 8/8 mesures chiffrées, 0 erreur(s)

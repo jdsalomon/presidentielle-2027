@@ -1,0 +1,85 @@
+{
+ "unite": "tinland-republique-citoyenne/entreprises-industrie",
+ "a_examiner": [
+  {
+   "ref": "entreprises-industrie/tpe-pme-commerce",
+   "position": "Refonte totale du RSI pour améliorer la compétitivité des entreprises."
+  },
+  {
+   "ref": "entreprises-industrie/protectionnisme-douanes",
+   "position": "Taxe le transport de marchandises selon la distance, protège les produits régionaux et nationaux et porte la DGCCRF de 3 000 à 10 000 agents dès avril 2027."
+  },
+  {
+   "ref": "entreprises-industrie/normes-simplification",
+   "position": "Supprime les charges et contraintes administratives."
+  },
+  {
+   "ref": "entreprises-industrie/financement-epargne",
+   "position": "Sépare immédiatement banques de dépôt et d'affaires, tutelle provisoire de l'État sur banques et assurances en cas de sortie de l'Europe, et supprime les frais bancaires abusifs."
+  },
+  {
+   "ref": "entreprises-industrie/aides-publiques",
+   "position": "Met fin aux exonérations fiscales et de cotisations, refuse CIR et CICE aux entreprises qui suppriment des emplois et supprime la subvention de l'Assurance maladie aux entreprises."
+  },
+  {
+   "ref": "entreprises-industrie/fiscalite-societes",
+   "position": "Allège la fiscalité des entreprises, instaure une taxe annuelle sur les machines et l'IA (TAMIA), taxe les grands groupes internationaux et combat les profiteurs de crise."
+  },
+  {
+   "ref": "entreprises-industrie/nationalisations-pole-public",
+   "position": "Nationalise certaines banques et entreprises privées, stoppe la privatisation des aéroports et annule celle des autoroutes."
+  },
+  {
+   "ref": "entreprises-industrie/investissements-etrangers",
+   "position": "Lutte contre le démantèlement de l'industrie au profit des fonds de pension."
+  },
+  {
+   "ref": "entreprises-industrie/libre-echange",
+   "position": "Refuse l'adhésion au traité transatlantique et l'inclusion de droits spécifiques pour les investisseurs."
+  },
+  {
+   "ref": "entreprises-industrie/cout-travail",
+   "position": "Veut baisser les charges des entreprises le plus vite possible, tout en mettant fin aux exonérations (« cadeaux fiscaux »), en mieux les gérant et en élargissant l'assiette des cotisations patronales."
+  },
+  {
+   "ref": "entreprises-industrie/prix-energie-industrie",
+   "position": "Met fin à l'accès régulé à l'électricité nucléaire historique dès 2027."
+  },
+  {
+   "ref": "entreprises-industrie/economie-circulaire",
+   "position": "Encourage les activités de réparation et de recyclage et les filières de pièces détachées."
+  },
+  {
+   "ref": "entreprises-industrie/filiere-automobile",
+   "position": "Développe avec force les voitures hybrides et électriques accessibles à tous."
+  },
+  {
+   "ref": "entreprises-industrie/outre-mer",
+   "position": "Met fin aux monopoles et marges abusives, favorise les importations locales plutôt que métropolitaines et développe les ressources minières et maritimes."
+  },
+  {
+   "ref": "entreprises-industrie/reprise-salaries-ess",
+   "position": "Soutient l'autogestion, les coopératives et les pratiques démocratiques dans les entreprises."
+  },
+  {
+   "ref": "entreprises-industrie/prix-marges",
+   "position": "Taxe très fortement importateurs pétroliers et grande distribution et met fin aux monopoles et marges abusives."
+  },
+  {
+   "ref": "entreprises-industrie/dividendes-finance",
+   "position": "Mettre fin aux parachutes dorés du privé et plafonner les dividendes à 25 % des bénéfices nets, 75 % étant réinvestis dans l'outil industriel."
+  },
+  {
+   "ref": "entreprises-industrie/monnaie-change",
+   "position": "Revenir au franc avec une dévaluation contrôlée de 20 % face au dollar et au yuan en cas de sortie de l'Europe, sans baisse de la valeur de l'épargne selon lui ; obliger entreprises et banques actives sur le sol national à y détenir leurs comptes."
+  },
+  {
+   "ref": "entreprises-industrie/spatial-naval",
+   "position": "Développer une politique spatiale avec centres de recherche de pointe, propulseurs de nouvelle génération pour le retour de l'homme sur la Lune et programme de colonisation lunaire à vocation minière."
+  },
+  {
+   "ref": "entreprises-industrie/droit-consommation-recours",
+   "position": "Aligner les actions de groupe sur le modèle américain dès avril 2027 (périmètre et préjudices élargis, forte indemnisation), interdire les accords à l'amiable et rendre obligatoire le droit de rétractation hors domicile (foires, salons)."
+  }
+ ]
+}

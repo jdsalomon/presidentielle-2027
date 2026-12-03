@@ -1,0 +1,40 @@
+# Nicolas Dupont-Aignan : ce que le programme ne chiffre pas
+
+7 mesures chiffrées ici, sur 223 mesures à incidence budgétaire que le candidat ne chiffre pas (1 thèmes sur 22, dans l'ordre de priorité). Méthode : `verification/chiffrage/CONSIGNES.md`. Estimations faites par un modèle (Sonnet) avec recherche web : chaque ligne donne sa méthode et ses sources, à contrôler.
+
+## Ce que le candidat annonce
+
+- 100 milliards d’euros d’économies et 40 milliards de recettes nouvelles (140 milliards de ressources) financent 90 milliards de baisses d’impôt et de dépenses nouvelles et réduisent le déficit de 50 milliards hors effet de croissance ; déficit inférieur à 100 milliards à terme, dette stabilisée puis en baisse en % du PIB (corpus/4-droite/dupont-aignan-debout-la-france/2026-11-cahier-rouge-financement.md, p. 5 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf))
+- Les dépenses nouvelles sont couvertes par les nouvelles recettes et les principales économies, avec un excédent croissant : ressources de 61 à 140 Md€, dépenses de 66,6 à 90 Md€, excédent de −5,61 en 2027-28 à 50,05 en 2031-32 (corpus/4-droite/dupont-aignan-debout-la-france/2026-11-cahier-rouge-financement.md, p. 14 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf))
+- Trajectoire macro 2026-2032 : croissance de 0,8 % (2027) à 2,0 % (2030-2032) ; déficit public de −5,8 % du PIB en 2027 à −2,0 % en 2032 ; dette de 124 % puis 129 % du PIB ; dépense publique de 57,2 % à 51,6 % du PIB (corpus/4-droite/dupont-aignan-debout-la-france/2026-11-cahier-rouge-financement.md, p. 13 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf))
+- Le déficit public retombe à 3 % dès 2030 (corpus/4-droite/dupont-aignan-debout-la-france/2026-11-cahier-rouge-financement.md, p. 15 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf))
+
+## Ce qui n'y est pas chiffré (estimations, Md€ par an)
+
+| | Bas | Haut |
+|---|---|---|
+| dépenses en plus | 0.0 | 0.0 |
+| recettes en moins | 0.3 | 2.0 |
+| dépenses en moins | 0.0 | 0.0 |
+| recettes en plus | 0.0 | 0.0 |
+| **creuse le déficit** (dépenses + pertes de recettes) | **0.3** | **2.0** |
+| **le réduit** (économies + recettes) | **0.0** | **0.0** |
+
+Méthodes : 0 estimations officielles, 0 indépendantes, 1 calculs, 6 mesures inestimables (trop vagues). Les mesures marquées comme doublon d'une autre ne sont comptées qu'une fois. Les montants s'ajoutent à ceux du chiffrage annoncé ci-dessus, sous réserve que les horizons coïncident (voir chaque ligne).
+
+## Recettes en moins (1)
+
+- **Défiscaliser les heures supplémentaires au-delà de 1 607 h/an pour un temps plein, dans la limite de 300 heures/an** (`dupont-aignan-debout-la-france-025`) : **0,3 à 2 Md€** par an en régime de croisière, par rapport au droit actuel (hors exonérations déjà en vigueur) — calcul, confiance faible, preuve officielle
+  - Calcul : Le droit actuel exonère déjà les heures supplémentaires de cotisations salariales (coût 2,3 Md€ en 2024, d'après l'intervention de Mme Le Houerou au Sénat, séance du 20 novembre 2025), de déduction forfaitaire patronale (0,9 Md€) et d'impôt sur le revenu (1,8 Md€). Le candidat vise « net = brut » par défiscalisation des cotisations salariales : cette partie existe déjà, donc le coût supplémentaire se limite (a) au relèvement éventuel du plafond à 300 h/an et à l'alignement sur le seuil de 1 607 h, (b) à l'éventuelle exonération de la CSG et de la CRDS (taux de 9,2 % et 0,5 % sur les salaires, service-public.gouv.fr), nécessaire pour que le net soit réellement égal au brut. Ordre de grandeur de (b) : proche de celui de l'exonération salariale actuelle (environ 2,3 Md€) rapportée au rapport entre le taux CSG+CRDS (9,7 %) et le taux d'exonération salariale existant, soit au plus environ 2 Md€. Bas : le candidat ne vise que les cotisations salariales, déjà exonérées, avec un simple relèvement du plafond (0,3 Md€, estimation d'ordre de grandeur). Haut : 2,0 Md€ avec CSG-CRDS.
+  - Hypothèses : Le candidat ne chiffre pas cette mesure (aucun chiffre sur les heures supplémentaires dans sa liste de chiffrages). Hypothèse : pas de nouvelle mesure sur l'impôt sur le revenu, déjà exonéré. Pas d'effet de retour sur le volume d'heures travaillées. La borne basse (0,3 Md€) et le rapport des taux de la borne haute sont des hypothèses d'ordre de grandeur, non sourcées directement.
+  - Sources : [Sénat, 2025-11-20](https://www.senat.fr/seances/s202511/s20251120/s20251120027.html) ; [Sénat, 2025-11-20](https://www.senat.fr/seances/s202511/s20251120/s20251120027.html)
+
+## Inestimables (6)
+
+- Favoriser la cogestion en réduisant l'impôt sur les sociétés pour toute entreprise qui attribuera un pourcentage des sièges aux salariés, avec voix délibérative, dans les instances de décision ou de contrôle (`dupont-aignan-debout-la-france-031`) : Il manque le pourcentage de sièges (« à déterminer avec les partenaires sociaux »), l'ampleur de la réduction d'IS et les entreprises concernées. Sans ces trois paramètres, aucune assiette ni aucun taux ne peut être calculé. Le candidat chiffre par ailleurs la « Participation gaullienne » (1 Md€) et le crédit d'impôt production, qui touchent aussi l'IS : pas de recoupement possible.
+- Avoir zéro jeune sans formation d'avenir : proposer à chaque jeune sans diplôme une formation qualifiante intensive assortie d'un emploi à la clé dans les secteurs en pénurie de main-d'œuvre (`dupont-aignan-debout-la-france-032`) : Le public visé est connu en ordre de grandeur (l'INSEE indique que 10 % des jeunes sortent peu ou pas diplômés, dont 4 % sans diplôme, moyenne 2020-2022), mais je n'ai pas pu ouvrir de source officielle donnant le flux annuel de sortants, ni un coût unitaire constaté d'une formation qualifiante intensive. Il manque aussi la durée de la formation, la rémunération des stagiaires, et si le stock de jeunes déjà sortis est concerné.
+- Mettre en avant le Volontariat International en Entreprise ou en Administration (VIE) dans les entreprises et les établissements d'enseignement supérieur, pour une durée allant de 12 à 36 mois (`dupont-aignan-debout-la-france-242`) : Le VIE est financé par les entreprises : l'indemnité (entre 1 400 € et 5 000 € par mois selon les pays) est à leur charge, et le statut les exonère de charges sociales en France. Le coût budgétaire direct de la promotion et de l'allongement de la durée est donc faible, mais il dépend du nombre de VIE supplémentaires et d'éventuelles aides (par exemple l'aide de 4 500 € pour certaines missions de 12 mois) que le programme ne précise pas. Business France annonce 11 500 VIE en poste en 2024 ; sa subvention publique (95,9 M€ en 2024 d'après la Cour des comptes) couvre l'ensemble de ses missions, pas seulement le VIE.
+- Créer un label « F-H » permettant un allégement de cotisations pour les entreprises respectant l'égalité salariale (`dupont-aignan-debout-la-france-262`) : Il manque le taux et le plafond de l'allègement, la définition du critère (seuil de l'Index égalité professionnelle, écart de salaire toléré) et le nombre d'entreprises éligibles. Je n'ai trouvé aucun chiffrage officiel ni indépendant d'un allègement de cotisations conditionné à l'égalité salariale.
+- Mettre en place un droit à la formation suite à un congé maternité ou congé parental pour faciliter les évolutions professionnelles (`dupont-aignan-debout-la-france-264`) : Il manque la durée et le volume d'heures du droit, le financement (CPF, employeur, État) et le taux de recours attendu. Le coût dépendrait du nombre de retours de congé x coût moyen d'une formation, aucun de ces termes n'étant précisé par le candidat.
+- Récompenser par des allègements de charges ciblés les entreprises qui favorisent des horaires compatibles avec la vie de famille (`dupont-aignan-debout-la-france-346`) : Il manque la définition de « horaires compatibles avec la vie de famille », le montant ou le taux de l'allègement, son plafond et le nombre d'entreprises ou de salariés visés. Aucun chiffrage officiel ou indépendant d'une mesure équivalente n'a été trouvé.
+

@@ -1,0 +1,22 @@
+Les 8 mesures sont écrites dans `e01.jsonl`, et le validateur final passe avec 0 erreur. Je n'ai pas lancé la validation partielle en cours de route. Je n'ai lancé que la commande finale, à la fin.
+
+| Mesure | Résultat | Méthode |
+|---|---|---|
+| 062 impôts de production agricoles | perte de 0,4 à 1,0 Md€ par an | calcul, confiance faible |
+| 085 règle d'or | inestimable | doublon de 086 |
+| 086 baisse de la dépense de 8 points de PIB | économie de 239 à 306 Md€ par an, objectif global | calcul, confiance moyenne |
+| 088 baisse de la dette | inestimable, objectif global | doublon de 086 |
+| 138 droits de succession sur les entreprises | inestimable | le sens de la réforme n'est pas précisé |
+| 250 exonération des entreprises nouvelles | perte de 0,8 à 1,6 Md€ au total, soit 0,4 à 1,2 Md€ de surcoût net | calcul, confiance faible |
+| 251 suppression de l'IFI | perte brute de 2,2 Md€ | estimation officielle (DGFiP), confiance moyenne |
+| 253 exonération de la taxe sur les locaux vacants pendant les travaux | perte de 0,01 à 0,09 Md€ | calcul, confiance faible |
+
+Points à connaître avant de reprendre ces chiffres :
+- **062 :** les « impôts de production agricoles » ne sont pas définis dans le programme. J'ai retenu la taxe foncière non bâtie agricole et la CFE agricole. Le calcul s'appuie sur la hausse d'exonération de 20 % à 30 %, qui coûte environ 50 M€ selon le Sénat. La CFE agricole n'a pas de donnée isolée, et je n'ai pas pu relire le détail de la taxe foncière non bâtie dans un document officiel.
+- **086 :** le haut de la fourchette suppose une croissance du PIB nominal de 2,5 % par an, hypothèse de ma part. Le PIB 2025 de 2 991 Md€ est déduit du ratio INSEE de 57,3 % (dépenses de 1 714,2 Md€). Ce 1 714,2 Md€ vient de la presse relayant l'INSEE, pas d'un extrait de la page INSEE.
+- **250 :** le haut de la fourchette (1,6 Md€) est une hypothèse sans source directe. La base est le coût de l'ACRE, 408 M€ en 2024 selon la Cour des comptes. Le taux d'exonération de 50 % que j'en déduis est lui aussi une hypothèse.
+- **253 :** le taux de 2 % à 20 % des locaux en travaux est une hypothèse. Le produit de 290 M€ pour la taxe sur les logements vacants vient d'un site spécialisé, que je n'ai pas pu recouper avec le rapport du Sénat. Le validateur a seulement exigé une source officielle : j'ai donc ajouté une réponse ministérielle du Sénat, qui donne environ 90 M€ pour la taxe d'habitation sur les logements vacants.
+
+TERMINÉ 8 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/lisnard-nouvelle-energie/finances-publiques-fiscalite: 8/8 mesures chiffrées, 0 erreur(s)

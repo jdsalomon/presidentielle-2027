@@ -1,0 +1,24 @@
+Les 9 éléments du budget d'ensemble de Marine Le Pen sont vérifiés, et le validateur final donne zéro erreur. Les fichiers sont `f01.jsonl` (les 9 éléments) et `f02.jsonl` (les 10 incohérences et omissions).
+
+- **a041 (46 → 40 % du PIB)** : invérifiable. Le chiffre de 46 % est celui d'Eurostat pour 2025, alors que l'Insee donne 43,6 %. Je n'ai trouvé aucune évaluation indépendante du plan. Mon calcul : 6 points de PIB font environ 180 Md€, et le plan impliquerait environ 270 Md€ d'économies.
+- **a066 (36 Md€)** : approximatif. Le calcul 50 − 20 + 6 est juste, mais 31 Md€ de recettes nouvelles entrent dans ces « économies ». Le contre-budget part aussi du PLF (déficit de 4,7 %), alors que la loi de finances adoptée retient 5,0 %.
+- **a067, a068, a069, a072, a073** : exacts. Les totaux se retrouvent ligne à ligne dans le tableau annexe : 57,339 et 7,266 Md€ pour les dépenses, 30,935 et 45,408 Md€ pour les recettes, 88,274 − 52,674 = 35,6 Md€.
+- **a070 et a071** : approximatifs, avec les mêmes sommes exactes. Le « besoin de financement » est une économie de charge d'intérêts, pas une baisse de dépense. Les 6 Md€ de rebudgétisation des certificats d'économie d'énergie sont un transfert comptable. Les 2,92 Md€ de « retours fiscaux » sont une hypothèse.
+
+Les 10 incohérences et omissions portent sur :
+- le partage « en trois tiers » du livret, qui ne correspond pas à la répartition réelle du contre-budget (40 % au déficit, 51 % aux baisses d'impôts, 8 % aux nouvelles dépenses) ;
+- l'écart d'échelle entre les 6 points de PIB visés et les 20 Md€ de différence de prélèvements du contre-budget ;
+- la présentation du même solde de 36 Md€ de deux façons différentes ;
+- les 1,51 Md€ de la page 3 contre 1,454 Md€ en annexe ;
+- l'impôt sur la fortune financière compté à 4 Md€ sans retrancher la recette de l'IFI qu'il remplace ;
+- les impôts de production, dont seuls 16,2 Md€ sont chiffrés ;
+- cinq omissions de mesures sans ligne dans le contre-budget : baisse de 30 % de l'électricité, baisses d'impôts pour jeunes et héritages, exonération de cotisations sur les salaires et départ à 60 ans, EPR2 et dépenses militaires, prison et autres dépenses.
+
+Limites :
+- Pour a069 à a073, le seul contrôle externe est un recalcul à partir du tableau annexe du candidat. Je n'ai pas ouvert le PDF du contre-budget en ligne, seulement le texte du corpus.
+- La lecture du PDF du Haut Conseil des finances publiques a échoué (fichier illisible par l'outil), donc cet avis n'est cité nulle part.
+- Les chiffres du déficit viennent de l'Insee et de l'OFCE.
+
+TERMINÉ 9 éléments vérifiés, 10 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/le-pen-rn/budget: 9/9 éléments vérifiés, 10 incohérence(s), 0 erreur(s)

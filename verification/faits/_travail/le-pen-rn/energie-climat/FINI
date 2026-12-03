@@ -1,0 +1,22 @@
+Les 8 éléments du thème « energie-climat » sont vérifiés et le validateur final passe sans erreur. Les fiches sont dans `f01.jsonl`, les incohérences et omissions dans `f02.jsonl`.
+
+| Élément | Verdict | Point principal |
+|---|---|---|
+| a009 | invérifiable | Jugement de valeur. La Cour des comptes critique l'organisation du marché français, pas les règles européennes en tant que telles. |
+| a025 | approximatif | Environ 1 Mt est l'ordre de grandeur sur un périmètre large (Cour des comptes). Le SDES compte 245 000 t d'hydrogène pur en 2023. Le 1 Mt de la Cour vient d'un résultat de recherche et je ne l'ai pas relu dans le rapport. |
+| c003 | invérifiable | Ni l'assiette ni le coût de production retenu ne sont précisés. Les tarifs réglementés ont baissé de 0,83 % TTC au 1er février 2026. |
+| 141 | surestime | 7,2 Md€ représentent environ 87 % des 8,3 Md€ de soutien aux renouvelables électriques en 2026. Les contrats en cours ne peuvent pas être supprimés d'un coup, et ce montant inclut des filières non intermittentes. |
+| 168 | approximatif | Les 6 Md€ correspondent à l'enveloppe 2025 des CEE, qui dépasse 8 Md€ en 2026. Elle est financée par les fournisseurs, pas par l'État. |
+| 169 | invérifiable | Aucune estimation trouvée, et le contre-budget ne donne ni assiette ni taux. |
+| 184 | approximatif | 0,289 Md€ se situe entre 130 M€ (B100 seul, estimation d'une ONG) et environ 500 M€ (B100 et E85, site privé). Je n'ai pas trouvé de chiffre officiel. |
+| 185 | sous-estime | 10,96 Md€ contre 16,8 Md€ chiffrés par Bercy en 2024 pour une baisse de la TVA à 5,5 %. Le taux visé n'est pas précisé dans le contre-budget. |
+
+Les 4 incohérences et omissions relevées :
+- **Omission :** la baisse de 30 % du prix de l'électricité (livret entreprise) n'a aucune ligne dans le contre-budget 2026.
+- **Incohérence :** la redevance d'accès au marché électrique et gazier va à l'inverse de la baisse de 30 % du prix de l'électricité.
+- **Incohérence :** la baisse de 6 points de PIB des prélèvements obligatoires annoncée n'est reliée par aucune trajectoire aux 36 Md€ du contre-budget.
+- **Incohérence :** les détails du contre-budget ne retombent pas exactement sur ses totaux, avec des écarts de 0,12 à 0,15 Md€ non expliqués.
+
+TERMINÉ 8 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/le-pen-rn/energie-climat: 8/8 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

@@ -1,0 +1,22 @@
+Les six mesures sont écrites dans `e01.jsonl` et le validateur ne signale aucune erreur. Quatre lignes portent un montant, deux sont `inestimable`.
+
+Pour trois lignes (192, 194, 200), je n'ai pas pu ouvrir la source officielle. Le PDF de la Commission de l'IA, le rapport de la Cour des comptes et la FAQ de l'ANSSI ont refusé l'accès ou étaient illisibles. J'ai recopié les extraits tels que la presse ou un moteur de recherche les rapportait, et je l'ai indiqué dans le titre de chaque source. Il faudrait rouvrir ces trois sources officielles pour confirmer les extraits.
+
+| Mesure | Résultat | Méthode | Confiance |
+|---|---|---|---|
+| 044, amendes aux plateformes | recette de 0,01 à 0,1 Md€/an | calcul | faible |
+| 192, leader du calcul et des data centers | coût de 1 à 5 Md€/an | estimation indépendante | faible |
+| 194, plan Horizon 2050 | coût net de 1 à 6 Md€/an | calcul | faible |
+| 195, épargne pour les infrastructures IA | non chiffrée | inestimable | faible |
+| 200, Bouclier Cyber | coût de 0,07 à 0,3 Md€/an | calcul | faible |
+| 204, soutien à Mistral | non chiffrée | inestimable | faible |
+
+- **044 :** les amendes aux très grandes plateformes sont prononcées par la Commission européenne et vont au budget de l'UE. Seules les sanctions nationales, rares, comptent pour la France. La seule donnée sourcée est l'amende de 120 M€ infligée à X, le reste est une hypothèse de ma part.
+- **192 :** la borne haute reprend les 5 Md€ par an pendant 5 ans que la Commission de l'IA juge nécessaires pour toute la stratégie IA. La borne basse est mon hypothèse pour la seule part calcul.
+- **194 :** le candidat ne donne aucune enveloppe. Je pars du rythme de France 2030 (54 Md€ annoncés, 19 Md€ restant à verser fin 2025) et je retire ce qui est déjà budgété.
+- **195 et 204 :** il manque les volumes, les coûts unitaires et la forme du soutien. Ces deux lignes sont rattachées à la 192 (`doublon_de`) pour ne pas être comptées deux fois.
+- **200 :** le repère est le volet cybersécurité de France Relance (136 M€) et l'appel de l'ANSSI aux équipes régionales (17 projets à environ 400 000 € sur deux ans).
+
+TERMINÉ 4 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/philippe-horizons/numerique-ia: 6/6 mesures chiffrées, 0 erreur(s)

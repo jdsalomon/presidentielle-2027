@@ -1,0 +1,15 @@
+TERMINÉ 78 affirmations, 16 chiffrages
+
+Le validateur donne 0 erreur sur le dossier `verification/_travail/2-gauche/roussel-pcf/p2/`. Les affirmations vont de a001 à a078 (fichiers a01 à a05) et les chiffrages sont dans b01 à b04.
+
+- **Congrès (1095)** : le discours de clôture et la Base commune sont presque entièrement idéologiques ou consacrés à l'organisation du parti. Les mesures n'y sont pas chiffrées, sauf quelques financements génériques (cotisations sociales, fonds d'avenir de 500 Md€). J'ai donc relevé peu de chiffrages : les financements par cotisations, quelques sources (plan climat Empreinte2050, résolution ONU 73/165, appel de Belém) et deux lignes de financement pour le fonds d'avenir et la taxation des fortunes.
+- **Plan Jeunesse** : c'est le document le plus chiffré. Il donne le coût de 8,5 Md€ par an, que j'ai classé en `budget-global`, et la trajectoire des 90 000 postes. Il contient aussi les deux financements (3,5 Md€ pris sur la défense, 5 Md€ pris sur les 211 Md€ d'aides aux entreprises) et la source du coût par poste (PLF 2024). Aucun financement n'est indiqué pour les 5 Md€ d'urgence pour les lycées (mesure 138), ni pour les mesures médecin scolaire et AESH.
+- **Cahier Handicap** : il ne chiffre aucune mesure. J'y ai relevé des constats chiffrés (taux d'emploi, quota de 6 %, loi ELAN, fonds d'accessibilité) et des sources (CNCDH, Défenseur des Droits, Convention de l'ONU).
+
+Doutes et choix à noter :
+- Le chiffre « 211 Md€ d'aides aux entreprises » apparaît dans deux documents avec des formulations différentes. J'en ai fait deux affirmations (a035 et a055) parce que leurs citations ne sont pas communes.
+- J'ai classé la ligne « 8,5 Md€ par an » du Plan Jeunesse en `budget-global`, bien qu'elle ne chiffre que le volet scolaire. C'est un choix discutable.
+- Quelques passages sont de l'opinion ou de l'attaque politique sans fait vérifiable (par exemple les prédictions sur le RN, le bilan d'Édouard Philippe). Je les ai écartés, hormis les faits chiffrables.
+- Plusieurs citations s'arrêtent avant la fin de la phrase, parce qu'un pied de page ou un saut de page coupe le texte dans le corpus.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/2-gauche/roussel-pcf/p2: 78 affirmations, 16 chiffrages, 0 erreur(s)

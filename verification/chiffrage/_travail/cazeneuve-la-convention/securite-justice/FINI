@@ -1,0 +1,25 @@
+Les 8 mesures sont chiffrées dans `e01.jsonl`, et le validateur ne signale aucune erreur. Ces chiffrages sont fragiles : 7 mesures sur 8 sont à confiance « faible », et un point sur les sources est à revoir (voir plus bas).
+
+| Réf. | Mesure | Md€ par an | Méthode |
+|---|---|---|---|
+| 007 | Plaintes pour violences faites à un enfant | 0,1 à 0,3 | calcul |
+| 008 | Magistrats retraités rappelés | 0,02 à 0,08 | calcul |
+| 009 | Capacités d'investigation | 0,1 à 0,4 | calcul, doublon de 007 |
+| 019 | Police de proximité | 0,3 à 1,0 | calcul |
+| 020 | Prévention | 0,3 à 1,0 | calcul |
+| 021 | Trafics et criminalité organisée | 0,1 à 0,4 | calcul |
+| 043 | Moyens pour la justice | 1,0 à 2,0 | calcul |
+| 046 | Justice de proximité | 0,1 à 0,4 | calcul, doublon de 043 |
+
+- **Aucune estimation officielle ou indépendante n'existe pour ces mesures.** Les 8 lignes sont donc des calculs, avec des hypothèses d'effectifs que le candidat ne donne pas.
+- **Les coûts unitaires par poste sont mes hypothèses.** Aucune source ne les donne directement. Ils sont encadrés par deux plafonds officiels :
+  - **LOPMI :** 4,51 Md€ de hausse pour 8 500 postes, soit au plus 0,53 M€ par poste tout compris.
+  - **Loi de programmation justice :** 1 886 M€ de hausse pour 10 000 ETP, soit au plus 0,19 M€ par ETP.
+- **Extraits recopiés des résumés de recherche, pas des pages.** Les récupérations de pages vie-publique ont renvoyé du vide. Les extraits viennent donc des textes du Sénat que j'ai pu lire et de résumés de recherche. Cela vaut surtout pour les deux extraits suivants, dont la formulation exacte est à confirmer sur la page :
+  - **021 :** « le renfort de 700 enquêteurs supplémentaires dans la police judiciaire » (info.gouv.fr).
+  - **020 :** « le FIPD est mis à contribution avec une réduction de 10 millions d'euros de ses crédits » (Sénat). Je n'ai pas retrouvé le montant total du FIPD, donc la fourchette de 020 reste une hypothèse d'ampleur.
+- **Doublons à ne pas additionner :** 009 recouvre 007, et 046 recouvre 043.
+
+TERMINÉ 8 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/cazeneuve-la-convention/securite-justice: 8/8 mesures chiffrées, 0 erreur(s)

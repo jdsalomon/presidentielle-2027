@@ -1,0 +1,129 @@
+{
+ "unite": "tinland-republique-citoyenne/institutions-democratie",
+ "a_examiner": [
+  {
+   "ref": "institutions-democratie/ric",
+   "position": "Référendum d'initiative populaire ouvert dès 1 % de signatures du corps électoral, ainsi que référendum à l'initiative du chef du gouvernement."
+  },
+  {
+   "ref": "institutions-democratie/referendum-usage",
+   "position": "Consultation systématique par vote en ligne sécurisé sur tous les projets et lois stratégiques (adoption si 90 % ont voté et 80 % des votants approuvent), référendum d'initiative populaire dès 1 % et référendum sur la sortie de l'Europe."
+  },
+  {
+   "ref": "institutions-democratie/participation",
+   "position": "Site de vote participatif gratuit dans chaque foyer, consultation systématique en ligne précédée d'une campagne d'information objective, évaluation annuelle du gouvernement par les citoyens."
+  },
+  {
+   "ref": "institutions-democratie/constitution-droits",
+   "position": "Garantie à l'emploi pour tous inscrite dans la Constitution."
+  },
+  {
+   "ref": "institutions-democratie/probite",
+   "position": "Interdit à vie, avec effet rétroactif, à toute personne politique condamnée de se représenter, et interdit tout conflit d'intérêt dans les institutions."
+  },
+  {
+   "ref": "institutions-democratie/transparence",
+   "position": "Transparence totale des comptes publics."
+  },
+  {
+   "ref": "institutions-democratie/echelons",
+   "position": "Communes et provinces remplaçant départements et régions, avec parlement provincial élu ; large autonomie régionale ; collectivité unique en Corse ; refus de la disparition programmée des départements."
+  },
+  {
+   "ref": "institutions-democratie/constituante",
+   "position": "Mise en place de la VIème République, et référendum pour que le peuple s'exprime sur la modernisation de la constitution."
+  },
+  {
+   "ref": "institutions-democratie/statut-elus",
+   "position": "Met fin aux retraites dorées des anciens présidents, ministres, députés et sénateurs, plafonnées à 3 768 € nets par mois, à effet immédiat et rétroactif."
+  },
+  {
+   "ref": "institutions-democratie/justice-independance",
+   "position": "Garantit l'indépendance totale et réelle de la justice, juges et procureurs, face à l'exécutif."
+  },
+  {
+   "ref": "institutions-democratie/competences-locales",
+   "position": "Reconnaît les particularismes régionaux et accorde de larges autonomies aux instances parlementaires régionales."
+  },
+  {
+   "ref": "institutions-democratie/social-entreprise",
+   "position": "Encourage l'activité syndicale et fait des syndicats des partenaires indispensables dans l'élaboration de toute législation sociale."
+  },
+  {
+   "ref": "institutions-democratie/nominations",
+   "position": "Gouvernement participatif sans politiques professionnels : ministres et assistants issus de candidatures libres, mandat maximum d'un an renouvelable seulement en cas de résultat évident."
+  },
+  {
+   "ref": "institutions-democratie/scrutin-legislatives",
+   "position": "Députés élus pour cinq ans à la proportionnelle ajustée avec prime à la majorité, en prenant en compte vote blanc et abstention."
+  },
+  {
+   "ref": "institutions-democratie/president-pouvoirs",
+   "position": "Le chef du gouvernement devient chef de l'État, issu de la majorité parlementaire et élu par les députés à la majorité absolue pour cinq ans."
+  },
+  {
+   "ref": "institutions-democratie/vote-blanc",
+   "position": "Prend en compte le vote blanc et l'abstention dans l'élection des députés."
+  },
+  {
+   "ref": "institutions-democratie/modalites-scrutin",
+   "position": "Met en place le bulletin unique pour toutes les élections sur le sol français."
+  },
+  {
+   "ref": "institutions-democratie/lobbying",
+   "position": "Met fin à la pression des lobbyistes au sein du gouvernement et aux lobbies de l'industrie chimique, notamment auprès de l'EFSA."
+  },
+  {
+   "ref": "institutions-democratie/outre-mer-corse",
+   "position": "Permet aux peuples des DOM-TOM d'obtenir leur autonomie et met en place la collectivité unique en Corse."
+  },
+  {
+   "ref": "institutions-democratie/executif-parlement",
+   "position": "Abroge l'article 49.3 pour en finir avec le passage en force."
+  },
+  {
+   "ref": "institutions-democratie/senat-parlementaires",
+   "position": "Fermeture immédiate et totale du Sénat."
+  },
+  {
+   "ref": "institutions-democratie/financement-politique",
+   "position": "Interdit toute forme de financement des partis par l'État."
+  },
+  {
+   "ref": "institutions-democratie/cumul-mandats",
+   "position": "Interdit immédiatement le cumul des mandats électifs et limite tous les mandats à deux consécutifs dans le même échelon."
+  },
+  {
+   "ref": "institutions-democratie/conseil-constitutionnel",
+   "position": "Compose le Conseil de cinq députés tirés au sort parmi les cinq courants principaux, pour un an à plein temps ; saisine par tout citoyen."
+  },
+  {
+   "ref": "institutions-democratie/nature-regime",
+   "position": "Instaure une république parlementaire fondée sur la stricte séparation des pouvoirs, le chef du gouvernement étant chef de l'État élu par les députés pour cinq ans."
+  },
+  {
+   "ref": "institutions-democratie/vote-etrangers",
+   "position": "Après cinq ans de résidence permanente (casier vierge, aucune enquête en cours), droit de vote aux élections locales, européennes et nationales ; éligibilité aux législatives et fonctions exécutives réservée aux Français."
+  },
+  {
+   "ref": "institutions-democratie/cese-ceser",
+   "position": "Fermeture immédiate du CESE."
+  },
+  {
+   "ref": "institutions-democratie/avantages-sommet",
+   "position": "Abolit totalement les avantages accordés aux anciens présidents (6 M€ par an) et plafonne les retraites des anciens dirigeants à 3 768 € nets par mois."
+  },
+  {
+   "ref": "institutions-democratie/sortie-ue",
+   "position": "Organise un référendum sur la sortie immédiate ou non de l'Europe."
+  },
+  {
+   "ref": "institutions-democratie/redevabilite",
+   "position": "Évaluation annuelle directe du gouvernement par les citoyens (démission d'un ministre jugé insatisfaisant deux fois de suite), évaluation des élus locaux, mandat validé au mérite et renouvelable tous les deux ans, y compris pour le Président."
+  },
+  {
+   "ref": "institutions-democratie/dissolution",
+   "position": "Dissolution immédiate de l'Assemblée nationale."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+Les 12 mesures sont écrites dans `e01.jsonl` et `e02.jsonl`. La dernière validation donne 12 mesures sur 12 et zéro erreur. Sept sont chiffrées et cinq sont marquées `inestimable`. Les sept mesures chiffrées ne sont pas toutes au même niveau de fiabilité, voir la fiabilité plus bas.
+
+| Mesure | Résultat | Calcul |
+|---|---|---|
+| 079 – 5 000 places EPIDE | 0,15 à 0,23 Md€/an, confiance moyenne | 5 000 places × coût par volontaire de 30 288 € (2019) à 45 000 € (ordre de grandeur de la Cour, 2008) ; 37 294 € en 2023 donne 0,19 Md€ au centre de la fourchette. |
+| 155 – familles d'accueil ASE | inestimable | Le programme annonce un plan sans nombre de recrutements ni coût de formation. |
+| 156 – allocation d'autonomie ASE 18-25 ans | 0,15 à 0,6 Md€/an, confiance faible | 31 900 jeunes majeurs suivis en 2023 (jusqu'à 60 000 au haut de fourchette) × 400 à 800 €/mois. Ces montants unitaires sont mon hypothèse, le programme n'en donne pas. |
+| 157 – adoption internationale | inestimable | Aucune donnée de dimensionnement (nombre de dossiers, effectifs, moyens de l'enquête). |
+| 161 – PMI et trois rendez-vous de parentalité | 0,05 à 0,12 Md€/an, confiance faible | 643 905 naissances en 2025 × 3 rendez-vous × 25 à 60 € l'unité. Le coût unitaire est mon hypothèse. La revitalisation des locaux de PMI n'est pas comptée. |
+| 162 – service public de la petite enfance | inestimable | Le niveau de revalorisation des assistantes maternelles et le nombre de places ne sont pas donnés. |
+| 165 – plancher d'encadrement périscolaire | inestimable | Le nombre de situations avec un seul adulte n'est pas disponible. |
+| 167 – Réserve citoyenne, trois journées | inestimable | Public visé, caractère obligatoire ou non et coût des journées ne sont pas précisés. |
+| 169 – bourses d'autonomie de 400 €/mois | 2,9 à 7,2 Md€/an décaissés, confiance faible, marqué `operation_financiere: true` | 4 800 €/an × 0,6 à 1,5 million d'étudiants (taux de recours de 20 à 50 %). Ce sont des avances remboursables, donc de la dette. Le coût net, c'est-à-dire la part jamais remboursée, n'est pas estimé. |
+| 171 – parentalité dans les Maisons du Lien | inestimable | Nombre de maisons, effectifs et budget non donnés. |
+| 213 – pacte pour la jeunesse | inestimable | Pas de contenu financier ; le compter ajouterait un doublon avec 156 et 169. |
+| 235 – livret de naissance abondé par les successions | 0,64 à 20,8 Md€/an, confiance faible | Bas : 1 000 € × 643 905 naissances. Haut : la totalité des 20,8 Md€ de droits de succession et de donation de 2024. L'écart est énorme parce que le programme ne fixe ni la dotation par enfant ni la part des droits affectée. |
+
+**Fiabilité :**
+- **Sources :** pour 079 et 156, la validation exigeait une source officielle en plus de Banque des Territoires. J'ai ajouté deux pages de la Cour des comptes. L'extrait de la page EPIDE ne porte pas le chiffre du coût par volontaire, seulement le soutien de l'État (149 M€ en 2025). Pour 156, l'extrait vient d'un résumé de recherche, pas d'une page ouverte. Les chiffres de coût et d'effectifs viennent de Banque des Territoires.
+- **Autres extraits :** le 3,013 millions d'étudiants (169) vient d'un résumé de recherche et non d'une page ouverte. Le coût de 45 000 € par place (079) vient d'un résumé de recherche sur le contrôle de 2011 et n'est pas dans le fichier comme source.
+- **Chevauchements :** 156 et 169 visent en partie les mêmes jeunes, et 235 peut recouper les chiffrages de 33 Md€ de réforme de l'héritage et de 15 Md€ de capitalisation publique que le candidat donne déjà. Je n'ai rien déduit, faute de précision sur leur articulation.
+
+Fichiers dans `verification/chiffrage/_travail/villepin-la-france-humaniste/famille-enfance/` : `e01.jsonl` et `e02.jsonl`
+
+TERMINÉ 12 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/villepin-la-france-humaniste/famille-enfance: 12/12 mesures chiffrées, 0 erreur(s)

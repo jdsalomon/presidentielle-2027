@@ -1,0 +1,21 @@
+{
+ "unite": "markovic-parti-animaliste/protection-sociale",
+ "a_examiner": [
+  {
+   "ref": "protection-sociale/remboursement-soins",
+   "position": "Couverture médicale universelle pour les animaux identifiés (plafond d'actes annuel) pour les personnes sous un seuil de revenu."
+  },
+  {
+   "ref": "protection-sociale/hebergement-urgence",
+   "position": "Pensions pour les animaux des sans-abri et hébergements d'urgence acceptant les animaux pour victimes de violences conjugales."
+  },
+  {
+   "ref": "protection-sociale/alimentation",
+   "position": "Conventions obligatoires de la restauration collective avec les associations d'aide alimentaire, partenariats pour les invendus, produits à date courte à moitié prix maximum."
+  },
+  {
+   "ref": "protection-sociale/victimes",
+   "position": "Service universel de professionnels pluridisciplinaires d'aide aux victimes, harmonisation européenne, information multilingue, numéro gratuit 7j/7, hébergements acceptant les animaux."
+  }
+ ]
+}

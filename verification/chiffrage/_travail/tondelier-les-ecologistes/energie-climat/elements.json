@@ -1,0 +1,65 @@
+{
+ "unite": "tondelier-les-ecologistes/energie-climat",
+ "a_chiffrer": [
+  {
+   "ref": "tondelier-les-ecologistes-001",
+   "texte": "[tondelier-les-ecologistes-001] Adopter une loi de programmation climatique (« loi énergie-climat ») planifiant les investissements nécessaires à la neutralité carbone en 2050 — La loi comprend la sobriété, l'efficacité et les énergies renouvelables. | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 16"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-003",
+   "texte": "[tondelier-les-ecologistes-003] Amplifier l'électrification des usages : orienter la commande publique et les investissements vers la sobriété et l'électrification des bâtiments, transports et industrie, et accélérer la décarbonation de l'industrie lourde — Mieux informer la population et les entreprises du calendrier de sortie des énergies fossiles. | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 16"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-004",
+   "texte": "[tondelier-les-ecologistes-004] Découpler le prix de l'électricité du prix des énergies fossiles : unifier le socle d'accise gaz-électricité, baisser la TVA sur l'abonnement électrique, supprimer progressivement les niches fiscales fossiles — Refondre le tarif bleu (part fixe réduite, tarification progressive) et développer des « contrats pour différence » pour stabiliser les prix et redistribuer les surplus aux consommateurs. | incidence estimée : baisse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 16"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-005",
+   "texte": "[tondelier-les-ecologistes-005] Rendre les infrastructures électriques plus robustes : adapter le réseau, accélérer le stockage et soutenir les énergies renouvelables thermiques et de récupération — Réseau interconnecté et pilotable, incitation à consommer en heures creuses, batteries, recharge nocturne des véhicules électriques, stations de transfert d'énergie par pompage (STEP), méthanisation, géothermie, solaire thermique, bois-énergie vertueux. | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 16"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-007",
+   "texte": "[tondelier-les-ecologistes-007] Structurer et amplifier les filières françaises et européennes de production d'énergies renouvelables, avec un prêt à taux zéro de la Caisse des Dépôts à hauteur de 60 % des devis — Soutien fiscal et réglementaire de la fabrication à la maintenance (éolien offshore et terrestre, solaire, géothermie, biogaz, pompes à chaleur, hydraulique) ; partage de la valeur au niveau local ; maîtrise du recours aux bioénergies en concurrence avec d'autres usages. | chiffres donnés : 60 % des devis (taux) | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 17"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-008",
+   "texte": "[tondelier-les-ecologistes-008] Planifier la sortie du nucléaire : mettre fin aux programmes EPR-2 et SMR et arrêter progressivement le parc existant sur une vingtaine d'années — Études sur la prolongation de certaines centrales sous condition stricte de sûreté pour éviter l'effet falaise ; commande et publication d'un rapport sur l'ensemble des coûts réels de la filière nucléaire. | chiffres donnés : une vingtaine d'années (duree) | incidence estimée : economie | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 17"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-011",
+   "texte": "[tondelier-les-ecologistes-011] Accélérer l'extension des réseaux de froid et de chaleur en dotant le fonds chaleur de moyens suffisants — Les logements et bâtiments tertiaires neufs doivent être compatibles et « prêts au raccordement ». | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 17"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-012",
+   "texte": "[tondelier-les-ecologistes-012] Soutenir le déploiement de 10 000 communautés énergétiques renouvelables portées par des citoyens ou des collectivités locales — Créer un cadre juridique et financier permettant aux habitants, entreprises et collectivités de produire, consommer et partager leur propre énergie renouvelable. | chiffres donnés : 10 000 communautés énergétiques renouvelables (cible) | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 17"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-013",
+   "texte": "[tondelier-les-ecologistes-013] Adopter un plan de démantèlement du réseau de distribution de gaz fossile et reconvertir et dépolluer les stations essence | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 18"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-024",
+   "texte": "[tondelier-les-ecologistes-024] En finir avec les chauffages au fioul en 2032 en visant le changement de système de chauffage de 300 000 ménages par an — Accompagner le changement des chaudières à gaz pour 25 % des ménages en 2032, en les remplaçant par des pompes à chaleur ou un raccordement à des réseaux de chaleur. | chiffres donnés : 300 000 ménages par an (cible) ; 25 % des ménages (cible) | échéance : 2032 | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 21"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-041",
+   "texte": "[tondelier-les-ecologistes-041] Doter de 7 milliards d'euros par an d'ici 2032 le Plan national d'adaptation au changement climatique — Lutter contre les feux de forêts et les inondations ; rafraîchir les bâtiments publics (hôpitaux, EHPAD, crèches, écoles) ; droit opposable à des protections solaires aux fenêtres, avec réduction de loyer automatique à défaut. | chiffres donnés : 7 milliards d'euros par an (montant) | échéance : d'ici 2032 | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 27"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-043",
+   "texte": "[tondelier-les-ecologistes-043] Créer une Caisse Nationale de Sécurité Climatique qui socialise et unifie la couverture des risques climatiques pour les résidences principales — Gouvernée par l'État et les collectivités avec représentation des assurances et mutuelles ; intègre le Fonds Barnier, le fonds d'érosion du trait de côte et le risque RGA ; remplace la garantie Cat-Nat par une cotisation climatique obligatoire (volet universel et volet propriétaires financé par une surprime pour racheter les résidences principales submergées). | incidence estimée : hausse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 27"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-044",
+   "texte": "[tondelier-les-ecologistes-044] Contenir l'érosion des littoraux dans l'Hexagone et en Outre-mer : adapter les PLU au trait de côte, protéger les dunes, restaurer les zones humides et réviser la loi Littoral pour des règles de construction plus exigeantes | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 27"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-052",
+   "texte": "[tondelier-les-ecologistes-052] Créer une planification écologique cohérente : adopter une SNBC-4 ramenant la France sur la trajectoire de l'accord de Paris et une stratégie nationale basse empreinte matières — Donner des moyens à l'OFB, l'ONF, l'ADEME, Météo France et au CEREMA ; élargir le mandat du Haut Conseil pour le Climat à la préservation de la biodiversité. | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 30"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-239",
+   "texte": "[tondelier-les-ecologistes-239] Garantir un prix de l'électricité compétitif pour la décarbonation des industries fortement exposées à la concurrence internationale en établissant un « contrat pour différence » (CPD) | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 77"
+  }
+ ]
+}

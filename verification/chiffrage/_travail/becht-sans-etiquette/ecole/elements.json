@@ -1,0 +1,41 @@
+{
+ "unite": "becht-sans-etiquette/ecole",
+ "a_chiffrer": [
+  {
+   "ref": "becht-sans-etiquette-040",
+   "texte": "[becht-sans-etiquette-040] Créer un service public numérique de l'éducation, du CP à l'université, offrant à chaque élève une leçon type pour chaque cours — Pour réviser, approfondir ou apprendre. | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-04-economique.md, p. 11 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-4-d23eb5f5d21db80b.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-044",
+   "texte": "[becht-sans-etiquette-044] Former les enseignants dès la première année d'université dans de véritables écoles normales recréées, axées sur la pédagogie autant que sur les savoirs — Fin du recrutement en quelques entretiens au mois d'août pour boucher les trous de la rentrée. | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-04-economique.md, p. 11 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-4-d23eb5f5d21db80b.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-046",
+   "texte": "[becht-sans-etiquette-046] Revaloriser les salaires des enseignants : 1,8 SMIC pour un professeur des écoles et 2,3 SMIC pour un agrégé en début de carrière — Contre 1,5 et 1,8 SMIC aujourd'hui, pour retrouver l'écart au salaire minimum d'il y a 30 ans ; effort financé notamment par la baisse de la démographie scolaire. | chiffres donnés : 1,8 SMIC (cible) ; 2,3 SMIC (cible) ; 1,5 SMIC (reference) ; 1,8 SMIC (reference) | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-04-economique.md, p. 11 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-4-d23eb5f5d21db80b.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-048",
+   "texte": "[becht-sans-etiquette-048] Créer une classe passerelle après le CM2 donnant à ceux qui en ont besoin une année entière pour entrer au collège sur de bonnes bases | chiffres donnés : 1 année (duree) | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-04-economique.md, p. 12 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-4-d23eb5f5d21db80b.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-049",
+   "texte": "[becht-sans-etiquette-049] Lancer un plan « mathématiques et sciences » pour relever le niveau au collège et au lycée, avec un examen de sciences en fin de collège | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-04-economique.md, p. 12 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-4-d23eb5f5d21db80b.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-051",
+   "texte": "[becht-sans-etiquette-051] Multiplier les classes Prépa-Talents dans les quartiers prioritaires pour préparer les jeunes de tous horizons aux concours des grandes écoles | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-04-economique.md, p. 12 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-4-d23eb5f5d21db80b.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-085",
+   "texte": "[becht-sans-etiquette-085] Maintenir la scolarisation en classe ordinaire ou Ulis pour les enfants dont le handicap le permet, avec des accompagnants au statut revalorisé et davantage de classes spécialisées | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-05-social.md, p. 7 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-5-fcaa35990f220f19.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-311",
+   "texte": "[becht-sans-etiquette-311] Créer un CAPES d'histoire de l'art | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-09-rayonnement.md, p. 5 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-9-30da48dec2db74af.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-324",
+   "texte": "[becht-sans-etiquette-324] Revenir à la semaine de cinq jours avec le mercredi matin, la classe finissant à 15 heures pour laisser quatre après-midis par semaine d'une heure et demie de sport en clubs scolaires | chiffres donnés : 5 jours par semaine (cible) ; 15 heures heure de fin de classe (cible) ; une heure et demie par après-midi, quatre après-midis par semaine (cible) | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-09-rayonnement.md, p. 6 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-9-30da48dec2db74af.pdf)"
+  }
+ ]
+}

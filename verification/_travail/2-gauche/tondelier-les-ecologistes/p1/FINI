@@ -1,0 +1,15 @@
+TERMINÉ 93 affirmations, 30 chiffrages
+
+Le validateur donne 0 erreur sur le dossier `p1/` (fichiers a01 à a10 et b01 à b10).
+
+- **Pas de chiffrage d'ensemble.** Le programme ne donne aucun total de dépenses, d'économies ou de recettes, ni de solde. Je n'ai donc relevé aucune affirmation de type `budget-global`. Les budgets des mesures sont rares (7 Md€/an pour le plan d'adaptation, 3 Md€ pour la loi sur les violences sexistes et sexuelles). Ils figurent déjà dans les chiffres des mesures et ne sont pas repris dans les fichiers b.
+- **Sources rarement citées.** La plupart des affirmations n'ont pas de `source_citee` (`null`). Seules quelques-unes en ont une : l'INSEE (pauvreté), le Club de Rome, le Gouvernement (87 % de désert médical en 2024) et la Cour internationale de justice (avis de juillet 2024).
+- **Chiffrages (fichiers b).** Il s'agit surtout de modes de financement (cotisations, taxes affectées, redevances, éco-organismes). Quelques références institutionnelles ou juridiques sont aussi notées comme `source`.
+- **Choix d'interprétation.**
+  - Je n'ai pas relevé les avis, les jugements ni les formules du type « modèle finlandais », « modèle québécois » ou « modèle portugais ».
+  - J'ai écarté les objectifs du candidat qui ne sont pas des effets annoncés, comme « 3 % de R&D en 2032 ».
+  - Les passages sur la dette, l'État, le consentement à l'impôt et le « mur des intérêts de la dette » n'apportent aucun fait vérifiable : ils n'ont pas été relevés.
+- **Sommaire.** Le fichier `sommaire-programme-consultation.md` n'est qu'une table des matières. Il ne contient aucune affirmation ni aucun chiffrage.
+- **Passages illisibles.** Seules les pages 1, 147 et 176 contiennent un fragment OCR sans portée (logos, un mot isolé). Le texte des 208 pages est exploitable, sans passage à vérifier sur le PDF original.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/2-gauche/tondelier-les-ecologistes/p1: 93 affirmations, 30 chiffrages, 0 erreur(s)

@@ -1,0 +1,13 @@
+J'ai chiffré la mesure le-pen-rn-090 (plan de modernisation des laboratoires). La validation finale passe, avec 0 erreur.
+
+**Estimation : 0,3 à 1,0 Md€ par an de coût, confiance faible.**
+- **Ce que dit le candidat :** le livret ne donne ni enveloppe, ni calendrier, ni public visé. Aucun de ses chiffrages listés ne recouvre cette mesure.
+- **Terme officiel :** le volet « équipement » de la loi de programmation de la recherche représente 120 M€ en autorisations d'engagement et 80 M€ en crédits de paiement dans le PLF 2026, soit environ 0,1 Md€ par an. La source est l'avis n° 2043 de l'Assemblée nationale, publié le 29 octobre 2025.
+- **Fourchette :** j'ai supposé un plan égal à 3 fois ce volet (0,3 Md€) pour le bas, et à 10 fois (1,0 Md€) pour le haut. Le haut inclut des mesures de conditions de travail et d'accueil de chercheurs étrangers.
+- **Limite :** le multiplicateur est un choix de ma part, pas une donnée sourcée. Il faut lire la fourchette comme un ordre de grandeur.
+
+Le fichier est `verification/chiffrage/_travail/le-pen-rn/enseignement-superieur-recherche/e01.jsonl`.
+
+TERMINÉ 1 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/le-pen-rn/enseignement-superieur-recherche: 1/1 mesures chiffrées, 0 erreur(s)

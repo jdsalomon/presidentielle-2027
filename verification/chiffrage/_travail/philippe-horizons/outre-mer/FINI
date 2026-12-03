@@ -1,0 +1,25 @@
+Validation à zéro erreur sur les 11 mesures. Sur ces 11, 8 ont un montant chiffré et 3 sont inestimables (209, 218, 219) ; la 255 est classée inestimable. Les lignes sont dans `e01.jsonl` (10 mesures) et `e02.jsonl` (la 255). Les montants sont en Md€ par an.
+
+| Réf. | Mesure | Fourchette | Méthode | Confiance |
+|---|---|---|---|---|
+| 209 | Loi de programmation économique | inestimable | aucun montant ni contenu financier | faible |
+| 210 | Marine nationale (doubler les navires) | 0,08 – 0,15 | calcul | faible |
+| 211 | Financements de l'eau | 0,05 – 0,15 | calcul | faible |
+| 212 | Retenues collinaires | 0,02 – 0,07 | calcul | faible |
+| 213 | Agriculture et changement climatique | 0,03 – 0,10 | calcul | faible |
+| 214 | Aéroport de Grande-Terre | 0,12 – 0,24 | officielle | moyenne |
+| 215 | Hôpital de Combani | 0,04 – 0,08 | officielle | moyenne |
+| 218 | Mangroves et coraux | inestimable | périmètre et budget absents | faible |
+| 219 | Énergies renouvelables et économie bleue | inestimable | aucun objectif ni soutien public précisé | faible |
+| 220 | Convergence SMIC et retraites de Mayotte | 0,07 – 0,25 | calcul | faible |
+| 255 | Narcotrafic | inestimable | moyens non précisés | faible |
+
+- **Aéroport et hôpital (214, 215)** : l'avis du Sénat du 13 mai 2025 sur la loi de programmation pour Mayotte donne 1,2 Md€ pour l'aéroport et 407 M€ pour le deuxième hôpital. Je les ai lissés sur 5 à 10 ans. Ces dépenses sont déjà inscrites dans la loi de 2025 ; je le signale dans les hypothèses.
+- **Marine nationale (210)** : le nombre de navires à ajouter n'est pas donné par le candidat. J'ai supposé 6 à 12 patrouilleurs outre-mer à 37 à 41 M€ pièce, avec un coût d'exploitation de 10 % par an. Le haut de la fourchette est probablement bas si le candidat vise des bâtiments plus gros.
+- **Narcotrafic (255)** : je n'ai trouvé aucune source officielle pour les montants. Les pistes de presse (14 M€ pour le plan Antilles-Guyane, 419 M€ pour le plan douanes 2030) sont citées dans le champ `calcul`, sans être retenues comme chiffre.
+- **SMIC de Mayotte (220)** : le calcul s'appuie sur l'Insee (écart de SMIC net, 24 200 salariés du privé) et sur l'estimation de l'IFRAP pour les minima sociaux. Le coût pour le budget public reste une hypothèse, d'où la confiance faible.
+- **Pas de double compte** : l'adaptation agricole (213) recoupe le fonds d'adaptation de 2 Md€ par an que le candidat chiffre déjà (c004), ce que j'indique dans les hypothèses.
+
+TERMINÉ 8 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/philippe-horizons/outre-mer: 11/11 mesures chiffrées, 0 erreur(s)

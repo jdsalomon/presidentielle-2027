@@ -1,0 +1,85 @@
+{
+ "unite": "labib-npa-revolutionnaires/defense",
+ "a_verifier": [
+  {
+   "ref": "labib-npa-revolutionnaires-a002",
+   "texte": "[labib-npa-revolutionnaires-a002] AFFIRMATION (constat) : L'impérialisme français a des bases militaires en Afrique et sur les cinq continents | chiffres : cinq continents | source citée par le candidat : aucune | citation : « en Afrique et sur les cinq continents où il a des bases militaires » | où : corpus/1-extreme-gauche/labib-npa-revolutionnaires/2026-06-communique-candidature.md, p. 1 (https://npa-revolutionnaires.org/wp-content/uploads/2026/06/260616_Communique-candidature-pour-site.pdf)"
+  },
+  {
+   "ref": "labib-npa-revolutionnaires-a009",
+   "texte": "[labib-npa-revolutionnaires-a009] AFFIRMATION (constat) : L'argent coule à flots pour les Rafale et la course aux armements, mais manque pour les hôpitaux, les écoles ou les pompiers | source citée par le candidat : aucune | citation : « L’argent coule à flots pour les Rafale et la course aux armements, mais manque pour les hôpitaux, les écoles ou les pompiers. » | où : corpus/1-extreme-gauche/labib-npa-revolutionnaires/2026-09-tract-4p-campagne.md, p. 1 (https://npa-revolutionnaires.org/wp-content/uploads/2026/09/260919_4p-campagne-A4.pdf)"
+  },
+  {
+   "ref": "labib-npa-revolutionnaires-a012",
+   "texte": "[labib-npa-revolutionnaires-a012] AFFIRMATION (constat) : Les autres candidats sont obsédés par les profits, comme ceux de Dassault grâce à ses avions de guerre Rafale | source citée par le candidat : aucune | citation : « obsédés par les profits, comme ceux de leur ami Dassault grâce à ses avions de guerre Rafale » | où : corpus/1-extreme-gauche/labib-npa-revolutionnaires/2026-09-tract-4p-campagne.md, p. 2 (https://npa-revolutionnaires.org/wp-content/uploads/2026/09/260919_4p-campagne-A4.pdf)"
+  },
+  {
+   "ref": "labib-npa-revolutionnaires-a024",
+   "texte": "[labib-npa-revolutionnaires-a024] AFFIRMATION (constat) : Les dépenses militaires explosent partout, dans l'Allemagne de Merz comme dans la France de Macron | source citée par le candidat : aucune | citation : « Et partout, c’est l’explosion des dépenses militaires. Dans l’Allemagne de Merz comme dans la France de Macron » | où : corpus/1-extreme-gauche/labib-npa-revolutionnaires/2026-09-tract-4p-campagne.md, p. 2 (https://npa-revolutionnaires.org/wp-content/uploads/2026/09/260919_4p-campagne-A4.pdf)"
+  },
+  {
+   "ref": "labib-npa-revolutionnaires-a025",
+   "texte": "[labib-npa-revolutionnaires-a025] AFFIRMATION (constat) : Partout sur la planète, les États remettent au goût du jour des formes rénovées de service militaire | source citée par le candidat : aucune | citation : « les États font l’apologie du militarisme et remettent au goût du jour des formes rénovées de service militaire. » | où : corpus/1-extreme-gauche/labib-npa-revolutionnaires/2026-09-tract-4p-campagne.md, p. 2 (https://npa-revolutionnaires.org/wp-content/uploads/2026/09/260919_4p-campagne-A4.pdf)"
+  },
+  {
+   "ref": "labib-npa-revolutionnaires-a029",
+   "texte": "[labib-npa-revolutionnaires-a029] AFFIRMATION (constat) : Le pays compte 12 Canadair mais bientôt 234 Rafale | chiffres : 12 Canadair ; 234 Rafale | source citée par le candidat : aucune | citation : « Le pays compte 12 Canadair… mais bientôt 234 Rafale ! » | où : corpus/1-extreme-gauche/labib-npa-revolutionnaires/2026-09-tract-4p-campagne.md, p. 2 (https://npa-revolutionnaires.org/wp-content/uploads/2026/09/260919_4p-campagne-A4.pdf)"
+  }
+ ],
+ "contexte": [],
+ "refs_contexte": [
+  "labib-npa-revolutionnaires-001",
+  "labib-npa-revolutionnaires-002",
+  "labib-npa-revolutionnaires-003",
+  "labib-npa-revolutionnaires-004",
+  "labib-npa-revolutionnaires-005",
+  "labib-npa-revolutionnaires-006",
+  "labib-npa-revolutionnaires-007",
+  "labib-npa-revolutionnaires-008",
+  "labib-npa-revolutionnaires-009",
+  "labib-npa-revolutionnaires-010",
+  "labib-npa-revolutionnaires-011",
+  "labib-npa-revolutionnaires-012",
+  "labib-npa-revolutionnaires-a001",
+  "labib-npa-revolutionnaires-a002",
+  "labib-npa-revolutionnaires-a003",
+  "labib-npa-revolutionnaires-a004",
+  "labib-npa-revolutionnaires-a005",
+  "labib-npa-revolutionnaires-a006",
+  "labib-npa-revolutionnaires-a007",
+  "labib-npa-revolutionnaires-a008",
+  "labib-npa-revolutionnaires-a009",
+  "labib-npa-revolutionnaires-a010",
+  "labib-npa-revolutionnaires-a011",
+  "labib-npa-revolutionnaires-a012",
+  "labib-npa-revolutionnaires-a013",
+  "labib-npa-revolutionnaires-a014",
+  "labib-npa-revolutionnaires-a015",
+  "labib-npa-revolutionnaires-a016",
+  "labib-npa-revolutionnaires-a017",
+  "labib-npa-revolutionnaires-a018",
+  "labib-npa-revolutionnaires-a019",
+  "labib-npa-revolutionnaires-a020",
+  "labib-npa-revolutionnaires-a021",
+  "labib-npa-revolutionnaires-a022",
+  "labib-npa-revolutionnaires-a023",
+  "labib-npa-revolutionnaires-a024",
+  "labib-npa-revolutionnaires-a025",
+  "labib-npa-revolutionnaires-a026",
+  "labib-npa-revolutionnaires-a027",
+  "labib-npa-revolutionnaires-a028",
+  "labib-npa-revolutionnaires-a029",
+  "labib-npa-revolutionnaires-a030",
+  "labib-npa-revolutionnaires-a031",
+  "labib-npa-revolutionnaires-a032",
+  "labib-npa-revolutionnaires-a033",
+  "labib-npa-revolutionnaires-a034",
+  "labib-npa-revolutionnaires-a035",
+  "labib-npa-revolutionnaires-a036",
+  "labib-npa-revolutionnaires-a037",
+  "labib-npa-revolutionnaires-a038",
+  "labib-npa-revolutionnaires-a039",
+  "labib-npa-revolutionnaires-c001",
+  "labib-npa-revolutionnaires-c002"
+ ]
+}

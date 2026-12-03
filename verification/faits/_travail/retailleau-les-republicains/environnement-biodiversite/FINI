@@ -1,0 +1,17 @@
+Les trois éléments sont vérifiés et le validateur final n'indique aucune erreur. Les deux PDF (Conseil d'État et Cour des comptes) n'étaient pas lisibles avec WebFetch. Je n'ai donc pas pu en recopier d'extrait. J'ai pris le rapport du Sénat n° 777 (septembre 2024) comme source pour a150 et c310.
+
+- **a150 (OFB, « fusion mal conçue ») : approximatif.** Le Sénat relève de vrais problèmes de mise en œuvre : doublons territoriaux, déspécialisation, et efficience de la fusion « pas encore pleinement » atteinte. Il note aussi que le principe de la fusion a été largement approuvé en 2019. Il ne parle ni de « confusion des missions » ni de « dilution des responsabilités », et ne qualifie pas la fusion de « mal conçue ».
+- **a157 (contentieux environnemental comme « marché ») : invérifiable.** Je n'ai trouvé aucune donnée sur un modèle économique d'associations fondé sur les recours. Le Conseil d'État indique ne disposer d'aucun dispositif statistique exhaustif sur les recours. Ce point vient d'un résumé de recherche, faute d'extrait lisible.
+- **c310 (retour à l'AFB et à l'ONCFS sans création de structure) : invérifiable.** La mesure ne donne aucun montant, et je n'ai trouvé aucun chiffrage du coût d'une défusion. Rétablir deux établissements et confier la police de l'environnement hors chasse à la gendarmerie suppose pourtant des structures et des transferts d'agents.
+
+J'ai relevé deux points dans le dernier fichier :
+- **Incohérence (a687 et a014) :** les trois lignes « faire mieux » (56 Md€), « faire moins » (32 Md€) et « être juste » (8 Md€) font 96 Md€. Le texte les présente comme la répartition de 146 Md€ pour le déficit. Il manque 50 Md€ par rapport à 146 Md€.
+- **Omission (c310) :** le coût de la suppression de l'OFB n'apparaît dans aucun des chiffrages d'ensemble (a014, a015, a687).
+
+Les autres chiffrages d'ensemble sont cohérents en interne : 21+30=51, 51+14=65, 7,5+4+3 à 4 environ 15, et 11,6/5 environ 2,3.
+
+Fichiers écrits dans `verification/faits/_travail/retailleau-les-republicains/environnement-biodiversite/` : `f01.jsonl` (les trois lignes) et `f02.jsonl` (incohérence et omission).
+
+TERMINÉ 3 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/retailleau-les-republicains/environnement-biodiversite: 3/3 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

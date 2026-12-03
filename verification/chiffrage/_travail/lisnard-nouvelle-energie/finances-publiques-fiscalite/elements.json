@@ -1,0 +1,37 @@
+{
+ "unite": "lisnard-nouvelle-energie/finances-publiques-fiscalite",
+ "a_chiffrer": [
+  {
+   "ref": "lisnard-nouvelle-energie-062",
+   "texte": "[lisnard-nouvelle-energie-062] Supprimer les impôts de production agricoles | incidence estimée : baisse-recettes | où : corpus/4-droite/lisnard-nouvelle-energie/2026-06-carnet-agriculture.md, p. 9 (https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/AGRICULTURE.pdf)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-085",
+   "texte": "[lisnard-nouvelle-energie-085] Instaurer une « règle d'or » institutionnelle de limitation des déficits publics, appliquée aux dépenses de fonctionnement mais pas à l'investissement — Signal pour les créanciers et garde-fou contre les errements politiques ; principe qui vaut déjà pour les collectivités territoriales. | incidence estimée : economie | où : corpus/4-droite/lisnard-nouvelle-energie/pages/etre-maitre-de-notre-destin.md (https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-086",
+   "texte": "[lisnard-nouvelle-energie-086] Réduire les dépenses publiques de 8 points de PIB en 10 ans et les maintenir en deçà de 50 % — Par la réforme de l'État, celle des retraites et du système de santé, ainsi que la décentralisation. Référence : 55,6 % du PIB en 2019 contre 47 % en moyenne dans la zone euro. | chiffres donnés : 8 points de PIB points de PIB (cible) ; 50 % % du PIB (cible) ; 55,6 % % du PIB (reference) | échéance : en 10 ans | incidence estimée : economie | où : corpus/4-droite/lisnard-nouvelle-energie/pages/etre-maitre-de-notre-destin.md (https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/) ; corpus/4-droite/lisnard-nouvelle-energie/le-programme-pour-2027.md (https://www.unenouvelleenergie.fr/notre-programme/)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-088",
+   "texte": "[lisnard-nouvelle-energie-088] S'engager vers la baisse de la dette publique par rapport au PIB : plan de lutte contre les gaspillages et doublons pendant 5 ans, puis équilibrage structurel des dépenses et des recettes, puis reflux de la dette — Distinguer les composantes de la dette (générale, retraites, Covid, climatique). Pas d'annulation de la dette ni de non-remboursement. | chiffres donnés : 5 ans ans (duree) | échéance : sans attendre 2027 | incidence estimée : economie | où : corpus/4-droite/lisnard-nouvelle-energie/pages/etre-maitre-de-notre-destin.md (https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-138",
+   "texte": "[lisnard-nouvelle-energie-138] Réformer les droits de succession sur les entreprises | incidence estimée : baisse-recettes | où : corpus/4-droite/lisnard-nouvelle-energie/pages/reussir-une-nouvelle-ambition-francaise.md (https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-250",
+   "texte": "[lisnard-nouvelle-energie-250] Exonérer de CFE et de cotisations URSSAF toute entreprise nouvelle pendant les douze premiers mois, puis calculer les cotisations sur les revenus effectivement perçus, sans assiette forfaitaire minimale avant la troisième année — Aujourd'hui les cotisations et la CFE sont réclamées avant le premier euro de chiffre d'affaires. | chiffres donnés : douze mois mois (duree) ; troisième année année (autre) | incidence estimée : baisse-recettes | où : corpus/4-droite/lisnard-nouvelle-energie/livre-noir-de-la-bureaucratie.md, p. 7 (https://www.unenouvelleenergie.fr/api/media/file/Nouvelle_energie_Livre_noir_pages_20_24_inversees.pdf) ; corpus/4-droite/lisnard-nouvelle-energie/livre-noir-de-la-bureaucratie.md, p. 11 (https://www.unenouvelleenergie.fr/api/media/file/Nouvelle_energie_Livre_noir_pages_20_24_inversees.pdf)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-251",
+   "texte": "[lisnard-nouvelle-energie-251] Rétablir l'imposition de l'usufruitier sur la valeur de l'usufruit (et non de la pleine propriété) et supprimer l'IFI pour le remplacer par une fiscalité foncière assise sur des valeurs vénales actualisées | incidence estimée : baisse-recettes | où : corpus/4-droite/lisnard-nouvelle-energie/livre-noir-de-la-bureaucratie.md, p. 7 (https://www.unenouvelleenergie.fr/api/media/file/Nouvelle_energie_Livre_noir_pages_20_24_inversees.pdf)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-253",
+   "texte": "[lisnard-nouvelle-energie-253] Exonérer automatiquement de plein droit de la taxe sur les locaux vacants pendant toute la durée des travaux faisant l'objet d'un permis ou d'une déclaration préalable déposé en mairie | incidence estimée : baisse-recettes | où : corpus/4-droite/lisnard-nouvelle-energie/livre-noir-de-la-bureaucratie.md, p. 8 (https://www.unenouvelleenergie.fr/api/media/file/Nouvelle_energie_Livre_noir_pages_20_24_inversees.pdf)"
+  }
+ ]
+}

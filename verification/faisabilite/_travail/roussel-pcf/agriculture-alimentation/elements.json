@@ -1,0 +1,49 @@
+{
+ "unite": "roussel-pcf/agriculture-alimentation",
+ "a_examiner": [
+  {
+   "ref": "agriculture-alimentation/commerce-international",
+   "position": "Interdire à l'import toute production agricole ou industrielle interdite en France ou en Europe."
+  },
+  {
+   "ref": "agriculture-alimentation/souverainete-alimentaire",
+   "position": "Transformation agroécologique au service de la souveraineté alimentaire et planification alimentaire territoriale fondée sur les circuits courts."
+  },
+  {
+   "ref": "agriculture-alimentation/pac",
+   "position": "Refonder la Politique Agricole Commune."
+  },
+  {
+   "ref": "agriculture-alimentation/bio-agroecologie",
+   "position": "Engager une transformation agroécologique d'ampleur au service de la souveraineté alimentaire et de la biodiversité."
+  },
+  {
+   "ref": "agriculture-alimentation/installation-foncier",
+   "position": "Pacte d'avenir avec les agriculteurs : massifier l'installation, sécuriser les revenus, nouveaux services publics et système coopératif."
+  },
+  {
+   "ref": "agriculture-alimentation/circuits-courts-transformation",
+   "position": "Planification alimentaire territoriale fondée sur les circuits courts, de la collecte à la distribution."
+  },
+  {
+   "ref": "agriculture-alimentation/formation-recherche",
+   "position": "Renforcer la recherche agronomique publique et l'enseignement agricole public."
+  },
+  {
+   "ref": "agriculture-alimentation/artificialisation",
+   "position": "Combattre l'artificialisation des sols et implanter les énergies renouvelables en préservant les terres agricoles."
+  },
+  {
+   "ref": "agriculture-alimentation/intrants-energie",
+   "position": "Favoriser l'autofourniture des semences, engrais et aliments du bétail, et électrifier agriculture, transport et logement."
+  },
+  {
+   "ref": "agriculture-alimentation/ogm-semences",
+   "position": "S'opposer au brevetage du vivant, notamment des semences."
+  },
+  {
+   "ref": "agriculture-alimentation/gouvernance-agricole",
+   "position": "Pacte d'avenir avec les agriculteurs : installation, revenus sécurisés, nouveaux services publics et véritable système coopératif agricole."
+  }
+ ]
+}

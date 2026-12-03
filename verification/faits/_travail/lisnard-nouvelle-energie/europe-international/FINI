@@ -1,0 +1,20 @@
+J'ai vérifié les six éléments et le validateur passe sans erreur. Il compte 6 éléments vérifiés et 1 omission (comptée comme incohérence).
+
+| Réf. | Verdict | Point principal |
+|---|---|---|
+| a082 | approximatif | Le Sénat documente des cas de surtransposition (rapport de 2018). « Au seul détriment » et « ses partenaires n'appliquent pas » généralisent sans données comparatives. |
+| a152 | trompeur | Le chiffre UE (environ 13 000 textes) est exact. Pour les États-Unis, 3 500 ne compte que les lois du Congrès. Le Sénat retient 5 500 avec les 2 000 résolutions. Le total UE inclut en plus plus de 6 600 actes délégués et d'exécution. |
+| a155 | invérifiable | Le PDF du rapport Draghi n'a pas pu être lu. La causalité « directement liée à la réglementation » n'a donc pas été confrontée au texte. |
+| a156 | approximatif | L'orientation (IA, 5G, renouvelables) correspond aux analyses publiées. Le document « China Standards 2035 » n'a pas été publié sous ce nom, et « imposer » est une interprétation. |
+| c010 | approximatif | Source conforme : 5 % des centrales pèsent 73 % des émissions de CO2 de la production d'électricité fossile. Ce n'est pas l'ensemble des émissions mondiales. |
+| c011 | approximatif | Source conforme : 88 à 95 % de la charge plastique des fleuves, pas de l'ensemble des déchets plastiques océaniques. Les auteurs signalent de fortes incertitudes. |
+
+L'omission concerne le budget global (a252, 200 Md€ d'économies annoncés sans détail). Aucune mesure du thème europe-international n'est chiffrée, donc on ne sait pas si elles entrent dans ce total.
+
+Pour a155, l'extrait de source vient de la page de la Commission, qui ne cite pas la réglementation comme cause directe.
+
+Les fichiers sont `f01.jsonl` (les six vérifications) et `f02.jsonl` (l'omission), dans `verification/faits/_travail/lisnard-nouvelle-energie/europe-international/`.
+
+TERMINÉ 6 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/lisnard-nouvelle-energie/europe-international: 6/6 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

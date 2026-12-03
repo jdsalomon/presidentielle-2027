@@ -1,0 +1,53 @@
+{
+ "unite": "tondelier-les-ecologistes/retraites",
+ "a_examiner": [
+  {
+   "ref": "retraites/age-legal",
+   "position": "Abroger l'âge légal de 64 ans pour revenir immédiatement à 62 ans minimum, avec l'objectif d'une retraite à 60 ans, réinstaurée pour ceux qui ont travaillé tôt dans des conditions pénibles."
+  },
+  {
+   "ref": "retraites/penibilite-carrieres-longues",
+   "position": "Réintroduire les 4 critères supprimés en 2017, ajouter les risques psychosociaux, prendre en compte les emplois féminisés, avec trimestres de retraite. Retraite à 60 ans pour ceux qui ont travaillé tôt dans des conditions pénibles ; pénibilité du travail de la mer reconnue."
+  },
+  {
+   "ref": "retraites/pension-minimale",
+   "position": "Augmenter progressivement le minimum contributif et l'ASPA jusqu'au seuil de pauvreté, avec un rendez-vous retraite à 55 ans pour les assurés dont l'estimation est sous ce seuil."
+  },
+  {
+   "ref": "retraites/indexation-revalorisation",
+   "position": "Indexer les pensions de manière juste et différenciée, avec sous-indexation des plus hautes retraites."
+  },
+  {
+   "ref": "retraites/capitalisation",
+   "position": "Refuser toute évolution vers la capitalisation, en particulier la retraite à points, et remplacer les comptes épargne retraite et assurances-vie par un fonds géré par la Caisse des dépôts investissant dans la transition, le logement social et les industries vertes."
+  },
+  {
+   "ref": "retraites/financement",
+   "position": "Étendre les cotisations à l'épargne salariale, intéressement, participation et actions gratuites ; +1 point de cotisation déplafonnée au-dessus du plafond de la Sécurité sociale ; +0,2 point par an de cotisations vieillesse pendant le quinquennat ; équilibre visé en 2050."
+  },
+  {
+   "ref": "retraites/validation-trimestres",
+   "position": "Valider des trimestres sous statut de mentorat dans le travail de la mer, avec critères de pénibilité par branche."
+  },
+  {
+   "ref": "retraites/gouvernance",
+   "position": "Convoquer une conférence travail-retraite visant l'équilibre du régime général en 2050, intégrant les risques climatiques et géopolitiques."
+  },
+  {
+   "ref": "retraites/hautes-pensions-fiscalite",
+   "position": "Supprimer l'abattement fiscal de 10 % pour les retraités et sous-indexer les plus hautes retraites."
+  },
+  {
+   "ref": "retraites/systeme-points-repartition",
+   "position": "Refuser toute évolution vers la capitalisation, en particulier la retraite à points."
+  },
+  {
+   "ref": "retraites/droits-familiaux",
+   "position": "Unifier les droits familiaux et conjugaux des caisses publiques et privées (réversion, majorations) pour améliorer la retraite des femmes."
+  },
+  {
+   "ref": "retraites/investissement-fonds",
+   "position": "Obliger FRR, Agirc-Arrco, ERAFP et assurances privées à des investissements responsables climatiquement et socialement, interdire les secteurs fossiles, et favoriser renouvelables et logement social."
+  }
+ ]
+}

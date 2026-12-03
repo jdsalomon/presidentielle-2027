@@ -1,0 +1,33 @@
+{
+ "unite": "lisnard-nouvelle-energie/retraites",
+ "a_examiner": [
+  {
+   "ref": "retraites/age-legal",
+   "position": "Porter l'âge légal à 65 ans avant toute réforme d'ensemble, par nécessité d'équilibre financier, faute de quoi les pensions devraient baisser."
+  },
+  {
+   "ref": "retraites/pension-minimale",
+   "position": "Socle de pension minimale par répartition attribué sans condition dès 65 ans, complété par un minimum vieillesse de 1 000 euros par mois."
+  },
+  {
+   "ref": "retraites/capitalisation",
+   "position": "Faire évoluer tous les autres régimes vers la capitalisation à partir des cotisations obligatoires, en environ 8 tranches jusqu'à 116 milliards d'euros capitalisés, soit environ 40 % des retraites."
+  },
+  {
+   "ref": "retraites/emploi-seniors-cumul",
+   "position": "Rétablir et pérenniser l'exonération de cotisations sociales pour les soignants libéraux en cumul emploi-retraite."
+  },
+  {
+   "ref": "retraites/gouvernance",
+   "position": "Créer une Agence Centrale Publique de Retraite chargée de toute la gestion, remplaçant tous les organismes actuels."
+  },
+  {
+   "ref": "retraites/systeme-points-repartition",
+   "position": "Faire évoluer tous les autres régimes vers la capitalisation individuelle, jusqu'à 116 milliards d'euros capitalisés, environ 40 % des retraites."
+  },
+  {
+   "ref": "retraites/droits-familiaux",
+   "position": "Supprimer le certificat annuel de non-remariage : l'état civil signale tout remariage à la caisse, la charge de la preuve étant renversée."
+  }
+ ]
+}

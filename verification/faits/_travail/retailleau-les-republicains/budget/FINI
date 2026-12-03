@@ -1,0 +1,24 @@
+Les 6 éléments sont vérifiés et le validateur ne signale aucune erreur. Il compte 12 incohérences ou omissions.
+
+**Verdicts**
+- **a014 (197 Md€ en 2032) : approximatif.** Les fiches additionnent bien 197 Md€ (197 − 51 = 146). Le point de départ du candidat (déficit de 5,2 % en 2027) et sa croissance de 0,8 % sont proches du PLF 2027 (5,0 % de déficit, 1,0 % de croissance). Le déflateur de 1,5 % dépasse pourtant l'historique d'avant 2020 que le texte cite (1,2 à 1,4 %). Je n'ai pas consulté la mission Jaravel-Ragot-Tavernier-Valla ni les données de l'AFT.
+- **a015 (51 + 14 = 65 Md€) : approximatif.** L'arithmétique tient. Le rattachement des financements est fragile : 15 Md€ de cotisations patronales sont gagés sur un compte social unique chiffré 10 Md€. Le seuil zéro cotisation vaut 10 Md€ ici, contre « près de 11 Md€ » dans le livret.
+- **a077 (« au moins 30 Md€ ») : surestime.** La borne basse de la fourchette est 28,5 Md€, et 4 Md€ d'impôt sur les sociétés sont une recette, pas une économie. Le poste des ruptures conventionnelles (7 à 8 Md€) représente 74 à 85 % de leur coût de 9,4 Md€ en 2024.
+- **a389 (15 Md€ d'économies grâce à l'IA) : surestime.** Le rapport IGF-IGAS-IGA ne chiffre aucune économie nette. Le « sans recouvrement » est contredit par les fiches, qui comptent déjà ces économies ailleurs : 25 Md€ de départs non remplacés, achats, « IA anti-fraude ».
+- **a397 (23 Md€ bruts, 11,6 Md€ nouveaux) : approximatif.** Les sommes sont justes. En revanche, 5 Md€ de « Simplifier l'État » sont du nouveau « intégral », ce qui contredit « l'essentiel déjà financé ». Les 10 à 15 Md€ de data centers et le sur-amortissement restent hors du compte.
+- **a687 (répartition 56 / 32 / 8) : trompeur.** Ces trois blocs font 96 Md€, pas 146. Le reste des 197 Md€ vient de la sphère sociale et des collectivités.
+
+**Incohérences et omissions notables**
+- Les 7,5 Md€ de produits financiers des réserves de retraite sont intenables : le maximum plausible en 2032 est d'environ 2,6 Md€.
+- Les mesures d'âge valent 12 Md€ dans la fiche et « près de 9 » dans la page de mesure.
+- Le troisième enfant coûte 3 Md€ en note de bas de page et 1,5 Md€ dans le texte.
+- Les 125 000 départs non remplacés attribués à l'IA (livret) comptent déjà dans les 400 000 départs des fiches, qui parlent de 150 000 postes.
+- Le prêt de l'État pour les EPR2 (environ 43,7 Md€), plusieurs baisses d'impôt sans chiffrage et des dépenses de livrets (congé de naissance, garde d'enfants, pré-apprentissage…) sont absents du budget d'ensemble.
+
+Pour a077, le chiffre de l'Unédic cité dans le rapport du Sénat vient d'un résumé de recherche, que je n'ai pas recopié depuis la page. Je l'ai donc écrit dans l'explication mais pas dans les sources.
+
+Les fichiers sont dans `verification/faits/_travail/retailleau-les-republicains/budget/` : `f01.jsonl` (les 6 éléments) et `f02.jsonl` (les incohérences et omissions).
+
+TERMINÉ 6 éléments vérifiés, 12 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/retailleau-les-republicains/budget: 6/6 éléments vérifiés, 12 incohérence(s), 0 erreur(s)

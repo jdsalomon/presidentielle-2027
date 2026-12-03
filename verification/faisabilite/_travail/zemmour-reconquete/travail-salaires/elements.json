@@ -1,0 +1,25 @@
+{
+ "unite": "zemmour-reconquete/travail-salaires",
+ "a_examiner": [
+  {
+   "ref": "travail-salaires/emplois",
+   "position": "Supprimer la mission de mise en relation entre offre et demande d'emploi de France Travail (4 Md€ par an)."
+  },
+  {
+   "ref": "travail-salaires/cotisations",
+   "position": "Supprimer la CSG sur les revenus du travail (+10 % de revenus) ; baisser impôts et charges des entreprises pour rapprocher net et brut."
+  },
+  {
+   "ref": "travail-salaires/hausse-salaires",
+   "position": "Supprimer la CSG sur les revenus du travail pour +10 % de revenus pour tous les actifs."
+  },
+  {
+   "ref": "travail-salaires/democratie-entreprise",
+   "position": "Supprimer les subventions aux syndicats (0,1 Md€ par an)."
+  },
+  {
+   "ref": "travail-salaires/chomage",
+   "position": "Limiter à trois ans le RSA pour les bénéficiaires en capacité de travailler (4,8 Md€ par an)."
+  }
+ ]
+}

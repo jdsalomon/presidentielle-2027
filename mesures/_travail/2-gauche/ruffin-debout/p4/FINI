@@ -1,0 +1,25 @@
+TERMINÉ 66 mesures
+
+Le validateur donne 0 erreur et 0 avertissement sur les trois fichiers (`01.jsonl`, `02.jsonl`, `03.jsonl`). Les documents n'ont pas de numérotation officielle, donc `numero_officiel` est partout `null`.
+
+Doutes à connaître pour la fusion :
+- **Bash refusé au départ :** la première tentative de génération par script, que j'ai écrite en dehors du dossier de sortie, a été refusée. J'ai écrit les fichiers directement avec Write, et le validateur a ensuite fonctionné normalement.
+- **Canadair :** les deux documents donnent des cibles différentes. Le plan de redressement vise 16 appareils (mesure 034), le plan urgence-climat vise environ 30, soit 18 de plus pour 900 M€ (mesure 046). J'ai gardé deux lignes, chacune avec sa propre source.
+- **Mesures fusionnées sur les deux documents :**
+  - le recrutement de pompiers professionnels (032) ;
+  - les cagoules filtrantes (033) ;
+  - les camions-citernes (035) ;
+  - la dotation « reconstruction écologique » (028) ;
+  - le Fonds Barnier (057), qui cumule les pages 12 et 15 du plan urgence-climat.
+- **Citations courtes :** elles sont tronquées aux lignes propres, car le texte pdftotext est entrecoupé de numéros de notes et de morceaux de phrases déplacés. C'est le cas des mesures 016, 019, 023, 027, 028 et 039.
+- **Mesures à statut particulier :**
+  - la taxe Zucman et la réforme des successions sont présentées dans la note comme des options (« Proposition 1 » et « Proposition 2 »), et la note signale un risque de sécurité juridique pour la taxe Zucman ;
+  - la fraude fiscale et la fraude aux cotisations sociales sont hors chiffrage officiel ;
+  - la gestion combustible/essences (063) est classée `intention`.
+- **Non extrait :**
+  - l'annulation de la dette détenue par la BCE, que le plan écarte ;
+  - les diagnostics ;
+  - les hypothèses hautes de certains syndicats (10 000 camions-citernes d'ici 2032), que je n'ai gardées que dans le `detail` de la mesure 035.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/ruffin-debout/p4: 66 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : finances-publiques-fiscalite 17, energie-climat 10, securite-justice 10, agriculture-alimentation 8, logement 5, entreprises-industrie 3, territoires-ruralite 3, transports 3, protection-sociale 2, environnement-biodiversite 2, europe-international 1, sante 1, enseignement-superieur-recherche 1

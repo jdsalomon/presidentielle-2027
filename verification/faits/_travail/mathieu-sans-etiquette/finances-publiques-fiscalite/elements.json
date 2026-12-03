@@ -1,0 +1,36 @@
+{
+ "unite": "mathieu-sans-etiquette/finances-publiques-fiscalite",
+ "a_verifier": [
+  {
+   "ref": "mathieu-sans-etiquette-011",
+   "texte": "[mathieu-sans-etiquette-011] MESURE CHIFFRÉE : Publier un budget détaillé et des rapports réguliers sur les dépenses, contrats, indemnisations, prestations et coûts électoraux, avec contrôle financier et évaluation indépendante | chiffres : 17 à 33 millions d'euros € (cout) ; 150 à 220 millions d'euros € (cout) ; 167 à 253 millions d'euros € (cout) | citation : « Un budget détaillé et des rapports réguliers publieront les dépenses, contrats, indemnisations, prestations et coûts électoraux. Le contrôle financier et l’évaluation indépendante accompagneront l’ensemble du processus. » | où : corpus/6-divers/mathieu-sans-etiquette/programme.md (https://benoitmathieu2027.fr/programme)"
+  }
+ ],
+ "contexte": [
+  "Chiffrage d'ensemble annoncé par le candidat :",
+  "[mathieu-sans-etiquette-a001] AFFIRMATION (budget-global) : Les documents de chiffrage préparatoires évaluent l'ordre de grandeur total du programme à 167 à 253 millions d'euros (convention de 17 à 33 millions, référendum de 150 à 220 millions) | chiffres : 167 à 253 millions d'euros total ; 17 et 33 millions d'euros total ; 150 et 220 millions d'euros total | source citée par le candidat : documents de chiffrage préparatoires | citation : « Les documents de chiffrage préparatoires évaluent l’organisation de la convention entre 17 et 33 millions d’euros et un référendum national entre 150 et 220 millions d’euros, soit un ordre de grandeur total de 167 à 253 millions d’euros. » | où : corpus/6-divers/mathieu-sans-etiquette/programme.md (https://benoitmathieu2027.fr/programme)"
+ ],
+ "refs_contexte": [
+  "mathieu-sans-etiquette-a001",
+  "mathieu-sans-etiquette-001",
+  "mathieu-sans-etiquette-002",
+  "mathieu-sans-etiquette-003",
+  "mathieu-sans-etiquette-004",
+  "mathieu-sans-etiquette-005",
+  "mathieu-sans-etiquette-006",
+  "mathieu-sans-etiquette-007",
+  "mathieu-sans-etiquette-008",
+  "mathieu-sans-etiquette-009",
+  "mathieu-sans-etiquette-010",
+  "mathieu-sans-etiquette-011",
+  "mathieu-sans-etiquette-a001",
+  "mathieu-sans-etiquette-a002",
+  "mathieu-sans-etiquette-a003",
+  "mathieu-sans-etiquette-a004",
+  "mathieu-sans-etiquette-a005",
+  "mathieu-sans-etiquette-a006",
+  "mathieu-sans-etiquette-a007",
+  "mathieu-sans-etiquette-c001",
+  "mathieu-sans-etiquette-c002"
+ ]
+}

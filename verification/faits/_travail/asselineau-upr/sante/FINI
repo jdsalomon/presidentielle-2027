@@ -1,0 +1,18 @@
+Les 4 éléments sont vérifiés et le validateur donne zéro erreur. Les pages de la Cour des comptes et de la DREES n'ont pas pu être ouvertes (erreur de connexion, PDF illisible). Les extraits viennent donc des résultats de recherche qui les citent, et je l'ai écrit dans les explications.
+
+- **a041, approximatif :** la Cour des comptes (octobre 2023) confirme une vétusté croissante et un endettement de 30 Md€ en 2019. Le programme, qui date de 2022, ne tient pas compte du Ségur ni de la hausse de l'investissement depuis 2021.
+- **a042, approximatif :** le constat de dégradation est en partie étayé. Aucune source consultée ne confirme ni ne contredit qu'il faille sortir des contraintes de l'UE et de l'euro pour réinvestir.
+- **a094, trompeur :** la Cour attribue la dégradation à des plans d'investissement antérieurs et à l'endettement, pas à l'euro. Seul l'hôpital a été examiné, alors que la phrase vise tous les services publics.
+- **c006, invérifiable :** le candidat ne chiffre pas la mesure et je n'ai trouvé ni le nombre de médecins concernés ni chiffrage officiel. Un dispositif voisin de 2007 a coûté 20 M€ pour 773 bénéficiaires en 2010, ce qui n'est pas extrapolable.
+
+J'ai ajouté deux incohérences dans `f02.jsonl` :
+- **Omission :** la majoration de 20 % n'apparaît pas dans les 27 Md€ d'économies.
+- **Incohérence :** le programme décrit un sous-investissement chronique tout en annonçant ces économies sans dégrader les services publics.
+
+TERMINÉ 4 éléments vérifiés, 2 incohérences
+
+Sources :
+- [Cour des comptes, situation financière des hôpitaux publics (2023)](https://www.ccomptes.fr/fr/publications/la-situation-financiere-des-hopitaux-publics-apres-la-crise-sanitaire)
+- [Sénat, Déserts médicaux : agir vraiment](https://www.senat.fr/rap/r12-335/r12-33515.html)
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/asselineau-upr/sante: 4/4 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

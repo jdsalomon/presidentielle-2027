@@ -1,0 +1,8 @@
+TERMINÉ 21 affirmations, 3 chiffrages
+
+- **Sources :** le candidat ne cite aucune source pour ses chiffres. Le seul renvoi est la loi 55-385 du 03/04/1955, que j'ai notée comme `source_citee` de l'affirmation a017. Aucune ligne de type `source` n'a donc été écrite.
+- **Chiffrages :** les économies et recettes de la section « BUDGET » figurent déjà dans le champ `chiffres` des mesures, donc je ne les ai pas répétées. Les trois lignes de `b01.jsonl` sont des financements sans montant (mesures 075, 082, 013 et 014).
+- **Budget global :** le candidat n'annonce ni total ni solde. J'ai relevé deux affirmations `budget-global` : les recettes (90 Mds d'impôts sur les revenus, 62 Mds d'impôts sur les sociétés) et le budget par administration (150, 120 et 300 Mds). J'ai ajouté une affirmation sur l'intitulé « BUDGET avec chiffrages possibles ».
+- **Passages ignorés :** le texte sur les cookies et la confidentialité en fin de page, qui ne relève pas du programme.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/6-divers/collovati-le-peuple-francais/p1: 21 affirmations, 3 chiffrages, 0 erreur(s)

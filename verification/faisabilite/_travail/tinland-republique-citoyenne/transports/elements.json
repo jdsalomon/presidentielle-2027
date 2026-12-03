@@ -1,0 +1,73 @@
+{
+ "unite": "tinland-republique-citoyenne/transports",
+ "a_examiner": [
+  {
+   "ref": "transports/autoroutes",
+   "position": "Annuler totalement le contrat de privatisation des autoroutes, l'État reprenant ses droits et devoirs."
+  },
+  {
+   "ref": "transports/fret-report-modal",
+   "position": "Développer fortement le fret ferroviaire et le ferroutage, et taxer le transport de marchandises selon la distance parcourue."
+  },
+  {
+   "ref": "transports/transports-locaux",
+   "position": "Développer les transports publics sur tout le territoire, intensifier les lignes de bus et de tramway, créer des parkings périphériques et limiter voire interdire les voitures en centre-ville."
+  },
+  {
+   "ref": "transports/gratuite-tarification",
+   "position": "Gratuité des transports publics en bus et en tramways."
+  },
+  {
+   "ref": "transports/secteur-public",
+   "position": "Stopper la privatisation des aéroports, annuler le contrat de privatisation des autoroutes et mettre fin aux privatisations des services publics, dont les transports."
+  },
+  {
+   "ref": "transports/voiture-electrique",
+   "position": "Aides publiques pour la voiture électrique puis, le plus vite possible, la voiture à hydrogène accessible à tous (autonomie minimale 800 km), et développement des hybrides et électriques."
+  },
+  {
+   "ref": "transports/maritime-ports",
+   "position": "Taxer le secteur maritime (marine marchande et touristique), présenté comme parmi les plus polluants."
+  },
+  {
+   "ref": "transports/fiscalite-aerien",
+   "position": "Taxer le secteur de l'aviation commerciale, présenté comme parmi les plus polluants."
+  },
+  {
+   "ref": "transports/securite-routiere",
+   "position": "110 km/h sur autoroute, 80 km/h sur routes secondaires, 20 km/h dans les centres-villes fréquentés, alcool toléré 0,2 g, interdiction du téléphone au volant, éthylotest antidémarrage, limiteurs de vitesse, zéro amnistie, éducation routière et brevet de sécurité routière."
+  },
+  {
+   "ref": "transports/accessibilite",
+   "position": "Une France accessible à tous, avec accès au cadre bâti et aux transports, et mise aux normes des infrastructures sur l'ensemble du territoire."
+  },
+  {
+   "ref": "transports/motorisations-alternatives",
+   "position": "Voiture électrique puis voiture à hydrogène accessible à tous (800 km d'autonomie minimale) et développement des bus hybrides."
+  },
+  {
+   "ref": "transports/poids-lourds",
+   "position": "Taxer le transport routier, ferroviaire et aérien de marchandises selon la distance parcourue, hors productions inexistantes sur le sol de la République."
+  },
+  {
+   "ref": "transports/covoiturage",
+   "position": "Développer avec force le covoiturage."
+  },
+  {
+   "ref": "transports/grande-vitesse-intercites",
+   "position": "Geler totalement et annuler le projet de LGV Poitiers-Limoges, jugé « affairiste » et d'un coût irresponsable (2 Md€)."
+  },
+  {
+   "ref": "transports/aerien-regulation",
+   "position": "Stopper immédiatement la privatisation des aéroports français."
+  },
+  {
+   "ref": "transports/stationnement",
+   "position": "Développer les parkings en périphérie des villes en limitant, voire interdisant, l'accès des voitures au centre-ville."
+  },
+  {
+   "ref": "transports/nuisances",
+   "position": "Lutte sévère contre les nuisances sonores subies par plus de 9 millions de Français, dues aux transports et au voisinage."
+  }
+ ]
+}

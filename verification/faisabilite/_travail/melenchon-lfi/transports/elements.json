@@ -1,0 +1,113 @@
+{
+ "unite": "melenchon-lfi/transports",
+ "a_examiner": [
+  {
+   "ref": "transports/autoroutes",
+   "position": "Renationaliser les autoroutes en revenant sur les hausses de prix passées, et revenir sur les privatisations."
+  },
+  {
+   "ref": "transports/reseau-ferroviaire",
+   "position": "Grands travaux de rénovation des voies et réouverture des lignes et gares fermées depuis trente ans, arrêt des suppressions de lignes du quotidien, plus de trains et de guichets physiques, moratoire sur les fermetures de gares et services publics."
+  },
+  {
+   "ref": "transports/fret-report-modal",
+   "position": "Logistique verte, retour sur la liquidation de Fret SNCF, développement massif du fret ferroviaire (wagon isolé, raccordement obligatoire des plateformes), plan ferroutage et report modal (maritime, fluvial, dirigeable) et relance des ports en logique multimodale."
+  },
+  {
+   "ref": "transports/transports-locaux",
+   "position": "Mailler le pays de transports publics interconnectés, transport à la demande hors zones denses, ouverture des transports scolaires à d'autres usagers, maillage garantissant 15 à 30 minutes des services essentiels, plan pour l'Outre-mer."
+  },
+  {
+   "ref": "transports/gratuite-tarification",
+   "position": "Créer un statut « famille monoparentale » ouvrant droit à des réductions de tarifs dans les transports et services publics, et assurer la gratuité réelle de l'éducation publique, transport scolaire compris."
+  },
+  {
+   "ref": "transports/fiscalite-carburants",
+   "position": "Décret de blocage des prix du carburant pour ramener le prix à 1,70 € le litre dès le début du mandat."
+  },
+  {
+   "ref": "transports/secteur-public",
+   "position": "Pôle public des transports et de la mobilité, renationalisation des autoroutes et des aéroports stratégiques, retour sur les privatisations."
+  },
+  {
+   "ref": "transports/voiture-electrique",
+   "position": "Planifier des voitures électriques légères et abordables, et diffuser par la commande publique et le leasing social."
+  },
+  {
+   "ref": "transports/industrie-auto",
+   "position": "Planifier la construction de modèles de voitures électriques légères et abordables."
+  },
+  {
+   "ref": "transports/amenagement",
+   "position": "Maillage garantissant 15 à 30 minutes entre tout domicile et les services essentiels, moratoire sur les fermetures de services publics de proximité, continuité territoriale et rattrapage en Outre-mer."
+  },
+  {
+   "ref": "transports/maritime-ports",
+   "position": "Plan de décarbonation de la marine marchande (propulsion vélique), neutralité carbone du maritime en 2050 via l'OMI, normes de la Baltique étendues à la Méditerranée, défense des emplois de marins, réforme de la taxation des armateurs et relance des ports."
+  },
+  {
+   "ref": "transports/outre-mer",
+   "position": "Contrôler le prix des billets d'avion Outre-mer-Hexagone et auditer le secteur, assurer la continuité territoriale à tarifs réglementés, plan de rattrapage routier et ferroviaire (La Réunion, Guyane) et plan de transports collectifs."
+  },
+  {
+   "ref": "transports/fiscalite-vehicules",
+   "position": "Limiter la taille, le poids et les dimensions des SUV autorisés à la vente."
+  },
+  {
+   "ref": "transports/velo",
+   "position": "Rétablir le plan Vélo supprimé, porter les investissements à la hauteur des besoins et renforcer les réseaux de mobilités douces (véloroutes, voies vertes)."
+  },
+  {
+   "ref": "transports/fiscalite-aerien",
+   "position": "Mettre fin aux niches fiscales sur le kérosène."
+  },
+  {
+   "ref": "transports/routes-projets",
+   "position": "Réaliser un diagnostic national des ouvrages d'art (ponts, viaducs, digues, barrages) et les consolider."
+  },
+  {
+   "ref": "transports/accessibilite",
+   "position": "Objectif « zéro obstacle » avec plan de mise en accessibilité des transports imposé et pouvoir de substitution des préfets, et transports scolaires et périscolaires accessibles aux élèves handicapés."
+  },
+  {
+   "ref": "transports/organisation-ferroviaire",
+   "position": "Créer un pôle public des transports et de la mobilité, revenir sur la liquidation de Fret SNCF et suspendre les règles de concurrence appliquées aux services publics."
+  },
+  {
+   "ref": "transports/zfe",
+   "position": "Moratoire sur les ZFE dans leur conception actuelle, jugée source d'inégalités sociales et trop tolérante envers certains véhicules comme les SUV."
+  },
+  {
+   "ref": "transports/covoiturage",
+   "position": "Développer les usages partagés de la voiture (autopartage, covoiturage)."
+  },
+  {
+   "ref": "transports/permis",
+   "position": "Offrir à chaque jeune, dans le service citoyen obligatoire, une formation gratuite à la conduite et le passage du permis, avec bilan de santé et mise à niveau."
+  },
+  {
+   "ref": "transports/vols-interieurs",
+   "position": "Supprimer les lignes aériennes intérieures quand l'alternative en train dure moins de quatre heures."
+  },
+  {
+   "ref": "transports/aerien-regulation",
+   "position": "Renationaliser les aéroports stratégiques et revenir sur les privatisations ; interdire les vols de nuit de 23 h à 6 h et réduire les créneaux de décollage."
+  },
+  {
+   "ref": "transports/prix-billets-train",
+   "position": "Réduire le prix des billets de train, notamment en mettant fin à la gestion algorithmique des prix."
+  },
+  {
+   "ref": "transports/mobilite-solidaire",
+   "position": "Garantir aux personnes à mobilité réduite, âgées et handicapées une solution de mobilité de proximité, et le droit à la mobilité via les garages solidaires et une aide à la réparation."
+  },
+  {
+   "ref": "transports/stationnement",
+   "position": "Rendre gratuits les parkings des établissements publics de santé pour patients, proches et personnels, et interdire leur concession à des opérateurs privés avec sortie progressive des contrats existants."
+  },
+  {
+   "ref": "transports/nuisances",
+   "position": "Interdire les vols de nuit dans tous les aéroports français de 23 h à 6 h et réduire les créneaux de décollage le reste du temps."
+  }
+ ]
+}

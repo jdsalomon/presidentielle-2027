@@ -1,0 +1,73 @@
+{
+ "unite": "collovati-le-peuple-francais/finances-publiques-fiscalite",
+ "a_examiner": [
+  {
+   "ref": "finances-publiques-fiscalite/sectoriel",
+   "position": "Supprimer la politique de la ville (8 Md€) et le coût des étudiants étrangers (14 Md€)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/aides-ent",
+   "position": "Supprimer les subventions aux entreprises, notamment du CAC40 (200 Mds), et aux éoliennes (10 Mds)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/is",
+   "position": "Ne pas instaurer de taxe sur l'usage de l'IA : l'abonnement est payé en usage professionnel."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cadre",
+   "position": "Détaille recettes attendues (IR 90 Mds, IS 62 Mds) et budgets par administration, et propose d'inclure la rénovation du bâti ancien dans le PIB."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/effectifs",
+   "position": "Réduire fortement les agences (ADEME, ARS, CESE, France Travail), les indemnités des parlementaires, plafonner les hauts salaires à 10 000 € et ne pas remplacer certains départs (10 à 40 Mds)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/successions",
+   "position": "Augmenter le plancher et baisser les droits à acquitter."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/energie",
+   "position": "Supprimer les subventions aux éoliennes (10 Mds)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ue",
+   "position": "Économiser sur la dotation française vers l'UE (13 Mds)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/trajectoire",
+   "position": "Freiner la dépense sociale et l'endettement, réduire les impôts selon les résultats sur les dépenses, et rembourser la dette dans la mesure du possible."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/fraude",
+   "position": "Lutter contre la fraude sociale (2 Mds)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/niches",
+   "position": "Supprimer les associations subventionnées avec crédits d'impôt pour dons (3,7 Md€ de manque à gagner)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ir",
+   "position": "Réduire les impôts pour tous selon les résultats sur les dépenses et imposer chacun selon ses rentrées, allocataires compris."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/subventions",
+   "position": "Supprimer les associations subventionnées avec crédits d'impôt sur dons, les subventions à la presse et au MEDEF (200 Ms), aux clubs pros et aux syndicats (100 Ms)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/prestations",
+   "position": "Réserver RSA, APL et allocations aux Français (15 Mds), supprimer l'AME et l'hébergement des clandestins, facturer les accouchements de non-Français, gel d'un mois des versements pour contrôle, freiner la dépense sociale."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/defense",
+   "position": "Conforter la dissuasion nucléaire en suivant de près les dépenses et en demandant des comptes aux responsables du programme."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/logement",
+   "position": "Supprimer l'ANAH (6 Md€)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/sud",
+   "position": "Supprimer l'AFD (13 Md€) ; une mesure parle de la réduire (13,7 Md€)."
+  }
+ ]
+}

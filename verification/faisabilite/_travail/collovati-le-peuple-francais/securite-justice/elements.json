@@ -1,0 +1,65 @@
+{
+ "unite": "collovati-le-peuple-francais/securite-justice",
+ "a_examiner": [
+  {
+   "ref": "securite-justice/etrangers-delinquants",
+   "position": "Faire partir les détenus étrangers (UE et hors UE) purger leur peine dans leur pays d'origine sous 1 mois, de manière volontaire."
+  },
+  {
+   "ref": "securite-justice/peines-severite",
+   "position": "Un barème de peines appliqué à chaque délit, en mettant fin à l'individualisation des peines."
+  },
+  {
+   "ref": "securite-justice/procedure-penale",
+   "position": "Réformer codes civil, pénal, de procédure pénale, du travail et de la route avec des spécialistes désignés par le Conseil de la Magistrature, effet sous 3 mois."
+  },
+  {
+   "ref": "securite-justice/amenagements-peines",
+   "position": "Supprimer le juge d'application des peines, jugé non indispensable."
+  },
+  {
+   "ref": "securite-justice/terro-strategie",
+   "position": "Augmenter les capacités de protection des sites sensibles, matérielles et humaines."
+  },
+  {
+   "ref": "securite-justice/incivilites-amendes",
+   "position": "Remboursement des dégâts par les casseurs jusqu'au dernier centime, perte des APL et de l'accès à la fonction publique."
+  },
+  {
+   "ref": "securite-justice/surveillance-techno",
+   "position": "Autoriser la reconnaissance faciale en temps réel aux abords de sites protégés et lors de manifestations à des fins judiciaires, dans l'application de l'Act IA."
+  },
+  {
+   "ref": "securite-justice/parents-responsabilite",
+   "position": "Ne pas accorder de bénéfices de trimestres aux parents défaillants si l'enfant mineur commet un méfait."
+  },
+  {
+   "ref": "securite-justice/ecole-securite",
+   "position": "Exclusion incompressible de 10 jours pour mauvais comportement envers un enseignant ou un élève, avec excuses et compensations, contrôles aléatoires des cartables."
+  },
+  {
+   "ref": "securite-justice/securite-routiere",
+   "position": "Perte du permis en cas de conduite avec téléphone portable."
+  },
+  {
+   "ref": "securite-justice/narco-exception",
+   "position": "Trouver dans chaque département des lieux autres que les prisons pour enfermer les personnes impliquées dans le trafic de drogue en attendant leur jugement, pour une durée indéterminée."
+  },
+  {
+   "ref": "securite-justice/detention-regime-securite",
+   "position": "Pas de parloir, remise de peine ni rémunération, cheveux rasés, tenue uniforme, matériel minimal, et remboursement de 100 € par jour de prison."
+  },
+  {
+   "ref": "securite-justice/perpetuite-mort",
+   "position": "Référendum sur le rétablissement de la peine de mort, à effet immédiat, pour violeurs, terroristes et meurtriers."
+  },
+  {
+   "ref": "securite-justice/decheance-nationalite",
+   "position": "Prévoir la déchéance de nationalité pour certaines infractions."
+  },
+  {
+   "ref": "securite-justice/etat-urgence-art16",
+   "position": "Appliquer l'article 16 pour six mois d'état d'urgence avec couvre-feu de 22h à 06h contre délinquance, trafic de drogue, prostitution et vols."
+  }
+ ]
+}

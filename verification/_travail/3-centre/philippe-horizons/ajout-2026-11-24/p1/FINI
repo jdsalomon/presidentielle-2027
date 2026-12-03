@@ -1,0 +1,18 @@
+TERMINÉ 6 affirmations, 1 chiffrage
+
+Le validateur donne 0 erreur sur les deux fichiers, `a01.jsonl` et `b01.jsonl`.
+
+- **Affirmations nouvelles :**
+  - Le délai moyen de la MDPH en 2024 : 4,7 mois pour les enfants, 4,9 pour les adultes.
+  - Le cumul AAH-revenus du travail est aujourd'hui limité à 6 mois.
+  - Les parents coordonnent eux-mêmes des acteurs de organisations différentes.
+  - Le logement est le pire ennemi du pouvoir d'achat.
+  - Deux effets annoncés par le candidat pour ses propres mesures : la vente de logements sociaux dégagera des fonds propres, et la TVA affectée aux maires récompense ceux qui construisent.
+- **Chiffrage nouveau :** un financement pour la mesure 179, les fonds propres dégagés par la vente de logements sociaux. Il reste sans montant.
+- **Déjà relevé, donc écarté :** 274 000 mises en chantier, 7 000 € sur 100 000 €, le seuil de 40 % de logement social, les 11 millions de m² de bureaux vacants, et les chiffres propres aux mesures (100 000 logements, 15 jours de répit, délais de 2 et 3 mois).
+- **Sources :** le candidat ne cite aucune source dans ces trois pages, donc aucune ligne de type `source`.
+- **Correction en cours de route :** `document_statut` doit valoir `programme-2027`, pas `actuel`. J'ai réécrit `a01.jsonl` avec la bonne valeur. Mon `sed` a été refusé, car seul le validateur est permis comme commande Bash.
+
+Je n'ai pas relevé les formulations de pure promesse (« les personnes auront le temps de s'y installer durablement »). Ce sont des mesures ou des opinions, pas des énoncés vérifiables.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/3-centre/philippe-horizons/ajout-2026-11-24/p1: 6 affirmations, 1 chiffrages, 0 erreur(s)

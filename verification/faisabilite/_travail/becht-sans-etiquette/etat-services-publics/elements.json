@@ -1,0 +1,77 @@
+{
+ "unite": "becht-sans-etiquette/etat-services-publics",
+ "a_examiner": [
+  {
+   "ref": "etat-services-publics/organisation-gouvernement",
+   "position": "Secrétariat d'État à la santé publique fusionnant cinq agences, à l'intégration et à la résilience nationale."
+  },
+  {
+   "ref": "etat-services-publics/remuneration",
+   "position": "Donner la priorité du logement aux aides-soignantes, infirmières et pompiers pour qu'ils se logent près de leur travail."
+  },
+  {
+   "ref": "etat-services-publics/agences-operateurs",
+   "position": "Fusionner les cinq grandes agences de santé sous un secrétariat d'État et supprimer les ARS au profit des préfets."
+  },
+  {
+   "ref": "etat-services-publics/simplification-normes",
+   "position": "Supprimer la moitié des normes et procédures en 2 ans, réduire décrets et circulaires, simplifier les normes jeunesse et services publics."
+  },
+  {
+   "ref": "etat-services-publics/decentralisation",
+   "position": "Décentraliser au niveau des territoires la gestion des enseignants."
+  },
+  {
+   "ref": "etat-services-publics/simplification-demarches",
+   "position": "Généraliser « dites-le-nous une fois », démarches en ligne en 15 minutes avec guichet papier maintenu, guichet unique pour les familles."
+  },
+  {
+   "ref": "etat-services-publics/proximite",
+   "position": "Garantie des 15 services de proximité avec seuils de temps de trajet, reconquête des territoires d'ici 2032, consulats ouverts sans rendez-vous."
+  },
+  {
+   "ref": "etat-services-publics/depense-publique",
+   "position": "Rabot égalitaire de 3 % sur toutes les dépenses, environ 50 Md€ d'économies immédiates."
+  },
+  {
+   "ref": "etat-services-publics/evaluation-pilotage",
+   "position": "Gouvernement par les résultats et obligation de résultat plutôt que de moyens, programmation sur vingt ans, commission de contrôle de la gestion publique de 50 citoyens tirés au sort."
+  },
+  {
+   "ref": "etat-services-publics/transparence",
+   "position": "Mettre en ligne les factures publiques et créer une commission de contrôle de la gestion publique de 50 citoyens tirés au sort."
+  },
+  {
+   "ref": "etat-services-publics/investissement-services",
+   "position": "Renforcer les maisons départementales du handicap pour traiter les dossiers plus vite."
+  },
+  {
+   "ref": "etat-services-publics/statut-contractuels",
+   "position": "Ouvrir tous les concours de la fonction publique sans condition de diplôme."
+  },
+  {
+   "ref": "etat-services-publics/haute-fonction-publique",
+   "position": "Exiger 5 ans de terrain avant tout poste dans les grands corps ou l'administration centrale, et former à inventer des solutions plutôt qu'à produire des normes."
+  },
+  {
+   "ref": "etat-services-publics/gestion-hopital-ecole",
+   "position": "Autonomie de recrutement des enseignants, autonomie des universités sur masse salariale et recrutements, des organismes de recherche, harmonisation hôpital public/privé non lucratif, procédures simplifiées pour policiers."
+  },
+  {
+   "ref": "etat-services-publics/outre-mer-international",
+   "position": "Réinvestir dans les consulats, ouverts sans rendez-vous, pour qu'ils redeviennent la mairie des Français de l'étranger."
+  },
+  {
+   "ref": "etat-services-publics/confiance-erreur",
+   "position": "Toute demande reçoit une réponse sous 15 jours, et aucune décision contre une collectivité ou entreprise sans visite préalable sur le terrain."
+  },
+  {
+   "ref": "etat-services-publics/moyens-justice-securite",
+   "position": "Simplifier les procédures pour que policiers et gendarmes passent 70 % de leur temps sur le terrain."
+  },
+  {
+   "ref": "etat-services-publics/humain-dematerialisation",
+   "position": "Toujours un agent au bout du fil et guichet papier maintenu pour ceux qui ne maîtrisent pas l'informatique, avec démarches en ligne en 15 minutes."
+  }
+ ]
+}

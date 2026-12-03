@@ -1,0 +1,16 @@
+Les quatre éléments sont vérifiés et le validateur final passe sans erreur.
+
+- **le-pen-rn-158 (plan vélo, 0,031 Md€) :** exact. Le PLF 2026 ne prévoit que 31 M€ en autorisations d'engagement pour le plan vélo (rapport du Sénat). Les crédits de paiement sont de 73 M€, donc l'économie de trésorerie réelle de 2026 serait plus élevée.
+- **le-pen-rn-181 (hausse du malus, 0,003 Md€) :** invérifiable. Je n'ai trouvé aucune estimation officielle ni d'institut du rendement de cette hausse. Seule une organisation professionnelle (Mobilians) avance un écart d'environ 240 M€ entre 2025 et 2026 pour l'ensemble du malus. Je ne m'en suis pas servi pour conclure.
+- **le-pen-rn-183 (taxes aériennes, 0,72 Md€) :** approximatif. L'étude de novembre 2025 de la direction générale de l'aviation civile (DGAC) chiffre la hausse à environ 850 M€ par an, et la loi de finances 2025 en attendait environ 750 M€. Je n'ai pas pu lire le PDF de la DGAC. Le chiffre de 850 M€ vient de l'article de TourMaG qui la cite, ce qui explique le verdict prudent.
+- **le-pen-rn-198 (crédit d'impôt péages, 0,15 Md€) :** invérifiable. Je n'ai trouvé aucun dispositif de ce type ni aucun chiffrage de son coût.
+
+J'ai relevé une incohérence, à lire avec prudence parce qu'elle repose sur un texte issu d'OCR. Le contre-budget affiche 31 Md€ de recettes nouvelles et 45 Md€ de baisses d'impôts, soit -14 Md€. La page de bilan semble indiquer environ -1 Md€ de variation des prélèvements obligatoires. L'écart peut venir de recettes hors prélèvements obligatoires, mais le document ne le dit pas.
+
+Les totaux de l'annexe tiennent : 88,274 − 52,674 = 35,6, et les sous-totaux par catégorie correspondent aux lignes de détail.
+
+Les fichiers sont `verification/faits/_travail/le-pen-rn/transports/f01.jsonl` et `f02.jsonl`.
+
+TERMINÉ 4 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/le-pen-rn/transports: 4/4 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

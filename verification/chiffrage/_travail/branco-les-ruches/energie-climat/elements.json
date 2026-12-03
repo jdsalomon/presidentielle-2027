@@ -1,0 +1,33 @@
+{
+ "unite": "branco-les-ruches/energie-climat",
+ "a_chiffrer": [
+  {
+   "ref": "branco-les-ruches-663",
+   "texte": "[branco-les-ruches-663] Moduler les tarifs énergétiques selon le niveau de consommation et octroyer un minimum vital forfaitaire | incidence estimée : depense | où : corpus/6-divers/branco-les-ruches/2026-07-la-voie-programme-integral.md, p. 52 (https://ruches.org/projet-1784217879253.pdf)"
+  },
+  {
+   "ref": "branco-les-ruches-664",
+   "texte": "[branco-les-ruches-664] Construire 14 EPR 2 et développer une filière intégrée RNR-NA | chiffres donnés : 14 EPR 2 (cible) | incidence estimée : depense | où : corpus/6-divers/branco-les-ruches/2026-07-la-voie-programme-integral.md, p. 52 (https://ruches.org/projet-1784217879253.pdf)"
+  },
+  {
+   "ref": "branco-les-ruches-666",
+   "texte": "[branco-les-ruches-666] Développer le stockage des déchets nucléaires en subsurface | incidence estimée : depense | où : corpus/6-divers/branco-les-ruches/2026-07-la-voie-programme-integral.md, p. 52 (https://ruches.org/projet-1784217879253.pdf)"
+  },
+  {
+   "ref": "branco-les-ruches-668",
+   "texte": "[branco-les-ruches-668] Concentrer les subventions photovoltaïques aux installations sur emprises déjà existantes (terrains militaires, gares, parkings…), renforcer la conditionnalité des aides et mettre fin à l'agrivoltaïsme en dehors des emprises déjà existantes | incidence estimée : economie | où : corpus/6-divers/branco-les-ruches/2026-07-la-voie-programme-integral.md, p. 52 (https://ruches.org/projet-1784217879253.pdf)"
+  },
+  {
+   "ref": "branco-les-ruches-670",
+   "texte": "[branco-les-ruches-670] Développer des solutions de stockage pour limiter l'écrêtement et les prix négatifs | incidence estimée : depense | où : corpus/6-divers/branco-les-ruches/2026-07-la-voie-programme-integral.md, p. 52 (https://ruches.org/projet-1784217879253.pdf)"
+  },
+  {
+   "ref": "branco-les-ruches-671",
+   "texte": "[branco-les-ruches-671] Lancer un plan d'électrification des derniers usages fossiles | incidence estimée : depense | où : corpus/6-divers/branco-les-ruches/2026-07-la-voie-programme-integral.md, p. 52 (https://ruches.org/projet-1784217879253.pdf)"
+  },
+  {
+   "ref": "branco-les-ruches-691",
+   "texte": "[branco-les-ruches-691] Mettre fin aux CEE | incidence estimée : economie | où : corpus/6-divers/branco-les-ruches/2026-07-la-voie-programme-integral.md, p. 53 (https://ruches.org/projet-1784217879253.pdf)"
+  }
+ ]
+}

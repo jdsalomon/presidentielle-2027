@@ -1,0 +1,33 @@
+{
+ "unite": "attal-renaissance/territoires-ruralite",
+ "a_examiner": [
+  {
+   "ref": "territoires-ruralite/echelons",
+   "position": "Supprime un échelon territorial et les doublons, chaque compétence relevant d'un seul échelon, et fait du maire l'élu le plus puissant de France."
+  },
+  {
+   "ref": "territoires-ruralite/democratie",
+   "position": "Alléger les seuils et procédures du référendum local pour en faire un outil courant."
+  },
+  {
+   "ref": "territoires-ruralite/securite",
+   "position": "Faire payer directement aux casseurs ce qu'ils ont détruit."
+  },
+  {
+   "ref": "territoires-ruralite/maires",
+   "position": "Faire du maire l'élu le plus puissant de France par une nouvelle organisation territoriale, pour déparisianiser le pays."
+  },
+  {
+   "ref": "territoires-ruralite/mobilite",
+   "position": "Aide financière directe, temporaire et ciblée aux professionnels dépendants de leur véhicule, d'abord en zone rurale."
+  },
+  {
+   "ref": "territoires-ruralite/eau",
+   "position": "Plan massif de réparation des fuites, en commençant par les 500 réseaux les plus vétustes, pour économiser 1 000 milliards de litres par an d'ici 2035."
+  },
+  {
+   "ref": "territoires-ruralite/illegal",
+   "position": "Amendes forfaitaires délictuelles, délit de maintien illicite avec expulsion par le préfet, juge sous 48 h, dossier strict par convoi, facturation au tarif des campings et responsable civil et pénal par convoi."
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "unite": "branco-les-ruches/institutions-democratie",
+ "a_examiner": [
+  {
+   "ref": "institutions-democratie/ric",
+   "position": "RIC en toutes matières, dont les modalités sont définies par la Constituante après consultation populaire ; application open source sécurisée pour soumettre les propositions, sous la responsabilité du Défenseur des Peuples."
+  },
+  {
+   "ref": "institutions-democratie/referendum-usage",
+   "position": "Référendums sur la sortie de l'UE, de l'euro, de l'OTAN, les privatisations, la laïcité, le licenciement simple, les dépassements d'honoraires, les hydrocarbures et la politique pénale en cas de divergence ; mesures de rupture adoptées par référendum dans les six mois."
+  },
+  {
+   "ref": "institutions-democratie/participation",
+   "position": "Assemblées locales d'un tiers d'élus et deux tiers de citoyens tirés au sort, commissions citoyennes tirées au sort, HATVP intégrant des citoyens tirés au sort, participation permanente au processus législatif par une application numérique."
+  },
+  {
+   "ref": "institutions-democratie/constitution-droits",
+   "position": "Réécrit le bloc de constitutionnalité (réquisition, expropriation, nationalisation si intérêts de la nation en jeu), contrôle des principes de souveraineté, référendum sur la laïcité et charte constitutionnelle du droit du vivant."
+  },
+  {
+   "ref": "institutions-democratie/pouvoirs-parlement",
+   "position": "Procédures accélérées pour les lois interprétatives ou abrogatives liées à une incompatibilité constitutionnelle ou conventionnelle."
+  },
+  {
+   "ref": "institutions-democratie/probite",
+   "position": "Publie rétroactivement les avis de la HATVP, refondée avec des citoyens tirés au sort, et adopte une loi de transparence financière sur le patrimoine des élus."
+  },
+  {
+   "ref": "institutions-democratie/transparence",
+   "position": "Transparence absolue des agendas et dépenses publiques tracées par chaîne de blocs, revenus fiscaux publiés, levée du secret sur les conseils de défense Covid, CADA renforcée, déclarations d'intérêts des magistrats et forces de sécurité."
+  },
+  {
+   "ref": "institutions-democratie/echelons",
+   "position": "Fédération Française supprimant les régions (commissariats transitoires) et intercommunalités, commune échelon principal, préfets et conseils départementaux fusionnés en Commissaires de la République, tutelle de Paris pendant trois ans."
+  },
+  {
+   "ref": "institutions-democratie/constituante",
+   "position": "Convoque par référendum (article 11) une constituante au mandat de 12 mois, élue aux deux tiers à la proportionnelle et tirée au sort pour un tiers ; mesures de rupture adoptées par référendum dans les six mois suivant l'accession au pouvoir."
+  },
+  {
+   "ref": "institutions-democratie/statut-elus",
+   "position": "Congé républicain de six mois, deux fois par carrière, hors grands corps de l'État."
+  },
+  {
+   "ref": "institutions-democratie/justice-independance",
+   "position": "Cour des peuples, fusion des ordres administratif et judiciaire, séparation siège/parquet, Procureur de la nation élu, CSM absorbé par le Défenseur des peuples, instructions individuelles publiées après cinq ans."
+  },
+  {
+   "ref": "institutions-democratie/nominations",
+   "position": "Supprime le Premier ministre, crée des ministères d'État, valide les directeurs de cabinet et crée un contrôleur national dans chaque ministère."
+  },
+  {
+   "ref": "institutions-democratie/scrutin-legislatives",
+   "position": "Trois options : chambre basse de 200 députés à la proportionnelle et 101 en uninominal avec chambre haute tirée au sort, 14 500 agoras de 3 500 citoyens, ou Chambre du peuple à scrutin mixte."
+  },
+  {
+   "ref": "institutions-democratie/president-pouvoirs",
+   "position": "Supprime le poste de Premier ministre (Matignon devient ministère de la présidence), déménage la Présidence au palais du Luxembourg et sécurise ses communications."
+  },
+  {
+   "ref": "institutions-democratie/vote-blanc",
+   "position": "Le vote nul et blanc réduit proportionnellement le financement public et rend caduc le mandat en cas de majorité de vote blanc ; vote obligatoire."
+  },
+  {
+   "ref": "institutions-democratie/modalites-scrutin",
+   "position": "Tirage au sort dans les communes de moins de 1000 habitants sans liste ou avec une seule liste, retour du panachage, fin de la parité ; transparence des procédures électorales par chaîne de blocs."
+  },
+  {
+   "ref": "institutions-democratie/lobbying",
+   "position": "Transparence intégrale des agendas ministériels, des membres du gouvernement et des élus, et des patrimoines des hauts fonctionnaires."
+  },
+  {
+   "ref": "institutions-democratie/communes-epci",
+   "position": "Commune échelon principal, duopole commune/département rétabli, 4 000 maisons de services publics, communes plus fortes sous contrôle des commissaires et maisons du peuple."
+  },
+  {
+   "ref": "institutions-democratie/outre-mer-corse",
+   "position": "Propose des référendums d'indépendance à l'ensemble des outremers."
+  },
+  {
+   "ref": "institutions-democratie/medias-sondages",
+   "position": "Exproprie les propriétaires de médias oligarchiques et transforme les médias en SCOP, transparence de l'actionnariat, institut de sondage unique étatique, interdiction des sondages un an avant les présidentielles, Arcom constituée populairement."
+  },
+  {
+   "ref": "institutions-democratie/executif-parlement",
+   "position": "Abroge l'article 49.3 et assimilés."
+  },
+  {
+   "ref": "institutions-democratie/senat-parlementaires",
+   "position": "Trois options soumises à la Constituante, dont une chambre haute absorbant Sénat et CESE avec 200 représentants tirés au sort, ou suppression du Sénat et de l'Assemblée au profit d'agoras."
+  },
+  {
+   "ref": "institutions-democratie/financement-politique",
+   "position": "Crée une banque publique du financement de la vie politique sur le modèle Lessig."
+  },
+  {
+   "ref": "institutions-democratie/cumul-mandats",
+   "position": "Interdit le cumul emploi-indemnité d'élu à fonctions exécutives dans les collectivités de plus de 25 000 habitants."
+  },
+  {
+   "ref": "institutions-democratie/conseil-constitutionnel",
+   "position": "Fusionne Conseil constitutionnel, Cour de cassation et Conseil d'État en une Cour des peuples, abroge le contrôle a priori, maintient le contrôle par exception, cassation populaire sur quorum."
+  },
+  {
+   "ref": "institutions-democratie/nature-regime",
+   "position": "Refond les distinctions républicaines, intègre l'abeille à l'emblème national et crée un conseil exécutif des élus locaux et des cultes."
+  },
+  {
+   "ref": "institutions-democratie/mandat-presidentiel",
+   "position": "Mandat présidentiel de 7 ans avec limitation à trois mandats."
+  },
+  {
+   "ref": "institutions-democratie/pantouflage",
+   "position": "Interdit tout pantouflage (exception sous double contrôle parlementaire et pénal), impose démission préalable des hauts fonctionnaires candidats et cinq ans de carence aux élus pour accéder à la haute fonction publique."
+  },
+  {
+   "ref": "institutions-democratie/defenseurs",
+   "position": "Crée un défenseur des peuples élu pour neuf ans avec un collège de 36 membres, rattachant CSM, HATVP, inspections et Conseil d'État (conseil), avec droit de réquisition et d'appel de toute décision judiciaire."
+  },
+  {
+   "ref": "institutions-democratie/sortie-ue",
+   "position": "Référendum (article 11) sur la sortie de l'UE, de l'euro, du Conseil de l'Europe et/ou de Schengen, avec politiques de transition."
+  },
+  {
+   "ref": "institutions-democratie/revocation",
+   "position": "Mandat révocable et transformation possible en mandat impératif à toute échelle (référendums révocatoires à la majorité des deux tiers), ministres révocables par référendum."
+  },
+  {
+   "ref": "institutions-democratie/parite",
+   "position": "Dans les communes de moins de 1000 habitants : tirage au sort si aucune ou une seule liste, retour du panachage et fin de la parité."
+  },
+  {
+   "ref": "institutions-democratie/inscription-listes",
+   "position": "Congé républicain de six mois deux fois par carrière et inscription automatique sur les listes pour faciliter l'accès aux charges électives."
+  },
+  {
+   "ref": "institutions-democratie/responsabilite-penale",
+   "position": "Transforme la CJR en haute cour sous l'autorité d'un Tribunal populaire et d'un Comité de clémence de droit spécial pour dix ans, jury tiré au sort."
+  },
+  {
+   "ref": "institutions-democratie/jures-juges",
+   "position": "Inscrit dans la Constitution le juré citoyen et l'élection et la révocation des magistrats ; rétablit les jurés d'assises, les étend à la correctionnelle et à la juridiction administrative ; prud'hommes par tirage au sort."
+  },
+  {
+   "ref": "institutions-democratie/vote-obligatoire",
+   "position": "Instaure le vote obligatoire et prend en compte le vote nul et blanc."
+  },
+  {
+   "ref": "institutions-democratie/parrainages-campagne",
+   "position": "50 000 parrainages citoyens avec quotas territoriaux et soutien de 150 maires, délais allongés, campagne rallongée avec égalité de temps de parole sur six mois."
+  }
+ ]
+}

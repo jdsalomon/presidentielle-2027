@@ -1,0 +1,49 @@
+{
+ "unite": "markovic-parti-animaliste/finances-publiques-fiscalite",
+ "a_examiner": [
+  {
+   "ref": "finances-publiques-fiscalite/successions",
+   "position": "Exonérer totalement de droits de mutation les legs aux associations de protection animale."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/energie",
+   "position": "Interdire les subventions et avantages fiscaux au carburant des activités de pêche."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ue",
+   "position": "Ajouter un budget spécifique à la protection animale à la Commission européenne."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/niches",
+   "position": "Créer des crédits d'impôt (bénévolat, stérilisation, garde d'animaux, clôtures) et élargir la déduction des dons, tout en interdisant les avantages fiscaux sur le carburant de pêche."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/subventions",
+   "position": "Abaisser à 2 % des suffrages le seuil de remboursement des frais de campagne pour les européennes."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/tva",
+   "position": "TVA à 0 % pour produits végétaux, éthiques et recyclés, taux réduit sur alimentation et soins animaliers, TVA de 20 à 30 % sur produits d'origine animale."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ecotaxe",
+   "position": "Taxe sur le plastique vierge, redevances aéroportuaires environnementales et droits de douane sur produits d'élevage intensif ou de déforestation."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/agri",
+   "position": "Réorienter les subventions de l'élevage vers l'agriculture végétale de proximité, arrêter les aides à l'élevage intensif d'ici 2035, aider les éleveurs en reconversion et conditionner les aides au bien-être animal et à l'absence de pesticides."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/pme",
+   "position": "Étendre à deux ans les exonérations de charges pour les créations d'entreprises innovantes en produits et alternatives végétales."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/famille",
+   "position": "Intégrer les animaux de compagnie identifiés dans le calcul du quotient familial, avec un maximum."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/animal",
+   "position": "TVA réduite sur alimentation et soins vétérinaires, subvention d'assurance, crédit d'impôt pour identification et stérilisation, déduction des dons et exonération des legs, fonds de retraite pour chevaux et chiens de travail, budget européen dédié et hausse du budget PAC pour le bien-être animal."
+  }
+ ]
+}

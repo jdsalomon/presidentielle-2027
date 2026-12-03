@@ -1,0 +1,19 @@
+J'ai chiffré trois des quatre mesures, avec des estimations de confiance faible. La quatrième est classée inestimable. Le fichier est `verification/chiffrage/_travail/cazeneuve-la-convention/retraites/e01.jsonl` et la validation passe sans erreur.
+
+| Mesure | Montant | Source |
+|---|---|---|
+| 012, carrières interrompues | inestimable | Le public visé et le mécanisme ne sont pas précisés dans la lettre. |
+| 028, durée de cotisation (trajectoire de 2014) | économie de 0 à 2,9 Md€ par an vers 2030 | Sénat, exposé général du PLFSS 2023 : 2,9 Md€ pour l'accélération du calendrier de 2014. |
+| 029, pénibilité rétablie | dépense de 0,2 à 0,3 Md€ par an | Institut Montaigne : coût des exemptions pénibilité et carrières longues dans le chiffrage d'un programme à 64 ans. |
+| 030, carrières longues | dépense de 0,6 à 1 Md€ par an | Public Sénat, 2023 : chiffrage de l'élargissement des carrières longues par la Première ministre. |
+
+Les chiffres 028 à 030 sont des ordres de grandeur, pas des chiffrages de ces mesures :
+- **028 :** le chiffre de 2,9 Md€ date du projet de loi de 2022 (génération 1967), pas de la loi définitive. Je n'ai pas compté le coût de l'abandon du report à 64 ans, que la lettre ne précise pas. Pour information, la Cour des comptes chiffre à 13 Md€ en 2035 l'arrêt de la hausse de l'âge à 63 ans.
+- **029 :** le chiffre de Montaigne réunit pénibilité et carrières longues dans un schéma à 64 ans. Je n'ai trouvé aucun chiffrage officiel du rétablissement des quatre critères supprimés en 2017.
+- **030 :** la lettre ne dit pas quelles règles sont rétablies. Si le candidat revenait aux règles d'avant 2023 pour tous les entrés à 16 ou 18 ans, le coût serait plus élevé. L'article ne précise pas non plus que les montants sont annuels.
+
+Les PDF de la DREES et de la synthèse du rapport du Sénat sur la suspension n'étaient pas lisibles par l'outil. Je n'en ai tiré aucun chiffre.
+
+TERMINÉ 3 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/cazeneuve-la-convention/retraites: 4/4 mesures chiffrées, 0 erreur(s)

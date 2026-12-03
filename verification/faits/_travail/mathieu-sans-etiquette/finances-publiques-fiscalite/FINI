@@ -1,0 +1,15 @@
+J'ai vérifié l'élément `mathieu-sans-etiquette-011` : verdict « approximatif », avec une incohérence relevée. La validation finale passe à zéro erreur.
+
+- **Calcul :** 17 + 150 = 167 et 33 + 220 = 253, donc le total annoncé est juste.
+- **Convention :** la Convention citoyenne pour le climat (150 membres) a coûté 5 974 675 € (réponse ministérielle, 25 avril 2023). Mon extrapolation, très grossière, à 500 membres et douze sessions de trois jours donne environ 20 à 35 M€, ce qui est cohérent avec la fourchette de 17 à 33 M€.
+- **Référendum :** Bruno Retailleau, alors ministre de l'Intérieur, l'estimait à 100-200 M€ (11 mai 2025). La fourchette du candidat, 150-220 M€, est un peu au-dessus, mais du même ordre de grandeur.
+- **Hypothèses :** le programme ne donne ni hypothèses ni documents de chiffrage.
+- **Source du candidat :** il cite seulement des « documents de chiffrage préparatoires » que je n'ai pas pu consulter, donc `source_candidat` est « absente ».
+- **Incohérence :** le chiffrage ne compte qu'un référendum, alors que le texte prévoit deux consultations par l'article 11, l'une au début pour valider le processus et l'autre à la fin sur le texte. Le coût du second scrutin n'apparaît pas dans le total. Elle est dans `f02.jsonl`.
+- **Ordre de grandeur du référendum :** le chiffre de 130,6 M€ pour le référendum de 2005 vient d'une recherche web, que je n'ai pas rouverte à la source. Je ne l'ai pas mis en extrait.
+
+Les fichiers sont `f01.jsonl` (la vérification) et `f02.jsonl` (l'incohérence) dans `verification/faits/_travail/mathieu-sans-etiquette/finances-publiques-fiscalite/`.
+
+TERMINÉ 1 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/mathieu-sans-etiquette/finances-publiques-fiscalite: 1/1 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

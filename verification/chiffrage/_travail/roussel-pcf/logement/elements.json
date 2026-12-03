@@ -1,0 +1,165 @@
+{
+ "unite": "roussel-pcf/logement",
+ "a_chiffrer": [
+  {
+   "ref": "roussel-pcf-039",
+   "texte": "[roussel-pcf-039] Mettre en place un grand plan logement : relancer massivement la construction et la rénovation thermique des logements — Dans son discours, Roussel annonce que le programme inscrira la rénovation des logements. | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/2026-07-communistes-1095-40e-congres.md, p. 48 (https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf) ; corpus/2-gauche/roussel-pcf/2026-07-communistes-1095-40e-congres.md, p. 10 (https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf)"
+  },
+  {
+   "ref": "roussel-pcf-178",
+   "texte": "[roussel-pcf-178] Atteindre un logement ne dépassant pas 20 % des revenus du foyer, par la construction et par l’attribution d’aides | chiffres donnés : 20 % des revenus du foyer (cible) | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 9 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-180",
+   "texte": "[roussel-pcf-180] Créer un service public national et décentralisé du logement, de l’habitat et de la ville, s’appuyant sur trois pôles publics — Il s’inscrit dans une planification de l’aménagement du territoire décentralisée et participative et doit permettre de maîtriser les coûts de production du logement. | chiffres donnés : trois pôles publics (cible) | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 11 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-184",
+   "texte": "[roussel-pcf-184] Subventionner chaque logement social par une dotation supplémentaire de fonctionnement de 1 500 euros par logement, au-delà de la prime aux maires bâtisseurs supprimée — La construction de logement social doit être soutenue sur le long terme par l’État, et pas seulement sanctionnée en cas de non-respect de la loi SRU. | chiffres donnés : 1 500 euros par logement social (montant) | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 12 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-185",
+   "texte": "[roussel-pcf-185] Créer les conditions pour construire 200 000 logements publics par an pendant 5 ans, puis maintenir un rythme de construction élevé — Le texte estime à 77 000 les emplois créés par cet objectif. | chiffres donnés : 200 000 logements publics par an (cible) ; 5 ans (duree) ; 77 000 emplois (autre) | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 13 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-186",
+   "texte": "[roussel-pcf-186] Revenir sur la réduction de loyer de solidarité (RLS) — Réduction des APL compensée par les bailleurs sociaux, inventée à l’été 2017, jugée injuste et pesant sur la capacité d’investissement des organismes HLM. | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 15 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-187",
+   "texte": "[roussel-pcf-187] Lancer un plan spécifique de rénovation énergétique du parc HLM, en traitant en priorité les logements les plus énergivores et les passoires thermiques — Conformément aux objectifs de la trajectoire zéro carbone. | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 15 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-188",
+   "texte": "[roussel-pcf-188] Appliquer une TVA à 5,5 % aux organismes HLM sur toutes leurs opérations d’investissement et d’entretien, et rétablir un taux réduit de 5,5 % pour toute la production et rénovation du parc social | chiffres donnés : 5,5 % TVA (taux) | incidence estimée : baisse-recettes | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 15 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-189",
+   "texte": "[roussel-pcf-189] Mettre en place un moratoire national sur les expulsions locatives (arrêt des expulsions des familles en difficulté), et travailler à son remplacement — Remplacement notamment par une solution de relogement préalable à toute expulsion et la réforme de la gestion et de l’accompagnement des personnes en difficulté financière et du contentieux des impayés locatifs. | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 15 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372) ; corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 35 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-191",
+   "texte": "[roussel-pcf-191] Porter le budget de l’aide à la pierre à 15 milliards d’euros par an pour la construction — Il comprend la subvention des villes à la construction et la rénovation de logement social et l’aide au développement du service public dans les villes comprenant du logement social. Le texte indique que l’aide à la pierre est aujourd’hui de 400 millions par an dans le budget de l’État ; financement notamment par la contribution plus forte des entreprises et une baisse de l’APL liée à la baisse des loyers à la sortie. | chiffres donnés : 15 milliards d’euros par an (cible) ; 400 millions par an (reference) | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 16 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-192",
+   "texte": "[roussel-pcf-192] Créer un Fonds européen pour le développement des services publics permettant au logement social d’accéder à des crédits à taux zéro de la BCE — Avec maintien et consolidation du financement mutualisé et solidaire. | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 16 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-196",
+   "texte": "[roussel-pcf-196] Augmenter le « 1 % logement » à 2 % de la masse salariale des entreprises, sans seuil de salariés — Le texte précise que le « 1 % » est en réalité de 0,45 % depuis Sarkozy. | chiffres donnés : 2 % de la masse salariale (cible) ; 0,45 % (reference) | incidence estimée : hausse-recettes | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 18 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-200",
+   "texte": "[roussel-pcf-200] Garantir aux agents de la fonction publique hospitalière le droit d’obtenir un logement à proximité de leur lieu d’exercice, dans un plan d’amélioration des conditions de travail | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 20 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-202",
+   "texte": "[roussel-pcf-202] Construire un grand plan de création de places de centres d’hébergement d’urgence, pour répondre aux besoins et réduire au maximum le recours aux nuitées hôtelières | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 22 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-205",
+   "texte": "[roussel-pcf-205] Ouvrir 15 000 places par an en pensions de famille, logements très sociaux pour les personnes en sortie de rue avec accompagnement | chiffres donnés : 15 000 places par an (cible) | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 22 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-209",
+   "texte": "[roussel-pcf-209] Créer une grande foncière publique d’État chargée de gérer les terrains publics dédiés au logement social ou à l’accession sociale à la propriété — Avec une capacité d’intervention sur l’ensemble du territoire national. | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 24 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-210",
+   "texte": "[roussel-pcf-210] Abonder le fonds national des aides à la pierre (FNAP) pour que les bailleurs sociaux perçoivent des subventions équilibrant les opérations | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 24 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-213",
+   "texte": "[roussel-pcf-213] Développer massivement la propriété publique des sols (Offices fonciers solidaires) par le bail réel solidaire — Le BRS permet la vente de logements sous condition de ressources à des prix très inférieurs au marché ; le rachat ne peut se faire que sous conditions de ressources. | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 24 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372) ; corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 33 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-215",
+   "texte": "[roussel-pcf-215] Porter le budget de l’ANAH à 20 milliards d’euros par an et étendre sa compétence à l’ensemble du parc, public comme privé, y compris les bâtiments publics — L’ANAH doit pouvoir emprunter sur le long terme et se voir garantir au moins 10 milliards d’euros par an de ressources par l’État pour mobiliser 20 milliards d’euros de fonds publics par an (aujourd’hui 5 fois moins). | chiffres donnés : 20 milliards d’euros par an (cible) ; 10 milliards d’euros par an (montant) | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 25 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372) ; corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 26 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-216",
+   "texte": "[roussel-pcf-216] Faire financer par l’ANAH des prêts à taux zéro et subventions directes pour la rénovation des logements, le soutien aux copropriétés et la réhabilitation du parc social | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 26 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-217",
+   "texte": "[roussel-pcf-217] Réhabiliter 500 000 logements sociaux par an sans augmentation de loyer | chiffres donnés : 500 000 logements sociaux par an (cible) | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 26 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-218",
+   "texte": "[roussel-pcf-218] Revaloriser les aides à la pierre pour aider, en plus de la construction, à acquérir les passoires thermiques, les rénover et les convertir en logement social | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 26 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-222",
+   "texte": "[roussel-pcf-222] Engager un plan d’urgence pour généraliser les plans climats dans les quartiers de la politique de la ville : éradication des passoires thermiques et isolation d’ici 2035, végétalisation, raccordement à des chauffages moins chers et plus écologiques (géothermie) — Lutte contre les îlots de chaleur par une végétalisation massive et la transformation de l’urbanisme de dalle. | échéance : d’ici à 2035 | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 28 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-223",
+   "texte": "[roussel-pcf-223] Lancer un plan national de traitement des copropriétés dégradées avec un reste à charge zéro pour les propriétaires les plus en difficulté | chiffres donnés : 0 reste à charge (cible) | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 28 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-225",
+   "texte": "[roussel-pcf-225] Faire redevenir l’État majoritaire dans le financement des opérations de rénovation urbaine, au titre de la solidarité nationale — Aujourd’hui les bailleurs sociaux sont les premiers financeurs du NPNRU (47 % du budget global). | chiffres donnés : 47 % du budget global du NPNRU (reference) | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 28 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-230",
+   "texte": "[roussel-pcf-230] Confier le contrôle de l’encadrement des loyers aux communes, avec des moyens transférés, en lien avec la DGCCRF | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 29 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-231",
+   "texte": "[roussel-pcf-231] Généraliser le permis de louer dans le secteur privé et créer un contrôle technique des logements, avec un contrôle a priori des nouvelles locations sur la qualité (surface, installations), le prix et la performance énergétique — Autorisation progressive des nouvelles locations avec ce type de contrôle, sur le modèle du contrôle technique des véhicules. | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 30 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-232",
+   "texte": "[roussel-pcf-232] Instaurer une fiscalité dissuasive sur les logements vacants et les résidences secondaires, transférée aux collectivités avec liberté de taux, pour regagner au moins 1 million de logements — Les gouvernements belge, canadien et suisse sont cités en exemple. Le texte compte 3,5 millions de résidences secondaires et 3 millions de logements vacants. | chiffres donnés : 1 million logements (cible) | incidence estimée : hausse-recettes | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 30 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372) ; corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 31 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-236",
+   "texte": "[roussel-pcf-236] Relancer l’accession populaire à la propriété par un dézonage généralisé du Prêt à Taux Zéro (PTZ) à l’ensemble du territoire national, sur le long terme, notamment pour la rénovation de logements anciens | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 32 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-238",
+   "texte": "[roussel-pcf-238] Décréter un moratoire national sur l’augmentation des loyers et des charges, compensé par une subvention aux bailleurs sociaux — Le texte parle aussi d’appeler les bailleurs à des actions communes avec les locataires pour dénoncer les choix budgétaires du gouvernement. | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 33 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-240",
+   "texte": "[roussel-pcf-240] Réformer le système d’assurances : nationaliser des groupes d’assurances et gérer publiquement une partie de la couverture des risques liés au logement, via une cotisation spécifique versée par les locataires à la place des assurances privées — L’assurance habitation doit être libérée des obligations de rendement demandées par les actionnaires. | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 34 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-241",
+   "texte": "[roussel-pcf-241] Abolir le système de caution par une garantie universelle accordée par l’État en cas d’impayés de loyer, avec une caisse de solidarité alimentée par les bailleurs, les locataires, l’État et les collectivités — Par une cotisation sur les prêts immobiliers, la caisse assurerait aussi la garantie des impayés de crédits. | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 34 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-245",
+   "texte": "[roussel-pcf-245] Financer massivement par l’État les élections des représentants des locataires et réformer le mode de scrutin en attribuant une voix à chaque titulaire du bail | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 36 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-246",
+   "texte": "[roussel-pcf-246] Créer un statut de l’élu associatif, calqué sur celui du délégué syndical : congés rémunérés, congés de formation, prise en charge des frais de garde des enfants | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 36 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-247",
+   "texte": "[roussel-pcf-247] Mettre à disposition gratuitement des salles pour les réunions d’habitants et développer des locaux collectifs résidentiels | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 36 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-249",
+   "texte": "[roussel-pcf-249] Créer un droit à la formation financée par l’État, d’au moins sept jours par an, pour tout militant associatif souhaitant mieux défendre les intérêts des locataires | chiffres donnés : sept jours par an (duree) | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 36 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-252",
+   "texte": "[roussel-pcf-252] Créer un plan de construction de foyers de jeunes travailleurs, cofinancé par l’État et Action Logement, dans les constructions de nouveaux logements sociaux — Le texte cite 14 000 places en FJT en Île-de-France, qui ne répondent qu’à 12 % de la demande francilienne. | chiffres donnés : 12 % de la demande francilienne (reference) | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 38 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-254",
+   "texte": "[roussel-pcf-254] Construire et favoriser les foyers d’autonomie HLM (ex-résidences pour personnes âgées) | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 39 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-258",
+   "texte": "[roussel-pcf-258] Porter le parc locatif CROUS au nombre de boursiers, soit au moins 700 000 places, avec du foncier mis à disposition par l’État et la transformation de bureaux inoccupés — Le CROUS dispose aujourd’hui de 174 077 places ; il faut des moyens financiers bien plus importants pour mettre fin à la mainmise des promoteurs privés sur les nouvelles constructions. | chiffres donnés : 700 000 places (cible) ; 174 077 places (reference) | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 39 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  },
+  {
+   "ref": "roussel-pcf-269",
+   "texte": "[roussel-pcf-269] Lancer un plan de construction de logements saisonniers avec un seuil d’exigence renforcé, grâce à des partenariats avec les collectivités locales et des associations et à un engagement des employeurs | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-logement.md, p. 44 (https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372)"
+  }
+ ]
+}

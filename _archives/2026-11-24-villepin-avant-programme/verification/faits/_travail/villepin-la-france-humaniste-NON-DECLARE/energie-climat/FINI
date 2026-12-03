@@ -1,0 +1,10 @@
+Les deux éléments sont vérifiés et le validateur donne zéro erreur. Les deux sont classés `invérifiable`, sans écart chiffré contre le candidat. Je n'ai pas créé de fichier d'incohérences, parce que je n'en ai trouvé aucune à partir de ces deux éléments seuls.
+
+- **a002 (−15 % sur la facture d'électricité)** : `invérifiable`. Le programme ne définit ni le « coût réel de production » ni les « quasi-taxes », et ne cite aucune source. Je n'ai trouvé aucune estimation indépendante de cette baisse. La seule source de vérification retenue est la CRE, qui décrit la facture réglementée en trois blocs (réseaux, approvisionnement, taxes) et propose +2,5 % TTC au 1ᵉʳ août 2026.
+- **a009 (la canicule a révélé l'impuissance collective)** : `invérifiable`. C'est un jugement politique sans indicateur chiffré. Santé publique France documente la surmortalité de 2025 et appelle à renforcer l'adaptation, mais cela ne permet pas de trancher sur l'insuffisance des moyens ni sur un « report sans fin ». Je n'ai trouvé aucune donnée sur la canicule de juin 2026 que le texte évoque.
+
+Le PDF du bilan 2025 de Santé publique France n'était pas lisible par l'outil de lecture. L'extrait de a009 vient donc de la page du bulletin de juillet 2025, et les chiffres du bilan final (+959 décès en excès, +6,3 %) viennent du résultat de recherche, non de la page ouverte.
+
+TERMINÉ 2 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste-NON-DECLARE/energie-climat: 2/2 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

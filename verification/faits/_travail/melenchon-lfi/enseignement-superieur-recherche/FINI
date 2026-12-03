@@ -1,0 +1,31 @@
+Les 26 éléments sont vérifiés et la validation finale passe sans erreur. Les fichiers sont `f01` à `f04.jsonl` dans `verification/faits/_travail/melenchon-lfi/enseignement-superieur-recherche/`.
+
+**Limites de la vérification**
+- Les PDF officiels (OFCE, SIES, Cour des comptes, OVE) n'ont pas pu être lus à l'ouverture.
+- Plusieurs extraits viennent donc des résumés de recherche de ces pages, ou de pages HTML, et non d'une phrase recopiée dans le PDF. Je l'ai indiqué dans l'`explication` de chaque ligne concernée.
+- Un extrait de l'élément `a170` (OVE) est en anglais, tel que le résumé de recherche me l'a rendu.
+
+**Verdicts**
+- **Exacts (3)**
+  - `a161` : la R&D française est à 2,18 % du PIB en 2024, contre 3,13 % pour l'Allemagne et 3,45 % pour les États-Unis (2023).
+  - `a166` : l'ANR a refusé 77,3 % des projets de l'appel générique 2025.
+  - `a168` : la citation du Défenseur des droits est conforme à son rapport.
+- **Faux (2)**
+  - `a160` : la baisse du financement public par étudiant depuis 2012 est de 5 à 10 % selon les séries officielles, pas de 23 %.
+  - `a170` : l'OVE mesure environ 33 à 40 % d'étudiants en détresse psychologique, pas 60 %.
+- **Trompeurs (2)**
+  - `a163` : le « plus d'un quart sous le seuil de pauvreté » reprend un ressenti de précarité (OVE), alors que le taux monétaire de l'Insee est proche de 20 %.
+  - `c020` : le rapport du Défenseur des droits porte sur l'orientation au collège et au lycée, pas sur Parcoursup.
+- **Approximatifs (17)** : `a158`, `a159`, `a162`, `a164`, `a165`, `a167`, `a169`, `a171`, `a172`, `a173`, `a174`, `a175`, `a189`, `c018`, `c019`, `016`.
+- **Invérifiables (3)** : `a104`, `a176` et `a177`.
+
+**Incohérences et omissions (3)**
+- **Incohérence :** la part d'étudiants sous le seuil de pauvreté est de « plus d'un quart » dans le plan enseignement supérieur (`a163`) et de « près de 20 % » dans le plan pauvreté (`a189`).
+- **Omission :** la suppression du crédit d'impôt recherche (CIR) et de l'ANR/PIA, remplacés par des dotations « à hauteur des besoins », n'a aucune ligne dans le chiffrage d'ensemble.
+- **Omission :** la gratuité de l'enseignement supérieur, la titularisation des contractuels et les revalorisations salariales ne sont pas chiffrées dans les 81,7 Md€ de dépenses.
+
+Le calcul de l'élément `016` tient : 3,5 Md€ pour 250 000 places font 14 000 € par place, contre 13 300 € de dépense moyenne par étudiant selon la DEPP. Le bilan global (106,4 − 81,7 = 24,7 Md€) est aussi cohérent en interne.
+
+TERMINÉ 26 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/melenchon-lfi/enseignement-superieur-recherche: 26/26 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

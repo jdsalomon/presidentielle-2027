@@ -1,0 +1,22 @@
+Les 15 éléments sont vérifiés et le validateur final ne signale aucune erreur. Les lignes sont dans `f01.jsonl` et `f02.jsonl`, et les deux incohérences dans `f03.jsonl`.
+
+Bilan des verdicts :
+- **Exact (7)** : a036, a037, a043, a045, a047, a048 et a049.
+- **Approximatif (8)** : a034, a035, a038, a039, a041, a042, a044 et a046.
+- **Faux, trompeur ou invérifiable** : aucun.
+
+Les points à retenir :
+- **a035** : les écoles (57 % des enfants en rotation) et l'hôpital sont étayés. Je n'ai trouvé aucune donnée sur les logements « introuvables » ni sur l'insécurité.
+- **a039** : ma seule source sur Frontex date de 2021, je n'ai rien trouvé de plus récent.
+- **a041** : le chiffre de 87,5 % correspond au SMIC net selon la préfecture. La page de la préfecture a renvoyé une erreur 404, donc l'extrait vient de La 1ère.
+- **a044** : le coût de l'octroi de mer n'apparaît pas sur les factures, mais des estimations existent. Je n'ai lu ces estimations que dans des comptes rendus de presse, pas dans les rapports eux-mêmes.
+- **a046** : l'article parle de 18 mois de fermeture et de 3 ans sans vols directs, pas de « tout accès aérien » perdu. Cet article de presse reprend les propos d'un délégué de l'État.
+- **a049** : seule la correspondance avec le texte du programme est vérifiée, sans recherche externe sur la dotation ferroviaire.
+
+Incohérences ajoutées :
+- Une omission : les dépenses du volet outre-mer (hôpital de Combani, nouvelle piste, financement de l'eau, convergence sociale, navires aux Antilles) ne figurent pas dans le chiffrage d'ensemble (a008 et a010).
+- Une tension entre « l'argent public est rare » (a045) et ces dépenses non financées, dont le ferroviaire (a049).
+
+TERMINÉ 15 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/philippe-horizons/outre-mer: 15/15 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

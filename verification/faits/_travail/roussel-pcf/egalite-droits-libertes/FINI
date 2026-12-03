@@ -1,0 +1,14 @@
+Les cinq éléments sont vérifiés dans `f01.jsonl`, et le validateur final passe sans erreur. Je n'ai ajouté aucun fichier d'incohérences : les éléments de ce lot ne se contredisent pas entre eux. Le volet scolaire à 8,5 Md€ (a072) porte sur un autre thème et n'a pas de point commun avec eux.
+
+- **a051 (extrême droite et droits des femmes) : invérifiable.** L'affirmation est universelle et aucune donnée officielle ne la tranche. Des reculs précis existent, par exemple sur l'avortement en Pologne.
+- **a085 (handicap, premier motif de discrimination au travail) : approximatif, source déformée.** Le Défenseur des droits place le handicap en tête des réclamations pour discrimination en 2025 (27 %, contre 22 % en 2024), mais tous domaines confondus, pas seulement le travail. Je n'ai pas pu lire son PDF, donc j'ai cité un site qui reprend le rapport.
+- **a160 (une femme tuée tous les trois jours) : approximatif.** Le ministère de l'Intérieur recense 107 femmes tuées par leur conjoint ou ex-conjoint en 2024, soit une tous les 3,4 jours. Les « dizaines de milliers de femmes en danger » n'ont pas été vérifiées.
+- **a213 (pensions, salaires, smic, temps partiel) : approximatif.**
+  - Les 38 % d'écart de pension sont sans la réversion ; avec elle, l'écart est de 23 à 25 %.
+  - Les 23 % d'écart de salaire correspondent au revenu salarial annuel (22,2 % en 2023, 21,8 % en 2024), contre 14,0 % à temps de travail égal.
+  - Les 57 % de smicardes, les 80 % des temps partiels et les « plus de 40 % » de cheffes de familles monoparentales n'ont pas été retrouvés. Ce dernier chiffre diffère du ratio publié par l'Insee (82 % des familles monoparentales dirigées par une femme).
+- **c021 (source citée : Défenseur des droits) : approximatif, source déformée.** Même réserve que pour a085.
+
+TERMINÉ 5 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/roussel-pcf/egalite-droits-libertes: 5/5 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

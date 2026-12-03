@@ -1,0 +1,12 @@
+J'ai vérifié les deux éléments. Les fichiers `f01.jsonl` (2 lignes) et `f02.jsonl` (2 incohérences) passent le validateur sans erreur.
+
+- **c071 (décomposition du milliard) : approximatif, calcul juste.** Les quatre lignes font bien 1,0 Md€. Le parc de 11 000 places est conforme au chiffre officiel : le Sénat compte 11 172 places dédiées au 31 décembre 2024. Le coût implicite est d'environ 17 400 € par place (0,25 Md€ divisé par 14 400), contre environ 9 500 € par place existante dans le budget 2023 de l'État. Les ratios sur les enquêteurs, les magistrats et les accompagnements n'ont aucune source ni aucun coût unitaire.
+- **c072 (source Fondation des femmes) : approximatif, source introuvable.** L'ordre de grandeur des repères est cohérent, mais je n'ai pas retrouvé les chiffres exacts de 184 M€ et de 2,6 à 5,4 Md€. Le Sénat, qui reprend les tableaux de la Fondation, donne 171,6 M€ de financement de l'État en 2023 et 2,2 à 3,1 Md€ de besoins, pour les seules violences conjugales. Le rapport 2023 de la Fondation n'a pas pu être ouvert (erreur 404). La source est aussi citée sans titre ni page.
+
+Les deux incohérences trouvées :
+1. **Déficit (a009).** Mon recalcul donne environ 128,7 Md€, soit 4,1 % du PIB, contre 124 Md€ (3,9 %) annoncés. L'écart d'environ 4,7 Md€ n'est pas expliqué dans les lignes citées. Il peut venir d'ajustements que je n'ai pas vus.
+2. **Hébergement (c071).** « Plus du double des 11 000 places » ne tient pas pour 14 400 places, qui font environ 1,3 fois 11 000. La formule n'est exacte que si ces places s'ajoutent au parc existant.
+
+TERMINÉ 2 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/mikolajczak-equinoxe/egalite-droits-libertes: 2/2 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

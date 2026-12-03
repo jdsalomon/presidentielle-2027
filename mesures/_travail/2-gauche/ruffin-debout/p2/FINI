@@ -1,0 +1,24 @@
+TERMINÉ 199 mesures
+
+Le validateur donne 0 erreur et 0 avertissement. Ces cahiers n'ont pas de numérotation officielle : `numero_officiel` vaut `null` partout, et la liste des numéros manquants du validateur ne s'applique pas.
+
+Fichiers écrits dans `mesures/_travail/2-gauche/ruffin-debout/p2/` :
+- `01.jsonl` : cahier 05 (travaillisme écologique), emploi, planification, référendums et rénovation, ids 001 à 040.
+- `02.jsonl` : cahier 05, mobilités, énergie et nucléaire, ids 041 à 070.
+- `03.jsonl` : cahier 05, économie circulaire, agriculture, risques climatiques et adaptation, ids 071 à 106.
+- `04.jsonl` : cahier 06 (logement), ids 107 à 150.
+- `05.jsonl` : cahier 07 (industrie), ids 151 à 189.
+- `06.jsonl` : cahier 07, fin du cahier (énergie industrielle, salaires, formations, rapport de force avec l'UE), ids 190 à 199.
+
+Les mesures communes à plusieurs cahiers sont fusionnées en une seule ligne avec toutes leurs sources. Cela concerne la rénovation énergétique, les sanctuaires de fraîcheur, les Maisons de la Réparation et du Réemploi, le plan « 100 produits » et le leasing social.
+
+Doutes et points à vérifier :
+- **« brage » (id 135)** : le cahier 06 écrit « brage territorial » aux pages 43 et 58. Je l'ai vérifié sur le PDF de la page 43, c'est bien imprimé ainsi. Le sens probable est « maillage » ou « brassage », mais je l'ai laissé tel quel et signalé dans `detail`.
+- **Rénovations d'ampleur** : le cahier 05 vise 800 000 par an, avec 600 000 en moyenne sur le quinquennat. Le cahier 06 vise un million de rénovations dont 600 000 d'ampleur. J'ai gardé deux lignes distinctes (ids 026 et 146).
+- **Mesures conditionnelles** : quelques formulations sont au conditionnel dans la source (« pourrait suspendre ses projets d'interconnexion », « dotation transition écologique », bonus électrique conditionné). Je les ai extraites, avec la précision `precise` ou `intention`.
+- **Salaires et pénibilité** : indexation des salaires, doublement des horaires atypiques et retraite anticipée (ids 193 à 195) ne sont que citées au cahier 07 comme venant d'autres cahiers. Elles risquent de faire doublon avec les parties confiées aux autres agents.
+
+Un script Python d'ajout de sources a été refusé par l'environnement ; j'ai fait ces ajouts un par un avec l'outil d'édition.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/ruffin-debout/p2: 199 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : logement 44, energie-climat 29, travail-salaires 21, entreprises-industrie 18, agriculture-alimentation 15, environnement-biodiversite 14, transports 10, finances-publiques-fiscalite 8, securite-justice 8, europe-international 6, numerique-ia 5, protection-sociale 5, etat-services-publics 3, territoires-ruralite 3, enseignement-superieur-recherche 3, defense 2, egalite-droits-libertes 1, institutions-democratie 1, outre-mer 1, sante 1, retraites 1

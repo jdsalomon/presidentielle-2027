@@ -1,0 +1,33 @@
+{
+ "unite": "tinland-republique-citoyenne/logement",
+ "a_chiffrer": [
+  {
+   "ref": "tinland-republique-citoyenne-201",
+   "texte": "[tinland-republique-citoyenne-201] Débloquer de suite 390 000 logements neufs ou anciens en très bon état, mis gratuitement et sans condition à la disposition des personnes ou familles en précarité, le temps qu'elles se relèvent | chiffres donnés : 390 000 logements (cible) | échéance : de suite | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/grands-plans-nationaux.md (https://www.sergetinland2027.fr/grands-plans-nationaux/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-205",
+   "texte": "[tinland-republique-citoyenne-205] Construire un minimum de 800 000 logements sociaux, soit 160 000 par an sur cinq ans | chiffres donnés : 800 000 logements sociaux (cible) ; 160 000 logements par an (cible) ; 5 années (duree) | échéance : sur 5 ans | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/grands-plans-nationaux.md (https://www.sergetinland2027.fr/grands-plans-nationaux/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-216",
+   "texte": "[tinland-republique-citoyenne-216] Détruire les HLM et barres d'immeuble les plus anciens pour réhabiliter les quartiers défavorisés | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/grands-plans-nationaux.md (https://www.sergetinland2027.fr/grands-plans-nationaux/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-228",
+   "texte": "[tinland-republique-citoyenne-228] Construire 150 000 logements sociaux par an, tout en réhabilitant au minimum 600 000 autres logements par année | chiffres donnés : 150 000 logements sociaux par an (cible) ; 600 000 logements par an minimum (cible) | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/logement.md (https://www.sergetinland2027.fr/logement/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-229",
+   "texte": "[tinland-republique-citoyenne-229] Débloquer de suite 350 000 logements inoccupés sur l'ensemble du territoire pour que plus personne ne dorme dans la rue | chiffres donnés : 350 000 logements (cible) | échéance : de suite | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/logement.md (https://www.sergetinland2027.fr/logement/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-232",
+   "texte": "[tinland-republique-citoyenne-232] Augmenter très fortement la taxe sur les propriétaires de logements vides pour les inciter à trouver un locataire | incidence estimée : hausse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/logement.md (https://www.sergetinland2027.fr/logement/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-233",
+   "texte": "[tinland-republique-citoyenne-233] Aider les maires à construire des logements sociaux à hauteur de 30 % des permis de construire, notamment des logements « très sociaux » pour des revenus inférieurs à 1.000 € par mois | chiffres donnés : 30 % des permis de construire (cible) ; 1.000 € par mois (autre) | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/logement.md (https://www.sergetinland2027.fr/logement/)"
+  }
+ ]
+}

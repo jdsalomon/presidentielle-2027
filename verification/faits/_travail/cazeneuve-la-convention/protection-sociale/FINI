@@ -1,0 +1,17 @@
+Le validateur ne signale aucune erreur sur les 6 éléments. Les deux fichiers sont `f01.jsonl` (les 6 vérifications) et `f02.jsonl` (1 omission).
+
+| Réf. | Verdict | Ce que disent les données |
+|---|---|---|
+| a019 | exact | L'Insee donne 15,4 % en 2023, le niveau le plus haut depuis 1996, début de la série. « Trente ans » correspond à environ 27 ans de série. |
+| a020 | approximatif | En 2024, l'indice de Gini de la France est de 0,304, contre 0,292 pour l'UE. La France est donc un peu au-dessus de la moyenne. Je n'ai pas trouvé de classement des 27 pays, ni de quoi vérifier « pour la première fois ». |
+| a021 | invérifiable | Pour 2024, les sources secondaires donnent 77,3 Md€ d'allègements généraux, et 86,8 Md€ d'exonérations au total en 2025. Je n'ai trouvé aucun total pour 2017. |
+| a022 | approximatif | Le principe de compensation intégrale est bien dans l'article L. 131-7 du code de la sécurité sociale. La Cour des comptes chiffre la sous-compensation à 18,3 Md€ depuis 2019. « Bafoué » est un qualificatif. |
+| a023 | approximatif | Seules les franchises sont confirmées : elles ont été doublées le 31 mars 2024. Les pensions ont été sous-indexées en 2019, mais le gel prévu pour 2026 a été supprimé par le Parlement. Je n'ai trouvé ni désindexation des allocations ni allongement des délais de carence. |
+| c004 | invérifiable | Le candidat ne donne ni nombre de bénéficiaires, ni coût, ni financement. Je n'ai pas retrouvé la population nécessaire pour faire le calcul moi-même. |
+
+- **Sources non lues :** pour a021 et a022, les pages de vie-publique et de la Cour n'ont pas pu être lues. Les montants 77,3 Md€ et 18,3 Md€ viennent donc de résumés de recherche. C'est pour cela que a021 n'a pas de source listée.
+- **Pas de contradiction entre documents :** aucune incohérence entre les deux documents du candidat n'est apparue. La seule ligne ajoutée est donc l'omission sur l'avance jeunesse.
+
+TERMINÉ 6 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/cazeneuve-la-convention/protection-sociale: 6/6 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

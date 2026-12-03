@@ -1,0 +1,29 @@
+J'ai vérifié les 76 éléments du thème « numérique-ia » de Bruno Retailleau et relevé 9 incohérences ou omissions. Le validateur final passe sans erreur.
+
+**Verdicts**
+- **Exacts (5)** : le paquet cybersécurité de la Commission (a249), la 5G (a254), l'audition de Microsoft France au Sénat (a396), le retard sur NIS 2 (a401), le cadre de souveraineté du cloud (a412) et l'étude Turing sur les 41 % du temps de travail public (a661).
+- **Approximatifs (17)** : par exemple le chiffre « 2,5 Md€ » de France 2030 pour l'IA, les 10 à 15 Md€ par gigawatt, les « millions de données d'identité » volées, ou le rapport des inspections IGF-IGAS-IGA (a662).
+- **Trompeur (1)** : « la France n'y répond pratiquement pas » face aux campagnes d'ingérence étrangères (a653). VIGINUM a publié en mai 2025 un rapport sur Storm-1516, et le ministère des Affaires étrangères a condamné les acteurs russes impliqués.
+- **Sous-estimé (1)** : le coût de la formation à l'IA (570). L'effort actuel de 0,2 % du PIB (environ 6 Md€ sur 2 991 Md€) serait triplé, alors que le livret ne prévoit que 4 Md€ sur cinq ans.
+- **Invérifiables (le reste)** : surtout des prévisions et des lignes de chiffrage du candidat, sans estimation indépendante.
+
+**Points de vigilance dans les vérifications**
+- **Date Palantir (a395)** : le programme date de juin 2025 l'annonce du départ de Palantir pour ChapsVision. La presse la situe en juin 2026, et je n'ai pas trouvé de source officielle.
+- **IPCEI cloud (a402)** : les 1,2 Md€ sont des aides d'État nationales de sept pays, pas des fonds de l'Union européenne.
+- **PDF illisibles** : plusieurs PDF (DREES, rapport sur les PME et les marchés publics) n'ont pas pu être lus. Les extraits viennent d'autres pages.
+- **Pages officielles inaccessibles (403)** : certains chiffres reposent sur des sources secondaires (le communiqué du ministère de l'Intérieur sur l'ANTS, par exemple).
+
+**Incohérences relevées (fichier f09)**
+- **Double usage des 15 Md€ d'économies** : le livret les affecte entièrement à la réduction du déficit, et les présente aussi comme finançant le programme.
+- **Recoupement avec le projet global** : les 7,5 Md€ d'économies de masse salariale de l'IA recoupent les 400 000 départs non remplacés du projet global. La fraude (3 à 4 Md€ contre 1,6 Md€) risque aussi d'être comptée deux fois.
+- **Omission** : les 11,6 Md€ d'investissement nouveau n'apparaissent dans aucune ligne des fiches de comptes publics.
+- **Formation** : le triplement de l'effort ne se recoupe pas avec les 4 Md€ d'effort total et ~1 Md€ d'économies.
+- **Plan Vauban** : 0,8 Md€ dans le livret contre 2,3 Md€ sur la fiche de la mesure ; la liste des postes cités ne fait que 1,9 Md€.
+- **Proposition 6 (entreprises)** : total affiché de 3,0 Md€ pour des lignes qui font 3,2 Md€.
+- **« Buy European First »** : 0,5 Md€ d'investissement nouveau et « sans dépense nouvelle » sur la même ligne.
+- **Proposition 3 (talents)** : « aucune dépense nette » alors que le livret la chiffre à 2 Md€.
+- **Date du rapport IGF-IGAS-IGA** : « avril 2026 » d'un côté, « publié le 2 juillet » de l'autre.
+
+TERMINÉ 76 éléments vérifiés, 9 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/retailleau-les-republicains/numerique-ia: 76/76 éléments vérifiés, 9 incohérence(s), 0 erreur(s)

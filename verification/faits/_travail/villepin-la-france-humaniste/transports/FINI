@@ -1,0 +1,15 @@
+Les 3 éléments sont vérifiés et la validation finale passe sans erreur. Les lignes sont dans `f01.jsonl`, et l'omission relevée est dans `f02.jsonl`.
+
+- **a072 (coûts de la voiture en hausse « spectaculaire ») : approximatif.** Le carburant a bien atteint des niveaux records en 2026. Le SP95-E10 a dépassé 2,16 €/l, contre un record de 2,11 €/l en juin 2022, et le gazole a atteint 2,38 €/l. Je n'ai pas trouvé de série officielle récente sur le coût total de l'automobile : la dernière publication de l'Insee porte sur 2013. L'affirmation est donc étayée pour le carburant seulement.
+- **a073 (100 € = un plein) : approximatif.** Au 17 septembre 2026, un plein de 50 litres coûte environ 108 € en SP95-E10 et 119 € en gazole. Avec 100 €, on achète environ 46 litres d'essence. L'équivalence tient pour un petit réservoir, pas pour un plein de 50 litres.
+- **c032 (dividendes des autoroutes) : invérifiable.** Le candidat ne donne aucun montant, donc il n'y a rien à comparer. J'ai cherché l'ordre de grandeur des dividendes actuels, mais je n'ai pas pu lire directement le rapport de l'Autorité de régulation des transports, dont le PDF était illisible à l'ouverture. Ma source ouverte (L'argus) ne porte que sur 2022. Les dates de fin de concession (2031-2036) restent non confirmées.
+
+Deux limites de sourcing :
+- Les prix du carburant viennent d'une dépêche AFP reprise par Connaissance des énergies, pas du site officiel prix-carburants.gouv.fr.
+- Le chiffre de 4,4 Md€ de dividendes en 2024 vient d'un résumé de recherche et non d'une page lue. Je l'ai signalé comme tel dans la ligne c032.
+
+Le fichier `f02.jsonl` contient une omission : ni la proposition 112 (nombre de cartes ni coût total) ni la proposition 231 (montant annuel) ne sont chiffrées. Cette observation ne porte que sur les chapitres 12 et 23, pas sur un éventuel budget d'ensemble que je n'ai pas consulté.
+
+TERMINÉ 3 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste/transports: 3/3 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

@@ -1,0 +1,25 @@
+Les 8 lignes sont dans `e01.jsonl`. La validation finale passe sans erreur. Seules 4 des 8 mesures ont un montant ; les 4 autres sont déclarées inestimables.
+
+| Mesure | Estimation (Md€/an) | Méthode et confiance |
+|---|---|---|
+| 229, transmission d'entreprise sans droits de succession | perte de recettes de 0,3 à 4 | calcul, faible |
+| 231, abolition des impôts de production | perte de recettes de 41 à 106 | estimation indépendante, faible |
+| 237, Plan nucléaire et IA | coût de 1 à 2 | calcul, faible |
+| 304, investissements du Fonds France | aucun montant | inestimable ; opération financière |
+| 305, contrats territoriaux de réindustrialisation | coût de 0,05 à 0,5 | calcul, faible |
+| 307, soutien aux PME | aucun montant | inestimable |
+| 308, Direction Générale de la Protection des Entreprises | aucun montant | inestimable |
+| 310, entreprises à mission et comptabilité « triple capital » | aucun montant | inestimable |
+
+- **229 :** le coût vient du pacte Dutreil, qui exonère déjà 75 % de la valeur transmise. Passer à 100 % coûte un tiers de plus : 0,8 Md€ selon l'administration (Sénat), 5,5 Md€ selon la Cour des comptes. La borne haute de 4 Md€ est ma propre hypothèse, pour l'extension du périmètre. Je n'ai pas recompté la réforme de l'héritage, que le candidat chiffre déjà (c007).
+- **231 :** la borne haute vient de l'Institut Montaigne (106 Md€). La borne basse (41 Md€) vient d'une analyse Deloitte, cabinet privé. Le candidat veut intégrer ces impôts dans l'impôt sur les sociétés, mais sans donner de taux, donc je n'ai déduit aucune compensation. La perte nette peut être bien inférieure.
+- **237 :** je n'ai compté que le budget public : la bonification du prêt d'État à EDF pour les EPR2 (0,5 à 1,5 Md€) et l'enveloppe publique de la stratégie IA actuelle (0,5 Md€). Le prêt lui-même (environ 50 Md€) n'est pas compté, c'est une opération financière.
+- **304 :** inestimable, car la part des 100 Md€ du Fonds France destinée à la réindustrialisation n'est pas donnée. Je l'ai marquée comme opération financière.
+- **305 :** je suis parti du programme Territoires d'industrie (100 M€ par an pour 183 territoires). La borne haute suppose un financement dix fois plus intense par territoire.
+- **307, 308, 310 :** trop vagues pour chiffrer sans choisir un dispositif arbitraire. Pour la 308, il manque les effectifs et le périmètre, et je n'ai pas trouvé de source officielle sur le budget d'un service comparable.
+
+Plusieurs sources sont de la presse ou des cabinets privés, faute de pages officielles lisibles : Le Journal des entreprises pour le chiffre de 5,5 Md€ de la Cour des comptes, World Nuclear News pour sa note sur l'EPR2, Public Sénat pour les 109 Md€ d'IA. Plusieurs PDF officiels (Cour des comptes, Sénat, IPP) n'étaient pas lisibles par l'outil.
+
+TERMINÉ 4 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/villepin-la-france-humaniste/entreprises-industrie: 8/8 mesures chiffrées, 0 erreur(s)

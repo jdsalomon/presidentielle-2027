@@ -1,0 +1,20 @@
+Les trois mesures sont écrites dans `e01.jsonl`, et le validateur ne signale aucune erreur, en mode partiel comme en mode complet. Une des trois est marquée « inestimable ». Aucune des trois n'a de chiffrage officiel direct : j'ai donc calculé les deux premières et laissé la troisième sans montant.
+
+- **le-pen-rn-011, suppression des dérogations aux expulsions :** coût de 0,02 à 0,32 Md€ par an, méthode « calcul », confiance faible.
+  - Le bas correspond à 5 000 éloignements en plus à 4 414 € pièce. Le haut correspond à 20 000 éloignements en plus à 16 200 € (27 jours de rétention à 602 € la journée). Les 4 414 € et les 602 € viennent de la Cour des comptes (janvier 2024), mais je les ai lus dans un article d'Econostrum qui la cite.
+  - Le nombre d'éloignements supplémentaires est mon hypothèse, non sourcée : le programme ne dit pas quelles dérogations sont supprimées.
+  - Je n'ai pas pu relire le rapport complet de la Cour des comptes, car son PDF était illisible par l'outil. La page de synthèse m'a seulement donné les 1,8 Md€ par an de coût direct de la politique.
+- **le-pen-rn-012, rétablissement du délit de séjour irrégulier :** coût de 0,004 à 0,06 Md€ par an, méthode « calcul », confiance faible.
+  - Le bas reprend les frais d'avocat des gardes à vue (4 042 720 € par an) de l'étude d'impact du Sénat de 2012, pour environ 59 629 gardes à vue en 2011.
+  - Le haut ajoute 1 000 € de coûts policiers et judiciaires par procédure, un chiffre que j'ai posé sans source.
+  - Le coût d'éventuelles peines de prison n'est pas estimé.
+- **le-pen-rn-013, restriction du regroupement familial :** inestimable, aucun montant.
+  - Le flux est de 12 885 titres en 2023, selon l'INED. Je l'ai lu via InfoMigrants, car le site de l'INED renvoyait une erreur 503.
+  - Il manque les seuils d'emploi et de ressources retenus, donc la part des demandes qui seraient refusées.
+  - Il manque aussi le solde budgétaire net par personne concernée. Sa valeur est incertaine, et même son signe : les estimations du solde des immigrés vont de -0,85 % à +1 % du PIB selon les conventions.
+
+Le candidat ne chiffre aucune de ces trois mesures, donc rien n'a été déduit de ses chiffrages existants. Les trois mesures viennent d'un programme de juin 2024, antérieur à la campagne 2027, et je l'ai noté dans les hypothèses.
+
+TERMINÉ 2 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/le-pen-rn/immigration: 3/3 mesures chiffrées, 0 erreur(s)

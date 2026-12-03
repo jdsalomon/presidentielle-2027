@@ -1,0 +1,97 @@
+{
+ "unite": "dupont-aignan-debout-la-france/famille-enfance",
+ "a_examiner": [
+  {
+   "ref": "famille-enfance/ecole-scolarite",
+   "position": "Lance un plan national contre la maltraitance et le harcèlement scolaire et introduit des modules d'enseignement sur la famille, la responsabilité et la solidarité intergénérationnelle."
+  },
+  {
+   "ref": "famille-enfance/service-national",
+   "position": "Rétablit un service civique obligatoire de 3 mois avec passage du permis de conduire, et une option militaire d'un an suivie de la réserve."
+  },
+  {
+   "ref": "famille-enfance/petite-enfance",
+   "position": "Crée un chèque garde d'enfant universel modulé selon les revenus, utilisable pour une assistante maternelle, une crèche ou une garde à domicile. Lance un plan de 100 000 places de crèches en 5 ans."
+  },
+  {
+   "ref": "famille-enfance/justice-mineurs",
+   "position": "Abroge l'ordonnance de 1945 et baisse la majorité pénale à 16 ans. Applique aux mineurs violents des mesures coercitives limitées dans le temps et renforce la police administrative (couvre-feu, responsabilité parentale)."
+  },
+  {
+   "ref": "famille-enfance/numerique-enfants",
+   "position": "Lance un plan national d'éducation au numérique et à l'IA pour informer parents et enfants des risques liés aux écrans, dès l'école primaire."
+  },
+  {
+   "ref": "famille-enfance/autonomie-financiere-jeunes",
+   "position": "Augmente le nombre d'étudiants boursiers français et réaffirme la gratuité de l'enseignement supérieur en freinant les frais annexes."
+  },
+  {
+   "ref": "famille-enfance/allocations-familiales",
+   "position": "Rétablit l'universalité des allocations familiales sans condition de revenu, les revalorise immédiatement et les indexe sur l'inflation. Ramène quotient familial, allocations et PAJE au niveau de 2012."
+  },
+  {
+   "ref": "famille-enfance/fiscalite-familles",
+   "position": "Rétablit le quotient familial et le revalorise à 3 000 € par demi-part. Accorde une part complète pour un enfant handicapé et rétablit l'exonération des compléments de retraite des parents de trois enfants et plus."
+  },
+  {
+   "ref": "famille-enfance/immigration-familles-mna",
+   "position": "Remet sans délai les mineurs isolés ou non accompagnés aux autorités de leur pays d'origine pour organiser leur retour auprès de leurs parents."
+  },
+  {
+   "ref": "famille-enfance/emploi-formation-jeunes",
+   "position": "Propose à chaque jeune sans diplôme une formation qualifiante avec emploi à la clé et un crédit d'études. Exonère de charges patronales pendant trois mois le premier CDI d'un jeune de moins de 26 ans."
+  },
+  {
+   "ref": "famille-enfance/loisirs-vacances-sport-culture",
+   "position": "Crée un pass'Sport pour tous les 6-18 ans et déploie un plan piscine à 1 €."
+  },
+  {
+   "ref": "famille-enfance/prevention-violences-enfants",
+   "position": "Lance un plan national : formation des personnels éducatifs, meilleure coordination école-police-justice et réponse rapide aux signalements."
+  },
+  {
+   "ref": "famille-enfance/transmission-patrimoine",
+   "position": "Dote chaque nouveau-né de 10 000 € bloqués jusqu'à la retraite (environ 6 Md€ par an). Supprime les droits de succession sur la résidence principale et les 100 premiers hectares agricoles, réévalue l'abattement en ligne directe et double les plafonds de donation."
+  },
+  {
+   "ref": "famille-enfance/conge-parental",
+   "position": "Crée un congé parental paritaire et rémunéré, en plus des congés maternité et paternité. Deux versions : 360 jours à environ 50 % du salaire (plafond 3 000 € nets, 1,5 Md€ par an), ou trois ans à 75 % du SMIC avec au moins 9 mois par parent."
+  },
+  {
+   "ref": "famille-enfance/pma-gpa-filiation",
+   "position": "Refuse catégoriquement la GPA et interdit définitivement les transitions de genre médicales chez les mineurs, au profit d'un accompagnement psychologique."
+  },
+  {
+   "ref": "famille-enfance/responsabilite-parents",
+   "position": "Suspend les aides sociales des familles de mineurs délinquants. Fait payer aux parents les amendes de leurs enfants mineurs et renforce la police administrative (responsabilité parentale, couvre-feu)."
+  },
+  {
+   "ref": "famille-enfance/pilotage-politique-jeunesse",
+   "position": "Consacre 1 milliard d'euros par an à former les jeunes et à permettre leur bien-être."
+  },
+  {
+   "ref": "famille-enfance/logement-jeunes",
+   "position": "Développe une offre abordable pour les étudiants en valorisant le foncier public et incite à la construction d'immeubles intergénérationnels."
+  },
+  {
+   "ref": "famille-enfance/mobilite-jeunes",
+   "position": "Finance la moitié du coût du permis de conduire en échange d'un travail d'intérêt général dans une collectivité."
+  },
+  {
+   "ref": "famille-enfance/conciliation-aidants-deuil",
+   "position": "Encourage deux jours de télétravail par semaine pour les parents d'enfants de moins de 3 ans, allège les charges des entreprises aux horaires compatibles avec la vie de famille et crée un droit à la formation après un congé maternité ou parental."
+  },
+  {
+   "ref": "famille-enfance/accompagnement-parentalite",
+   "position": "Multiplie les Maisons de la Famille sur le territoire : guichet unique de soutien à la parentalité, accompagnement psychologique et information."
+  },
+  {
+   "ref": "famille-enfance/logement-familles",
+   "position": "Donne la priorité du logement social aux familles avec enfants (critères de stabilité et d'ancienneté en France) et crée un PTZ renforcé pour les jeunes couples. Favorise l'accès à la propriété dès la première naissance, exonère temporairement de taxe foncière les familles nombreuses et encourage la transformation de logements vacants."
+  },
+  {
+   "ref": "famille-enfance/cadre-politique-familiale",
+   "position": "Fait de la famille une grande cause nationale (3 Md€ par an) en revenant sur les politiques jugées anti-familles. Crée un Code de la famille et de l'enfance unifiant les dispositifs de soutien, protection et médiation."
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "unite": "le-pen-rn/sante",
+ "a_examiner": [
+  {
+   "ref": "sante/couverture-remboursement",
+   "position": "Supprime la taxe sur les OCAM (mutuelles), soit 1,02 Md€ en 2026."
+  },
+  {
+   "ref": "sante/deserts-medicaux",
+   "position": "Propose d'alléger le cumul emploi-retraite des médecins et infirmiers (mesure issue d'un document antérieur)."
+  },
+  {
+   "ref": "sante/prevention",
+   "position": "Plus de place à la prévention avec visites médicales scolaires systématiques (document antérieur)."
+  },
+  {
+   "ref": "sante/sante-scolaire-jeunes",
+   "position": "Rend à nouveau systématiques les visites médicales scolaires (document antérieur)."
+  },
+  {
+   "ref": "sante/personnels-soignants",
+   "position": "Allège le cumul emploi-retraite et supprime l'impôt sur les revenus d'activité des médecins et infirmiers retraités (documents antérieurs) ; protection sociale complémentaire des agents hospitaliers dès 2026 (0,46 Md€)."
+  },
+  {
+   "ref": "sante/financement-hopital",
+   "position": "Réduit les postes administratifs au profit des postes métiers, avec un ratio de 10 % de postes administratifs à l'hôpital sur le modèle de Valenciennes."
+  },
+  {
+   "ref": "sante/souverainete-medicaments",
+   "position": "Plan d'autonomie stratégique pour les médicaments (document antérieur)."
+  },
+  {
+   "ref": "sante/dependance-ehpad",
+   "position": "Renforce le soutien aux proches-aidants (document antérieur)."
+  },
+  {
+   "ref": "sante/sante-travail",
+   "position": "Convoque une conférence sociale sur les accidents du travail pour trouver des solutions et améliorer le bien-être au travail."
+  },
+  {
+   "ref": "sante/formation-medecins",
+   "position": "Augmente le nombre d'étudiants en médecine par la fin du numerus apertus (document antérieur)."
+  },
+  {
+   "ref": "sante/numerique-ia-donnees",
+   "position": "Met en place la carte Vitale biométrique (document antérieur)."
+  },
+  {
+   "ref": "sante/arrets-maladie",
+   "position": "Préserve la niche fiscale sur les indemnités journalières ALD (0,883 Md€ en 2026)."
+  },
+  {
+   "ref": "sante/sante-femmes-reproductive",
+   "position": "Reconnaît l'endométriose comme affection longue durée (document antérieur)."
+  },
+  {
+   "ref": "sante/agences-administration",
+   "position": "Supprime les ARS, dans un plan de rationalisation des agences à lancer dès le PLF 2025 (document antérieur)."
+  },
+  {
+   "ref": "sante/aide-medicale-etat",
+   "position": "Remplace l'AME par une Aide d'Urgence Vitale (1,3 Md€) et supprime le visa pour soins (1 Md€)."
+  },
+  {
+   "ref": "sante/drogues",
+   "position": "Durcit la lutte contre le trafic et la consommation de drogue (document antérieur)."
+  },
+  {
+   "ref": "sante/economies-assurance-maladie",
+   "position": "Médicaments à l'unité (0,55 Md€), contrôle systématique de l'éligibilité à l'ALD (0,45 Md€) et préservation de la niche fiscale sur les indemnités ALD (0,883 Md€)."
+  },
+  {
+   "ref": "sante/tabac-alcool",
+   "position": "Supprime la « taxe vapotage » (0,024 Md€ en 2026)."
+  },
+  {
+   "ref": "sante/pharmacies",
+   "position": "Délivre les médicaments à l'unité (0,55 Md€, 2026)."
+  }
+ ]
+}

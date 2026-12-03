@@ -1,0 +1,17 @@
+{
+ "unite": "lalanne-france-libre/etat-services-publics",
+ "a_examiner": [
+  {
+   "ref": "etat-services-publics/remuneration",
+   "position": "Réduire le salaire annuel des hauts fonctionnaires, au titre de la chasse au gaspillage."
+  },
+  {
+   "ref": "etat-services-publics/nationalisations",
+   "position": "Nationaliser les entreprises à vocation sociale et récupérer le patrimoine national cédé au privé."
+  },
+  {
+   "ref": "etat-services-publics/transparence",
+   "position": "Transparence des décisions gouvernementales, avec des caméras filmant le Conseil des ministres."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "unite": "legendre-a-nous-maintenant/securite-justice",
+ "a_examiner": [
+  {
+   "ref": "securite-justice/pol-effectifs",
+   "position": "Créer de nouvelles unités du RAID et du GIGN."
+  },
+  {
+   "ref": "securite-justice/justice-moyens",
+   "position": "Donner plus de moyens à la Justice."
+  },
+  {
+   "ref": "securite-justice/pol-proximite",
+   "position": "Ouvrir des commissariats dans les villes ou villages qui en auront besoin."
+  },
+  {
+   "ref": "securite-justice/peines-severite",
+   "position": "Renforcer la législation, augmenter les peines et surtout les appliquer."
+  },
+  {
+   "ref": "securite-justice/procedure-penale",
+   "position": "Simplifier les procédures judiciaires pour faciliter la mise hors d'état de nuire des délinquants."
+  },
+  {
+   "ref": "securite-justice/places-prison",
+   "position": "Si les prisons débordent, conclure des accords avec les pays qui proposent d'accueillir des criminels."
+  }
+ ]
+}

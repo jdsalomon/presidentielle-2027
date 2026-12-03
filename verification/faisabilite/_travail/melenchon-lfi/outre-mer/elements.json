@@ -1,0 +1,113 @@
+{
+ "unite": "melenchon-lfi/outre-mer",
+ "a_examiner": [
+  {
+   "ref": "outre-mer/developpement-economique",
+   "position": "Bouclier douanier pour productions locales, préférence commerciale vers l'Hexagone, partenariats régionaux et formations aux métiers de la bifurcation écologique."
+  },
+  {
+   "ref": "outre-mer/statut",
+   "position": "Veut une structure fédérative donnant l'autonomie aux territoires insulaires et éloignés, une conférence sur leur avenir institutionnel, la collectivité unique réservée à ces territoires, et l'indépendance de la Kanaky-Nouvelle-Calédonie au 1er janvier 2028 via un référendum national."
+  },
+  {
+   "ref": "outre-mer/nouvelle-caledonie",
+   "position": "Indépendance de la Kanaky-Nouvelle-Calédonie au 1er janvier 2028 via un référendum national puis une consultation locale, avec un plan de réparation face à la crise sociale, économique et sanitaire."
+  },
+  {
+   "ref": "outre-mer/vie-chere",
+   "position": "Encadrer prix et marges des produits de première nécessité, renforcer le bouclier qualité-prix, étendre la prime de vie chère et instaurer un bouclier douanier pour les productions locales."
+  },
+  {
+   "ref": "outre-mer/eau",
+   "position": "Accès garanti « quoi qu'il en coûte », travaux de canalisations financés par l'État, régie publique, plan ORSEC-eau, annulation de la dette des usagers, plan d'urgence à Mayotte et statut de crise en Guadeloupe et Martinique."
+  },
+  {
+   "ref": "outre-mer/energie",
+   "position": "Outre-mer territoires pilotes de la planification écologique, avec autonomie énergétique et 100 % renouvelable, et plans d'autonomie énergétique."
+  },
+  {
+   "ref": "outre-mer/risques-naturels",
+   "position": "Renforcer la résilience face aux risques naturels majeurs : prévention, gestion de crise et réparation."
+  },
+  {
+   "ref": "outre-mer/agriculture-alimentation",
+   "position": "Tendre vers l'autosuffisance alimentaire par l'agriculture paysanne écologique et filières locales, circuits courts et analyse des sols des jardins créoles."
+  },
+  {
+   "ref": "outre-mer/services-publics",
+   "position": "Plan pluriannuel d'investissement (transports, éducation, santé, logement, culture), plan de rattrapage des infrastructures et garantie d'accueil scolaire et de santé gratuite avec rénovation des hôpitaux."
+  },
+  {
+   "ref": "outre-mer/transport-aerien",
+   "position": "Continuité territoriale par desserte de service public à tarifs réglementés, contrôle des prix des billets et audit du secteur aérien oligopolistique."
+  },
+  {
+   "ref": "outre-mer/sante",
+   "position": "Santé publique gratuite, rénovation des hôpitaux et plafonds de sel, sucre et acides gras saturés."
+  },
+  {
+   "ref": "outre-mer/cooperation-regionale",
+   "position": "Rejoindre CELAC, Union africaine, CDAA et IORA, partenariats équilibrés, pôles de codéveloppement et politiques internationales depuis les Outre-mer."
+  },
+  {
+   "ref": "outre-mer/biodiversite",
+   "position": "Territoires pilotes de planification écologique, moyens d'étude et de protection des espèces, lutte contre la pêche illégale, dépollution des mers."
+  },
+  {
+   "ref": "outre-mer/peche-economie-bleue",
+   "position": "Un lycée de la mer dans chaque département maritime, Outre-mer compris."
+  },
+  {
+   "ref": "outre-mer/education",
+   "position": "Accueil scolaire garanti, formations aux métiers de la bifurcation, lycées de la mer, antennes universitaires, CROUS financés, université de l'espace en Guyane."
+  },
+  {
+   "ref": "outre-mer/culture-langues-histoire",
+   "position": "4 février jour férié national en mémoire de l'esclavage, soutien aux langues et cultures d'Outre-mer et enseignement de leur histoire."
+  },
+  {
+   "ref": "outre-mer/emploi-fonction-publique",
+   "position": "Principe de faveur garantissant 50 % de recrutements locaux dans la fonction publique et priorité aux locaux pour les postes de cadre."
+  },
+  {
+   "ref": "outre-mer/transports-internes",
+   "position": "Plan de transports collectifs (tram-train de La Réunion) et rattrapage des infrastructures routières et ferroviaires, notamment à La Réunion et en Guyane."
+  },
+  {
+   "ref": "outre-mer/droit-du-sol",
+   "position": "Garantir le droit du sol intégral, le rétablir sur tout le territoire et faciliter l'accès à la nationalité."
+  },
+  {
+   "ref": "outre-mer/souverainete-maritime",
+   "position": "Accords de co-souveraineté avec Maurice autour de Tromelin et avec Madagascar autour des Éparses, et lutte contre la pêche illégale."
+  },
+  {
+   "ref": "outre-mer/sargasses",
+   "position": "Plan de lutte contre les sargasses aux Antilles et plan d'action international à la source."
+  },
+  {
+   "ref": "outre-mer/pollutions-victimes",
+   "position": "Plan d'urgence de dépollution, fonds d'indemnisation chlordécone, indemnisation des victimes des essais nucléaires, statut de crise sanitaire et analyses des sols."
+  },
+  {
+   "ref": "outre-mer/protection-enfance",
+   "position": "Plan de rattrapage pour la protection des droits fondamentaux des enfants."
+  },
+  {
+   "ref": "outre-mer/medias",
+   "position": "Garantir aux médias locaux d'Outre-mer les moyens de leur mission d'information."
+  },
+  {
+   "ref": "outre-mer/egalite-sociale-mayotte",
+   "position": "Aligner prestations sociales et droit du travail de Mayotte sur l'Hexagone."
+  },
+  {
+   "ref": "outre-mer/justice",
+   "position": "Sessions de formation sur histoire, géographie et enjeux locaux pour les magistrats non originaires."
+  },
+  {
+   "ref": "outre-mer/espace-guyane",
+   "position": "Université francophone des métiers de l'espace en Guyane et renforcement du Centre spatial guyanais comme avant-poste souverain."
+  }
+ ]
+}

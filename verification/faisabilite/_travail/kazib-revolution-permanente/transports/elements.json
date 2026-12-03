@@ -1,0 +1,25 @@
+{
+ "unite": "kazib-revolution-permanente/transports",
+ "a_examiner": [
+  {
+   "ref": "transports/autoroutes",
+   "position": "Renationaliser l'ensemble des secteurs privatisés, dont les autoroutes, sous le contrôle des travailleurs et des usagers (mesure antérieure)."
+  },
+  {
+   "ref": "transports/transports-locaux",
+   "position": "Développement sans précédent des transports collectifs par l'expropriation des grandes entreprises automobiles et métallurgiques, dont la production serait réorientée (mesure antérieure)."
+  },
+  {
+   "ref": "transports/gratuite-tarification",
+   "position": "Gratuité de l'ensemble des transports sur le territoire (mesure issue d'un document antérieur)."
+  },
+  {
+   "ref": "transports/secteur-public",
+   "position": "Exproprier les secteurs stratégiques dont les transports, renationaliser les secteurs privatisés (autoroutes, transports) et exproprier les constructeurs automobiles et métallurgiques, sous contrôle des travailleurs et usagers."
+  },
+  {
+   "ref": "transports/industrie-auto",
+   "position": "Exproprier les grandes entreprises automobiles et métallurgiques pour réorienter leur production vers les transports collectifs (mesure antérieure)."
+  }
+ ]
+}

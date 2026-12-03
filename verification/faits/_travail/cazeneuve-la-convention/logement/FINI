@@ -1,0 +1,12 @@
+Les deux éléments sont vérifiés dans `f01.jsonl`. Le validateur donne zéro erreur, en mode partiel comme en mode final.
+
+- **a013 (« des familles consacrent plus de la moitié de leurs revenus à leur loyer ») : invérifiable.** L'Insee (Insee Première n° 2128, septembre 2026) donne un taux d'effort net de 32,1 % pour le quart des ménages les plus modestes. Pour 1 ménage sur 10, il dépasse 40 %. La page consultée ne publie aucune part de ménages au-delà de 50 %, donc le seuil de la phrase ne peut être ni confirmé ni infirmé. Ce taux d'effort inclut aussi les charges, pas seulement le loyer.
+- **a014 (difficultés de logement dues à des choix politiques) : approximatif.** Le volet sur les crédits d'État est étayé. Ils ont été réduits graduellement puis annulés en 2019 (rapport du Sénat sur le Fonds national des aides à la pierre, juillet 2019). Le lien de causalité avec les difficultés de logement, la spéculation et l'absence de régulation n'est pas mesurable avec les indicateurs usuels. La Cour des comptes a aussi relevé qu'aucune analyse ne mesure l'effet de la réduction de loyer de solidarité sur l'investissement des bailleurs (rapport du 13 juin 2025).
+
+Je n'ai trouvé aucune incohérence ni omission à partir de ces deux seuls éléments, donc je n'ai pas ajouté de fichier d'incohérences.
+
+Pour l'extrait de la Cour des comptes, j'ai utilisé un article de la Banque des Territoires qui cite le rapport, faute d'avoir ouvert le rapport lui-même.
+
+TERMINÉ 2 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/cazeneuve-la-convention/logement: 2/2 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

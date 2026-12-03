@@ -1,0 +1,19 @@
+TERMINÉ 105 mesures
+
+Le validateur donne 0 erreur et 0 avertissement sur le dossier `p1`.
+
+- **`01.jsonl`, 36 mesures (001 à 036)** : le dépliant et la page « 6 axes » donnent les mêmes listes. Chaque mesure n'a donc qu'une ligne, avec les deux sources. Pour le dépliant, `page` est 3 ou 4. Pour la page web, `page` est `null`.
+- **`02.jsonl` et `03.jsonl`, 69 mesures (037 à 105)** : elles viennent du programme 2022, avec `document_statut: "ancien"`. D'après la règle 8, je n'ai gardé que les sujets sur lesquels rien n'est publié pour 2027. Voici ce que j'ai écarté :
+  - les mesures déjà reprises en 2027 : interdiction des licenciements, dissolution des corps spéciaux de police, expropriation des banques et de la santé, retrait des troupes, régularisation des sans-papiers ;
+  - les passages de diagnostic et de stratégie, comme le « gouvernement des travailleurs ».
+- **Numéros officiels** : le candidat ne numérote pas ses mesures, donc `numero_officiel` vaut `null` partout et le contrôle `--numeros` ne s'applique pas.
+
+Quelques doutes de classement :
+- **Retraites** : le programme 2022 demande 37,5 annuités. Le programme 2027 dit « sans conditions d'annuité ». Je n'ai pas repris les 37,5 annuités.
+- **Nationalisation de l'industrie pharmaceutique** (2022) : je l'ai écartée, car « santé » figure parmi les secteurs à exproprier en 2027. Si vous préférez une ligne séparée, il suffit de l'ajouter.
+- **Slogans généraux de 2027** : trois lignes sont en `intention`, voire en `autre` (033, 034, 036). Ce sont les formules « société planifiée », « auto-organisation » et « abolir l'exploitation ». Elles pourront être écartées à l'assemblage si besoin.
+- **Écart de méthode** : mon premier script de génération a été refusé par l'environnement. J'ai donc écrit `02.jsonl` et `03.jsonl` directement avec l'outil d'écriture.
+- **Passages illisibles** : aucun passage de texte n'était illisible. Le programme 2022 contient des images OCR sans contenu programmatique (affiches, slogans). Je ne les ai pas ouvertes dans le PDF original.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/1-extreme-gauche/kazib-revolution-permanente/p1: 105 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : travail-salaires 14, finances-publiques-fiscalite 11, egalite-droits-libertes 9, securite-justice 8, retraites 6, entreprises-industrie 6, immigration 6, logement 5, institutions-democratie 5, defense 5, protection-sociale 4, sante 4, enseignement-superieur-recherche 3, etat-services-publics 3, europe-international 3, transports 2, energie-climat 2, ecole 2, famille-enfance 2, environnement-biodiversite 1, autre 1, numerique-ia 1, territoires-ruralite 1, outre-mer 1

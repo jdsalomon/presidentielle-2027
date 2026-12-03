@@ -1,0 +1,85 @@
+{
+ "unite": "philippe-horizons/ecole",
+ "a_examiner": [
+  {
+   "ref": "ecole/numerique",
+   "position": "Aucune IA avant le collège puis intégration progressive, interdiction stricte du téléphone portable de l'école au lycée, adaptation de l'enseignement et de la formation à l'IA."
+  },
+  {
+   "ref": "ecole/salaires",
+   "position": "Augmenter de 20 % le salaire des enseignants pendant le quinquennat, pour atteindre la moyenne européenne, surtout en milieu de carrière."
+  },
+  {
+   "ref": "ecole/voie-pro",
+   "position": "Rétablir les prépa apprentissage et concentrer l'effort sur les métiers de production."
+  },
+  {
+   "ref": "ecole/sante",
+   "position": "Renforcer la santé à l'école : tiers de confiance, conseils et meilleure détection en santé mentale."
+  },
+  {
+   "ref": "ecole/arts-sport",
+   "position": "Apprendre à nager à tous les enfants dès l'école maternelle."
+  },
+  {
+   "ref": "ecole/fondamentaux",
+   "position": "Recentrer l'école sur lire, écrire, compter, lecture dès la maternelle, tests de décodage et 2 500 mots à l'entrée au CP."
+  },
+  {
+   "ref": "ecole/formation-ens",
+   "position": "Recréer des écoles normales, plus exigeantes sur les savoirs fondamentaux et ouvertes aux professionnels extérieurs."
+  },
+  {
+   "ref": "ecole/pilotage",
+   "position": "Publier les évaluations de chaque établissement, accessibles aux parents et aux élus."
+  },
+  {
+   "ref": "ecole/orientation",
+   "position": "Service public de l'orientation avec tutorat personnalisé dès le collège et temps dédiés pour les professeurs."
+  },
+  {
+   "ref": "ecole/discipline",
+   "position": "Amende de responsabilisation scolaire pour les parents d'enfants harceleurs, perturbateurs ou absentéistes et violents, sanctionnée par le maire."
+  },
+  {
+   "ref": "ecole/pedagogie-notes",
+   "position": "Faire compter les notes de juin pour le bulletin de l'année suivante."
+  },
+  {
+   "ref": "ecole/handicap",
+   "position": "Reconnaître le métier d'AESH et systématiser l'intervention des professionnels du handicap à l'école."
+  },
+  {
+   "ref": "ecole/recrutement",
+   "position": "Permettre au chef d'établissement de participer au recrutement et à l'évaluation de son équipe."
+  },
+  {
+   "ref": "ecole/autonomie-gouvernance",
+   "position": "Nouveau statut d'école publique autonome : le chef d'établissement adapte méthodes, horaires, organisation, impose l'uniforme et la discipline, et participe au recrutement et à l'évaluation de l'équipe."
+  },
+  {
+   "ref": "ecole/batiments",
+   "position": "Climatiser massivement les lieux accueillant des personnes fragiles, dont crèches, écoles et Ehpad."
+  },
+  {
+   "ref": "ecole/protection-enfance",
+   "position": "Consolider les moyens du 3018 pour faire de la lutte contre le harcèlement une priorité de chaque établissement."
+  },
+  {
+   "ref": "ecole/taille-classes",
+   "position": "Réduire le nombre d'élèves par classe en maternelle et en primaire."
+  },
+  {
+   "ref": "ecole/rythmes",
+   "position": "Permettre aux établissements volontaires d'avancer la rentrée d'une à deux semaines pour les élèves qui en ont besoin."
+  },
+  {
+   "ref": "ecole/soutien-periscolaire",
+   "position": "Brigades d'anciens professeurs et d'étudiants volontaires avec assistant d'IA personnalisé."
+  },
+  {
+   "ref": "ecole/metier-conditions",
+   "position": "Ouvrir des carrières plus ouvertes dans ou hors de l'Éducation nationale, avec d'autres façons d'enseigner en fin de carrière."
+  }
+ ]
+}

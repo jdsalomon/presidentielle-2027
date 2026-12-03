@@ -1,0 +1,51 @@
+  58306 mots  2 partie(s)  6-divers/villepin-la-france-humaniste  44011 | 14295
+  26369 mots  1 partie(s)  2-gauche/cazeneuve-la-convention  26369
+-- 2 candidats, 3 parties
+14:07:14 début villepin-la-france-humaniste/p1 (essai 1, 44011 mots)
+14:07:14 début villepin-la-france-humaniste/p2 (essai 1, 14295 mots)
+14:07:14 début cazeneuve-la-convention/p1 (essai 1, 26369 mots)
+14:10:37 fin villepin-la-france-humaniste/p2 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/villepin-la-france-humaniste/p2: 89 mesures, 0 erreur(s), 0 avertissement(s)
+14:14:30 fin cazeneuve-la-convention/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/cazeneuve-la-convention/p1: 131 mesures, 0 erreur(s), 0 avertissement(s)
+14:14:30 début doublons cazeneuve-la-convention (131 lignes)
+14:14:34 FINAL cazeneuve-la-convention : 131 lignes, 0 doublons fusionnés -> 131 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/2-gauche/cazeneuve-la-convention.jsonl: 131 mesures, 0 erreur(s), 0 avertissement(s)
+14:17:47 fin villepin-la-france-humaniste/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/villepin-la-france-humaniste/p1: 245 mesures, 0 erreur(s), 0 avertissement(s)
+14:17:47 début doublons villepin-la-france-humaniste (334 lignes)
+14:18:04 FINAL villepin-la-france-humaniste : 334 lignes, 7 doublons fusionnés -> 327 mesures ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/6-divers/villepin-la-france-humaniste.jsonl: 327 mesures, 0 erreur(s), 0 avertissement(s)
+14:18:04 bilan : villepin-la-france-humaniste ok, cazeneuve-la-convention ok
+   13 mesures  1-extreme-gauche/arthaud-lutte-ouvriere.md
+  105 mesures  1-extreme-gauche/kazib-revolution-permanente.md
+   12 mesures  1-extreme-gauche/labib-npa-revolutionnaires.md
+ 1233 mesures  1-extreme-gauche/melenchon-lfi.md
+   37 mesures  2-gauche/batho-generation-ecologie.md
+   31 mesures  2-gauche/bouamrane-ps-dissident.md
+  131 mesures  2-gauche/cazeneuve-la-convention.md
+  380 mesures  2-gauche/glucksmann-place-publique-ps.md
+  242 mesures  2-gauche/mikolajczak-equinoxe.md
+  447 mesures  2-gauche/roussel-pcf.md
+  544 mesures  2-gauche/ruffin-debout.md
+  906 mesures  2-gauche/tondelier-les-ecologistes.md
+  232 mesures  3-centre/attal-renaissance.md
+  364 mesures  3-centre/becht-sans-etiquette.md
+  265 mesures  3-centre/philippe-horizons.md
+  472 mesures  4-droite/dupont-aignan-debout-la-france.md
+  300 mesures  4-droite/lisnard-nouvelle-energie.md
+  718 mesures  4-droite/retailleau-les-republicains.md
+  205 mesures  5-extreme-droite/le-pen-rn.md
+  170 mesures  5-extreme-droite/philippot-les-patriotes.md
+   54 mesures  5-extreme-droite/zemmour-reconquete.md
+  219 mesures  6-divers/asselineau-upr.md
+  737 mesures  6-divers/branco-les-ruches.md
+   13 mesures  6-divers/cheve-la-france-adulte.md
+  144 mesures  6-divers/collovati-le-peuple-francais.md
+   57 mesures  6-divers/egger-solution-democratique.md
+   30 mesures  6-divers/lalanne-france-libre.md
+  161 mesures  6-divers/lassalle-resistons.md
+   86 mesures  6-divers/legendre-a-nous-maintenant.md
+  569 mesures  6-divers/markovic-parti-animaliste.md
+   11 mesures  6-divers/mathieu-sans-etiquette.md
+   70 mesures  6-divers/mlekuz-trajectoire.md
+   15 mesures  6-divers/polony-nous-sommes-la-france.md
+   99 mesures  6-divers/rohou-mei.md
+  413 mesures  6-divers/tinland-republique-citoyenne.md
+  327 mesures  6-divers/villepin-la-france-humaniste.md
+-- 9812 mesures -> mesures/toutes-les-mesures.csv

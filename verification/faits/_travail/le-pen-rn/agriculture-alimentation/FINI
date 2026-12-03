@@ -1,0 +1,21 @@
+J'ai vérifié l'élément le-pen-rn-203. Le validateur final passe sans erreur.
+
+**Résultat :** le chiffrage de 0,5 Md€ est classé `surestime`.
+- **PLF 2026 initial :** les autorisations d'engagement de la mission Agriculture baissent de 511 M€ (-11,59 %). Les crédits de paiement baissent de 210 M€ (-4,98 %).
+- **Écart :** le 0,5 Md€ correspond à la baisse en autorisations d'engagement. L'effet sur le solde de l'année se mesure en crédits de paiement, où la baisse n'est que de 0,21 Md€.
+- **Rattachement de la ligne :** le texte extrait du contre-budget est en désordre, donc le rattachement de la ligne agriculture à la catégorie « justice économique » (0,5 Md€) reste une lecture. Je n'ai lu que les 100 000 premiers caractères de la page du Sénat. Le chiffre vient du projet initial, avant les modifications du Sénat et de l'Assemblée.
+
+**Incohérences et omission (5 lignes dans `f02.jsonl`) :**
+- Les 57 Md€ de baisses de dépenses annoncés ne correspondent pas à la somme des lignes détaillées, qui fait 57,4 Md€.
+- Les 36 Md€ d'économies annoncés ne correspondent pas au solde de -35,6 Md€ du tableau annexe, et les totaux de ce tableau diffèrent de 0,1 à 0,15 Md€ de la somme des catégories.
+- La mesure agricole (0,5 Md€) a le même montant que le total de la catégorie « justice économique », alors que d'autres mesures y sont rattachées.
+- Le « tiers, tiers, tiers » du livret entreprise ne se retrouve pas dans le contre-budget : 25 Md€ de baisses pour les ménages contre 18,5 Md€ pour les entreprises.
+- Omission : le document ne dit pas si le chiffrage retient les autorisations d'engagement ou les crédits de paiement, ni quelle version du PLF sert de référence.
+
+Fichiers : `f01.jsonl` et `f02.jsonl`, dans `verification/faits/_travail/le-pen-rn/agriculture-alimentation/`.
+
+Source : [Sénat, rapport général n° 139, tome III, annexe 3](https://www.senat.fr/rap/l25-139-33/l25-139-33_mono.html)
+
+TERMINÉ 1 éléments vérifiés, 5 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/le-pen-rn/agriculture-alimentation: 1/1 éléments vérifiés, 5 incohérence(s), 0 erreur(s)

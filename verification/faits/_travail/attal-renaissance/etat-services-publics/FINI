@@ -1,0 +1,22 @@
+Les trois éléments sont vérifiés et le validateur final donne zéro erreur. Voici les verdicts, écrits dans `f01.jsonl` (éléments) et `f02.jsonl` (incohérences).
+
+- **a079 (quatre ministères épargnés) : approximatif.**
+  - Le PLF 2026 prévoit des créations d'emplois dans ces quatre ministères : Éducation nationale +5 400 ETP, Justice +1 600 et Intérieur +1 550 d'après le Sénat. Pour les Armées, Acteurs Publics donne +830.
+  - Le programme ne chiffre aucune répartition du plan de 100 000 suppressions. « Entièrement épargnés » reste donc un engagement qu'on ne peut pas vérifier.
+- **a080 (moins bon service sans changer de méthodes) : invérifiable.**
+  - Aucun indicateur officiel ne relie de façon générale baisse d'effectifs et qualité du service.
+  - La Cour des comptes écrit en janvier 2025 que les dispositifs de suivi « n'ont pas permis de les mesurer de manière fiable ». Les gains de productivité du numérique restent donc mal mesurés.
+- **c015 (part des 150 Md€) : approximatif.**
+  - Le candidat ne donne aucun montant pour cette mesure.
+  - La Cour des comptes estime à 4,1 Md€ par an à partir de 2030 la suppression d'environ 100 000 emplois dans les collectivités. Cela représente environ 2,7 % de 150 Md€, si on applique cette base à 100 000 postes.
+  - Cette estimation ne couvre que les collectivités. J'ai retenu « approximatif » parce que l'ordre de grandeur est établi, même si le programme ne chiffre rien.
+
+Un extrait vient d'un article de presse repris par MoneyVox, pas du rapport de la Cour des comptes lui-même. Je n'ai pas ouvert le rapport original. Le chiffre de 4,1 Md€ est donc cité de seconde main.
+
+Dans `f02.jsonl`, j'ai ajouté deux entrées liées à ces éléments :
+- **Incohérence (a071 et c015) :** la page présente la suppression de postes comme l'effort de l'État dans les 150 Md€, alors que le programme place les deux tiers de l'effort dans le modèle social. Aucun montant n'est rattaché aux postes.
+- **Omission (c015) :** le coût de la prime de départ et celui du recours massif à l'IA ne figurent dans aucun chiffrage.
+
+TERMINÉ 3 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/etat-services-publics: 3/3 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

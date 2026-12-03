@@ -1,0 +1,15 @@
+Les quatre éléments sont vérifiés dans `f01.jsonl`. La validation finale passe sans erreur. Je n'ai pas créé de fichier d'incohérences : ces quatre éléments n'en contiennent aucune qui s'appuie sur une source, et je n'ai pas lu le reste du programme.
+
+| Élément | Verdict | Ce que disent les sources |
+|---|---|---|
+| a026 (unité pilote d'URCS à Simiane-Collongue) | invérifiable | Une page d'association atteste le projet, avec les maires de Bouc-Bel-Air et de Simiane-Collongue. Aucune source consultée ne confirme la création d'une unité en 2021. |
+| a027 (médiation en trop petit nombre) | approximatif | Le ministère de la Justice compte près de 2 900 conciliateurs en 2023, contre 1 900 en 2015 (+50 %). Aucun seuil ne permet de juger « trop petit ». |
+| a028 (juges de paix au niveau du canton jusqu'au milieu du siècle dernier) | approximatif | Les justices de paix cantonales ont été supprimées par l'ordonnance du 22 décembre 1958. Le fait est exact, mais 1958 n'est pas tout à fait le « milieu » du siècle. |
+| a029 (le médiateur désengorge la justice) | invérifiable | Aucune évaluation consultée ne mesure l'effet de la médiation sur l'encombrement des juridictions. Le rapport de l'IERDJ était un PDF illisible. |
+
+- **Chiffres non recopiés :** les chiffres sur les juges de paix (700 juges pour 2 092 cantons, 458 tribunaux d'instance) viennent d'un résumé de recherche. Je n'ai pas pu les recopier d'une page ouverte, donc je ne les ai pas mis dans le fichier.
+- **Source de a029 :** la seule source qui y figure est la page Infostat sur les conciliateurs. Elle ne porte pas sur le désengorgement.
+
+TERMINÉ 4 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/lassalle-resistons/securite-justice: 4/4 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

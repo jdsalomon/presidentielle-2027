@@ -1,0 +1,16 @@
+Les 17 éléments sont vérifiés et le validateur final ne signale aucune erreur. Il compte 4 incohérences ou omissions. Les fichiers sont `f01.jsonl` et `f02.jsonl` dans le dossier de travail. Par erreur, `f01.jsonl` contient 11 éléments au lieu des 10 autorisés, et le validateur ne l'a pas relevé.
+
+Plusieurs pages officielles n'ont pas pu être ouvertes : EUR-Lex, HUDOC, le communiqué de la CJUE et la déclaration du gouvernement suédois. Pour ces points, j'ai pris des extraits de fiches du Parlement européen ou de comptes rendus de presse, et je l'ai dit dans les explications.
+
+**Verdicts :**
+- **Trompeur (2) :**
+  - a354 : le Conseil d'État (Arcelor, 2007) maintient la suprématie de la Constitution, contrairement à ce que dit le texte.
+  - a693 : la CJUE a jugé en 2021 que la directive sur le temps de travail s'applique en partie aux militaires. Pour ce verdict, l'extrait vient d'une analyse de l'arrêt relevée par la recherche, car l'arrêt lui-même est resté illisible.
+- **Approximatif (10)** : a165, a242, a243, a244, a353, a371, a411, a499, a692, c010, c110 et 012. Les articles 194 du TFUE et 1 d'Euratom existent, mais « souverain » et « impose » en durcissent la formulation. Le paquet APD de 3,5 Md€ représente environ 98 % des crédits de paiement de la mission APD de la LFI 2026 (3,57 Md€).
+- **Invérifiable (3)** : a350, a351 et a352. Aucune source primaire n'a pu être ouverte sur la jurisprudence de la CEDH ni sur la doctrine de l'effet utile.
+
+**Incohérences :** trois (a353/a692, a354/a692, c010/012) et une omission (a165, sur le coût de l'adhésion de l'Ukraine pour la PAC).
+
+TERMINÉ 17 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/retailleau-les-republicains/europe-international: 17/17 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

@@ -1,0 +1,32 @@
+Les 21 éléments sont vérifiés et le validateur final passe sans erreur. Le travail est terminé.
+
+Le dossier contient `f01.jsonl` (éléments 1 à 10), `f02.jsonl` (éléments 11 à 20) et `f03.jsonl` (l'élément 21, puis 5 incohérences et 1 omission).
+
+**Répartition des verdicts sur les 21 éléments :**
+- **Exact (2) :** `a162` (record de défaillances, Banque de France) et `a164` (taxe américaine de 100 % sur les véhicules électriques chinois).
+- **Approximatif (10) :** `a011`, `a012`, `a033`, `a049`, `a161`, `c013`, `c014`, `c040`, `007` et `009`.
+- **Trompeur (1) :** `a001`. Le chiffre de 69 Md€ est juste, mais le déficit baisse depuis 2022. Le cumul de 400 Md€ n'a pas pu être recalculé, car je n'ai pas trouvé le chiffre 2023.
+- **Faux (3) :**
+  - `a002` : l'Insee donne environ 1,3 million d'emplois industriels salariés perdus depuis 1989, et non 2 millions.
+  - `a166` : 75 % de 200 Md€ font 150 Md€, pas 200.
+  - `c038` : le résumé du livret annonce 10 Md€ pour le fonds de relocalisation, contre 4 Md€ partout ailleurs.
+- **Surestimé (1) :** `a165`. Un million d'emplois en cinq ans représente plus de cinq fois le meilleur rythme récent de l'industrie (+38 000 en 2022).
+- **Invérifiable (4) :** `a039`, `c016`, `c017` et `c027`.
+
+**Points à garder en tête :**
+- **`a002`, verdict « faux » :** la page Insee de la série ne rendait pas les valeurs dans le texte récupéré. Les chiffres 4,58 millions (1989) et 3,25 millions (2023) viennent du résumé de recherche de cette série.
+- **`a161` :** `source_candidat` est « introuvable », parce que je n'ai pas retrouvé l'article des Échos cité.
+- **Sources secondaires :** plusieurs extraits viennent de relais (franceinfo, Boursorama, Statranker, X). Le Compendium OCDE (erreur 403) et le PDF de la Banque de France (illisible) n'ont pas pu être ouverts.
+- **Extraits par titre :** pour `a049`, `a162`, `c040` et `009`, l'extrait est le titre de la page, pas une phrase du contenu.
+
+**Incohérences et omission relevées :**
+- Fonds de relocalisation : 10 Md€ contre 4 Md€, et un bloc de 16 Md€ détaillé seulement à hauteur de 13 Md€.
+- 1 million d'emplois (livret « Produire en France ») contre 2 millions (cahier de financement).
+- 75 % de la commande publique valant 200 Md€, alors que le total de la commande publique est lui-même donné à 200 Md€.
+- Un « excédent croissant » qui baisse la dernière année, alors que le déficit reste à 67 Md€ en 2032.
+- Un déficit de départ de 5,8 % en 2027, contre 5,0 % cité par le Haut Conseil des finances publiques, et une dette de « 120 % » en 2026, contre 115,6 % fin 2025 selon l'Insee.
+- Omission : l'exonération de charges du premier CDI d'un jeune de moins de 26 ans n'a aucun montant propre.
+
+TERMINÉ 21 éléments vérifiés, 6 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/dupont-aignan-debout-la-france/entreprises-industrie: 21/21 éléments vérifiés, 6 incohérence(s), 0 erreur(s)

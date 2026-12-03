@@ -1,0 +1,37 @@
+{
+ "unite": "becht-sans-etiquette/retraites",
+ "a_examiner": [
+  {
+   "ref": "retraites/age-legal",
+   "position": "Instaurer un système par points où chacun choisit son âge de départ après un certain nombre de trimestres cotisés, via une voie négociée avec les partenaires sociaux puis soumise à référendum."
+  },
+  {
+   "ref": "retraites/pension-minimale",
+   "position": "Complément de dignité garantissant qu'aucune retraite, pour carrière complète ou travail mené jusqu'à un âge avancé, ne soit inférieure à 1 200 euros par mois."
+  },
+  {
+   "ref": "retraites/capitalisation",
+   "position": "Permettre à chacun de compléter sa pension par une épargne de capitalisation, abondable par parents et grands-parents en franchise d'impôt."
+  },
+  {
+   "ref": "retraites/financement",
+   "position": "Faire varier chaque mois la pension selon le rapport actifs/retraités."
+  },
+  {
+   "ref": "retraites/emploi-seniors-cumul",
+   "position": "Permettre aux médecins retraités de poursuivre leur activité sans cotiser à fonds perdus, à court terme."
+  },
+  {
+   "ref": "retraites/validation-trimestres",
+   "position": "Points de retraite pour les bénévoles des Maisons de Vie et bonification de retraite pour 50 000 sapeurs-pompiers volontaires supplémentaires."
+  },
+  {
+   "ref": "retraites/systeme-points-repartition",
+   "position": "Système par points (chaque euro cotisé donne un point), âge de départ choisi après un certain nombre de trimestres, voie négociée puis référendum."
+  },
+  {
+   "ref": "retraites/calcul-pension",
+   "position": "Faire dépendre chaque mois la pension du rapport entre actifs et retraités, en hausse quand le pays travaille davantage et en baisse sinon."
+  }
+ ]
+}

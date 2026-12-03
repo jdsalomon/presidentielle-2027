@@ -1,0 +1,93 @@
+{
+ "unite": "retailleau-les-republicains/protection-sociale",
+ "a_examiner": [
+  {
+   "ref": "protection-sociale/remboursement-soins",
+   "position": "Supprimer l'AME et proportionner les droits maladie des étrangers à leur contribution en resserrant la PUMa."
+  },
+  {
+   "ref": "protection-sociale/fraude",
+   "position": "Programme IA anti-fraude, croisement des fichiers, identité certifiée, carte Vitale biométrique, liste noire des fraudeurs, flagrance sociale, recouvrement par l'État des créances, caisses auditées sur le recouvré."
+  },
+  {
+   "ref": "protection-sociale/assurance-chomage",
+   "position": "Appliquer les règles de juin 2024 (durée de 18 à 15 mois, modulation conjoncturelle, 4 à 5 Md€), limiter à 6 mois et plafonner après rupture conventionnelle, calculer l'indemnité des frontaliers sur salaire français, accélérer la dégressivité et allonger le rechargement à 9 ou 12 mois ; associer l'Unédic au pilotage."
+  },
+  {
+   "ref": "protection-sociale/garantie-emploi",
+   "position": "Abonder le CPF des publics sans employeur et tripler progressivement l'effort de formation des actifs en transition (POEI, POEC, Transco), environ 1 Md€."
+  },
+  {
+   "ref": "protection-sociale/handicap-droits",
+   "position": "Une seule porte d'entrée et un seul interlocuteur, notifications valables pour un cycle scolaire, nouvelles places d'établissements dédiés (notamment pour éviter la Belgique)."
+  },
+  {
+   "ref": "protection-sociale/acces-droits",
+   "position": "Rendre obligatoire l'échange de données entre administrations et mettre fin à la ressaisie."
+  },
+  {
+   "ref": "protection-sociale/politique-familiale",
+   "position": "Revenu familial de 240 €/mois dès le premier enfant jusqu'à 18 ans (remplace 12 dispositifs), doublé au troisième enfant, conditionné à 5 ans de résidence et d'activité, aides spécifiques conservées, congé de naissance jusqu'à 6 mois indemnisé à 70 %."
+  },
+  {
+   "ref": "protection-sociale/logement-aides",
+   "position": "Logement social prioritaire aux actifs et limité au 5e décile, réexamen quinquennal, supplément de loyer dès le premier euro, DALO supprimé progressivement, APL recentrées sur étudiants aisés ou étrangers hors UE."
+  },
+  {
+   "ref": "protection-sociale/hebergement-urgence",
+   "position": "Conditionner l'hébergement d'urgence à la régularité du séjour, y mettre fin pour les étrangers, plafonner la durée à dix-huit mois."
+  },
+  {
+   "ref": "protection-sociale/scolarite-handicap",
+   "position": "Employeur unique (l'État) pour les AESH avec contrat unique et carrière, module de formation des enseignants aux troubles de l'apprentissage, classes adaptées, unités médico-sociales dans l'école, places d'établissements dédiés."
+  },
+  {
+   "ref": "protection-sociale/minima-sociaux",
+   "position": "Fusionner RSA, prime d'activité et ASS en un revenu d'incitation à l'activité : 300 €/mois (socle) ou 250 € avec 15 h d'activité, 30 % du salaire déduit, 2 Md€ d'économies."
+  },
+  {
+   "ref": "protection-sociale/etrangers",
+   "position": "Cinq ans de séjour régulier et de travail pour les prestations de solidarité (3,6 Md€, référendum), suppression de l'AME, fin de l'hébergement d'urgence généraliste pour les étrangers, restrictions pour étudiants étrangers, regroupement familial et retraités à l'étranger."
+  },
+  {
+   "ref": "protection-sociale/jeunes-revenu",
+   "position": "Avant 25 ans, aucun revenu public sans formation, travail ou service (recentrage de 5 Md€, prime à l'embauche de 7 000 €) ; aides renforcées pour les NEET."
+  },
+  {
+   "ref": "protection-sociale/statuts-protection",
+   "position": "Réforme de la MSA sans alourdir les prélèvements, et statut de co-entrepreneur pour les dirigeants salariés au-delà de 100 000 € bruts avec assurance chômage d'indépendant portable."
+  },
+  {
+   "ref": "protection-sociale/contreparties-activite",
+   "position": "Renforcer les obligations de recherche d'emploi, suspendre l'indemnisation au 3e refus d'offre raisonnable ou d'offre de reconversion, créer un revenu d'incitation à l'activité avec 15 heures d'activité contrôlées."
+  },
+  {
+   "ref": "protection-sociale/simplification-aides",
+   "position": "Compte social unique et plafonnement des aides non contributives à 70 % du SMIC net par adulte (10 Md€), RIA fusionnant RSA/prime d'activité/ASS, Revenu familial de 240 € remplaçant 12 dispositifs, revue des aides."
+  },
+  {
+   "ref": "protection-sociale/minimum-vieillesse",
+   "position": "Maintenir à dix ans le délai de carence du minimum vieillesse ; exiger quinze ans de cotisation pour les retraités à l'étranger et vérifier biométriquement les certificats d'existence."
+  },
+  {
+   "ref": "protection-sociale/gouvernance-secu",
+   "position": "Fusion régionale des réseaux de caisses (1,5 Md€), contrats de performance et non-remplacement d'un départ sur deux (1,1 Md€), outils de l'administration fiscale (1 Md€)."
+  },
+  {
+   "ref": "protection-sociale/climat",
+   "position": "Renforcer et simplifier l'assurance multirisque climatique et la mutualisation des risques."
+  },
+  {
+   "ref": "protection-sociale/suspension-comportement",
+   "position": "Suspension du Revenu familial par décision de justice en cas de défaillance éducative ; conseils des droits et devoirs des familles pouvant réduire ou suspendre les allocations des parents violents ou absentéistes."
+  },
+  {
+   "ref": "protection-sociale/arrets-maladie",
+   "position": "Réexamen obligatoire à 3 puis 6 mois (1,7 Md€), prescripteurs atypiques sous objectifs (1 Md€), plafonnement des prescriptions (0,7 Md€), un jour de carence d'ordre public dans le privé (0,6 Md€)."
+  },
+  {
+   "ref": "protection-sociale/depenses-sociales",
+   "position": "Fusion régionale des caisses (1,5 Md€) et discipline de performance avec non-remplacement d'un départ sur deux (1,1 Md€)."
+  }
+ ]
+}

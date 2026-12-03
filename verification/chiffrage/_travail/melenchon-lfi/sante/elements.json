@@ -1,0 +1,353 @@
+{
+ "unite": "melenchon-lfi/sante",
+ "a_chiffrer": [
+  {
+   "ref": "melenchon-lfi-107",
+   "texte": "[melenchon-lfi-107] Relocaliser 80 principes actifs nécessaires à des médicaments stratégiques en 5 ans, en priorisant antibiotiques, antidouleurs, antiépileptiques et spécialités de réanimation | chiffres donnés : 80 principes actifs (cible) | échéance : en 5 ans | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/1-pour-une-bifurcation-ecologique-et-sociale-chapitre2.md (https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2)"
+  },
+  {
+   "ref": "melenchon-lfi-301",
+   "texte": "[melenchon-lfi-301] Assurer la gratuité des protections périodiques pour toutes et tous, quel que soit l’âge | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/3-mettre-en-securite-sociale-chapitre1.md (https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1)"
+  },
+  {
+   "ref": "melenchon-lfi-317",
+   "texte": "[melenchon-lfi-317] Élargir la médecine du travail aux chômeurs, avec visite obligatoire au-delà de six mois de chômage | chiffres donnés : six mois durée de chômage (cible) ; 5 ans fréquence des visites médicales (reference) | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/3-mettre-en-securite-sociale-chapitre1.md (https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1) ; corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-324",
+   "texte": "[melenchon-lfi-324] Reconnaître le burn-out comme maladie professionnelle | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/3-mettre-en-securite-sociale-chapitre1.md (https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1)"
+  },
+  {
+   "ref": "melenchon-lfi-327",
+   "texte": "[melenchon-lfi-327] Renforcer la médecine du travail en l’intégrant au service public de santé et en restaurant la visite médicale obligatoire à l’embauche et les visites périodiques dans la carrière, y compris durant les périodes de chômage | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/3-mettre-en-securite-sociale-chapitre1.md (https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1)"
+  },
+  {
+   "ref": "melenchon-lfi-341",
+   "texte": "[melenchon-lfi-341] Garantir le zéro reste à charge en supprimant les franchises médicales, les participations forfaitaires et les frais annexes (comme le stationnement payant à l’hôpital) — Plafonds annuels passés de 50 à 70 euros chacun depuis le 1er octobre 2026. | échéance : dès les premières décisions budgétaires | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/3-mettre-en-securite-sociale-chapitre1.md (https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1) ; corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-369",
+   "texte": "[melenchon-lfi-369] Garantir le droit à la santé des enfants, notamment la santé mentale | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/3-mettre-en-securite-sociale-chapitre2.md (https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2)"
+  },
+  {
+   "ref": "melenchon-lfi-378",
+   "texte": "[melenchon-lfi-378] Rembourser les séances de psychothérapie pour les moins de 26 ans | chiffres donnés : 26 ans âge (cible) ; 12 séances par an séances (reference) ; 100 % remboursement (cible) | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/3-mettre-en-securite-sociale-chapitre2.md (https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2) ; corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4)"
+  },
+  {
+   "ref": "melenchon-lfi-388",
+   "texte": "[melenchon-lfi-388] Mettre en place un réseau d’équipes soignantes du soin à domicile pour mettre fin au traitement inhumain des personnes âgées | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/3-mettre-en-securite-sociale-chapitre2.md (https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2)"
+  },
+  {
+   "ref": "melenchon-lfi-408",
+   "texte": "[melenchon-lfi-408] Rembourser à 100 % par la Sécurité sociale les soins de transition, sans devoir passer par une procédure de reconnaissance d’affection de longue durée (ALD) | chiffres donnés : 100 % remboursement (cible) | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/3-mettre-en-securite-sociale-chapitre2.md (https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2)"
+  },
+  {
+   "ref": "melenchon-lfi-415",
+   "texte": "[melenchon-lfi-415] Accroître les moyens dédiés à la PMA et ouvrir des centres dédiés en nombre suffisant pour réduire les délais, harmoniser les pratiques à l’échelle nationale et rendre la PMA réellement accessible aux personnes trans | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/3-mettre-en-securite-sociale-chapitre2.md (https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2)"
+  },
+  {
+   "ref": "melenchon-lfi-435",
+   "texte": "[melenchon-lfi-435] Rembourser les tests de soumission chimique sur l’ensemble du territoire | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/3-mettre-en-securite-sociale-chapitre3.md (https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre3)"
+  },
+  {
+   "ref": "melenchon-lfi-440",
+   "texte": "[melenchon-lfi-440] Rembourser le traitement hormonal de la ménopause | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/3-mettre-en-securite-sociale-chapitre3.md (https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre3)"
+  },
+  {
+   "ref": "melenchon-lfi-476",
+   "texte": "[melenchon-lfi-476] Créer un référent discriminations dans chaque hôpital et développer l’interprétariat médical public | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/3-mettre-en-securite-sociale-chapitre4.md (https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4)"
+  },
+  {
+   "ref": "melenchon-lfi-591",
+   "texte": "[melenchon-lfi-591] Augmenter drastiquement le nombre de psychologues au sein des universités et renforcer les services de santé pour assurer un accès gratuit aux soins (dentaires, gynécologiques, etc.) à l’ensemble des étudiants | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre2.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2)"
+  },
+  {
+   "ref": "melenchon-lfi-630",
+   "texte": "[melenchon-lfi-630] Adopter un plan d’éradication des maladies chroniques liées à l’exposition aux pollutions (pesticides, radioactivité, amiante, produits chimiques, etc.) | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4)"
+  },
+  {
+   "ref": "melenchon-lfi-631",
+   "texte": "[melenchon-lfi-631] Adopter un plan d’action national de protection de la santé contre les perturbateurs endocriniens poursuivant l’objectif « zéro exposition » | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4) ; corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-634",
+   "texte": "[melenchon-lfi-634] Augmenter les moyens de l’Institut national du cancer pour améliorer la connaissance sur l’épidémie de cancer via le déploiement effectif du registre national des cancers | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4) ; corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-635",
+   "texte": "[melenchon-lfi-635] Former massivement les professionnels de santé pour renforcer le dépistage et la prévention des maladies écologiques ainsi que la prise en charge des plus vulnérables | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4) ; corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-638",
+   "texte": "[melenchon-lfi-638] Reconnaître les épidémies et pandémies au titre des catastrophes naturelles | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4) ; corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-642",
+   "texte": "[melenchon-lfi-642] Éradiquer l’épidémie de VIH en France par un grand plan national de prévention, de dépistage, de traitement et de lutte contre la désinformation et la discrimination des personnes séropositives, tout en renforçant la contribution française au Fonds mondial | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4) ; corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-643",
+   "texte": "[melenchon-lfi-643] Construire un pôle public du médicament qui assure la relocalisation de la production de médicaments et une capacité souveraine de production de vaccins — Les besoins sanitaires guident l'ensemble du parcours du médicament, de la recherche à sa délivrance. | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4) ; corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-644",
+   "texte": "[melenchon-lfi-644] Garantir l’approvisionnement d’une réserve stratégique de médicaments essentiels | chiffres donnés : 3 825 déclarations de ruptures ou risques de rupture (reference) | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4) ; corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-645",
+   "texte": "[melenchon-lfi-645] Reconstruire les capacités de fabrication de médicaments des pharmacies hospitalières | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4)"
+  },
+  {
+   "ref": "melenchon-lfi-648",
+   "texte": "[melenchon-lfi-648] Produire et diffuser massivement les vaccins et traitements passés sous licence d’office | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4) ; corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-650",
+   "texte": "[melenchon-lfi-650] Développer une production publique de biomédicaments, notamment pour les thérapies contre le cancer | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4) ; corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-659",
+   "texte": "[melenchon-lfi-659] Reconstruire le service public hospitalier et actionner tous les leviers contre les déserts médicaux | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4)"
+  },
+  {
+   "ref": "melenchon-lfi-663",
+   "texte": "[melenchon-lfi-663] Réouvrir progressivement des services d’urgence, des maternités et des EHPAD publics assurant un service public de santé de proximité à moins de 30 minutes de chaque Français | chiffres donnés : 30 minutes minutes (cible) ; 30 minutes distance maximale (cible) | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4) ; corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/ruralite.md (https://melenchon2027.fr/programme/plans-thematiques/ruralite/)"
+  },
+  {
+   "ref": "melenchon-lfi-664",
+   "texte": "[melenchon-lfi-664] Engager un plan pluriannuel de recrutement des professionnels du soin et du médico-social (médecins, infirmières, aides-soignantes et personnels administratifs) — Pour en finir avec la maltraitance institutionnelle. | chiffres donnés : 100 000 soignants et médecins (cible) ; 300 000 personnels (cible) | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4) ; corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/ruralite.md (https://melenchon2027.fr/programme/plans-thematiques/ruralite/)"
+  },
+  {
+   "ref": "melenchon-lfi-665",
+   "texte": "[melenchon-lfi-665] Revaloriser les métiers et les salaires dans le domaine du soin et la tarification de certains actes libéraux des infirmières et infirmiers | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4)"
+  },
+  {
+   "ref": "melenchon-lfi-666",
+   "texte": "[melenchon-lfi-666] Mailler le territoire de centres de santé publics en exercice salarié et de maisons de santé pluriprofessionnelles | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4) ; corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-667",
+   "texte": "[melenchon-lfi-667] Recruter des médecins publics | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4)"
+  },
+  {
+   "ref": "melenchon-lfi-670",
+   "texte": "[melenchon-lfi-670] Augmenter le nombre de places en faculté de médecine et créer des écoles normales de la santé et du social dans les collectivités afin de former davantage de professionnels de santé et du médico-social | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4) ; corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-671",
+   "texte": "[melenchon-lfi-671] Généraliser les contrats d’études dans les formations médicales et paramédicales | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4) ; corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-672",
+   "texte": "[melenchon-lfi-672] Lutter contre les déserts de pharmacies, notamment par le déploiement d’un réseau de pharmacies communautaires | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4)"
+  },
+  {
+   "ref": "melenchon-lfi-676",
+   "texte": "[melenchon-lfi-676] Renforcer le maillage territorial et les moyens des centres médico-psychologiques et des centres médico-psycho-pédagogiques | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4) ; corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/ruralite.md (https://melenchon2027.fr/programme/plans-thematiques/ruralite/)"
+  },
+  {
+   "ref": "melenchon-lfi-677",
+   "texte": "[melenchon-lfi-677] Réouvrir des lits de psychiatrie publics | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4)"
+  },
+  {
+   "ref": "melenchon-lfi-678",
+   "texte": "[melenchon-lfi-678] Augmenter le nombre de places en faculté de médecine dans la filière « psy » et créer des formations délocalisées d’infirmières en pratique avancée et/ou spécialisées en psychiatrie | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4)"
+  },
+  {
+   "ref": "melenchon-lfi-679",
+   "texte": "[melenchon-lfi-679] Donner aux professionnels de santé les moyens d’aller vers l’abolition de la contention et de la mise à l’isolement, et les remplacer par d’autres pratiques thérapeutiques fondées sur le respect de la personne | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4) ; corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-680",
+   "texte": "[melenchon-lfi-680] Lancer un plan national de prévention et de prise en charge des troubles des conduites alimentaires | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4)"
+  },
+  {
+   "ref": "melenchon-lfi-684",
+   "texte": "[melenchon-lfi-684] Pérenniser et généraliser les salles de consommation à moindre risque sur l’ensemble du territoire | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4)"
+  },
+  {
+   "ref": "melenchon-lfi-688",
+   "texte": "[melenchon-lfi-688] Viser une jeunesse « zéro tabac » : déployer la prévention avant les premiers usages, renforcer l’accès aux traitements de substitution et à l’accompagnement pour sortir de l’addiction, lutter contre les multinationales qui organisent elles-mêmes le trafic de cigarettes | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre4.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4)"
+  },
+  {
+   "ref": "melenchon-lfi-1041",
+   "texte": "[melenchon-lfi-1041] Mettre en place un dispositif universel de suivi de la santé physique et mentale des personnels et des étudiants, adossé à un service de santé universitaire renforcé, avec accès gratuit à la santé, à la prévention et à un accompagnement psychologique | chiffres donnés : 60 % des étudiants (reference) | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/esr.md (https://melenchon2027.fr/programme/plans-thematiques/esr/)"
+  },
+  {
+   "ref": "melenchon-lfi-1134",
+   "texte": "[melenchon-lfi-1134] Combattre les déserts médicaux par tous les leviers : régulation de l'installation des médecins, recrutement de médecins publics, maillage de centres de santé publics en exercice salarié et de maisons de santé pluriprofessionnelles, réouverture de pharmacies — 6 millions de personnes n'ont pas de médecin traitant. | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/ruralite.md (https://melenchon2027.fr/programme/plans-thematiques/ruralite/)"
+  },
+  {
+   "ref": "melenchon-lfi-1137",
+   "texte": "[melenchon-lfi-1137] Permettre à chaque personne un accès effectif à l'IVG à proximité de son domicile, y compris via des consultations itinérantes | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/ruralite.md (https://melenchon2027.fr/programme/plans-thematiques/ruralite/)"
+  },
+  {
+   "ref": "melenchon-lfi-1138",
+   "texte": "[melenchon-lfi-1138] Renforcer le réseau des Centres d'étude et de conservation des œufs et du sperme humains (CECOS) et développer les consultations de PMA dans les hôpitaux de proximité | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/ruralite.md (https://melenchon2027.fr/programme/plans-thematiques/ruralite/)"
+  },
+  {
+   "ref": "melenchon-lfi-1139",
+   "texte": "[melenchon-lfi-1139] Sanctuariser et renforcer le financement public des centres de planification et d'éducation familiale (CPEF) et des antennes du Planning familial en milieu rural, pour garantir partout un accueil anonyme et gratuit sur la contraception, la sexualité et les discriminations LGBTIphobes | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/ruralite.md (https://melenchon2027.fr/programme/plans-thematiques/ruralite/)"
+  },
+  {
+   "ref": "melenchon-lfi-1157",
+   "texte": "[melenchon-lfi-1157] Renforcer immédiatement les permanences d'accès aux soins de santé, l'accompagnement aux droits, la médiation en santé et maintenir des accueils physiques pour les personnes éloignées du numérique | échéance : immédiatement | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1160",
+   "texte": "[melenchon-lfi-1160] En finir avec la logique de « l'hôpital-entreprise » et lancer une refonte ambitieuse du service public hospitalier, articulé avec le service public de soins primaires et financé à hauteur des besoins de la population et des nécessités du personnel | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1161",
+   "texte": "[melenchon-lfi-1161] Revaloriser immédiatement les salaires des soignants par une augmentation du point d'indice de 10 % | chiffres donnés : 10 % point d'indice (cible) | échéance : immédiatement | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1162",
+   "texte": "[melenchon-lfi-1162] Protéger les métiers hospitaliers, par exemple en reclassant les ambulanciers hospitaliers en catégorie B ou en programmant le retour à l'exclusivité pour les infirmiers de bloc opératoire | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1164",
+   "texte": "[melenchon-lfi-1164] Répondre immédiatement aux besoins de base en matériels et équipements du personnel soignant, administratif et technique | échéance : immédiatement | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1165",
+   "texte": "[melenchon-lfi-1165] Ouvrir une enveloppe d'urgence destinée aux établissements publics, répartie selon les besoins de soins, les charges et les difficultés territoriales, sécuriser le versement des crédits destinés aux soins et rendre publiques les décisions de mise en réserve et de régulation | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1166",
+   "texte": "[melenchon-lfi-1166] Suspendre les fermetures de services et de lits motivées par les seules économies budgétaires et réexaminer les capacités nécessaires avec les équipes et les usagers, en garantissant la sécurité clinique — Plus de 33 000 lits supprimés depuis 2017. | chiffres donnés : 20 % taux de lits vacants disponibles (cible) | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1167",
+   "texte": "[melenchon-lfi-1167] Recruter des psychiatres et des soignants et créer 2 500 postes de psychologues dans les centres médico-psychologiques, pour réduire les délais d'attente et assurer la continuité des soins | chiffres donnés : 2 500 postes (cible) | échéance : dès le début du mandat | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1168",
+   "texte": "[melenchon-lfi-1168] Ouvrir au moins 360 lits en pédopsychiatrie, avec les équipes nécessaires, et organiser des prises en charge adaptées pour mettre fin aux hospitalisations d'enfants dans les unités pour adultes | chiffres donnés : 360 lits (cible) | échéance : dès le début du mandat | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1169",
+   "texte": "[melenchon-lfi-1169] Renforcer les équipes mobiles, l'accueil des crises et la prévention du suicide, et garantir un relais de soins effectif après chaque hospitalisation | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1170",
+   "texte": "[melenchon-lfi-1170] Rénover en priorité les locaux psychiatriques vétustes ou indignes et garantir des conditions d'accueil protégeant l'intimité, la sécurité et la dignité des patients | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1171",
+   "texte": "[melenchon-lfi-1171] Prendre en charge un réel suivi médical pour les personnes exposées au cadmium | échéance : en quelques mois | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1172",
+   "texte": "[melenchon-lfi-1172] Définir démocratiquement un périmètre de la solidarité de tous les biens et services médicaux dont l'utilité médicale est reconnue et renégocier les prix exorbitants exigés par certains laboratoires pharmaceutiques et certaines catégories de professionnels (optique, dentaire, audioprothèse…) | incidence estimée : economie | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1173",
+   "texte": "[melenchon-lfi-1173] Sanctuariser et développer les structures pionnières d'exercice coordonné participatives, en garantissant leur financement intégral par l'assurance maladie — Elles offrent consultations médicales, rendez-vous de prévention, échanges avec travailleurs sociaux et réunions de patients. | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1174",
+   "texte": "[melenchon-lfi-1174] Intégrer dans les centres de santé publics, coopératifs et communautaires des médiateurs et des interprètes de santé, et expérimenter des formes associant habitants, patients et associations aux équipes soignantes pour définir des priorités sanitaires locales | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1175",
+   "texte": "[melenchon-lfi-1175] Socialiser et territorialiser les soins pharmaceutiques, notamment par la création de pharmacies publiques et communautaires là où les besoins de la population l'exigent | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1177",
+   "texte": "[melenchon-lfi-1177] Organiser des assises participatives de la médecine de proximité dans chaque écorégion avec les acteurs concernés (usagers, médecins, SAMU, infirmiers libéraux, internes, urgences, syndicats, instances territoriales) pour résoudre collectivement la désertification médicale | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1179",
+   "texte": "[melenchon-lfi-1179] Lutter contre le surmenage des médecins généralistes : désaturer les centres d'appel 15 (plan de recrutement, revalorisation salariale, accompagnement psychologique des assistants), développer l'exercice pluriprofessionnel, donner aux urgences les moyens de recevoir les patients, assurer une rotation des généralistes sur le flux et supprimer 10 millions de certificats médicaux annuels — Centres 15 jusqu'à 30 minutes d'attente ; exemples de certificats à supprimer : enfant malade, grossesse dans la fonction publique, pratique du chant en chorale. | chiffres donnés : 10 millions certificats médicaux par an (cible) | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1181",
+   "texte": "[melenchon-lfi-1181] Garantir les temps hebdomadaires de travail, les rémunérations, les remplacements et repos compensateurs des astreintes et gardes | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1182",
+   "texte": "[melenchon-lfi-1182] Créer des postes salariés d'infirmier de pratique avancée dans les centres de santé locaux en lien avec les médecins vacataires | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1186",
+   "texte": "[melenchon-lfi-1186] Mettre en place un plan de rénovation du parc hospitalier français — Associer confort d'été, isolation, ventilation, qualité de l'air intérieur, accessibilité et continuité des soins. | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1188",
+   "texte": "[melenchon-lfi-1188] Développer les soins palliatifs, le traitement de la douleur et les soins de réadaptation sur tout le territoire, et soutenir les aidants par des possibilités de répit, de formation et d'accompagnement, sans substituer leur travail à celui des professionnels | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1189",
+   "texte": "[melenchon-lfi-1189] Rendre gratuits les parkings des établissements publics de santé pour les patients, leurs proches et les personnels | incidence estimée : baisse-recettes | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1192",
+   "texte": "[melenchon-lfi-1192] Engager un plan de formation massif des professionnels de santé : augmenter les moyens des facultés de médecine, réformer la formation pratique pour rendre effective la fin du numerus apertus et rétablir la possibilité de redoublement pour l'entrée en faculté de médecine | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1195",
+   "texte": "[melenchon-lfi-1195] Augmenter le recours au contrat d'engagement de service public (CESP) pour les étudiants en médecine, avec un objectif de 10 000 contrats conclus à la fin du quinquennat | chiffres donnés : 10 000 contrats CESP (cible) | échéance : à la fin du quinquennat | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1196",
+   "texte": "[melenchon-lfi-1196] Titulariser l'ensemble des contractuels à l'hôpital, encourager la formation du personnel et organiser la polyvalence inter-services uniquement sur la base du volontariat | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1197",
+   "texte": "[melenchon-lfi-1197] Indexer annuellement sur l'inflation les tarifs conventionnels des actes infirmiers ainsi que les indemnités forfaitaires et kilométriques de déplacement, avec une révision de la nomenclature selon la complexité, la durée et les besoins réels des soins, notamment à domicile — Prise en charge solidaire sans report du coût sur les patients. | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1198",
+   "texte": "[melenchon-lfi-1198] Créer par un cadre juridique spécifique un statut rémunéré d'« infirmier junior » pour les étudiants en fin de formation qui le souhaitent, avec autonomie progressive et supervisée pour des actes définis, rémunération au moins égale au SMIC, encadrement financé et responsabilité clairement établie — Ces étudiants sont exclus du calcul des effectifs minimaux de professionnels diplômés et ne peuvent être affectés seuls à une unité ou à une garde ; formation et repos préservés. | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1202",
+   "texte": "[melenchon-lfi-1202] Assurer une visite médicale annuelle (a minima) de tout le personnel de santé afin de prévenir les risques psychosociaux | chiffres donnés : annuelle visite médicale (cible) | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1203",
+   "texte": "[melenchon-lfi-1203] Renforcer l'accompagnement médical, psychologique, social et juridique des victimes d'accidents du travail et de maladies professionnelles | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1209",
+   "texte": "[melenchon-lfi-1209] Réorganiser les secteurs psychiatrique et médico-social pour développer les prises en charge ambulatoires, communautaires et orientées vers le rétablissement, en renforçant les équipes pluridisciplinaires et leurs moyens | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1211",
+   "texte": "[melenchon-lfi-1211] Garantir la mission d'accueil, d'évaluation et de prise en charge des situations complexes en pédopsychiatrie, renforcer la coordination avec les CMPP, les libéraux, le médico-social et les établissements spécialisés, et réduire les inégalités territoriales d'accès | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1212",
+   "texte": "[melenchon-lfi-1212] Développer des centres d'accueil et de crise, des unités de crise et des équipes mobiles en psychiatrie sur l'ensemble du territoire, pour une réponse rapide aux situations de crise psychique — Évaluation, accompagnement des personnes et de leurs proches, coordination avec les professionnels de terrain. | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1213",
+   "texte": "[melenchon-lfi-1213] Revaloriser le salaire des psychologues dans la fonction publique et créer des postes supplémentaires | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1216",
+   "texte": "[melenchon-lfi-1216] Renforcer la prévention et le repérage précoce des troubles psychiques chez les enfants et les adolescents, en formant les professionnels de première ligne et en développant des dispositifs de proximité accessibles aux enfants et aux familles | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1221",
+   "texte": "[melenchon-lfi-1221] Intensifier la lutte contre la consommation de tabac et d'alcool, renforcer la prévention du tabagisme et des dommages liés à l'alcool, encadrer les pratiques commerciales et rendre accessibles les accompagnements et traitements des addictions | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1222",
+   "texte": "[melenchon-lfi-1222] Renforcer les centres de soins, d'accompagnement et de prévention en addictologie et les centres d'accueil et d'accompagnement à la réduction des risques pour usagers de drogues, et développer les équipes mobiles et leur coopération avec les soins et les structures sociales | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1223",
+   "texte": "[melenchon-lfi-1223] Financer les dispositifs de réduction des risques dans les festivals, concerts et lieux festifs, avec des équipes formées et des liens avec les structures locales | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1226",
+   "texte": "[melenchon-lfi-1226] Assurer, via le pôle public du médicament, une relocalisation de la production de médicaments, principes actifs, réactifs, dispositifs de diagnostic et matériels médicaux | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  },
+  {
+   "ref": "melenchon-lfi-1229",
+   "texte": "[melenchon-lfi-1229] Créer, via des coopérations avec les unités de recherche fondamentale existantes, une unité de recherche du pôle public du médicament et favoriser la création d'autres unités satellites au sein des établissements publics | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/sante.md (https://melenchon2027.fr/programme/plans-thematiques/sante/)"
+  }
+ ]
+}

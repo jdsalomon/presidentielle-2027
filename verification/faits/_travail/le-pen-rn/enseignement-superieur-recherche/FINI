@@ -1,0 +1,25 @@
+Le validateur donne zéro erreur : 5 éléments sur 5 vérifiés et 4 incohérences ou omissions relevées. Les lignes sont dans `f01.jsonl` (éléments) et `f02.jsonl` (incohérences).
+
+| Réf. | Verdict | Résumé |
+|---|---|---|
+| a008 | approximatif | 6 % des diplômés du supérieur nés en France vivaient dans un autre pays de l'OCDE en 2015-2016. Le ministère indique un solde de +195 000 étudiants en 2023. « Massivement » n'est pas mesurable. |
+| a020 | approximatif | Les 32 Md€ correspondent au périmètre restreint de la formation professionnelle (32,9 Md€ en 2023). Le périmètre complet est de 55 à 57 Md€. Le jugement sur le service rendu ne se tranche pas avec des données de dépense. |
+| a021 | trompeur | La France est à 2,18 % du PIB en 2023, donc loin des 3 %. Elle est pourtant au-dessus de la moyenne de l'UE (2,14 %) et 6e de l'OCDE en volume de dépense. La « queue de classement » n'est pas confirmée. |
+| 152 | surestime | Les 1,1 Md€ sont à comparer à une estimation de 250 M€ par an. Mon calcul, avec 111 500 étudiants payant le plein tarif officiel, donne au plus 0,32 à 0,44 Md€. |
+| 162 | exact | Le produit de la CVEC est de 169,8 M€ en 2023-2024, soit les 0,17 Md€ annoncés. C'est une recette brute : le financement des établissements et des Crous qu'elle assure n'est pas compensé. |
+
+Quatre incohérences ou omissions sont relevées :
+- **Partage des économies :** le livret annonce un partage en trois tiers égaux, que le contre-budget 2026 n'applique pas.
+- **Totaux détaillés :** ils diffèrent des totaux annoncés de 0,3 à 0,5 Md€, par exemple 57,4 Md€ de baisses de dépenses contre 57 annoncés. Le solde de −35,6 Md€ reste cohérent.
+- **Frais des étudiants étrangers :** le gain de 1,1 Md€ dépasse les estimations disponibles.
+- **Omission :** aucune ligne identifiée ne finance la lutte contre la fuite des cerveaux, et la CVEC est comptée sans compensation.
+
+Plusieurs réserves sur les sources :
+- **Extraits non lus sur la page :** deux pages n'étaient pas lisibles (HTTP 503, 403) et deux PDF étaient illisibles. L'extrait SIES sur le classement OCDE vient d'un résultat de recherche, pas d'une lecture de la page.
+- **Chiffres de la recherche seule :** la dépense d'éducation de 197,1 Md€, la moyenne OCDE de 2,7 % et celle de l'UE de 2,14 % viennent de résultats de recherche. Ils ne figurent pas dans les extraits recopiés.
+- **Estimation de 250 M€ :** elle vient du CIDJ, un site secondaire, pas d'un document officiel. Le verdict « surestime » s'appuie donc surtout sur mon calcul, avec les montants officiels de Service-public.
+- **Rattachement du 1,1 Md€ :** je l'ai rattaché à la mesure d'après l'énoncé, car le tableau OCR du contre-budget est ambigu.
+
+TERMINÉ 5 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/le-pen-rn/enseignement-superieur-recherche: 5/5 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

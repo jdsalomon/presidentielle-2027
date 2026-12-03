@@ -1,0 +1,41 @@
+{
+ "unite": "glucksmann-place-publique-ps/retraites",
+ "a_examiner": [
+  {
+   "ref": "retraites/age-legal",
+   "position": "Abroger la réforme de 2023, mais ce n'est pas un horizon en soi : une réforme d'ampleur sera construite avec les partenaires sociaux. Il cesse de se focaliser sur l'âge légal : certains doivent pouvoir partir à 60 ans, d'autres travailler davantage, selon les inégalités de conditions et d'espérance de vie."
+  },
+  {
+   "ref": "retraites/penibilite-carrieres-longues",
+   "position": "Mieux prendre en compte les carrières pénibles et les parcours hachés, et fonder les retraites sur les inégalités de conditions et d'espérance de vie : certains pourront partir à 60 ans, d'autres travailleront davantage."
+  },
+  {
+   "ref": "retraites/pension-minimale",
+   "position": "Garantir des pensions décentes, sans seuil chiffré."
+  },
+  {
+   "ref": "retraites/financement",
+   "position": "Plan pour accroître le nombre de cotisants (insertion des seniors, immigration légale de travail, primo-entrée facilitée) et simplification des régimes pour un meilleur équilibre budgétaire."
+  },
+  {
+   "ref": "retraites/emploi-seniors-cumul",
+   "position": "Plan pour accroître le nombre de cotisants, avec une meilleure insertion des seniors."
+  },
+  {
+   "ref": "retraites/validation-trimestres",
+   "position": "Mieux prendre en compte les carrières pénibles et les parcours hachés."
+  },
+  {
+   "ref": "retraites/gouvernance",
+   "position": "Créer un Haut Conseil du Pilotage des Retraites, adossé au comité de suivi, où les partenaires sociaux sont majoritaires, chargé de concevoir, suivre et ajuster le système."
+  },
+  {
+   "ref": "retraites/hautes-pensions-fiscalite",
+   "position": "Lancer un grand chantier fiscal rééquilibrant la taxation entre travail, capital, héritage et retraites, jugée injuste envers les travailleurs."
+  },
+  {
+   "ref": "retraites/regimes",
+   "position": "Converger vers une simplification des régimes de retraite et un meilleur équilibre budgétaire."
+  }
+ ]
+}

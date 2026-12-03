@@ -1,0 +1,16 @@
+Les six éléments sont vérifiés et le validateur donne zéro erreur, en mode partiel comme en mode complet. Je n'ai écrit qu'un fichier, `f01.jsonl`. Je n'ai pas créé de dernier fichier d'incohérences, parce que je n'en ai trouvé aucune dans ces six éléments. Je n'ai pas relu le chiffrage d'ensemble du candidat, donc je ne peux pas exclure une omission à ce niveau.
+
+| Réf. | Verdict | Points clés |
+|---|---|---|
+| a010 | invérifiable | Jugement politique, sans donnée de référence qui permette de trancher. |
+| a050 | approximatif | L'IGPN compte 86 blessés graves et 12 morts par tirs policiers en 2025. Elle juge 8 de ces 12 tirs mortels justifiés, et ses chiffres ne distinguent ni les quartiers ni les manifestations. |
+| a051 | approximatif | En 2022, Macron a annoncé un doublement des policiers présents sur le terrain d'ici 2030, pas du nombre de policiers. La loi LOPMI prévoit environ 8 500 postes de policiers et gendarmes. Je n'ai pas vérifié le volet « durcir la réponse pénale ». |
+| a052 | approximatif | Le cadre français est répressif et plusieurs pays européens ont assoupli leur législation. Je n'ai pas pu ouvrir la comparaison européenne (la page EUDA a renvoyé une erreur 403). Le lien avec « toutes les violences policières » n'est pas mesuré. |
+| a053 | approximatif | La durée est exacte pour 2022 : détenu depuis 1984, libéré le 25 juillet 2025, donc l'énoncé n'est plus vrai. Les sources parlent de la prison de Lannemezan et ne mentionnent pas de « quartier de haute sécurité ». |
+| a054 | approximatif | Au 1er octobre 2026, la densité est de 178 % en maison d'arrêt. La dernière donnée Insee sur la profession des détenus date de 2000 et compte environ 62 % d'ouvriers et d'employés, ce qui est une majorité mais pas forcément une « très grande majorité ». |
+
+Pour a051, j'ai recopié un extrait court de France 24, le texte complet de la page dépassant la limite de citation. Pour a052, la seule source de vérification est une page de l'OFDT, qui ne compare pas la France aux autres pays.
+
+TERMINÉ 6 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/kazib-revolution-permanente/securite-justice: 6/6 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

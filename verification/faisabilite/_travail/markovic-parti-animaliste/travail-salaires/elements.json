@@ -1,0 +1,17 @@
+{
+ "unite": "markovic-parti-animaliste/travail-salaires",
+ "a_examiner": [
+  {
+   "ref": "travail-salaires/formation",
+   "position": "Droit à la formation pour une reconversion après douze mois dans l'entreprise ; plans de reconversion des pêcheurs, fourreurs et tanneurs ; formations en protection animale ; diplôme d'assistant-animalier."
+  },
+  {
+   "ref": "travail-salaires/conges",
+   "position": "Établir une journée de congé pour la perte d'un animal de compagnie identifié."
+  },
+  {
+   "ref": "travail-salaires/sante-securite",
+   "position": "Cadences réduites de moitié et rotation des postes dans les abattoirs, vidéosurveillance, prévention des TMS, meilleures conditions et sécurité des transporteurs."
+  }
+ ]
+}

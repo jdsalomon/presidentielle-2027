@@ -1,0 +1,85 @@
+{
+ "unite": "becht-sans-etiquette/immigration",
+ "a_examiner": [
+  {
+   "ref": "immigration/eloignement",
+   "position": "Aboutit en 12 semaines soit à un parcours d'intégration de trois mois, soit à une reconduite digne ; 2 avions dédiés ; aucune peine pénale pour séjour illégal ; reconduite immédiate de ceux qui refusent les règles."
+  },
+  {
+   "ref": "immigration/volume-flux",
+   "position": "Resserre les critères de l'asile et fait fixer chaque année par le Parlement un nombre limité d'éligibles."
+  },
+  {
+   "ref": "immigration/asile-criteres",
+   "position": "Limite l'asile dans le temps (retour une fois la situation stabilisée, sauf intégration ouvrant la nationalité après 7 ans), resserre les critères et fixe chaque année un nombre limité d'éligibles."
+  },
+  {
+   "ref": "immigration/immigration-travail",
+   "position": "Fait relever les travailleurs étrangers de cinq variantes de titres selon les besoins du marché, avec nationalité possible après 10 ans, et permet à ceux qui s'intègrent de travailler légalement quelques mois après leur arrivée."
+  },
+  {
+   "ref": "immigration/integration",
+   "position": "Secrétariat d'État à l'intégration, apprentissage obligatoire de la langue et de la culture, acceptation des valeurs républicaines, parcours de trois mois en 12 semaines, titres conditionnés à l'intégration et reconduite pour ceux qui refusent les règles."
+  },
+  {
+   "ref": "immigration/schengen-ue",
+   "position": "Fait financer par la Confédération les grands projets collectifs comme la défense européenne ou la sécurité des frontières."
+  },
+  {
+   "ref": "immigration/regroupement-familial",
+   "position": "Encadre les titres de vie familiale et limite le regroupement familial hors Union européenne."
+  },
+  {
+   "ref": "immigration/controle-frontieres",
+   "position": "Affecte 10 000 policiers supplémentaires aux frontières en contrôles volants, dresse une « barrière bleue » (satellites, radars, 10 bateaux de garde-côtes) et dote la Confédération d'une police des frontières."
+  },
+  {
+   "ref": "immigration/naturalisation",
+   "position": "Ouvre la nationalité après intégration réussie : 10 ans pour les travailleurs, 7 ans pour les réfugiés, 5 ans sans condamnation pour les talents."
+  },
+  {
+   "ref": "immigration/etudiants",
+   "position": "Fait fixer chaque année par le Parlement le contingent d'étudiants étrangers, qui gardent leur titre en cas de réussite (retour en cas d'échec, titre permanent après un cursus réussi)."
+  },
+  {
+   "ref": "immigration/asile-lieu-procedure",
+   "position": "Exige que toute demande d'asile soit d'abord déposée dans un centre à l'étranger, recours compris ; les personnes déjà présentes ou à la frontière sont examinées en centres fermés."
+  },
+  {
+   "ref": "immigration/asile-accueil-droits",
+   "position": "N'instruit les demandes des personnes présentes ou à la frontière que dans des centres fermés où elles sont logées et nourries."
+  },
+  {
+   "ref": "immigration/titres-sejour",
+   "position": "Refond le code de l'entrée et du séjour en cinq catégories, conditionne les titres à l'intégration, supprime les autres (dont étranger malade) et fixe un titre touristique de trois mois maximum selon les revenus."
+  },
+  {
+   "ref": "immigration/retention",
+   "position": "Crée 10 nouveaux centres de rétention."
+  },
+  {
+   "ref": "immigration/pays-origine-pression",
+   "position": "Appuie les reconduites sur des accords liés à l'aide au développement et une politique d'investissement."
+  },
+  {
+   "ref": "immigration/ame-sante",
+   "position": "Supprime le titre étranger malade et les accords permettant un tourisme sanitaire, sauf situation humanitaire exceptionnelle décidée par le ministre."
+  },
+  {
+   "ref": "immigration/cadre-juridique",
+   "position": "Réforme la Constitution et engage la révision du droit européen pour permettre ses nouvelles règles d'immigration."
+  },
+  {
+   "ref": "immigration/talents",
+   "position": "Crée une agence recherchant les talents nécessaires, accueillis après vérification de la langue et des valeurs, avec nationalité après 5 ans sans condamnation."
+  },
+  {
+   "ref": "immigration/codeveloppement",
+   "position": "Appuie les reconduites sur des accords liés à l'aide au développement et une politique d'investissement pour retenir les populations."
+  },
+  {
+   "ref": "immigration/delit-sejour",
+   "position": "Ne prévoit aucune peine pénale pour le séjour illégal : la personne doit être reconduite, non remplir les prisons."
+  }
+ ]
+}

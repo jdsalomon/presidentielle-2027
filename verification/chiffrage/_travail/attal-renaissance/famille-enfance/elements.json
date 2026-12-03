@@ -1,0 +1,29 @@
+{
+ "unite": "attal-renaissance/famille-enfance",
+ "a_chiffrer": [
+  {
+   "ref": "attal-renaissance-026",
+   "texte": "[attal-renaissance-026] Former 200 000 professionnels de la petite enfance d’ici 2030 | chiffres donnés : 200 000 professionnels (cible) | échéance : d’ici 2030 | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/chantiers/travail-salaires.md (https://attalpresident.fr/programme/travail-salaires)"
+  },
+  {
+   "ref": "attal-renaissance-036",
+   "texte": "[attal-renaissance-036] Verser automatiquement la pension alimentaire dès la séparation | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mes-chantiers-capitaux.md (https://attalpresident.fr/programme) ; corpus/3-centre/attal-renaissance/mesures/carte-famille-monoparentale.md (https://attalpresident.fr/programme/mesures/carte-famille-monoparentale)"
+  },
+  {
+   "ref": "attal-renaissance-069",
+   "texte": "[attal-renaissance-069] Créer une carte « famille monoparentale », sur le modèle de la carte famille nombreuse — Avantages pour les transports, les loisirs, la culture et les vacances, et accès facilité aux solutions de garde. | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/carte-famille-monoparentale.md (https://attalpresident.fr/programme/mesures/carte-famille-monoparentale) ; corpus/3-centre/attal-renaissance/mes-chantiers-capitaux.md (https://attalpresident.fr/programme)"
+  },
+  {
+   "ref": "attal-renaissance-083",
+   "texte": "[attal-renaissance-083] Sortir les pensions alimentaires reçues pour les enfants du revenu imposable du parent qui en a la charge — Un revenu fiscal de référence plus bas ouvre aussi l’accès à des droits et à des tarifs calculés sur ce fondement. | incidence estimée : baisse-recettes | où : corpus/3-centre/attal-renaissance/mesures/defiscaliser-pensions-alimentaires.md (https://attalpresident.fr/programme/mesures/defiscaliser-pensions-alimentaires) ; corpus/3-centre/attal-renaissance/mes-chantiers-capitaux.md (https://attalpresident.fr/programme)"
+  },
+  {
+   "ref": "attal-renaissance-098",
+   "texte": "[attal-renaissance-098] Créer un droit au répit pour les parents seuls, avec des heures de garde et de relais mobilisables en soirée, le week-end ou dans l’urgence — Construit avec les caisses d’allocations familiales et les collectivités. | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/droit-au-repit.md (https://attalpresident.fr/programme/mesures/droit-au-repit) ; corpus/3-centre/attal-renaissance/mes-chantiers-capitaux.md (https://attalpresident.fr/programme)"
+  },
+  {
+   "ref": "attal-renaissance-128",
+   "texte": "[attal-renaissance-128] Offrir dans chaque caisse d’allocations familiales un accompagnement simple et humain dans le parcours de séparation — Reprise du travail lancé sous Matignon avec Fanta Berete et Xavier Iacovelli ; accompagnement au logement dans les mois qui suivent la rupture et levée des freins à l’emploi et à la formation. | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/parcours-separation-simplifie.md (https://attalpresident.fr/programme/mesures/parcours-separation-simplifie) ; corpus/3-centre/attal-renaissance/mes-chantiers-capitaux.md (https://attalpresident.fr/programme)"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+J'ai relu les 108 fichiers de la partie 3 et le validateur donne 0 erreur sur l'ensemble du dossier.
+
+TERMINÉ 269 affirmations, 107 chiffrages
+
+- **Fichiers écrits :** `a01` à `a17` et `b01` à `b17` dans `verification/_travail/4-droite/retailleau-les-republicains/p3/`.
+- **Passages illisibles :** aucun. Je n'ai pas ouvert les PDF originaux.
+- **Doublons restants :**
+  - La plupart des introductions de thème répétées dans plusieurs fichiers n'ont qu'une ligne, avec toutes les sources de ma partie.
+  - Deux affirmations se recoupent encore : le coût de rétention de 602 € par jour (a127 et a217) et les 16 TWh de pertes de production nucléaire (a087 et a113). À fusionner avec les autres parties.
+- **Pages web :** toutes les sources ont `page: null`.
+- **Choix d'interprétation :**
+  - Je n'ai relevé comme `prevision` que les effets annoncés par le candidat pour ses propres mesures : coûts, gains, « sans dépense nouvelle ».
+  - J'ai classé en `constat` les affirmations sur les lois, les traités et les institutions.
+  - Les chiffres déjà présents dans le champ `chiffres` des mesures n'ont été repris en `b` que lorsqu'ils apportent un financement, une source ou une explication de leur origine.
+- **Titres trompeurs :** deux documents ne correspondent pas à leur titre. `instaurer-une-veritable-gestion-des-ressources-humaines-et.md` traite du libre choix de l'école et de la règle du 80-20. `reconstruire-la-formation-et-le-recrutement-des-maitres.md` traite des 1 000 établissements publics innovants.
+- **Source sans référence :** l'affirmation sur « plusieurs études » du DPE (a185) cite une source non identifiée.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/4-droite/retailleau-les-republicains/p3: 269 affirmations, 107 chiffrages, 0 erreur(s)

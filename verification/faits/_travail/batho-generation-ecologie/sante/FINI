@@ -1,0 +1,11 @@
+Les trois éléments sont vérifiés et la validation complète passe sans erreur. Je les ai classés tous les trois `approximatif`, et je n'ai trouvé aucune incohérence ni omission.
+
+- **a008 (87 % du territoire concerné) :** le dossier de presse du gouvernement du 25 avril 2025 donne bien 87 % du territoire classé en désert médical en 2024. Je ne l'ai lu que par un article qui le cite, pas dans le document officiel. Le chiffre dépend du zonage retenu et porte sur le territoire, pas sur la population. Le candidat ne cite aucune source.
+- **a009 (86 % de soutien à la proposition de loi) :** le chiffre de 86 % existe, mais il mesure l'approbation d'une régulation, pas le soutien à cette proposition de loi, qui inclut aussi les centres de santé. L'article ouvert ne donne ni l'institut ni la date. Sur le sondage Ipsos pour la FHF de mars 2025 et le libellé de sa question, je m'appuie sur un résumé de recherche que je n'ai pas pu confirmer sur la page d'origine. J'ai choisi `approximatif` plutôt que `trompeur`, parce qu'un verdict `trompeur` demande une source officielle ou un institut reconnu, et que je n'en ai pas ici.
+- **a014 (France, pays où l'on passe le plus de temps à table) :** l'OCDE (publication du 5 mars 2018) place la France première, à environ 2h11-2h13 par jour, avec quelques minutes d'avance sur la Grèce. Je n'ai pas trouvé de mise à jour plus récente. Je n'ai pas vérifié la partie sur l'invention de la Sécurité sociale. Je n'ai pas lu les données OCDE à la source : je les ai lues sur franceinfo.
+
+Le fichier est `verification/faits/_travail/batho-generation-ecologie/sante/f01.jsonl`.
+
+TERMINÉ 3 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/batho-generation-ecologie/sante: 3/3 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

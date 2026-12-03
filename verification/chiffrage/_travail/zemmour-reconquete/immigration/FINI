@@ -1,0 +1,10 @@
+Les deux mesures étaient déjà chiffrées dans `e01.jsonl`, et le validateur ne signale aucune erreur, ni en mode partiel ni en mode final. Je n'ai donc écrit aucun nouveau fichier.
+
+- **zemmour-reconquete-025 (arrêter l'immigration légale et illégale)** : économie de 0,37 à 2,16 Md€ par an, par calcul, avec une confiance faible. La borne haute est la mission « Immigration, asile et intégration » du PLF 2026 (2,16 Md€ de crédits de paiement). La borne basse est le seul programme 104 (368,4 M€). Le coût d'un contrôle renforcé aux frontières n'est pas estimé.
+- **zemmour-reconquete-026 (remigrer les étrangers en situation irrégulière, délinquants et chômeurs de longue durée)** : coût de 0,3 à 2,3 Md€ par an, par calcul, avec une confiance faible. Le stock visé va de 466 000 à 900 000 personnes, éloignées sur 5 ans. Le coût unitaire va de 4 000 à 13 800 € par éloignement, après déduction des retours forcés déjà financés. Les délinquants étrangers et les chômeurs de longue durée en situation régulière ne sont pas dénombrés, donc la fourchette est probablement sous-estimée.
+
+Les économies déjà chiffrées par le candidat (AME, prestations réservées aux Français, hébergement d'urgence) ne sont pas recomptées.
+
+TERMINÉ 2 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/zemmour-reconquete/immigration: 2/2 mesures chiffrées, 0 erreur(s)

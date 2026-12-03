@@ -1,0 +1,25 @@
+Les 44 éléments sont vérifiés et le validateur final indique zéro erreur. Les fichiers `f01.jsonl` à `f05.jsonl` sont dans `verification/faits/_travail/lisnard-nouvelle-energie/etat-services-publics/`. `f05.jsonl` contient 5 incohérences et 1 omission.
+
+**Verdicts :**
+- **Faux (1) :** les 26 701 pages du Journal officiel en 2022 (a071). Le compte rendu du Conseil des ministres de juillet 2023 donne 71 293 pages PDF.
+- **Exact (2) :** les 1 046 lois promulguées en vingt ans (a073), et le Code civil de 2 281 articles promulgué en moins de quatre ans (a162).
+- **Approximatif (18) :** surtout les chiffres sur les codes, le volume du droit, le coût des normes de l'IFRAP, les 1 686 exceptions au « silence vaut accord », les opérateurs de l'État et les effectifs de la fonction publique.
+- **Invérifiable (23) :** les anecdotes individuelles, l'enquête interne de Nouvelle Énergie, les affirmations causales, ainsi que les chiffres que je n'ai pas retrouvés (30 000 contrôleurs, taux de tâches administratives).
+
+**Limites de ma vérification :**
+- Plusieurs PDF officiels (indicateurs de la norme, rapport du Forum économique mondial, étude du Conseil d'État de 2018) n'ont pas pu être lus. Les chiffres correspondants viennent de résultats de recherche.
+- Le rang de la France selon le Forum économique mondial (a199) reste donc invérifiable.
+- Le verdict « faux » sur a071 s'appuie sur une page de la Présidence de la République, donc sur une source officielle.
+- Pour a067 (+946 % de mots pour le Code de l'environnement), l'écart avec les séries publiques est net, mais j'ai conclu « approximatif ». Les sources que j'ai pu ouvrir sont des sites privés ou de la presse, et le validateur exige une source officielle ou un institut pour un verdict plus sévère.
+
+**Incohérences et omission :**
+- Les trois valeurs du Journal officiel du programme sont incompatibles entre elles (a071, a160, a202).
+- Les hausses de 50 % (a200) et de 73 % (a159) du nombre d'articles ne reposent pas sur les mêmes références.
+- Les chiffres sur le Code de l'environnement et le Code général des impôts diffèrent d'un passage à l'autre (a067, a157).
+- Le programme annonce 1 200 agences (a174), alors que le périmètre officiel des opérateurs en compte 431.
+- Les 200 Md€ d'économies annoncés (a252) ne se retrouvent dans aucune ligne chiffrée du thème.
+- L'omission : aucun coût de transition n'est chiffré pour les suppressions d'agences, ni pour le renforcement du régalien.
+
+TERMINÉ 44 éléments vérifiés, 5 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/lisnard-nouvelle-energie/etat-services-publics: 44/44 éléments vérifiés, 6 incohérence(s), 0 erreur(s)

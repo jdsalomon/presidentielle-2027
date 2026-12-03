@@ -1,0 +1,45 @@
+{
+ "unite": "philippot-les-patriotes/protection-sociale",
+ "a_examiner": [
+  {
+   "ref": "protection-sociale/fraude",
+   "position": "Lutter contre la fraude fiscale (20 Md€/an) et sociale (5 Md€/an)."
+  },
+  {
+   "ref": "protection-sociale/assurance-chomage",
+   "position": "Supprimer les réformes récentes sur l'indemnisation du chômage dans le cadre du rétablissement de l'État-providence."
+  },
+  {
+   "ref": "protection-sociale/handicap-droits",
+   "position": "Revaloriser les métiers de l'accompagnement, renforcer la santé mentale, crèches adaptées, unités en maison de retraite, soutien aux aidants, contrôle du placement des enfants, refus de l'incitation à l'euthanasie."
+  },
+  {
+   "ref": "protection-sociale/etrangers",
+   "position": "Réduire le coût lié à l'immigration (10 Md€ d'économies annuelles visées)."
+  },
+  {
+   "ref": "protection-sociale/hebergement-aines",
+   "position": "Créer dans les maisons de retraite des unités spécifiques pour personnes handicapées mentales vieillissantes, dès 55 ans."
+  },
+  {
+   "ref": "protection-sociale/aidants",
+   "position": "Simplifier la reconnaissance du handicap, interlocuteur unique, lieux de répit et aides à domicile renforcés."
+  },
+  {
+   "ref": "protection-sociale/modele-social",
+   "position": "Supprimer les réformes récentes sur le chômage, les lits d'hôpital et le remboursement des médicaments."
+  },
+  {
+   "ref": "protection-sociale/suspension-comportement",
+   "position": "Conditionner les prestations des parents de mineurs récidivistes : suspension des aides, révision du logement social, voire expulsion de la famille dans les cas graves."
+  },
+  {
+   "ref": "protection-sociale/protection-enfance",
+   "position": "Solution de logement, suivi éducatif et sanitaire et parcours de formation ou d'insertion pour chaque sortant de l'ASE ; contrôle du placement des enfants handicapés issus de milieux fragiles."
+  },
+  {
+   "ref": "protection-sociale/fin-de-vie",
+   "position": "Refuser toute politique d'incitation à l'euthanasie des personnes handicapées, promouvoir le soin."
+  }
+ ]
+}

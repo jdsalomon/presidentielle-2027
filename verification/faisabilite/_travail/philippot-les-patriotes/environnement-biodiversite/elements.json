@@ -1,0 +1,37 @@
+{
+ "unite": "philippot-les-patriotes/environnement-biodiversite",
+ "a_examiner": [
+  {
+   "ref": "environnement-biodiversite/agriculture-modele",
+   "position": "Développer la permaculture et l'agriculture biologique à l'échelle locale en accompagnant la transition des exploitations."
+  },
+  {
+   "ref": "environnement-biodiversite/biodiversite-protection",
+   "position": "Grand plan national : sanctuariser les espaces naturels, replanter les haies, renforcer les réserves et interdire les pratiques destructrices, piloté avec citoyens, naturalistes et agriculteurs."
+  },
+  {
+   "ref": "environnement-biodiversite/condition-elevage",
+   "position": "Mettre un terme à l'abattage de troupeaux entiers sur de fausses considérations sanitaires (dermatose nodulaire)."
+  },
+  {
+   "ref": "environnement-biodiversite/commerce-international",
+   "position": "Promouvoir circuits courts et protectionnisme comme leviers de réduction de l'impact environnemental."
+  },
+  {
+   "ref": "environnement-biodiversite/eolien",
+   "position": "Moratoire total et définitif sur les éoliennes, sur terre et en mer, et plan de démantèlement avec recyclage des matériaux."
+  },
+  {
+   "ref": "environnement-biodiversite/animaux-compagnie",
+   "position": "Développer le soutien aux structures d'accueil des animaux."
+  },
+  {
+   "ref": "environnement-biodiversite/experimentation-animale",
+   "position": "Refuser les expérimentations médicales sur les animaux quand il existe des solutions de remplacement."
+  },
+  {
+   "ref": "environnement-biodiversite/abattage",
+   "position": "Interdire l'abattage rituel sans étourdissement."
+  }
+ ]
+}

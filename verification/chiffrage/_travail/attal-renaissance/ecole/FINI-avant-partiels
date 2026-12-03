@@ -1,0 +1,35 @@
+Les 13 mesures sont écrites dans `e01.jsonl` (10 mesures) et `e02.jsonl` (3 mesures). La validation finale passe sans erreur.
+
+Trois mesures sont déclarées `inestimable`, faute de données pour les chiffrer. Elles comptent dans le total de 13.
+
+| Mesure | Estimation (Md€/an) | Confiance |
+|---|---|---|
+| 010, moins de 20 élèves par classe | 0,45 à 1,0 | faible |
+| 011, moyens de la baisse démographique vers les rémunérations | inestimable | faible |
+| 045, année passerelle | 0,35 à 1,1 | faible |
+| 066, prépa Lycée | inestimable | faible |
+| 072, certificat d'études | 0,01 (Institut Montaigne : 9,8 M€) | moyenne |
+| 109, formation à l'IA | 0,03 à 0,1 (lissé sur 5 ans) | faible |
+| 111, groupes de niveau | 0,09 à 1,0 | faible |
+| 167, remplacement des absents | 0,4 à 2,0 | faible |
+| 168, marges démographiques vers classes et remplaçants | 0,45 à 1,0 | faible |
+| 172, redoublement | 0,3 à 1,0 (IPP : 2 Md€ en 2015) | faible |
+| 173, revalorisation de 200 à 500 € nets | 2,5 à 5,0 | moyenne |
+| 183, tuteur IA | inestimable | faible |
+| 185, loi de programmation | 2,6 à 6,0, objectif global, non additionné | faible |
+
+- **Doublons :** 011 renvoie à 173 et 168 renvoie à 010. 011 n'a pas de montant : seul le coût de 173 compte. Ne pas additionner 168 avec 010 ni avec 167.
+- **Inestimables :**
+  - **011 :** la hausse pour les accompagnants d'élèves en situation de handicap n'a aucun montant.
+  - **066 :** il manque le seuil du brevet et la taille des classes de prépa.
+  - **183 :** il manque le prix par élève. J'ai laissé en commentaire un ordre de grandeur indicatif de 0,02 à 0,2 Md€, sans source officielle.
+- **Coût d'un poste :** 37 500 € par emploi, calculé à partir d'un chiffre du Sénat (75 M€ pour 2 000 emplois). Il est utilisé pour 010, 109, 111 et 167.
+- **Coût complet d'un poste :** je le suppose à 60 000 à 80 000 € dans les hauts de fourchette. Cette hypothèse est la mienne et ne vient d'aucune source.
+- **Autres hypothèses :** le taux d'échec au certificat (045, 5 à 15 %), la durée de formation (109) et le coefficient qui passe du net au coût budgétaire (173) sont aussi des hypothèses de ma part.
+- **Chiffre de 173 :** il recoupe les 2,5 à 3 Md€ avancés par l'entourage du candidat, rapportés par France 24 et L'Essentiel de l'Éco.
+- **Sources non lisibles :** plusieurs PDF et pages du ministère (DEPP, rapport complet de la Cour des comptes) n'étaient pas lisibles ou étaient bloqués. J'ai donc appuyé les calculs sur des pages du Sénat, de la Cour des comptes, de l'INSEE, de l'IPP et de l'Institut Montaigne dont j'ai pu recopier un extrait.
+- **Banque des Territoires :** l'une des sources de 010, qui relaie la DEPP, n'est pas une source officielle au sens des consignes. Le validateur l'a acceptée parce que la ligne cite aussi le Sénat.
+
+TERMINÉ 13 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/attal-renaissance/ecole: 13/13 mesures chiffrées, 0 erreur(s)

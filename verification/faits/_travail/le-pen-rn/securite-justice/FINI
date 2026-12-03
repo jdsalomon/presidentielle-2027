@@ -1,0 +1,16 @@
+Les 3 éléments sont vérifiés et la validation finale passe sans erreur. Elle compte 4 incohérences ou omissions.
+
+- **a005 (agressions, trafics) : approximatif.** En 2024, les violences physiques hors cadre familial sont stables (0 %) et les vols avec armes baissent de 1 %. Le total des violences physiques est à +1 %, avec une hausse d'environ 7 % par an entre 2016 et 2023. Les mis en cause pour trafic de stupéfiants augmentent de 7 %. Les pages du ministère de l'Intérieur étaient inaccessibles (erreur 403). Les chiffres viennent donc d'un relais du bilan SSMSI (CRSI France), pas de la source officielle.
+- **a046 (sûreté des personnes) : approximatif, source conforme.** Le rapport CCE donne bien 56 points, soit -11,8, le plus bas depuis 2015. Il mesure une perception d'investisseurs étrangers. Il ne dit pas que l'insécurité plombe l'attractivité.
+- **193 (frais d'enquête) : approximatif.** Le Sénat confirme l'article du PLF 2026 sur les frais d'enquête. L'estimation d'environ 2 M€ vient d'un résumé de recherche et je ne l'ai pas retrouvée dans la page du Sénat. La ligne de 0,002 Md€ est donc cohérente avec cet ordre de grandeur sans être confirmée.
+- **Incohérences et omission (dans f02.jsonl).**
+  - Les baisses d'impôts passent de 20 Md€ à 45 Md€ sans explication.
+  - Les lignes détaillées s'écartent de 0,12 à 0,15 Md€ des totaux annoncés.
+  - Le contre-budget est très loin de la baisse de 6 points de PIB annoncée dans le livret.
+  - La suppression des frais d'enquête est classée parmi les baisses d'impôts.
+
+Les fichiers sont dans `verification/faits/_travail/le-pen-rn/securite-justice/` (`f01.jsonl` pour les éléments, `f02.jsonl` pour les incohérences).
+
+TERMINÉ 3 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/le-pen-rn/securite-justice: 3/3 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

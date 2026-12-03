@@ -1,0 +1,27 @@
+Les 11 mesures de David Lisnard ont chacune une ligne, et le validateur ne signale aucune erreur. Les fichiers `e01.jsonl` et `e02.jsonl` sont dans `verification/chiffrage/_travail/lisnard-nouvelle-energie/agriculture-alimentation/`.
+
+| Mesure | Effet | Md€ par an |
+|---|---|---|
+| 057 engrais azotés décarbonés | coût | 0 à 2,4 |
+| 058 élevage | coût | inestimable |
+| 064 amortissement libre | perte de recette | 0 à 0,3 |
+| 065 compte épargne aléas | perte de recette | 0,2 à 0,6 |
+| 067 industries de transformation | coût | 0,05 à 0,15 |
+| 069 vente du carbone | coût | inestimable |
+| 070 stockage de carbone rémunéré | coût | 0,2 à 2,6 |
+| 080 cap de 10 000 installations | coût | 0 à 0,4 |
+| 082 phytosanitaires et aides conditionnées | économie | inestimable |
+| 083 agriculture de précision | coût | 0,02 à 0,1 |
+| 084 circuits courts et filières | coût | 0,05 à 0,15 (doublon de 067, à ne pas additionner) |
+
+Hors doublon, les montants chiffrés totalisent environ **0,5 à 6,6 Md€ par an**. La confiance est « faible » sur toutes les lignes : les mesures précisent rarement un instrument ou un montant, et les fourchettes reposent sur mes hypothèses. L'essentiel de la borne haute vient des mesures 057 et 070, qui supposent un financement public que le candidat n'annonce pas.
+
+Points à vérifier avant publication :
+- **Mesure 070 :** le chiffre de 2,6 Md€ vient de l'étude INRAE, mais je l'ai lu dans sa reprise par Pleinchamp, car je n'ai pas pu lire les PDF de l'INRAE. La page de l'INRAE et le rapport du Sénat cités en appui confirment l'étude, pas ce montant.
+- **Mesures 080 et 083 :** le nombre d'installations vient de Réussir (chiffres MSA) et le guichet de 20 M€ de Pleinchamp, donc de la presse. Les pages officielles correspondantes étaient illisibles ou refusées.
+- **Mesure 058 :** le repère de 4,3 Md€ d'aides à l'élevage bovin (Cour des comptes) vient d'un résultat de recherche, sans page ouverte ni source jointe à la ligne.
+- **Dates des sources :** certaines sont approximatives (année ou mois seulement, ou « s.d. »).
+
+TERMINÉ 11 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/lisnard-nouvelle-energie/agriculture-alimentation: 11/11 mesures chiffrées, 0 erreur(s)

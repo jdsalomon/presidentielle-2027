@@ -1,0 +1,41 @@
+{
+ "unite": "tinland-republique-citoyenne/travail-salaires",
+ "a_chiffrer": [
+  {
+   "ref": "tinland-republique-citoyenne-046",
+   "texte": "[tinland-republique-citoyenne-046] Abolir et interdire toutes les cotisations patronales et salariales et toute autre charge portant sur le travail — Le travail ne peut être taxé en tant que tel. | incidence estimée : baisse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/constitution-1ere-republique-citoyenne.md (https://www.sergetinland2027.fr/constitution-1ere-republique-citoyenne/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-101",
+   "texte": "[tinland-republique-citoyenne-101] Passer des 35 heures à 32 heures minimum — Pour permettre embauches et repos, et offrir un emploi aux jeunes arrivant sur le marché du travail (références citées : MACIF et Mamie Nova). | chiffres donnés : 32 heures par semaine minimum (cible) ; 35 heures (reference) | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/economie.md (https://www.sergetinland2027.fr/economie/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-102",
+   "texte": "[tinland-republique-citoyenne-102] Faire passer le salaire minimum à 1500 € garantis net par mois | chiffres donnés : 1500 € net par mois (cible) | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/economie.md (https://www.sergetinland2027.fr/economie/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-203",
+   "texte": "[tinland-republique-citoyenne-203] Porter le SMIC à 1600 € net par mois — Pour commencer à éliminer la pauvreté et permettre une relance naturelle de l'économie ; il concerne au minimum 3,6 millions de personnes fin 2020. | chiffres donnés : 1600 € net par mois (cible) | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/grands-plans-nationaux.md (https://www.sergetinland2027.fr/grands-plans-nationaux/) ; corpus/6-divers/tinland-republique-citoyenne/pages/social.md (https://www.sergetinland2027.fr/social/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-210",
+   "texte": "[tinland-republique-citoyenne-210] Formation permanente concentrée sur les demandeurs d'emploi et sur celles et ceux qui ont décroché de l'école ou de toute forme d'éducation, pour faciliter la réinsertion familiale et sociale | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/grands-plans-nationaux.md (https://www.sergetinland2027.fr/grands-plans-nationaux/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-211",
+   "texte": "[tinland-republique-citoyenne-211] Grand plan d'investissement pour l'emploi des jeunes, par la valorisation totale de l'apprentissage, l'immersion en milieu professionnel et la formation professionnelle | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/grands-plans-nationaux.md (https://www.sergetinland2027.fr/grands-plans-nationaux/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-323",
+   "texte": "[tinland-republique-citoyenne-323] Faire respecter aux entreprises l'emploi des personnes en situation de handicap et taxer très fortement celles qui ne le font pas | incidence estimée : hausse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/sante.md (https://www.sergetinland2027.fr/sante/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-350",
+   "texte": "[tinland-republique-citoyenne-350] Garantie à l'emploi pour tous : chaque personne sans emploi qui le souhaite obtient un emploi dans son expertise au niveau local, garantie inscrite dans la constitution — Cette garantie permettra de passer avec plus d'efficacité au revenu universel de base, tout en préparant la transition écologique. | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/social.md (https://www.sergetinland2027.fr/social/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-372",
+   "texte": "[tinland-republique-citoyenne-372] Véritable politique d'emploi pour les personnes sans travail avec accès facilité à la formation et à la reconversion | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/social.md (https://www.sergetinland2027.fr/social/)"
+  }
+ ]
+}

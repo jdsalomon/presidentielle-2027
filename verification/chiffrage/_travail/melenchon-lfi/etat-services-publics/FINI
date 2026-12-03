@@ -1,0 +1,24 @@
+Les 12 mesures sont écrites dans `e01.jsonl` (10 lignes) et `e02.jsonl` (2 lignes). Le validateur final donne 12/12 mesures et zéro erreur. Quatre mesures n'ont pas de montant : trois sont inestimables et une est un objectif global.
+
+La plupart des montants sont des calculs à hypothèses fortes, donc `confiance: faible`. Plusieurs calculs reposent sur un nombre de structures que j'ai supposé et que je n'ai pas pu sourcer. La Cour des comptes fournit le coût par structure. Aucune estimation officielle ne couvre une mesure entière.
+
+| Mesure | Sens | Fourchette (Md€/an) | Base |
+|---|---|---|---|
+| 077 – moyens des opérateurs de la planification | coût | 0,1 à 0,4 | Calcul : +20 à 50 % des subventions de Météo-France, du Cerema et de l'OFB. L'ONF n'a pas été retrouvée. |
+| 129 – diagnostic et consolidation des ouvrages d'art | coût | 0,08 à 1,0 (lissé sur 10 ans) | Sénat : 2,2 à 2,8 Md€ de réparations pour les ponts communaux. Cerema : 3,3 Md€. Réponse ministérielle de 2026 : 76 M€/an. |
+| 306 – titularisation des précaires | – | inestimable | Environ 1,3 million de contractuels (DGAFP), mais le coût net dépend de paramètres non sourçables. |
+| 521 – service public contre l'illettrisme | – | inestimable | Aucun coût unitaire sourcé. |
+| 523 – campagnes de sensibilisation et formation des agents | – | inestimable | Aucun budget de campagne sourcé. J'ai marqué la mesure comme doublon partiel de 521. |
+| 799 – interdiction du conseil privé | économie | 0,1 à 0,5 | Sénat : 1,07 Md€ de dépenses de conseil en 2021, minimum. Part visée et coût d'internalisation supposés. |
+| 877 – maillage 15 à 30 minutes | – | objectif global, sans montant | Pas de périmètre de dépenses. À ne pas additionner avec 880, 881 et 884. |
+| 880 – accueils physiques | coût | 0,04 à 0,35 | Cour des comptes : France services coûte environ 350 M€ en 2024. Le forfait par structure passerait de 35 000 à 50 000 €. |
+| 881 – services itinérants | coût | 0,03 à 0,15 | Forfait France services appliqué à un nombre d'antennes supposé. |
+| 884 – présence postale et services bancaires | coût | 0,05 à 0,3 | Fonds postal de péréquation de 174 M€, dont 120 M€ de dotation (réponse du Premier ministre au Sénat). Le renfort est une hypothèse. |
+| 1109 – permanences d'accès aux droits | coût | 0,03 à 0,2 | Forfait France services appliqué à un nombre de permanences supposé. |
+| 1111 – permanences en partenariat et dispositifs mobiles | coût | 0,02 à 0,1 | Même méthode. Marquée doublon de 881. |
+
+Un point à vérifier : pour 884, j'ai mentionné dans `hypotheses` un coût net de l'Arcep d'environ 320 M€ en 2023, qui vient d'un résultat de recherche. La page ouverte ne le confirme pas, et la ligne le précise.
+
+TERMINÉ 12 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/melenchon-lfi/etat-services-publics: 12/12 mesures chiffrées, 0 erreur(s)

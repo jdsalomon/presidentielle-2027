@@ -1,0 +1,30 @@
+TERMINÉ 292 mesures
+
+Le validateur donne 0 erreur et 13 avertissements. Ce sont des lignes marquées `chiffree` qui n'ont qu'un seul chiffre. Je ne les ai pas corrigées.
+
+Les 29 mesures du premier fichier étaient déjà valides. J'ai repris à `concentrer-la-recherche-sur-sept-priorites-industrielles.md`, le onzième fichier de ma liste, et écrit `02.jsonl` à `16.jsonl`.
+
+- **Doublons fusionnés** : les mesures présentes dans plusieurs fichiers ont une seule ligne, avec toutes les sources et les numéros regroupés. Cela touche les lignes 007, 015, 017, 018, 019 et 035 de `01.jsonl`, et d'autres dans `02.jsonl`, `03.jsonl`, `10.jsonl` et `13.jsonl`. Les deux fichiers « logement social, priorité aux actifs » (N°77 et N°72) sont une seule mesure.
+- **Numéros officiels** : tous ceux de mes fichiers sont couverts. Les numéros que le validateur signale comme manquants (8, 11, 12, 16, 20…) ne sont dans aucun de mes fichiers. Ils reviennent aux autres parties.
+- **Fichiers aux titres trompeurs** : certains noms de fichier ne correspondent pas à leur contenu. Par exemple `instaurer-une-veritable-gestion-des-ressources-humaines-et.md` contient la mesure 13 sur la carte scolaire. J'ai extrait le contenu réel et cité le fichier lu.
+- **Mesures de la partie « Comptes publics »** (N°118, 119, 120) : ces pages donnent surtout des enveloppes d'économies. J'ai extrait chaque gisement avec ses montants. Les trois politiques « passées au tamis » ne sont pas détaillées dans la source.
+- **Découpage** : je l'ai fait au plus fin quand les modalités pouvaient être adoptées séparément. C'est le cas des listes de mesures de la page « Immigration » et de la mesure 7 sur le droit à la sécurité, dont les réformes « rendues possibles » sont des lignes distinctes.
+
+Je n'ai trouvé aucun passage illisible : toutes les sources sont des pages web, donc `page` vaut `null`.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/4-droite/retailleau-les-republicains/p3: 292 mesures, 0 erreur(s), 13 avertissement(s)
+   catégories : immigration 46, agriculture-alimentation 37, entreprises-industrie 34, logement 28, ecole 27, numerique-ia 22, energie-climat 19, finances-publiques-fiscalite 16, retraites 12, famille-enfance 11, securite-justice 8, travail-salaires 7, enseignement-superieur-recherche 7, institutions-democratie 5, protection-sociale 5, egalite-droits-libertes 3, etat-services-publics 2, defense 2, territoires-ruralite 1
+   numéros officiels manquants : [8, 11, 12, 16, 20, 21, 22, 24, 29, 30, 31, 39, 48, 49, 60, 62, 64, 68, 74, 75, 88, 92, 96, 102, 107, 109, 110, 111, 112, 121, 123, 129]
+   avert. 01.jsonl ligne 16 (retailleau-les-republicains-016): precision 'chiffree' mais 1 chiffre(s)
+   avert. 01.jsonl ligne 17 (retailleau-les-republicains-017): precision 'chiffree' mais 1 chiffre(s)
+   avert. 01.jsonl ligne 23 (retailleau-les-republicains-023): precision 'chiffree' mais 2 chiffre(s)
+   avert. 02.jsonl ligne 10 (retailleau-les-republicains-039): precision 'chiffree' mais 1 chiffre(s)
+   avert. 04.jsonl ligne 10 (retailleau-les-republicains-073): precision 'chiffree' mais 1 chiffre(s)
+   avert. 06.jsonl ligne 8 (retailleau-les-republicains-101): precision 'chiffree' mais 2 chiffre(s)
+   avert. 07.jsonl ligne 10 (retailleau-les-republicains-128): precision 'chiffree' mais 1 chiffre(s)
+   avert. 08.jsonl ligne 9 (retailleau-les-republicains-142): precision 'chiffree' mais 1 chiffre(s)
+   avert. 08.jsonl ligne 13 (retailleau-les-republicains-146): precision 'chiffree' mais 1 chiffre(s)
+   avert. 09.jsonl ligne 19 (retailleau-les-republicains-173): precision 'chiffree' mais 1 chiffre(s)
+   avert. 11.jsonl ligne 1 (retailleau-les-republicains-190): precision 'chiffree' mais 1 chiffre(s)
+   avert. 11.jsonl ligne 12 (retailleau-les-republicains-201): precision 'chiffree' mais 1 chiffre(s)
+   avert. 13.jsonl ligne 5 (retailleau-les-republicains-229): precision 'chiffree' mais 2 chiffre(s)

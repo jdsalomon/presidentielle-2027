@@ -1,0 +1,17 @@
+Les 7 mesures ont chacune une ligne, et le validateur final passe sans erreur. Les lignes sont dans `e01.jsonl` (4 mesures, reprises de l'exécution précédente) et `e02.jsonl` (3 mesures). Dans `e01.jsonl`, la 176 est inestimable et les trois autres reposent sur une hypothèse ou un institut.
+
+| Mesure | Résultat | Méthode | Confiance |
+|---|---|---|---|
+| 007, industrie décarbonée | 0,4 à 1,2 Md€ par an | calcul, à partir du crédit d'impôt industrie verte | faible |
+| 020, dépendance à la Chine | 0,1 à 0,5 Md€ par an | calcul, enveloppe lissée sur 5 ans | faible |
+| 138, crédit d'impôt IA | 0,4 à 0,8 Md€ par an | estimation indépendante (Institut Montaigne) | moyenne |
+| 176, Auto-TPE | inestimable | contenu fiscal et social du statut non précisé | faible |
+| 197, filière recyclage et raffinage | 0,1 à 0,4 Md€ par an | calcul à partir des 330 M€ d'aides France 2030, multiplicateur de 1 à 5 | faible |
+| 198, substitution et gaspillages | inestimable | ni outil, ni budget, ni calendrier | faible |
+| 221, assurance-vie vers les PME | inestimable | instrument non précisé, peut-être sans coût public | faible |
+
+Pour la 197, le multiplicateur de 1 à 5 est une hypothèse de ma part, pas une donnée. Le fonds métaux critiques, abondé de 500 M€ par l'État, est une opération financière que je n'ai pas comptée dans le montant. Ce chiffre de 500 M€ vient de la Banque des Territoires seulement. La page de la direction générale des entreprises parle d'un fonds « doté à terme de 2 milliards d'euros » et ne cite pas les 500 M€. Seul le chiffre de 330 M€ est donc sourcé auprès d'une source officielle. J'ai dû remplacer la source Banque des Territoires par la page de cette direction, car le validateur n'accepte pas la première comme source officielle pour un calcul.
+
+TERMINÉ 4 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/attal-renaissance/entreprises-industrie: 7/7 mesures chiffrées, 0 erreur(s)

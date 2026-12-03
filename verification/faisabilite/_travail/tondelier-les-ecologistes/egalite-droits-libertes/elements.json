@@ -1,0 +1,177 @@
+{
+ "unite": "tondelier-les-ecologistes/egalite-droits-libertes",
+ "a_examiner": [
+  {
+   "ref": "egalite-droits-libertes/laicite-principes",
+   "position": "Refonder l'Observatoire de la laïcité, créer un Ministre de la laïcité, supprimer les attributions protocolaires catholiques du Président, renforcer la Miviludes, abroger la loi séparatisme, garantir la neutralité des cimetières avec espaces adaptés."
+  },
+  {
+   "ref": "egalite-droits-libertes/expression-presse",
+   "position": "Fin des mesures bâillons, dont le secret des affaires, défense de la liberté académique et de création (loi anti-trust culturelle), sanction renforcée des discours de haine et des propos LGBTQIA+phobes dans les médias."
+  },
+  {
+   "ref": "egalite-droits-libertes/nationalite-vote",
+   "position": "Droit de vote des étrangers extra-communautaires aux élections locales après cinq ans de résidence, droit du sol garanti à Mayotte, inscription automatique sur les listes électorales."
+  },
+  {
+   "ref": "egalite-droits-libertes/vss-justice-protection",
+   "position": "Juridiction et magistrats spécialisés sur les violences de genre dans chaque tribunal et cour d'assises (modèle espagnol), centres d'urgence 24h/24 à guichet unique, plus de TGD et de bracelets anti-rapprochement, meilleur accueil en commissariat, formation de la haute fonction publique, remboursement intégral du psychotraumatisme, maisons des familles."
+  },
+  {
+   "ref": "egalite-droits-libertes/lois-securitaires",
+   "position": "Abroger les dispositions liberticides des lois Sécurité globale, Séparatisme et état d'urgence permanent, ainsi que perquisitions administratives et mesures de surveillance hors suivi judiciaire ; saisine d'un juge judiciaire pour les dissolutions, abroger le CER, plan de prévention du terrorisme."
+  },
+  {
+   "ref": "egalite-droits-libertes/donnees-numerique",
+   "position": "Loi sur les libertés numériques (portabilité, limites au ciblage publicitaire), droit social numérique, guichets physiques et droit opposable à la non-connexion, droit à la mort numérique."
+  },
+  {
+   "ref": "egalite-droits-libertes/egalite-salariale",
+   "position": "Loi d'émancipation économique avec sanctions financières dissuasives, transparence salariale selon la directive européenne (publication dès 50 salariés), révision du quotient conjugal, unification des droits familiaux de retraite, féminisation du recrutement universitaire."
+  },
+  {
+   "ref": "egalite-droits-libertes/lgbt-droits",
+   "position": "Plan d'éradication des violences et discriminations avec formation des agents, sanctions plus fortes des propos haineux dans les médias, lutte contre le harcèlement à l'école, plan national contre l'homophobie dans le sport."
+  },
+  {
+   "ref": "egalite-droits-libertes/ecole-laicite",
+   "position": "Intégrer le privé dans un service public de l'éducation et réviser la loi Debré pour réduire le financement public à 50 %, conditionné à des obligations de mixité sociale."
+  },
+  {
+   "ref": "egalite-droits-libertes/mixite-ecole",
+   "position": "Financement public du privé ramené à 50 % sous obligations de mixité, dotations modulées par mixité et inclusion, quotas de boursiers dans le supérieur, intégration des CPGE aux licences."
+  },
+  {
+   "ref": "egalite-droits-libertes/hebergement-victimes",
+   "position": "Réserver des logements pour les femmes victimes de violence ou pour l'éloignement des hommes violents."
+  },
+  {
+   "ref": "egalite-droits-libertes/discriminations-outils",
+   "position": "Transformer la DILCRAH en Commissariat à l'égalité, créer un Observatoire des discriminations finançant testings, formation obligatoire à la non-discrimination (fonctions publiques, entreprises de plus de 50 salariés) avec exclusion des marchés publics, sanction judiciaire des entreprises condamnées, lutte contre le racisme structurel en santé, fin des scores de risque."
+  },
+  {
+   "ref": "egalite-droits-libertes/islamisme-cultes",
+   "position": "Abroger la loi séparatisme et s'appuyer sur la police des cultes de la loi de 1905 contre les pratiques sectaires."
+  },
+  {
+   "ref": "egalite-droits-libertes/associations",
+   "position": "Abroger le CER, saisine obligatoire d'un juge pour les dissolutions, financement stable par conventions d'objectifs, soutien à l'éducation populaire, accès aux locaux municipaux, soutien au bénévolat, protection des militants."
+  },
+  {
+   "ref": "egalite-droits-libertes/asile-immigration",
+   "position": "Regroupement familial effectif avec titres renouvelés automatiquement, mineurs étrangers traités d'abord comme des enfants, fin des refoulements illégaux aux frontières, réforme du délit de solidarité, asile accéléré pour défenseurs des droits et femmes persécutées."
+  },
+  {
+   "ref": "egalite-droits-libertes/pma-filiation-gpa",
+   "position": "PMA réellement accessible y compris aux personnes trans, ROPA et dons dirigés autorisés, reconnaissance des droits des enfants nés de GPA à l'étranger avec filiation par reconnaissance par défaut."
+  },
+  {
+   "ref": "egalite-droits-libertes/prostitution",
+   "position": "Garantir dignité, sécurité et santé des travailleurs du sexe, financer les associations de santé communautaire, renforcer la lutte contre la traite et le proxénétisme et les programmes de sortie de la prostitution."
+  },
+  {
+   "ref": "egalite-droits-libertes/racisme-plans-sanctions",
+   "position": "Tolérance zéro sur les actes racistes, islamophobes et antisémites, exclusion des marchés publics des entreprises condamnées, plateformes contraintes à modérer avec amendes durcies, plan contre l'antitsiganisme, programmes scolaires renforcés, audit sur le départ des écoliers juifs, sanction accrue des discours de haine."
+  },
+  {
+   "ref": "egalite-droits-libertes/international-droits",
+   "position": "Égalité de genre et santé sexuelle comme priorité extérieure, 20 % de l'APD pour l'égalité de genre, parité dans la diplomatie, lutte contre les violences sexuelles en conflit, reconnaissance de l'apartheid de genre, clause de la législation la plus favorisée, soutien au Conseil de l'Europe, au droit humanitaire et aux défenseurs menacés."
+  },
+  {
+   "ref": "egalite-droits-libertes/vss-plan-budget",
+   "position": "Loi intégrale contre les VSS dotée de 3 milliards d'euros, avec soutien aux associations de défense des droits et lutte contre le harcèlement en ligne."
+  },
+  {
+   "ref": "egalite-droits-libertes/conges-famille",
+   "position": "Congé d'accueil obligatoire et aligné entre mère et second parent, 16 semaines à 100 % du salaire de base ; statut de famille monoparentale, congé santé sexuelle et reproductive, statistiques sur le travail invisible et lutte contre les stéréotypes."
+  },
+  {
+   "ref": "egalite-droits-libertes/sante-femmes",
+   "position": "Protections menstruelles prises en charge par la Sécurité sociale, financement de la recherche sur les maladies féminines, formation des soignants, interdiction des perturbateurs endocriniens, congé santé sexuelle et reproductive."
+  },
+  {
+   "ref": "egalite-droits-libertes/handicap",
+   "position": "Transcrire la Convention de l'ONU en droit français, échéancier de désinstitutionnalisation, scolarité inconditionnelle avec une classe accessible par école d'ici la fin du quinquennat, sanction des refus de soins, réforme des tutelles, droit à la vie affective, équipements sportifs accessibles."
+  },
+  {
+   "ref": "egalite-droits-libertes/maintien-ordre",
+   "position": "Nouvelle doctrine fondée sur le dialogue, la désescalade et la force proportionnée, interdiction des LBD40 et grenades mutilantes, démantèlement des BRAV-M."
+  },
+  {
+   "ref": "egalite-droits-libertes/surveillance-biometrie",
+   "position": "Appliquer l'interdiction de la reconnaissance faciale en temps réel, encadrer la vidéosurveillance avec évaluation indépendante, supprimer les fichiers attentatoires aux libertés, contrôle permanent de la CNIL."
+  },
+  {
+   "ref": "egalite-droits-libertes/ivg-contraception",
+   "position": "Égal accès, gratuité et effectivité de la contraception et de l'IVG, choix de la méthode, soutien pérenne aux centres de santé sexuelle."
+  },
+  {
+   "ref": "egalite-droits-libertes/trans-intersexes",
+   "position": "Changement de mention de sexe libre, gratuit et sans juge, suppression à terme de la mention, interdiction des mutilations d'intersexes, plan pluriannuel de santé des personnes trans, accompagnement et soins de transition pour les mineurs selon les recommandations sanitaires, PMA accessible aux personnes trans."
+  },
+  {
+   "ref": "egalite-droits-libertes/justice-garanties",
+   "position": "Accès effectif des détenus aux services d'accès au droit et aux soins, y compris de santé mentale."
+  },
+  {
+   "ref": "egalite-droits-libertes/vss-institutions",
+   "position": "Reconnaître juridiquement le droit à un environnement de travail exempt de violences et rendre obligatoire la négociation sur les VSS en entreprise et en branche."
+  },
+  {
+   "ref": "egalite-droits-libertes/controle-identite",
+   "position": "Interdire les contrôles d'identité aléatoires (limités à la flagrance, l'enquête judiciaire ou l'ordre public) et instaurer un récépissé indiquant les motifs ; contrôle de la doctrine et commissariats de proximité en zones sensibles."
+  },
+  {
+   "ref": "egalite-droits-libertes/education-egalite",
+   "position": "Appliquer l'EVAR/EVARS avec budget de formation, combattre les stéréotypes de genre à l'école, déconstruire le virilisme, lutter contre le harcèlement LGBTQIAphobe, module EMC sur le travail domestique."
+  },
+  {
+   "ref": "egalite-droits-libertes/police-deontologie",
+   "position": "Port du matricule (RIO) et caméras embarquées, sanction de la dissimulation du visage, protection des lanceurs d'alerte policiers, abrogation des dispositions de la loi Cazeneuve sur l'ouverture du feu."
+  },
+  {
+   "ref": "egalite-droits-libertes/lanceurs-alerte",
+   "position": "Protéger lanceurs d'alerte et militants visés par l'intimidation, étendre le statut aux personnes morales, s'opposer aux procédures bâillons, protéger les alertes dans les forces de l'ordre et en santé-environnement."
+  },
+  {
+   "ref": "egalite-droits-libertes/memoire-histoire",
+   "position": "Reconnaître le génocide des Tsiganes et la responsabilité de l'État avec indemnisation, programmes scolaires renforcés sur l'histoire coloniale et du racisme, valoriser le matrimoine et les femmes oubliées."
+  },
+  {
+   "ref": "egalite-droits-libertes/langues-outremer",
+   "position": "Ratifier la Charte des langues régionales, supprimer les exceptions au droit commun à Mayotte et le titre de séjour territorialisé avant 2030, transférer 400 000 hectares de forêts aux peuples autochtones de Guyane."
+  },
+  {
+   "ref": "egalite-droits-libertes/sport-culture-egalite",
+   "position": "Plan d'action contre violences et discriminations dans le sport, quotas féminins dans les instances, diffusion obligatoire du sport féminin, plan contre l'homophobie dans le sport, aides culturelles conditionnées à la parité, coordinateur d'intimité sur les tournages."
+  },
+  {
+   "ref": "egalite-droits-libertes/parite",
+   "position": "Parité contrainte dans les intercommunalités, quotas féminins dans les instances sportives, aides culturelles conditionnées à la parité, féminisation de la recherche et des postes universitaires."
+  },
+  {
+   "ref": "egalite-droits-libertes/securite-lieux-culte",
+   "position": "Assurer la sécurité de tous les lieux cultuels et culturels (juifs, musulmans, catholiques, protestants) en renforçant si nécessaire la protection policière."
+  },
+  {
+   "ref": "egalite-droits-libertes/ia-biais",
+   "position": "Comités d'éthique avec accès aux algorithmes, suppression des scores de risque visant les pauvres, traçabilité des données d'entraînement et étiquetage des contenus IA en Europe, lutte contre les discriminations algorithmiques."
+  },
+  {
+   "ref": "egalite-droits-libertes/fin-de-vie",
+   "position": "Adopter les deux lois sur la fin de vie : accès universel aux soins palliatifs et légalisation de l'aide active à mourir, en conservant l'équilibre des textes votés en première lecture."
+  },
+  {
+   "ref": "egalite-droits-libertes/droits-enfants",
+   "position": "Même accès aux droits pour les mineurs étrangers que pour les enfants français selon la CIDE, pécule garanti aux jeunes placés à leur majorité et fin de l'obligation alimentaire enfant-parent en cas de défaillance parentale."
+  },
+  {
+   "ref": "egalite-droits-libertes/funeraire",
+   "position": "Service public laïc des obsèques, neutralité des cimetières avec espaces adaptés notamment pour les familles musulmanes, autorisation de l'humusation."
+  },
+  {
+   "ref": "egalite-droits-libertes/statut-animaux",
+   "position": "Définir une personnalité juridique pour les animaux avec droits différenciés (domestiques ou sauvages) et créer un secrétariat d'État à la condition animale."
+  }
+ ]
+}

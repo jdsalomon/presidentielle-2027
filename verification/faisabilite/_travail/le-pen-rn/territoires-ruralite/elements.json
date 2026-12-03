@@ -1,0 +1,37 @@
+{
+ "unite": "le-pen-rn/territoires-ruralite",
+ "a_examiner": [
+  {
+   "ref": "territoires-ruralite/echelons",
+   "position": "Simplifier drastiquement le millefeuille territorial pour réduire la dépense et rendre du pouvoir aux élus de proximité ; supprimer les CESER (0,04 Md€, 2026)."
+  },
+  {
+   "ref": "territoires-ruralite/finances",
+   "position": "Baisser la DGF des régions et des EPCI de 5 Md€ en 2026."
+  },
+  {
+   "ref": "territoires-ruralite/amenagement",
+   "position": "Investissement public majeur dans infrastructures numériques et de transport pour désenclaver, par exemple de nouvelles sorties autoroutières."
+  },
+  {
+   "ref": "territoires-ruralite/securite",
+   "position": "Rendre obligatoire la police municipale dans les communes de plus de 10 000 habitants."
+  },
+  {
+   "ref": "territoires-ruralite/entreprises",
+   "position": "Intégrer la priorité nationale aux marchés publics (localisation de l'activité) et supprimer la C3S (4,8 Md€) dans les zones de revitalisation."
+  },
+  {
+   "ref": "territoires-ruralite/eau",
+   "position": "Plan de rénovation du réseau de distribution pour réduire les pertes et améliorer la qualité."
+  },
+  {
+   "ref": "territoires-ruralite/numerique",
+   "position": "Investissement public majeur dans les infrastructures numériques et de transport."
+  },
+  {
+   "ref": "territoires-ruralite/zfe",
+   "position": "Supprimer les zones à faibles émissions."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+Les deux mesures sont chiffrées et le validateur ne renvoie aucune erreur. Les deux estimations restent de confiance « faible » : le programme ne donne ni montant ni périmètre.
+
+| Mesure | Estimation | Méthode |
+|---|---|---|
+| 229, aide au véhicule électrique d'occasion | 0,3 à 1,2 Md€ par an | Calcul |
+| 230, plan fret ferroviaire à 20 % | 0,5 à 2,5 Md€ par an | Calcul |
+
+- **229 (électrique d'occasion) :** le calcul part de 177 886 voitures électriques d'occasion vendues en 2025 (Mobilians/Avere-France). Il applique un montant de 3 300 à 5 500 € par véhicule, tiré du barème de la prime « coup de pouce » pour le neuf, que je n'ai trouvé que chez Hellio (site privé). La part de ménages modestes (la moitié des acheteurs) est une hypothèse sans source. Cette prime est financée aujourd'hui par les certificats d'économie d'énergie et non par le budget de l'État ; j'ai compté son coût comme si elle était budgétisée, et je l'ai dit dans les hypothèses.
+- **230 (fret ferroviaire) :**
+  - Les aides actuelles représentent environ 0,2 Md€ par an : 100 M€ pour le wagon isolé, 47 M€ pour le transport combiné et 59 M€ pour les péages, d'après le Sénat.
+  - Je les ai multipliées par 2,2 pour passer de moins de 10 % à 20 %, puis ajouté une part d'investissement d'infrastructure de l'État.
+  - Le haut de la fourchette suppose que l'État finance seul les 10 Md€ d'infrastructures évoqués par un rapport du Sénat de 2022. Ce chiffre vient d'un résultat de recherche : je n'ai pas pu rouvrir le PDF, et il n'est donc pas cité comme extrait.
+  - La stratégie nationale officielle vise 18 % en 2030 et non 20 %.
+
+Aucun des chiffrages déjà donnés par le candidat ne recoupe ces deux mesures.
+
+Les fichiers sont `verification/chiffrage/_travail/philippe-horizons/transports/e01.jsonl` et `e02.jsonl`.
+
+TERMINÉ 2 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/philippe-horizons/transports: 2/2 mesures chiffrées, 0 erreur(s)

@@ -1,0 +1,26 @@
+Les 7 éléments sont vérifiés et le validateur donne zéro erreur. Les lignes sont dans `f01.jsonl` (a007 à a072) et `f02.jsonl` (a077 et les incohérences).
+
+**Verdicts**
+- **a007, a008, a009, a010, a037, a072 :** approximatif.
+- **a077 :** exact (cohérence interne uniquement).
+- Aucun verdict `faux`, `trompeur`, `sous-estime` ou `surestime` : aucune évaluation indépendante du contre-budget n'a été trouvée.
+
+**Points principaux**
+- **Totaux :** ils tiennent par addition. Les recettes font 15 + 31,8 + 5,9 + 6,3 = 59,0 Md€, les investissements 7 + 5,8 + 9,5 + 2,7 + 7 = 32,0 Md€. Le déficit va de 202 à 124 Md€.
+- **Hypothèses (a010) :** la croissance de 1,0 % est conforme au PLF. L'inflation du PLF est de 1,8 %, pas 1,7 % (Legifiscal, France Budget). Le taux à 10 ans de 4,3 % n'a pu être confirmé sur l'avis du HCFP, dont le site était inaccessible.
+- **Description du contre-budget :** la phrase de présentation est plus étroite que le contenu. Seuls 46,8 Md€ de recettes relèvent des catégories citées, et 7 Md€ de dépenses courantes sont inclus dans les 32 Md€.
+- **Prêts et fonds propres (a072) :** le principe est cohérent avec la comptabilité nationale, mais l'énoncé de la règle de l'Insee n'a pas pu être recopié textuellement depuis la page.
+
+**9 incohérences et omissions relevées**
+- Le déficit du Gouvernement (157,6 Md€) est calculé sans la correction technique de 1,5 Md€ que le tableau lui attribue. À traitement identique il serait de 159,1 Md€.
+- Les « petites et moyennes pensions ne baissent pas » se concilie mal avec la suppression de l'abattement de 10 % et la hausse de la CSG (5,9 Md€ au total).
+- L'exit tax est chiffrée 0,07 Md€ dans la fiche et « (0,4) » dans le texte.
+- La contribution de 0,3 % sur le patrimoine professionnel est à 5 Md€, alors que sa fiche donne 3 Md€ en statique et 1,5 à 2 Md€ après comportements.
+- Les mesures sur l'accise de l'électricité (ménages et entreprises) affichent chacune 4,6 Md€, soit 9,2 Md€ si on les additionne, pour un total réel de 4,6 Md€.
+- Les trois mesures de déremboursement et de cures affichent chacune 0,7 Md€, soit 2,1 Md€ si on les additionne, pour un total réel de 0,7 Md€.
+- Le chèque énergie donne +1,3 Md€ au calcul et +1,4 Md€ dans le document.
+- **Omissions :** la revalorisation des prestations sociales sur l'inflation et le revenu carbone ne sont chiffrés nulle part.
+
+TERMINÉ 7 éléments vérifiés, 9 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/mikolajczak-equinoxe/budget: 7/7 éléments vérifiés, 9 incohérence(s), 0 erreur(s)

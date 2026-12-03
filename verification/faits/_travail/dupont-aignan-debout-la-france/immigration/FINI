@@ -1,0 +1,26 @@
+Les 13 éléments sont vérifiés et le validateur donne zéro erreur. Voici les verdicts :
+
+| Verdict | Éléments |
+|---|---|
+| exact | a146 |
+| approximatif | a130, a131, a132, a135, a136 |
+| trompeur | a127, a128, a129, a137 |
+| invérifiable | a133, a134, 037 |
+
+- **a127 :** « Plus de 300 000 » est juste (347 000 en 2023, 313 000 en 2024, selon l'Insee). Mais les entrées baissent depuis 2022, donc « les flux ne cessent d'augmenter » est contredit.
+- **a128 et a137 :** Le chiffre de 46 200 est un stock (jeunes pris en charge par l'ASE fin 2023, selon la DREES). Il est comparé à des flux d'entrées. Les chiffres de 2007 (2 935) et de 2015 (5 990) n'ont pas été retrouvés dans les sources consultées.
+- **a129 :** Le ministère de l'Intérieur publie ces chiffres, mais la série change de périmètre. 2021 inclut 99 954 Britanniques. Le chiffre de 2024 (336 128) est provisoire, le chiffre définitif étant 345 587.
+- **a130 :** Les 90 jours sont exacts, mais il existe 210 jours pour le terrorisme. La comparaison avec les voisins européens n'a pas été vérifiée.
+- **a132, a135, a136 :** Les calculs tiennent. Le taux officiel d'exécution des OQTF en 2024 est de 11,4 % (Sénat), contre 16,6 % chez le candidat, qui compte aussi les départs volontaires.
+- **a133, a134 :** Aucune donnée fiable ne permet de trancher. Les estimations du nombre d'irréguliers vont d'environ 400 000 à 800 000, et la fourchette de 800 000 à 900 000 se situe en haut.
+- **037 :** Seule la suppression de l'AME est chiffrable : 1,39 Md€ sur les 5 Md€ annoncés. Aucun chiffrage trouvé pour le reste.
+
+Deux incohérences sont consignées dans f03.jsonl :
+- **Dette :** a028 donne deux versions de la dette (124 % puis 129 %, et 119 % à 130 % puis 129 % du PIB).
+- **Économies de 5 Md€ :** elles ne sont pas détaillées par mesure, et rien ne montre qu'elles figurent dans les 100 Md€ d'économies d'ensemble.
+
+Plusieurs extraits ne sont pas recopiés d'une page que j'ai lue : certaines pages du ministère de l'Intérieur renvoient une erreur 403 et deux PDF n'étaient pas lisibles. Ceux de la DREES (a128, a137), de Légavox, du Défenseur des droits et du site de l'Ofpra viennent des résumés de recherche. Je n'ai pas lu le code du validateur, qui n'a pas signalé de problème.
+
+TERMINÉ 13 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/dupont-aignan-debout-la-france/immigration: 13/13 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

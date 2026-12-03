@@ -1,0 +1,24 @@
+Les 8 positions sont examinées et écrites dans `p01.jsonl` à `p06.jsonl`. La validation finale passe avec 0 erreur ; elle contrôle le format et le type des sources, pas l'exactitude des extraits.
+
+| Position | Juridique | Politique |
+|---|---|---|
+| Petite enfance | possible (loi) | autres acteurs (collectivités) |
+| École | sous conditions (loi) | autres acteurs (communes) |
+| Justice des mineurs | **bloquée en l'état** (révision constitutionnelle) | autres acteurs (article 89) |
+| Allocations familiales | possible (loi) | majorité suffit |
+| Fiscalité des familles | possible (loi) | majorité suffit |
+| Regroupement familial | sous conditions (loi) | autres acteurs (Algérie notamment) |
+| Santé mentale des jeunes | possible (loi) | majorité suffit |
+| Logement familial | sans objet (trop vague) | sans objet |
+
+À vérifier avant publication :
+- **Droits de l'enfant :** les engagements internationaux de la France sur la justice des mineurs n'ont pas été vérifiés, les pages de l'ONU ayant refusé l'accès. La ligne le dit, et le blocage repose sur les décisions du Conseil constitutionnel.
+- **Textes anciens :** les articles L122-1 (justice pénale des mineurs, version 2021-2024) et 227-21 (code pénal, version 2002-2007) sont cités dans les versions consultées, pas forcément celles en vigueur.
+- **Extraits :** beaucoup de pages web ont été lues à travers l'outil de consultation, qui résume et ne rend que de courtes citations. Une relecture des extraits sur les pages d'origine est utile, surtout pour les décisions de justice et les résumés d'études.
+- **Source secondaire :** la censure des articles sur le regroupement familial en 2024 s'appuie sur un résumé de l'ANIL et non sur la décision 2023-863 DC elle-même.
+- **Chiffrage non officiel :** le coût d'environ 3 milliards d'euros pour relever le plafond du quotient familial vient d'une députée opposée à la mesure. Il porte sur un relèvement à 2 841 €, pas sur un déplafonnement complet.
+- **Précédents indirects :** pour la santé mentale, l'essai anglais porte sur la prévention à l'école, pas sur le dépistage ni la pédopsychiatrie.
+
+TERMINÉ 8 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/lisnard-nouvelle-energie/famille-enfance: 8/8 positions examinées, 0 erreur(s)

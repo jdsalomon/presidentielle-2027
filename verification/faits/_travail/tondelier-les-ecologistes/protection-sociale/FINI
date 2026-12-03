@@ -1,0 +1,16 @@
+Je n'ai trouvé aucune incohérence ni omission entre ces huit éléments, qui ne portent que sur des constats. Je n'ai donc pas créé de second fichier. La validation finale passe sans erreur.
+
+| Réf. | Verdict | Point principal |
+|---|---|---|
+| a001 | exact | INSEE : 15,4 % en 2024, soit 9,8 millions de personnes, au plus haut depuis 1996. |
+| a033 | approximatif | Le triplement vient des seules Banques Alimentaires (820 000 en 2011, 2,4 millions en 2022). Je n'ai trouvé aucune série officielle. |
+| a040 | exact | Unédic : durée réduite de 25 % en 2023 et allocation moyenne inférieure de 16 % depuis le nouveau calcul de 2021. |
+| a065 | exact | Fondation de France : 24 % se sentent régulièrement seuls. C'est le sentiment de solitude : l'isolement relationnel touche 12 %. |
+| a070 | faux | Les projections 2026 de l'INSEE donnent environ 8,5 millions de 75 ans ou plus en 2030, contre 7,4 millions annoncés. Le « un tiers de plus de 85 ans » n'est pas vérifié. |
+| a071 | faux | Les taux de vacance officiels trouvés sont de 4 à 5 %. Le Sénat, d'après la DGCS, donne 5 % fin 2021 pour le secteur de l'autonomie. Le taux de 4,1 % de la CNSA vient d'une recherche, sans page ouverte. Le manque de places n'est pas chiffré. |
+| a072 | approximatif | L'INSEE donne 647 818 décès en 2025 et 789 194 en 2040, soit environ +141 000. Lu comme « +150 000 chaque année », ce serait faux. |
+| a077 | approximatif | 1 450 000 pannes selon la Fédération des ascenseurs, chiffre de 2014 repris par franceinfo, sans statistique officielle plus récente. |
+
+TERMINÉ 8 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/tondelier-les-ecologistes/protection-sociale: 8/8 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

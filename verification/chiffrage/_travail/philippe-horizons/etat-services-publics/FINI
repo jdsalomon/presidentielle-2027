@@ -1,0 +1,21 @@
+Les trois mesures sont chiffrées dans `e01.jsonl`, et la validation finale passe sans erreur. Les trois estimations sont fragiles : confiance « faible » pour chacune, car elles reposent sur des hypothèses fortes.
+
+| Mesure | Sens | Fourchette (Md€ par an) | Méthode |
+|---|---|---|---|
+| 096 – Agences et opérateurs | économie | 0,2 à 1,0 | calcul au prorata |
+| 097 – 250 000 postes en moins | économie | 9,8 à 13,7 | calcul |
+| 101 – Service public à domicile | coût | 0,15 à 0,9 | calcul |
+
+- **096 :** le repère est l'annonce de la ministre des Comptes publics en avril 2025, soit 2 à 3 Md€ pour la fusion ou suppression d'un tiers des agences. J'ai ramené ce chiffre à une trentaine d'entités. La borne haute laisse la place à une économie nette sur France Travail, que rien ne permet de calculer. L'annonce de la ministre est contestée par des sénateurs.
+- **097 :**
+  - **Calcul :** 250 000 postes × 3 274 € de salaire brut moyen par mois × 12 donne 9,8 Md€. La borne haute ajoute 40 % de charges patronales, hypothèse de ma part, pas une donnée sourcée.
+  - **Réserve de faisabilité :** la fonction publique compte 136 700 nouvelles pensions en 2024, tous versants confondus. La règle « un départ sur trois non remplacé » dans les seuls emplois de bureau atteindrait donc difficilement 250 000 suppressions en cinq ans.
+- **101 :** le candidat ne donne ni le nombre de bénéficiaires, ni la fréquence des visites. J'ai supposé entre 0,5 et 1,5 million de personnes, avec une ou deux visites par semaine, au tarif commercial de La Poste (23,90 € par mois pour une visite hebdomadaire). Ce tarif correspond à une visite de convivialité, pas à une démarche administrative à domicile.
+
+Deux sources n'ont pas pu être lues en entier. Le site de la Cour des comptes était inaccessible, et le rapport du Sénat sur les agences est un PDF illisible pour mon outil. Pour la mesure 101, j'ai donc cité à la place le rapport du Sénat de 2022 sur France services (110 000 € de coût moyen par maison) et la Banque des Territoires (350 M€ en 2024, d'après la Cour). Le Sénat a fourni l'extrait officiel exigé par le validateur.
+
+Je n'ai déduit aucun chiffrage du candidat. Les deux seuls qui touchent à l'État sont les 50 Md€ d'aides publiques supprimées et les 150 Md€ d'économies d'ensemble. Ils ne recouvrent pas ces trois mesures.
+
+TERMINÉ 3 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/philippe-horizons/etat-services-publics: 3/3 mesures chiffrées, 0 erreur(s)

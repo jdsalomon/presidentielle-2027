@@ -1,0 +1,21 @@
+J'ai vérifié les 6 éléments et noté 1 incohérence et 1 omission. La validation finale passe sans erreur.
+
+| Élément | Verdict | Point principal |
+|---|---|---|
+| a077 : surcoût normatif de plus de 4,2 Md€ par an | invérifiable | Aucune source trouvée pour ce montant. Les coûts nets récents des **nouveaux** textes sont bien plus bas (565 M€ pour ceux de 2024, 256 M€ pour ceux de 2025). |
+| a201 : 14,2 Md€ en 10 ans | approximatif | Le chiffre date de 2018 et représente un coût brut prévisionnel. |
+| a213 : 75 % de la croissance, PIB par habitant supérieur de 50 % | approximatif | Les chiffres viennent de France Stratégie (2016), et la part de croissance porte sur 2000-2010. |
+| a214 : écarts régionaux creusés par la désindustrialisation | approximatif | L'écart s'est creusé entre certaines régions, et l'industrie n'est qu'un premier facteur d'explication selon l'Insee. |
+| a216 : autonomie financière battue en brèche | approximatif | Le ratio légal a augmenté entre 2003 et 2023, mais le pouvoir fiscal local a reculé. |
+| c015 : partage de recettes fiscales nationales | invérifiable | Ni montant, ni impôt, ni clé de répartition ne sont donnés. |
+
+**Limites des sources**
+- Plusieurs rapports officiels en PDF (CNEN, mission Lambert-Boulard, France Stratégie) n'ont pas pu être lus ou ouverts.
+- Pour a201 et a213, les extraits viennent donc de reprises : Banque des Territoires, Géoconfluences et un manuel scolaire en ligne.
+- Pour a201, les 4,74 Md€ d'économies à mettre en face du coût brut viennent d'un extrait de recherche, non d'une page ouverte. La ligne le signale.
+
+Les résultats sont dans `verification/faits/_travail/lisnard-nouvelle-energie/territoires-ruralite/` (`f01.jsonl` et `f02.jsonl`).
+
+TERMINÉ 6 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/lisnard-nouvelle-energie/territoires-ruralite: 6/6 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

@@ -1,0 +1,25 @@
+Les 21 positions sont examinées et écrites dans `p01.jsonl`, `p02.jsonl` et `p03.jsonl` ; le validateur donne 0 erreur.
+
+**Points saillants (état au 3 décembre 2026)**
+- **Deux blocages en l'état du droit :**
+  - Les nouvelles techniques génomiques « sans délai » : le règlement (UE) 2026/1388 ne s'applique qu'à partir du 17 juillet 2028.
+  - La suppression du principe de précaution : elle demande une révision constitutionnelle, et le principe resterait applicable dans le champ du droit européen.
+- **Force majeure automatique :** la communication COM(2024) 225 de la Commission limite fortement cette voie. J'ai classé les deux positions concernées « sous conditions », le blocage de ce volet étant dit dans l'explication.
+- **Mesures déjà en partie réalisées :**
+  - l'obligation de jachère est supprimée depuis 2024 ;
+  - la cotisation sur l'ovosexage a pris fin ;
+  - la séparation vente-conseil est levée pour les distributeurs ;
+  - les cépages issus de croisements sont admis en appellation ;
+  - les retenues bénéficient d'une présomption d'intérêt général majeur dans les zones en déficit d'eau.
+- **Cap de 10 000 installations :** la MSA en compte déjà 12 661 en 2024, tous âges confondus, dont 8 967 de 40 ans et moins. La portée du cap dépend donc de la population visée.
+- **À revoir bientôt :** la Commission devait présenter le 9 décembre une proposition sur le bien-être animal, dont le broyage des poussins mâles.
+
+**Limites à vérifier avant publication**
+- **Extraits :** les pages ont été lues surtout à travers un outil qui les résume. Plusieurs extraits viennent de ce rendu ou de résultats de recherche, et quelques-uns restent des résumés marqués « (résumé) ». Il faut les confronter aux pages d'origine.
+- **Pages inaccessibles :** certaines pages d'EUR-Lex, de la Commission et du Conseil ne répondaient pas ou refusaient l'accès. L'article précis qui impose la demande PAC annuelle n'a pas été consulté, et la ligne le dit.
+- **Précédent écarté :** j'ai retiré le compte d'épargne agricole canadien (AgriInvest). Le validateur ne reconnaît pas `agriculture.canada.ca` comme source officielle, et écrire « pas d'évaluation trouvée » aurait été faux, car l'évaluation existe. Elle relève que l'usage des fonds n'est pas suivi et que seuls 45 % des participants ont retiré de l'argent lors d'un coup dur, pour une cible de 60 %. Si vous ajoutez ce domaine à `outils/sources.py`, le précédent peut revenir dans la ligne `aleas-climatiques`.
+- **Positions sans objet :** les intentions générales sans instrument précis (souveraineté, circuits courts, engrais, élevage, innovation, bois) sont classées « sans-objet ».
+
+TERMINÉ 21 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/lisnard-nouvelle-energie/agriculture-alimentation: 21/21 positions examinées, 0 erreur(s)

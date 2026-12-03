@@ -1,0 +1,16 @@
+Les deux mesures sont chiffrées et le validateur ne signale aucune erreur. Le résultat est dans `verification/chiffrage/_travail/lisnard-nouvelle-energie/famille-enfance/e01.jsonl`.
+
+| Mesure | Effet par an | Base | Confiance |
+|---|---|---|---|
+| 155 : déplafonnement du quotient familial | 4,5 à 5,5 Md€ de recettes en moins | La DGFiP, citée par la [Cour des comptes](https://www.ccomptes.fr/sites/default/files/2024-05/20240529-Ralfss-2024-Aides-familles-nombreuses.pdf), estime à 4,5 Md€ le surcroît d'impôt dû au plafonnement (impôt sur le revenu 2021) | moyenne |
+| 156 : structures d'accueil et logement familial | 1,4 à 3,4 Md€ de dépenses en plus | Estimation du [HCFEA](https://hcfea.gouv.fr/sites/hcfea/files/2025-10/Synth%C3%A8se%20et%20propotisions%20-%20Accueil%20des%20enfants%20de%20moins%20de%203%20ans%20-%20relancer%20la%20dynamique.pdf) pour 200 000 places d'accueil des moins de 3 ans | faible |
+
+Limites à garder en tête :
+- **Mesure 155 :** je suppose une suppression complète du plafond ; un simple relèvement coûterait moins. La borne haute (environ +20 %) est ma propre marge pour la hausse des revenus depuis 2021, pas un chiffre de la source. Les autres « allocations financières » ne sont pas précisées, donc pas comptées.
+- **Mesure 156, hypothèse :** le programme ne donne aucun nombre de places. J'ai supposé 100 000 à 200 000, et la borne basse est une règle de trois sur le chiffre du HCFEA.
+- **Mesure 156, périmètre :** la politique du logement familial n'est pas chiffrée, faute d'instrument, de public ou de montant. Le total peut donc être sous-estimé. À l'inverse, des places déjà prévues par les pouvoirs publics réduiraient le coût net.
+- **Date de la source HCFEA :** j'ai indiqué « 2023 » d'après le contenu du document (euros 2022, période 2023-2027). Je n'ai pas vu de date de publication, et l'adresse du fichier porte « 2025-10 ».
+
+TERMINÉ 2 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/lisnard-nouvelle-energie/famille-enfance: 2/2 mesures chiffrées, 0 erreur(s)

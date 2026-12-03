@@ -1,0 +1,20 @@
+TERMINÉ 380 mesures
+
+Le validateur donne 0 erreur et 0 avertissement sur les 11 fichiers (`01.jsonl` à `11.jsonl`), dans `mesures/_travail/2-gauche/glucksmann-place-publique-ps/p1/`. Les 380 mesures vont de `glucksmann-place-publique-ps-001` à `-380`. Les 345 premières viennent du projet Acte 1 (`01` à `10`), les 35 suivantes du livret des 100 jours (`11`).
+
+- **Numéros officiels :** tous les `numero_officiel` sont à `null`. Les numéros du projet Acte 1 sont ceux des chantiers (1 à 42), pas ceux de mesures. Le livret n'en donne pas. Le validateur ne signale donc aucun numéro manquant.
+- **Doublons fusionnés en une seule ligne avec les deux sources :**
+  - la suppression des exonérations sur le kérosène (081) ;
+  - la taxation des jets privés et yachts (083) ;
+  - la rénovation des écoles, avec les 4 000 écoles primaires par an et les plus de 2 800 collèges et lycées (264) ;
+  - le leasing social, avec 1 million de voitures sur 5 ans à 100 € par mois (023) ;
+  - les batteries (026) ;
+  - la revalorisation des fonctionnaires (134) ;
+  - le rééquilibrage de la fiscalité entre travail, capital et héritage (131).
+- **Rapprochements non fusionnés :** j'ai gardé séparées quelques mesures proches mais pas identiques. Par exemple le Ticket climat (074) et le Pass Mobilité Durable Jeunes à 1 € par jour (361), ou le plan d'investissement renouvelables (039) et le contrat avec les régions (350).
+- **Citation tronquée :** la coalition internationale (335) est cassée par l'OCR à la page 83 du projet Acte 1. La citation copiée est donc la version tronquée « Lancer une Coalition démocratie et les droits. ». L'intitulé est reconstitué : « Lancer une Coalition Internationale pour la démocratie et les droits ».
+- **Mesures éclatées :** la mesure sur l'IVG est éclatée en deux lignes (302, 303). Les chiffres sont notés « milliers » ou « doubler » quand le texte ne donne pas de valeur précise.
+- **Source écartée :** les pages 18 et 19 du livret sont des citations de personnages fictifs (2028-2032) et des pages d'illustration. Je ne les ai pas extraites.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/glucksmann-place-publique-ps/p1: 380 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : energie-climat 27, environnement-biodiversite 25, institutions-democratie 22, agriculture-alimentation 21, culture-medias-sport 21, transports 20, finances-publiques-fiscalite 19, securite-justice 19, egalite-droits-libertes 19, ecole 18, sante 17, travail-salaires 17, europe-international 15, protection-sociale 15, entreprises-industrie 13, logement 13, famille-enfance 12, numerique-ia 11, enseignement-superieur-recherche 11, immigration 11, defense 8, outre-mer 8, etat-services-publics 7, retraites 6, territoires-ruralite 5

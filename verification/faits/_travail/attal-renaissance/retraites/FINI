@@ -1,0 +1,19 @@
+Les 4 éléments « retraites » d'Attal sont vérifiés et le validateur passe sans erreur. Les lignes sont dans `f01.jsonl` et les deux incohérences dans `f02.jsonl`, sous `verification/faits/_travail/attal-renaissance/retraites/`.
+
+Verdicts :
+- **a075** (la démographie a tranché) : `approximatif`. Le ratio cotisants/retraités est d'environ 1,7 aujourd'hui contre environ 4 dans les années 1960. Le COR projette la poursuite de la baisse. Que la répartition ne puisse plus reposer sur ce seul rapport est un choix de politique, pas un constat.
+- **a076** (deux jambes, moins cher pour les comptes publics) : `invérifiable`. Je n'ai trouvé aucun chiffrage de ce coût. Le COR et le Comité de suivi décrivent plutôt un coût de transition.
+- **a129** (trente ans sans capital de long terme) : `approximatif`. Le Sénat décrit un capital-risque sous-dimensionné et dépendant des fonds publics. Aucune source ne date ce déficit de « trente ans ».
+- **c016** (plan de 1 000 € à la naissance) : `approximatif`. Le candidat ne chiffre pas la mesure. Franceinfo l'estime à 660 M€ par an, et 660 800 naissances × 1 000 € donnent 660,8 M€. Cela n'inclut ni l'avantage fiscal ni les frais de gestion.
+
+Limites :
+- Les PDF du COR et du Comité de suivi (2025-2026) ne se sont pas ouverts en texte lisible. Pour a075, j'ai donc recopié l'extrait d'une reprise de presse (Meilleurtaux), pas de la source officielle. Les chiffres du COR de juin 2025 et juin 2026 viennent de résumés de recherche, sans extrait recopié.
+- Le chiffre de 660 800 naissances (Insee 2024) vient de la presse, sans extrait recopié de l'Insee. Franceinfo donne aussi 600 M€ dans un intertitre.
+
+Incohérences relevées :
+- **Omission :** le plan de 1 000 € (environ 0,66 Md€ par an, plus l'avantage fiscal) n'apparaît pas dans le chiffrage d'ensemble de 150 Md€ d'économies sans hausse d'impôt (a071).
+- **Incohérence :** l'affirmation « coûte moins cher » (a076) s'oppose à la dépense immédiate de la mesure phare (c016).
+
+TERMINÉ 4 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/retraites: 4/4 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

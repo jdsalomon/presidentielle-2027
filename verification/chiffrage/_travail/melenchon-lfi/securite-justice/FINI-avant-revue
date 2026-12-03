@@ -1,0 +1,21 @@
+Les 24 mesures sont chiffrées, dans `e01.jsonl` à `e03.jsonl`, et le validateur final donne zéro erreur. Les extraits de sources ne sont pas tous recopiés depuis les pages: ceux des pages que je n'ai pas pu lire en entier viennent des résumés de recherche.
+
+**Fiabilité des chiffres**
+- **Estimation officielle :** une mesure seulement, la suppression du timbre de 50 € (859). Le Sénat l'évalue à environ 50 M€ par an.
+- **Calculs de confiance moyenne :** les polices municipales (839, 1,3 à 2,2 Md€, transfert depuis les communes), l'aide juridictionnelle (855) et les brigades de gendarmerie rurales (1135, 0,10 à 0,18 Md€).
+- **Calculs de confiance faible :** presque toutes les autres mesures. Elles reposent sur un nombre de postes que j'ai supposé, multiplié par un coût moyen d'agent. Le coût d'un gendarme sert de repère faute de chiffre homogène pour la police (environ 0,105 M€ par poste, d'après le Sénat).
+- **Inestimables :** deux mesures, faute de périmètre. L'embrigadement (826) n'a pas de budget actuel consolidé. Le gardiennage public (836) ne précise ni les services ni les agents concernés.
+
+**Doublons et recoupements**
+- **Doublons déclarés :** 822 et 842 sont rattachées à 850, qui est l'estimation de référence sur les effectifs financiers.
+- **Déjà chiffré par le candidat :** pour 502 (feux de forêt), le matériel est déjà dans ses 10 Md€ de planification écologique (c004). Je n'ai compté que les moyens humains.
+- **Recettes non déduites :** pour 850, les 2 Md€ de recettes de lutte contre la fraude (046) ne sont pas retranchés. Seule la dépense est estimée.
+
+**Points à connaître avant d'additionner**
+- **Prisons (849) :** les économies liées aux places évitées ne sont pas déduites.
+- **Sources de presse :** quelques sources sont de la presse ou des instituts (ICI pour la prévention spécialisée, IFRAP pour Sentinelle). Pour 833, j'ai ajouté une source officielle du Sénat pour passer le contrôle.
+- **PDF illisibles :** la Cour des comptes (plan 15 000 places) et le rapport de l'Assemblée sur les cours criminelles n'ont pas pu être lus. Leurs extraits viennent des résumés de recherche.
+
+TERMINÉ 24 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/melenchon-lfi/securite-justice: 24/24 mesures chiffrées, 0 erreur(s)

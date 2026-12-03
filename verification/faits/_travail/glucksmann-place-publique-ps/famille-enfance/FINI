@@ -1,0 +1,16 @@
+Les deux éléments sont vérifiés et le validateur final ne signale aucune erreur. Le chiffre de 2019 sur les morts d'enfants est ancien, et le nombre d'enfants « brutalisés » n'a pas pu être vérifié.
+
+- **a025 (« un enfant meurt chaque semaine sous les coups, des milliers vivent dans la rue ») : approximatif.**
+  - Le rythme annoncé est cohérent avec les données officielles. Le rapport d'inspection de 2019 compte 72 enfants tués par un parent par an en moyenne, soit environ un tous les cinq jours. Le candidat est donc plutôt en dessous de ce chiffre. Il porte pourtant sur 2012-2016 et date de 2019 : je n'ai pas trouvé de donnée officielle plus récente.
+  - Pour « des milliers » d'enfants à la rue, le baromètre UNICEF/FAS d'août 2025 donne au moins 2 159 enfants sans hébergement après un appel au 115.
+  - Le nombre d'enfants « brutalisés » reste non chiffré.
+- **a029 (« des milliers d'enfants laissés pour compte, protection inégale selon le département ») : approximatif.**
+  - L'inégalité entre départements est documentée. La Cour des comptes (mars 2025, jeunes majeurs sortant de l'aide sociale à l'enfance) relève un taux de couverture de 38 % à 83 % selon les départements contrôlés.
+  - « Totalement oublié » dépasse ce que mesure la Cour, et « des milliers » n'est pas chiffré.
+- **Omission signalée (a045 et a054).** Le projet de juin 2025 ne chiffre aucun total. Le livret de novembre 2026 chiffre 200 milliards d'euros, mais pour la seule transition écologique. Les mesures du thème famille-enfance ne figurent dans aucun budget d'ensemble.
+
+Pour ces sources, le texte complet du rapport de 2019 n'a pas pu être lu : le PDF s'est ouvert en binaire, et j'ai donc recopié la citation depuis la question orale du Sénat qui le cite. La page UNICEF était bloquée (erreur 403), et j'ai pris l'extrait chez la Fédération des acteurs de la solidarité, qui publie le même baromètre. Les sources sont dans `f01.jsonl`, l'omission dans `f02.jsonl`.
+
+TERMINÉ 2 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/glucksmann-place-publique-ps/famille-enfance: 2/2 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

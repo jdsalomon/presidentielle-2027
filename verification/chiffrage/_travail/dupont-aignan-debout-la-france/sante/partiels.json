@@ -1,0 +1,17 @@
+{
+ "examinees": [
+  "dupont-aignan-debout-la-france-084",
+  "dupont-aignan-debout-la-france-085",
+  "dupont-aignan-debout-la-france-086",
+  "dupont-aignan-debout-la-france-118",
+  "dupont-aignan-debout-la-france-119"
+ ],
+ "partiels": [
+  {
+   "ref": "dupont-aignan-debout-la-france-086",
+   "couverture": "partielle",
+   "couvert": "Enveloppe d'ensemble de 2 Md€ par an consacrée à l'hôpital, à la médecine de ville, aux déserts médicaux, à la consultation généraliste et aux maisons et camions de santé.",
+   "non_couvert": "La prévention (recherche sur le cancer de l'enfant, cours de santé/bien-être au collège, sensibilisation à la malbouffe et aux drogues) ne figure pas parmi les lignes détaillées de l'enveloppe. Elle reste à chiffrer."
+  }
+ ]
+}

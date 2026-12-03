@@ -1,0 +1,81 @@
+{
+ "unite": "ruffin-debout/enseignement-superieur-recherche",
+ "a_examiner": [
+  {
+   "ref": "enseignement-superieur-recherche/selection-parcoursup",
+   "position": "Remplacer Parcoursup par un système plus juste et transparent (algorithme donnant priorité aux vœux des élèves, publication des méthodes de sélection, suppression de la mention du lycée d'origine, commissions d'appel), et créer des places selon préférences, débouchés et besoins sociétaux, notamment en BTS et BUT."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/bourses-revenu",
+   "position": "Élargir les bénéficiaires (37 % aujourd'hui), porter la bourse maximale à 1 114 €/mois (528 € aujourd'hui), supprimer les effets de seuil, versement sur 12 mois, indexation sur l'inflation, socle plus complément logement."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/droits-inscription",
+   "position": "Mettre fin à la généralisation des droits d'inscription différenciés entre étudiants français et étrangers."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/valorisation",
+   "position": "Mettre fin à la présence de représentants d'intérêts privés dans les conseils d'administration des établissements publics, en gardant des interactions encadrées avec les entreprises."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/cir",
+   "position": "Recentrer le CIR sur PME et ETI industrielles et le conditionner à la localisation des emplois, dès 2027 (3 Md€)."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/recherche-thematique",
+   "position": "Nouveaux programmes de recherche-action sur les incendies, l'eau et les vagues de chaleur."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/ia-numerique",
+   "position": "Laboratoire public de pointe en IA doté d'un milliard d'euros par an et de 500 personnes, et Volontariat national de l'IA pour 5 000 jeunes ingénieurs sur contrats de trois ans."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/organisation-cursus",
+   "position": "Généraliser les dispositifs de réorientation intra et inter-filières (semestres rebond, passerelles vers BUT ou écoles)."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/formation-continue",
+   "position": "Droit à la reconversion, doublement des formations de reconversion financées, plan de formation des travailleurs essentiels, mobilisation de l'AFPA, gestion régionale du budget de formation, congé rémunéré de retour aux études pour les non-diplômés du supérieur."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/apprentissage-stages",
+   "position": "Recentrer les aides sur ouvriers qualifiés et techniciens, réduire d'environ 30 % les contrats supérieurs inefficaces dès 2027 (6 Md€ par an), et aligner la rémunération des stages sur l'apprentissage."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/logement-etudiant",
+   "position": "200 000 logements publics à loyer réglementé par an dont 40 000 pour étudiants et jeunes travailleurs; plan d'urgence de 200 000 places à prix encadrés d'ici 2032."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/ingenieurs-filieres",
+   "position": "Accentuer l'effort de formation pour le numérique, avec davantage de vocations féminines, face à un déficit annuel de 60 000 ingénieurs et techniciens."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/voie-pro-cursus-courts",
+   "position": "Nouvelles places en STS, BTS et BUT notamment pour les bacheliers pro, formations de proximité dans les villes moyennes, remise à niveau en terminale pro, bachelor professionnel expérimental."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/maillage-territorial",
+   "position": "Renforcer les formations de proximité (BTS) dans les villes petites et moyennes et rééquilibrer progressivement formations et emplois publics hors des grandes agglomérations."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/enseignement-agricole",
+   "position": "Adapter la formation à l'agriculture paysanne, défendre emplois et moyens de l'enseignement agricole public, intégrer l'agriculture paysanne aux référentiels, former les enseignants à l'agroécologie."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/orientation",
+   "position": "Construire un service public de l'orientation avec un interlocuteur formé dans chaque lycée et un droit opposable à des heures d'accompagnement; enquête nationale sur l'orientation post-bac et publication généralisée des parcours et de l'insertion."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/gouvernance-universites",
+   "position": "Fin des représentants d'intérêts privés dans les CA des établissements publics et renforcement du nombre d'élus élèves, lycéens et étudiants."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/formation-enseignants",
+   "position": "Au moins 50 % du temps de formation consacré à la pédagogie (30 % aujourd'hui), audit des besoins des débutants, maquettes orientées vers les compétences professionnelles, formation aux transitions agroécologiques."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/enseignement-prive",
+   "position": "Rétablir une distinction nette entre supérieur public et privé (mastères, bachelors, formations non diplômantes)."
+  }
+ ]
+}

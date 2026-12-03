@@ -1,0 +1,18 @@
+Les 87 mesures du thème « sante » sont écrites dans `e01.jsonl` à `e09.jsonl`, et la validation finale passe avec 0 erreur.
+
+Sur ces 87 lignes, 37 ont un montant calculé ou sourcé et 50 n'en ont pas, le plus souvent parce qu'il n'y a pas de source officielle chiffrée à citer :
+- **29 ont un montant propre, 8 sont à 0 pour cause de doublon** :
+  - **Chiffrées sur une estimation officielle :** les franchises (341, de 2,1 à 3 Md€) et les 360 lits de pédopsychiatrie (1168).
+  - **Chiffrées par calcul :** les autres lignes avec montant. Elles reposent sur des hypothèses que j'ai écrites dans le champ `hypotheses` et sont en confiance faible, sauf 664 et 1167 (recrutements) et 1195 (CESP), en confiance moyenne.
+  - **À 0 :** 8 mesures, dont le point d'indice hospitalier (1161), déjà compris dans les 17 Md€ du candidat. Les autres sont signalées par `doublon_de`.
+- **Inestimables :** 29 mesures, dont 369, 388, 408, 435, 440 et 476, faute de périmètre ou de donnée officielle.
+- **Doublons ou objectifs d'ensemble :** 21 mesures, regroupées sous une mesure principale (`doublon_de`) ou marquées `objectif_global`.
+
+Plusieurs points de méthode :
+- **Sources secondaires :** certains extraits viennent de résumés de recherche et non d'une lecture directe de la page (par exemple les 23 M€ des 360 lits, tirés d'un résumé de presse du rapport de la Cour des comptes, et le coût du point d'indice hospitalier dans la réponse ministérielle du Sénat). Les PDF n'étaient pas lisibles. Ces cas sont signalés dans `hypotheses` quand c'est utile.
+- **Chevauchement avec le chiffrage du candidat :** pour la rénovation hospitalière (1186) et les hôpitaux dans la planification écologique (c004), la part déjà couverte n'est pas connue, donc elle n'est pas déduite.
+- **Mesures non sourçables :** les mesures de faible montant sans coût de référence officiel (par exemple 1189, parkings hospitaliers) sont laissées inestimables plutôt que chiffrées de mémoire.
+
+TERMINÉ 37 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/melenchon-lfi/sante: 87/87 mesures chiffrées, 0 erreur(s)

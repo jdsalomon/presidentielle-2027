@@ -1,0 +1,61 @@
+{
+ "unite": "retailleau-les-republicains/agriculture-alimentation",
+ "a_chiffrer": [
+  {
+   "ref": "retailleau-les-republicains-194",
+   "texte": "[retailleau-les-republicains-194] Ouvrir, à côté du régime Dutreil, une nouvelle voie de différé d'imposition automatique lors de la transmission des exploitations : pas d'impôt tant que l'exploitation continue de produire — Impôt exigible uniquement lors de la cession ou de la liquidation, avec paiement différé des droits de mutation à un taux forfaitaire unique ; les moins-values ultérieures réduisent l'assiette imposable. | incidence estimée : baisse-recettes | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-03-agriculture.md, p. 23 (https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf) ; corpus/4-droite/retailleau-les-republicains/mesures/faciliter-la-reprise-des-exploitations-agricoles.md (https://www.avecretailleau.fr/projet/mesure/faciliter-la-reprise-des-exploitations-agricoles)"
+  },
+  {
+   "ref": "retailleau-les-republicains-197",
+   "texte": "[retailleau-les-republicains-197] Généraliser les parcours de salariat agricole préalables à l'installation, via des contrats longs soutenus par un abaissement des charges et pleinement reconnus dans les dispositifs d'aide à l'installation | incidence estimée : baisse-recettes | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-03-agriculture.md, p. 24 (https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-200",
+   "texte": "[retailleau-les-republicains-200] Mettre pleinement en œuvre et amplifier la loi d'orientation agricole de mars 2025, avec une hausse de 30 % des effectifs de l'enseignement technique agricole d'ici 2030, de la classe de quatrième au BTSA, pour un agriculteur formé par départ à la retraite — Financé par redéploiement des moyens et par les économies issues de la rationalisation administrative du ministère. | chiffres donnés : + 30 % effectifs (cible) | échéance : d'ici 2030 | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-03-agriculture.md, p. 24 (https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-205",
+   "texte": "[retailleau-les-republicains-205] Supprimer toute subvention publique aux structures qui pratiquent l'agribashing, soutiennent des actions d'entrave ou ont recours à la violence pour bloquer des projets d'intérêt général — Transparence renforcée sur l'origine des financements, notamment étrangers. | incidence estimée : economie | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-03-agriculture.md, p. 9 (https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf) ; corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-03-agriculture.md, p. 26 (https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-209",
+   "texte": "[retailleau-les-republicains-209] Lancer des campagnes nationales de valorisation de l'agriculture et de l'industrie agroalimentaire, fondées sur des données factuelles — Mettre en lumière les progrès réels, les contraintes objectives et les comparaisons internationales. | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-03-agriculture.md, p. 27 (https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf) ; corpus/4-droite/retailleau-les-republicains/mesures/raccourcir-les-recours-et-renforcer-l-etiquetage-agricole.md (https://www.avecretailleau.fr/projet/mesure/raccourcir-les-recours-et-renforcer-l-etiquetage-agricole)"
+  },
+  {
+   "ref": "retailleau-les-republicains-216",
+   "texte": "[retailleau-les-republicains-216] Appliquer à l'agro-industrie les dispositifs de soutien à l'investissement industriel, notamment le sur-amortissement fiscal des équipements productifs | incidence estimée : baisse-recettes | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-03-agriculture.md, p. 28 (https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-217",
+   "texte": "[retailleau-les-republicains-217] Appliquer pleinement à l'industrie agroalimentaire la suppression d'une partie des impôts de production (- 15 Md€) | chiffres donnés : - 15 Md€ impôts de production (montant) | incidence estimée : baisse-recettes | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-03-agriculture.md, p. 28 (https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-222",
+   "texte": "[retailleau-les-republicains-222] Relever le seuil de dégressivité des aides de la PAC de 52 à 100 hectares | chiffres donnés : 100 hectares seuil de dégressivité (cible) ; 52 hectares seuil de dégressivité (reference) | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-03-agriculture.md, p. 31 (https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-232",
+   "texte": "[retailleau-les-republicains-232] Doter la DGCCRF et FranceAgriMer de moyens accrus pour contrôler et sanctionner les pratiques abusives de l'aval | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-03-agriculture.md, p. 35 (https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf) ; corpus/4-droite/retailleau-les-republicains/themes-avecretailleau/agriculture.md (https://www.avecretailleau.fr/projet/theme/agriculture)"
+  },
+  {
+   "ref": "retailleau-les-republicains-551",
+   "texte": "[retailleau-les-republicains-551] Plan de montée en compétences : +75 % de vétérinaires et +30 % d'ingénieurs agronomes par rapport à 2017, et hausse de 30 % des effectifs de l'enseignement technique agricole — Soit plus de 360 vétérinaires et 780 ingénieurs formés chaque année jusqu'en 2030. | chiffres donnés : +75 % % (cible) ; +30 % % (cible) ; 30 % % (cible) | échéance : jusqu'en 2030 | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/mesures/faciliter-la-reprise-des-exploitations-agricoles.md (https://www.avecretailleau.fr/projet/mesure/faciliter-la-reprise-des-exploitations-agricoles)"
+  },
+  {
+   "ref": "retailleau-les-republicains-574",
+   "texte": "[retailleau-les-republicains-574] Relever le seuil de dégressivité de la PAC de 52 à 100 hectares et porter le forfait petit agriculteur de 1 250 à 3 000 euros | chiffres donnés : 100 hectares hectares (cible) ; 3 000 euros € (cible) | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/mesures/garantir-le-budget-agricole-europeen-sur-sept-ans.md (https://www.avecretailleau.fr/projet/mesure/garantir-le-budget-agricole-europeen-sur-sept-ans)"
+  },
+  {
+   "ref": "retailleau-les-republicains-666",
+   "texte": "[retailleau-les-republicains-666] Financer la modernisation des fermes | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/themes-avecretailleau/agriculture.md (https://www.avecretailleau.fr/projet/theme/agriculture)"
+  },
+  {
+   "ref": "retailleau-les-republicains-667",
+   "texte": "[retailleau-les-republicains-667] Augmenter de 30 % les effectifs de l'enseignement technique agricole d'ici 2030, avec un objectif de plus de 360 vétérinaires et 780 ingénieurs agronomes formés chaque année | chiffres donnés : 30 % (cible) ; 360 vétérinaires formés par an (cible) ; 780 ingénieurs agronomes formés par an (cible) | échéance : d'ici 2030 | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/themes-avecretailleau/agriculture.md (https://www.avecretailleau.fr/projet/theme/agriculture)"
+  },
+  {
+   "ref": "retailleau-les-republicains-668",
+   "texte": "[retailleau-les-republicains-668] Supprimer toute subvention publique aux structures qui pratiquent l'agribashing, soutiennent des actions d'entrave ou ont recours à la violence, et réécrire l'article L. 141-2 du code de l'environnement pour faire de l'agrément un statut strict, sélectif et réversible | incidence estimée : economie | où : corpus/4-droite/retailleau-les-republicains/themes-avecretailleau/agriculture.md (https://www.avecretailleau.fr/projet/theme/agriculture)"
+  }
+ ]
+}

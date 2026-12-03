@@ -1,0 +1,12 @@
+J'ai vérifié l'élément a116 (verdict : approximatif) et trouvé aucune incohérence ; le validateur final passe avec zéro erreur. Je n'ai pas créé de dernier fichier, faute d'incohérence à y mettre.
+
+- **Domination américaine :** l'AI Index 2026 de Stanford, relayé par IEEE Spectrum, compte 50 modèles « notables » américains en 2025, contre 30 pour la Chine et 2 pour l'Europe. « Entièrement contrôlée » est donc excessif.
+- **Impact écologique :** Mistral Large 2 a émis environ 20,4 kt CO₂e et consommé 281 000 m³ d'eau sur 18 mois, selon l'analyse publiée avec l'Ademe et Carbone 4. L'impact est réel, mais « irresponsables écologiquement » est qualitatif et aucune donnée comparative ne permet de trancher pour l'ensemble des systèmes.
+- **Limites :** je n'ai pas trouvé de part chiffrée de la capacité de calcul détenue par les entreprises américaines. Je n'ai pas non plus pu juger la nature des liens avec le gouvernement américain.
+- **Sources :** le PDF de Stanford n'était pas lisible et la page de l'Ademe renvoyait une erreur 403. L'extrait américain vient donc d'IEEE Spectrum et celui sur Mistral de Solutions Numériques.
+
+Les éléments a009 et a010 n'étaient là que pour repérer les incohérences. Leur arithmétique est cohérente : 106,4 − 81,7 = 24,7, soit environ 25 milliards. Je n'ai pas ouvert le document budgétaire, donc je n'ai pas pu dire si les mesures du thème (cloud public, fonderie, nationalisations) y sont chiffrées.
+
+TERMINÉ 1 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/melenchon-lfi/numerique-ia: 1/1 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

@@ -1,0 +1,37 @@
+{
+ "unite": "markovic-parti-animaliste/securite-justice",
+ "a_examiner": [
+  {
+   "ref": "securite-justice/protection-enfance",
+   "position": "Imprescriptibilité des crimes et délits sexuels, formation des professionnels au repérage des violences, protection des auteurs de signalement, fichier unique des condamnés pour mauvais traitements, centre européen contre les abus sexuels sur enfants."
+  },
+  {
+   "ref": "securite-justice/securite-civile-resilience",
+   "position": "Rendre obligatoires des dispositifs de sécurité anti-incendie dans les bâtiments d'élevage."
+  },
+  {
+   "ref": "securite-justice/magistrats-formation",
+   "position": "Intégrer un module de droit animal dans la formation des professionnels de la justice, dont l'ENM."
+  },
+  {
+   "ref": "securite-justice/justice-environnement",
+   "position": "Contrôles et sanctions systématiques contre la pêche illégale, délit de pêche illicite, sanction des rejets de microplastiques, crime d'écocide et de zoocide (vingt ans de prison, amende de 20 % du chiffre d'affaires mondial)."
+  },
+  {
+   "ref": "securite-justice/aide-victimes",
+   "position": "Guichet unique des plaintes pour violences intrafamiliales, service pluridisciplinaire universel d'aide aux victimes, protection des auteurs de signalement, formation au recueil de la parole, harmonisation européenne et numéro 116 006 24h/24."
+  },
+  {
+   "ref": "securite-justice/cyber",
+   "position": "Allouer des ressources pour identifier et poursuivre les cybercriminels impliqués dans le trafic d'animaux."
+  },
+  {
+   "ref": "securite-justice/maltraitance-animale",
+   "position": "Arsenal complet : correctionnaliser les infractions, peines relevées (3 ans et 75 000 € pour les professionnels), fichiers des auteurs, parquets spécialisés et unités de police dédiées par département, vidéosurveillance en abattoirs, crime d'écocide et de zoocide, interdiction des corridas, lutte contre le trafic d'animaux."
+  },
+  {
+   "ref": "securite-justice/armes-a-feu",
+   "position": "Interdire progressivement la détention d'armes à feu hors missions de sécurité publique et clubs de tir, interdire la vente aux particuliers, fichier européen des décès par arme à feu."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "unite": "retailleau-les-republicains/sante",
+ "a_examiner": [
+  {
+   "ref": "sante/sante-scolaire-jeunes",
+   "position": "Transfère la santé scolaire aux départements pour bâtir un bloc de compétences autour de la santé de l'enfant et impose un module de repérage des troubles de l'apprentissage aux futurs professeurs."
+  },
+  {
+   "ref": "sante/sante-environnement",
+   "position": "Maintient l'ANSES sous la tutelle de quatre ministères et rationalise ses moyens (170 M€, 1 400 agents)."
+  },
+  {
+   "ref": "sante/numerique-ia-donnees",
+   "position": "Développe des IA médicales françaises entraînées sur les données de santé françaises, dossiers hébergés en Europe, pour libérer deux heures de soin par jour aux infirmières."
+  },
+  {
+   "ref": "sante/arrets-maladie",
+   "position": "Réexamen obligatoire par le médecin-conseil à 3 puis 6 mois (1,7 Md€), prescripteurs atypiques sous objectifs puis accord préalable, plafonnement des prescriptions et un jour de carence d'ordre public dans le privé."
+  },
+  {
+   "ref": "sante/aide-medicale-etat",
+   "position": "Réduit l'AME aux soins essentiels et aux mineurs (0,7 Md€ dès 2027), réforme par référendum, resserre la PUMa et restreint le titre étranger malade ; une mesure évoque aussi sa suppression."
+  },
+  {
+   "ref": "sante/handicap",
+   "position": "Réinstalle progressivement les unités d'enseignement médico-sociales dans les murs de l'école et crée des places d'établissements adaptés, en priorité là où les familles vont en Belgique."
+  }
+ ]
+}

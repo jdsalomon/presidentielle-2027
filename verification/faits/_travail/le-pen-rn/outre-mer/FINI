@@ -1,0 +1,16 @@
+Les 4 éléments sont vérifiés et la validation finale passe sans erreur. Les lignes sont dans `f01.jsonl`, et les deux incohérences dans `f02.jsonl`.
+
+- **le-pen-rn-186 (octroi de mer, 0,5 Md€) :** `invérifiable`. Le contre-budget ne décrit pas la réforme. Les recettes de l'octroi de mer dépassent 1,6 Md€ en 2022 (Cour des comptes), mais aucun chiffrage ne permet de situer 0,5 Md€.
+- **le-pen-rn-190 (annulation de la réforme LODEOM, 0,35 Md€) :** `exact`. L'économie prévue par l'article 9 du PLFSS 2026 est de 340 M€ selon le Gouvernement et de 326 M€ selon le Sénat. La réforme a ensuite été abandonnée.
+- **le-pen-rn-196 (aides à l'investissement productif, 0,1 Md€) :** `approximatif`. Les chiffrages officiels divergent : 10 M€ en 2026 puis 200 M€ dès 2027 dans le rapport du Sénat sur le PLF 2026, et 300 M€ dans un autre document. Je n'ai pas pu rouvrir ce second document, seulement le résumé d'une recherche.
+- **le-pen-rn-202 (+0,7 Md€ pour la mission Outre-mer) :** `exact`. Le PLF 2026 prévoit 2,83 Md€ de crédits de paiement, donc la hausse représente environ 25 %. Les crédits baissent de 153 M€ par rapport à 2025.
+
+**Incohérences relevées dans le contre-budget :**
+- Les nouvelles dépenses sont annoncées à 7 Md€, mais leurs lignes détaillées totalisent 7,296 Md€.
+- Le résumé annonce 20 Md€ de baisses d'impôts, alors que la page recettes donne 45 Md€ de baisses pour 31 Md€ de hausses, soit 14 Md€ nets.
+
+Les deux PDF du Sénat et de la Cour des comptes n'étaient pas lisibles par WebFetch. Pour la Cour des comptes, j'ai donc recopié l'extrait depuis Maire-info, qui la cite. Pour les chiffres du PLF, j'ai utilisé la version HTML du rapport du Sénat.
+
+TERMINÉ 4 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/le-pen-rn/outre-mer: 4/4 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

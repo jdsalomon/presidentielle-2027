@@ -1,0 +1,16 @@
+L'élément a001 est vérifié : verdict « surestime », avec une omission relevée. La validation finale donne zéro erreur.
+
+- **Verdict (f01.jsonl) :** le programme ne dit pas quelles cotisations sont basculées (salariales, patronales ou les deux) ni si la baisse du coût du travail est reversée en salaires. Avec les seules cotisations salariales, le gain de +100 € au Smic ne se retrouve pas.
+  - **Calcul au Smic :** à 1 867,02 € brut et 1 477,93 € net, les cotisations salariales hors CSG-CRDS représentent environ 211 €.
+  - **Financement par la CSG :** à environ 16 Md€ par point de CSG, 200 Md€ demandent environ 12 points de plus, soit environ 227 € de CSG au Smic. Le solde est d'environ −16 € par mois.
+  - **Moyenne :** +200 € par mois pour environ 27 millions de salariés font environ 65 Md€ de gain net, bien moins que les 200 Md€ basculés.
+- **Limites des sources :**
+  - Je n'ai trouvé aucune estimation indépendante de cette mesure (IPP, OFCE, Cour des comptes).
+  - Le rendement par point de CSG vient d'un site syndical (CFDT), non recoupé. Les 153,8 Md€ de CSG en 2024 (Commission des comptes de la Sécurité sociale) ne sont connus que par un résumé de recherche, sans extrait recopié.
+  - Les extraits cités viennent de Selectra, un site privé. La page service-public.gouv.fr m'a donné les montants du Smic, mais seulement sous forme de tableau, donc sans phrase à recopier.
+  - Le nombre de 27 millions de salariés est une approximation de ma part, non sourcée.
+- **Omission (f02.jsonl) :** la page annonce un déficit sous 3 % en 2031 sans chiffrer cette bascule ni les autres mesures coûteuses : abolition des impôts de production, 500 000 logements par an, 1 million de voitures électriques en leasing social, −15 % sur la facture d'électricité.
+
+TERMINÉ 1 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste-NON-DECLARE/travail-salaires: 1/1 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

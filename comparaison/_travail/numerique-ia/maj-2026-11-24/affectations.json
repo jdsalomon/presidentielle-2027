@@ -1,0 +1,338 @@
+{
+ "nouveaux_sujets": [],
+ "affectations": [
+  {
+   "id": "cazeneuve-la-convention-084",
+   "sujets": [
+    "education-numerique"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-087",
+   "sujets": [
+    "education-numerique",
+    "ia-formation"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-088",
+   "sujets": [
+    "ia-education"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-089",
+   "sujets": []
+  },
+  {
+   "id": "cazeneuve-la-convention-091",
+   "sujets": [
+    "ia-formation",
+    "education-numerique"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-097",
+   "sujets": [
+    "ia-formation"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-123",
+   "sujets": [
+    "ia-strategie"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-124",
+   "sujets": [
+    "ia-strategie",
+    "ia-services-publics"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-125",
+   "sujets": [
+    "souverainete-cloud",
+    "donnees-perso"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-126",
+   "sujets": [
+    "ia-services-publics",
+    "prestations-algos",
+    "dematerialisation"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-127",
+   "sujets": [
+    "ia-travail"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-128",
+   "sujets": [
+    "ia-regulation"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-129",
+   "sujets": [
+    "ia-services-publics",
+    "ia-regulation"
+   ]
+  },
+  {
+   "id": "attal-renaissance-201",
+   "sujets": [
+    "preference-souveraine"
+   ]
+  },
+  {
+   "id": "attal-renaissance-202",
+   "sujets": [
+    "ia-regulation"
+   ]
+  },
+  {
+   "id": "attal-renaissance-203",
+   "sujets": [
+    "ecrans-mineurs"
+   ]
+  },
+  {
+   "id": "attal-renaissance-204",
+   "sujets": [
+    "ecrans-mineurs",
+    "donnees-perso"
+   ]
+  },
+  {
+   "id": "attal-renaissance-213",
+   "sujets": [
+    "justice-numerique"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-014",
+   "sujets": [
+    "gouvernance-etat"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-031",
+   "sujets": [
+    "reg-plateformes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-041",
+   "sujets": [
+    "ia-strategie",
+    "europe-numerique",
+    "dependance-gafam"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-042",
+   "sujets": [
+    "industrie-numerique"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-043",
+   "sujets": [
+    "ia-regulation",
+    "gouvernance-etat"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-044",
+   "sujets": [
+    "ecologie-numerique"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-045",
+   "sujets": [
+    "ecologie-numerique",
+    "taxation-numerique"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-046",
+   "sujets": [
+    "dematerialisation",
+    "ia-services-publics"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-047",
+   "sujets": [
+    "ia-regulation",
+    "ia-travail"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-048",
+   "sujets": [
+    "ia-services-publics",
+    "ia-formation"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-053",
+   "sujets": [
+    "defense-numerique"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-059",
+   "sujets": []
+  },
+  {
+   "id": "villepin-la-france-humaniste-065",
+   "sujets": [
+    "ia-services-publics",
+    "gouvernance-etat",
+    "cyber"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-067",
+   "sujets": []
+  },
+  {
+   "id": "villepin-la-france-humaniste-098",
+   "sujets": [
+    "ia-strategie",
+    "europe-numerique",
+    "industrie-numerique"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-102",
+   "sujets": [
+    "ia-regulation"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-103",
+   "sujets": [
+    "ia-regulation"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-113",
+   "sujets": [
+    "ia-droit-auteur",
+    "taxation-numerique",
+    "culture-numerique"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-114",
+   "sujets": [
+    "culture-numerique",
+    "ia-strategie"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-136",
+   "sujets": [
+    "sante-numerique"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-144",
+   "sujets": [
+    "sante-numerique"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-183",
+   "sujets": [
+    "taxation-numerique"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-184",
+   "sujets": [
+    "ia-travail"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-208",
+   "sujets": []
+  },
+  {
+   "id": "villepin-la-france-humaniste-210",
+   "sujets": [
+    "donnees-perso",
+    "surveillance"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-237",
+   "sujets": [
+    "ia-strategie",
+    "gouvernance-etat"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-250",
+   "sujets": [
+    "ia-formation"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-260",
+   "sujets": [
+    "ia-education",
+    "ecrans-mineurs"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-261",
+   "sujets": [
+    "ecrans-mineurs"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-298",
+   "sujets": [
+    "cyber"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-312",
+   "sujets": [
+    "ecrans-mineurs",
+    "reg-plateformes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-313",
+   "sujets": [
+    "ia-droit-auteur",
+    "culture-numerique"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-314",
+   "sujets": [
+    "ia-droit-auteur",
+    "taxation-numerique",
+    "culture-numerique"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-325",
+   "sujets": [
+    "datacenters"
+   ]
+  }
+ ]
+}

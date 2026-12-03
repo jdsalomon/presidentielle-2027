@@ -1,0 +1,45 @@
+{
+ "unite": "becht-sans-etiquette/agriculture-alimentation",
+ "a_examiner": [
+  {
+   "ref": "agriculture-alimentation/commerce-international",
+   "position": "Mesures miroirs dans chaque loi : tout produit entrant doit respecter les normes imposées aux producteurs français, à imposer face à la Commission."
+  },
+  {
+   "ref": "agriculture-alimentation/souverainete-alimentaire",
+   "position": "Redonner à la France son autonomie pour se nourrir (pas l'autarcie), en pensant l'alimentation comme une filière entière."
+  },
+  {
+   "ref": "agriculture-alimentation/bio-agroecologie",
+   "position": "Développer une agriculture régénératrice avec entretien des sols, haies et bois rémunéré par contrats locaux."
+  },
+  {
+   "ref": "agriculture-alimentation/prix-planchers",
+   "position": "Penser l'alimentation comme une filière entière pour que les agriculteurs vivent dignement, et accompagner les filières en surproduction comme une entreprise en difficulté."
+  },
+  {
+   "ref": "agriculture-alimentation/etiquetage-information",
+   "position": "Généraliser l'étiquetage de l'origine des produits."
+  },
+  {
+   "ref": "agriculture-alimentation/pesticides",
+   "position": "Plan « Ambition Phyto Zéro » pour se passer des pesticides d'ici 10 ans, sous quatre conditions (production, qualité, revenu, prix abordables)."
+  },
+  {
+   "ref": "agriculture-alimentation/eau-agricole",
+   "position": "Régler la question de l'eau pour l'agriculture."
+  },
+  {
+   "ref": "agriculture-alimentation/aleas-climatiques",
+   "position": "Réformer l'indemnisation des aléas climatiques, qui fragilise les trésoreries tendues."
+  },
+  {
+   "ref": "agriculture-alimentation/outre-mer",
+   "position": "Filières agricoles sous label, agriculture tournée aussi vers le marché local pour le pouvoir d'achat."
+  },
+  {
+   "ref": "agriculture-alimentation/aquaculture",
+   "position": "Accorder de nouvelles concessions aquacoles."
+  }
+ ]
+}

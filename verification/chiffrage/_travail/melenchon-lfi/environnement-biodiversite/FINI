@@ -1,0 +1,40 @@
+Les 20 mesures ont une ligne dans `e01.jsonl` et `e02.jsonl`, et le validateur passe sans erreur. Sur les 20, 10 ont une fourchette chiffrée et 10 sont classées « inestimable ».
+
+**Mesures chiffrées (Md€ par an)**
+
+| Mesure | Fourchette | Base |
+|---|---|---|
+| 125 (réseaux d'eau et d'assainissement) | 3,0 à 4,2 | Déficit annuel d'investissement, Sénat |
+| 518 (restauration des écosystèmes) | 0,47 à 2,1 | Besoins de financement, Sénat 2026 |
+| 491 (police de l'eau × 3) | 0,26 à 0,55 | Calcul sur les 1 560 ETPT et 130 M€ de la Cour des comptes |
+| 691 (dépollution des mers) | 0,3 à 1,4 | Déficit d'assainissement collectif, Sénat |
+| 185 (service public du réemploi) | 0,14 à 0,35 | Fonds réemploi budgétés, Sénat |
+| 692 (aires marines protégées) | 0,07 à 0,15 | Sénat 2014 |
+| 483 (autorité de sûreté et inspecteurs ICPE) | 0,05 à 0,15 | Calcul sur les effectifs de l'Ineris |
+| 177 (haut-commissariat à la condition animale) | 0,002 à 0,01 | Calcul à partir du coût moyen par agent |
+
+Trois lignes sont des doublons (pour ne pas les additionner) :
+- **124** reprend les montants de 691.
+- **190** reprend ceux de 185.
+- **478** et **1016** sont classées « inestimable » et renvoient respectivement à 491 et 691.
+
+**Mesures classées « inestimable »**
+- **183** (zoos)
+- **186** (mines urbaines, recycleries, ateliers de réparation)
+- **477** (fonds pour les victimes de pollutions)
+- **484** (centre de régénération des charbons actifs)
+- **485** (cadmium)
+- **494** (fontaines, douches et sanitaires publics)
+- **872** (Défenseurs de la nature)
+- **1156** (surfréquentation des sites naturels)
+
+Il manque pour chacune une précision du candidat (nombre de sites, effectifs, statut) ou une donnée officielle de coût unitaire.
+
+Points à savoir sur la qualité des sources :
+- **Cour des comptes (police de l'eau) :** le PDF n'était pas lisible par l'outil. J'ai recopié les extraits tels que cités par 100 transitions, et je l'ai indiqué dans le titre des sources.
+- **Chiffres anciens :** celui des aires marines protégées date de 2014.
+- **Confiance :** elle est « faible » pour la plupart des lignes. Seules 125, 491 et 518 sont en « moyenne ».
+
+TERMINÉ 20 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/melenchon-lfi/environnement-biodiversite: 20/20 mesures chiffrées, 0 erreur(s)

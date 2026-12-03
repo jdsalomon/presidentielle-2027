@@ -1,0 +1,105 @@
+{
+ "unite": "becht-sans-etiquette/sante",
+ "a_chiffrer": [
+  {
+   "ref": "becht-sans-etiquette-027",
+   "texte": "[becht-sans-etiquette-027] Vaincre le cancer en 10 ans et faire reculer de manière décisive Alzheimer et Parkinson grâce à un grand défi de technologies médicales — Objectif : que chacun vive plus longtemps et en meilleure santé. | chiffres donnés : 10 années (duree) | échéance : en 10 ans | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-04-economique.md, p. 7 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-4-d23eb5f5d21db80b.pdf) ; corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-03-de-l-espoir-a-l-action.md, p. 10 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-3-50fc448ee1dcf36f.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-102",
+   "texte": "[becht-sans-etiquette-102] Porter l'espérance de vie en bonne santé au-delà de 80 ans, contre 75 à 76 ans aujourd'hui — Cela suppose un grand effort de recherche pour réduire drastiquement la mortalité par cancer, faire reculer Alzheimer, Parkinson et Charcot et mieux maîtriser le diabète et les maladies cardiovasculaires, avec une refondation autour de trois niveaux : prévention, soins, urgence. La page des refondations annonce un gain de 10 ans d'espérance de vie en bonne santé. | chiffres donnés : au-delà de 80 ans ans (cible) ; 75 à 76 ans ans (reference) | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-06-sante.md, p. 2 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf) ; corpus/3-centre/becht-sans-etiquette/les-5-refondations.md (https://becht2027.fr/projet-france/les-5-refondations/)"
+  },
+  {
+   "ref": "becht-sans-etiquette-105",
+   "texte": "[becht-sans-etiquette-105] Donner à la recherche, à l'Institut Pasteur, aux grands laboratoires et aux start-up des biotechnologies les moyens d'être prêts, en levant le sous-financement, les lourdeurs et la faiblesse des lignes de production — Le Covid a montré l'incapacité à produire vite un vaccin efficace. | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-06-sante.md, p. 3 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-106",
+   "texte": "[becht-sans-etiquette-106] Supprimer les agences régionales de santé, leurs missions étant confiées aux préfets en lien avec les élus, et renvoyer leurs médecins soigner les patients | incidence estimée : economie | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-06-sante.md, p. 3 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-108",
+   "texte": "[becht-sans-etiquette-108] Revoir la nomenclature pour que les actes de prévention soient aussi bien rémunérés que les actes curatifs | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-06-sante.md, p. 3 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-110",
+   "texte": "[becht-sans-etiquette-110] Doter à terme chaque établissement du secondaire d'un infirmier veillant aussi à la santé mentale des jeunes | échéance : à terme | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-06-sante.md, p. 3 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-111",
+   "texte": "[becht-sans-etiquette-111] Reconnaître l'activité sportive comme thérapeutique à part entière — Efficace contre les maladies cardiovasculaires, le surpoids, la dépression ou l'épuisement. | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-06-sante.md, p. 3 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-114",
+   "texte": "[becht-sans-etiquette-114] Faire bénéficier les salariés soumis à un stress particulier de stages financés contre l'épuisement | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-06-sante.md, p. 4 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-115",
+   "texte": "[becht-sans-etiquette-115] Soutenir les initiatives favorisant le bien-être par les soins, le développement personnel et le contact avec la nature | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-06-sante.md, p. 4 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-116",
+   "texte": "[becht-sans-etiquette-116] Garantir à chacun de pouvoir consulter un médecin traitant à moins de 30 minutes de chez lui, sous 48 heures — La priorité absolue reste l'accès aux soins. | chiffres donnés : 30 minutes (cible) ; 48 heures (cible) | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-06-sante.md, p. 4 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-117",
+   "texte": "[becht-sans-etiquette-117] Garantir à chacun l'accès à un spécialiste à moins d'une heure, sous 3 mois, et 15 jours en cas d'urgence | chiffres donnés : 1 heure (cible) ; 3 mois (cible) ; 15 jours (cible) | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-06-sante.md, p. 4 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-118",
+   "texte": "[becht-sans-etiquette-118] Garantir à chacun de pouvoir passer un scanner ou une IRM en moins d'un mois, en quelques heures s'il y a urgence | chiffres donnés : moins d'un mois délai (cible) | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-06-sante.md, p. 4 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-119",
+   "texte": "[becht-sans-etiquette-119] Développer à court terme la téléconsultation depuis les maisons de santé, où un infirmier assure la présence et les gestes | échéance : à court terme | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-06-sante.md, p. 5 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-120",
+   "texte": "[becht-sans-etiquette-120] Permettre aux médecins retraités de poursuivre leur activité sans cotiser à fonds perdus | échéance : à court terme | incidence estimée : baisse-recettes | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-06-sante.md, p. 5 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-121",
+   "texte": "[becht-sans-etiquette-121] Augmenter de 20 % les quotas d'étudiants en santé et cesser d'envoyer les étudiants français étudier en Roumanie faute de places en France — La hausse du numerus clausus de 2018 produira ses premiers effets en 2028. | chiffres donnés : 20 % quotas d'étudiants en santé (cible) | échéance : à moyen terme | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-06-sante.md, p. 5 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-122",
+   "texte": "[becht-sans-etiquette-122] Ouvrir une faculté de médecine dans presque chaque département, adossée à un hôpital, pour fixer les médecins là où ils étudient | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-06-sante.md, p. 5 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-125",
+   "texte": "[becht-sans-etiquette-125] Porter progressivement le prix de la consultation à 40 euros, prévention comprise | chiffres donnés : 40 euros € (cible) | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-06-sante.md, p. 5 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-126",
+   "texte": "[becht-sans-etiquette-126] Généraliser un dossier médical partagé accessible partout, intégré à la carte d'identité numérique du plan France Identité pour vérifier l'identité du patient et en finir avec les fausses cartes Vitale — Évite les analyses refaites deux fois le même jour. | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-06-sante.md, p. 5 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-128",
+   "texte": "[becht-sans-etiquette-128] Réformer la nomenclature des infirmiers libéraux pour mieux tenir compte de la complexité et de la durée des actes | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-06-sante.md, p. 5 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-129",
+   "texte": "[becht-sans-etiquette-129] Renforcer le rôle des infirmiers en pratique avancée, en ville comme à l'hôpital et surtout en milieu rural | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-06-sante.md, p. 6 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-131",
+   "texte": "[becht-sans-etiquette-131] Délivrer les médicaments à la dose et non en boîtes parfois trop pleines, le patient sachant ce que son traitement coûte à la collectivité | incidence estimée : economie | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-06-sante.md, p. 6 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-132",
+   "texte": "[becht-sans-etiquette-132] Renforcer les laboratoires de biologie médicale et rembourser correctement leurs actes, avec une juste tarification permettant d'amortir les équipements (analyse, imagerie des spécialistes) | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-06-sante.md, p. 6 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-136",
+   "texte": "[becht-sans-etiquette-136] Maintenir des hôpitaux de proximité pour les premiers soins afin de garantir à chacun une prise en charge rapide en cas d'urgence | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-06-sante.md, p. 7 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-137",
+   "texte": "[becht-sans-etiquette-137] Faire acheminer par drones, en zone rurale, un traitement d'urgence contre un AVC ou un empoisonnement jusqu'à un infirmier en pratique avancée ou un médecin référent — Formulé au conditionnel (« pourraient acheminer »), pour les premiers gestes avant l'évacuation. | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-06-sante.md, p. 7 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-139",
+   "texte": "[becht-sans-etiquette-139] Facturer la consultation à qui se présente aux urgences pour un simple mal de gorge alors qu'une autre solution existe à proximité — Formulé avec « quitte à facturer ». | incidence estimée : hausse-recettes | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-06-sante.md, p. 7 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf)"
+  }
+ ]
+}

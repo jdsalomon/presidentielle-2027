@@ -1,0 +1,20 @@
+TERMINÉ 133 mesures
+
+Le validateur donne 0 erreur et 0 avertissement sur les cinq fichiers de `mesures/_travail/2-gauche/ruffin-debout/p1/`.
+
+- **Répartition :** `01.jsonl` couvre le cahier 1 (22 mesures, id 001 à 022), `02.jsonl` et `03.jsonl` le cahier 2 (24 et 26 mesures, id 023 à 072), `04.jsonl` le cahier 3 (32 mesures, id 073 à 104) et `05.jsonl` le cahier 4 (29 mesures, id 105 à 133).
+- **Numéros officiels :** les cahiers ne numérotent pas leurs mesures (seulement « Proposition 1, 2… »). Le champ `numero_officiel` est donc `null` partout et il n'y a pas de numéro manquant à signaler.
+- **Doublons fusionnés :** une mesure présente à plusieurs endroits est sur une seule ligne avec toutes ses sources. Cela concerne par exemple le statut et le congé bénévole (cahier 3, pages 25 et 29), le plafonnement des billets d'avion vers l'outre-mer et les prix minimums garantis du cahier 4.
+- **Qualité du texte :** les textes sont lisibles. Les pages de jeux du cahier 3 (quiz, mots croisés, mots mêlés, pages 18 à 23) ne contiennent aucune mesure. Une citation du cahier 1 (« nstaurer le principe d’une durée de service minimale ») commence sans « I » parce que le corpus contient un caractère parasite à cet endroit.
+- **Mesures de principe :** plusieurs lignes ont la précision `intention`, car le texte reste général, par exemple « soutenir les formes collectives » ou « eau : démocratie de l'eau ».
+- **Choix d'extraction à revoir à la fusion :**
+  - SMIC à 1 600 € et retraite à 60 ans (cahier 1, p. 23) : extraits comme deux mesures, alors qu'ils sont cités comme acquis du Nouveau Front populaire dans le mot de la fin.
+  - Utilisation des clauses de sauvegarde sanitaires du règlement 178/2002 (cahier 4, p. 35) : extraite comme mesure, bien que le texte la présente comme une possibilité existante.
+  - Quatre lignes ajoutées en cours de rédaction, avec une marge d'interprétation :
+    - priorité au savoir-faire public (cahier 2, p. 46) ;
+    - État « moins jacobin » (cahier 2, p. 57) ;
+    - objectif de 67 millions de vacanciers (cahier 3, p. 3) ;
+    - objectif de 67 millions de Français à nourrir (cahier 4, p. 3).
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/ruffin-debout/p1: 133 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : institutions-democratie 33, agriculture-alimentation 23, culture-medias-sport 20, travail-salaires 19, etat-services-publics 7, entreprises-industrie 6, famille-enfance 5, enseignement-superieur-recherche 4, logement 3, retraites 2, securite-justice 2, territoires-ruralite 2, transports 2, finances-publiques-fiscalite 1, outre-mer 1, ecole 1, europe-international 1, environnement-biodiversite 1

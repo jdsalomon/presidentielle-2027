@@ -1,0 +1,17 @@
+Les trois éléments sont vérifiés dans `f01.jsonl`, avec les trois verdicts « approximatif ». Le validateur ne signale aucune erreur, à la fin comme après `f01.jsonl`. Je n'ai écrit aucun fichier d'incohérences. Les deux passages relus dans le corpus ne contiennent pas d'incohérence interne, et je n'en ai pas inventé.
+
+- **a001, ministres et Premiers ministres :**
+  - **Premiers ministres :** cinq depuis mai 2022 (Borne, Attal, Barnier, Bayrou, Lecornu). Le chiffre est juste, mais la période est de plus de quatre ans.
+  - **Éducation nationale :** huit ministres (Blanquer, Ndiaye, Attal, Oudéa-Castéra, Belloubet, Genetet, Borne, Geffray). Le chiffre est exact.
+  - **Culture :** six ministres depuis 2017 si l'on compte Catherine Pégard, nommée en février 2026. Le candidat en annonce cinq.
+  - **Santé :** onze titulaires selon mon décompte, dix ou onze selon que l'on compte les ministres délégués et les secrétaires d'État.
+- **a026, quinquennat et majorité parlementaire :** le constat correspond à l'analyse des juristes pour 2002-2024. Il tient moins depuis 2022, puis 2024, où l'exécutif n'a plus de majorité absolue.
+- **a027, ordonnances et 49.3 :**
+  - **Usage du 49.3 :** le recours fréquent est confirmé. Borne l'a utilisé pour la 90e fois depuis 1958 selon le Club des juristes, en octobre 2022.
+  - **Ce que je n'ai pas pu trancher :** le décompte exact depuis 2022, le nombre d'ordonnances, et le 49.3 sur le budget 2026, sur lequel les sources divergent. « Abuser » est un jugement, pas un chiffre.
+
+Les listes de ministres viennent de Wikipédia, car la page officielle info.gouv.fr a refusé l'accès (403). Pour la Culture et la Santé, l'outil de lecture a reformulé les pages au lieu de les recopier. Les extraits de ces deux sources se limitent donc à un nom propre, repris tel qu'il apparaît dans les résultats. Ils ne prouvent pas à eux seuls le décompte.
+
+TERMINÉ 3 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/cazeneuve-la-convention/institutions-democratie: 3/3 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

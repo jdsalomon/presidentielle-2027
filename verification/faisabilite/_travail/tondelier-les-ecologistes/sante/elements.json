@@ -1,0 +1,133 @@
+{
+ "unite": "tondelier-les-ecologistes/sante",
+ "a_examiner": [
+  {
+   "ref": "sante/couverture-remboursement",
+   "position": "Rembourse à 100 % les soins essentiels et supprime les franchises, cantonne les mutuelles aux soins optionnels, plafonne les dépassements d'honoraires à 50 % du tarif Sécu (interdits pour la moitié des ménages les moins aisés) et rembourse protections menstruelles et psychotraumatismes."
+  },
+  {
+   "ref": "sante/deserts-medicaux",
+   "position": "Crée 2 000 centres de santé d'ici 2030 et développe maisons de santé en zones sous-dotées. Réguler l'installation par une autorisation de l'ARS, de droit en zone sous-dotée."
+  },
+  {
+   "ref": "sante/hopital-capacites",
+   "position": "Améliore les conditions de travail à l'hôpital public : recrutements, salaires et matériel adapté et suffisant."
+  },
+  {
+   "ref": "sante/prevention",
+   "position": "Plans de prévention sur cancers, obésité et santé mentale, taxes sur alcool, tabac, sucre, vaccination, sport sur ordonnance, 4 h d'EPS au collège et prescription sociale."
+  },
+  {
+   "ref": "sante/sante-scolaire-jeunes",
+   "position": "Plan d'urgence : pourvoir 800 postes de médecins et 1 000 de psychologues, recruter 7 500 infirmiers scolaires, +500 € de salaire et centres de santé dans chaque université ; EVAR/EVARS appliquée et centre de santé pour enfants placés."
+  },
+  {
+   "ref": "sante/sante-mentale",
+   "position": "Service public territorial de santé mentale, plus de moyens et revalorisation de la psychiatrie et pédopsychiatrie publiques, prescription sociale, pair-aidance et remboursement des soins de psychotraumatisme."
+  },
+  {
+   "ref": "sante/personnels-soignants",
+   "position": "Plus de recrutements et de salaires à l'hôpital public, temps de coordination intégrés aux horaires, statut de praticien hospitalier attractif, contrôle des vacations privées, plan « zéro soulèvement manuel » en dépendance."
+  },
+  {
+   "ref": "sante/alimentation",
+   "position": "Généralise le Nutriscore, interdit la publicité pour boissons D et E et pour produits gras et sucrés ciblant les enfants, interdit les ultra-transformés en cantine, 100 % bio en restauration collective d'ici 2040, normes sanitaires renforcées et taxes."
+  },
+  {
+   "ref": "sante/financement-hopital",
+   "position": "Réforme le financement : dotations liées à des objectifs de santé publique, tarification au patient pour les ALD, transfert de la dette hospitalière à la CADES et assouplissement des règles d'investissement."
+  },
+  {
+   "ref": "sante/souverainete-medicaments",
+   "position": "Développe le pôle public à partir de l'Ageps pour les médicaments essentiels en rupture et sous licence obligatoire ; au niveau européen, stocks obligatoires de 4 mois et relocalisation."
+  },
+  {
+   "ref": "sante/dependance-ehpad",
+   "position": "Service public de la dépendance avec établissements publics ou ESS à tarification encadrée, plus de places et meilleur taux d'encadrement en Ehpad, développement des SSIAD et SAAD, plan « zéro soulèvement manuel »."
+  },
+  {
+   "ref": "sante/pilotage-strategie",
+   "position": "Mission interministérielle « One Health » rattachée au Premier ministre et nouveau Plan National Santé Environnement avec moyens pour les ARS."
+  },
+  {
+   "ref": "sante/acces-delais-urgences",
+   "position": "Conditionne le remboursement des soins en cliniques privées à une permanence des soins accueillant tous les patients, et renforce l'accès aux soins en détention."
+  },
+  {
+   "ref": "sante/sante-environnement",
+   "position": "Interdit PFAS et perturbateurs endocriniens (immédiat pour alimentation, textile, cosmétiques, 18 mois pour le reste), plomb laminé et CVM, plan antibiorésistance (-30 %), qualité de l'air, dépollution et indemnisation chlordécone, mission One Health."
+  },
+  {
+   "ref": "sante/sante-travail",
+   "position": "Plan santé au travail visant zéro mort en 2032 avec 200 inspecteurs du travail, médecine du travail indépendante, burn-out au tableau des maladies professionnelles, conférence sur la pénibilité et congé santé sexuelle et reproductive."
+  },
+  {
+   "ref": "sante/formation-medecins",
+   "position": "Forme des professionnels de santé en nombre suffisant, rééquilibre la carte des formations vers les régions peu dotées et fait des besoins de santé une priorité du numerus apertus ; renforce la formation sur la santé des femmes."
+  },
+  {
+   "ref": "sante/recherche-sante",
+   "position": "Programmes de recherche indépendants sur l'impact sanitaire des toxiques, recherche sur les maladies féminines, pôle public européen sur les maladies émergentes ou négligées par le marché et meilleur dépistage des maladies rares."
+  },
+  {
+   "ref": "sante/regulation-pharma",
+   "position": "Renégocie le prix des médicaments les plus coûteux, en particulier les anticancéreux ; pôle public européen de recherche financé par une taxe sur les médicaments sous brevets."
+  },
+  {
+   "ref": "sante/sante-femmes-reproductive",
+   "position": "Accès égal, gratuit et effectif à la contraception et à l'IVG, PMA accessible y compris aux personnes trans, ROPA autorisée, recherche sur les maladies féminines, protections menstruelles remboursées et congé santé sexuelle et reproductive."
+  },
+  {
+   "ref": "sante/aide-medicale-etat",
+   "position": "Garantit l'accès à l'AME, l'étend à Mayotte et supprime les délais de carence pour les personnes exilées."
+  },
+  {
+   "ref": "sante/drogues",
+   "position": "Légalise et encadre le cannabis (distribution non lucrative), dépénalise l'usage et la détention de toutes les drogues, pérennise et étend la réduction des risques."
+  },
+  {
+   "ref": "sante/professions-sante",
+   "position": "Reconnaît les sages-femmes comme personnel médical."
+  },
+  {
+   "ref": "sante/handicap",
+   "position": "Sanctionne les refus de soins, renforce les CMP et l'attractivité de la psychiatrie."
+  },
+  {
+   "ref": "sante/economies-assurance-maladie",
+   "position": "Supprime le déficit de l'assurance maladie par une CSG progressive augmentée d'un point et renégocie le prix des médicaments les plus coûteux."
+  },
+  {
+   "ref": "sante/secteur-prive-financiarisation",
+   "position": "Interdit aux fonds d'investissement tout contrôle d'établissements de santé ou de crèches, conditionne le remboursement des cliniques privées à une permanence des soins sans sélection, contrôle les vacations privées à l'hôpital et autorise le public à reprendre des établissements privés nécessaires."
+  },
+  {
+   "ref": "sante/tabac-alcool",
+   "position": "Hausse des taxes sur alcool et tabac, fiscalité de l'alcool selon l'alcool pur, interdiction de sa publicité et de la vente de tabac aux personnes nées à partir de 2014."
+  },
+  {
+   "ref": "sante/violences-enfance",
+   "position": "Centres d'urgence 24h/24 pour violences sexuelles avec guichet unique, repérage systématique des violences sexuelles faites aux enfants, obligation de signalement clarifiée et centre de santé pour enfants placés."
+  },
+  {
+   "ref": "sante/outre-mer",
+   "position": "Dépollution et indemnisation (chlordécone, mercure en Guyane, essais nucléaires en Polynésie), plan contre les sargasses, application de la loi Lurel et extension de l'AME à Mayotte."
+  },
+  {
+   "ref": "sante/sante-trans-intersexes",
+   "position": "Plan pluriannuel pour la santé des personnes trans avec meilleur accès aux soins de transition, accès des mineurs aux traitements selon les recommandations scientifiques et interdiction des mutilations des personnes intersexes hors danger vital."
+  },
+  {
+   "ref": "sante/fin-de-vie",
+   "position": "Adopte les deux lois sur la fin de vie : accès universel aux soins palliatifs et légalisation de l'aide active à mourir ; accompagnement du deuil."
+  },
+  {
+   "ref": "sante/discriminations-soins",
+   "position": "Lutte contre le racisme structurel en santé : formation aux biais racistes, mesure des inégalités selon les origines ; garantit les droits des travailleurs du sexe."
+  },
+  {
+   "ref": "sante/sante-mondiale",
+   "position": "Au niveau européen, réforme du financement de la santé mondiale vers la couverture universelle, 0,1 % de la taxe sur les transactions financières au Fonds mondial, taxe sur les boissons sucrées contre la malnutrition infantile et santé sexuelle et reproductive dans la politique extérieure."
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "unite": "egger-solution-democratique/ecole",
+ "a_examiner": [
+  {
+   "ref": "ecole/pilotage",
+   "position": "Améliorer les instruments d'évaluation : collecte et transparence des données, comparaisons internationales fiables."
+  },
+  {
+   "ref": "ecole/autonomie-gouvernance",
+   "position": "Faire de l'éducation un thème prioritaire de la consultation des élus locaux pour répartir efficacement les responsabilités entre territoires."
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+L'élément a011 est vérifié, avec le verdict « approximatif ». Le validateur final donne zéro erreur. Je n'ai trouvé aucune incohérence, donc je n'ai pas créé de dernier fichier.
+
+- **Ce qui est confirmé :** l'Insee (Insee Analyses n° 90, clients de La Banque Postale, août 2023) indique que 34 % des ménages connaissent un découvert en août 2023. Parmi les ménages à revenu régulier, 31 % des moins aisés sont à découvert la veille de la paie, contre 23 % des plus aisés.
+- **Ce qui limite le verdict :**
+  - Les données portent sur l'ensemble des ménages d'une seule banque, pas sur les ouvriers, employés, aides-soignants, livreurs et agriculteurs.
+  - Que le salaire « reconnaisse » le travail est un jugement, qu'aucun indicateur officiel ne mesure.
+  - La page Insee sur les salaires 2023 par catégorie a renvoyé une erreur serveur, donc je n'ai pas pu en tirer un extrait.
+- **Source du candidat :** aucune n'est citée, d'où « absente ».
+
+Le fichier est `verification/faits/_travail/bouamrane-ps-dissident/travail-salaires/f01.jsonl`.
+
+Sources : [Insee Analyses n° 90](https://www.insee.fr/fr/statistiques/7721885).
+
+TERMINÉ 1 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/bouamrane-ps-dissident/travail-salaires: 1/1 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

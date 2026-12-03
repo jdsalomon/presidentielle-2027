@@ -1,0 +1,20 @@
+Le validateur passe sans erreur : les 72 éléments sont vérifiés et 11 incohérences ou omissions sont consignées dans `f08.jsonl`. Le dossier est `verification/faits/_travail/retailleau-les-republicains/travail-salaires/` (fichiers f01 à f08).
+
+**Limites de la vérification**
+- Plusieurs pages officielles n'ont pas pu être ouvertes : Urssaf, OCDE, Bocconi (403), ministère du Travail, Dares (page de vérification de sécurité). Pour ces sources, j'ai repris les extraits de résultats de recherche ou de sites secondaires. Les lignes concernées le signalent dans leur explication.
+- Les notes techniques « Refonder le Code du travail » et « Formation professionnelle » sont restées introuvables. Elles sont classées `invérifiable`, tout comme le coût budgétaire du statut de co-entrepreneur.
+- Les recalculs reposent sur la masse salariale Urssaf (environ 760 Md€ par an) et les données Dares. Ce sont des ordres de grandeur, pas des chiffrages indépendants.
+
+**Constats principaux**
+- **Durée du travail :** les 1 664 h, les 1 784 h européennes et l'écart de trois semaines avec l'Allemagne sont exacts (Rexecode, 2024). Ils ne valent que pour les salariés à temps complet. Tous salariés confondus, la France fait 1 545 h contre 1 518 h en Allemagne, d'où le verdict `trompeur` sur « trois ans de moins sur une vie ».
+- **Calcul faux :** 500 € + 2 800 € font 3 300 €, pas « au moins 3 500 € ». La page « 30 milliards » écrit 3 000 € au lieu de 2 800 €.
+- **Coût du travail :** « jusqu'à 35 % » contredit les 15 % de la même mesure seniors. Avec l'exemple du candidat (2 700 € de brut pour 3 650 € de coût), la baisse est de 26 %, pas de 35 %.
+- **Neutralité budgétaire du seuil zéro cotisation :** les recettes des 16 heures nouvelles sont estimées à environ 1,8 Md€, contre au moins 4,3 Md€ restitués aux entreprises. La fiche retient 10 Md€ et le livret près de 11 Md€ pour le même seuil.
+- **Travail dissimulé :** 1,6 Md€ est le montant redressé en 2024, pas le montant encaissé. Encaisser la moitié donnerait 0,8 Md€.
+- **Formation :** les 6 Md€ d'économies sur la formation sont comptés dans la réduction du déficit, puis réutilisés pour financer le volet IA.
+- **Chômage des jeunes :** « 19 % aujourd'hui » correspond à l'été 2025. Le dernier chiffre Insee (T3 2026) est de 21,0 %.
+- **Financement des 30 Md€ :** la fourchette de 28,5 à 31,7 Md€ est incompatible avec « au moins 30 ». La répartition des lignes diffère aussi entre les fiches 8 et 14.
+
+TERMINÉ 72 éléments vérifiés, 11 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/retailleau-les-republicains/travail-salaires: 72/72 éléments vérifiés, 11 incohérence(s), 0 erreur(s)

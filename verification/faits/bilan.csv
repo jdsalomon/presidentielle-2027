@@ -1,0 +1,34 @@
+candidat,bloc,dossier,unites_verifiees,unites,couverture_priorite_pct,elements_verifies,faux,trompeur,sous-estime,surestime,approximatif,exact,invérifiable,sources_citees_verifiees,sources_deformees_ou_introuvables,erreurs_de_calcul,incoherences,omissions,verdicts_preuve_officielle_pct,extraits_retrouves,extraits_absents,extraits_non_controles
+Marine Le Pen,5-extreme-droite,le-pen-rn,24,24,100,168,4,9,5,12,76,24,38,18,9,4,23,19,86,213,3,25
+Jean-Luc Mélenchon,1-extreme-gauche,melenchon-lfi,26,26,100,338,10,21,8,13,192,51,43,47,23,1,21,23,86,507,22,46
+Édouard Philippe,3-centre,philippe-horizons,22,22,100,107,0,2,0,2,58,21,24,1,1,1,13,14,81,152,2,12
+Raphaël Glucksmann,2-gauche,glucksmann-place-publique-ps,24,24,100,86,3,3,0,0,50,5,25,4,4,0,13,18,84,119,4,18
+Gabriel Attal,3-centre,attal-renaissance,22,22,100,252,5,9,0,4,140,42,52,37,16,1,31,19,70,290,8,47
+David Lisnard,4-droite,lisnard-nouvelle-energie,24,24,100,274,7,17,0,0,130,18,102,24,11,1,27,24,69,272,19,26
+Bruno Retailleau,4-droite,retailleau-les-republicains,25,25,100,1128,13,37,10,49,558,103,358,248,144,42,93,21,79,978,98,140
+Marine Tondelier,2-gauche,tondelier-les-ecologistes,16,23,95,95,4,7,0,0,47,11,26,10,6,0,2,6,65,112,2,7
+Éric Zemmour,5-extreme-droite,zemmour-reconquete,11,17,94,57,2,3,0,9,30,3,10,1,1,2,13,5,85,85,0,3
+Nicolas Dupont-Aignan,4-droite,dupont-aignan-debout-la-france,16,23,94,171,6,10,2,17,93,14,29,12,7,5,34,14,77,190,15,15
+Fabien Roussel,2-gauche,roussel-pcf,15,23,93,306,9,16,1,0,168,31,81,57,34,1,23,12,64,272,19,26
+Dominique de Villepin,6-divers,villepin-la-france-humaniste,26,26,100,179,1,2,2,0,90,19,65,8,5,0,18,16,61,168,12,11
+Natacha Polony,6-divers,polony-nous-sommes-la-france,8,11,93,12,0,0,0,0,7,2,3,0,0,0,0,0,67,20,0,0
+Nathalie Arthaud,1-extreme-gauche,arthaud-lutte-ouvriere,6,16,73,35,0,5,0,0,16,2,12,1,1,0,4,2,70,50,1,4
+Antoine Mikolajczak,2-gauche,mikolajczak-equinoxe,5,26,46,93,0,1,1,0,58,21,12,59,27,3,18,3,47,76,15,12
+François Asselineau,6-divers,asselineau-upr,6,25,57,42,2,5,0,5,16,1,13,2,2,0,7,7,59,48,0,1
+Olivier Becht,3-centre,becht-sans-etiquette,5,25,51,46,3,1,2,2,23,1,14,1,1,1,11,8,69,52,1,5
+Serge Tinland,6-divers,tinland-republique-citoyenne,3,24,39,29,1,1,0,0,8,2,17,5,4,0,3,2,75,21,0,1
+François Ruffin,2-gauche,ruffin-debout,16,24,94,852,5,21,7,4,445,119,251,296,185,14,36,18,55,589,76,120
+Christian Collovati,6-divers,collovati-le-peuple-francais,18,18,100,50,1,1,1,13,22,3,9,1,0,0,11,10,85,60,2,7
+Anasse Kazib,1-extreme-gauche,kazib-revolution-permanente,6,22,64,32,2,4,0,1,16,2,7,6,4,0,3,3,64,37,0,2
+Jean-François Legendre,6-divers,legendre-a-nous-maintenant,5,19,59,37,3,6,1,0,14,4,9,2,2,1,5,2,89,43,0,1
+Bernard Cazeneuve,2-gauche,cazeneuve-la-convention,20,20,100,64,1,2,1,0,43,6,11,1,1,0,2,5,64,73,4,3
+Florian Philippot,5-extreme-droite,philippot-les-patriotes,5,20,49,10,0,2,0,1,6,0,1,0,0,1,8,4,89,15,0,1
+Juan Branco,6-divers,branco-les-ruches,4,19,57,17,0,1,0,0,14,0,2,0,0,0,2,1,73,21,0,0
+Mira Markovic,6-divers,markovic-parti-animaliste,3,14,51,37,0,0,0,0,17,9,11,19,8,0,2,1,31,25,0,3
+Jean Lassalle,6-divers,lassalle-resistons,4,13,63,19,0,2,0,0,10,1,6,0,0,0,2,3,69,23,0,1
+Erwan Rohou,6-divers,rohou-mei,1,14,41,3,0,0,0,0,1,0,2,0,0,0,0,0,100,3,0,0
+Selma Labib,1-extreme-gauche,labib-npa-revolutionnaires,2,10,61,10,0,1,0,0,4,1,4,0,0,0,1,1,100,15,0,1
+Karim Bouamrane,2-gauche,bouamrane-ps-dissident,3,9,82,3,0,0,0,0,1,2,0,0,0,0,0,0,100,4,0,0
+Delphine Batho,2-gauche,batho-generation-ecologie,2,11,48,4,0,0,0,0,4,0,0,0,0,0,0,0,25,4,0,0
+Clara Egger,6-divers,egger-solution-democratique,2,8,51,3,0,0,0,0,2,1,0,1,0,0,0,0,100,4,0,2
+Benoît Mathieu,6-divers,mathieu-sans-etiquette,2,3,85,2,0,0,0,0,2,0,0,1,1,0,1,1,100,4,0,0

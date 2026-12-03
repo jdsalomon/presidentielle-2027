@@ -1,0 +1,19 @@
+Les deux éléments sont vérifiés et le validateur indique 0 erreur. Les lignes sont dans `verification/faits/_travail/melenchon-lfi/budget/f01.jsonl`.
+
+**a009 et a010 : verdict « surestime », calcul « juste »**
+- **Calcul interne.** Les additions tiennent : 106,4 Md€ de recettes, 81,7 Md€ de dépenses, 24,7 Md€ d'écart.
+- **Estimations tierces.** La taxe Zucman est chiffrée 10 Md€ (15 annoncés) et les successions 12,5 Md€ (20 annoncés) par Trajectoires France. Le point d'indice +10 % est annoncé à 17 Md€, alors que Bercy retient 2,4 Md€ par point, soit environ 24 Md€ en extrapolation linéaire (un calcul à moi, pas un chiffre publié). Avec ces écarts, l'ajustement tomberait autour de 5 Md€ au lieu de 25.
+- **« Uniquement sur les plus riches ».** La formule est large : la liste inclut les niches fiscales et sociales (22 Md€), la CVAE, l'impôt sur les sociétés et la taxe sur les transactions financières.
+- **Les 100 Md€ du pôle public bancaire.** Ils ne sont pas dans les totaux, et je n'ai trouvé aucun chiffrage tiers.
+
+**Incohérences et omissions signalées : 4**
+- Le « uniquement sur les plus riches » contredit la liste des recettes.
+- L'indexation et la hausse de 10 % des pensions, allocations et APL sont mélangées dans un même montant de 8 Md€, et le point d'indice à 17 Md€ paraît bas face au chiffre de Bercy.
+- Omission : le SMIC à 1 700 € net, la pension minimale au niveau du SMIC, la retraite à 60 ans et le blocage du prix du carburant sont absents du bilan.
+- Les 10 Md€ « dès 2026 » sont rangés dans la loi de finances 2027, sans préciser la part qui pèse sur le budget de l'État.
+
+Limites : je n'ai ouvert ni le PLF 2027 ni la note de l'OFCE ou de l'IPP sur la taxe Zucman. Mes sources sont l'Insee, Acteurs Publics et Trajectoires France, dont l'extrait est une citation courte et non la phrase complète. Les écarts sur Zucman, les successions et l'ajustement reposent sur un seul chiffrage tiers, non institutionnel, tout comme l'estimation « environ 5 Md€ ».
+
+TERMINÉ 2 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/melenchon-lfi/budget: 2/2 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

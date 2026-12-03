@@ -1,0 +1,37 @@
+{
+ "unite": "retailleau-les-republicains/protection-sociale",
+ "a_chiffrer": [
+  {
+   "ref": "retailleau-les-republicains-053",
+   "texte": "[retailleau-les-republicains-053] Certifier l'identité à l'entrée de chaque dispositif ; fusionner la carte Vitale biométrique avec le titre de séjour | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/fiches-comptes-publics-2026-10.md, p. 12 (https://www.avecretailleau.fr/api/media/file/20261011_Fiches_presse_comptes_publics_mise_en_page%20(1).pdf) ; corpus/4-droite/retailleau-les-republicains/mesures/reduire-les-aides-sociales-accessibles-aux-etrangers.md (https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers)"
+  },
+  {
+   "ref": "retailleau-les-republicains-089",
+   "texte": "[retailleau-les-republicains-089] Procéder à une revue des aides sociales afin d'en renforcer les conditions d'attribution — En complément du Compte social unique. | incidence estimée : economie | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-01-competitivite-pouvoir-d-achat.md, p. 8 (https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-341",
+   "texte": "[retailleau-les-republicains-341] Plafonner à dix-huit mois la durée d'hébergement d'urgence — Pour que le dispositif reste un filet de sécurité temporaire, non une solution de substitution au logement de droit commun. | chiffres donnés : dix-huit mois durée maximale (duree) | incidence estimée : economie | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-05-logement.md, p. 44 (https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-358",
+   "texte": "[retailleau-les-republicains-358] Suspendre les indemnités en cas de refus d'une offre correspondant aux qualifications acquises lors d'une reconversion — « L'exigence est la contrepartie de la protection. » | incidence estimée : economie | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-07-intelligence-artificielle.md, p. 13 (https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-477",
+   "texte": "[retailleau-les-republicains-477] Créer des places d'établissements conçus pour les enfants handicapés pour qui la classe ordinaire à temps plein est une épreuve, en priorité là où des familles envoient leur enfant en Belgique faute de solution en France — Avec des professionnels formés et un projet qui fait progresser l'enfant. | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-09-ecole.md, p. 29 (https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-573",
+   "texte": "[retailleau-les-republicains-573] Suspendre les indemnités en cas de refus d'une offre de reconversion correspondant aux qualifications acquises, en s'appuyant sur les préparations opérationnelles à l'emploi et les transitions collectives — « L'exigence est la contrepartie de la protection. » | incidence estimée : economie | où : corpus/4-droite/retailleau-les-republicains/mesures/former-des-millions-d-actifs-a-l-ia-en-deux-ans.md (https://www.avecretailleau.fr/projet/mesure/former-des-millions-d-actifs-a-l-ia-en-deux-ans)"
+  },
+  {
+   "ref": "retailleau-les-republicains-624",
+   "texte": "[retailleau-les-republicains-624] Porter la période minimale de rechargement des droits à neuf ou douze mois | chiffres donnés : neuf ou douze mois (duree) | incidence estimée : economie | où : corpus/4-droite/retailleau-les-republicains/mesures/reduire-les-durees-et-plafonner-les-allocations-chomage.md (https://www.avecretailleau.fr/projet/mesure/reduire-les-durees-et-plafonner-les-allocations-chomage)"
+  },
+  {
+   "ref": "retailleau-les-republicains-037",
+   "texte": "[retailleau-les-republicains-037] Suspendre l'indemnisation au troisième refus d'une offre raisonnable | chiffres donnés : 3 refus (cible) | incidence estimée : economie | où : corpus/4-droite/retailleau-les-republicains/fiches-comptes-publics-2026-10.md, p. 10 (https://www.avecretailleau.fr/api/media/file/20261011_Fiches_presse_comptes_publics_mise_en_page%20(1).pdf) ; corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-01-competitivite-pouvoir-d-achat.md, p. 32 (https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf) | CHIFFRAGE PARTIEL du candidat : Enveloppe d'ensemble de l'assurance chômage (12,5 à 15,7 Md€ par an, ou 14 Md€ en 2032), dont les lignes détaillées sont les règles de juin 2024, les ruptures conventionnelles, les frontaliers et l'alternance emploi-chômage. — À CHIFFRER ICI, SEULEMENT CETTE PARTIE : La suspension de l'indemnisation au troisième refus d'une offre raisonnable n'est pas dans les lignes détaillées de l'enveloppe et n'a pas de chiffrage propre."
+  }
+ ]
+}

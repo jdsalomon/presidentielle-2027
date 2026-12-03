@@ -1,0 +1,22 @@
+Les 22 éléments du thème « santé » de François Ruffin sont vérifiés et le validateur passe sans erreur. Il indique 22/22 éléments, 1 incohérence et 0 erreur. Les lignes sont dans `f01.jsonl`, `f02.jsonl` et `f03.jsonl`, sous `verification/faits/_travail/ruffin-debout/sante/`.
+
+**Répartition des verdicts**
+- **exact (1)** : a121, les pesticides retrouvés chez 72 enfants.
+- **approximatif (16)** : a077, a078, a339, a350, a351, a352, a429, a572, a598, a599, a600, a692, a693, a694, a695 et a813.
+- **surestime (1)** : a696. Les 2 à 6 Md€ annoncés pèsent 15 à 46 % des 13 Md€ de dépenses des secteurs concernés. L'Assurance Maladie ne présente pas de tels montants dans le communiqué lu.
+- **invérifiable (4)** : a348, a349, a412 et a581. Pour a348 (4 000 postes de chercheurs) et a349 (sites fermés), les sources divergent trop entre le Sénat, Sanofi et les syndicats. Pour a581 (étudiants), le chiffre du baromètre Cop1 est resté introuvable.
+
+**Points qui pèsent sur les verdicts**
+- **a352 (dividendes Sanofi)** : la hausse de 5 % est exacte (4,12 € contre 3,92 € par action). Le total de 5,5 Md€ dépasse mon calcul d'environ 4,9 à 5,0 Md€.
+- **a599 (Drees)** : la citation est fidèle, mais elle porte sur les hospitalisations pour gestes auto-infligés, pas sur toute la santé mentale.
+- **a813 (« Mon soutien psy »)** : les 12 séances et les 60 % sont exacts. L'orientation par un médecin n'est plus requise depuis juin 2024.
+
+**Incohérence relevée (a675, a676, a790)** : la borne basse du chiffrage d'ensemble s'additionne (22 + 26 = 48 Md€). La borne haute ne s'additionne pas : 22 + 44,5 = 66,5 Md€, pas 62 Md€.
+
+**Limites de la vérification**
+- Plusieurs PDF (CAE, Cour des comptes, FHF) étaient illisibles. Pour a600 et pour a692 à a695, je me suis appuyé sur des résumés de recherche, et certains extraits recopiés sont des titres ou des mentions génériques. Un relecteur devrait rouvrir ces sources.
+- Les chiffres Sanofi de 2019 et de 2026 reposent sur un nombre d'actions que je n'ai pas relu dans un document officiel.
+
+TERMINÉ 22 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/ruffin-debout/sante: 22/22 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

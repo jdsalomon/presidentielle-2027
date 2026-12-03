@@ -1,0 +1,65 @@
+{
+ "unite": "becht-sans-etiquette/energie-climat",
+ "a_examiner": [
+  {
+   "ref": "energie-climat/mix-sortie-fossiles",
+   "position": "Production de masse de carburants de synthèse pour remplacer kérosène, fioul, essence et diesel, sur 20 ans, avec un fort développement nucléaire et renouvelable."
+  },
+  {
+   "ref": "energie-climat/financement-transition",
+   "position": "Plan national de 30 Md€ pour protéger les Français du changement climatique, en financement public et privé."
+  },
+  {
+   "ref": "energie-climat/planification-trajectoire",
+   "position": "Atteindre la neutralité carbone dès 2045, cinq ans avant l'échéance de l'accord de Paris."
+  },
+  {
+   "ref": "energie-climat/chaleur-batiments-villes",
+   "position": "Exiger que tout logement nouveau résiste aux fortes chaleurs, aux vents violents et aux pluies diluviennes."
+  },
+  {
+   "ref": "energie-climat/marche-europeen-energie",
+   "position": "Confier à la Confédération cinq compétences, dont l'énergie et ses réserves stratégiques."
+  },
+  {
+   "ref": "energie-climat/fret-rail-mobilites",
+   "position": "Projet France Bleu Océan : concevoir en 10 ans des navires rapides et sans pollution construits en outre-mer."
+  },
+  {
+   "ref": "energie-climat/commerce-carbone-frontieres",
+   "position": "Taxe environnementale et sociale aux frontières de la Confédération, par bonus-malus."
+  },
+  {
+   "ref": "energie-climat/assurance-indemnisation",
+   "position": "Réformer l'indemnisation des aléas climatiques en agriculture."
+  },
+  {
+   "ref": "energie-climat/incendies-securite-civile",
+   "position": "Davantage de moyens pour les pompiers, Canadairs, hélicoptères bombardiers d'eau et camions déployables contre les méga-incendies."
+  },
+  {
+   "ref": "energie-climat/eau-agriculture",
+   "position": "Réformer l'indemnisation des aléas climatiques en agriculture."
+  },
+  {
+   "ref": "energie-climat/adaptation-gouvernance",
+   "position": "Plan national de 30 Md€ pour protéger les Français du changement climatique (eau, vents, canicules, feux), en financement public et privé."
+  },
+  {
+   "ref": "energie-climat/diplomatie-climat",
+   "position": "Stratégie indo-pacifique pour de nouveaux partenariats technologiques et énergétiques et communauté des énergies nouvelles au sein du Conseil de l'Europe."
+  },
+  {
+   "ref": "energie-climat/outre-mer",
+   "position": "Programme sur 20 ans pour l'indépendance énergétique de chaque territoire d'outre-mer (énergie décarbonée), Pacte des Territoires avec protection face aux risques, navires propres France Bleu Océan."
+  },
+  {
+   "ref": "energie-climat/hydrogene-captage",
+   "position": "Production de masse de carburants de synthèse (hydrogène par électrolyse et carbone capté) pour remplacer kérosène, fioul, essence et diesel, sur 20 ans."
+  },
+  {
+   "ref": "energie-climat/mines-matieres",
+   "position": "Rouvrir le sous-sol avec une « mine verte » au délai d'ouverture ramené à 2 ans (lithium cité)."
+  }
+ ]
+}

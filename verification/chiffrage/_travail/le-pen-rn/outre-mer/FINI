@@ -1,0 +1,12 @@
+Les deux lignes sont dans `verification/chiffrage/_travail/le-pen-rn/outre-mer/e01.jsonl`. Le validateur complet passe avec 0 erreur.
+
+- **le-pen-rn-044 (Ministère d'État de la Mer et de l'Outre-mer) : inestimable.** Le programme de 2024 ne donne que des intitulés, sans montant ni périmètre. Le candidat chiffre déjà l'octroi de mer (0,5 Md€, le-pen-rn-186) et la hausse de la mission Outre-mer (0,7 Md€, le-pen-rn-202), donc je ne les ai pas recomptés. Il n'y a donc aucune source de vérification, et la confiance est « faible ».
+- **le-pen-rn-126 (pérenniser la défiscalisation outre-mer) : perte de recettes de 0,3 à 0,7 Md€ par an, calcul, confiance faible.**
+  - Le bas de la fourchette est l'économie de 300 M€ pour 2028 que le projet de loi de finances 2026 attendait de la réforme de l'article 7. Elle est perdue si les dispositifs sont maintenus tels quels.
+  - Le haut est environ 0,7 Md€, le coût annuel moyen des dispositifs d'investissement productif depuis 2017 selon un rapport de l'IGF de 2023. Je n'ai pas pu ouvrir ce rapport : la page redirigeait vers l'accueil du site. Ce chiffre vient d'un résultat de recherche et n'a pas d'extrait recopié, donc seules les deux citations du Sénat figurent dans `sources_verification`.
+  - Le contexte est de 5,1 Md€ de dépenses fiscales outre-mer en 2026 (4,7 Md€ + 0,37 Md€, rapport du Sénat).
+  - Le montant est mesuré par rapport à une extinction ou à une réduction des dispositifs. La loi actuelle les maintient jusqu'en 2029. Le 0,1 Md€ déjà chiffré par le candidat (le-pen-rn-196) est inclus dans la fourchette et ne doit pas s'y ajouter.
+
+TERMINÉ 2 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/le-pen-rn/outre-mer: 2/2 mesures chiffrées, 0 erreur(s)

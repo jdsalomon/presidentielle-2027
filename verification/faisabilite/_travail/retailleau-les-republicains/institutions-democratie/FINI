@@ -1,0 +1,18 @@
+Les 12 positions sont examinées et le validateur ne signale aucune erreur. Les fichiers sont `p01.jsonl` (8 positions) et `p02.jsonl` (4 positions), dans `verification/faisabilite/_travail/retailleau-les-republicains/institutions-democratie/`.
+
+Quelques extraits ne viennent pas d'une page ouverte directement. Voici lesquels :
+- **Pages refusées ou illisibles :** l'arrêt M. c. Allemagne (PDF illisible), l'étude SSRN sur le frein à l'endettement allemand (403) et la page de l'OCDE sur le collège néerlandais de contrôle de la charge réglementaire (403). Leurs extraits viennent des résumés du moteur de recherche, et la ligne le signale chaque fois.
+- **Textes non ouverts :** le texte de l'arrêt C-368/20 sur la durée des contrôles aux frontières, la décision du Conseil constitutionnel sur la majorité pénale à quinze ans, les peines planchers et l'arrêt C-758/24 sur l'Albanie. Les lignes les signalent comme « non vérifié » ou « à vérifier ».
+- **Pas d'extrait mot pour mot :** l'outil de lecture ne restituait que des extraits de moins de 125 caractères ou des résumés. Quelques passages entre guillemets sont donc des résumés de page, indiqués « résumé » dans l'extrait.
+
+Principaux verdicts :
+- **Bloqué en l'état :** l'immigration, parce que la décision 2024-6 RIP a jugé disproportionnée une condition de cinq ans de séjour pour les prestations. Le droit européen est aussi bloqué, par la primauté telle que l'applique l'arrêt C-448/23.
+- **Sous conditions :** le RIP, le référendum élargi, les inscriptions constitutionnelles, la règle d'or et le dernier mot après censure passent tous par une révision selon l'article 89.
+- **Incertain :** les lois-cadres avec la sanction « pas de loi-cadre, pas de budget », les compétences locales et l'autorité de simplification dotée d'un veto.
+- **Points de vigilance :**
+  - le projet de règle d'or de 2011 ne peut pas être soumis « immédiatement » au référendum, car les deux assemblées doivent d'abord le voter en termes identiques ;
+  - le modèle néerlandais cité par le programme est consultatif, sans veto.
+
+TERMINÉ 12 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/retailleau-les-republicains/institutions-democratie: 12/12 positions examinées, 0 erreur(s)

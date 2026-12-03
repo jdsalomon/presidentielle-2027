@@ -1,0 +1,105 @@
+{
+ "unite": "ruffin-debout/logement",
+ "a_examiner": [
+  {
+   "ref": "logement/renovation-energetique-aides",
+   "position": "Budget de rénovation multiplié par 4 (15 Md€/an), 1 million de rénovations par an dont 600 000 d'ampleur, CEE versés à l'Anah, aide unique, accompagnement indépendant, éco-PTZ pour tous, fin des passoires en 2032."
+  },
+  {
+   "ref": "logement/logement-social-production",
+   "position": "Produire 200 000 logements publics par an, dont 40 000 pour jeunes et étudiants, dans un million de logements à loyer réduit en 5 ans ; doubler les soutiens aux bailleurs (+2 à 3 Md€/an) et relancer le très social (PLAI)."
+  },
+  {
+   "ref": "logement/fiscalite-immobiliere",
+   "position": "Supprimer l'abattement sur les plus-values (3 Md€/an), les abattements et amortissements des multipropriétaires, imposer davantage les meublés touristiques (40 à 70 %) et alléger les locations pérennes abordables, taxe progressive sur les résidences secondaires."
+  },
+  {
+   "ref": "logement/logements-vacants",
+   "position": "60 000 puis 80 000 réhabilitations de vacants par an, rachat accéléré des biens abandonnés, expropriation facilitée en cas de refus de vendre ou réhabiliter ; 50 000 logements vacants remobilisés par an."
+  },
+  {
+   "ref": "logement/sans-abrisme-hebergement",
+   "position": "Nouveau plan quinquennal privilégiant le logement à l'hébergement, 8 000 places d'urgence en plus par an en zones tendues, transformation en logements accompagnés et logements très sociaux avec seuil d'attribution aux sans-abri."
+  },
+  {
+   "ref": "logement/encadrement-loyers",
+   "position": "Étendre l'encadrement à toutes les agglomérations puis à tout le territoire, encadrer les compléments de loyer, observatoires locaux, police du logement, sanctions au moins deux fois supérieures aux gains illégaux et registre des loyers."
+  },
+  {
+   "ref": "logement/normes-materiaux-filiere",
+   "position": "Simplifier les certifications (RGE) : temps de formation pris en charge et formations plus pratiques."
+  },
+  {
+   "ref": "logement/foncier",
+   "position": "Renforcer fortement les EPF avec plus de moyens et une couverture nationale, et mieux encadrer les plus-values foncières."
+  },
+  {
+   "ref": "logement/expulsions-squat-impayes",
+   "position": "Abroger la loi Kasbarian-Bergé et revenir à la prévention des expulsions, qui serait financée."
+  },
+  {
+   "ref": "logement/zan-etalement-densification",
+   "position": "Réduire en priorité les opérations très peu denses, promouvoir un urbanisme circulaire (bâti existant, friches, densification douce) et créer une dotation « transition écologique » pour les collectivités."
+  },
+  {
+   "ref": "logement/logement-jeunes-etudiants",
+   "position": "200 000 places d'ici 2032 à prix encadrés (150 000 étudiantes et 50 000 jeunes actifs), 40 000 logements publics par an pour jeunes, investissement de 8 à 12 Md€ sur 5 ans, rééquilibrage territorial des formations et complément logement des bourses."
+  },
+  {
+   "ref": "logement/meubles-touristiques",
+   "position": "Quotas locaux de résidences secondaires, imposition des meublés touristiques au moins doublée (40 à 70 %), mêmes obligations que les locations ordinaires, taxe progressive sur résidences secondaires, police du logement."
+  },
+  {
+   "ref": "logement/adaptation-chaleur",
+   "position": "Intégrer la chaleur à la précarité énergétique, aider aux protections solaires dans MaPrimeRénov', installer gratuitement des protections chez les plus vulnérables et élargir les travaux d'office aux risques de chaleur."
+  },
+  {
+   "ref": "logement/construction-volume",
+   "position": "Vise environ 500 000 nouveaux logements par an, dont plus de 400 000 abordables : 150 000 en accession, 50 000 logements vacants ou occasionnels remobilisés et 150 000 neufs sur friches."
+  },
+  {
+   "ref": "logement/aides-personnelles-logement",
+   "position": "Décomposer les bourses en socle (max 500 €) et complément logement pour les non-cohabitants (jusqu'à 300 € en Crous, 600 € à Paris dans le privé)."
+  },
+  {
+   "ref": "logement/passoires-dpe",
+   "position": "Mettre fin aux passoires thermiques d'ici 2032 par un plan d'investissement, et appliquer aux meublés touristiques les mêmes obligations (dont l'interdiction de louer les passoires)."
+  },
+  {
+   "ref": "logement/urbanisme-procedures",
+   "position": "Développer l'ingénierie locale d'urbanisme-architecture, promouvoir l'autopromotion accompagnée et réduire les stationnements obligatoires."
+  },
+  {
+   "ref": "logement/logement-seniors",
+   "position": "25 000 nouvelles places par an en résidences autonomie, habitat inclusif et partagé, nouvelles places d'Ehpad en zones tendues et diffusion des travaux d'adaptation du domicile."
+  },
+  {
+   "ref": "logement/accession-propriete",
+   "position": "Doubler les montants du PTZ (de 60 000 à 120 000 € en moyenne), y compris pour les bénéficiaires en cours, prêt public de second ressort, OFS-BRS à ciblage social, 150 000 logements en accession par an."
+  },
+  {
+   "ref": "logement/financement-epargne-credit",
+   "position": "Sur-cotisation au 1 % patronal pour les entreprises employant des travailleurs essentiels, fin du seuil de 10 salariés et priorité à ces travailleurs."
+  },
+  {
+   "ref": "logement/accessibilite-handicap",
+   "position": "Diffuser plus largement les travaux d'adaptation à l'autonomie ou au handicap, aujourd'hui limités à moins de 40 000 logements par an."
+  },
+  {
+   "ref": "logement/habitat-indigne-controle",
+   "position": "Police intercommunale du logement avec moyens socles garantis par l'État (75 % du besoin), travaux d'office systématisés, mesures spécifiques en Guyane et à Mayotte."
+  },
+  {
+   "ref": "logement/logement-salaries-agents",
+   "position": "Sur-cotisation au 1 % patronal pour les entreprises employant des travailleurs essentiels aux horaires atypiques, fin du seuil de 10 salariés, priorité aux travailleurs essentiels et contingent de logements pour les néotitulaires en zone tendue."
+  },
+  {
+   "ref": "logement/risques-climatiques",
+   "position": "Réduire l'exposition aux risques climatiques par l'aménagement et l'urbanisme (inondations, argiles, érosion, incendies) et généraliser le dispositif MIRAPI."
+  },
+  {
+   "ref": "logement/habitat-alternatif-partage",
+   "position": "Définir clairement l'habitat partagé dans le droit puis financer l'offre accessible via les bailleurs sociaux et directement vers les publics ciblés."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "examinees": [
+  "dupont-aignan-debout-la-france-065",
+  "dupont-aignan-debout-la-france-066",
+  "dupont-aignan-debout-la-france-067",
+  "dupont-aignan-debout-la-france-068",
+  "dupont-aignan-debout-la-france-301"
+ ],
+ "partiels": [
+  {
+   "ref": "dupont-aignan-debout-la-france-301",
+   "couverture": "partielle",
+   "couvert": "Prélèvement jusqu'à 25 % de la rémunération des détenus qui travaillent, pour participer aux frais fixes d'incarcération. Le chiffrage est exprimé en taux, sans montant en euros.",
+   "non_couvert": "La retenue équivalente sur les avoirs ou indemnités des détenus sans activité, que la mesure prévoit aussi et que le chiffrage ne mentionne pas."
+  }
+ ]
+}

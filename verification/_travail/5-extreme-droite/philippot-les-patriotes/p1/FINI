@@ -1,0 +1,11 @@
+TERMINÉ 73 affirmations, 10 chiffrages
+
+Le validateur donne 0 erreur sur les trois fichiers : `a01.jsonl`, `a02.jsonl` et `b01.jsonl`.
+
+- **Source citée :** le document ne renvoie nulle part à une source précise pour ses chiffres, sauf la mention générique du « Pôle d'Expertise des Patriotes ». Toutes les `source_citee` sont donc à `null`. Ce renvoi générique n'est relevé qu'ici, comme la consigne le demande.
+- **Tableau des économies et recettes (page 9) :** l'OCR du tableau est abîmé et les notes de bas de page 1 à 7 sont absentes du texte. Pour le tableau, je me suis aidé de la somme des lignes : 74,8 Md€ est bien le total des recettes lues.
+  - **Lignes incertaines :** la ligne « 4,3 Md€ / an » (hausse de l'impôt sur les sociétés, calcul « 1% * 60Md€ ») et la ligne chômage (5 Md€, fourchette « 5-10 ») sont les moins sûres. Je l'ai signalé dans le champ `objet` de la ligne sur l'impôt sur les sociétés. Je n'ai pas rouvert le PDF pour les confirmer.
+  - **Lignes non reprises :** les chiffres du tableau déjà présents dans les mesures (économies de 15, 30, 10 et 5 Md€) ne sont pas répétés dans `b01.jsonl`.
+- **Affirmation `budget-global` :** `philippot-les-patriotes-a046` ne cite que les 60 Md€ d'économies et les 74,8 Md€ de recettes annoncés.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/5-extreme-droite/philippot-les-patriotes/p1: 73 affirmations, 10 chiffrages, 0 erreur(s)

@@ -1,0 +1,29 @@
+Les 15 éléments sont vérifiés et le validateur final ne signale aucune erreur. Quatre extraits n'ont pas pu être recopiés depuis la page elle-même. Ils sont signalés ci-dessous.
+
+| Verdict | Éléments |
+|---|---|
+| exact | a087, a155, a167 |
+| approximatif | a097, a125, a126, a141, a166, c033 |
+| trompeur | a143 |
+| invérifiable | a065, a086, a115, a124, a142 |
+
+- **a087 :** le Conseil constitutionnel a bien censuré les articles 4, 5, 6, 7, 12 et 15 le 19 juin 2025.
+- **a143 :** le taux de récidive légale pour viol est de 5,7 % sur 2019-2023, contre 9 % pour l'ensemble des crimes (Sénat, 2024). La phrase du candidat ne le dit pas.
+- **a166 :** « +50 % » correspond à environ +49 % en euros courants, mais seulement environ +33 % en euros constants. Les délais de la justice des mineurs ont par ailleurs baissé après la réforme de 2021.
+- **a097 :** une procédure administrative d'évacuation par le préfet existe déjà pour les résidences mobiles, avec un délai d'au moins 24 heures. L'affirmation ne vaut donc que pour une partie des occupations.
+- **c033 :** environ 447 magistrats exercent des fonctions d'application des peines (Ifrap, janvier 2023). Cela représente environ 15 % des 3 000 recrutements annoncés, et le programme ne chiffre rien.
+- **a142 :** les faits sur Lyhanna sont établis, mais la conclusion « l'État a failli » attend les conclusions de l'inspection ouverte.
+
+Trois points à connaître :
+- **Extraits non recopiés depuis la page :** la page d'Ouest-France (a167) et le site du ministère de l'Intérieur (a086) étaient inaccessibles, et deux PDF (budget de la justice) étaient illisibles. L'extrait de a167 est le titre de l'article, relevé dans les résultats de recherche. Les pages de a086 et a124 n'ont pas pu être ouvertes, donc ces deux éléments restent sans extrait.
+- **Source secondaire :** pour c033, je n'ai trouvé que l'Ifrap, qui reprend les chiffres clés du ministère.
+- **Fichiers :** j'ai déplacé a143 et a155 du premier fichier vers `f02.jsonl` pour respecter la limite de 10 éléments par fichier. Les incohérences sont dans `f03.jsonl`.
+
+Les 3 incohérences relevées :
+- **Omission de chiffrage :** les 3 000 recrutements et les postes libérés par la suppression du juge de l'application des peines ne sont pas chiffrés. Ils n'apparaissent pas non plus dans les 150 Md€ d'économies.
+- **Mesure déjà censurée :** la comparution immédiate des mineurs reprend un sujet que le Conseil constitutionnel a censuré. La page présente aussi la loi comme « interrompue par la dissolution de 2024 », alors qu'elle a été adoptée puis partiellement censurée en 2025.
+- **Campements :** l'expulsion est présentée comme dépendant de délais judiciaires et la facture comme payée par « la collectivité ». Or la voie administrative existe déjà, et les propriétaires privés supportent une partie des coûts.
+
+TERMINÉ 15 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/securite-justice: 15/15 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

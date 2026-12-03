@@ -1,0 +1,65 @@
+{
+ "unite": "philippot-les-patriotes/numerique-ia",
+ "a_examiner": [
+  {
+   "ref": "numerique-ia/ia-strategie",
+   "position": "Fait de la France une grande puissance de l'IA : recherche, entreprises, formation et capacités de calcul en France."
+  },
+  {
+   "ref": "numerique-ia/industrie-numerique",
+   "position": "Reconstruit une filière complète, du logiciel au matériel, dans une doctrine numérique patriote."
+  },
+  {
+   "ref": "numerique-ia/surveillance",
+   "position": "Refuse l'identité numérique européenne, perçue comme outil de contrôle de la population."
+  },
+  {
+   "ref": "numerique-ia/souverainete-cloud",
+   "position": "Nationalise les données sensibles en les hébergeant sur des serveurs publics ou contrôlés par l'ANSSI, sous application systématique de la loi française."
+  },
+  {
+   "ref": "numerique-ia/logiciels-libres",
+   "position": "Rend libre et auditable le code source des outils publics."
+  },
+  {
+   "ref": "numerique-ia/sante-numerique",
+   "position": "Protège strictement le secret médical, avec données décentralisées consultables seulement avec l'accord explicite du patient."
+  },
+  {
+   "ref": "numerique-ia/criminalite-en-ligne",
+   "position": "Renforce considérablement les moyens spécialisés de la police et de la justice contre la pédocriminalité et sa diffusion."
+  },
+  {
+   "ref": "numerique-ia/dependance-gafam",
+   "position": "Organise une sortie programmée des GAFAM en 3 ans, avec une doctrine numérique patriote, une filière complète et une loi plus un Commissariat à la souveraineté numérique."
+  },
+  {
+   "ref": "numerique-ia/ia-travail",
+   "position": "Mène une réflexion stratégique pour concilier le développement de l'IA avec l'emploi."
+  },
+  {
+   "ref": "numerique-ia/ia-formation",
+   "position": "Investit massivement dans la formation d'ingénieurs, développeurs et administrateurs systèmes (« citoyens-codeurs ») dès le lycée."
+  },
+  {
+   "ref": "numerique-ia/ia-education",
+   "position": "Fait de l'École un sanctuaire sans IA pour protéger les capacités cognitives des enfants."
+  },
+  {
+   "ref": "numerique-ia/donnees-perso",
+   "position": "Protège strictement le secret médical, avec données de santé décentralisées et consultables avec l'accord explicite du patient."
+  },
+  {
+   "ref": "numerique-ia/gouvernance-etat",
+   "position": "Adopte une loi pour la souveraineté numérique et crée un Commissariat à la souveraineté numérique."
+  },
+  {
+   "ref": "numerique-ia/neutralite-net",
+   "position": "Restaure la liberté d'expression en supprimant les lois qui la restreignent, avec critique du DSA."
+  },
+  {
+   "ref": "numerique-ia/monnaie-crypto",
+   "position": "Garantit l'argent liquide, refuse l'euro numérique et toute monnaie numérique de banque centrale, et soutient les cryptomonnaies."
+  }
+ ]
+}

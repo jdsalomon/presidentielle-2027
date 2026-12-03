@@ -1,0 +1,22 @@
+J'ai écrit les 9 lignes dans `e01.jsonl`, et le validateur passe à zéro erreur. Six mesures ont un montant ou un ordre de grandeur. Trois sont marquées inestimables, dont deux sont des doublons.
+
+| Réf. | Mesure | Résultat |
+|---|---|---|
+| 063 | Assumer le nucléaire | Inestimable. C'est une affirmation de principe, comptée en 064 (doublon). |
+| 064 | Renouveler le parc | 0,4 à 0,9 Md€ par an (calcul, confiance faible). C'est la bonification du prêt d'État de 60 % sur 72,8 Md€ de coût EPR2, soit environ 43,7 Md€ de prêt. Le prêt lui-même est une opération financière. |
+| 065 | Rationaliser les renouvelables | Économie de 0,4 à 1,5 Md€ par an (confiance faible). C'est 5 à 20 % de 7,3 Md€ de soutien en 2025 (Cour des comptes). |
+| 066 | Électrification des usages | Inestimable : le texte ne donne ni instrument ni public visé. |
+| 067 | Sortir des fossiles | Objectif global, non additionné : 33 Md€ par an, soit la moitié des 66 Md€ du rapport Pisani-Ferry et Mahfouz (via l'Institut Montaigne). |
+| 075 | Rénover les logements | 4 à 29 Md€ par an (confiance faible). C'est l'écart I4CE de 9 à 33 Md€ sur la rénovation des bâtiments, moins la part des écoles. |
+| 079 | Plan École-Climat-Solidarité | 3,5 à 5,0 Md€ par an (confiance moyenne), net d'EduRénov. Besoin de 4 à 5,2 Md€ par an (I4CE, AES, ministre Faure). |
+| 081 | Grands travaux | Inestimable, doublon de 079 : la relance territoriale n'a ni contenu ni enveloppe. |
+| 082 | DATAR du climat | Inestimable : aucun effectif ni coût sourcé. |
+
+- **Chiffre 72,8 Md€ non vérifié sur sa source :** je l'ai pris dans les résultats de recherche et dans le résumé de ma lecture de la page de la Banque des Territoires, qui ne le contient pas dans les extraits recopiés. Je n'ai pas ouvert le communiqué d'EDF de décembre 2025.
+- **Lecture directe impossible pour certaines sources :** les PDF de la Cour des comptes, d'I4CE et de Fipeco n'étaient pas lisibles.
+- **Sources de remplacement :** j'ai cité à la place leurs pages HTML ou des relais de presse.
+- **Extrait Cour des comptes plus ancien :** celui sur le financement des EPR date de 2020.
+
+TERMINÉ 9 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/cazeneuve-la-convention/energie-climat: 9/9 mesures chiffrées, 0 erreur(s)

@@ -1,0 +1,21 @@
+J'ai vérifié l'élément a022 sur le rachat des concessions autoroutières. Il est jugé **approximatif**, et le validateur ne signale aucune erreur.
+
+- **Coût du rachat :** le rapport du Sénat de septembre 2020 relève que le ministère de l'Économie évalue un rachat anticipé « entre 45 et 50 milliards d'euros ». Le coût conséquent est donc confirmé.
+- **« Sans plus-value » :** le Sénat juge « raisonnable d'aller au terme des concessions », ce qui appuie l'idée en partie. Il ne la formule pas ainsi.
+- **« Renégociation à partir de 2031 » :** c'est imprécis. Les concessions historiques arrivent à échéance entre 2031 et 2036, et les contrats ne prévoient pas de renégociation.
+- **Source :** le candidat n'en cite aucune.
+
+J'ai ajouté deux entrées dans `f02.jsonl`, sans source de vérification :
+
+- **Incohérence (a019 et a020) :** le budget donne 570 Md€ de dépenses par administration, mais des recettes chiffrées pour seulement deux impôts (152 Md€). Il n'y a aucun total ni solde, donc l'équilibre ne peut pas être vérifié.
+- **Omission (transports) :** le thème tient en une phrase, sans chiffrage ni ligne budgétaire. Le document prévoit aussi de développer les véhicules électriques tout en supprimant l'Ademe.
+
+Les deux extraits cités sont des fragments que l'outil de lecture a rapportés entre guillemets, pas des phrases lues directement sur la page. Je n'ai lu que les 100 000 premiers caractères du rapport du Sénat.
+
+Fichiers dans `verification/faits/_travail/collovati-le-peuple-francais/transports/` :
+- `f01.jsonl`
+- `f02.jsonl`
+
+TERMINÉ 1 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/collovati-le-peuple-francais/transports: 1/1 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

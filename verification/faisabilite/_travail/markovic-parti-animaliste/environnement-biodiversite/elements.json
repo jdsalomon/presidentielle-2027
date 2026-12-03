@@ -1,0 +1,141 @@
+{
+ "unite": "markovic-parti-animaliste/environnement-biodiversite",
+ "a_examiner": [
+  {
+   "ref": "environnement-biodiversite/agriculture-modele",
+   "position": "Aides conditionnées à l'absence de pesticides et aux normes sur l'eau, jachères mellifères, haies, bosquets et mares obligatoires et valorisation des petits cultivateurs."
+  },
+  {
+   "ref": "environnement-biodiversite/biodiversite-protection",
+   "position": "Libre évolution de 10 % du territoire français (30 % en Guyane) d'ici 2030, 20 % du territoire européen, fin des dérogations de destruction d'espèces protégées, écoponts, haies et mares, retrait de la présomption d'intérêt public pour les renouvelables."
+  },
+  {
+   "ref": "environnement-biodiversite/pesticides",
+   "position": "Réduire de moitié l'usage d'ici 2030 (référence 2015-2017), non-renouvellement du glyphosate, interdiction dans un kilomètre autour des zones habitées et aides conditionnées à l'absence de pesticides."
+  },
+  {
+   "ref": "environnement-biodiversite/zan",
+   "position": "Lutter contre l'étalement urbain et l'artificialisation des sols."
+  },
+  {
+   "ref": "environnement-biodiversite/constitution-principes",
+   "position": "Instaurer un RIC législatif et abrogatoire en toutes matières, notamment la condition animale, avec un seuil d'un million de signatures."
+  },
+  {
+   "ref": "environnement-biodiversite/eau-prelevements-stockage",
+   "position": "Lier les subventions de la PAC au respect des normes d'utilisation durable de l'eau."
+  },
+  {
+   "ref": "environnement-biodiversite/eau-gouvernance",
+   "position": "Évaluer le respect de la directive-cadre sur l'eau, retirer les dérogations en cas d'abus et instituer un commissaire européen dédié à l'eau."
+  },
+  {
+   "ref": "environnement-biodiversite/condition-elevage",
+   "position": "Fin de l'élevage intensif et industriel d'ici 2027 (ancien : horizon 2030), interdiction des cages, mutilations, hypertypes, gavage et fourrure, densité de poulets alignée sur 11 kg/m², seuils ICPE abaissés, interdiction d'importer des produits ne respectant pas les normes européennes."
+  },
+  {
+   "ref": "environnement-biodiversite/nature-en-ville",
+   "position": "Imposer dans les documents d'urbanisme, pour toute construction ou rénovation en R+2, des aménagements pour les animaux liminaires et des espaces verts d'au moins un quart de l'emprise au sol."
+  },
+  {
+   "ref": "environnement-biodiversite/commerce-international",
+   "position": "Interdire l'importation de produits issus de nouvelles déforestations (horizon 2035), de produits animaux hors normes européennes et de viande sans insensibilisation, et sanctions commerciales contre la chasse aux cétacés."
+  },
+  {
+   "ref": "environnement-biodiversite/forets",
+   "position": "Mettre un terme aux coupes rases et aux monocultures, et interdire l'importation de produits de nouvelles déforestations (horizon 2035)."
+  },
+  {
+   "ref": "environnement-biodiversite/ocean-protection",
+   "position": "Protéger de toute extraction 30 % de la superficie maritime française d'ici 2030 (40 % pour l'UE), aires marines protégées sanctuarisées, lutte contre les déchets marins et le bruit sous-marin, sanctions contre la chasse à la baleine."
+  },
+  {
+   "ref": "environnement-biodiversite/eau-reseaux-qualite",
+   "position": "Augmenter les investissements de rénovation des infrastructures sources de fuites et fixer une valeur limite inférieure à 5 µg/L pour les PFAS au 1er janvier 2030."
+  },
+  {
+   "ref": "environnement-biodiversite/plastique-consigne",
+   "position": "Interdire les emballages plastiques à usage unique, consigne du verre, taxe sur le plastique vierge, objectif de 50 % de plastique recyclé en 2030 et sanctions sur les rejets de microplastiques."
+  },
+  {
+   "ref": "environnement-biodiversite/eolien",
+   "position": "Retirer la présomption de raison impérative d'intérêt public pour les renouvelables, interdire éoliennes et antennes à 5 km des zones de libre évolution, financer la recherche sur l'impact sur oiseaux et chauves-souris et lutter contre le bruit."
+  },
+  {
+   "ref": "environnement-biodiversite/justice-ecocide",
+   "position": "Reconnaître au niveau européen les crimes d'écocide et de zoocide, passibles de vingt ans de prison et d'une amende de 20 % du chiffre d'affaires mondial des entreprises."
+  },
+  {
+   "ref": "environnement-biodiversite/ogm-semences",
+   "position": "Interdire les brevets sur les organismes vivants pour empêcher l'appropriation d'espèces animales et végétales."
+  },
+  {
+   "ref": "environnement-biodiversite/peche",
+   "position": "Interdire les navires de plus de 12 mètres (horizon 2027, ancien 2030), les pratiques les plus destructrices immédiatement, la pêche de loisir, fermer la pêche plusieurs mois par an et étendre la protection animale aux animaux aquatiques."
+  },
+  {
+   "ref": "environnement-biodiversite/pfas-chimiques",
+   "position": "Interdire dès le 1er janvier 2026 fabrication, importation et vente de produits contenant des PFAS, valeur limite sous 5 µg/L en 2030, liste officielle des PFAS en contact alimentaire et objectif « zéro pollution » européen."
+  },
+  {
+   "ref": "environnement-biodiversite/rep-ecoconception",
+   "position": "Interdire la destruction des textiles invendus ou retournés et instaurer une TVA à 0 % pour les produits 100 % recyclés et produits en France."
+  },
+  {
+   "ref": "environnement-biodiversite/animaux-compagnie",
+   "position": "Interdire vente en animaleries et en ligne, usines à chiots, mutilations esthétiques et euthanasie de convenance, rendre obligatoires identification et stérilisation, créer couverture santé, fichier des persécuteurs et protections pour chevaux et chiens de travail."
+  },
+  {
+   "ref": "environnement-biodiversite/chasse",
+   "position": "Interdire toute forme de chasse, les lâchers, l'agrainage, les élevages cynégétiques et la participation des mineurs, supprimer les subventions cynégétiques, interdire corridas, combats de coqs, trophées et ventes d'armes à feu à des particuliers."
+  },
+  {
+   "ref": "environnement-biodiversite/statut-institutions-animaux",
+   "position": "Charte constitutionnelle de la protection animale, ministre d'État et autorité indépendante, parquets spécialisés, correctionnalisation des infractions, zoocide au niveau européen, statut juridique européen et compétence explicite de l'UE."
+  },
+  {
+   "ref": "environnement-biodiversite/reduction-produits-animaux",
+   "position": "Réduire de 50 % la production et la consommation de produits d'origine animale sous 5 ans, porter cet objectif au niveau européen, informer les consommateurs et permettre des dérogations au marché intérieur en faveur de l'alimentation végétale."
+  },
+  {
+   "ref": "environnement-biodiversite/experimentation-animale",
+   "position": "Feuille de route européenne vers l'arrêt de l'expérimentation animale, interdiction d'ici 2034 dans la législation chimique, 450 M€ pour les méthodes alternatives, fin de l'usage d'animaux dans l'enseignement supérieur d'ici 2029, transparence et inspections renforcées."
+  },
+  {
+   "ref": "environnement-biodiversite/captivite-faune-sauvage",
+   "position": "Interdire détention d'animaux dans les cirques et spectacles, reconvertir zoos et delphinariums en sanctuaires, interdire importations et commerce d'animaux sauvages, renforcer la lutte contre le trafic et créer un centre de soins par département."
+  },
+  {
+   "ref": "environnement-biodiversite/education-env",
+   "position": "Réintégrer dans tous les programmes un enseignement au respect des animaux et à l'éthologie, cours sur la sensibilité animale, interdiction de la dissection au primaire et secondaire et stratégie européenne de sensibilisation."
+  },
+  {
+   "ref": "environnement-biodiversite/risques-industriels-icpe",
+   "position": "Baisser le seuil du régime de déclaration ICPE pour les élevages (50 à 150 individus selon espèces, 100 à 150 vaches allaitantes, 100 à 500 volailles)."
+  },
+  {
+   "ref": "environnement-biodiversite/bruit-lumiere",
+   "position": "Intégrer l'impact du bruit sur les animaux dans les directives, trames noires, réduction de l'éclairage près des zones sensibles, zones de calme et à faible exposition électromagnétique, recherche et redevances aéroportuaires environnementales."
+  },
+  {
+   "ref": "environnement-biodiversite/abattage",
+   "position": "Interdire tout abattage sans insensibilisation préalable et son importation, interdire l'étourdissement au CO2, vidéosurveillance systématique, étourdissement pour tous les poissons, interdiction d'abattre les femelles gestantes et les chevaux et d'ébouillanter les crustacés vivants."
+  },
+  {
+   "ref": "environnement-biodiversite/gaspillage-alimentaire",
+   "position": "Réduire de 75 % le gaspillage alimentaire en distribution et restauration collective en 2030."
+  },
+  {
+   "ref": "environnement-biodiversite/transport-animaux-vivants",
+   "position": "Interdire le transport au-delà de 8 heures (4 heures pour oiseaux et lapins), l'exportation hors UE, le transport d'animaux non sevrés, de femelles gestantes en fin de gestation et par températures extrêmes, avec contrôles et sanctions renforcés."
+  },
+  {
+   "ref": "environnement-biodiversite/aquaculture-poissons",
+   "position": "Interdire les élevages de céphalopodes, moratoire européen sur les nouveaux élevages piscicoles, fin de l'élevage des espèces carnivores, étourdissement préalable et réglementation spécifique du bien-être des poissons."
+  },
+  {
+   "ref": "environnement-biodiversite/cohabitation-faune",
+   "position": "Partage des territoires avec ESOD et grands prédateurs, méthodes non létales, abrogation des listes ESOD, fonds national d'indemnisation des dégâts aux cultures sous condition de prévention, statut de résident pour les animaux liminaires et maintien du statut strictement protégé du loup."
+  }
+ ]
+}

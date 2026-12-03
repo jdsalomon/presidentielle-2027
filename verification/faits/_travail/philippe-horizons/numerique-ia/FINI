@@ -1,0 +1,12 @@
+Le validateur ne signale aucune erreur sur les deux fichiers, `f01.jsonl` et `f02.jsonl`. Seul le premier élément a un verdict tranché. Les deux autres sont « invérifiable », faute de montant dans le programme.
+
+- **a077 (gains de productivité de l'IA dans le public) : approximatif.** Le rapport interinspections IGAS/IGF/IGA de juillet 2026 va dans ce sens. Il précise pourtant que les gains attendus ne sont « pas forcément quantitatifs » et qu'ils sont rarement mesurés. Le mot « massifs » n'est donc pas démontré.
+- **c009 (financer les infrastructures d'IA par le fonds de capitalisation, la BEI et le Livret Capital France) : invérifiable.** La mesure n° 116 ne donne aucun montant. Le seul chiffre trouvé, environ 109 Md€ d'investissements privés annoncés, vient d'un site privé, ce qui ne suffit pas pour un verdict chiffré.
+- **c010 (plan Horizon 2050, un euro public pour un euro privé) : invérifiable.** Un ratio n'est pas une enveloppe. Pour France 2030, la Cour des comptes constate une majorité de subventions. Le chiffre de 2026 (33,4 Md€ contractualisés, près de 14 Md€ décaissés) vient de la presse.
+- **Omission signalée.** Horizon 2050, le financement public des infrastructures d'IA et les 100 000 ingénieurs par an ne figurent pas dans le chiffrage d'ensemble (près de 150 Md€ d'économies). Les gains de productivité attendus de l'IA n'y sont pas chiffrés non plus.
+
+Deux limites : plusieurs PDF (Rexecode, rapport IGAS complet, réponse de la Cour des comptes de 2026) étaient illisibles. Le rapport 2026 de la Cour sur France 2030 n'a donc pas été lu directement, et les extraits viennent de pages HTML ou de comptes rendus.
+
+TERMINÉ 3 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/philippe-horizons/numerique-ia: 3/3 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

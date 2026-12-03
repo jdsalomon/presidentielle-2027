@@ -1,0 +1,61 @@
+{
+ "unite": "asselineau-upr/immigration",
+ "a_examiner": [
+  {
+   "ref": "immigration/eloignement",
+   "position": "Mesures anciennes : suivi renforcé des OQTF, taux effectif d'expulsions d'au moins 75 %, éloignement systématisé pour les étrangers condamnés et procédures simplifiées."
+  },
+  {
+   "ref": "immigration/immigration-travail",
+   "position": "Mesure ancienne : mettre fin au système des travailleurs détachés grâce à la sortie de l'UE."
+  },
+  {
+   "ref": "immigration/schengen-ue",
+   "position": "Mesures anciennes : se retirer de Schengen dès la première année et dénoncer le Pacte de Marrakech."
+  },
+  {
+   "ref": "immigration/regroupement-familial",
+   "position": "Mesure ancienne : soumettre à référendum la politique de regroupement familial, avant fin 2022."
+  },
+  {
+   "ref": "immigration/controle-frontieres",
+   "position": "Mesure ancienne : se retirer de Schengen dès la première année et établir des contrôles à toutes les frontières, avec accommodements pour les frontaliers."
+  },
+  {
+   "ref": "immigration/droit-sol",
+   "position": "Mesure ancienne : soumettre à référendum les modifications du droit du sol, avant fin 2022."
+  },
+  {
+   "ref": "immigration/naturalisation",
+   "position": "Mesures anciennes : naturaliser seulement ceux manifestant une claire volonté d'assimilation ; révision constitutionnelle pour la déchéance de nationalité des personnes ayant rejoint une entreprise terroriste à l'étranger."
+  },
+  {
+   "ref": "immigration/asile-accueil-droits",
+   "position": "Mesure ancienne : exiger que les États mitoyens des zones de conflit prennent leur juste part dans l'accueil des réfugiés de guerre."
+  },
+  {
+   "ref": "immigration/etrangers-delinquants",
+   "position": "Mesure ancienne : systématiser les décisions d'éloignement par les préfets contre les étrangers condamnés et supprimer l'essentiel des dérogations."
+  },
+  {
+   "ref": "immigration/pays-origine-pression",
+   "position": "Mesure ancienne : sanctionner les pays d'origine refusant les reconduites."
+  },
+  {
+   "ref": "immigration/cadre-juridique",
+   "position": "Mesures anciennes : retrait de certains articles de la CEDH et référendums sur le regroupement familial et le droit du sol."
+  },
+  {
+   "ref": "immigration/contentieux-admin",
+   "position": "Mesure ancienne : simplifier les procédures et le contentieux de l'expulsion."
+  },
+  {
+   "ref": "immigration/passeurs",
+   "position": "Mesure ancienne : créer un délit d'obstruction et d'aide au contournement visant les organisations qui sapent la législation, notamment par le travail de passeur."
+  },
+  {
+   "ref": "immigration/solidarite-aidants",
+   "position": "Mesure ancienne : créer un délit d'obstruction et d'aide au contournement visant les organisations qui sapent la législation, notamment par le travail de passeur."
+  }
+ ]
+}

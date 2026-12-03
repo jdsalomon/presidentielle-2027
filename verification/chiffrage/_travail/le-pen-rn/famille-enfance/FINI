@@ -1,0 +1,21 @@
+Les trois mesures sont chiffrées dans `e01.jsonl`, et la validation finale passe sans erreur.
+
+| Mesure | Estimation (Md€ par an) | Méthode | Confiance |
+|---|---|---|---|
+| **008** : suspendre les allocations familiales aux parents de mineurs récidivistes | économie de 0,0013 à 0,0026 (environ 2 M€) | Institut Montaigne : 560 mineurs en récidive légale × 4 656 € par foyer | moyenne |
+| **047** : prêt à taux zéro transformé en subvention au 3ᵉ enfant | coût de 1,8 à 12,6 | Institut Montaigne (2022) : 1,8 pour la seule dispense de remboursement liée au 3ᵉ enfant, 12,6 pour le dispositif complet | faible |
+| **115** : réserver les prestations familiales aux familles avec un parent français | économie de 1,4 à 1,8 | calcul : environ 13 Md€ d'allocations familiales × 11 à 13 % de part étrangère | faible |
+
+- **008 :** le chiffre ne couvre que la récidive légale. Si la mesure visait aussi les réitérants, l'économie serait plus élevée mais resterait faible.
+- **047 :** le chiffrage date de 2022 et n'a pas été actualisé. La liste ne précise pas le montant ni le public du prêt, j'ai donc supposé le dispositif de 2022.
+- **115 :**
+  - **Part étrangère :** le 11 % de la CNAF porte sur toutes les prestations, pas seulement les allocations familiales, et le 13 % vient de l'IFRAP.
+  - **Périmètre :** je n'ai compté que les allocations familiales, pas les autres prestations familiales, donc l'économie peut être sous-estimée.
+  - **Obstacle juridique :** la mesure suppose une révision constitutionnelle et se heurte au droit de l'UE pour les ressortissants européens.
+- **Sources :** plusieurs PDF officiels (CNAF, ministère de la Justice) étaient illisibles ou en maintenance. J'ai donc cité le rapport n° 866 de l'Assemblée nationale (13 Md€ d'allocations familiales en 2023), Défacto pour la part de la CNAF, l'IFRAP et l'Institut Montaigne.
+- **Absence de source officielle :** pour aucune des trois mesures je n'ai trouvé d'estimation officielle de la mesure elle-même.
+- **Doublons :** aucun chiffrage du candidat dans la liste ne recoupe ces trois mesures, donc rien n'a été déduit.
+
+TERMINÉ 3 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/le-pen-rn/famille-enfance: 3/3 mesures chiffrées, 0 erreur(s)

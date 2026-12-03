@@ -1,0 +1,81 @@
+{
+ "unite": "philippe-horizons/logement",
+ "a_examiner": [
+  {
+   "ref": "logement/renovation-energetique-aides",
+   "position": "Concentrer MaPrimeRénov' sur le changement de chauffage, confier aux maires les aides à la rénovation, et faire de la rénovation l'une des trois priorités de baisse des émissions."
+  },
+  {
+   "ref": "logement/logement-social-production",
+   "position": "Confier aux maires les aides à la pierre, inciter les bailleurs à se regrouper en grandes foncières produisant social, intermédiaire et libre, et supprimer la RLS contre des objectifs de production élevés."
+  },
+  {
+   "ref": "logement/fiscalite-immobiliere",
+   "position": "Flat tax sur les revenus locatifs, fin de l'IFI pour les logements loués longue durée, défiscalisation de la transformation de bureaux vacants pendant trois ans, surtaxe des bureaux restés vacants, donations pour un premier achat."
+  },
+  {
+   "ref": "logement/encadrement-loyers",
+   "position": "Laisser aux maires le choix d'encadrer ou non les loyers."
+  },
+  {
+   "ref": "logement/normes-materiaux-filiere",
+   "position": "Suspendre les paliers 2028 et 2031 de la RE2020 et stabiliser les normes du logement pendant cinq ans."
+  },
+  {
+   "ref": "logement/sru",
+   "position": "Inciter les communes de plus de 40 % de logements sociaux à construire du logement privé, faute de mixité sociale au-delà."
+  },
+  {
+   "ref": "logement/expulsions-squat-impayes",
+   "position": "Réduire drastiquement la durée des procédures d'impayés et sanctionner plus durement les mauvais payeurs de mauvaise foi."
+  },
+  {
+   "ref": "logement/adaptation-chaleur",
+   "position": "Lever les règles d'urbanisme qui freinent l'adaptation des espaces publics et logements au réchauffement."
+  },
+  {
+   "ref": "logement/construction-volume",
+   "position": "Construire 4 millions de logements en dix ans, soit 400 000 par an (contre 274 000 mises en chantier), près des bassins d'emploi, avec une vingtaine de zones d'accélération du logement aux normes simplifiées."
+  },
+  {
+   "ref": "logement/passoires-dpe",
+   "position": "Suspendre l'interdiction de location des passoires thermiques pendant le quinquennat."
+  },
+  {
+   "ref": "logement/urbanisme-procedures",
+   "position": "Une vingtaine de zones d'accélération avec normes simplifiées, délais réduits et contentieux simplifié, et levée des règles freinant l'adaptation au climat."
+  },
+  {
+   "ref": "logement/logement-seniors",
+   "position": "Inciter les seniors propriétaires à vendre la nue-propriété de leur habitation à des investisseurs privés ou publics."
+  },
+  {
+   "ref": "logement/attribution-parc-social",
+   "position": "Confier l'attribution aux maires, appliquer des surloyers au-dessus des plafonds, réexaminer chaque année la situation des locataires et retirer le logement aux auteurs de troubles graves."
+  },
+  {
+   "ref": "logement/accession-propriete",
+   "position": "Supprimer les frais de notaire pour le premier achat des moins de 35 ans, PTZ familles à chaque naissance, défiscalisation pérenne des donations pour un premier achat, nue-propriété des seniors."
+  },
+  {
+   "ref": "logement/chauffage-energies",
+   "position": "Concentrer MaPrimeRénov' sur le changement de chauffage et étendre le fonds chaleur aux réseaux de froid."
+  },
+  {
+   "ref": "logement/reconversion-friches-bureaux",
+   "position": "Défiscaliser pendant trois ans la transformation des bureaux vacants (11 millions de m²) et taxer plus fortement ceux qui restent vacants ensuite."
+  },
+  {
+   "ref": "logement/risques-climatiques",
+   "position": "Mieux couvrir les maisons fissurées par le retrait-gonflement des argiles et les biens menacés par l'érosion littorale."
+  },
+  {
+   "ref": "logement/vente-deconventionnement-hlm",
+   "position": "Simplifier la vente des logements sociaux à leurs occupants."
+  },
+  {
+   "ref": "logement/role-maires-incitations",
+   "position": "Attribuer aux maires une partie de la TVA sur les logements neufs pour les inciter à construire."
+  }
+ ]
+}

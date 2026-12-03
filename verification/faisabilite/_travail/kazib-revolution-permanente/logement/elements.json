@@ -1,0 +1,25 @@
+{
+ "unite": "kazib-revolution-permanente/logement",
+ "a_examiner": [
+  {
+   "ref": "logement/logement-social-production",
+   "position": "Programme de rénovation de logements et bureaux vides et plan de construction de logements sociaux de très haute qualité, éco-compatibles et durables."
+  },
+  {
+   "ref": "logement/logements-vacants",
+   "position": "Expropriation des logements vides."
+  },
+  {
+   "ref": "logement/encadrement-loyers",
+   "position": "Plafonnement et gel des loyers, blocage immédiat puis baisse sur proposition de comités de quartier en zones spéculatives, gel ou remise des loyers pour les plus précaires."
+  },
+  {
+   "ref": "logement/reconversion-friches-bureaux",
+   "position": "Programme de rénovation de logements et bureaux vides, avec construction de logements sociaux de haute qualité."
+  },
+  {
+   "ref": "logement/habitat-indigne-controle",
+   "position": "Exproprier l'ensemble des marchands de sommeil."
+  }
+ ]
+}

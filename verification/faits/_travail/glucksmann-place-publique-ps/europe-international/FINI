@@ -1,0 +1,11 @@
+Les deux éléments sont vérifiés et le validateur final passe sans erreur. J'ai relevé une omission, que le compte final range avec les incohérences.
+
+- **a044 (UE « première puissance commerciale du monde ») : approximatif.** La Commission européenne décrit l'UE comme le premier acteur mondial du commerce de biens manufacturés et de services, avec 16 % des échanges mondiaux (2022). Pour les seuls biens, la Chine passe devant, ce qui limite l'affirmation.
+- **a058 (six pays demandent la taxe, la France bloque) : invérifiable.** La demande est confirmée par la presse, mais France 24 compte cinq pays, sans la Pologne. Le blocage français n'est établi nulle part : France 24 écrit que le gouvernement ne bloque pas explicitement et privilégie des enquêtes sur les marges. Je n'ai trouvé aucune source officielle du Conseil ou de la Commission pour trancher.
+- **Omission (a045 et a054) :** le projet de 2025 ne chiffre aucun total. Le livret de 2026 annonce 200 Md€ d'investissement public et dit que « chaque engagement sera financé », mais seuls 50 Md€ (contribution sur les plus hauts patrimoines, une seule année) sont rattachés à une recette. Je n'ai pas relu le livret : je me suis appuyé sur les éléments fournis dans la consigne.
+
+Fichiers écrits : `f01.jsonl` (les deux vérifications) et `f02.jsonl` (l'omission), dans `verification/faits/_travail/glucksmann-place-publique-ps/europe-international/`.
+
+TERMINÉ 2 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/glucksmann-place-publique-ps/europe-international: 2/2 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

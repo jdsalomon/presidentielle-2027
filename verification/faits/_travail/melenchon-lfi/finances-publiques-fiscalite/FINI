@@ -1,0 +1,25 @@
+Les 57 éléments sont vérifiés et le validateur final passe sans erreur. Il compte 7 incohérences ou omissions, dans f01 à f07.
+
+Quelques réserves sur la méthode. Pour plusieurs sources (Janus Henderson, FMI, wiiw, Sénat, Banque de France), je n'ai pas pu ouvrir la page elle-même. Les extraits viennent des passages cités dans les résultats de recherche, pas d'une page ouverte. Quand le périmètre ou la méthode n'étaient pas clairs, je l'ai écrit dans l'explication.
+
+Résultats principaux :
+- **Dette (a001, a002) :** le graphique du candidat reprend les valeurs du 2ᵉ trimestre de chaque année de la série Insee. Les sommes sont justes. Je n'ai pas pu vérifier directement les valeurs de T2 2012 et T2 2017.
+- **Recettes et déficit (a005, a006, a012, a021, a022) :** la baisse de 2,1 points de PIB (de 54,3 % en 2017 à 52,2 % en 2025) est confirmée par l'Insee, et les « 63 Md€ » aussi. En revanche, l'Insee ne l'attribue pas aux seules baisses d'impôts. Avec les recettes de 2017, le déficit serait de 3,0 % et non 2,9 %.
+- **Épargne et pôle public bancaire (a013, c008, c010) :** les « 100 Md€ par an » additionnent des effets de stock (centralisation de l'épargne, plafond du livret A, livret B). Je les juge surestimés. Le chiffre de 30 à 40 Md€ attribué à la Caisse des dépôts n'est retrouvé que de seconde main, via un député de LFI. Le Cercle de l'Épargne estime environ 10 Md€.
+- **Chiffrage de la loi de finances (001, c001) :** l'addition du document est juste (106,4 − 81,7 = 24,7 Md€). Plusieurs lignes dépassent les estimations indépendantes trouvées : flat tax 9 Md€ contre 0,6 à 1,9 Md€, taxe Gafam 3,9 Md€ contre 0,7 à 0,9 Md€ de rendement actuel, rachats d'actions, transactions financières.
+- **Sources introuvables :** l'étude du Conseil des prélèvements obligatoires de septembre 2026 (a023, c012) et l'article du Financial Times (a066) n'ont pas été retrouvés. La déclaration du président de la Caisse des dépôts (a031) non plus.
+- **Commission européenne (a033) :** je n'ai pas retrouvé le rapport qui classerait la France en tête des politiques de coupes. La Commission prévoit 5,5 % de déficit en 2026, pas 5,4 %.
+- **Article 123 du TFUE (c015) :** le texte ne mentionne pas l'annulation, mais la présidente de la BCE (Christine Lagarde) l'a qualifiée de violation du traité. Le point reste ouvert juridiquement.
+
+Les 7 incohérences et omissions :
+- Deux déficits de départ différents (5,1 % et 5,4 %).
+- « Sans révision des traités » (document de budget) contre « modifier le TFUE » (livre du programme).
+- Double comptage possible des investissements écologiques, avec une confusion entre 2026 et 2027.
+- ISF renforcé et taxe Zucman qui se recoupent.
+- « Uniquement les plus riches » alors que le total inclut les niches fiscales et sociales.
+- Omission de coûts : SMIC à 1 700 € net, prix du carburant, retraite à 60 ans, successions sous 150 000 €.
+- Pas de ligne de recettes pour les exonérations au-delà de 2 SMIC.
+
+TERMINÉ 57 éléments vérifiés, 7 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/melenchon-lfi/finances-publiques-fiscalite: 57/57 éléments vérifiés, 7 incohérence(s), 0 erreur(s)

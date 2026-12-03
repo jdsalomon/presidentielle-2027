@@ -1,0 +1,61 @@
+{
+ "unite": "becht-sans-etiquette/defense",
+ "a_examiner": [
+  {
+   "ref": "defense/production-armement-souverain",
+   "position": "Autonomie dans cinq domaines vitaux dont la défense, société nationale de stocks stratégiques, augmentation des stocks de munitions et filière nationale de munitions petits calibres."
+  },
+  {
+   "ref": "defense/service-national",
+   "position": "Créer, à côté du service militaire volontaire, un engagement citoyen : 10 mois dans la vie active pour la protection de la Nation, dans les armées ou la sécurité civile."
+  },
+  {
+   "ref": "defense/defense-europeenne",
+   "position": "Confédération européenne de 6 à 10 États dotée de la défense comme compétence, armées interopérables dans un commandement européen activable, dissuasion à deux clés, défense financée en commun."
+  },
+  {
+   "ref": "defense/dissuasion-maintien",
+   "position": "Indépendance nucléaire : le Président seul donne l'ordre de tir pour le territoire national, programme souverain à 100 % ; poursuivre la modernisation technologique sans oublier la dissuasion."
+  },
+  {
+   "ref": "defense/drones-robotique-ia-militaire",
+   "position": "Robotisation, ambition de 100 000 drones d'ici 5 ans, industrie de drones de combat, anti-drones et robots, cloud de combat."
+  },
+  {
+   "ref": "defense/reserve-garde-nationale",
+   "position": "Démultiplier la masse des armées par la robotisation, les réserves et l'hybridation avec le civil."
+  },
+  {
+   "ref": "defense/condition-militaire",
+   "position": "Multiplier les décorations pour reconnaître le mérite des anciens combattants de leur vivant."
+  },
+  {
+   "ref": "defense/format-armees-equipements",
+   "position": "Armée de Terre à 150 000 hommes, 300 chars lourds, 400 Jaguar ; 300 avions de combat ; deuxième porte-avions et frégates ; 2 SNA et un escadron de Rafale en Indo-Pacifique ; modernisation technologique."
+  },
+  {
+   "ref": "defense/armee-securite-interieure",
+   "position": "Barrière bleue en Méditerranée et autour de Mayotte avec satellites, radars et 10 bateaux de garde-côtes."
+  },
+  {
+   "ref": "defense/marine-espaces-maritimes",
+   "position": "Barrière bleue en Méditerranée et autour de Mayotte avec satellites, radars et 10 garde-côtes."
+  },
+  {
+   "ref": "defense/dissuasion-europe",
+   "position": "Défense ultime de la Confédération par l'arme nucléaire française à deux clés, la Confédération finançant à 100 % le dimensionnement européen."
+  },
+  {
+   "ref": "defense/resilience-nationale",
+   "position": "Secrétariat d'État à la résilience nationale, générateurs dans tous les bâtiments, stocks dans les foyers, exercices en conditions dégradées."
+  },
+  {
+   "ref": "defense/porte-avions",
+   "position": "Doter la Marine d'un deuxième porte-avions de nouvelle génération avec 3 frégates pour le groupe aéronaval ; transformer le Charles de Gaulle en musée à son retrait."
+  },
+  {
+   "ref": "defense/indo-pacifique-asie",
+   "position": "3 frégates en permanence dans l'Indo-Pacifique et un escadron de Rafale stationné."
+  }
+ ]
+}

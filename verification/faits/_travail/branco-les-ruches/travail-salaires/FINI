@@ -1,0 +1,14 @@
+Les six éléments sont vérifiés, tous au verdict « approximatif », et le validateur ne signale aucune erreur.
+
+- **Chiffre de 11 Md€ pour la CFP (a024, 336)** : il est du bon ordre de grandeur. Le Sénat donne environ 11,6 Md€ de contributions formation en 2025. Je n'ai pas retrouvé le total de 15 Md€ dans une source officielle. Ces contributions financent aussi l'alternance, donc l'économie n'est réelle que si les dépenses correspondantes sont supprimées.
+- **Accès à la formation (a025)** : l'enquête Insee-Dares 2022-2023 donne 68 % pour les cadres, 39 % pour les employés et 33 % pour les ouvriers. Les chiffres du candidat sont plus bas : 65 %, 30 % et 25 %. L'écart entre catégories existe bien.
+- **Dispositif à 4 Md€ (a026, a027, 337)** : le calcul interne tient (1,3 million de personnes × 3 000 € = 3,9 Md€). Le nombre de personnes formées, le coût unitaire et les 10 millions de personnes sous 2 SMIC ne reposent sur aucune source. Je n'ai trouvé aucune évaluation indépendante du dispositif.
+- **Incohérence relevée (336 et 337)** : si les deux mesures s'appliquent ensemble, l'économie nette est d'environ 11 Md€ et non 15 Md€. Le programme ne précise pas si les 15 Md€ sont bruts ou nets du dispositif de remplacement.
+
+Je n'ai pas pu lire le détail des montants dans le rapport France compétences, un PDF illisible pour l'outil. Pour les contributions, je m'appuie donc sur le Sénat seul.
+
+Les lignes sont dans `f01.jsonl` (6 éléments) et `f02.jsonl` (1 incohérence), dans le dossier de travail prévu.
+
+TERMINÉ 6 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/branco-les-ruches/travail-salaires: 6/6 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

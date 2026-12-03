@@ -1,0 +1,29 @@
+{
+ "unite": "dupont-aignan-debout-la-france/enseignement-superieur-recherche",
+ "a_chiffrer": [
+  {
+   "ref": "dupont-aignan-debout-la-france-048",
+   "texte": "[dupont-aignan-debout-la-france-048] Faire de la France le paradis des chercheurs et porter l’effort de recherche au-dessus de 3 % du PIB dès 2029 — 2,2 % du PIB est actuellement consacré à la recherche contre 3,2 % pour l’Allemagne. | chiffres donnés : 3 % du PIB effort de recherche (cible) ; 2,2 % du PIB effort de recherche (reference) | échéance : dès 2029 | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/2026-11-livret-economie.md, p. 5 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/2026-11-programme-et-plan-de-financement-economique.md, p. 5 (https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-075",
+   "texte": "[dupont-aignan-debout-la-france-075] Donner accès à un crédit d’études ou de formations pour les jeunes ayant quitté tôt l’école | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/2026-11-cahier-rouge-financement.md, p. 10 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/2026-11-programme-et-plan-de-financement-economique.md, p. 15 (https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-077",
+   "texte": "[dupont-aignan-debout-la-france-077] Augmenter le nombre d’étudiants boursiers français | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/2026-11-cahier-rouge-financement.md, p. 10 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/2026-11-programme-et-plan-de-financement-economique.md, p. 15 (https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-141",
+   "texte": "[dupont-aignan-debout-la-france-141] Renforcer les partenariats des universités françaises et des centres français de recherche sur place (IRD, CIRAD…) avec les universités africaines | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-04-affaires-etrangeres.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2025/06/Affaires-etrangeres-2025_04-17_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-158",
+   "texte": "[dupont-aignan-debout-la-france-158] Promouvoir la communication scientifique en français : ne subventionner aucun colloque se tenant en France ou au sein de la francophonie qui exclurait le français | incidence estimée : economie | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-04-affaires-etrangeres.md, p. 6 (https://www.debout-la-france.fr/wp-content/uploads/2025/06/Affaires-etrangeres-2025_04-17_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-207",
+   "texte": "[dupont-aignan-debout-la-france-207] Créer un pôle universitaire IA de référence, visant à former les ingénieurs et chercheurs de demain | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-05-intelligence-artificielle.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2025/06/Intelligence-Artificielle-2025_05-12_Livret.pdf)"
+  }
+ ]
+}

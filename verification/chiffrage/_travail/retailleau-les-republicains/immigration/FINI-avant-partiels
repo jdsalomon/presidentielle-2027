@@ -1,0 +1,19 @@
+Les 24 mesures sont écrites dans `e01.jsonl`, `e02.jsonl` et `e03.jsonl`. La validation finale passe sans erreur. J'avais d'abord une erreur sur la mesure 695 (source officielle manquante) ; je l'ai corrigée.
+
+**Ce que contiennent les fichiers**
+- **14 mesures ont un montant ou une fourchette** : 340, 517, 552, 558, 561, 563, 592, 600, 620, 621, 622, 623, 647, 648.
+- **4 mesures sont des intitulés de thème** : 686, 690, 694, 695.
+- **6 mesures sont `inestimable`** : 527, 530, 594, 618, 632, 636. Pour chacune, `calcul` dit ce qui manque, souvent parce que le candidat chiffre déjà le champ (c010, c031, c032, c033).
+- **Doublons déclarés** : 517, 552, 622, 647, 690, 694, 695 et 594 renvoient à une autre mesure de la liste. Il ne faut pas les additionner.
+- **Objectif global** : 686 est marquée `objectif_global` (3,6 à 6 Md€, pour information).
+
+**Limites à connaître**
+- **Confiance** : elle est `faible` pour presque toutes les mesures. Seules 561, 621 et 623 sont `moyenne`.
+- **Sources secondaires** : le chiffre « 40 à 60 % des places d'hébergement d'urgence occupées par des étrangers en situation irrégulière » vient de l'IFRAP, qui cite la Cour des comptes. Je n'ai pas retrouvé le texte primaire. Le coût des centres de retour s'appuie sur une enquête de presse (BIRN) sur les centres italiens en Albanie.
+- **Extraits recopiés des recherches** : certaines pages ont échoué au téléchargement (ministère de l'Intérieur en 403, PDF de la Cour des comptes illisible). Les extraits correspondants viennent donc des résultats de recherche, pas de la page ouverte. Le rapport IGF-IGAS-IGA sur l'hébergement d'urgence, cité en source de la mesure 340, n'a pas pu être ouvert.
+- **Hypothèses non sourcées** : le droit de réexamen d'asile (50 à 100 €), le coût unitaire d'un policier, le coût des drones et scanners, et la part de pensionnés sous 15 ans de cotisation sont des hypothèses. Elles sont signalées comme telles dans `hypotheses`.
+- **Recouvrement avec le candidat** : plusieurs estimations (552, 558, 561, 600, 647) peuvent déjà être comprises dans son enveloppe de 1,6 à 4 Md€ (c228) ou dans c036. C'est écrit dans chaque ligne.
+
+TERMINÉ 24 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/retailleau-les-republicains/immigration: 24/24 mesures chiffrées, 0 erreur(s)

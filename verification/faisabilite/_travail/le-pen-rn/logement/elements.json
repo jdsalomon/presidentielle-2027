@@ -1,0 +1,21 @@
+{
+ "unite": "le-pen-rn/logement",
+ "a_examiner": [
+  {
+   "ref": "logement/renovation-energetique-aides",
+   "position": "Remplacer MaPrimeRénov' par « 100%Renov » (3,4 Md€ en 2026)."
+  },
+  {
+   "ref": "logement/passoires-dpe",
+   "position": "Abroger toutes les interdictions et obligations liées au DPE (travaux, mise en location), avec un accompagnement pragmatique des rénovations."
+  },
+  {
+   "ref": "logement/etrangers-logement",
+   "position": "Priorité nationale dans l'accès au logement social, avec un critère lié au métier."
+  },
+  {
+   "ref": "logement/attribution-parc-social",
+   "position": "Priorité nationale dans l'accès au logement social, avec un critère lié au métier exercé."
+  }
+ ]
+}

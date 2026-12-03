@@ -1,0 +1,14 @@
+La mesure 003 (réduire l'AFD) est chiffrée : l'économie budgétaire est de **0,8 à 1,5 Md€ par an**, et le validateur ne signale aucune erreur.
+
+- **Pourquoi pas 13,7 Md€ :** ce chiffre du candidat correspond à l'activité de l'AFD, surtout des prêts financés sur les marchés. Ce n'est pas un coût pour le budget de l'État. Le candidat chiffre aussi la suppression de l'AFD à 13 Md€ (ligne 122), un montant que je n'ai pas repris.
+- **Borne basse (0,84 Md€) :** je l'ai calculée à partir de ce que le PLF 2026 verse à l'AFD, d'après l'amendement CF783 de la commission des finances de l'Assemblée. Elle additionne 428 M€ du programme 110 (dont 352 M€ de bonifications de prêts) et 413 M€ du programme 209 (dons-projets, fonds « Équipe France », rémunération de gestion).
+- **Borne haute (1,5 Md€) :** elle part du niveau de 2025, où les dons-projets étaient d'environ 0,94 Md€ en crédits de paiement. Ce chiffre vient d'une analyse du Sénat que je n'ai pu lire que dans un résumé de recherche. Les PDF du Sénat étaient illisibles, donc il n'a pas d'extrait recopié. Je l'ai signalé dans les hypothèses.
+- **Confiance :** moyenne.
+- **Plafond :** le montant donné vaut pour une suppression complète. Une réduction partielle rapporterait moins.
+- **Exclu :** les 100 M€ de dotation en fonds propres sont une opération financière, donc hors du chiffrage.
+
+Le fichier est `verification/chiffrage/_travail/collovati-le-peuple-francais/europe-international/e01.jsonl`.
+
+TERMINÉ 1 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/collovati-le-peuple-francais/europe-international: 1/1 mesures chiffrées, 0 erreur(s)

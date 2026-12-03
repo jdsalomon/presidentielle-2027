@@ -1,0 +1,28 @@
+Les 4 éléments du thème « immigration » sont vérifiés et le validateur final passe sans erreur.
+
+- **a009** (immigration incontrôlée « pas sans effet ») : `approximatif`. Les travaux de référence décrivent un effet économique « relativement marginal » (Institut Montaigne, 2021). La phrase est qualitative et sans source.
+- **127** (étudiants étrangers, 14 Md€) : `surestime`. La Cour des comptes (mars 2025) chiffre le coût net à environ 1 Md€ par an. Campus France (2022) estime au contraire un apport net de 1,35 Md€.
+- **128** (immigration illégale, 40 Md€) : `surestime`. La Cour des comptes (janvier 2024) donne 1,8 Md€ par an, hors AME. Même en y ajoutant l'AME (1,2 Md€, chiffre du candidat) et l'hébergement d'urgence (environ 1 Md€ selon l'IFRAP), on reste autour de 4 Md€.
+- **129** (hébergement des clandestins, 1 Md€) : `approximatif`. Le chiffre correspond à l'estimation de l'IFRAP. Je n'ai pas trouvé de source officielle qui le chiffre.
+
+**Limites sur les sources :**
+- Plusieurs pages (JDD, Europe 1, Ouest-France) étaient bloquées, et les PDF de la Cour des comptes sur l'immigration irrégulière n'étaient pas lisibles. J'ai donc cité le rapport du Sénat, qui reprend le chiffre de 1,8 Md€, au lieu du rapport de la Cour lui-même.
+- L'extrait de l'IFRAP pour la ligne 129 vient d'un résumé de recherche, pas d'une page que j'ai ouverte. Le validateur l'a accepté, mais cet extrait est à contrôler à la main.
+- Le coût moyen d'éloignement de 4 500 €, cité dans l'omission, vient de la presse via une recherche, sans source officielle ouverte.
+
+**Incohérences et omissions (2) :**
+- Double compte possible entre les 40 Md€ de la ligne 128 et les lignes séparées sur l'hébergement (1 Md€) et l'AME (1,2 Md€).
+- Le programme prévoit l'expulsion de tous les étrangers en situation irrégulière, mais aucun coût correspondant n'apparaît dans le budget.
+
+Les fichiers sont `f01.jsonl` (4 vérifications) et `f02.jsonl` (2 incohérences) dans `verification/faits/_travail/collovati-le-peuple-francais/immigration/`.
+
+TERMINÉ 4 éléments vérifiés, 2 incohérences
+
+Sources :
+- [Institut Montaigne](https://www.institutmontaigne.org/expressions/limmigration-transforme-la-france-mais-son-impact-economique-est-limite)
+- [Cour des comptes, mars 2025](https://www.ccomptes.fr/fr/publications/une-evaluation-de-lattractivite-de-lenseignement-superieur-francais-pour-les-etudiants)
+- [Campus France](https://www.campusfrance.org/en/international-students-contribute-up-to-5-billion-euros-to-the-french-economy)
+- [Sénat, PLF 2025 immigration](https://www.senat.fr/rap/l24-144-316/l24-144-316_mono.html)
+- [IFRAP](https://www.ifrap.org/etat-et-collectivites/lutte-contre-limmigration-illegale-18-milliard-de-budget-pour-des-resultats-mediocres)
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/collovati-le-peuple-francais/immigration: 4/4 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

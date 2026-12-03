@@ -1,0 +1,21 @@
+Le coût des trimestres associatifs de Villepin est estimé entre 0,1 et 1,0 Md€ par an en régime de croisière. La confiance est faible. Le validateur ne signale aucune erreur, ni en mode partiel ni en mode final.
+
+- **Estimations existantes :** je n'ai trouvé aucun chiffrage officiel ni indépendant. Les propositions de loi sur ce sujet, depuis 2011, n'ont pas de coût publié dans les sources que j'ai consultées. J'ai donc fait un calcul d'ordre de grandeur.
+- **Calcul :** retraités bénéficiaires × trimestres validés × gain annuel de pension par trimestre.
+  - La pension moyenne de droit direct est de 1 666 € bruts par mois fin 2023 ([DREES](https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse-documents-de-reference/250731_PANORAMAS-retraites)).
+  - Le gain par trimestre est de 0,6 % à 1,25 % de la pension, soit 120 à 250 € par an. Ces deux pourcentages sont ma propre hypothèse, sans source citée dans le fichier.
+  - Je suppose 0,5 à 2 millions de retraités concernés, à raison de 1 à 3 trimestres chacun. Le [Sénat](https://www.senat.fr/rap/a23-133-62/a23-133-625.html) compte 13 millions de bénévoles et près de 1,5 million d'associations actives, mais aucune source ne donne le nombre de dirigeants bénévoles.
+  - Le bas de la fourchette est de 0,06 Md€, arrondi à 0,1. Le haut est de 1,5 Md€ bruts, ramenés à 1,0 en retirant les retraités déjà au taux plein.
+- **Hypothèses :** le programme ne dit ni combien de trimestres par année de responsabilité, ni le plafond, ni qui finance. J'ai supposé des trimestres gratuits pris en charge par l'État, à raison d'un par tranche de 5 ans et plafonnés à 3 ou 4.
+- **Effet dans le temps :** le coût est quasi nul en début de quinquennat, car seuls les départs futurs en bénéficient.
+- **Doublon :** la capitalisation publique de 15 Md€ (c018) est un autre dispositif et n'est pas comptée ici.
+
+L'extrait DREES provient d'une page de synthèse. Je n'ai pas pu lire la fiche PDF, dont le texte est illisible pour l'outil. Le fichier est `verification/chiffrage/_travail/villepin-la-france-humaniste/retraites/e01.jsonl`.
+
+TERMINÉ 1 mesures chiffrées
+
+Sources :
+- [Sénat, rapport sur le secteur associatif](https://www.senat.fr/rap/a23-133-62/a23-133-625.html)
+- [DREES, Les retraités et les retraites, édition 2025](https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse-documents-de-reference/250731_PANORAMAS-retraites)
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/villepin-la-france-humaniste/retraites: 1/1 mesures chiffrées, 0 erreur(s)

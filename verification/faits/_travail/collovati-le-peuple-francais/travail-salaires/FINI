@@ -1,0 +1,20 @@
+Les deux éléments sont classés `invérifiable`. J'ai ajouté deux incohérences ou omissions, et le validateur final donne zéro erreur.
+
+- **a012 (la fin des 35h augmenterait le pouvoir d'achat et permettrait de baisser les cotisations) :** je n'ai trouvé aucune évaluation officielle ni d'institut qui relie le retour aux 39h, le nombre d'immigrés et la baisse des cotisations. Le candidat ne cite aucune source.
+- **c002 (financement par la baisse de la dette sociale) :** le programme ne donne aucun montant, donc ni l'ordre de grandeur ni le calcul ne se vérifient.
+
+Les extraits de `sources_verification` viennent de deux pages que j'ai pu lire :
+- **CADES :** elle a repris 396 Md€ de dette sociale depuis sa création.
+- **Désinfox-Migrations :** ce site reprend l'OCDE (2006-2018) et donne une contribution budgétaire nette de −0,85 % pour les immigrés et −3,25 % pour les natifs. C'est une source secondaire, et je ne l'ai pas recoupée avec la publication d'origine.
+
+Le PDF de la Cour des comptes et la fiche du CNRS n'étaient pas lisibles, donc je ne les ai pas utilisés.
+
+Les deux lignes ajoutées à la fin (`f02.jsonl`) sont des constats internes au programme, sans source externe :
+- **Incohérence (a019 et a020) :** les dépenses par administration totalisent 570 Md€ (150 + 120 + 300). Seuls 152 Md€ de recettes sont chiffrés (90 + 62), et aucune ligne de cotisations n'apparaît.
+- **Omission (c002 et a012) :** les baisses de cotisations annoncées, y compris l'exonération pour les retraités encore actifs, ne sont chiffrées dans aucun budget d'ensemble.
+
+Je n'ai pas vérifié a019 et a020 eux-mêmes, qui servaient seulement à repérer les incohérences.
+
+TERMINÉ 2 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/collovati-le-peuple-francais/travail-salaires: 2/2 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

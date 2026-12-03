@@ -1,0 +1,101 @@
+{
+ "unite": "becht-sans-etiquette/territoires-ruralite",
+ "a_examiner": [
+  {
+   "ref": "territoires-ruralite/echelons",
+   "position": "Permet, sur la base du volontariat, à des départements de fusionner en Province reprenant les compétences des Régions avec des pouvoirs d'État fédéré ; la suppression d'une strate économiserait 15 milliards d'euros."
+  },
+  {
+   "ref": "territoires-ruralite/finances",
+   "position": "Plus de 4 Md€ de dotations (sécurité et vie locale, 10 € par habitant chacune), dotation d'investissement de 30 € par habitant et plan d'aménagement de 10 Md€ sur 5 ans (100 M€ par département)."
+  },
+  {
+   "ref": "territoires-ruralite/amenagement",
+   "position": "Plan de 10 Md€ sur 5 ans (100 M€ par département) pour routes, voies ferrées, santé, culture et sport."
+  },
+  {
+   "ref": "territoires-ruralite/soins",
+   "position": "Médecin traitant à 30 min sous 48 h, spécialiste à 1 h, hôpitaux de proximité maintenus, téléconsultation, infirmiers en pratique avancée, pharmacien traitant et drones."
+  },
+  {
+   "ref": "territoires-ruralite/democratie",
+   "position": "Consultations locales par voie numérique pour écouter les citoyens en continu."
+  },
+  {
+   "ref": "territoires-ruralite/sp",
+   "position": "Garantie des 15 services de proximité avec seuils de temps de trajet (école 20 min, soins 30 min, maternité 50 min, tribunal 1h30) et reconquête achevée d'ici 2032."
+  },
+  {
+   "ref": "territoires-ruralite/securite",
+   "position": "Coordonner police, gendarmerie et polices municipales aux pouvoirs renforcés, dotation pour 10 000 policiers municipaux, police intercommunale des transports, sanctions renforcées et unités spécialisées contre la drogue."
+  },
+  {
+   "ref": "territoires-ruralite/asso",
+   "position": "Créer partout des Maisons de Vie animées par les collectivités sur la base du bénévolat, à moyens constants."
+  },
+  {
+   "ref": "territoires-ruralite/ville",
+   "position": "Classes Prépa-Talents, Maisons des Mentors, Incubateurs des Cités et unités spécialisées blindées contre les mafias."
+  },
+  {
+   "ref": "territoires-ruralite/industrie",
+   "position": "Libérer des terrains non agricoles pour de nouvelles usines, avec l'esprit de dérogation de Notre-Dame."
+  },
+  {
+   "ref": "territoires-ruralite/medecins",
+   "position": "Ouvrir une faculté de médecine dans presque chaque département, adossée à un hôpital."
+  },
+  {
+   "ref": "territoires-ruralite/zan",
+   "position": "Déroger au ZAN là où installer de nouvelles activités et libérer des terrains non agricoles pour des usines."
+  },
+  {
+   "ref": "territoires-ruralite/sru",
+   "position": "Préférer les petites unités de logement social dispersées aux grands ensembles, quitte à réviser les critères de la loi."
+  },
+  {
+   "ref": "territoires-ruralite/logement",
+   "position": "Réseaux de solidarité avec les communes ayant des logements vides, orientation des demandeurs vers les communes en excédent et petites unités de logement social."
+  },
+  {
+   "ref": "territoires-ruralite/climat",
+   "position": "Plan de 30 Md€ : digues, bassins, aqueducs, rafraîchissement urbain, climatisation des hôpitaux, EHPAD et écoles et moyens contre les feux de forêt."
+  },
+  {
+   "ref": "territoires-ruralite/rail",
+   "position": "Plan de 10 Md€ pour entretenir le réseau et renouveler les matériels, avec 95 % de trains à l'heure d'ici 7 ans."
+  },
+  {
+   "ref": "territoires-ruralite/etat",
+   "position": "Supprime les ARS (missions aux préfets), impose 5 ans de terrain aux hauts fonctionnaires et interdit aux services de l'État de décider contre une collectivité ou entreprise sans visite préalable."
+  },
+  {
+   "ref": "territoires-ruralite/culture",
+   "position": "Centres socioculturels renforcés, Louvre et Orsay itinérants, langues régionales maintenues et ville nouvelle en 10 ans."
+  },
+  {
+   "ref": "territoires-ruralite/gouv-educ",
+   "position": "Décentraliser au niveau des territoires la gestion des enseignants."
+  },
+  {
+   "ref": "territoires-ruralite/autonomie",
+   "position": "Maillage de crèches, relais et périscolaires avec les collectivités, maintien à domicile par une filière de la dépendance et pacte intergénérationnel."
+  },
+  {
+   "ref": "territoires-ruralite/sup",
+   "position": "Ouvrir une faculté de médecine dans presque chaque département."
+  },
+  {
+   "ref": "territoires-ruralite/justice",
+   "position": "Multiplier les audiences délocalisées plutôt que fermer les petits tribunaux."
+  },
+  {
+   "ref": "territoires-ruralite/sport",
+   "position": "200 M€ par an aux 170 000 clubs via les Régions, conditionnés à la laïcité, et 500 M€ par an sur 5 ans pour la rénovation des équipements."
+  },
+  {
+   "ref": "territoires-ruralite/illegal",
+   "position": "Sanctionner les collectivités cédant à des demandes communautaires et leur permettre de contrôler la propriété des lieux de culte et de mettre des locaux à disposition."
+  }
+ ]
+}

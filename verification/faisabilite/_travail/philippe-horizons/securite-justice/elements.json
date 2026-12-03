@@ -1,0 +1,113 @@
+{
+ "unite": "philippe-horizons/securite-justice",
+ "a_examiner": [
+  {
+   "ref": "securite-justice/pol-effectifs",
+   "position": "Renforcer la coordination police-gendarmerie-justice, alléger le formalisme procédural et faire communiquer les systèmes d'information."
+  },
+  {
+   "ref": "securite-justice/justice-moyens",
+   "position": "Déployer massivement l'intelligence artificielle pour accélérer l'instruction des dossiers."
+  },
+  {
+   "ref": "securite-justice/protection-enfance",
+   "position": "Imprescriptibilité, « droit de savoir » des parents sur le modèle de la loi de Sarah, mesure d'éloignement immédiate dès une plainte, responsabilité pénale des plateformes."
+  },
+  {
+   "ref": "securite-justice/etrangers-delinquants",
+   "position": "Rétablir la double peine avec expulsion immédiate et retrait des aides, et mettre fin à la protection internationale des étrangers délinquants."
+  },
+  {
+   "ref": "securite-justice/pol-proximite",
+   "position": "Mettre plus de policiers sur le terrain en donnant plus de pouvoirs aux policiers municipaux, avec drones et vidéoprotection intelligente."
+  },
+  {
+   "ref": "securite-justice/peines-severite",
+   "position": "Rétablir les peines planchers pour les infractions graves, prononcer des peines courtes dès la première infraction, suspendre automatiquement le RSA des condamnés, aligner l'exécution des peines des narcotrafiquants sur celle des terroristes."
+  },
+  {
+   "ref": "securite-justice/independance-justice",
+   "position": "Abroger la loi Taubira pour permettre des instructions individuelles écrites, interdire le syndicalisme des magistrats, saisine directe du CSM, pouvoir disciplinaire des chefs de juridiction."
+  },
+  {
+   "ref": "securite-justice/justice-mineurs",
+   "position": "Lever l'excuse de minorité et créer la comparution immédiate pour les faits liés au narcotrafic, ouvrir des établissements de réinsertion et de soin."
+  },
+  {
+   "ref": "securite-justice/procedure-penale",
+   "position": "Comité de simplification chargé de refondre le code de procédure pénale en 100 jours."
+  },
+  {
+   "ref": "securite-justice/securite-civile-resilience",
+   "position": "Créer des réserves communales de citoyens volontaires, journée nationale d'alerte annuelle, former tous les Français aux premiers secours."
+  },
+  {
+   "ref": "securite-justice/narco-enquetes",
+   "position": "Créer une « fiche S financière » pour saisir biens et avoirs, service de renseignement économique à Bercy, mobiliser la DGSI, liste noire européenne de pays non coopératifs, criblage anticorruption des fonctions sensibles, exécution des peines alignée sur les terroristes."
+  },
+  {
+   "ref": "securite-justice/amenagements-peines",
+   "position": "Supprimer le JAP et confier le suivi de la peine à l'administration pénitentiaire."
+  },
+  {
+   "ref": "securite-justice/drogues-politique",
+   "position": "Amende proportionnelle au revenu pour les consommateurs, opérations « place nette » en boîtes et festivals, signalement à l'employeur des agents publics poursuivis."
+  },
+  {
+   "ref": "securite-justice/places-prison",
+   "position": "Construire 30 000 places pour les peines courtes par une loi d'accélération (prisons modulaires, foncier de l'État)."
+  },
+  {
+   "ref": "securite-justice/acces-justice",
+   "position": "Recréer les juges de paix pour une justice civile plus rapide et plus proche."
+  },
+  {
+   "ref": "securite-justice/fraude",
+   "position": "Créer un grand service de renseignement économique et financier à Bercy."
+  },
+  {
+   "ref": "securite-justice/pol-municipales",
+   "position": "Donner plus de pouvoirs aux policiers municipaux et aux maires, avec amendes rapides, TIG et suspension d'aide sociale contre les incivilités."
+  },
+  {
+   "ref": "securite-justice/squat-expulsions",
+   "position": "Réduire drastiquement la durée des procédures d'impayés de loyer, sanctionner les mauvais payeurs de mauvaise foi, retirer le logement social aux auteurs de troubles graves."
+  },
+  {
+   "ref": "securite-justice/incivilites-amendes",
+   "position": "Pouvoir de sanction des maires (amendes rapides, TIG, suspension d'aide sociale) et recouvrement automatique des amendes, y compris sur les prestations sociales."
+  },
+  {
+   "ref": "securite-justice/islamisme",
+   "position": "Interdire les Frères musulmans et dissoudre les organisations affiliées."
+  },
+  {
+   "ref": "securite-justice/surveillance-techno",
+   "position": "Vidéoprotection avec IA contre casseurs et criminels, et reconnaissance faciale ciblée et strictement encadrée."
+  },
+  {
+   "ref": "securite-justice/magistrats-formation",
+   "position": "Réformer recrutement et formation en ouvrant la profession à ceux qui ont exercé d'autres métiers du droit, comme les avocats."
+  },
+  {
+   "ref": "securite-justice/prostitution",
+   "position": "S'attaquer au proxénétisme en ligne en faisant fermer les sites qui le laissent prospérer."
+  },
+  {
+   "ref": "securite-justice/feux-forets-flotte",
+   "position": "Construire en France le Canadair français, nos propres bombardiers d'eau."
+  },
+  {
+   "ref": "securite-justice/maintien-ordre",
+   "position": "Appliquer aux casseurs les mesures de prévention antiterroristes : fichier dédié, visites domiciliaires, mesures individuelles de contrôle, assignation à résidence."
+  },
+  {
+   "ref": "securite-justice/passeurs",
+   "position": "Sanctionner les passeurs à l'échelle européenne : gel des avoirs, interdiction du territoire, réseaux frappés."
+  },
+  {
+   "ref": "securite-justice/narco-exception",
+   "position": "Instaurer un « état d'urgence narco » limité dans le temps et l'espace : interpellations de nuit, assignation à résidence, gardes à vue étendues, reconnaissance faciale ciblée, sous contrôle du juge."
+  }
+ ]
+}

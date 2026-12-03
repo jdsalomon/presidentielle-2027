@@ -1,0 +1,23 @@
+Les 28 mesures ont une ligne dans `e01.jsonl`, `e02.jsonl` et `e03.jsonl`. Le validateur passe sans erreur sur le dossier complet. Seules 7 d'entre elles ont un montant, et 5 de ces 7 sont à confiance faible. Les 21 autres sont classées `inestimable`, faute de périmètre, de volume ou d'enveloppe dans le programme.
+
+**Mesures avec un montant :**
+
+| Réf. | Mesure | Montant (Md€) | Méthode | Confiance |
+|---|---|---|---|---|
+| 048 | Plans d'investissement public (partie non chiffrée) | 3 à 6 par an | calcul | faible |
+| 103 | Nationalisation d'ArcelorMittal France (rachat seul) | 1 à 6, en une fois | estimation indépendante | moyenne |
+| 109 | Robotisation à 400 robots pour 10 000 salariés | 0,2 à 0,7 par an | calcul | faible |
+| 209 | Retour sur les privatisations | 15 à 50, en une fois | estimation officielle | faible |
+| 261 | Autorisation préalable des LBO et fin de leurs avantages fiscaux (recette) | 0,1 à 1 par an | calcul | faible |
+| 746 | Investissement quantique | 0,12 à 0,34 par an | estimation officielle | faible |
+| 756 | Fonderie de microprocesseurs | 2,9 à 7,5, en une fois | estimation officielle | faible |
+
+**Points à connaître :**
+- **048 :** je n'ai compté que la part non chiffrée par le candidat. Ses 10 Md€ de planification écologique (c004 et 027) et les 100 Md€ du pôle public bancaire ne sont pas recomptés.
+- **103 et 209 :** ce sont des rachats, donc des opérations financières qui augmentent la dette plutôt que le déficit. Pour 209, les chiffres datent de 2019-2020 et les autoroutes en forment l'essentiel.
+- **Sources :** pour 103, la source Sénat donne 1 à 6 Md€, avec une valorisation de travail à 3 Md€. Pour la ligne 048 et pour 103 (La Boétie, L'Essentiel de l'Éco), plusieurs extraits viennent de résumés de recherche, pas de la page ouverte. Les extraits n'ont donc pas tous été recopiés mot pour mot depuis la page elle-même.
+- **Doublons :** 096, 112, 646, 750, 1143, 1147 et 1148 sont rattachés à une autre mesure de la liste.
+
+TERMINÉ 28 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/melenchon-lfi/entreprises-industrie: 28/28 mesures chiffrées, 0 erreur(s)

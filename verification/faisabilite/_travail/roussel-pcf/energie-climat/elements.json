@@ -1,0 +1,73 @@
+{
+ "unite": "roussel-pcf/energie-climat",
+ "a_examiner": [
+  {
+   "ref": "energie-climat/eolien-solaire",
+   "position": "Politique démocratique et publique d'implantation des renouvelables qui préserve les terres agricoles."
+  },
+  {
+   "ref": "energie-climat/mix-sortie-fossiles",
+   "position": "Choisir à la fois nucléaire et renouvelable avec planification publique, et doubler la production d'électricité d'ici 2050."
+  },
+  {
+   "ref": "energie-climat/prix-electricite-gaz",
+   "position": "Baisser de 30 % les tarifs de l'électricité et du gaz pour ménages et entreprises."
+  },
+  {
+   "ref": "energie-climat/renovation-logements",
+   "position": "Budget de l'ANAH à 20 Md€ par an étendu à tout le parc, prêts à taux zéro et subventions, 500 000 logements sociaux réhabilités par an sans hausse de loyer, moratoire sur les démolitions."
+  },
+  {
+   "ref": "energie-climat/controle-public-energie",
+   "position": "Pôle public de l'énergie (EDF, Engie, TotalEnergies) et énergie et ressources naturelles sous contrôle public, hors des marchés."
+  },
+  {
+   "ref": "energie-climat/vehicules-electriques",
+   "position": "Produire une petite voiture électrique abordable avec aide consolidée, prêt à taux zéro, prime à la conversion jusqu'à 10 000 €, bonus recalibré (moins de 1,8 t et 35 000 €), malus plus sévère et sanctions sur les flottes d'entreprise."
+  },
+  {
+   "ref": "energie-climat/planification-trajectoire",
+   "position": "Atteindre la neutralité carbone en 2050 par le Plan climat Empreinte 2050 du PCF."
+  },
+  {
+   "ref": "energie-climat/chaleur-batiments-villes",
+   "position": "Plan d'urgence de plans climats dans les quartiers prioritaires : éradication des passoires et isolation d'ici 2035, végétalisation massive, géothermie."
+  },
+  {
+   "ref": "energie-climat/marche-europeen-energie",
+   "position": "Sortir du marché spéculatif européen de l'électricité et constituer un pôle public de l'énergie."
+  },
+  {
+   "ref": "energie-climat/precarite-energetique",
+   "position": "Interdire les coupures d'eau et d'énergies pour les personnes en difficulté."
+  },
+  {
+   "ref": "energie-climat/fret-rail-mobilites",
+   "position": "Porter le fret ferroviaire à 30 % (plan de 4 Md€), le fret maritime et fluvial à 10 %, investir 10 Md€ par an dans ports et rail, restreindre à terme le camion quand une alternative ferrée existe, développer l'autocar rural."
+  },
+  {
+   "ref": "energie-climat/industrie-relocalisation",
+   "position": "Planification démocratique pour réindustrialiser, reconquérir chimie, métallurgie et sidérurgie, électrifier et décarboner chimie et acier, souveraineté industrielle sur trois niveaux."
+  },
+  {
+   "ref": "energie-climat/commerce-carbone-frontieres",
+   "position": "Protections sociales et écologiques combinant taxations en cas de non-respect des règles et incitations à les appliquer."
+  },
+  {
+   "ref": "energie-climat/assurance-indemnisation",
+   "position": "Nationaliser des groupes d'assurances et gérer publiquement une partie de la couverture des risques liés au logement via une cotisation des locataires."
+  },
+  {
+   "ref": "energie-climat/electrification-chauffage",
+   "position": "Électrifier les usages dans le transport, l'agriculture et le logement et décarboner la chimie et l'acier."
+  },
+  {
+   "ref": "energie-climat/aerien",
+   "position": "Plus de régulation du secteur, taxes progressives selon le nombre de voyages, interdiction de la vente de billets sous le niveau des taxes, fin des avantages fiscaux dont l'absence de taxe sur le kérosène."
+  },
+  {
+   "ref": "energie-climat/diplomatie-climat",
+   "position": "Créer un Fonds européen pour le co-développement avec le Sud, par création monétaire en euros."
+  }
+ ]
+}

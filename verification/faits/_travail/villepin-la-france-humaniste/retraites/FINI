@@ -1,0 +1,16 @@
+J'ai vérifié les quatre éléments : aucun n'est tranché par une source officielle recopiable. Le validateur passe à zéro erreur.
+
+- **a083** (50 % des liquidants du privé au chômage) : invérifiable. Les fiches DREES « situation des assurés en fin de carrière » sont des PDF que l'outil n'a pas pu lire, et aucune page lisible ne donne ce chiffre. Une recherche indique que près de sept nouveaux retraités sur dix passeraient directement de l'emploi à la retraite (édition 2024). Je n'ai pas pu le recopier, donc je ne l'ai pas utilisé pour un verdict « faux ».
+- **a086** (15 Md€ par an en capitalisation publique) : approximatif. C'est une dotation choisie, pas une estimation. Elle représente environ 4,9 % des dépenses des régimes de base vieillesse (304 Md€ en 2025, selon le Sénat). Le texte ne dit ni d'où viennent les 15 Md€, ni ce que coûterait le rendement fixe garanti.
+- **c017** (financement par cotisations et par un fonds des avantages non contributifs) : invérifiable. Aucun montant ni taux n'est donné pour ce fonds.
+- **c018** (coût de 15 Md€ par an) : approximatif, pour les mêmes raisons que a086.
+
+Le dernier fichier contient une omission et une incohérence :
+- **Omission :** le coût de la retraite minimum d'État, le montant du fonds des avantages non contributifs et le passif du rendement fixe garanti ne sont chiffrés nulle part.
+- **Incohérence :** le texte ne dit pas si les 15 Md€ s'ajoutent au financement actuel des retraites ou s'y substituent.
+
+Les fichiers sont `f01.jsonl` (les quatre éléments) et `f02.jsonl` (omission et incohérence), dans `verification/faits/_travail/villepin-la-france-humaniste/retraites/`.
+
+TERMINÉ 4 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste/retraites: 4/4 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

@@ -1,0 +1,53 @@
+{
+ "unite": "kazib-revolution-permanente/finances-publiques-fiscalite",
+ "a_examiner": [
+  {
+   "ref": "finances-publiques-fiscalite/sectoriel",
+   "position": "Investissements massifs dans les services publics sous contrôle des travailleurs, et moyens de l'éducation et du supérieur alignés sur la hausse des effectifs."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/aides-ent",
+   "position": "Supprimer les aides aux grandes entreprises, récupérer l'argent public des entreprises qui licencient et privilégier petits producteurs, artisans et commerçants."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/is",
+   "position": "Majoration de l'impôt sur les sociétés à 50 % minimum."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cotis",
+   "position": "Remplacer le financement des retraites par cotisations par un impôt sur le grand patronat."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/banques",
+   "position": "Exproprier les grandes banques et assurances pour créer un monopole public du crédit sous contrôle des travailleurs, avec prêts à taux zéro, fin des agios et des frais bancaires."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/fortune",
+   "position": "Rétablir l'impôt sur les grandes fortunes (5 Md€ par an)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/fraude",
+   "position": "Augmenter les amendes des grands fraudeurs et les moyens contre l'évasion fiscale (100 Md€ par an)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ir",
+   "position": "Forte hausse de la progressivité, jusqu'à 100 % sur les revenus du capital au-dessus de 260 000 €."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/capital",
+   "position": "Progressivité jusqu'à 100 % sur les revenus du capital au-dessus de 260 000 €."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/tva",
+   "position": "Suppression immédiate de la TVA, jugée l'impôt indirect le plus injuste."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/defense",
+   "position": "Pas un euro pour la guerre : démantèlement de la machine de guerre française et redéploiement du budget de l'armée vers des usages socialement utiles."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/prix",
+   "position": "Gel des prix de tous les produits de première nécessité, y compris des loyers."
+  }
+ ]
+}

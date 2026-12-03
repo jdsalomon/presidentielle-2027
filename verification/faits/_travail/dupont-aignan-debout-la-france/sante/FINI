@@ -1,0 +1,18 @@
+J'ai vérifié les 4 éléments et relevé 2 incohérences. Le validateur final donne zéro erreur.
+
+| Réf | Verdict | Points clés |
+|---|---|---|
+| a068 | approximatif | En avril 2025, la FDA a accordé à DAMO Panda (Alibaba) une désignation « dispositif révolutionnaire », pas une approbation. L'outil ne concerne que le cancer du pancréas, et la sensibilité supérieure aux radiologues vient de tests initiaux. Aucune page de la FDA n'a pu être ouverte (accès refusé), donc je n'ai pas conclu « trompeur ». |
+| a079 | approximatif | Service-public.fr confirme que le RSA ne demande qu'une résidence stable et effective. Le délai de 3 mois pour l'assurance maladie est exact sans reprise d'activité. Il tombe dès la première heure travaillée, ce que le livret ne dit pas. Je n'ai pas vérifié les aides au logement. |
+| c024 | invérifiable | L'enveloppe de 2 Md€ regroupe cinq mesures sans détail par ligne. La seule partie que j'ai pu estimer est la bourse. Elle coûterait au plus environ 69 M€ par an, soit 4 761 contrats médecine cumulés (bilan CNG 2025) × 14 400 €. C'est un plafond, calculé comme si tous les contrats étaient actifs en même temps. Je n'ai trouvé aucun coût officiel pour les lits, les maternités, la consultation ou les camions de santé. |
+| 084 | approximatif | Le dispositif existant (contrat d'engagement de service public) donne 1 200 € brut par mois, pour une durée d'engagement égale à celle de la bourse, au minimum 2 ans. Les 2 Md€ correspondent à toute l'enveloppe santé, pas à la bourse seule. |
+
+Les deux incohérences :
+- **Durée d'installation :** le livret de 2024 dit trois ans, le cahier rouge et le programme de 2026 disent cinq ans.
+- **Montant de 2 Md€ :** le cahier rouge l'attribue à l'ensemble « santé des Français », mais la fiche sur la bourse le rattache à cette seule mesure.
+
+Les fichiers sont `f01.jsonl` (les 4 éléments) et `f02.jsonl` (les 2 incohérences) dans `verification/faits/_travail/dupont-aignan-debout-la-france/sante/`.
+
+TERMINÉ 4 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/dupont-aignan-debout-la-france/sante: 4/4 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

@@ -1,0 +1,20 @@
+Les deux éléments sont vérifiés et le validateur final ne signale aucune erreur. Les lignes sont dans `f01.jsonl` (les 2 éléments) et `f02.jsonl` (3 incohérences ou omissions).
+
+- **a013, « 18 mois en France, 12 en Allemagne » : approximatif.**
+  - Les deux chiffres sont exacts pour les moins de 50 ans. En France, la durée maximale est de 18 mois pour les moins de 55 ans, d'après l'Unédic. En Allemagne, elle est de 12 mois pour les moins de 50 ans, d'après le § 147 SGB III.
+  - Le livret les présente comme valables pour tous, alors que les deux systèmes allongent la durée avec l'âge (jusqu'à 27 mois en France, 24 en Allemagne).
+  - Pour les ruptures conventionnelles depuis le 1er septembre 2026, le plafond des moins de 55 ans est de 15 mois en France (service-public.gouv.fr).
+- **a068, « niveau de vie proche du SMIC sans travailler » : approximatif.**
+  - Selon la DREES (données 2021, publiées en février 2026), le niveau de vie médian est de 950 € pour le RSA, 1 200 € pour l'ASS et 1 700 € pour l'ARE. Pour l'ensemble de la population, il est de 1 930 €.
+  - L'affirmation tient pour une partie des allocataires du chômage, pas pour les minima sociaux.
+  - Je n'ai pas obtenu de source lisible sur le niveau de vie d'un salarié au SMIC. Le PDF DREES des cas-types n'a pas pu être lu par l'outil, donc la comparaison directe avec le SMIC n'est pas chiffrée et le niveau de vie médian de la population sert de repère.
+- **Incohérences et omissions (f02).**
+  1. **Périmètre de la mesure n°55 :** le livret dit « sauf seniors » sans fixer d'âge, alors que la page Travail précise « moins de 50 ans ».
+  2. **Économies redistribuées :** la mesure n°77 redistribue une partie des économies sociales en pouvoir d'achat, alors que ces mêmes économies portent la moitié des 150 Md€.
+  3. **Omission :** les mesures coûteuses (allocation de 350 €, exonérations d'heures supplémentaires, baisse des impôts de production, etc.) n'apparaissent pas dans le chiffrage de 150 Md€.
+
+Ces trois lignes s'appuient uniquement sur les documents du candidat, donc leurs `sources_verification` sont vides.
+
+TERMINÉ 2 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/philippe-horizons/protection-sociale: 2/2 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

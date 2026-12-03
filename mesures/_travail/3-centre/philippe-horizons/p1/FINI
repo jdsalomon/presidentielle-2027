@@ -1,0 +1,20 @@
+TERMINÉ 253 mesures
+
+Le validateur donne 0 erreur et 0 avertissement avec `--numeros 142`, et aucun numéro officiel (N°1 à N°142) ne manque. Les mesures sont dans `mesures/_travail/3-centre/philippe-horizons/p1/`, en 11 fichiers (`01.jsonl` à `11.jsonl`), de `philippe-horizons-001` à `philippe-horizons-253`.
+
+- **Mesures sans numéro officiel :** une cinquantaine viennent uniquement des pages thématiques du site, sans numéro dans le livret (par exemple les ingénieurs de 40 000 à 100 000, la réduction d'impôt de 3 000 € pour les familles plus aisées, la suspension de l'asile en Guyane). Leur `numero_officiel` est `null`.
+- **Doublons fusionnés :**
+  - N°94 et N°111 (prêt à taux zéro « familles ») forment une seule ligne, numérotée « N°94, N°111 ».
+  - N°81 et N°119 (droit à la reconversion face à l'IA) forment une seule ligne, numérotée « N°81, N°119 ».
+  - Les mesures présentes dans le livret et sur le site ont toutes leurs sources réunies.
+- **Découpage :** un numéro est découpé en plusieurs lignes quand il regroupe des actions adoptables séparément. Chaque ligne garde alors le même numéro (N°8, N°83, N°102 et N°135, par exemple).
+- **N°26 (Inspection nationale de l'enfance) :** sur la page 14 du livret, son texte est entrelacé avec celui de N°29 à cause de la mise en page en colonnes. La citation reprend donc les seules lignes contiguës.
+- **Page de N°67 à N°70 :** ces mesures sont à la page 24 du livret, et non 25 comme je l'avais d'abord indiqué ; c'est corrigé.
+- **Coquilles OCR du livret :**
+  - N°86 : « contreprises » pour « coentreprises » ; la citation garde la faute, l'intitulé est corrigé.
+  - N°125 : le mot « au » manque dans la phrase d'origine ; j'ai cité la phrase suivante.
+- **Écart sur N°55 :** le livret dit « sauf pour les demandeurs d'emploi seniors », alors que les pages thématiques précisent « moins de 50 ans ». La ligne reprend le livret et mentionne la précision en détail.
+- **Page de synthèse (priorités, page 7 du livret) :** je l'ai ajoutée en source des mesures concernées. Un doute subsiste pour les « 100 000 ingénieurs formés par an » de la priorité 08 : je les ai rattachés à la mesure des ingénieurs formés (40 000 → 100 000), qui est hors livret.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/3-centre/philippe-horizons/p1: 253 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : securite-justice 38, logement 26, immigration 24, ecole 23, energie-climat 21, famille-enfance 18, numerique-ia 17, outre-mer 17, entreprises-industrie 12, retraites 8, travail-salaires 8, defense 7, europe-international 6, etat-services-publics 6, agriculture-alimentation 6, protection-sociale 4, enseignement-superieur-recherche 4, finances-publiques-fiscalite 3, transports 2, environnement-biodiversite 2, sante 1

@@ -1,0 +1,15 @@
+J'ai chiffré deux des trois mesures. La troisième est jugée inestimable. Le validateur donne zéro erreur, y compris en lancement final. Les trois lignes sont dans `e01.jsonl`.
+
+| Mesure | Montant (Md€/an, croisière) | Méthode | Confiance |
+|---|---|---|---|
+| 144 – Supprimer les charges des employeurs à domicile au niveau du SMIC | perte de recettes de 1,5 à 3,0 | calcul | faible |
+| 145 – Charges patronales négatives pour les embauches de personnes au RSA depuis plus de 2 ans | coût de 0,1 à 0,7 | calcul | faible |
+| 236 – Dérogation à la durée légale par accord d'entreprise, majoration des heures supplémentaires à 10 % | inestimable | inestimable | faible |
+
+- **144 :** la masse salariale nette 2023 de l'emploi à domicile est de 5,455 Md€ (Urssaf, Stat'ur n°391). J'en déduis un salaire brut d'environ 7,0 Md€. J'applique un taux patronal de 40 à 45 %, puis je retire les aides déjà en vigueur. Ce taux n'est pas confirmé par la page Urssaf des barèmes, que je n'ai pas pu ouvrir. Il vient de sites non officiels, et c'est la principale fragilité de ce chiffre.
+- **145 :** le stock est de 1,84 million d'allocataires du RSA fin 2024 (DREES). J'estime à environ 59 % la part au RSA depuis au moins 2 ans (DREES, fin 2020, relevé dans un résultat de recherche et non sur la fiche elle-même). Le nombre d'embauches (5 à 15 % du stock) et l'aide unitaire (10 à 20 % du SMIC brut annuel) sont des hypothèses de ma part, car le candidat ne donne ni montant ni volume. Les économies de RSA liées aux retours à l'emploi ne sont pas déduites.
+- **236 :** la formule « sans supplément de charges patronales » est ambiguë, et le candidat ne donne ni volume d'heures ni durée légale par défaut. Si elle signifie que les cotisations de droit commun restent dues, l'effet direct est quasi nul. Si elle signifie une exonération, il manque le volume d'heures concerné. L'ordre de grandeur de la loi TEPA (4 à 5 Md€ par an) est cité comme repère, mais le dispositif n'est pas comparable.
+
+TERMINÉ 2 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/lisnard-nouvelle-energie/travail-salaires: 3/3 mesures chiffrées, 0 erreur(s)

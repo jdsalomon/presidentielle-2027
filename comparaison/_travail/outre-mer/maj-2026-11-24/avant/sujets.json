@@ -1,0 +1,560 @@
+{
+ "theme": "outre-mer",
+ "mesures_lues": 238,
+ "ecartees": [],
+ "sujets": [
+  {
+   "slug": "statut",
+   "question": "Quel avenir institutionnel pour les territoires ultramarins : autonomie, indépendance, départementalisation ou maintien du cadre actuel ?",
+   "description": "Statuts, autodétermination, consultations et référendums, collectivité unique, conférences ou congrès sur l'avenir institutionnel.",
+   "mesures": [
+    "kazib-revolution-permanente-031",
+    "kazib-revolution-permanente-101",
+    "melenchon-lfi-072",
+    "melenchon-lfi-782",
+    "melenchon-lfi-784",
+    "melenchon-lfi-871",
+    "batho-generation-ecologie-024",
+    "roussel-pcf-056",
+    "roussel-pcf-057",
+    "tondelier-les-ecologistes-625",
+    "tondelier-les-ecologistes-632",
+    "tondelier-les-ecologistes-641",
+    "tondelier-les-ecologistes-643",
+    "tondelier-les-ecologistes-891",
+    "philippot-les-patriotes-139",
+    "philippot-les-patriotes-140",
+    "philippot-les-patriotes-147",
+    "asselineau-upr-161",
+    "branco-les-ruches-231",
+    "branco-les-ruches-715",
+    "egger-solution-democratique-030",
+    "tinland-republique-citoyenne-030",
+    "tinland-republique-citoyenne-235"
+   ]
+  },
+  {
+   "slug": "nouvelle-caledonie",
+   "question": "Quelle solution politique, économique et sociale pour la Nouvelle-Calédonie (Kanaky) ?",
+   "description": "Accords de Nouméa ou de Bougival, indépendance, création d'un État, plan de réparation et stratégie économique pour l'archipel.",
+   "mesures": [
+    "kazib-revolution-permanente-031",
+    "melenchon-lfi-784",
+    "melenchon-lfi-905",
+    "glucksmann-place-publique-ps-256",
+    "roussel-pcf-057",
+    "tondelier-les-ecologistes-632",
+    "tondelier-les-ecologistes-633",
+    "philippot-les-patriotes-139",
+    "egger-solution-democratique-030"
+   ]
+  },
+  {
+   "slug": "pilotage-etat",
+   "question": "Comment l'État doit-il organiser et piloter sa politique en faveur des outre-mer ?",
+   "description": "Ministère dédié, loi de programmation, intégration dans les politiques nationales, égalité des droits et liens avec les territoires.",
+   "mesures": [
+    "philippe-horizons-209",
+    "le-pen-rn-044",
+    "philippot-les-patriotes-145",
+    "philippot-les-patriotes-148",
+    "lassalle-resistons-151"
+   ]
+  },
+  {
+   "slug": "vie-chere",
+   "question": "Quelles mesures contre la vie chère en outre-mer (prix, marges, monopoles, aides aux ménages) ?",
+   "description": "Encadrement ou plafonnement des prix, bouclier qualité-prix, lutte contre monopoles et oligopoles, primes, tarifs bancaires et de télécommunication, préférence aux produits locaux.",
+   "mesures": [
+    "melenchon-lfi-085",
+    "melenchon-lfi-234",
+    "melenchon-lfi-901",
+    "melenchon-lfi-902",
+    "glucksmann-place-publique-ps-251",
+    "glucksmann-place-publique-ps-252",
+    "glucksmann-place-publique-ps-257",
+    "tondelier-les-ecologistes-623",
+    "tondelier-les-ecologistes-624",
+    "tondelier-les-ecologistes-639",
+    "philippe-horizons-207",
+    "philippe-horizons-208",
+    "philippot-les-patriotes-141",
+    "philippot-les-patriotes-142",
+    "branco-les-ruches-624",
+    "tinland-republique-citoyenne-241",
+    "tinland-republique-citoyenne-242",
+    "tinland-republique-citoyenne-245",
+    "tinland-republique-citoyenne-246"
+   ]
+  },
+  {
+   "slug": "octroi-fiscalite",
+   "question": "Quelle fiscalité spécifique pour les outre-mer (octroi de mer, défiscalisation, aides aux entreprises) ?",
+   "description": "Réforme ou reconduction de l'octroi de mer, dispositifs de défiscalisation, LODEOM, allègements fiscaux et aides à l'investissement.",
+   "mesures": [
+    "glucksmann-place-publique-ps-250",
+    "tondelier-les-ecologistes-624",
+    "philippe-horizons-207",
+    "retailleau-les-republicains-129",
+    "le-pen-rn-126",
+    "le-pen-rn-186",
+    "le-pen-rn-190",
+    "le-pen-rn-196",
+    "philippot-les-patriotes-143",
+    "tinland-republique-citoyenne-240",
+    "tinland-republique-citoyenne-243"
+   ]
+  },
+  {
+   "slug": "transport-aerien",
+   "question": "Comment agir sur le prix et la desserte des liaisons aériennes et la continuité territoriale avec l'Hexagone ?",
+   "description": "Plafonnement ou régulation des billets d'avion, tarifs réglementés, audit du secteur, continuité territoriale.",
+   "mesures": [
+    "melenchon-lfi-903",
+    "melenchon-lfi-908",
+    "roussel-pcf-318",
+    "ruffin-debout-092",
+    "tondelier-les-ecologistes-624",
+    "philippot-les-patriotes-144",
+    "asselineau-upr-158"
+   ]
+  },
+  {
+   "slug": "emploi-fonction-publique",
+   "question": "Quelle politique de l'emploi local et de la fonction publique en outre-mer (recrutements locaux, surrémunération) ?",
+   "description": "Quotas de recrutement local, indexation des salaires des fonctionnaires, formation de forces de l'ordre et fonctionnaires ultramarins, emploi local.",
+   "mesures": [
+    "melenchon-lfi-907",
+    "philippe-horizons-221",
+    "philippot-les-patriotes-146",
+    "tinland-republique-citoyenne-244",
+    "tinland-republique-citoyenne-248",
+    "tinland-republique-citoyenne-249"
+   ]
+  },
+  {
+   "slug": "eau",
+   "question": "Comment garantir l'accès à l'eau potable et l'assainissement en outre-mer ?",
+   "description": "Plans eau, rénovation des canalisations, gestion publique ou financement, dette des usagers, situations d'urgence à Mayotte et en Guadeloupe.",
+   "mesures": [
+    "melenchon-lfi-133",
+    "melenchon-lfi-134",
+    "melenchon-lfi-135",
+    "melenchon-lfi-136",
+    "melenchon-lfi-137",
+    "melenchon-lfi-138",
+    "melenchon-lfi-139",
+    "melenchon-lfi-486",
+    "glucksmann-place-publique-ps-253",
+    "tondelier-les-ecologistes-086",
+    "tondelier-les-ecologistes-626",
+    "tondelier-les-ecologistes-637",
+    "becht-sans-etiquette-248",
+    "becht-sans-etiquette-249",
+    "philippe-horizons-211",
+    "philippe-horizons-212",
+    "philippot-les-patriotes-144",
+    "lassalle-resistons-156"
+   ]
+  },
+  {
+   "slug": "energie",
+   "question": "Quelle politique énergétique pour les outre-mer (autonomie, renouvelables, autres sources) ?",
+   "description": "Autonomie énergétique, énergies renouvelables, stockage et Micro-STEP, soutiens spécifiques, hydrocarbures.",
+   "mesures": [
+    "melenchon-lfi-084",
+    "melenchon-lfi-089",
+    "tondelier-les-ecologistes-627",
+    "becht-sans-etiquette-247",
+    "philippe-horizons-219",
+    "retailleau-les-republicains-242",
+    "retailleau-les-republicains-243",
+    "retailleau-les-republicains-248",
+    "branco-les-ruches-672",
+    "lassalle-resistons-154"
+   ]
+  },
+  {
+   "slug": "risques-naturels",
+   "question": "Comment renforcer la résilience des outre-mer face aux risques naturels et au changement climatique ?",
+   "description": "Prévention des cyclones, séismes, submersions, érosion du littoral, assurance des risques climatiques, adaptation.",
+   "mesures": [
+    "melenchon-lfi-090",
+    "glucksmann-place-publique-ps-255",
+    "ruffin-debout-221",
+    "tondelier-les-ecologistes-044",
+    "tondelier-les-ecologistes-627",
+    "tondelier-les-ecologistes-628",
+    "becht-sans-etiquette-246",
+    "philippe-horizons-213",
+    "lassalle-resistons-155"
+   ]
+  },
+  {
+   "slug": "sargasses",
+   "question": "Quel plan contre les échouages de sargasses dans les Antilles ?",
+   "description": "Ramassage en mer, reconnaissance de catastrophe naturelle, coopération internationale sur les sargasses.",
+   "mesures": [
+    "melenchon-lfi-697",
+    "tondelier-les-ecologistes-628",
+    "tondelier-les-ecologistes-640",
+    "philippe-horizons-217"
+   ]
+  },
+  {
+   "slug": "pollutions-victimes",
+   "question": "Comment dépolluer et indemniser les victimes des pollutions historiques en outre-mer (chlordécone, essais nucléaires, mercure) ?",
+   "description": "Dépollution des sols et eaux, fonds d'indemnisation, reconnaissance de crises sanitaires, essais nucléaires en Polynésie, mercure en Guyane.",
+   "mesures": [
+    "melenchon-lfi-092",
+    "melenchon-lfi-481",
+    "melenchon-lfi-482",
+    "melenchon-lfi-486",
+    "melenchon-lfi-637",
+    "tondelier-les-ecologistes-396",
+    "tondelier-les-ecologistes-640",
+    "tondelier-les-ecologistes-644",
+    "tondelier-les-ecologistes-645",
+    "branco-les-ruches-507",
+    "branco-les-ruches-626"
+   ]
+  },
+  {
+   "slug": "agriculture-alimentation",
+   "question": "Quelle politique agricole et alimentaire pour les outre-mer (autosuffisance, aides, modèle agricole) ?",
+   "description": "Autosuffisance alimentaire, agriculture vivrière ou familiale, aides POSEI, pratiques agroécologiques, adaptation climatique, produits sous label.",
+   "mesures": [
+    "melenchon-lfi-084",
+    "melenchon-lfi-087",
+    "melenchon-lfi-092",
+    "ruffin-debout-115",
+    "tondelier-les-ecologistes-629",
+    "tondelier-les-ecologistes-639",
+    "tondelier-les-ecologistes-642",
+    "becht-sans-etiquette-251",
+    "philippe-horizons-212",
+    "philippe-horizons-213",
+    "branco-les-ruches-624",
+    "branco-les-ruches-625",
+    "tinland-republique-citoyenne-015",
+    "tinland-republique-citoyenne-236"
+   ]
+  },
+  {
+   "slug": "foncier",
+   "question": "Comment réformer la répartition des terres et la politique foncière en outre-mer ?",
+   "description": "Réforme agraire, redistribution des terres, régulation foncière, restitution de forêts aux peuples autochtones.",
+   "mesures": [
+    "tondelier-les-ecologistes-091",
+    "tondelier-les-ecologistes-648",
+    "branco-les-ruches-625",
+    "tinland-republique-citoyenne-238"
+   ]
+  },
+  {
+   "slug": "developpement-economique",
+   "question": "Quelle stratégie de développement économique pour les outre-mer (industrie, filières, tourisme, zones franches) ?",
+   "description": "Grands projets industriels, hubs régionaux, tourisme, biotechnologies, zones franches, valorisation des ressources locales, investissement productif.",
+   "mesures": [
+    "melenchon-lfi-085",
+    "melenchon-lfi-086",
+    "melenchon-lfi-091",
+    "tondelier-les-ecologistes-633",
+    "becht-sans-etiquette-023",
+    "becht-sans-etiquette-250",
+    "becht-sans-etiquette-251",
+    "becht-sans-etiquette-253",
+    "becht-sans-etiquette-254",
+    "becht-sans-etiquette-255",
+    "becht-sans-etiquette-256",
+    "becht-sans-etiquette-333",
+    "philippe-horizons-209",
+    "dupont-aignan-debout-la-france-081",
+    "retailleau-les-republicains-129",
+    "le-pen-rn-125",
+    "le-pen-rn-196",
+    "le-pen-rn-202",
+    "philippot-les-patriotes-146",
+    "branco-les-ruches-252",
+    "branco-les-ruches-347",
+    "collovati-le-peuple-francais-073",
+    "lassalle-resistons-152",
+    "tinland-republique-citoyenne-235",
+    "tinland-republique-citoyenne-246",
+    "tinland-republique-citoyenne-250"
+   ]
+  },
+  {
+   "slug": "services-publics",
+   "question": "Quel plan d'investissement dans les services et infrastructures publics des outre-mer ?",
+   "description": "Plans pluriannuels ou massifs pour écoles, santé, réseaux, équipements, rattrapage des infrastructures.",
+   "mesures": [
+    "melenchon-lfi-900",
+    "melenchon-lfi-903",
+    "melenchon-lfi-904",
+    "tondelier-les-ecologistes-373",
+    "tondelier-les-ecologistes-626",
+    "becht-sans-etiquette-248",
+    "dupont-aignan-debout-la-france-081",
+    "le-pen-rn-202",
+    "philippot-les-patriotes-144",
+    "asselineau-upr-157"
+   ]
+  },
+  {
+   "slug": "transports-internes",
+   "question": "Quelles infrastructures et mobilités à l'intérieur des territoires ultramarins (routes, rail, transports collectifs, maritime) ?",
+   "description": "Transports collectifs, ferroviaire, désenclavement routier, mobilités douces, liaisons maritimes, pistes d'aéroport, concurrence dans les transports.",
+   "mesures": [
+    "melenchon-lfi-093",
+    "melenchon-lfi-903",
+    "glucksmann-place-publique-ps-254",
+    "tondelier-les-ecologistes-036",
+    "tondelier-les-ecologistes-626",
+    "tondelier-les-ecologistes-640",
+    "tondelier-les-ecologistes-646",
+    "philippe-horizons-208",
+    "philippe-horizons-214",
+    "philippe-horizons-222"
+   ]
+  },
+  {
+   "slug": "sante",
+   "question": "Quelle politique de santé et d'offre de soins en outre-mer ?",
+   "description": "Hôpitaux, lutte contre les inégalités de santé, santé publique, application de la loi sur le sucre et le sel.",
+   "mesures": [
+    "melenchon-lfi-653",
+    "melenchon-lfi-904",
+    "tondelier-les-ecologistes-630",
+    "becht-sans-etiquette-248",
+    "philippe-horizons-215",
+    "philippot-les-patriotes-144",
+    "lassalle-resistons-157"
+   ]
+  },
+  {
+   "slug": "education",
+   "question": "Quelle politique d'éducation, de formation et d'enseignement supérieur en outre-mer ?",
+   "description": "Écoles, universités et antennes locales, aides étudiantes, formations aux métiers locaux, lycées de la mer, scolarisation.",
+   "mesures": [
+    "melenchon-lfi-091",
+    "melenchon-lfi-1036",
+    "melenchon-lfi-1075",
+    "melenchon-lfi-717",
+    "melenchon-lfi-730",
+    "melenchon-lfi-904",
+    "tondelier-les-ecologistes-293",
+    "tondelier-les-ecologistes-315",
+    "tondelier-les-ecologistes-626",
+    "tondelier-les-ecologistes-631",
+    "tondelier-les-ecologistes-637",
+    "dupont-aignan-debout-la-france-081",
+    "philippot-les-patriotes-144",
+    "branco-les-ruches-623"
+   ]
+  },
+  {
+   "slug": "protection-enfance",
+   "question": "Quelles mesures pour la protection des enfants en outre-mer ?",
+   "description": "Plans de rattrapage et structures de protection de l'enfance et des droits des enfants.",
+   "mesures": [
+    "melenchon-lfi-367",
+    "tondelier-les-ecologistes-637",
+    "branco-les-ruches-560"
+   ]
+  },
+  {
+   "slug": "culture-langues-histoire",
+   "question": "Quelle place pour les langues, les cultures, l'histoire et la mémoire des outre-mer ?",
+   "description": "Enseignement des langues régionales et de l'histoire ultramarine, mémoire de l'esclavage, reconnaissance culturelle, échanges scolaires, lieux culturels.",
+   "mesures": [
+    "melenchon-lfi-464",
+    "melenchon-lfi-906",
+    "tondelier-les-ecologistes-348",
+    "tondelier-les-ecologistes-360",
+    "tondelier-les-ecologistes-361",
+    "tondelier-les-ecologistes-631",
+    "asselineau-upr-159",
+    "lassalle-resistons-153",
+    "tinland-republique-citoyenne-239"
+   ]
+  },
+  {
+   "slug": "medias",
+   "question": "Quelle place et quels moyens pour l'information ultramarine dans les médias ?",
+   "description": "Médias locaux, obligations de l'audiovisuel public sur l'actualité d'outre-mer.",
+   "mesures": [
+    "melenchon-lfi-817",
+    "tondelier-les-ecologistes-741",
+    "asselineau-upr-160"
+   ]
+  },
+  {
+   "slug": "justice",
+   "question": "Comment adapter le fonctionnement de la justice en outre-mer ?",
+   "description": "Formation des magistrats, audiences délocalisées, frais de déplacement des avocats.",
+   "mesures": [
+    "melenchon-lfi-860",
+    "becht-sans-etiquette-169",
+    "becht-sans-etiquette-170"
+   ]
+  },
+  {
+   "slug": "logement",
+   "question": "Quelles mesures sur le logement en outre-mer, notamment l'habitat indigne ?",
+   "description": "Lutte contre le logement indigne en Guyane et à Mayotte.",
+   "mesures": [
+    "ruffin-debout-256"
+   ]
+  },
+  {
+   "slug": "droit-du-sol",
+   "question": "Faut-il maintenir, restreindre ou suspendre le droit du sol, notamment à Mayotte ?",
+   "description": "Droit du sol intégral, garantie à Mayotte, suspension, référendum sur sa modification.",
+   "mesures": [
+    "melenchon-lfi-461",
+    "tondelier-les-ecologistes-635",
+    "philippe-horizons-065",
+    "asselineau-upr-172"
+   ]
+  },
+  {
+   "slug": "immigration-controle",
+   "question": "Quelle politique de contrôle des frontières, d'asile et d'éloignement en outre-mer (Mayotte, Guyane) ?",
+   "description": "Moratoires, centres de retour, asile, Frontex, contrôles aux frontières, éloignements et titres de séjour.",
+   "mesures": [
+    "tondelier-les-ecologistes-634",
+    "tondelier-les-ecologistes-789",
+    "becht-sans-etiquette-198",
+    "philippe-horizons-064",
+    "philippe-horizons-065",
+    "philippe-horizons-066",
+    "philippe-horizons-067",
+    "philippe-horizons-068",
+    "philippe-horizons-069",
+    "philippe-horizons-223",
+    "retailleau-les-republicains-600",
+    "collovati-le-peuple-francais-015",
+    "collovati-le-peuple-francais-027"
+   ]
+  },
+  {
+   "slug": "egalite-sociale-mayotte",
+   "question": "Faut-il aligner les droits sociaux et le droit du travail de Mayotte sur ceux de l'Hexagone ?",
+   "description": "Convergence du SMIC, du RSA, des retraites, de l'AME et des prestations sociales, fin des exceptions au droit commun.",
+   "mesures": [
+    "melenchon-lfi-909",
+    "tondelier-les-ecologistes-634",
+    "tondelier-les-ecologistes-636",
+    "philippe-horizons-220"
+   ]
+  },
+  {
+   "slug": "securite-narcotrafic",
+   "question": "Comment renforcer la sécurité et lutter contre le narcotrafic en outre-mer ?",
+   "description": "Task forces, radars, moyens judiciaires, prison en Guyane, formation des forces de sécurité, contre-ingérence, politique familiale et délinquance.",
+   "mesures": [
+    "tondelier-les-ecologistes-789",
+    "dupont-aignan-debout-la-france-186",
+    "dupont-aignan-debout-la-france-298",
+    "lisnard-nouvelle-energie-165",
+    "branco-les-ruches-219",
+    "branco-les-ruches-220",
+    "tinland-republique-citoyenne-247",
+    "tinland-republique-citoyenne-248"
+   ]
+  },
+  {
+   "slug": "defense-marine",
+   "question": "Quelle politique de défense et de présence militaire dans les outre-mer et leurs zones maritimes ?",
+   "description": "Moyens de la Marine, frégates, forces prépositionnées, présence militaire française, garde-côtes.",
+   "mesures": [
+    "becht-sans-etiquette-198",
+    "philippe-horizons-210",
+    "dupont-aignan-debout-la-france-142",
+    "dupont-aignan-debout-la-france-165",
+    "dupont-aignan-debout-la-france-166",
+    "dupont-aignan-debout-la-france-186",
+    "branco-les-ruches-252",
+    "lassalle-resistons-145",
+    "tinland-republique-citoyenne-255"
+   ]
+  },
+  {
+   "slug": "souverainete-maritime",
+   "question": "Quelle position sur les différends de souveraineté et les espaces maritimes (îles Éparses, Tromelin, ZEE) ?",
+   "description": "Co-souveraineté, restitution ou concertation sur les territoires contestés, accords sur la ZEE, pêche illégale.",
+   "mesures": [
+    "melenchon-lfi-094",
+    "melenchon-lfi-1007",
+    "tondelier-les-ecologistes-890",
+    "branco-les-ruches-228",
+    "tinland-republique-citoyenne-237"
+   ]
+  },
+  {
+   "slug": "cooperation-regionale",
+   "question": "Quelle place pour les outre-mer dans la coopération et l'intégration régionales et internationales ?",
+   "description": "Adhésion à des organisations régionales, partenariats avec les pays voisins, coopération avec Cuba, Comores, Asie-Pacifique.",
+   "mesures": [
+    "melenchon-lfi-086",
+    "melenchon-lfi-1004",
+    "melenchon-lfi-1005",
+    "melenchon-lfi-1006",
+    "roussel-pcf-398",
+    "roussel-pcf-402",
+    "tondelier-les-ecologistes-638",
+    "tondelier-les-ecologistes-647",
+    "becht-sans-etiquette-250",
+    "philippe-horizons-216",
+    "philippe-horizons-223",
+    "dupont-aignan-debout-la-france-142"
+   ]
+  },
+  {
+   "slug": "biodiversite",
+   "question": "Comment protéger la biodiversité et les milieux naturels des outre-mer ?",
+   "description": "Protection des espèces, forêts, mangroves, coraux, aires protégées, orpaillage illégal, TAAF, dépollution des mers.",
+   "mesures": [
+    "melenchon-lfi-084",
+    "melenchon-lfi-088",
+    "melenchon-lfi-094",
+    "melenchon-lfi-691",
+    "glucksmann-place-publique-ps-255",
+    "tondelier-les-ecologistes-044",
+    "tondelier-les-ecologistes-647",
+    "tondelier-les-ecologistes-648",
+    "tondelier-les-ecologistes-649",
+    "philippe-horizons-218",
+    "branco-les-ruches-228",
+    "markovic-parti-animaliste-490"
+   ]
+  },
+  {
+   "slug": "espace-guyane",
+   "question": "Quel rôle pour la Guyane dans la politique spatiale ?",
+   "description": "Centre spatial guyanais, université des métiers de l'espace, pôles de recherche.",
+   "mesures": [
+    "melenchon-lfi-730",
+    "melenchon-lfi-731",
+    "becht-sans-etiquette-256"
+   ]
+  },
+  {
+   "slug": "peche-economie-bleue",
+   "question": "Quelle politique pour la pêche, l'aquaculture et l'économie bleue en outre-mer ?",
+   "description": "Soutien à la pêche artisanale et aux flottes, concessions aquacoles, économie maritime, ressources de la mer.",
+   "mesures": [
+    "melenchon-lfi-717",
+    "tondelier-les-ecologistes-057",
+    "becht-sans-etiquette-252",
+    "becht-sans-etiquette-254",
+    "becht-sans-etiquette-255",
+    "philippe-horizons-219",
+    "branco-les-ruches-618",
+    "branco-les-ruches-623",
+    "tinland-republique-citoyenne-250"
+   ]
+  }
+ ]
+}

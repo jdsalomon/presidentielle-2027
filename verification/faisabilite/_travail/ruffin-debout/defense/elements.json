@@ -1,0 +1,21 @@
+{
+ "unite": "ruffin-debout/defense",
+ "a_examiner": [
+  {
+   "ref": "defense/production-armement-souverain",
+   "position": "Approcher les 100 % de fabrication française pour les composants des produits de défense commandés par l'État."
+  },
+  {
+   "ref": "defense/propriete-publique-industrie-defense",
+   "position": "Rendre l'État majoritaire dans des pôles ciblés dont la défense et monter au capital des entreprises de défense les plus subventionnées."
+  },
+  {
+   "ref": "defense/cloud-souverain-donnees",
+   "position": "Étendre progressivement l'obligation SecNumCloud « 100 % UE » à l'État puis aux secteurs stratégiques."
+  },
+  {
+   "ref": "defense/flotte-bombardiers-eau",
+   "position": "Acquérir 16 Canadair, puis monter la flotte à une trentaine (18 avions supplémentaires, 900 M€ sur 5 ou 6 ans), fabriqués en France."
+  }
+ ]
+}

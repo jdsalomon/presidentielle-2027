@@ -1,0 +1,31 @@
+J'ai chiffré les 15 mesures du thème santé, et le validateur finit à 0 erreur. Une seule estimation (la mesure 143) vient d'un organisme public. Les 14 autres sont des calculs d'ordre de grandeur, tous avec une confiance « faible », sauf la 139 (moyenne).
+
+Les lignes sont dans `e01.jsonl` (mesures 136 à 172) et `e02.jsonl` (174 à 289), sous `verification/chiffrage/_travail/villepin-la-france-humaniste/sante/`.
+
+| Mesure | Fourchette (Md€/an) | Base |
+|---|---|---|
+| 136 Maillage de soins, MSP, numérique | 0,2 – 0,8 | Calcul : 4 000 maisons de santé visées fin 2027, environ 80 000 € par maison |
+| 138 Parcours coordonnés et référent ALD | 0,4 – 1,3 | Calcul : environ 15 millions de personnes en ALD, un référent pour 300 patients |
+| 139 Prévention +50 % | 4,1 – 4,4 | Calcul : 50 % de 8,3 à 8,7 Md€ de dépenses de prévention (DREES, 2024) |
+| 140 Grandes campagnes d'information | 0,03 – 0,15 | Calcul : environ 2 M€ par campagne ; doublon de 139 |
+| 143 Plafonnement du reste à charge | 1 – 2 | HCAAM (janvier 2022) : 1 Md€ pour un plafond hospitalier, 2 Md€ en l'étendant à la ville |
+| 144 Plateforme et campagne santé féminine | 0,01 – 0,05 | Calcul |
+| 164 Psychotraumatisme des enfants | 0,04 – 0,2 | Calcul : 30 000 à 100 000 enfants, 20 à 33 séances à 60 € |
+| 166 Plan santé mentale jeunesse | 0,2 – 0,8 | Calcul : environ 0,8 million de jeunes par classe d'âge, 3 à 6 âges clés |
+| 168 Formation aux premiers secours | 0,05 – 0,3 | Calcul : une classe d'âge par an |
+| 172 Parcours prévention autonomie | 0,2 – 0,6 | Calcul : de 1 à 3 fois les concours CNSA 2025 (201 M€) |
+| 174 Soins palliatifs | 0,15 – 0,6 | Calcul : on ne compte que le supplément à la stratégie 2024-2034 du gouvernement |
+| 206 Activité physique adaptée remboursée | 0,15 – 0,8 | Calcul : 5 à 10 % des ALD |
+| 227 Diagnostic annuel risques collège-lycée | 0,08 – 0,22 | Calcul : 5,6 millions d'élèves, 15 à 40 € chacun |
+| 248 Formation gynécologique aux violences | 0,001 – 0,01 | Calcul : dépense ponctuelle lissée sur 5 ans |
+| 289 Institut de Santé Environnementale | 0,03 – 0,12 | Calcul : repère INCa, 121,2 M€ de subvention en 2025 |
+
+Limites à connaître :
+- **Extraits des sources :** les PDF (DREES, Fipeco, stratégie palliatifs) n'étaient pas lisibles et plusieurs sites étaient bloqués. Certains extraits viennent donc des résumés de recherche web et non d'une lecture directe de la page. C'est le cas du chiffre de 8,7 Md€ de prévention (la page DREES lue donne 333 Md€ de dépense de santé et +0,9 %), des 1,45 Md€ de la Cour des comptes et de la note de la Caisse nationale de solidarité pour l'autonomie (CNSA).
+- **Hypothèses personnelles :** plusieurs montants reposent sur des paramètres que j'ai posés sans source : 70 000 € par référent, 1,5 M€ par maison d'accompagnement, 30 000 professionnels à former, coût unitaire du diagnostic scolaire. Ils sont indiqués comme tels dans les lignes.
+- **Presse :** pour la mesure 143, le chiffre du HCAAM vient de la presse (Le Quotidien du Médecin), le rapport lui-même n'étant pas lisible. Pour les mesures 138 et 206, le nombre de personnes en ALD vient de MoneyVox, d'après la DREES.
+- **Recoupements :** 139 recoupe 140, 144, 172 et 206. Seule 140 est marquée `doublon_de`. À l'agrégation, ces mesures ne sont donc pas toutes écartées d'office.
+
+TERMINÉ 15 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/villepin-la-france-humaniste/sante: 15/15 mesures chiffrées, 0 erreur(s)

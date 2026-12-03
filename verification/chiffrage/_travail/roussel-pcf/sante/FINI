@@ -1,0 +1,19 @@
+Les 7 mesures sont écrites dans `e01.jsonl`. Le validateur donne zéro erreur, en mode `--partiel` puis en mode complet. Cinq mesures ont une estimation, deux sont inestimables.
+
+| Mesure | Résultat | Montant (Md€/an) | Confiance |
+|---|---|---|---|
+| 118 – industrie pharmaceutique publique | Inestimable : ni périmètre ni financement précisés | – | faible |
+| 119 – pôle public du médicament | Calcul. Hypothèse forte : un budget du même ordre que le rendement de la taxe proposée en 2020 (262,4 M€ par point). Le haut (0,5) est mon hypothèse. | 0,26–0,5 | faible |
+| 127 – soins pris en charge à 100 % | Calcul avec la DREES : reste à charge des ménages 19,9 Md€ (7,8 % de 255 Md€) + part des complémentaires 33 Md€. Le bas retire les soins non prescrits (hypothèse). La perte d'autonomie est exclue faute de périmètre. | 45–53 | moyenne |
+| 129 – santé mentale | Inestimable : on ne sait pas ce qui s'ajoute aux 25 Md€ déjà dépensés. Classée en doublon de 127. | – | faible |
+| 144 – équipe de santé dans chaque lycée | Calcul : environ 1 870 médecins à la cible, contre environ 900 aujourd'hui, plus 1 à 2 ETP supplémentaires par lycée. | 0,3–0,6 | faible |
+| 324 – fin de l'ONDAM | Calcul : écart entre la progression de l'ONDAM 2026 (+1,6 %) et celle de la loi de programmation (+2,9 %), soit 1,3 point de 270,4 Md€. Le coût s'accumule d'une année sur l'autre. | 1,0–3,5 | faible |
+| 347 – fin des complémentaires onéreuses | Dépassements d'honoraires de 4,5 Md€ en 2024 (haut). Le bas de 0,5 est une hypothèse non sourcée. Classée en doublon de 127, donc à ne pas additionner. | 0,5–4,5 | faible |
+
+- **Sources de rang inférieur :** pour 324 et 347, l'extrait du PLFSS 2026 et la source des 8,7 Md€ de frais de gestion viennent de résumés de recherche. Je n'ai pas ouvert ces pages. Le montant de 4,5 Md€ de dépassements vient d'une dépêche AFP publiée sur France 24, pas d'une source officielle.
+- **Sources non ouvertes :** pour la médecine scolaire (Sénat), les extraits viennent aussi des résumés de recherche. Les pages de la Cour des comptes et d'education.gouv.fr ont échoué (connexion refusée, erreur 403). Le salaire des médecins scolaires vient donc de résultats de recherche. Ces salaires ne figurent pas dans les `sources_verification` de la mesure 144.
+- **Pas de doublon avec le volet scolaire de 8,5 Md€ :** je n'ai pas pu le vérifier. Le volet scolaire du candidat (a072) n'identifie pas le coût de la mesure 144, que je compte donc séparément. Un recouvrement partiel est possible, et je l'ai écrit dans `hypotheses`.
+
+TERMINÉ 7 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/roussel-pcf/sante: 7/7 mesures chiffrées, 0 erreur(s)

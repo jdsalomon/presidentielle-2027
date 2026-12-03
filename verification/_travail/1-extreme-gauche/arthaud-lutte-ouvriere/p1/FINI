@@ -1,0 +1,11 @@
+TERMINÉ 64 affirmations, 3 chiffrages
+
+- **Validateur :** 0 erreur sur l'ensemble du dossier `p1/`, avec a01 et a02 (affirmations), puis b01 (chiffrages).
+- **Aucun coût chiffré :** Arthaud ne chiffre le coût d'aucune de ses mesures. Les trois lignes b sont donc des financements non chiffrés. « Prendre sur les profits » couvre les mesures 001, 003 et 005. Le salaire au-dessus de 2 200 € net est à payer sur les bénéfices des grosses entreprises et les coffres-forts des donneurs d'ordre, bailleurs et banquiers (001, 003). La confiscation des bénéfices de guerre va aux hôpitaux et aux écoles (009).
+- **Pas de budget global :** aucune affirmation de type `budget-global`, faute de chiffrage d'ensemble dans les documents.
+- **Sources citées :** seules deux affirmations en ont une, la CGT pour les 500 plans de licenciements et le PDG de Total pour les parts de marché. Les autres chiffres (270 Md€ d'aides, 74 Md€ d'intérêts, 73,9 Md€ de dividendes, 211 Md€ de subventions) n'ont pas de source dans le texte.
+- **Page 2 du dépliant :** les chiffres de l'encadré « de l'argent, il y en a ! » sont dispersés dans l'OCR. J'ai relevé 73,9 Md€ de dividendes du CAC40, 211 Md€ de subventions et 500 à 600 Md€ de fortune des milliardaires, en citant les fragments contigus du texte. L'association des montants à leurs libellés vient de leur position dans l'encadré.
+- **Page 3 du dépliant :** le bloc sur le communisme et la jeunesse est haché par l'OCR. Je ne l'ai pas exploité, car il ne contient pas d'énoncé vérifiable.
+- **Non relevé :** les passages purement polémiques ou idéologiques, comme la critique de Mélenchon ou la dictature du capital.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/1-extreme-gauche/arthaud-lutte-ouvriere/p1: 64 affirmations, 3 chiffrages, 0 erreur(s)

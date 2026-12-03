@@ -1,0 +1,29 @@
+{
+ "unite": "mikolajczak-equinoxe/logement",
+ "a_examiner": [
+  {
+   "ref": "logement/renovation-energetique-aides",
+   "position": "Renforcer MaPrimeRénov' (0,6 Md€), 300 M€ de prêts pour restes à charge, contrôles de qualité (0,2 Md€), rénovation du parc social et Caisse nationale de la transition énergétique."
+  },
+  {
+   "ref": "logement/logement-social-production",
+   "position": "Accélérer la rénovation du parc social (0,2 Md€ en 2027), l'adapter aux canicules (0,2 Md€) et accorder 700 M€ de prêts de la Caisse des dépôts aux bailleurs."
+  },
+  {
+   "ref": "logement/fiscalite-immobiliere",
+   "position": "Fin de l'amortissement des meublés non professionnels (0,65 Md€) et correction de l'inflation à la place des abattements pour durée de détention sur les plus-values hors résidence principale."
+  },
+  {
+   "ref": "logement/meubles-touristiques",
+   "position": "Fin de l'amortissement pour les locations meublées non professionnelles (0,65 Md€ de recettes en 2027)."
+  },
+  {
+   "ref": "logement/adaptation-chaleur",
+   "position": "Adapter le bâti social aux canicules (volets, toitures, végétalisation ; 0,2 Md€) avec 700 M€ de prêts aux organismes HLM."
+  },
+  {
+   "ref": "logement/habitat-alternatif-partage",
+   "position": "Simplifier et encourager le partage d'habitats (logements inclusifs, colocation intra- et intergénérationnelle)."
+  }
+ ]
+}

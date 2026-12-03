@@ -1,0 +1,19 @@
+J'ai chiffré les deux mesures, et la validation passe avec 0 erreur. Les deux estimations sont de confiance **faible**, car le programme ne donne ni montant ni clé de partage entre public et privé.
+
+| Mesure | Coût public estimé | Base du calcul |
+|---|---|---|
+| 044 : programmation pluriannuelle de la recherche en santé | **0,7 à 1,9 Md€ par an** | En bas, retour des crédits biologie-santé à leur niveau de 2008. En haut, +12 % par an pendant cinq ans, comme le demandait l'Académie de médecine en 2020. |
+| 045 : consortium national de recherche et d'innovation | **0,06 à 0,2 Md€ par an** | Enveloppe de 0,3 à 1 Md€ lissée sur cinq ans, par analogie avec des dispositifs de France 2030. |
+
+Points à garder en tête :
+- **Mesure 044 :** la fourchette suppose des crédits en plus, d'après la phrase du site « réinvestir dans la recherche publique en santé ». Une programmation à budget constant coûterait à peu près zéro.
+- **Base ancienne :** le calcul part des crédits de 2020, en euros de 2019, sans actualisation. Il n'inclut ni les crédits de recherche hospitalière financés par l'assurance maladie (MERRI) ni France 2030.
+- **Mesure 045 :** si le consortium ne fait que regrouper des dispositifs existants, son coût net est proche de zéro.
+- **Recoupement :** les deux mesures peuvent se chevaucher si la trajectoire de la 044 inclut les plateformes de la 045. Je n'ai pas marqué de doublon.
+- **Sources :** certains extraits, notamment ceux du communiqué 2020 de l'Académie et de la page de l'ANR, viennent de l'outil de lecture web, qui résume les pages. Ils méritent une vérification mot à mot. L'extrait de l'OPECST combine des valeurs lues sur un graphique et une phrase du rapport.
+
+Les deux lignes sont dans `verification/chiffrage/_travail/lisnard-nouvelle-energie/enseignement-superieur-recherche/e01.jsonl`.
+
+TERMINÉ 2 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/lisnard-nouvelle-energie/enseignement-superieur-recherche: 2/2 mesures chiffrées, 0 erreur(s)

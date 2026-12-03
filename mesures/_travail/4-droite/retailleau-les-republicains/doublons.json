@@ -1,0 +1,1910 @@
+{
+ "doublons": [
+  {
+   "ids": [
+    "084",
+    "096",
+    "531",
+    "900"
+   ],
+   "raison": "Supprimer le principe de précaution / lui substituer un principe de responsabilité"
+  },
+  {
+   "ids": [
+    "074",
+    "506",
+    "623",
+    "998"
+   ],
+   "raison": "Ouvrir le référendum à toute la matière législative"
+  },
+  {
+   "ids": [
+    "075",
+    "508",
+    "748",
+    "999"
+   ],
+   "raison": "Dernier mot démocratique quand le Conseil constitutionnel censure une loi"
+  },
+  {
+   "ids": [
+    "076",
+    "509",
+    "718",
+    "1000"
+   ],
+   "raison": "Clause de sauvegarde nationale contre les interprétations jurisprudentielles"
+  },
+  {
+   "ids": [
+    "077",
+    "510",
+    "719",
+    "1001"
+   ],
+   "raison": "Écarter le droit européen hors compétences / contraire à la Constitution"
+  },
+  {
+   "ids": [
+    "512",
+    "720"
+   ],
+   "raison": "Compétence du Conseil constitutionnel sur les limites des traités"
+  },
+  {
+   "ids": [
+    "078",
+    "515",
+    "563",
+    "920"
+   ],
+   "raison": "Supprimer le droit du sol"
+  },
+  {
+   "ids": [
+    "079",
+    "1002"
+   ],
+   "raison": "Inscrire laïcité et racines judéo-chrétiennes dans la Constitution"
+  },
+  {
+   "ids": [
+    "516",
+    "702"
+   ],
+   "raison": "Portée de la laïcité dans la Constitution"
+  },
+  {
+   "ids": [
+    "517",
+    "703"
+   ],
+   "raison": "Étendre la neutralité du service public aux usagers"
+  },
+  {
+   "ids": [
+    "518",
+    "704"
+   ],
+   "raison": "Sécuriser les événements festifs de tradition judéo-chrétienne"
+  },
+  {
+   "ids": [
+    "080",
+    "705",
+    "1003"
+   ],
+   "raison": "Droit à la sécurité dans la Constitution"
+  },
+  {
+   "ids": [
+    "082",
+    "526",
+    "658",
+    "1004"
+   ],
+   "raison": "Quotas de visas/titres de séjour fixés par la loi"
+  },
+  {
+   "ids": [
+    "050",
+    "083",
+    "529",
+    "574",
+    "1005"
+   ],
+   "raison": "Prestations sociales conditionnées à cinq ans de séjour et de travail"
+  },
+  {
+   "ids": [
+    "085",
+    "507",
+    "1006"
+   ],
+   "raison": "Abaisser le seuil du RIP"
+  },
+  {
+   "ids": [
+    "527",
+    "862"
+   ],
+   "raison": "Expulsion obligatoire des étrangers condamnés ou menaçant l'ordre public"
+  },
+  {
+   "ids": [
+    "525",
+    "659"
+   ],
+   "raison": "Contrôles aux frontières intérieures sans limitation de temps"
+  },
+  {
+   "ids": [
+    "520",
+    "706"
+   ],
+   "raison": "Peines minimales obligatoires"
+  },
+  {
+   "ids": [
+    "521",
+    "707"
+   ],
+   "raison": "Majorité pénale à quinze ans"
+  },
+  {
+   "ids": [
+    "522",
+    "710"
+   ],
+   "raison": "Fouilles en prison et audition à distance des détenus dangereux"
+  },
+  {
+   "ids": [
+    "523",
+    "708"
+   ],
+   "raison": "Rétention de sûreté des terroristes"
+  },
+  {
+   "ids": [
+    "524",
+    "709"
+   ],
+   "raison": "Interdire la consultation de contenus djihadistes"
+  },
+  {
+   "ids": [
+    "021",
+    "632"
+   ],
+   "raison": "Retrait/remboursement des subventions aux associations contestant la loi"
+  },
+  {
+   "ids": [
+    "001",
+    "723",
+    "959"
+   ],
+   "raison": "Trajectoire 197 Md€ d'économies dont 146 Md€ pour le déficit"
+  },
+  {
+   "ids": [
+    "002",
+    "661"
+   ],
+   "raison": "Non-remplacement de 400 000 départs en retraite"
+  },
+  {
+   "ids": [
+    "004",
+    "662"
+   ],
+   "raison": "Supprimer ou rapatrier les 1 153 agences et opérateurs"
+  },
+  {
+   "ids": [
+    "006",
+    "663"
+   ],
+   "raison": "Budgets en base zéro, programmes >500 M€"
+  },
+  {
+   "ids": [
+    "009",
+    "664"
+   ],
+   "raison": "Confier au privé ce qu'il fait mieux"
+  },
+  {
+   "ids": [
+    "016",
+    "666"
+   ],
+   "raison": "Supprimer les dispositifs sans résultat démontré"
+  },
+  {
+   "ids": [
+    "073",
+    "721",
+    "958"
+   ],
+   "raison": "Référendum sur la règle d'or de 2011"
+  },
+  {
+   "ids": [
+    "071",
+    "804",
+    "1054"
+   ],
+   "raison": "Seuil zéro cotisation à 1 623 heures"
+  },
+  {
+   "ids": [
+    "087",
+    "556"
+   ],
+   "raison": "Supprimer le minimum de 24 h à temps partiel"
+  },
+  {
+   "ids": [
+    "088",
+    "554"
+   ],
+   "raison": "Zéro cotisation senior anticipé"
+  },
+  {
+   "ids": [
+    "089",
+    "555",
+    "1056"
+   ],
+   "raison": "Cumul emploi-retraite rénové après l'âge légal"
+  },
+  {
+   "ids": [
+    "041",
+    "616",
+    "860"
+   ],
+   "raison": "Baisse de cotisations de 30 Md€ rendue aux salariés et employeurs"
+  },
+  {
+   "ids": [
+    "033",
+    "832"
+   ],
+   "raison": "Appliquer les règles chômage de juin 2024"
+  },
+  {
+   "ids": [
+    "034",
+    "833"
+   ],
+   "raison": "Limiter/plafonner indemnisation après rupture conventionnelle"
+  },
+  {
+   "ids": [
+    "035",
+    "834"
+   ],
+   "raison": "Indemnisation chômage des frontaliers sur salaire français"
+  },
+  {
+   "ids": [
+    "036",
+    "835"
+   ],
+   "raison": "Fin de l'alternance emploi-chômage"
+  },
+  {
+   "ids": [
+    "091",
+    "837"
+   ],
+   "raison": "Associer Unédic, partenaires sociaux et régions à la gouvernance"
+  },
+  {
+   "ids": [
+    "783",
+    "1057"
+   ],
+   "raison": "Compte social unique"
+  },
+  {
+   "ids": [
+    "784",
+    "1058"
+   ],
+   "raison": "Plafonner les aides à 70 % du SMIC net"
+  },
+  {
+   "ids": [
+    "039",
+    "660",
+    "1055"
+   ],
+   "raison": "Revenu d'incitation à l'activité"
+  },
+  {
+   "ids": [
+    "040",
+    "761"
+   ],
+   "raison": "Avant 25 ans aucune aide sans travail, formation ou service"
+  },
+  {
+   "ids": [
+    "123",
+    "814"
+   ],
+   "raison": "Plus de 25 Md€ d'allègement du coût du travail"
+  },
+  {
+   "ids": [
+    "125",
+    "815"
+   ],
+   "raison": "Supprimer la C3S"
+  },
+  {
+   "ids": [
+    "126",
+    "816"
+   ],
+   "raison": "Supprimer la CVAE"
+  },
+  {
+   "ids": [
+    "127",
+    "817"
+   ],
+   "raison": "Forfait social"
+  },
+  {
+   "ids": [
+    "128",
+    "818"
+   ],
+   "raison": "Exonérer la part industrielle de la CFE"
+  },
+  {
+   "ids": [
+    "130",
+    "819"
+   ],
+   "raison": "Stabilité du cadre fiscal sur le quinquennat"
+  },
+  {
+   "ids": [
+    "161",
+    "765"
+   ],
+   "raison": "Sanctuariser le CIR et lutter contre ses dérives"
+  },
+  {
+   "ids": [
+    "094",
+    "903"
+   ],
+   "raison": "Seuil de 50 à 100 salariés"
+  },
+  {
+   "ids": [
+    "095",
+    "904"
+   ],
+   "raison": "Obligation de sécurité de résultat en obligation de moyens"
+  },
+  {
+   "ids": [
+    "097",
+    "905"
+   ],
+   "raison": "Seuil du CSE à 50 salariés"
+  },
+  {
+   "ids": [
+    "098",
+    "906"
+   ],
+   "raison": "BDESE sous 250 salariés"
+  },
+  {
+   "ids": [
+    "099",
+    "907"
+   ],
+   "raison": "Normes automobiles aux seuls nouveaux modèles"
+  },
+  {
+   "ids": [
+    "100",
+    "908"
+   ],
+   "raison": "Moratoire sur interdictions AGEC au-delà du droit européen"
+  },
+  {
+   "ids": [
+    "101",
+    "909"
+   ],
+   "raison": "Aligner seuils ICPE sur l'Europe"
+  },
+  {
+   "ids": [
+    "102",
+    "910"
+   ],
+   "raison": "Supprimer les PTGE et retenues d'eau d'intérêt général majeur"
+  },
+  {
+   "ids": [
+    "186",
+    "779",
+    "945"
+   ],
+   "raison": "Remplacer les PTGE par une planification de l'eau"
+  },
+  {
+   "ids": [
+    "185",
+    "778",
+    "944"
+   ],
+   "raison": "Stockage d'eau agricole d'intérêt général majeur"
+  },
+  {
+   "ids": [
+    "189",
+    "780",
+    "946"
+   ],
+   "raison": "Délais d'instruction opposables, silence vaut acceptation"
+  },
+  {
+   "ids": [
+    "187",
+    "781"
+   ],
+   "raison": "Gouvernance des agences de l'eau"
+  },
+  {
+   "ids": [
+    "103",
+    "912"
+   ],
+   "raison": "Désherbage départemental des règles"
+  },
+  {
+   "ids": [
+    "106",
+    "856"
+   ],
+   "raison": "Code du travail sur 50 principes, subsidiarité sociale"
+  },
+  {
+   "ids": [
+    "108",
+    "857"
+   ],
+   "raison": "Modalités de conclusion des accords"
+  },
+  {
+   "ids": [
+    "109",
+    "858"
+   ],
+   "raison": "Recentrer la branche, fin de l'extension automatique"
+  },
+  {
+   "ids": [
+    "110",
+    "859"
+   ],
+   "raison": "Recentrer l'office du juge"
+  },
+  {
+   "ids": [
+    "111",
+    "734"
+   ],
+   "raison": "Évaluation préalable opposable des règles nouvelles"
+  },
+  {
+   "ids": [
+    "112",
+    "735"
+   ],
+   "raison": "Règle du un pour un en valeur"
+  },
+  {
+   "ids": [
+    "113",
+    "736"
+   ],
+   "raison": "Autorité indépendante avec pouvoir de veto"
+  },
+  {
+   "ids": [
+    "116",
+    "738"
+   ],
+   "raison": "Jamais plus que ce que l'Europe exige"
+  },
+  {
+   "ids": [
+    "117",
+    "737"
+   ],
+   "raison": "Cellule de veille réglementaire à Bruxelles"
+  },
+  {
+   "ids": [
+    "118",
+    "774"
+   ],
+   "raison": "Erreur non intentionnelle n'est plus une faute"
+  },
+  {
+   "ids": [
+    "122",
+    "777"
+   ],
+   "raison": "Accompagner avant de sanctionner"
+  },
+  {
+   "ids": [
+    "132",
+    "893"
+   ],
+   "raison": "Dispositif type Exeltium à la place du VNU"
+  },
+  {
+   "ids": [
+    "133",
+    "792",
+    "971"
+   ],
+   "raison": "Centrales nucléaires jusqu'à 80 ans"
+  },
+  {
+   "ids": [
+    "134",
+    "894"
+   ],
+   "raison": "Production nucléaire vers 400 TWh"
+  },
+  {
+   "ids": [
+    "138",
+    "895"
+   ],
+   "raison": "Briser la hausse du tarif d'acheminement"
+  },
+  {
+   "ids": [
+    "139",
+    "897"
+   ],
+   "raison": "Refuser la dilution de l'avantage électrique français"
+  },
+  {
+   "ids": [
+    "140",
+    "595",
+    "1017"
+   ],
+   "raison": "Clauses de réciprocité dans les accords commerciaux"
+  },
+  {
+   "ids": [
+    "143",
+    "597",
+    "1019"
+   ],
+   "raison": "Renforcer le MACF et l'étendre aux produits transformés"
+  },
+  {
+   "ids": [
+    "145",
+    "598"
+   ],
+   "raison": "Commande publique comme levier industriel"
+  },
+  {
+   "ids": [
+    "146",
+    "603",
+    "1022"
+   ],
+   "raison": "Fonds France Production 600 M€/an"
+  },
+  {
+   "ids": [
+    "147",
+    "604"
+   ],
+   "raison": "Sur-amortissement fiscal industriel"
+  },
+  {
+   "ids": [
+    "149",
+    "805"
+   ],
+   "raison": "Registre national des friches industrielles sous autorité préfectorale"
+  },
+  {
+   "ids": [
+    "150",
+    "807"
+   ],
+   "raison": "Friches : raison impérative d'intérêt public majeur"
+  },
+  {
+   "ids": [
+    "152",
+    "619"
+   ],
+   "raison": "Réorienter aides apprentissage du supérieur tertiaire"
+  },
+  {
+   "ids": [
+    "156",
+    "620"
+   ],
+   "raison": "Sanctuariser l'apprentissage dans l'industrie jusqu'au master"
+  },
+  {
+   "ids": [
+    "157",
+    "580"
+   ],
+   "raison": "Voie professionnelle retirée de l'Éducation nationale"
+  },
+  {
+   "ids": [
+    "158",
+    "582"
+   ],
+   "raison": "Lycées pro convergeant vers les CFA"
+  },
+  {
+   "ids": [
+    "159",
+    "583"
+   ],
+   "raison": "Sur-amortissement pour équiper les plateaux techniques"
+  },
+  {
+   "ids": [
+    "160",
+    "764",
+    "1021"
+   ],
+   "raison": "Financer seulement la recherche avec débouché industriel"
+  },
+  {
+   "ids": [
+    "163",
+    "767"
+   ],
+   "raison": "Circulation des talents recherche-entreprises"
+  },
+  {
+   "ids": [
+    "164",
+    "766"
+   ],
+   "raison": "Rééquilibrer la recherche, 2 000 emplois redéployés"
+  },
+  {
+   "ids": [
+    "165",
+    "569",
+    "1020"
+   ],
+   "raison": "Concentrer les financements sur sept secteurs stratégiques"
+  },
+  {
+   "ids": [
+    "167",
+    "729",
+    "1010"
+   ],
+   "raison": "Différer les droits de mutation sur les entreprises"
+  },
+  {
+   "ids": [
+    "168",
+    "689"
+   ],
+   "raison": "Réforme des produits d'épargne"
+  },
+  {
+   "ids": [
+    "169",
+    "688"
+   ],
+   "raison": "Étage de retraite par épargne individuelle volontaire"
+  },
+  {
+   "ids": [
+    "170",
+    "793",
+    "938"
+   ],
+   "raison": "Agriculture dans les intérêts fondamentaux de la Nation (Constitution)"
+  },
+  {
+   "ids": [
+    "172",
+    "901"
+   ],
+   "raison": "Abandonner Ecophyto 50 %, autorisation au cas par cas"
+  },
+  {
+   "ids": [
+    "173",
+    "794"
+   ],
+   "raison": "Intégrer les NGT"
+  },
+  {
+   "ids": [
+    "175",
+    "768",
+    "939"
+   ],
+   "raison": "Reconnaissance mutuelle, ne pas évaluer deux fois"
+  },
+  {
+   "ids": [
+    "178",
+    "916"
+   ],
+   "raison": "Audit général des agences"
+  },
+  {
+   "ids": [
+    "179",
+    "915"
+   ],
+   "raison": "Présomption de bonne foi des agriculteurs"
+  },
+  {
+   "ids": [
+    "180",
+    "548",
+    "942"
+   ],
+   "raison": "Réviser les seuils ICPE élevages"
+  },
+  {
+   "ids": [
+    "181",
+    "307",
+    "549",
+    "943"
+   ],
+   "raison": "Supprimer/abroger le ZAN"
+  },
+  {
+   "ids": [
+    "182",
+    "769"
+   ],
+   "raison": "Autoriser de nouveau certains néonicotinoïdes"
+  },
+  {
+   "ids": [
+    "183",
+    "550"
+   ],
+   "raison": "Exigences environnementales PAC proportionnées"
+  },
+  {
+   "ids": [
+    "184",
+    "551"
+   ],
+   "raison": "Soutenir le paquet Omnibus"
+  },
+  {
+   "ids": [
+    "190",
+    "679"
+   ],
+   "raison": "Réorienter les financements vers l'investissement productif agricole"
+  },
+  {
+   "ids": [
+    "191",
+    "680"
+   ],
+   "raison": "Drones agricoles"
+  },
+  {
+   "ids": [
+    "193",
+    "681"
+   ],
+   "raison": "Plafond d'incorporation des biocarburants"
+  },
+  {
+   "ids": [
+    "194",
+    "682"
+   ],
+   "raison": "Standards ouverts et données des agriculteurs"
+  },
+  {
+   "ids": [
+    "196",
+    "645",
+    "948"
+   ],
+   "raison": "Différé d'imposition à la transmission des exploitations"
+  },
+  {
+   "ids": [
+    "197",
+    "646",
+    "949"
+   ],
+   "raison": "Dissociation foncier / outil de production"
+  },
+  {
+   "ids": [
+    "207",
+    "800"
+   ],
+   "raison": "Supprimer les subventions aux structures pratiquant l'agribashing"
+  },
+  {
+   "ids": [
+    "208",
+    "801"
+   ],
+   "raison": "Réécrire l'article L. 141-2 sur l'agrément associatif"
+  },
+  {
+   "ids": [
+    "209",
+    "952"
+   ],
+   "raison": "Raccourcir les délais de recours contre projets agricoles"
+  },
+  {
+   "ids": [
+    "211",
+    "803"
+   ],
+   "raison": "Réponse factuelle/campagnes de valorisation de l'agriculture"
+  },
+  {
+   "ids": [
+    "217",
+    "773"
+   ],
+   "raison": "Revenir sur Sapin 2, délit de favoritisme intentionnel"
+  },
+  {
+   "ids": [
+    "220",
+    "221",
+    "694",
+    "954"
+   ],
+   "raison": "PAC européenne pluriannuelle sanctuarisée sur sept ans"
+  },
+  {
+   "ids": [
+    "228",
+    "696"
+   ],
+   "raison": "Objectifs mesurables par filière dans le plan stratégique national"
+  },
+  {
+   "ids": [
+    "229",
+    "697"
+   ],
+   "raison": "Aides couplées et souveraineté protéique"
+  },
+  {
+   "ids": [
+    "230",
+    "624",
+    "955"
+   ],
+   "raison": "Sanctuariser la part non négociable matières premières"
+  },
+  {
+   "ids": [
+    "232",
+    "625",
+    "956"
+   ],
+   "raison": "Enseignes responsables des centrales d'achat"
+  },
+  {
+   "ids": [
+    "235",
+    "957"
+   ],
+   "raison": "Moyens accrus DGCCRF/FranceAgriMer"
+  },
+  {
+   "ids": [
+    "236",
+    "628"
+   ],
+   "raison": "Revenus complémentaires des agriculteurs"
+  },
+  {
+   "ids": [
+    "238",
+    "626"
+   ],
+   "raison": "S'opposer à l'intégration de l'Ukraine au marché agricole"
+  },
+  {
+   "ids": [
+    "239",
+    "586",
+    "972"
+   ],
+   "raison": "Avancement des six EPR2"
+  },
+  {
+   "ids": [
+    "241",
+    "587"
+   ],
+   "raison": "Commande de huit EPR2 supplémentaires"
+  },
+  {
+   "ids": [
+    "242",
+    "789"
+   ],
+   "raison": "Moderniser l'hydroélectricité existante"
+  },
+  {
+   "ids": [
+    "243",
+    "790"
+   ],
+   "raison": "STEP de Redenat"
+  },
+  {
+   "ids": [
+    "247",
+    "559"
+   ],
+   "raison": "Abroger le volet électricité de la PPE 3"
+  },
+  {
+   "ids": [
+    "248",
+    "560"
+   ],
+   "raison": "Appels d'offres PV/éolien en mer infructueux"
+  },
+  {
+   "ids": [
+    "249",
+    "561",
+    "976"
+   ],
+   "raison": "Supprimer avantages fiscaux et tarifaires du photovoltaïque"
+  },
+  {
+   "ids": [
+    "253",
+    "562"
+   ],
+   "raison": "Ramener les investissements RTE/Enedis aux besoins"
+  },
+  {
+   "ids": [
+    "255",
+    "640"
+   ],
+   "raison": "Aucun réacteur forcé à l'arrêt, priorité nucléaire"
+  },
+  {
+   "ids": [
+    "257",
+    "641"
+   ],
+   "raison": "Élargir les heures creuses"
+  },
+  {
+   "ids": [
+    "258",
+    "642"
+   ],
+   "raison": "Transférer l'obligation d'achat renouvelable aux gestionnaires de réseaux"
+  },
+  {
+   "ids": [
+    "259",
+    "898"
+   ],
+   "raison": "Contrat pour différence bidirectionnel EDF"
+  },
+  {
+   "ids": [
+    "260",
+    "830",
+    "899"
+   ],
+   "raison": "Sortir l'électricité des CEE"
+  },
+  {
+   "ids": [
+    "261",
+    "831"
+   ],
+   "raison": "Coefficient d'énergie primaire du DPE 1,9 à 1,2"
+  },
+  {
+   "ids": [
+    "262",
+    "785"
+   ],
+   "raison": "Réacteur à neutrons rapides / 4e génération"
+  },
+  {
+   "ids": [
+    "263",
+    "612"
+   ],
+   "raison": "S'opposer à l'European Grid Package"
+  },
+  {
+   "ids": [
+    "267",
+    "614"
+   ],
+   "raison": "Partenariats avec voisins en échange d'une participation aux EPR"
+  },
+  {
+   "ids": [
+    "268",
+    "886"
+   ],
+   "raison": "Stocks d'uranium à cinq ans"
+  },
+  {
+   "ids": [
+    "269",
+    "887"
+   ],
+   "raison": "Programme industriel européen batteries"
+  },
+  {
+   "ids": [
+    "270",
+    "888"
+   ],
+   "raison": "Onduleurs photovoltaïques à risque"
+  },
+  {
+   "ids": [
+    "788",
+    "974"
+   ],
+   "raison": "Régime d'autorisation de 70 ans pour l'hydroélectricité"
+  },
+  {
+   "ids": [
+    "273",
+    "931"
+   ],
+   "raison": "Revenu familial de 240 € par enfant"
+  },
+  {
+   "ids": [
+    "275",
+    "934"
+   ],
+   "raison": "Conserver les aides spécifiques"
+  },
+  {
+   "ids": [
+    "276",
+    "935"
+   ],
+   "raison": "Gestion du Revenu familial via prélèvement à la source"
+  },
+  {
+   "ids": [
+    "277",
+    "622",
+    "981"
+   ],
+   "raison": "Doubler le Revenu familial pour le 3e enfant"
+  },
+  {
+   "ids": [
+    "278",
+    "341",
+    "743"
+   ],
+   "raison": "Priorité du logement social aux actifs"
+  },
+  {
+   "ids": [
+    "280",
+    "344",
+    "744"
+   ],
+   "raison": "Contingent préfectoral Action Logement à 5 %"
+  },
+  {
+   "ids": [
+    "281",
+    "348",
+    "747"
+   ],
+   "raison": "Éteindre le DALO / droit à une solution de logement"
+  },
+  {
+   "ids": [
+    "282",
+    "745"
+   ],
+   "raison": "Réexamen quinquennal des locataires du parc social"
+  },
+  {
+   "ids": [
+    "283",
+    "347",
+    "746"
+   ],
+   "raison": "Maintien du loyer au m² en mobilité descendante"
+  },
+  {
+   "ids": [
+    "284",
+    "317",
+    "557",
+    "983"
+   ],
+   "raison": "Déduction des intérêts d'emprunt selon le nombre d'enfants"
+  },
+  {
+   "ids": [
+    "285",
+    "318",
+    "558"
+   ],
+   "raison": "Transférabilité des prêts immobiliers"
+  },
+  {
+   "ids": [
+    "286",
+    "319",
+    "546",
+    "1045"
+   ],
+   "raison": "Choc de transmission : dons familiaux exonérés 150 000/100 000 €"
+  },
+  {
+   "ids": [
+    "287",
+    "791",
+    "984"
+   ],
+   "raison": "Congé de naissance jusqu'aux six mois"
+  },
+  {
+   "ids": [
+    "288",
+    "600"
+   ],
+   "raison": "Aligner micro-crèches sur les MAM"
+  },
+  {
+   "ids": [
+    "289",
+    "601"
+   ],
+   "raison": "Micro-crèche en entreprise en moins de six mois"
+  },
+  {
+   "ids": [
+    "290",
+    "648"
+   ],
+   "raison": "Supprimer le plafond du crédit d'impôt famille"
+  },
+  {
+   "ids": [
+    "291",
+    "649"
+   ],
+   "raison": "Plafond d'exonération garde d'enfant 7 000 €"
+  },
+  {
+   "ids": [
+    "292",
+    "602"
+   ],
+   "raison": "Revaloriser les professionnels de la petite enfance"
+  },
+  {
+   "ids": [
+    "295",
+    "592"
+   ],
+   "raison": "PLU urbanisme harmonieux"
+  },
+  {
+   "ids": [
+    "296",
+    "591"
+   ],
+   "raison": "Contrôle a posteriori"
+  },
+  {
+   "ids": [
+    "297",
+    "593"
+   ],
+   "raison": "Loi d'urgence esprit Notre-Dame"
+  },
+  {
+   "ids": [
+    "302",
+    "936"
+   ],
+   "raison": "9 000 € de TVA par logement neuf aux communes"
+  },
+  {
+   "ids": [
+    "303",
+    "698",
+    "1042"
+   ],
+   "raison": "Moratoire normatif de dix ans sur la construction"
+  },
+  {
+   "ids": [
+    "304",
+    "701"
+   ],
+   "raison": "Construction hors site"
+  },
+  {
+   "ids": [
+    "306",
+    "937"
+   ],
+   "raison": "Contractualisation État-collectivités par bassin de vie"
+  },
+  {
+   "ids": [
+    "308",
+    "926"
+   ],
+   "raison": "Suspendre l'autorisation de changement de destination"
+  },
+  {
+   "ids": [
+    "309",
+    "927"
+   ],
+   "raison": "Friches logement : projet d'intérêt public majeur"
+  },
+  {
+   "ids": [
+    "311",
+    "928"
+   ],
+   "raison": "Densification douce en zones détendues"
+  },
+  {
+   "ids": [
+    "312",
+    "643",
+    "1043"
+   ],
+   "raison": "Refonder le PTZ"
+  },
+  {
+   "ids": [
+    "313",
+    "1044"
+   ],
+   "raison": "Bail réel solidaire"
+  },
+  {
+   "ids": [
+    "315",
+    "929"
+   ],
+   "raison": "Vente de 10 % des pavillons HLM"
+  },
+  {
+   "ids": [
+    "316",
+    "930"
+   ],
+   "raison": "Durée de conventionnement fixe"
+  },
+  {
+   "ids": [
+    "320",
+    "728",
+    "1046"
+   ],
+   "raison": "Fin des interdictions de louer liées au DPE"
+  },
+  {
+   "ids": [
+    "324",
+    "552"
+   ],
+   "raison": "Statut du bailleur privé, amortissement 4 %"
+  },
+  {
+   "ids": [
+    "332",
+    "540"
+   ],
+   "raison": "Expulsion des squatteurs sous dix jours"
+  },
+  {
+   "ids": [
+    "336",
+    "542"
+   ],
+   "raison": "Exécution des expulsions sous trente jours avec indemnisation"
+  },
+  {
+   "ids": [
+    "337",
+    "584",
+    "1049"
+   ],
+   "raison": "Fin des quotas SRU"
+  },
+  {
+   "ids": [
+    "340",
+    "585"
+   ],
+   "raison": "Plafonner la concentration du logement social à 30 %"
+  },
+  {
+   "ids": [
+    "353",
+    "684",
+    "1050"
+   ],
+   "raison": "Supprimer l'exonération d'IS des HLM"
+  },
+  {
+   "ids": [
+    "354",
+    "685"
+   ],
+   "raison": "Interdire la vente à perte du logement social"
+  },
+  {
+   "ids": [
+    "355",
+    "686"
+   ],
+   "raison": "Pas d'ANRU 3"
+  },
+  {
+   "ids": [
+    "359",
+    "795"
+   ],
+   "raison": "Sanctuariser l'hébergement SecNumCloud"
+  },
+  {
+   "ids": [
+    "360",
+    "796"
+   ],
+   "raison": "Espaces de données souverains EuroDatas"
+  },
+  {
+   "ids": [
+    "364",
+    "1027"
+   ],
+   "raison": "Doubler le nombre d'ingénieurs IA"
+  },
+  {
+   "ids": [
+    "371",
+    "670"
+   ],
+   "raison": "Programme Retour au pays"
+  },
+  {
+   "ids": [
+    "372",
+    "671"
+   ],
+   "raison": "Visa Talents Tech"
+  },
+  {
+   "ids": [
+    "373",
+    "672",
+    "917"
+   ],
+   "raison": "Supprimer la contribution patronale sur l'actionnariat salarié"
+  },
+  {
+   "ids": [
+    "374",
+    "918"
+   ],
+   "raison": "Imposition en plus-value du gain des salariés/dirigeants"
+  },
+  {
+   "ids": [
+    "375",
+    "725"
+   ],
+   "raison": "Jamais plus que l'Europe en matière d'IA"
+  },
+  {
+   "ids": [
+    "376",
+    "726",
+    "1029"
+   ],
+   "raison": "Recentrer la CNIL"
+  },
+  {
+   "ids": [
+    "377",
+    "727",
+    "1030"
+   ],
+   "raison": "Dérogation expérimentale de trois ans RGPD/AI Act"
+  },
+  {
+   "ids": [
+    "378",
+    "677",
+    "1032"
+   ],
+   "raison": "Exceptions européennes au droit de la concurrence"
+  },
+  {
+   "ids": [
+    "379",
+    "678"
+   ],
+   "raison": "Compartiment BPI dédié à l'IA"
+  },
+  {
+   "ids": [
+    "380",
+    "588",
+    "1033"
+   ],
+   "raison": "Data centers souverains 1 GW en 2030"
+  },
+  {
+   "ids": [
+    "381",
+    "590"
+   ],
+   "raison": "Raccordement des data centers en 18 mois"
+  },
+  {
+   "ids": [
+    "385",
+    "629",
+    "1034"
+   ],
+   "raison": "Starter Pack IA"
+  },
+  {
+   "ids": [
+    "386",
+    "630"
+   ],
+   "raison": "Sur-amortissement 100 % incluant IA"
+  },
+  {
+   "ids": [
+    "387",
+    "782",
+    "1035"
+   ],
+   "raison": "Statut d'indépendant au-delà de 100 000 €"
+  },
+  {
+   "ids": [
+    "392",
+    "599",
+    "1036"
+   ],
+   "raison": "Marianne, assistant administratif"
+  },
+  {
+   "ids": [
+    "393",
+    "890"
+   ],
+   "raison": "Assistant IA pour chaque agent public"
+  },
+  {
+   "ids": [
+    "394",
+    "891"
+   ],
+   "raison": "Ministère de l'intelligence artificielle"
+  },
+  {
+   "ids": [
+    "398",
+    "892"
+   ],
+   "raison": "Publier les gains de l'IA dans l'État"
+  },
+  {
+   "ids": [
+    "399",
+    "543",
+    "1037"
+   ],
+   "raison": "Buy European First numérique"
+  },
+  {
+   "ids": [
+    "401",
+    "544"
+   ],
+   "raison": "Pourcentage de souveraineté"
+  },
+  {
+   "ids": [
+    "405",
+    "753"
+   ],
+   "raison": "Commander aux entreprises européennes les briques IA de défense"
+  },
+  {
+   "ids": [
+    "406",
+    "754"
+   ],
+   "raison": "Multiplier par cinq l'IA de défense"
+  },
+  {
+   "ids": [
+    "412",
+    "798"
+   ],
+   "raison": "Inspection générale du numérique à l'ANSSI"
+  },
+  {
+   "ids": [
+    "415",
+    "799"
+   ],
+   "raison": "Coupure maîtrisée des réseaux compromis"
+  },
+  {
+   "ids": [
+    "416",
+    "876"
+   ],
+   "raison": "Renforcer VIGINUM"
+  },
+  {
+   "ids": [
+    "424",
+    "571"
+   ],
+   "raison": "Contrats de mission de cinq ans pour professeurs"
+  },
+  {
+   "ids": [
+    "426",
+    "572"
+   ],
+   "raison": "Indemnité spécifique disciplines rares"
+  },
+  {
+   "ids": [
+    "427",
+    "570"
+   ],
+   "raison": "Revalorisation du traitement des professeurs"
+  },
+  {
+   "ids": [
+    "438",
+    "732"
+   ],
+   "raison": "Quinze minutes de lecture par jour"
+  },
+  {
+   "ids": [
+    "444",
+    "733"
+   ],
+   "raison": "Vacances de seize à quatorze semaines"
+  },
+  {
+   "ids": [
+    "441",
+    "751",
+    "967"
+   ],
+   "raison": "Fin du collège unique, examen d'entrée en sixième"
+  },
+  {
+   "ids": [
+    "442",
+    "752"
+   ],
+   "raison": "Écoles du socle"
+  },
+  {
+   "ids": [
+    "446",
+    "844"
+   ],
+   "raison": "Deux niveaux de mathématiques dès la seconde"
+  },
+  {
+   "ids": [
+    "447",
+    "845"
+   ],
+   "raison": "Enseignement de l'économie dès la seconde"
+  },
+  {
+   "ids": [
+    "448",
+    "846"
+   ],
+   "raison": "Réhabiliter les classes préparatoires"
+  },
+  {
+   "ids": [
+    "451",
+    "848"
+   ],
+   "raison": "Réécrire les référentiels professionnels avec les branches"
+  },
+  {
+   "ids": [
+    "440",
+    "606",
+    "970"
+   ],
+   "raison": "Réserve nationale des sciences"
+  },
+  {
+   "ids": [
+    "459",
+    "812"
+   ],
+   "raison": "Statut de directeur d'école"
+  },
+  {
+   "ids": [
+    "460",
+    "810",
+    "965"
+   ],
+   "raison": "1 000 établissements publics innovants"
+  },
+  {
+   "ids": [
+    "462",
+    "713"
+   ],
+   "raison": "Instruction en famille jusqu'à six ans"
+  },
+  {
+   "ids": [
+    "463",
+    "964"
+   ],
+   "raison": "Liberté de choisir l'école"
+  },
+  {
+   "ids": [
+    "464",
+    "813"
+   ],
+   "raison": "Instance nationale d'évaluation type Ofsted"
+  },
+  {
+   "ids": [
+    "470",
+    "633",
+    "969"
+   ],
+   "raison": "Rétablir la note chiffrée"
+  },
+  {
+   "ids": [
+    "471",
+    "634"
+   ],
+   "raison": "Remédiation à chaque difficulté"
+  },
+  {
+   "ids": [
+    "473",
+    "635"
+   ],
+   "raison": "Redoublement et orientation aux conseils de classe"
+  },
+  {
+   "ids": [
+    "474",
+    "636"
+   ],
+   "raison": "Brevet palier d'orientation"
+  },
+  {
+   "ids": [
+    "475",
+    "637"
+   ],
+   "raison": "Relever le niveau du baccalauréat"
+  },
+  {
+   "ids": [
+    "476",
+    "639"
+   ],
+   "raison": "Universités choisissant leurs étudiants / Parcoursup refondé"
+  },
+  {
+   "ids": [
+    "481",
+    "573"
+   ],
+   "raison": "Refonder l'éducation prioritaire et l'étendre au rural"
+  },
+  {
+   "ids": [
+    "489",
+    "853"
+   ],
+   "raison": "Restaurer l'autorité du professeur"
+  },
+  {
+   "ids": [
+    "492",
+    "884"
+   ],
+   "raison": "Établissements disciplinaires, un par académie"
+  },
+  {
+   "ids": [
+    "493",
+    "849"
+   ],
+   "raison": "Professeur dépositaire de l'autorité publique"
+  },
+  {
+   "ids": [
+    "494",
+    "850"
+   ],
+   "raison": "Protection juridique des professeurs dans chaque rectorat"
+  },
+  {
+   "ids": [
+    "495",
+    "852"
+   ],
+   "raison": "Neutralité aux accompagnateurs de sorties scolaires"
+  },
+  {
+   "ids": [
+    "496",
+    "854"
+   ],
+   "raison": "Port de l'uniforme"
+  },
+  {
+   "ids": [
+    "499",
+    "855"
+   ],
+   "raison": "Contrat d'engagement signé par les familles"
+  },
+  {
+   "ids": [
+    "501",
+    "838"
+   ],
+   "raison": "Criblage des adultes au contact des enfants"
+  },
+  {
+   "ids": [
+    "503",
+    "840"
+   ],
+   "raison": "Priorité aux femmes dans l'animation"
+  },
+  {
+   "ids": [
+    "505",
+    "839"
+   ],
+   "raison": "Interdiction d'exercer au contact d'enfants après condamnation"
+  },
+  {
+   "ids": [
+    "023",
+    "919"
+   ],
+   "raison": "Supprimer le couperet des 67 ans"
+  },
+  {
+   "ids": [
+    "024",
+    "615",
+    "1052"
+   ],
+   "raison": "Capitalisation retraite, cotisation de 1 %"
+  },
+  {
+   "ids": [
+    "025",
+    "617"
+   ],
+   "raison": "Doubler la RAFP sur les primes"
+  },
+  {
+   "ids": [
+    "026",
+    "787"
+   ],
+   "raison": "Intéressement et participation vers la retraite par défaut"
+  },
+  {
+   "ids": [
+    "513",
+    "1007"
+   ],
+   "raison": "Référendum constitutionnel en 2027"
+  },
+  {
+   "ids": [
+    "668",
+    "922"
+   ],
+   "raison": "Taxe de naturalisation à 1 000 €"
+  },
+  {
+   "ids": [
+    "051",
+    "750"
+   ],
+   "raison": "Asile examiné hors des frontières / pays tiers"
+  },
+  {
+   "ids": [
+    "053",
+    "827"
+   ],
+   "raison": "Fusion carte Vitale biométrique et titre de séjour"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+Les 8 positions sont examinées et le validateur ne signale aucune erreur. Les lignes sont dans `verification/faisabilite/_travail/lisnard-nouvelle-energie/protection-sociale/`, fichiers `p01.jsonl` à `p04.jsonl`.
+
+| Position | Verdict juridique | Verdict politique |
+|---|---|---|
+| Suppression de l'AME | loi, sous conditions | majorité suffit |
+| Fraude, carte Vitale biométrique | loi, sous conditions | majorité suffit |
+| Charges patronales négatives (RSA) | loi, sous conditions | majorité suffit |
+| Handicap, droit permanent et mairie | décret, possible | majorité suffit |
+| Versement automatique | loi, sous conditions | majorité suffit |
+| Étrangers, cinq ans de résidence et AME | révision constitutionnelle, bloqué en l'état | autres acteurs |
+| AAH sans renouvellement | décret, possible | majorité suffit |
+| Minimum vieillesse à 1 000 € | loi, sous conditions | majorité suffit |
+
+**À signaler :** le minimum vieillesse actuel (ASPA) est de 1 043,59 € par mois pour une personne seule depuis le 1er janvier 2026. C'est plus que les 1 000 € annoncés.
+
+**Points à vérifier avant publication** (le validateur contrôle la forme et le type des sources, pas leur contenu) :
+- **Extraits :** les pages ont été lues à travers un outil qui les résume. Les extraits recopiés sont donc à recontrôler sur les originaux.
+- **Sources de seconde main :** certains points reposent sur la presse ou des reprises, notamment le décret de 2018 sur le handicap, le vote en commission du 21 octobre 2026 sur l'AME et le chèque énergie.
+- **Affirmations sans page officielle ouverte :**
+  - la décision du Comité européen des droits sociaux sur l'AME (signalée comme telle dans la ligne) ;
+  - les articles du RGPD et l'arrêt SCHUFA, connus par des résultats de recherche ;
+  - l'article du code de l'action sociale sur l'AME ;
+  - le rétablissement de l'AME par la commission des lois de l'Assemblée en 2023.
+- **Extrait faible :** dans la première ligne, celui de Public Sénat sur le budget 2026 ne montre pas à lui seul le vote de 197 voix contre 118.
+- **Précédents minces :** pour la pension de base, seul celui des Pays-Bas est retenu, sans évaluation. Aucun précédent de cotisations patronales réellement négatives n'a été trouvé.
+
+TERMINÉ 8 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/lisnard-nouvelle-energie/protection-sociale: 8/8 positions examinées, 0 erreur(s)

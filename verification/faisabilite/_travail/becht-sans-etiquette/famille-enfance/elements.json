@@ -1,0 +1,69 @@
+{
+ "unite": "becht-sans-etiquette/famille-enfance",
+ "a_examiner": [
+  {
+   "ref": "famille-enfance/ecole-scolarite",
+   "position": "Revient à la semaine de cinq jours avec le mercredi matin, classe finissant à 15 h, et quatre après-midis d'une heure et demie de sport en clubs scolaires."
+  },
+  {
+   "ref": "famille-enfance/service-national",
+   "position": "Crée, à côté du service militaire volontaire, un engagement citoyen de 10 mois par Français au cours de sa vie active (armées, gendarmerie, police, pompiers ou sécurité civile)."
+  },
+  {
+   "ref": "famille-enfance/petite-enfance",
+   "position": "Tisse avec les collectivités un maillage de crèches, relais d'assistantes maternelles et périscolaires. Propose un pacte intergénérationnel où de jeunes retraités gardent des enfants en échange de la prise en charge de leur dépendance."
+  },
+  {
+   "ref": "famille-enfance/justice-mineurs",
+   "position": "Crée des écoles de la dernière chance (peine commuée en obligation de scolarité) et des centres de redressement encadrés par des militaires pour les délinquants les plus durs."
+  },
+  {
+   "ref": "famille-enfance/autonomie-financiere-jeunes",
+   "position": "Généralise un prêt étudiant garanti par l'État d'environ 50 000 € sur cinq ans, à taux très réduit, remboursable sur 15 ans selon les revenus."
+  },
+  {
+   "ref": "famille-enfance/allocations-familiales",
+   "position": "Soutient la natalité par des allocations familiales dès le premier enfant, plafonnées au-delà du cinquième enfant."
+  },
+  {
+   "ref": "famille-enfance/fiscalite-familles",
+   "position": "Favorise fiscalement, par une loi, les foyers qui se recomposent autour d'un même toit pour élever des enfants ou aider un proche dépendant."
+  },
+  {
+   "ref": "famille-enfance/immigration-familles-mna",
+   "position": "Encadre les titres de vie familiale et limite le regroupement familial hors Union européenne."
+  },
+  {
+   "ref": "famille-enfance/loisirs-vacances-sport-culture",
+   "position": "Rend le périscolaire quasi gratuit, animé par des bénévoles formés, simplifie les normes des activités de jeunesse et soutient écoles de musique, danse et conservatoires."
+  },
+  {
+   "ref": "famille-enfance/transmission-patrimoine",
+   "position": "Exonère de droits de succession le capital placé au Fonds Marianne s'il y reste 7 ans après la succession."
+  },
+  {
+   "ref": "famille-enfance/pma-gpa-filiation",
+   "position": "Assouplit les critères de l'adoption."
+  },
+  {
+   "ref": "famille-enfance/responsabilite-parents",
+   "position": "Crée des écoles des parents pour les familles défaillantes."
+  },
+  {
+   "ref": "famille-enfance/sortie-ase",
+   "position": "Prolonge l'aide sociale à l'enfance jusqu'à 25 ans au lieu de 18 ans."
+  },
+  {
+   "ref": "famille-enfance/accompagnement-parentalite",
+   "position": "Crée partout des Maisons de Vie (collectivités, bénévolat, moyens constants), prolongées par des Maisons des Mentors. Crée des écoles des parents pour les familles défaillantes."
+  },
+  {
+   "ref": "famille-enfance/natalite-demographie",
+   "position": "Soutient la natalité par des allocations familiales dès le premier enfant, plafonnées au-delà du cinquième."
+  },
+  {
+   "ref": "famille-enfance/monoparentalite",
+   "position": "Intègre parmi les missions des Maisons de Vie une aide aux familles monoparentales, notamment pour la garde."
+  }
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "nouveaux_sujets": [],
+ "affectations": [
+  {
+   "id": "cazeneuve-la-convention-003",
+   "sujets": []
+  },
+  {
+   "id": "cazeneuve-la-convention-005",
+   "sujets": []
+  },
+  {
+   "id": "cazeneuve-la-convention-014",
+   "sujets": []
+  },
+  {
+   "id": "cazeneuve-la-convention-027",
+   "sujets": [
+    "acces-droits",
+    "simplification-demarches"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-049",
+   "sujets": [
+    "haute-fonction-publique"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-050",
+   "sujets": [
+    "haute-fonction-publique",
+    "statut-contractuels"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-052",
+   "sujets": [
+    "simplification-normes"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-078",
+   "sujets": [
+    "commande-publique"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-082",
+   "sujets": [
+    "planification",
+    "organisation-gouvernement"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-101",
+   "sujets": [
+    "nouveaux-services"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-124",
+   "sujets": [
+    "ia-administration"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-126",
+   "sujets": [
+    "ia-administration",
+    "humain-dematerialisation",
+    "confiance-erreur"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-128",
+   "sujets": [
+    "ia-administration"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-129",
+   "sujets": [
+    "ia-administration"
+   ]
+  },
+  {
+   "id": "attal-renaissance-187",
+   "sujets": [
+    "effectifs",
+    "moyens-justice-securite",
+    "depense-publique"
+   ]
+  },
+  {
+   "id": "attal-renaissance-190",
+   "sujets": [
+    "evaluation-pilotage",
+    "depense-publique"
+   ]
+  },
+  {
+   "id": "attal-renaissance-208",
+   "sujets": [
+    "statut-contractuels",
+    "effectifs",
+    "gestion-hopital-ecole"
+   ]
+  },
+  {
+   "id": "attal-renaissance-210",
+   "sujets": [
+    "statut-contractuels",
+    "remuneration",
+    "gestion-hopital-ecole"
+   ]
+  },
+  {
+   "id": "attal-renaissance-212",
+   "sujets": [
+    "evaluation-pilotage",
+    "organisation-gouvernement"
+   ]
+  },
+  {
+   "id": "attal-renaissance-213",
+   "sujets": [
+    "moyens-justice-securite",
+    "simplification-demarches"
+   ]
+  },
+  {
+   "id": "philippe-horizons-254",
+   "sujets": [
+    "investissement-services"
+   ]
+  },
+  {
+   "id": "philippe-horizons-261",
+   "sujets": [
+    "accessibilite",
+    "acces-droits",
+    "confiance-erreur"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-028",
+   "sujets": [
+    "moyens-justice-securite",
+    "organisation-gouvernement"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-046",
+   "sujets": [
+    "simplification-demarches",
+    "ia-administration"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-048",
+   "sujets": [
+    "ia-administration",
+    "formation-agents"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-050",
+   "sujets": [
+    "simplification-demarches",
+    "simplification-normes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-051",
+   "sujets": [
+    "simplification-normes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-060",
+   "sujets": [
+    "organisation-gouvernement",
+    "nouveaux-services"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-062",
+   "sujets": [
+    "haute-fonction-publique",
+    "formation-agents"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-063",
+   "sujets": [
+    "haute-fonction-publique"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-064",
+   "sujets": [
+    "haute-fonction-publique",
+    "formation-agents"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-065",
+   "sujets": [
+    "ia-administration",
+    "souverainete-numerique",
+    "statut-contractuels"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-066",
+   "sujets": [
+    "fraude-controles",
+    "evaluation-pilotage",
+    "organisation-gouvernement"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-067",
+   "sujets": [
+    "effectifs",
+    "remuneration"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-068",
+   "sujets": [
+    "remuneration",
+    "evaluation-pilotage",
+    "haute-fonction-publique"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-069",
+   "sujets": [
+    "deontologie"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-070",
+   "sujets": [
+    "deontologie"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-086",
+   "sujets": [
+    "proximite",
+    "decentralisation",
+    "agences-operateurs"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-087",
+   "sujets": [
+    "decentralisation",
+    "haute-fonction-publique"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-100",
+   "sujets": [
+    "commande-publique",
+    "souverainete-numerique"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-133",
+   "sujets": [
+    "fraude-controles",
+    "commande-publique"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-147",
+   "sujets": [
+    "gestion-hopital-ecole",
+    "simplification-normes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-162",
+   "sujets": [
+    "nouveaux-services",
+    "decentralisation",
+    "planification"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-196",
+   "sujets": [
+    "transparence",
+    "evaluation-pilotage"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-230",
+   "sujets": [
+    "simplification-demarches",
+    "simplification-normes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-234",
+   "sujets": [
+    "nationalisations"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-237",
+   "sujets": [
+    "planification",
+    "investissement-services"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-245",
+   "sujets": [
+    "simplification-normes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-253",
+   "sujets": [
+    "planification",
+    "transparence"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-255",
+   "sujets": [
+    "remuneration",
+    "gestion-hopital-ecole"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-256",
+   "sujets": [
+    "statut-contractuels",
+    "gestion-hopital-ecole"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-258",
+   "sujets": [
+    "statut-contractuels",
+    "gestion-hopital-ecole",
+    "effectifs"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-259",
+   "sujets": [
+    "gestion-hopital-ecole"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-280",
+   "sujets": [
+    "statut-contractuels",
+    "gestion-hopital-ecole"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-307",
+   "sujets": [
+    "simplification-demarches",
+    "commande-publique"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-308",
+   "sujets": [
+    "organisation-gouvernement",
+    "agences-operateurs"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-318",
+   "sujets": [
+    "planification",
+    "decentralisation",
+    "proximite"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-323",
+   "sujets": [
+    "proximite",
+    "simplification-demarches"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-324",
+   "sujets": [
+    "proximite",
+    "nouveaux-services"
+   ]
+  }
+ ]
+}

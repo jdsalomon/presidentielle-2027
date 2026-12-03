@@ -1,0 +1,367 @@
+{
+ "nouveaux_sujets": [],
+ "affectations": [
+  {
+   "id": "cazeneuve-la-convention-025",
+   "sujets": [
+    "renovation-logements"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-063",
+   "sujets": [
+    "nucleaire-existant",
+    "nucleaire-nouveau"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-064",
+   "sujets": [
+    "nucleaire-nouveau"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-065",
+   "sujets": [
+    "eolien-solaire"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-066",
+   "sujets": [
+    "electrification-chauffage"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-067",
+   "sujets": [
+    "mix-sortie-fossiles"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-075",
+   "sujets": [
+    "renovation-logements"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-076",
+   "sujets": [
+    "fret-rail-mobilites"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-079",
+   "sujets": [
+    "chaleur-batiments-villes",
+    "renovation-logements"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-080",
+   "sujets": [
+    "industrie-relocalisation",
+    "renovation-logements"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-081",
+   "sujets": [
+    "financement-transition",
+    "chaleur-batiments-villes"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-082",
+   "sujets": [
+    "adaptation-gouvernance"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-123",
+   "sujets": [
+    "datacenters"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-130",
+   "sujets": [
+    "prix-electricite-gaz"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-131",
+   "sujets": [
+    "financement-transition"
+   ]
+  },
+  {
+   "id": "attal-renaissance-192",
+   "sujets": [
+    "renovation-logements"
+   ]
+  },
+  {
+   "id": "attal-renaissance-193",
+   "sujets": [
+    "vehicules-electriques",
+    "agriculture-biomasse-carbone"
+   ]
+  },
+  {
+   "id": "attal-renaissance-194",
+   "sujets": [
+    "nucleaire-surete-dechets",
+    "recherche-energies-futur"
+   ]
+  },
+  {
+   "id": "attal-renaissance-195",
+   "sujets": [
+    "chaleur-batiments-villes"
+   ]
+  },
+  {
+   "id": "attal-renaissance-196",
+   "sujets": [
+    "mines-matieres"
+   ]
+  },
+  {
+   "id": "attal-renaissance-198",
+   "sujets": [
+    "mines-matieres",
+    "consommation-publicite"
+   ]
+  },
+  {
+   "id": "attal-renaissance-227",
+   "sujets": [
+    "marche-europeen-energie",
+    "reseau-stockage",
+    "financement-transition"
+   ]
+  },
+  {
+   "id": "philippe-horizons-253",
+   "sujets": [
+    "prix-electricite-gaz"
+   ]
+  },
+  {
+   "id": "philippe-horizons-254",
+   "sujets": [
+    "chaleur-batiments-villes",
+    "renovation-logements",
+    "adaptation-gouvernance"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-004",
+   "sujets": [
+    "fiscalite-carbone-fossiles"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-005",
+   "sujets": [
+    "prix-electricite-gaz"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-006",
+   "sujets": [
+    "planification-trajectoire"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-007",
+   "sujets": [
+    "nucleaire-nouveau",
+    "mix-sortie-fossiles",
+    "eolien-solaire"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-008",
+   "sujets": [
+    "planification-trajectoire"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-009",
+   "sujets": [
+    "financement-transition",
+    "planification-trajectoire"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-044",
+   "sujets": [
+    "datacenters",
+    "consommation-publicite"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-045",
+   "sujets": [
+    "datacenters",
+    "commerce-carbone-frontieres"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-099",
+   "sujets": [
+    "commerce-carbone-frontieres"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-104",
+   "sujets": [
+    "diplomatie-climat",
+    "mix-sortie-fossiles"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-126",
+   "sujets": [
+    "vehicules-electriques"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-127",
+   "sujets": [
+    "vehicules-electriques"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-128",
+   "sujets": [
+    "prix-electricite-gaz",
+    "marche-europeen-energie"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-129",
+   "sujets": [
+    "prix-electricite-gaz"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-130",
+   "sujets": [
+    "eolien-solaire",
+    "nucleaire-nouveau",
+    "planification-trajectoire"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-201",
+   "sujets": [
+    "adaptation-gouvernance",
+    "incendies-securite-civile"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-237",
+   "sujets": [
+    "nucleaire-nouveau",
+    "datacenters"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-241",
+   "sujets": [
+    "eolien-solaire"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-242",
+   "sujets": [
+    "electrification-chauffage"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-243",
+   "sujets": [
+    "electrification-chauffage"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-244",
+   "sujets": [
+    "fiscalite-carbone-fossiles",
+    "precarite-energetique"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-288",
+   "sujets": [
+    "chaleur-batiments-villes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-293",
+   "sujets": [
+    "eau-agriculture",
+    "agriculture-biomasse-carbone"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-300",
+   "sujets": [
+    "financement-transition"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-306",
+   "sujets": [
+    "prix-electricite-gaz",
+    "industrie-relocalisation",
+    "marche-europeen-energie"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-310",
+   "sujets": [
+    "financement-transition"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-319",
+   "sujets": [
+    "financement-transition",
+    "reseau-stockage",
+    "adaptation-gouvernance"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-320",
+   "sujets": [
+    "adaptation-gouvernance",
+    "chaleur-batiments-villes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-325",
+   "sujets": [
+    "eolien-solaire",
+    "datacenters",
+    "controle-public-energie"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-326",
+   "sujets": [
+    "inondations-littoral",
+    "assurance-indemnisation"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-327",
+   "sujets": [
+    "adaptation-gouvernance"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "unite": "asselineau-upr/etat-services-publics",
+ "a_chiffrer": [
+  {
+   "ref": "asselineau-upr-003",
+   "texte": "[asselineau-upr-003] Revoir l'échelle des rémunérations du secteur public, en priorité celle des fonctionnaires de terrain, pour l'aligner sur l'augmentation du SMIC — Sont cités le personnel hospitalier, les policiers et gendarmes, les militaires et les enseignants. | incidence estimée : depense | où : corpus/6-divers/asselineau-upr/programme-2022-REFERENCE-pas-2027.md, p. 5 (https://upr.fr/post-img/uploads/2022/10/20220215_Programme-presi-leg-2022.pdf) | document ANTÉRIEUR à la campagne 2027"
+  },
+  {
+   "ref": "asselineau-upr-040",
+   "texte": "[asselineau-upr-040] Renationaliser ou cesser le processus de privatisation de grandes entreprises de service public — Sont cités : sociétés de production et distribution de gaz, réseaux d'eau, EDF, ENEDIS, La Poste, concessionnaires d'autoroutes, Télédiffusion de France, RATP et SNCF. | incidence estimée : depense | où : corpus/6-divers/asselineau-upr/programme-2022-REFERENCE-pas-2027.md, p. 11 (https://upr.fr/post-img/uploads/2022/10/20220215_Programme-presi-leg-2022.pdf) | document ANTÉRIEUR à la campagne 2027"
+  },
+  {
+   "ref": "asselineau-upr-102",
+   "texte": "[asselineau-upr-102] Interdire le recours par l'État et les collectivités locales aux sociétés de conseil privées lorsque les services de l'administration peuvent remplir le même rôle | échéance : dès le début du mandat | incidence estimée : economie | où : corpus/6-divers/asselineau-upr/programme-2022-REFERENCE-pas-2027.md, p. 17 (https://upr.fr/post-img/uploads/2022/10/20220215_Programme-presi-leg-2022.pdf) | document ANTÉRIEUR à la campagne 2027"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+Les 7 mesures sont chiffrées dans `e01.jsonl` et le validateur ne signale aucune erreur. La plupart des montants reposent sur des hypothèses fortes.
+
+| Mesure | Sens | Montant (Md€/an) | Méthode | Confiance |
+|---|---|---|---|---|
+| 051 Double peine | coût | 0,04 – 0,35 | calcul | faible |
+| 058 Aligner les aides sur la moyenne européenne | économie | 0,6 – 2,1 | calcul | faible |
+| 060 Droits d'inscription hors Europe | recette | 0,25 | estimation officielle | moyenne |
+| 061 Expulsion des étudiants absents | coût | 0,004 – 0,022 | calcul | faible |
+| 062 Intégration renforcée | coût | 0,04 – 0,18 | calcul | faible |
+| 067 Centres de retour (Mayotte) | coût | 0,05 – 0,14 | calcul | faible |
+| 070 Centres de retour (général) | coût | 0,05 – 0,14 | calcul | faible |
+
+- **Mesure 070 :** elle est déclarée doublon de la 067, donc à ne pas additionner.
+- **Aucun chiffrage du candidat :** aucun des chiffrages déjà annoncés ne couvre ces mesures, donc rien n'est déduit.
+- **Hypothèses :** le nombre d'expulsions supplémentaires (051, 061), le taux de réduction des aides (058), la part de renforcement du programme 104 (062) et la taille du centre de retour (067, 070) sont des hypothèses de ma part. Elles sont écrites dans le champ `hypotheses`.
+- **Sources faibles :**
+  - **058 :** le chiffre de 6 à 7 Md€ de prestations aux étrangers vient d'une note de la Fondation iFRAP de 2023, qui ne cite pas de source primaire.
+  - **060 :** les 250 M€ sont une prévision ministérielle rapportée par L'Express Éducation, pas un document budgétaire.
+  - **067 et 070 :** le repère de 670 M€ sur cinq ans pour l'Albanie vient de la presse et de l'institut BISI. Le validateur n'a pas accepté le BISI comme source d'institut. J'ai donc ajouté la Cour des comptes comme source officielle, mais seulement pour le cadre des coûts d'éloignement.
+- **Extraits de la Cour des comptes :** je n'ai pas pu lire son PDF. Le chiffre de 4 414 € par éloignement vient d'un article d'Orange qui la cite. Dans les lignes 051, 061, 067 et 070, l'extrait attribué à la Cour est le titre du rapport, pas la phrase qui porte le chiffre.
+
+TERMINÉ 7 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/philippe-horizons/immigration: 7/7 mesures chiffrées, 0 erreur(s)

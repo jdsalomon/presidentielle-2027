@@ -1,0 +1,77 @@
+{
+ "unite": "ruffin-debout/transports",
+ "a_examiner": [
+  {
+   "ref": "transports/autoroutes",
+   "position": "Baisser les tarifs des péages grâce à la reprise en main des autoroutes (fin des concessions, tarification publique)."
+  },
+  {
+   "ref": "transports/reseau-ferroviaire",
+   "position": "Plus de fréquence, fiabilité et amplitude sur les lignes du quotidien, nouveaux trains fabriqués en France, modernisation du réseau et adaptation des infrastructures existantes."
+  },
+  {
+   "ref": "transports/fret-report-modal",
+   "position": "Tripler la part du fret ferroviaire dans le transport de marchandises."
+  },
+  {
+   "ref": "transports/transports-locaux",
+   "position": "Développer cars, transport à la demande, covoiturage et pistes cyclables, plus de lignes de bus rurales (tôt, tard, week-end) et un abonnement régional unique à tarif réduit pour les moins de 26 ans."
+  },
+  {
+   "ref": "transports/gratuite-tarification",
+   "position": "Billet populaire illimité à 29 euros sur le réseau TER du 1er juillet au 31 août, abonnement unique régional (bus + TER + transport scolaire) à tarif réduit pour les moins de 26 ans, et financement du permis ou de l'abonnement de transport des jeunes de la voie professionnelle."
+  },
+  {
+   "ref": "transports/fiscalite-carburants",
+   "position": "Taxe flottante sur les carburants pour un prix prévisible et légèrement progressif (environ 2 €/litre en 2027 jusqu'à 2,2 € en 2032), et crédit d'impôt sur les déplacements domicile-travail (environ 30 %, moins de 500 M€ par an)."
+  },
+  {
+   "ref": "transports/voiture-electrique",
+   "position": "Leasing social de petites voitures électriques produites en France pour 3 millions d'automobilistes (100 à 200 € par mois), autopartage électrique, bonus conditionnés au recyclage et score environnemental plus exigeant, flottes publiques."
+  },
+  {
+   "ref": "transports/industrie-auto",
+   "position": "Leasing social de petites voitures électriques françaises, plan « 100 produits » à relocaliser (batteries, véhicules électriques), recyclage et raffinage européens des matériaux de batteries, flottes publiques pour augmenter la part made in France."
+  },
+  {
+   "ref": "transports/outre-mer",
+   "position": "Plafonner le prix des billets d'avion entre l'Hexagone et les Outre-mer."
+  },
+  {
+   "ref": "transports/fiscalite-vehicules",
+   "position": "Remettre à plat les avantages fiscaux sur les véhicules et instaurer un crédit d'impôt d'environ 30 % des déplacements domicile-travail en voiture, coût net inférieur à 500 M€ par an."
+  },
+  {
+   "ref": "transports/velo",
+   "position": "Développer les réseaux de transports publics et les pistes cyclables comme alternatives bon marché à la voiture."
+  },
+  {
+   "ref": "transports/routes-projets",
+   "position": "Mieux encadrer plateformes logistiques, espaces commerciaux et data centers, et remettre en question certains grands projets d'infrastructures à l'empreinte foncière massive."
+  },
+  {
+   "ref": "transports/motorisations-alternatives",
+   "position": "Soutenir le rétrofit (conversion de voitures thermiques en électriques), solution transitoire pour démocratiser la mobilité décarbonée."
+  },
+  {
+   "ref": "transports/zfe",
+   "position": "Faire organiser par toutes les métropoles des assises de la qualité de l'air, dont viendraient les mesures comme les ZFE."
+  },
+  {
+   "ref": "transports/covoiturage",
+   "position": "Lignes de covoiturage pour les trajets du quotidien et offre de véhicules électriques en autopartage, notamment en rural et périurbain."
+  },
+  {
+   "ref": "transports/permis",
+   "position": "Financer le permis ou l'abonnement de transport des jeunes de la voie professionnelle, et fonds national d'aide au permis pour les jeunes des bourgs et des quartiers prioritaires."
+  },
+  {
+   "ref": "transports/grande-vitesse-intercites",
+   "position": "Développer les trains de nuit et les liaisons directes vers les grandes villes européennes pour réduire de moitié le trafic aérien, ce qui nécessiterait environ 70 000 emplois."
+  },
+  {
+   "ref": "transports/vols-interieurs",
+   "position": "Soumettre à référendum l'interdiction des vols intérieurs avec alternative en train de moins de 4 heures, et développer trains de nuit pour réduire de moitié le trafic aérien."
+  }
+ ]
+}

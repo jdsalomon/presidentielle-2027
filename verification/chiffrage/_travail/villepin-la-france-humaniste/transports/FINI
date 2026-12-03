@@ -1,0 +1,17 @@
+J'ai écrit les 4 lignes dans `e01.jsonl`, et le validateur ne signale aucune erreur. Deux mesures (125 et 127) restent inestimables, faute de source chiffrée que j'aie pu ouvrir.
+
+| Mesure | Estimation | Méthode | Confiance |
+|---|---|---|---|
+| 124, cartes-mobilité de 100 € | 0,10 à 0,31 Md€ par an | calcul | faible |
+| 125, desserte universelle | inestimable | | faible |
+| 126, un million de véhicules en leasing social | 1,1 à 1,95 Md€ par an | calcul | moyenne |
+| 127, « voitures communales » | inestimable | | faible |
+
+- **124 :** 21,2 millions d'habitants vivent dans les communes de moins de 3 500 habitants (Banque des Territoires, 2021). Au taux de pauvreté de 14,4 % (Insee, 2022), cela fait 3,05 millions de personnes. Le haut suppose une carte par personne, le bas une carte pour un tiers d'entre elles. Dans les deux cas, une seule carte par an. Le programme ne dit rien sur la fréquence ni l'enveloppe.
+- **125 :** je n'ai pas pu recopier de coût au kilomètre d'un autocar ou d'un train régional. Les pages du Cerema et du ministère de l'Intérieur étaient inaccessibles ou illisibles. Je n'ai pas retenu d'ordre de grandeur non sourcé.
+- **126 :** la cible est de 200 000 véhicules par an. Le coût public unitaire va de 7 400 € à 13 000 € par véhicule. Le bas vient de la relance 2025 (370 M€ pour 50 000 véhicules). Le haut vient de l'Institut Montaigne (prime de l'État jusqu'à 13 000 €, bonus compris). J'ai retiré 50 000 véhicules par an, déjà prévus par la relance 2025, d'où le net de 150 000. Le brut serait de 1,5 à 2,6 Md€. Cette relance est financée par les certificats d'économie d'énergie, donc hors budget de l'État. Le montant est à ajuster si l'on ne retient que le budget.
+- **127 :** le programme ne donne ni le nombre de communes, ni le taux d'aide, ni l'enveloppe. Je n'ai pas obtenu de source sur le coût d'un transport à la demande rural.
+
+TERMINÉ 2 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/villepin-la-france-humaniste/transports: 4/4 mesures chiffrées, 0 erreur(s)

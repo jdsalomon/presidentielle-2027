@@ -1,0 +1,31 @@
+Les 28 éléments du thème « entreprises-industrie » sont vérifiés, et le validateur complet donne zéro erreur. Les fichiers sont `f01.jsonl` à `f04.jsonl` dans `verification/faits/_travail/roussel-pcf/entreprises-industrie/`.
+
+**Répartition des verdicts**
+- 1 `exact` : a078, la crise du bâtiment.
+- 1 `exact` aussi pour a257, la Licoornes : 16 coopératives, ce qui correspond à « plus d'une quinzaine ».
+- 2 `trompeur` : a015 (« deux navettes » sur Arcelor) et a034 (les chiffres d'importation).
+- 1 `trompeur` pour a262 (les 30 000 entreprises attribuées à l'Insee).
+- 13 `approximatif`.
+- 7 `invérifiable` : a020, a254, a266, a267, c060, c067 et c071.
+
+**Points principaux**
+- **a015, nationalisation d'Arcelor :** le texte a fait un aller-retour complet entre l'Assemblée et le Sénat, puis une seconde lecture à l'Assemblée. Le Sénat l'a rejeté en février 2026 et ne l'a pas réexaminé. Le texte est d'origine La France insoumise.
+- **a034, importations :** l'Insee donne 58 % pour les médicaments (données 2015), pas 78 %.
+- **a262 et c068, 30 000 entreprises :** je n'ai trouvé aucune publication Insee de 2020 portant ce chiffre. Les rapports du Sénat le présentent comme une estimation.
+- **a251, ESS :** la part de 10 % du PIB semble confondre part de l'emploi et part du PIB. Je n'ai pas pu confirmer ce point avec une source officielle, d'où `approximatif` et non `trompeur`.
+- **Verdicts adoucis :** a059 (3 à 4 emplois induits) est aussi passé de `trompeur` à `approximatif`. Le validateur refusait `trompeur` sans source officielle ou d'institut, et La Fabrique de l'industrie n'a pas été acceptée comme telle.
+
+**Limites de la vérification**
+- La Cour des comptes (ESS) et plusieurs PDF (DGE, Trésor) n'étaient pas lisibles par l'outil de lecture de pages. Certains extraits viennent donc de pages secondaires : Miroir Social, ECI News, CGT Unilever et The Conversation.
+- Sur a044, la moyenne européenne de 16 % n'a pas été retrouvée.
+- Sur a046, les chiffres de l'Allemagne et de l'Italie n'ont pas été retrouvés.
+- Sur a337, le chiffre de 20 % de la R&D mondiale n'a pas été retrouvé.
+
+**Incohérences et omissions (f04)**
+- Le cahier ESS donne 10,2 Md€ de chiffre d'affaires pour les seules Scop et Scic, puis 330 M€ pour l'ensemble des coopératives (a251 et a254).
+- La grille salariale de la Scop-Ti est de 1 à 2 dans le cahier, contre 1 à 1,3 dans la source syndicale de 2016 (a256).
+- Plusieurs mesures coûteuses ne sont pas chiffrées : la nationalisation d'Arcelor, le crédit à taux 0, les fonds territoriaux et l'abondement des reprises en coopérative (a015, c060, c067, c071). Elles sont absentes du budget d'ensemble.
+
+TERMINÉ 28 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/roussel-pcf/entreprises-industrie: 28/28 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

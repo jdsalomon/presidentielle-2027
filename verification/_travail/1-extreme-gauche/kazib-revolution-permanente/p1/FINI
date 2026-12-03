@@ -1,0 +1,12 @@
+TERMINÉ 80 affirmations, 9 chiffrages
+
+Le validateur donne 0 erreur sur les fichiers a01 à a04 et b01 à b02.
+
+- **Aucun chiffrage global.** Aucun des trois documents ne donne de coût d'ensemble, d'économies ni de solde pour le programme. Il n'y a donc aucune affirmation de type `budget-global`. La page web dit que le programme 2027 est « en cours d'élaboration » (affirmation a011).
+- **Le programme 2027 est quasi vide de chiffrage.** Le dépliant et la page web ne chiffrent presque rien. Le seul financement relevé est « revenu étudiant financé par le patronat » (mesure 005).
+- **Presque tout vient du programme 2022.** Les 9 chiffrages en viennent presque tous, et la plupart des affirmations aussi. Ce document porte `document_statut: "ancien"`. Les chiffres 2022 de ces lignes (300 €, SMIC à 1800 €) diffèrent de ceux de 2027 (500 €, 2000 €). Je les ai rattachés aux mesures 2027 correspondantes parce que ce sont les mêmes revendications.
+- **Peu de sources citées.** Seules cinq sources apparaissent : Banque de France, Insee, Secours populaire, BCE et « la presse patronale ». Elles sont notées avec `source_citee` et, pour Insee, Secours populaire et BCE, en lignes `source` dans b02. Les autres chiffres (par exemple 100 milliards d'évasion fiscale, ISF à 5 milliards) n'ont pas de source citée.
+- **Taux de marge de 35 %.** Je l'ai noté sans source, car la phrase est ambiguë : la mention « presse patronale » précède la phrase voisine, pas celle-ci.
+- **Texte illisible.** Quelques légendes de photos et d'affiches (OCR brouillé, par exemple « 30 MORTS … FRAPPES ISRAELIENNES SUR GAZA » en page 55) n'ont pas été relevées.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/1-extreme-gauche/kazib-revolution-permanente/p1: 80 affirmations, 9 chiffrages, 0 erreur(s)

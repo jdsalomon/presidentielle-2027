@@ -1,0 +1,12 @@
+Les deux éléments sont vérifiés : le validateur donne 0 erreur sur le dossier complet.
+
+- **ADEME, 3 Mds (118) :** verdict `surestime`. Les crédits propres de l'agence sont d'environ 0,9 à 1,4 Md€ selon l'indicateur. Le budget d'intervention passe de 1,37 Md€ à 908 M€ dans le PLF 2025. Le budget incitatif 2025 de l'ADEME est de 1 140 M€. Je n'ai pas pu ouvrir le communiqué de l'ADEME (accès refusé) ni la note PDF du Sénat (illisible). La ligne s'appuie donc sur la Banque des Territoires et sur une phrase du rapport du Sénat, qui ne donne pas de montant. Je n'ai pas trouvé de chiffre pour 2026.
+- **Subventions aux éoliennes, 10 Mds (130) :** verdict `surestime`. La CRE évalue le soutien public à toutes les énergies renouvelables réunies à 6,9 Mds€ pour 2025. La part de l'éolien serait d'environ 1,6 Md€ (0,9 Md€ pour le terrestre, 0,7 Md€ pour l'éolien en mer). Ce détail vient d'une source secondaire (France Renouvelables, citant la Cour des comptes), qui n'est pas dans les sources de la ligne. L'écart avec le total CRE suffit à établir l'ordre de grandeur.
+- **Incohérence :** le programme annonce 570 Mds de budgets par administrations (150 + 120 + 300) mais ne chiffre que 152 Mds de recettes. La TVA, le patrimoine, les taxes énergétiques et les contraventions n'ont pas de montant.
+- **Omission :** les économies sur l'ADEME et sur les éoliennes ne disent rien des contrats de soutien déjà signés, ni de l'effet sur les taxes énergétiques.
+
+Les fichiers sont `f01.jsonl` (les deux vérifications) et `f02.jsonl` (l'incohérence et l'omission), dans `verification/faits/_travail/collovati-le-peuple-francais/energie-climat/`.
+
+TERMINÉ 2 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/collovati-le-peuple-francais/energie-climat: 2/2 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

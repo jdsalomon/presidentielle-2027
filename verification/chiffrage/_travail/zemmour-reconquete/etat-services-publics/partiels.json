@@ -1,0 +1,14 @@
+{
+ "examinees": [
+  "zemmour-reconquete-001",
+  "zemmour-reconquete-012"
+ ],
+ "partiels": [
+  {
+   "ref": "zemmour-reconquete-012",
+   "couverture": "partielle",
+   "couvert": "L'enveloppe c002 (8 à 12 Md€) couvre la suppression des ARS, de l'Ademe, de l'ANAH, du CESE, de l'Arcom et de France Travail. De cette mesure, seule l'Arcom y figure.",
+   "non_couvert": "Restent à chiffrer le Conseil national du bruit, le Haut Conseil à l'égalité, l'Observatoire de la laïcité, le Haut Comité pour le logement et les autres structures visées par « etc. ». Les autres entités de l'enveloppe (ARS, Ademe, ANAH, CESE, France Travail) relèvent d'autres mesures."
+  }
+ ]
+}

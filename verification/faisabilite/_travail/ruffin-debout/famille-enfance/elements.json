@@ -1,0 +1,49 @@
+{
+ "unite": "ruffin-debout/famille-enfance",
+ "a_examiner": [
+  {
+   "ref": "famille-enfance/ecole-scolarite",
+   "position": "Réaligne les rythmes scolaires sur la biologie de l'enfant (fondamentaux le matin, activités l'après-midi) et rend activités culturelles et sportives quasi gratuites selon le revenu. Développe le mentorat dans les territoires éloignés des métropoles."
+  },
+  {
+   "ref": "famille-enfance/service-national",
+   "position": "Met en place une garantie d'emploi civique pour les jeunes qui le souhaitent, rémunérée au moins au Smic avec cotisations retraite, dans des missions non marchandes."
+  },
+  {
+   "ref": "famille-enfance/autonomie-financiere-jeunes",
+   "position": "Verse aux jeunes ni en emploi ni en formation une garantie jeune universelle sans condition (RSA mensuel et accompagnement intensif). Élargit les bourses, porte la bourse maximale à 1 114 €/mois et automatise les bourses des jeunes de l'ASE."
+  },
+  {
+   "ref": "famille-enfance/emploi-formation-jeunes",
+   "position": "Crée une garantie d'emploi civique rémunérée au moins au Smic avec cotisations retraite. Lutte contre la précarité (intérim, CDI comme règle) et renforce les contrôles de sécurité, en abrogeant le décret Rebsamen de 2015."
+  },
+  {
+   "ref": "famille-enfance/loisirs-vacances-sport-culture",
+   "position": "Instaure un premier départ collectif automatique en colo financé pendant la scolarité et un guichet unique des aides aux vacances. Rend le BAFA gratuit, finance l'embauche d'animateurs, double les postes FONJEP, prend en charge la moitié des licences et abaisse l'encadrement périscolaire à 1 animateur pour 10 enfants."
+  },
+  {
+   "ref": "famille-enfance/controle-honorabilite",
+   "position": "Renforce l'encadrement des animateurs par les équipes pédagogiques pour améliorer la qualité et prévenir les violences sexuelles."
+  },
+  {
+   "ref": "famille-enfance/sortie-ase",
+   "position": "Automatise le versement des bourses pour les jeunes de l'ASE qui étudient, au montant maximal du socle et du complément logement, soit 1 100 €."
+  },
+  {
+   "ref": "famille-enfance/pilotage-politique-jeunesse",
+   "position": "Garantit un lieu de référence pour l'accès aux droits à moins de 20 km, ouvert jusqu'à 20 h. Assure une réponse avec au plus trois interlocuteurs en trois semaines maximum."
+  },
+  {
+   "ref": "famille-enfance/logement-jeunes",
+   "position": "Produit 200 000 logements publics par an dont 40 000 pour étudiants et jeunes travailleurs. Lance un plan de 200 000 places à prix encadrés d'ici 2032 (150 000 étudiants, 50 000 jeunes actifs)."
+  },
+  {
+   "ref": "famille-enfance/mobilite-jeunes",
+   "position": "Instaure un abonnement régional unique (bus, TER, transport scolaire) à tarif réduit pour les moins de 26 ans, développe les lignes de bus rurales et crée un fonds national d'aide au permis pour les jeunes des bourgs et des quartiers."
+  },
+  {
+   "ref": "famille-enfance/citoyennete-jeunes",
+   "position": "Abaisse le droit de vote à 16 ans pour toutes les élections avec un renforcement de la citoyenneté. Crée une Assemblée des Jeunesses de 577 membres de 16 à 25 ans tirés au sort, consultée sur les lois."
+  }
+ ]
+}

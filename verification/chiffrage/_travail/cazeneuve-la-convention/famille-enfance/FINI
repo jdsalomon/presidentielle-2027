@@ -1,0 +1,17 @@
+Les 5 lignes sont dans `e01.jsonl` et la validation finale passe sans erreur. Seules 3 mesures sur 5 ont un montant, toutes en confiance faible. Les montants reposent sur des hypothèses que j'ai posées, faute de chiffrage officiel.
+
+| Mesure | Montant (Md€/an) | Méthode |
+|---|---|---|
+| 003, cadre national unifié | inestimable | Périmètre, formation et financeur ne sont pas précisés. Rien n'est chiffré dans les sources. |
+| 004, personnels et rémunérations | 0,4 à 0,8 | Calcul : 5 à 10 % de la dépense d'accueil collectif de 7,9 Md€ en 2024. Le taux est mon hypothèse. |
+| 005, inspections | 0,01 à 0,05 | Calcul : 167 à 500 agents de plus, à 60 000–100 000 € chacun. Le coût par agent et la fréquence d'inspection sont mes hypothèses. |
+| 006, signalement national | inestimable | Volume de signalements, délai et organisme traitant ne sont pas précisés. |
+| 101, politique familiale | 1,9 à 3,9 | Calcul : 100 000 à 200 000 places à 19 450 € la place. Je compte seulement la petite enfance, pas les prestations ni la fiscalité familiale. |
+
+- **Sources :** pour 101, la source officielle est le ministère des Solidarités (100 000 places d'ici 2027, 200 000 d'ici 2030). Le coût par place vient de la Banque des Territoires, d'après les données de la CNAF. Pour 005, les sources sont les chiffres du rapport du Sénat relayés par Public Sénat.
+- **Chiffre écarté :** les 3 Md€ de la Cour des comptes pour 200 000 places n'apparaissent pas dans les pages que j'ai pu ouvrir. Je ne les ai donc pas utilisés.
+- **Doublons possibles :** 004 et 101 peuvent se recouper en partie, sur les places supplémentaires et les revalorisations.
+
+TERMINÉ 3 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/cazeneuve-la-convention/famille-enfance: 5/5 mesures chiffrées, 0 erreur(s)

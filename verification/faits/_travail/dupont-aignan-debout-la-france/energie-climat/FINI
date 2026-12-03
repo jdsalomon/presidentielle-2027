@@ -1,0 +1,25 @@
+Les 8 éléments sont vérifiés et le validateur ne signale aucune erreur. Les lignes sont dans `f01.jsonl` et les 3 incohérences dans `f02.jsonl`. Plusieurs extraits viennent de résumés d'outil et non d'une lecture directe de la page, donc ils sont à relire avant publication.
+
+| Réf. | Verdict |
+|---|---|
+| a013 (gaz russe 4 fois moins cher) | invérifiable : aucun prix officiel du gaz russe livré trouvé pour 2026 |
+| a014 (40 c = 17 + 13 + 10) | approximatif : l'addition est juste, mais le gain de 10 c sur les marges dépend d'une marge moyenne 2025 de 5 à 13 c/l selon la source |
+| a047 (éolien à 9 Md€ en 2025) | surestime : le soutien à l'éolien est d'environ 1,6 Md€ (Cour des comptes), et celui de tous les renouvelables électriques de 6,9 Md€ (CRE) |
+| c004 (arrêt des aides : 10 Md€ par an) | surestime : les charges de soutien sont de 8,3 Md€ en 2026 (CRE), et les contrats déjà signés restent dus |
+| c019 (9 Md€ d'allègement immédiat) | invérifiable : seule la part carburants a pu être recoupée |
+| c025 (TVA sur la taxe : 4 Md€) | approximatif : mon calcul à partir des volumes 2025 donne environ 6 Md€ bruts |
+| 002 (baisse de 40 c pour 4 Md€) | approximatif : la somme est juste, mais les CEE et les marges n'ont pas de coût chiffré |
+| 038 (décret PPE3 : 10 Md€) | surestime : même constat que c004 |
+
+Les trois incohérences relevées :
+- **a047 et c004 :** 9 Md€ pour l'éolien seul contre 10 Md€ pour l'éolien et le solaire ensemble.
+- **002 et c019 (omission) :** le coût de la suppression des CEE n'apparaît dans aucun chiffrage.
+- **a028 et a029 :** les niveaux de dette cités diffèrent dans la même trajectoire (124 % puis 129 % contre 119 % à 130 %), et le passage de 3 % de déficit en 2030 à −2,0 % en 2032 n'est pas détaillé.
+
+Limites :
+- **Calculs sur les carburants :** les barèmes d'accise viennent de sites privés (TotalEnergies, Carbufrance) dont les dates d'application divergent.
+- **Chiffre de la Cour des comptes (éolien) :** il vient d'une synthèse de France Renouvelables, et non du rapport lui-même. Les chiffres CRE cités sont officiels.
+
+TERMINÉ 8 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/dupont-aignan-debout-la-france/energie-climat: 8/8 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

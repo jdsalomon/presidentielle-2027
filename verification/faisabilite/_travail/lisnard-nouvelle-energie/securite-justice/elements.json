@@ -1,0 +1,81 @@
+{
+ "unite": "lisnard-nouvelle-energie/securite-justice",
+ "a_examiner": [
+  {
+   "ref": "securite-justice/justice-moyens",
+   "position": "Doubler les effectifs des juridictions correctionnelles et le nombre de procureurs et JAP, rattraper la moyenne européenne, séparer le budget de l'administration pénitentiaire, dématérialiser le circuit judiciaire."
+  },
+  {
+   "ref": "securite-justice/pol-effectifs",
+   "position": "Rééquilibrer le budget vers le régalien, lancer un plan massif de remise à niveau de la police sur 10 ans, donner aux préfets des marges sur effectifs et équipements, réduire la bureaucratie et moderniser les outils."
+  },
+  {
+   "ref": "securite-justice/etrangers-delinquants",
+   "position": "Rétablir le délit de séjour irrégulier, plus de CRA et rétention allongée à 24 mois, expulsion systématique des étrangers condamnés pour délits graves et des fichés S étrangers."
+  },
+  {
+   "ref": "securite-justice/pol-proximite",
+   "position": "Ramener les forces de sécurité sur le terrain avec 50 % de présence minimum, contre 37 % aujourd'hui."
+  },
+  {
+   "ref": "securite-justice/peines-severite",
+   "position": "Rétablir les peines planchers pour les récidivistes et appliquer une sanction, même courte, dès la première infraction."
+  },
+  {
+   "ref": "securite-justice/independance-justice",
+   "position": "Transformer le CSM en Conseil supérieur de la Justice plus pluraliste et ne plus couvrir hiérarchiquement les défaillances de la justice."
+  },
+  {
+   "ref": "securite-justice/procedure-penale",
+   "position": "Simplifier textes et procédures, statistiques par tribunal en ligne, délit de recel de violation du secret de l'instruction."
+  },
+  {
+   "ref": "securite-justice/narco-enquetes",
+   "position": "Cellules locales anti-stups sous autorité du préfet, confiscations ciblées et visibles, infiltration numérique, coopération internationale, task forces outre-mer."
+  },
+  {
+   "ref": "securite-justice/justice-mineurs",
+   "position": "Majorité pénale à 16 ans, inverser l'excuse de minorité dès 13 ans, comparution immédiate dès 13 ans, internats disciplinaires fermés, délit d'instrumentalisation de mineur."
+  },
+  {
+   "ref": "securite-justice/amenagements-peines",
+   "position": "Supprimer les réductions de peine automatiques et mettre fin aux aménagements dès l'audience."
+  },
+  {
+   "ref": "securite-justice/pol-municipales",
+   "position": "Créer un Secrétariat d'État à la Sécurité intérieure, une police territoriale décentralisée avec corps spécifique et qualité d'OPJ/APJ, et permettre aux communes volontaires d'armer leur police municipale."
+  },
+  {
+   "ref": "securite-justice/terro-strategie",
+   "position": "Préciser par circulaire que Vigipirate ne peut interdire l'accès des parents pour accompagner leurs enfants mineurs, avec rescrit préfectoral sous dix jours."
+  },
+  {
+   "ref": "securite-justice/alternatives-peines",
+   "position": "Généraliser les TIG dès le premier acte délictueux et développer des partenariats avec les collectivités pour l'exécution des petites peines."
+  },
+  {
+   "ref": "securite-justice/magistrats-formation",
+   "position": "Diversifier les formations d'accès, accroître le recrutement extérieur (échevinage, passerelles pour avocats), objectifs de délais aux juges et spécialisation durable."
+  },
+  {
+   "ref": "securite-justice/islamisme",
+   "position": "Interdire les Frères musulmans, expulser les prêcheurs radicaux, contrôler les écoles hors contrat, campagne de contre-discours."
+  },
+  {
+   "ref": "securite-justice/surveillance-techno",
+   "position": "Moderniser les outils de police : vidéoprotection, radios numériques, IA de prévention."
+  },
+  {
+   "ref": "securite-justice/statistiques-performance",
+   "position": "Instaurer un audit public annuel de la performance sécuritaire, local et national."
+  },
+  {
+   "ref": "securite-justice/pompiers",
+   "position": "Clarifier par la loi la répartition SDIS/SAMU sur un critère unique : le type d'urgence désigne l'opérateur compétent."
+  },
+  {
+   "ref": "securite-justice/contentieux-administratif",
+   "position": "Plafonner les contentieux d'urbanisme à deux ans entre le dépôt du recours et la décision définitive."
+  }
+ ]
+}

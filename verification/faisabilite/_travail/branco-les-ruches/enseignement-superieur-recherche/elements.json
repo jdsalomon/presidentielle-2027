@@ -1,0 +1,73 @@
+{
+ "unite": "branco-les-ruches/enseignement-superieur-recherche",
+ "a_examiner": [
+  {
+   "ref": "enseignement-superieur-recherche/selection-parcoursup",
+   "position": "Mettre fin aux MIG (ex-SNU) et à Parcoursup, avec une proposition d'admission à tous les candidats avant les vacances d'été."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/budget-esr",
+   "position": "Doubler les budgets de recherche et d'enseignement, dont le budget du CNRS, avec +30 % immédiat pour les structures publiques financé par la suppression du CIR."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/droits-inscription",
+   "position": "Rétablir la gratuité réelle des études universitaires pour tout résident français."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/formation-sante",
+   "position": "Consultation sur les études de médecine pour les rendre socialement accessibles, bourses conditionnées à un service public, hausse de la rémunération des internes, refonte de la formation des internes et spécialisations en infirmerie revalorisées."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/recherche-sante",
+   "position": "Industrie pharmaceutique publique avec pôle public de recherche universitaire, par prise de participation forcée dans les laboratoires."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/valorisation",
+   "position": "Laboratoires de fabrication d'État dans les universités ouverts à tous et politique d'attractivité dans la recherche appliquée."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/cir",
+   "position": "Supprimer le CIR pour financer +30 % de budgets de recherche publique."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/pilotage-recherche",
+   "position": "Mettre fin à l'ANR et aux grands programmes, réformer radicalement le CNRS (principe d'Harnack, rattaché temporairement à la présidence) et réorienter les financements « Startup nation » vers la recherche fondamentale et industrielle."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/carrieres-personnels",
+   "position": "Double niveau de recrutement local et national, ouverture de la fonction publique aux docteurs, unification Capes/agrégation et réforme de la fonction publique universitaire non enseignante."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/accueil-talents",
+   "position": "Politique d'attractivité pour les personnes très qualifiées, par refonte des programmes existants et fusion avec ceux du Quai d'Orsay."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/organisation-cursus",
+   "position": "Fusionner les 14 000 licences et 25 000 formations avec un plafond de 1 500, examen national de fin de licence, passerelles facilitées, annualisation du calendrier."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/formation-continue",
+   "position": "Service public de l'emploi unifié, suppression des cotisations de formation (15 Md€) et de CPF et OPCO, aides limitées aux organismes publics pour les moins de 2 SMIC (4 Md€, 1,3 million de personnes formées)."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/logement-etudiant",
+   "position": "Créer une cité universitaire dans le centre des principales villes et une seconde cité internationale à Paris."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/voie-pro-cursus-courts",
+   "position": "Intégrer les grandes écoles à des pôles universitaires et fusionner les prépas en filières sélectives universitaires avec quotas de boursiers."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/international-francophonie",
+   "position": "Erasmus francophone, validation réciproque des diplômes francophones, investissement lourd dans la francophonie, interdiction de publier en langue étrangère sauf autorisation du ministère."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/gouvernance-universites",
+   "position": "Abroger LRU et RCE, supprimer les regroupements incohérents, remplacer le CNU par une Inspection générale du supérieur, dissoudre la FNSP et unifier les IEP."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/science-ouverte-societe",
+   "position": "Revues scientifiques publiques et gratuites avec dépôt public type ArXiv, diffusion de la recherche nationale en libre accès, destruction de l'oligopole anglosaxon, interdiction de publier dans des revues étrangères lucratives ou en langue étrangère sans autorisation."
+  }
+ ]
+}

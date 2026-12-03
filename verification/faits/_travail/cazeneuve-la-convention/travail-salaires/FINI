@@ -1,0 +1,20 @@
+Les trois éléments sont vérifiés et le validateur indique zéro erreur. Tout est dans `f01.jsonl`. Je n'ai pas créé de fichier d'incohérences, parce que ces trois éléments, pris seuls, ne se contredisent pas et n'omettent aucun chiffrage.
+
+- **a008 (inégalités femmes-hommes) : approximatif.**
+  - **Les écarts existent.** En 2024, le salaire net des femmes en équivalent temps plein est inférieur de 14,0 % à celui des hommes (Insee). En 2023, leur pension de droit direct est inférieure de 38 %, ou de 25 % avec la réversion (DREES).
+  - **La nuance.** L'écart de salaire a baissé, de 22,1 % en 1995 à 14,0 %. « S'enkystent » est donc partiellement exact.
+  - **Non vérifié.** Je n'ai pas vérifié les « plafonds de verre ».
+- **a048 (absentéisme) : approximatif.**
+  - **Hausse sur 2019-2024.** Elle est établie dans le public comme dans le privé.
+  - **Baisse en 2023.** Les absences ont reculé dans les deux secteurs, de 2,5 jours dans le public et de 1,4 jour dans le privé.
+  - **Limites des sources.** Les chiffres de 2024 viennent de sources non officielles ou de la presse. Le suivi des absences dans la fonction publique n'est pas harmonisé.
+- **a049 (travail et productivité) : approximatif.**
+  - **Ce qui est confirmé.** La France compte 666 heures travaillées par habitant contre 724 en Allemagne (OCDE). L'écart vient surtout du taux d'emploi, de 68,4 % contre 77,4 %.
+  - **Ce qui ne l'est pas.** Je n'ai pas pu recopier de chiffre de productivité horaire depuis une page de données. La Banque de France place la France un peu en dessous de l'Allemagne. « Voire plus » n'est donc pas confirmé.
+  - **Périmètre.** Seule l'Allemagne a été comparée, alors que le candidat dit « nos voisins ».
+
+Pour a048, l'extrait vient d'un article de presse (Maire-info) qui reprend le rapport annuel sur la fonction publique. Pour a049, la source de l'extrait est un article de Public Sénat qui cite l'OCDE et l'Insee. Les dates de ces deux sources dans le fichier (2024-11 et 2025-10) sont des estimations de ma part, pas des dates relevées sur les pages.
+
+TERMINÉ 3 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/cazeneuve-la-convention/travail-salaires: 3/3 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

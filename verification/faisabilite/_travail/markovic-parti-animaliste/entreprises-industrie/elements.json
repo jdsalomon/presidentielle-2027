@@ -1,0 +1,25 @@
+{
+ "unite": "markovic-parti-animaliste/entreprises-industrie",
+ "a_examiner": [
+  {
+   "ref": "entreprises-industrie/tpe-pme-commerce",
+   "position": "Aides à la création d'entreprises de produits végétaux innovants : extension des exonérations de charges de 2 ans."
+  },
+  {
+   "ref": "entreprises-industrie/protectionnisme-douanes",
+   "position": "Interdit par mesures et clauses miroirs l'importation de produits testés sur animaux lorsque des alternatives existent."
+  },
+  {
+   "ref": "entreprises-industrie/economie-circulaire",
+   "position": "Interdit les emballages plastiques à usage unique, taxe le plastique vierge, consigne du verre, recyclage à 50 % en 2030, interdiction de détruire les invendus textiles et TVA à 0 % pour produits 100 % recyclés fabriqués en France."
+  },
+  {
+   "ref": "entreprises-industrie/decarbonation-rse",
+   "position": "Interdire dès le 1er janvier 2026 la fabrication, l'importation, l'exportation et la mise sur le marché de produits (ustensiles de cuisine, textiles…) contenant des PFAS."
+  },
+  {
+   "ref": "entreprises-industrie/regles-produits-consommation",
+   "position": "Interdire la fourrure dans l'UE, réduire de 50 % d'ici 2030 les fibres animales, interdire la vente d'animaux en animalerie et la destruction des textiles invendus, avec étiquetage des tests animaux et des fibres, et accompagnement de la reconversion des fourreurs et tanneurs."
+  }
+ ]
+}

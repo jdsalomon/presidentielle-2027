@@ -1,0 +1,69 @@
+{
+ "unite": "lassalle-resistons/institutions-democratie",
+ "a_examiner": [
+  {
+   "ref": "institutions-democratie/ric",
+   "position": "Instaure le RIC ; sa proposition de loi constitutionnelle de novembre 2021 prévoit un seuil de 700 000 citoyens."
+  },
+  {
+   "ref": "institutions-democratie/participation",
+   "position": "Convoque le moment venu un Conseil national de la résistance réunissant forces politiques et sociales pour élaborer un nouveau contrat social."
+  },
+  {
+   "ref": "institutions-democratie/constitution-droits",
+   "position": "Garantit par la Constitution le maintien du pouvoir d'achat des retraités face à l'inflation."
+  },
+  {
+   "ref": "institutions-democratie/pouvoirs-parlement",
+   "position": "Débat et vote au Parlement de toute législation d'origine européenne plutôt qu'approbation par ordonnance."
+  },
+  {
+   "ref": "institutions-democratie/echelons",
+   "position": "Simplifie les collectivités et reprend la réflexion sur les Régions en s'orientant vers des Provinces cohérentes."
+  },
+  {
+   "ref": "institutions-democratie/statut-elus",
+   "position": "Aligne les régimes sociaux des parlementaires sur le droit commun."
+  },
+  {
+   "ref": "institutions-democratie/social-entreprise",
+   "position": "Reconnaît aux 17,8 millions de retraités le statut de troisième partenaire social, à parité avec syndicats et employeurs."
+  },
+  {
+   "ref": "institutions-democratie/vote-blanc",
+   "position": "Reconnaît le vote blanc, distinct de l'abstention, selon sa proposition de loi constitutionnelle."
+  },
+  {
+   "ref": "institutions-democratie/communes-epci",
+   "position": "Abroge les lois NOTRe et Maptam : la commune retrouve le choix d'intégrer ou non une intercommunalité à taille humaine, sans fiscalité directe."
+  },
+  {
+   "ref": "institutions-democratie/medias-sondages",
+   "position": "Conditionne le financement public des médias privés et de la culture à l'indépendance des propriétaires."
+  },
+  {
+   "ref": "institutions-democratie/cumul-mandats",
+   "position": "Rétablit les mandats de député-maire et sénateur-maire pour renouer le lien entre territoires et représentation nationale."
+  },
+  {
+   "ref": "institutions-democratie/droit-europeen",
+   "position": "Débat et vote au Parlement de toute législation d'origine européenne au lieu d'une approbation par ordonnance."
+  },
+  {
+   "ref": "institutions-democratie/mandat-presidentiel",
+   "position": "Revoit la durée des mandats : choix par référendum entre septennat et maintien du quinquennat ; retour possible de la dissolution."
+  },
+  {
+   "ref": "institutions-democratie/cese-ceser",
+   "position": "Redonne vie au CESE en incubateur d'idées issues de la recherche et des aspirations citoyennes."
+  },
+  {
+   "ref": "institutions-democratie/defense-parlement",
+   "position": "Ouvre le Conseil de Défense à la représentation nationale pour contrôler par référendum ou vote l'engagement ou le retrait des forces, et permet au Parlement de contrôler les ventes d'armes."
+  },
+  {
+   "ref": "institutions-democratie/responsabilite-penale",
+   "position": "Abolit la CJR et place les ministres sous le coup de la justice ordinaire."
+  }
+ ]
+}

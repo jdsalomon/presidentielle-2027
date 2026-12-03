@@ -1,0 +1,45 @@
+{
+ "unite": "rohou-mei/agriculture-alimentation",
+ "a_examiner": [
+  {
+   "ref": "agriculture-alimentation/souverainete-alimentaire",
+   "position": "Créer les capacités de vivre en autarcie en cas de conflit."
+  },
+  {
+   "ref": "agriculture-alimentation/bio-agroecologie",
+   "position": "Orienter la recherche vers une agriculture autosuffisante à faible impact et généraliser la contractualisation d'objectifs environnementaux entre agriculteurs, État et collectivités."
+  },
+  {
+   "ref": "agriculture-alimentation/circuits-courts-transformation",
+   "position": "Relancer le maraîchage périurbain, les circuits courts et les productions locales."
+  },
+  {
+   "ref": "agriculture-alimentation/formation-recherche",
+   "position": "Orienter la recherche agronomique vers une agriculture autosuffisante à faible impact sur le climat, la biodiversité et l'eau."
+  },
+  {
+   "ref": "agriculture-alimentation/foret-gestion",
+   "position": "Restaurer les milieux naturels, avec vieillissement naturel d'une partie des forêts."
+  },
+  {
+   "ref": "agriculture-alimentation/artificialisation",
+   "position": "Intangibilité des terres agricoles dans les documents d'urbanisme, protection des meilleures terres céréalières par l'État et lutte contre le mitage."
+  },
+  {
+   "ref": "agriculture-alimentation/ogm-semences",
+   "position": "Interdire la culture des OGM sur le territoire français et européen."
+  },
+  {
+   "ref": "agriculture-alimentation/pollution-eau-sols",
+   "position": "Renaturation des cours d'eau, protection des captages, préservation des zones humides et continuités écologiques."
+  },
+  {
+   "ref": "agriculture-alimentation/droit-alimentation",
+   "position": "Considérer une alimentation saine et accessible comme une composante essentielle de la politique sociale et sanitaire."
+  },
+  {
+   "ref": "agriculture-alimentation/modernisation-innovation",
+   "position": "Éviter que les choix technologiques placent durablement les agriculteurs en dépendance vis-à-vis de quelques grands groupes."
+  }
+ ]
+}

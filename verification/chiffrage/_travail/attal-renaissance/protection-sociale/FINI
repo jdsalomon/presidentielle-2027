@@ -1,0 +1,15 @@
+Les trois mesures sont chiffrées dans `e01.jsonl`, et la validation passe sans erreur, en partiel puis en complet. Deux de mes chiffres s'appuient sur des données que je n'ai pas pu lire à la source.
+
+| Mesure | Montant | Méthode | Confiance |
+|---|---|---|---|
+| 002 – Réformer le modèle social | 100 Md€ cumulés sur le mandat (150 × 2/3) | calcul | faible |
+| 040 – Courrier aux éligibles | 0,7 à 3,0 Md€ par an | calcul | faible |
+| 103 – Équilibre de la Sécurité sociale en 2032 | 19,4 à 21,8 Md€ par an | calcul | moyenne |
+
+- **002 :** c'est un objectif d'ensemble (`objectif_global` à `true`), repris du candidat sans le revérifier. Il inclut déjà l'assurance chômage et le frein d'urgence, qui ne sont pas à ajouter. L'INSEE donne 41 % des dépenses publiques pour la protection sociale en 2024 (693 Md€), pas « plus de la moitié » comme l'écrit le candidat. Je le signale dans `hypotheses`.
+- **040 :** seul le RSA est chiffré, car je n'ai pas trouvé de données officielles comparables pour les autres aides. L'effet total serait donc supérieur. La DREES (mai 2026) donne 560 000 foyers éligibles qui ne le perçoivent pas, soit un non-recours de 33 à 37 %. Le montant de 626 M€ par trimestre vient d'un résumé de recherche, pas de la page DREES que j'ai ouverte. Le bas de la fourchette suppose que le courrier ne fait disparaître qu'un quart à un tiers du non-recours : c'est mon hypothèse, sans source.
+- **103 :** c'est aussi un objectif d'ensemble. La mesure est marquée comme doublon de la 002, pour qu'on ne les additionne pas. La fourchette part du déficit prévu en 2026 par la loi de financement (19,4 Md€) et de l'estimation de la Cour d'octobre 2026 (21,8 Md€). Les extraits cités viennent de la page de la Cour sur la Sécurité sociale 2026. Le PDF d'octobre était illisible : le chiffre de 21,8 Md€ vient d'un résumé de recherche. La Cour vise l'équilibre en 2030 et prévoit que le déficit se creuse sans mesures nouvelles, donc l'effort réel est probablement plus élevé que la fourchette.
+
+TERMINÉ 3 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/attal-renaissance/protection-sociale: 3/3 mesures chiffrées, 0 erreur(s)

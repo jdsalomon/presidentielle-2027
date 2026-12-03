@@ -1,0 +1,19 @@
+Les trois éléments sont vérifiés et le validateur final donne zéro erreur. Les lignes sont dans `f01.jsonl` à `f03.jsonl`, sous `verification/faits/_travail/cazeneuve-la-convention/retraites/`.
+
+- **a015 (pénibilité et carrières longues) : approximatif.** Depuis 2017, le compte pénibilité ne couvre plus que six facteurs de risque (INRS), ce qui va dans le sens du candidat. La loi de 2023 a en revanche élargi l'accès à ce compte, ce qui ne confirme pas « vidée de sa substance ». Pour les carrières longues, je n'ai pas pu ouvrir de texte officiel (Légifrance, COR) qui chiffre un durcissement. Le « sans nécessité » est un jugement que les données ne tranchent pas. Je n'ai pas non plus pu confirmer sur une page officielle la liste des quatre facteurs sortis du compte en 2017.
+- **a016 (quinze points d'écart) : approximatif.** En 2024, l'Insee donne 60,3 % pour la France, contre au moins 75 % dans les pays les mieux placés, soit au moins 14,7 points d'écart. En 2025, l'Allemagne est à 75,5 % et la France à 61,8 %, soit 13,7 points. Le chiffre dépend donc du pays de comparaison et de l'année. Le chiffre français de 2025 comporte une rupture de série signalée par l'Insee.
+- **a050 (huit cent mille emplois) : sous-estime.** La France compte environ 8,78 millions de personnes de 55 à 64 ans (Insee, 1er janvier 2026). Aligner le taux sur celui de l'Allemagne représente 13,7 à 14,7 points, soit environ 1,2 à 1,3 million d'emplois. Les 800 000 du candidat correspondent à environ 9 points. Le candidat ne donne ni hypothèse ni année. L'ordre de grandeur reste celui du million.
+
+J'ai relevé une incohérence : le document annonce quinze points d'écart pour les seniors, mais son gisement de 800 000 emplois équivaut à environ 9 points.
+
+Les extraits recopiés dans `sources_verification` sont des phrases exactes pour a016 et pour le taux français de 2024, mais pas toujours pour le chiffre central. L'extrait Insee de la population porte sur les moins de 15 ans, et l'extrait Insee de 2025 est seulement la ligne « Source : Eurostat ». Je n'ai pas pu ouvrir les PDF du COR et du Sénat, et la page vie-publique est revenue vide.
+
+TERMINÉ 3 éléments vérifiés, 1 incohérences
+
+Sources :
+- [Insee, Emploi et chômage en Europe (2024)](https://www.insee.fr/fr/statistiques/8612578)
+- [Insee, Taux d'emploi selon le sexe et l'âge dans l'UE (2010-2025)](https://www.insee.fr/fr/statistiques/2412084)
+- [Insee, Population par sexe et groupe d'âges (2026)](https://insee.fr/fr/statistiques/2381474)
+- [INRS, Pénibilité au travail : compensations](https://www.inrs.fr/demarche/penibilite/compensations-liees-a-la-penibilite.html)
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/cazeneuve-la-convention/retraites: 3/3 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

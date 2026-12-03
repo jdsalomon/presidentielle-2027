@@ -1,0 +1,19 @@
+TERMINÉ 300 mesures
+
+Le validateur donne 0 erreur et 0 avertissement sur les 11 fichiers (`01.jsonl` à `11.jsonl`, 40 mesures au plus chacun). Le corpus ne contient aucun numéro officiel de mesure.
+
+**Doublons** : les mesures présentes dans plusieurs documents (livret santé et page santé, carnet et page agriculture, pages écoles et renouveau civique, livre noir) sont fusionnées en une ligne avec toutes leurs sources. La page `le-programme-pour-2027.md` n'a ajouté que des sources, sur quatre mesures.
+
+**Doutes de lecture et de découpage** :
+- **Carte scolaire (livre noir)** : la page du livre noir (p9) donne « sur trois ans » et une « allocation scolaire ». Je l'ai rattachée à la mesure carte scolaire existante sans l'écrire dans le détail.
+- **AME** : les chiffres divergent, 700 M€ d'économies sur la page immigration contre 600 à 900 M€ (réaffectés aux déserts médicaux) dans le livre noir. J'ai gardé les deux dans le détail d'une seule ligne.
+- **TVA « Compétitivité / Relocalisation »** : le texte dit que la question « reste posée », sans trancher. Je l'ai extraite en `intention`.
+- **Étude du partage de recettes fiscales et du schéma des Provinces** : le texte l'annonce comme « étudiée » ou « à définir ». Je l'ai extraite en `intention` ou avec un détail prudent.
+- **Citations** : plusieurs contiennent les ligatures « ﬁ » du PDF, recopiées telles quelles.
+- **Tag « loi matras »** (ligne 260) : le livre noir écrit « Loi Matzac », probablement une coquille d'OCR. J'ai écrit « loi matras » dans les tags et pas dans l'intitulé, car la graphie est incertaine.
+- **Pas de passage illisible** : je n'ai pas eu besoin d'ouvrir les PDF originaux.
+
+**Une action refusée** : une commande qui écrivait un script dans `/tmp` a été refusée par les permissions, et ce n'était pas dans mon périmètre. J'ai continué en écrivant uniquement dans le dossier `p1/`.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/4-droite/lisnard-nouvelle-energie/p1: 300 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : sante 53, etat-services-publics 49, securite-justice 35, agriculture-alimentation 32, immigration 19, ecole 17, finances-publiques-fiscalite 12, logement 11, institutions-democratie 10, travail-salaires 10, energie-climat 8, entreprises-industrie 7, europe-international 7, territoires-ruralite 5, retraites 5, enseignement-superieur-recherche 4, environnement-biodiversite 4, egalite-droits-libertes 3, protection-sociale 3, famille-enfance 2, numerique-ia 2, defense 1, transports 1

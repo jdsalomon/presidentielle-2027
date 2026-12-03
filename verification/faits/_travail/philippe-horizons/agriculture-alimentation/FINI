@@ -1,0 +1,12 @@
+J'ai vérifié les deux éléments : un verdict « approximatif » et un « invérifiable ». Le validateur ne signale aucune erreur. Je n'ai pas créé de fichier d'incohérences : les trois éléments de chiffrage d'ensemble (a008 à a010) n'ont pas de lien direct avec l'agriculture. Je n'ai pas non plus comparé les mesures agricoles (fonds d'adaptation, super Dutreil agricole) au budget d'ensemble.
+
+- **a084, « stocker l'eau en hiver fait partie des réponses aux sécheresses » : `approximatif`.** Les retenues dites « de substitution » sont remplies quand la ressource est abondante pour servir à l'irrigation en été, donc la formule est juste. Elle ne dit rien des conditions que la Cour des comptes (2023) associe au stockage, comme la réduction des prélèvements. Je n'ai pas pu ouvrir le texte de la Cour des comptes : ses PDF sont illisibles par l'outil. Son contenu repose donc sur des comptes rendus de presse, et l'extrait recopié vient de l'article de Green et Vert (février 2026).
+- **a085, empêcher de stocker et d'utiliser l'eau affaiblit la souveraineté alimentaire : `invérifiable`.** C'est un jugement sur un effet futur. Les données officielles décrivent le poids actuel de l'irrigation, mais aucune ne relie les restrictions au stockage à la production nationale ou à la souveraineté alimentaire.
+  - En 2020, 1,8 million d'hectares ont été irrigués, soit 6,8 % de la surface agricole utile (SDES, février 2024).
+  - Sur le bassin Adour-Garonne, une exploitation sur cinq irrigue en 2020, sur 11 % de la surface agricole (DRAAF Occitanie, 2023).
+
+Le fichier est `verification/faits/_travail/philippe-horizons/agriculture-alimentation/f01.jsonl`.
+
+TERMINÉ 2 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/philippe-horizons/agriculture-alimentation: 2/2 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

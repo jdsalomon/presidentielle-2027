@@ -1,0 +1,41 @@
+{
+ "unite": "dupont-aignan-debout-la-france/finances-publiques-fiscalite",
+ "a_chiffrer": [
+  {
+   "ref": "dupont-aignan-debout-la-france-027",
+   "texte": "[dupont-aignan-debout-la-france-027] Doubler les plafonds d’exonération des donations — Le cahier rouge ajoute de diviser par 2 l’ensemble des durées permettant d’être exonéré. | chiffres donnés : 2 multiplication des plafonds (cible) ; 2 division des durées (cible) | incidence estimée : baisse-recettes | où : corpus/4-droite/dupont-aignan-debout-la-france/2026-11-livret-economie.md, p. 4 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/2026-11-programme-et-plan-de-financement-economique.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-033",
+   "texte": "[dupont-aignan-debout-la-france-033] Garantir les revenus de l’épargne populaire en instaurant un taux supérieur à l’inflation pour le Livret A | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/2026-11-livret-economie.md, p. 4 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/2026-11-programme-et-plan-de-financement-economique.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-082",
+   "texte": "[dupont-aignan-debout-la-france-082] Alléger la CSG et la CRDS pour les Français de l'étranger — Le livret Français de l’étranger précise : supprimer l’imposition CSG/CRDS sur les revenus de source française des Français hors UE, alors même qu’ils ne bénéficient pas des prestations de sécurité sociale. | incidence estimée : baisse-recettes | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-09-francais-de-l-etranger.md, p. 5 (https://www.debout-la-france.fr/wp-content/uploads/2025/09/Francais-de-letranger-2025_09-04_Livret.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/2026-11-cahier-rouge-financement.md, p. 10 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-238",
+   "texte": "[dupont-aignan-debout-la-france-238] Permettre à tout Français résidant à l’étranger de posséder un domicile en France, de manière permanente, à usage exclusivement personnel et non locatif, sans majoration fiscale, avec le même statut qu’une résidence principale — Sans modifier les conventions fiscales internationales. Sont visées la surtaxe annuelle de 1,5 % et la majoration de 5 % à 60 % dans certaines communes dites « zone tendue ». | chiffres donnés : 1,5 % surtaxe annuelle (reference) ; 5 % à 60 % majoration en zone tendue (reference) | incidence estimée : baisse-recettes | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-09-francais-de-l-etranger.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2025/09/Francais-de-letranger-2025_09-04_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-340",
+   "texte": "[dupont-aignan-debout-la-france-340] Réévaluer puis indexer sur l’inflation l’abattement successoral en ligne directe, bloqué depuis de nombreuses années à 100 000 € pour chaque enfant | chiffres donnés : 100 000 € par enfant (reference) | incidence estimée : baisse-recettes | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2026-01-famille.md, p. 3 (https://www.debout-la-france.fr/wp-content/uploads/2026/01/Famille-2026_01-02_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-341",
+   "texte": "[dupont-aignan-debout-la-france-341] Rétablir la réduction sur les droits de succession au profit des héritiers ayant élevé trois enfants ou plus | incidence estimée : baisse-recettes | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2026-01-famille.md, p. 3 (https://www.debout-la-france.fr/wp-content/uploads/2026/01/Famille-2026_01-02_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-451",
+   "texte": "[dupont-aignan-debout-la-france-451] Exclure la résidence principale de l’Impôt sur la Fortune Immobilière (IFI) | incidence estimée : baisse-recettes | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2026-09-logement.md, p. 2 (https://www.debout-la-france.fr/wp-content/uploads/2026/09/Logement-2026_09-30_brochure.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-026",
+   "texte": "[dupont-aignan-debout-la-france-026] Supprimer les droits de succession sur la résidence principale et sur les 100 premiers hectares de terres agricoles | chiffres donnés : 100 hectares (cible) | incidence estimée : baisse-recettes | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2026-09-logement.md, p. 2 (https://www.debout-la-france.fr/wp-content/uploads/2026/09/Logement-2026_09-30_brochure.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/livrets/2026-01-agriculture.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2026/01/Agriculture-2026_01-08_Livret.pdf) | CHIFFRAGE PARTIEL du candidat : Enveloppe de 9 milliards d'euros immédiatement et 12,5 milliards à l'issue du quinquennat pour l'allègement des impôts des particuliers. Elle inclut les droits de succession sur la résidence principale, avec les carburants, les droits de mutation des primo-accédants et le matraquage fiscal des anciens. — À CHIFFRER ICI, SEULEMENT CETTE PARTIE : L'exonération des droits de succession sur les 100 premiers hectares de terres agricoles n'apparaît pas dans les lignes de l'enveloppe. Le coût propre de la suppression des droits sur la résidence principale n'est pas isolé non plus."
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-046",
+   "texte": "[dupont-aignan-debout-la-france-046] Rapatrier le pouvoir monétaire, bancaire et financier en France et permettre à l’État d’emprunter directement auprès de la Banque de France, redevenue autonome, à taux zéro — Révision des lois bancaires et financières (1973, 1984, traités de Maastricht et de Lisbonne). Économie de 10 milliards d’euros par an d’intérêts d’emprunt au terme des 5 ans. Un grand emprunt national offrant un avantage fiscal aux Français est aussi prévu. | chiffres donnés : 0 % taux d’emprunt (taux) ; 10 milliards d’euros par an économie (economie) | échéance : au terme des 5 ans | incidence estimée : economie | où : corpus/4-droite/dupont-aignan-debout-la-france/2026-11-livret-economie.md, p. 5 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/2026-11-programme-et-plan-de-financement-economique.md, p. 5 (https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf) | CHIFFRAGE PARTIEL du candidat : Économie de 10 milliards d'euros par an à terme sur les intérêts, grâce à des emprunts à 0 % auprès de la Banque de France pour financer les investissements de l'État. — À CHIFFRER ICI, SEULEMENT CETTE PARTIE : Le grand emprunt national avec avantage fiscal pour les Français n'est pas chiffré. Le coût de ce dispositif et les effets du rapatriement monétaire, bancaire et financier (révision des lois de 1973 et 1984, des traités) ne le sont pas non plus."
+  }
+ ]
+}

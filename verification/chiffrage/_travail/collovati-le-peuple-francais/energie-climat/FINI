@@ -1,0 +1,13 @@
+Les trois lignes sont dans `e01.jsonl`. La validation finale passe sans erreur. Deux lignes sont chiffrées avec une confiance faible, et la troisième est inestimable.
+
+- **040 (nucléaire et fortes chaleurs)** : de 0,01 à 0,04 Md€ par an, calcul de confiance faible. La Cour des comptes (2023) évalue à environ 600 M€ les travaux d'adaptation des réacteurs sur les 15 prochaines années, soit 0,04 Md€ par an au maximum. Ces travaux sont financés par EDF, hors administrations publiques, donc l'effet direct sur le budget est probablement nul. Le « plus haut degré d'exigence » et le lien avec les véhicules électriques sont trop vagues pour être chiffrés.
+- **041 (géothermie et pompes à chaleur)** : de 0,1 à 0,4 Md€ par an de dépense en plus, calcul de confiance faible. La géothermie a reçu 85 M€ du Fonds chaleur en 2025 (110,9 M€ en 2024). J'ai supposé qu'un déploiement « sur tout le territoire » multiplierait l'aide par 2 à 5. Ces coefficients sont mon hypothèse, le candidat n'en donne aucun. Le Fonds chaleur est géré par l'ADEME, dont le candidat chiffre la suppression à 3 Md€. Cet effet n'est pas compté ici.
+- **096 (architectes contre la canicule)** : inestimable. Le candidat ne dit ni combien de bâtiments sont visés, ni qui paie. La part géothermie est déjà dans la ligne 041. Le coût de la consultation d'architectes est marginal.
+
+Sources :
+- Pour 040, le site de la Cour des comptes a fourni l'extrait officiel. Une dépêche AFP reprise par Connaissance des énergies donne 960 M€ de travaux entre 2006 et 2021.
+- Pour 041, j'ai cité le ministère de la Transition écologique (budget 2024 du Fonds chaleur : 820 M€) et la Banque des Territoires (85 M€ pour la géothermie en 2025). Le validateur refuse un calcul qui ne s'appuie que sur la presse, d'où la source officielle.
+
+TERMINÉ 3 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/collovati-le-peuple-francais/energie-climat: 3/3 mesures chiffrées, 0 erreur(s)

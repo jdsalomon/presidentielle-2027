@@ -1,0 +1,21 @@
+Les 7 mesures sont chiffrées dans `e01.jsonl`, et le validateur ne signale aucune erreur. Les montants sont en Md€ par an.
+
+| Mesure | Fourchette | Confiance | Base de l'estimation |
+|---|---|---|---|
+| 046, simplification des démarches par l'IA | 0,13 à 0,66 | faible | Plan « Notre IA » : 655 M€ supplémentaires, lissés sur 1 à 5 ans |
+| 048, stratégie IA et formation des agents | 0,1 à 0,45 | faible | Coût en temps de travail de 1 à 3 jours de formation pour 2,5 millions d'agents de l'État, plus l'enveloppe de 046 |
+| 062, rétablissement de l'ENA | 0,005 à 0,05 | moyenne | L'INSP a déjà remplacé l'ENA ; seul le surcoût de la formation permanente conjointe est compté |
+| 065, corps des ingénieurs des systèmes | 0,02 à 0,3 | faible | 500 à 3 000 ingénieurs, hypothèse de ma part |
+| 066, inspection générale interministérielle | 0,005 à 0,04 | faible | 100 à 300 agents ; le net serait proche de zéro si elle naît d'une fusion des inspections existantes |
+| 067, effectifs stabilisés et point d'indice réindexé | 2,1 à 4,3 pour la première année | moyenne | Environ 2,1 Md€ par point d'inflation (année pleine) ; l'effet est cumulatif, d'environ 10 à 21 Md€ au bout de 5 ans |
+| 323, sous-préfectures | 0,02 à 0,3 | faible | 238 sous-préfectures, 2 à 10 délégués chacune, plus des budgets pluriannuels |
+
+Ces estimations ont plusieurs limites :
+- **Sources officielles :** plusieurs PDF officiels (Assemblée nationale, vie-publique, IGAS) étaient illisibles et deux pages gouvernementales ont renvoyé une erreur 403. Les lignes 046, 048, 062, 065, 066 et 323 reposent donc surtout sur des articles de presse.
+- **Sénat :** son rapport sur le PLF 2024 (masse salariale de l'État de 106,4 Md€) fournit le coût moyen d'un agent. Je l'ai rapproché de 2,523 millions d'agents en 2021, ce qui donne un coût unitaire plutôt bas.
+- **Effectifs :** les effectifs des lignes 065, 066 et 323 sont mes hypothèses, car le candidat n'en donne aucun.
+- **Doublon :** 048 recouvre en partie 046 pour la stratégie d'adoption. Je ne l'ai pas marqué comme doublon, mais la ligne le dit dans ses hypothèses.
+
+TERMINÉ 7 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/villepin-la-france-humaniste/etat-services-publics: 7/7 mesures chiffrées, 0 erreur(s)

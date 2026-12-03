@@ -1,0 +1,28 @@
+TERMINÉ 474 mesures
+
+Le validateur donne 0 erreur et 0 avertissement sur les 17 fichiers (`01.jsonl` à `17.jsonl`), dont aucun ne dépasse 40 lignes. Tous les `id` se suivent de 001 à 474.
+
+Je n'ai pas utilisé l'option `--numeros` du validateur : les livrets ont chacun leur propre numérotation. J'ai vérifié à la main, livret par livret, qu'aucun numéro officiel n'est omis. Ceux fusionnés dans une ligne d'un autre fichier portent plusieurs numéros, par exemple « N°26, N°3 ».
+
+**Doublons fusionnés** (une seule ligne, toutes les sources) :
+- Le cahier rouge et le programme et plan de financement : le programme reprend le livret Économie (p. 3 à 5) puis le cahier rouge décalé de 5 pages.
+- Plusieurs mesures présentes dans les livrets thématiques : sortie de l'OTAN, service civique de 3 mois, deuxième porte-avions, places de prison, étiquetage, commande publique, crédit d'impôt production, droits de succession sur les 100 premiers hectares, CSG/CRDS des Français de l'étranger, délit de séjour irrégulier, régions et CESE, NOTRe, ZAN, etc.
+
+**Écarts entre documents** (gardés dans `detail` et `chiffres`) :
+- Le tarif de l'électricité est de 10 centimes/kWh dans le livret Économie et de 11 dans le programme.
+- Le budget de la Défense est à 2,3 % du PIB dans le cahier rouge et à 2,5 % dans le livret Défense.
+- La bourse pour les étudiants en médecine engage 5 ans d'installation (cahier rouge) ou 3 ans (Équilibre du territoire).
+- La participation gaullienne baisse l'IS de 1 % pour 5 % d'actionnariat salarié (Économie), ou pour 2 % (Produire en France).
+- La commande publique réservée aux produits français est à 75 % dans Produire en France, avec un surcoût toléré de 50 % dans Économie.
+- Le fonds de relocalisation est à 4 Md€ dans le corps du texte de Produire en France et à 10 Md€ dans sa page de synthèse.
+- Le congé parental a trois versions : 360 jours à 50 % du salaire (cahier rouge), 75 % du SMIC pendant 3 ans (livret Femmes) et une version non chiffrée (livret Famille). J'ai gardé trois lignes séparées, faute de pouvoir les tenir pour la même mesure.
+
+**Doutes et lacunes** :
+- Dans le livret Affaires étrangères, la numérotation du PDF est brouillée (numéros doublés ou décalés). J'ai repris les numéros encadrés (N°1 à N°23) ; les rattachements de N°19 et N°20 sont à vérifier sur le PDF.
+- Le livret Équilibre du territoire date de 2024 mais n'est pas marqué « REFERENCE-pas-2027 » : je l'ai donc traité comme `programme-2027`.
+- Plusieurs mesures du cahier rouge n'ont pas de numéro officiel et seulement un coût. Je ne détaille pas les tableaux de montée en charge : seuls les chiffres cités dans le texte sont repris.
+- `notre-projet-index.md` est un sommaire web sans aucune mesure ; je n'en ai rien extrait.
+- Les passages OCR des images (graphiques, tableaux) ne portent pas de mesures supplémentaires.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/4-droite/dupont-aignan-debout-la-france/p1: 474 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : securite-justice 70, europe-international 36, immigration 34, logement 32, defense 31, numerique-ia 26, institutions-democratie 19, transports 19, agriculture-alimentation 19, ecole 19, finances-publiques-fiscalite 18, entreprises-industrie 17, travail-salaires 15, territoires-ruralite 15, protection-sociale 14, famille-enfance 14, sante 14, enseignement-superieur-recherche 13, egalite-droits-libertes 13, retraites 12, energie-climat 10, culture-medias-sport 8, etat-services-publics 3, autre 1, outre-mer 1, environnement-biodiversite 1

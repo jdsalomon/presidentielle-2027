@@ -1,0 +1,15 @@
+J'ai chiffré la mesure 152 (pré-apprentissage avec aide à l'embauche de 6 000 €) à 0,1–0,3 Md€ par an en régime de croisière, avec une confiance faible. Le validateur ne signale aucune erreur.
+
+C'est un calcul, parce que je n'ai trouvé aucune estimation officielle ni indépendante de cette mesure.
+- **Coût du sas :** il est d'environ 3 470 € par jeune, soit le budget prévu de 260 M€ pour 75 000 jeunes, d'après la Banque des Territoires. Je suppose entre 20 000 entrées par an (le niveau observé de 2020 à 2022) et 50 000. Cela donne 0,07 à 0,17 Md€.
+- **Coût de l'aide :** environ 44 % des sortants vont en alternance. Cela fait 8 800 à 22 000 embauches aidées à 6 000 €, soit 0,05 à 0,13 Md€. Je compte l'aide en totalité, sans déduire l'aide unique actuelle de 5 000 € qu'elle remplacerait peut-être en partie.
+
+Le candidat chiffre déjà une mesure voisine dans « Ne laisser aucun jeune hors radar » (c257). Elle prévoit un sas à 0,6 Md€ et une prime de 7 000 € à 0,8 Md€ au plus. Mon chiffre est donc donné à titre d'information et ne doit pas s'additionner à ce chiffrage. Le livret parle de 6 000 € et l'autre page de 7 000 €. Je l'ai écrit dans `hypotheses`.
+
+Les pages officielles de la Dares et du ministère du Travail étaient bloquées par une vérification anti-robot. Les données sur les entrées et le taux de 44 % viennent donc de PRIJ, qui reprend le bilan de la Dares. Les 260 M€ viennent de la Banque des Territoires. La source officielle qui a passé le validateur est la page service-public sur l'aide à l'apprentissage, soit les 5 000 € d'aide unique.
+
+Le résultat est dans `verification/chiffrage/_travail/retailleau-les-republicains/travail-salaires/e01.jsonl`.
+
+TERMINÉ 1 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/retailleau-les-republicains/travail-salaires: 1/1 mesures chiffrées, 0 erreur(s)

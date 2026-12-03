@@ -1,0 +1,23 @@
+Les 82 éléments du thème « travail-salaires » sont vérifiés, dans les fichiers f01 à f10. Le validateur final donne zéro erreur et 4 incohérences ou omissions relevées.
+
+**Limites de la vérification**
+- Beaucoup d'éléments sont `invérifiable` (environ 30 sur 82), faute de donnée trouvée en ligne. C'est le cas des prévisions d'emplois, des chiffrages de mesures sans coût donné et de plusieurs chiffres de la deuxième ligne.
+- Le texte du rapport Erhel et Moreau-Follenfant, les PDF de la New Economics Foundation et de la Dares, et les documents de Bozio-Wasmer et du CAE n'ont pas pu être lus. Pour ces éléments, les extraits viennent de pages secondaires, de résumés ou de titres, pas de la phrase exacte citée par le candidat.
+- Les chiffres tirés de sites spécialisés (grille de la restauration rapide, congés supplémentaires en Allemagne) sont signalés comme tels dans `explication`.
+- Les citations du candidat n'ont pas été relues dans le corpus avec Read.
+- f08 a d'abord reçu 12 lignes au lieu de 10. Le validateur ne l'a pas signalé, mais j'ai déplacé deux éléments (c170 et 303) dans f09.
+
+**Écarts principaux**
+- **Chômage (a430)** : `faux`. L'Insee donne 8,3 % au deuxième trimestre 2026 et 8,2 % au troisième, contre 8,6 % cité.
+- **Écart de salaire (a012)** : le « 30 % » ne tient pas avec les montants du candidat, car 1 600 / 2 200 fait 27 %. Il tient avec ceux de la Dares (1 634 / 2 337).
+- **Réindustrialisation (a423)** : le chiffre de 600 000 emplois n'est pas celui de France Stratégie, qui donne 580 000 à 740 000 selon le scénario. Les 600 000 à 800 000 viennent de Bpifrance.
+- **Lissage des cotisations (c120, c170, 303)** : `surestime`. Le candidat annonce 5 Md€ dès 2027. La Cour des comptes, dans sa contribution de novembre 2026, chiffre la mesure à 3,5 Md€ en 2027.
+- **Autres affirmations trompeuses** :
+  - a531 : 28 % est une évolution dans le temps, pas un écart avec les métiers les moins exposés.
+  - a587 : 19 % est un taux de chômage calculé sur les actifs, pas sur les 15-24 ans.
+- **Budget d'ensemble** : les fourchettes du plan ne s'additionnent pas. Les 22 Md€ de dépenses en moins plus 26 à 44,5 Md€ de recettes font 48 à 66,5 Md€, pas 48 à 62 Md€.
+- **Omission** : plusieurs mesures coûteuses du thème n'apparaissent pas dans le chiffrage d'ensemble fourni. Cette constatation porte sur les éléments donnés, pas sur le plan relu en entier.
+
+TERMINÉ 82 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/ruffin-debout/travail-salaires: 82/82 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

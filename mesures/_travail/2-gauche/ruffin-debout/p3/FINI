@@ -1,0 +1,20 @@
+TERMINÉ 192 mesures
+
+Le validateur donne 0 erreur et 0 avertissement. Les fichiers sont `01.jsonl` à `08.jsonl` dans `mesures/_travail/2-gauche/ruffin-debout/p3/`, avec des id de `ruffin-debout-001` à `192`. Aucun des fichiers de ma liste n'a de numérotation officielle des mesures, donc `numero_officiel` vaut `null` partout.
+
+- **Répartition :**
+  - Cahier 08 Éducation : `01` et `02` (75 mesures).
+  - Cahier 09 Démocratie : `03` (17).
+  - Cahier 10 Souverainetés numériques, avec le plan data centers fusionné : `04` et `05` (43).
+  - Cahier 11 Jeunesse : `06` et `07` (40).
+  - Index : `08` (17).
+- **Plan data centers :** il ne reprend que des mesures déjà dans le cahier 10, ou les précise. Je l'ai donc fusionné dans les lignes du cahier, avec les deux sources. Les mesures propres au plan (seuils de 50 ha ou 100 MW, CNDP, ICPE, veto communal, moratoire de cinq ans) sont à la suite, dans `04`.
+- **Index :** pour les cahiers 08 à 11 et le plan data centers, il n'ajoute rien de nouveau, mais il apparaît comme source sur 8 mesures déjà extraites (`page: null`). Dans `08`, j'ai extrait 17 engagements qui ne figurent que dans l'index : statut des travailleurs essentiels, 100 produits à relocaliser, taxe Zucman, 16 Canadair, etc. Ces thèmes relèvent des cahiers 01 à 07 et des autres plans d'action, confiés à d'autres agents. Ces 17 lignes risquent donc de doubler les leurs, et leur citation est parfois un simple fragment (« Taxe Zucman »). Elles sont à fusionner ou à écarter à l'assemblage.
+- **Doutes :**
+  - La taxe réduite sur l'électricité des gros data centers est de 10 €/MWh dans le cahier 10 et de 12 €/MWh dans le plan data centers. J'ai gardé les deux chiffres, avec leur provenance.
+  - Dans le cahier 11, le complément logement « 500 € en plus pour les villes moyennes et grandes » est ambigu. Je l'ai recopié tel quel dans `detail`.
+  - Une assemblée citoyenne tirée au sort est prévue à la fois pour le couloir énergétique (cahier 10) et pour les choix technologiques en général. J'ai gardé deux lignes distinctes.
+- **Passages illisibles :** aucun. Les pages sans texte (pages-titres, visuels) ne contiennent pas de mesures.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/ruffin-debout/p3: 192 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : ecole 61, enseignement-superieur-recherche 31, institutions-democratie 17, numerique-ia 17, travail-salaires 15, finances-publiques-fiscalite 7, energie-climat 7, etat-services-publics 6, entreprises-industrie 4, territoires-ruralite 4, protection-sociale 4, logement 4, transports 4, environnement-biodiversite 3, europe-international 2, securite-justice 2, famille-enfance 1, culture-medias-sport 1, sante 1, agriculture-alimentation 1

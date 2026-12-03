@@ -1,0 +1,57 @@
+{
+ "unite": "becht-sans-etiquette/outre-mer",
+ "a_examiner": [
+  {
+   "ref": "outre-mer/developpement-economique",
+   "position": "Trois grands projets industriels, plan Hub Outre-Mer, valorisation des ressources locales, tourisme haut de gamme, incubateurs, biotechnologies marines, France Bleu Océan (10 ans), Fonds Marianne et pôles de recherche."
+  },
+  {
+   "ref": "outre-mer/eau",
+   "position": "Appliquer le Pacte des Territoires avec moyens supplémentaires et faire que d'ici 5 ans plus personne ne soit privé d'eau potable."
+  },
+  {
+   "ref": "outre-mer/energie",
+   "position": "Programme sur 20 ans pour l'indépendance énergétique de chaque territoire, avec énergie abondante et décarbonée."
+  },
+  {
+   "ref": "outre-mer/risques-naturels",
+   "position": "Volet « Les Îles d'après » du Pacte des Territoires : immeubles anti-cyclones, digues, alerte précoce séismes et volcans."
+  },
+  {
+   "ref": "outre-mer/agriculture-alimentation",
+   "position": "Filières agricoles sous label et agriculture tournée aussi vers le marché local."
+  },
+  {
+   "ref": "outre-mer/services-publics",
+   "position": "Appliquer le Pacte des Territoires avec moyens supplémentaires pour l'eau, le sport et la santé."
+  },
+  {
+   "ref": "outre-mer/sante",
+   "position": "Moyens supplémentaires pour rattraper le retard en santé."
+  },
+  {
+   "ref": "outre-mer/defense-marine",
+   "position": "Barrière bleue autour de Mayotte avec satellites, radars et 10 bateaux de garde-côtes."
+  },
+  {
+   "ref": "outre-mer/cooperation-regionale",
+   "position": "Territoires ultramarins comme hubs vers l'étranger, échanges avec voisins autant qu'avec l'Hexagone."
+  },
+  {
+   "ref": "outre-mer/peche-economie-bleue",
+   "position": "Nouvelles concessions aquacoles, biotechnologies marines et France Bleu Océan (navires construits outre-mer en 10 ans)."
+  },
+  {
+   "ref": "outre-mer/immigration-controle",
+   "position": "Barrière bleue autour de Mayotte avec satellites, radars et 10 bateaux de garde-côtes."
+  },
+  {
+   "ref": "outre-mer/justice",
+   "position": "Multiplier les audiences délocalisées plutôt que fermer les petits tribunaux, avec tribunaux flottants en Polynésie, et prendre en charge les frais de transport des avocats."
+  },
+  {
+   "ref": "outre-mer/espace-guyane",
+   "position": "Fonds Marianne et pôles de recherche, la Guyane jouant avec Toulouse un rôle majeur dans l'ambition spatiale."
+  }
+ ]
+}

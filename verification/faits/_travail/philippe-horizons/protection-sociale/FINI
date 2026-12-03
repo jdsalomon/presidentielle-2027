@@ -1,0 +1,16 @@
+Les 5 éléments ont chacun leur ligne de vérification et la validation finale passe sans erreur. f01 et f02 étaient déjà dans le dossier et validés. J'ai ajouté f03 avec a087, a088 et a089, et gardé les 3 incohérences déjà dans f02. Celles-ci précèdent donc les lignes de f03 au lieu de venir à la fin, ce que le validateur accepte.
+
+- **a013 (durée d'indemnisation) :** approximatif. 18 mois en France et 12 mois en Allemagne valent pour les moins de 55 ans et les moins de 50 ans. Les deux durées augmentent ensuite avec l'âge.
+- **a068 (niveau de vie sans travailler) :** approximatif. Le constat ne vaut que pour une partie des allocataires du chômage. Le niveau de vie médian des bénéficiaires du RSA (950 €) ou de l'ASS (1 200 €) est nettement inférieur à celui de la population (1 930 €). Je n'ai pas trouvé de source donnant le niveau de vie d'un salarié au SMIC.
+- **a087 (délais MDPH) :** invérifiable. Le délai national de 4,7 mois en 2024 est confirmé. La ventilation 4,7 mois (enfants) et 4,9 mois (adultes) n'apparaît pas dans les sources que j'ai pu ouvrir. Je n'ai pas pu consulter le rapport CNSA 2024 ni data.cnsa.fr.
+- **a088 (cumul AAH) :** exact. Service-public.gouv.fr, page vérifiée le 1er octobre 2026, indique que les revenus professionnels ne sont pas pris en compte pendant les 6 premiers mois. La Caf précise que ce cumul n'est pas renouvelable dans les 12 mois.
+- **a089 (coordination par les parents) :** approximatif. Le rapport de la Cour des comptes de septembre 2024 va dans ce sens, mais il porte sur la scolarisation et ne mesure pas la fréquence.
+
+Les 3 incohérences et omissions de f02 :
+- **Seuil d'âge :** le livret ne fixe pas d'âge pour la limite de 12 mois d'indemnisation, alors que la page « Travail et salaires » parle des moins de 50 ans.
+- **Dépenses sociales :** elles portent la moitié de l'effort de redressement, mais une partie de leurs économies est redistribuée en pouvoir d'achat sans que le chiffrage dise combien.
+- **Mesures coûteuses :** plusieurs mesures ne figurent pas dans le chiffrage de 150 milliards d'économies.
+
+TERMINÉ 5 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/philippe-horizons/protection-sociale: 5/5 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

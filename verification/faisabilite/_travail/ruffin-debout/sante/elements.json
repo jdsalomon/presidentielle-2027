@@ -1,0 +1,57 @@
+{
+ "unite": "ruffin-debout/sante",
+ "a_examiner": [
+  {
+   "ref": "sante/hopital-capacites",
+   "position": "Planifie les moyens de rénovation des bâtiments publics, dont les hôpitaux."
+  },
+  {
+   "ref": "sante/prevention",
+   "position": "Améliore la prévention pour réduire les dépenses de santé (4,3 Md€) : événements indésirables, chutes des personnes âgées, insuffisances rénales."
+  },
+  {
+   "ref": "sante/sante-scolaire-jeunes",
+   "position": "Au moins un infirmier et un psychologue scolaire par établissement du second degré, renfort médico-social en lycées professionnels, services unifiés de santé scolaire par rectorat et EVARS intégrée aux cours de SVT."
+  },
+  {
+   "ref": "sante/sante-mentale",
+   "position": "Sécurité émotionnelle des élèves avec formation des personnels, et consultations psychologiques gratuites à 100 % (12 séances) pour les zones sinistrées."
+  },
+  {
+   "ref": "sante/alimentation",
+   "position": "Oriente cantines et hôpitaux vers produits locaux et de saison, relève le bio à 30 % en 2030 et 50 % en 2035, éduque à l'alimentation et renforce contrôles et clauses de sauvegarde sur les importations."
+  },
+  {
+   "ref": "sante/souverainete-medicaments",
+   "position": "Pôle public à deux étages : production publique de médicaments essentiels et participation majoritaire de l'État dans des pôles dédiés aux médicaments innovants."
+  },
+  {
+   "ref": "sante/dependance-ehpad",
+   "position": "25 000 nouvelles places par an en résidences autonomie, habitat inclusif et partagé pour recentrer les Ehpad sur les cas lourds, nouvelles places en Ehpad dans les zones en tension et adaptation des domiciles."
+  },
+  {
+   "ref": "sante/sante-travail",
+   "position": "Loi sur l'adaptation du travail aux vagues de chaleur avant l'été 2027, contrôles et sanctions, seuils d'arrêt de travail obligatoire, médecine du travail unifiée, contrôles pour les jeunes et équipements des pompiers."
+  },
+  {
+   "ref": "sante/numerique-ia-donnees",
+   "position": "Étend l'obligation de recourir à SecNumCloud « 100 % UE » aux administrations puis aux secteurs stratégiques, dont la santé."
+  },
+  {
+   "ref": "sante/regulation-pharma",
+   "position": "Poursuit la baisse des prix, renforce l'évaluation médico-économique, renégocie le prix des médicaments innovants et relance les génériques."
+  },
+  {
+   "ref": "sante/handicap",
+   "position": "Crée une continuité entre secteur scolaire et médico-social avec accueil souple et hybride, sous réserve de moyens suffisants."
+  },
+  {
+   "ref": "sante/economies-assurance-maladie",
+   "position": "Poursuit la baisse des prix des produits de santé, ajuste les tarifs des secteurs très rentables (au moins 2 Md€) et mise sur la prévention (4,3 Md€), sans économies sur l'hôpital public."
+  },
+  {
+   "ref": "sante/chaleur-climat",
+   "position": "Travaux de climatisation des écoles, hôpitaux et Ehpad (environ 3 Md€, subvention de 40 %, 2027-2028), sanctuaires de fraîcheur publics et loi sur le travail en période de chaleur."
+  }
+ ]
+}

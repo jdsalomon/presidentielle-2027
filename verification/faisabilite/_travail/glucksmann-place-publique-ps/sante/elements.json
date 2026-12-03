@@ -1,0 +1,97 @@
+{
+ "unite": "glucksmann-place-publique-ps/sante",
+ "a_examiner": [
+  {
+   "ref": "sante/couverture-remboursement",
+   "position": "Mutualise les systèmes d'information entre assurance maladie et complémentaires et ouvre un chantier vers une Sécurité sociale unique fusionnant tous les régimes."
+  },
+  {
+   "ref": "sante/deserts-medicaux",
+   "position": "Développe des solutions locales : centres et maisons de santé, dispensaires, permanences mobiles rurales, centres pour petites urgences. Soutient aussi l'installation et les structures de soins regroupés."
+  },
+  {
+   "ref": "sante/prevention",
+   "position": "Plan de prévention d'ampleur hors ONDAM annuel, fonds territorial de prévention, priorité aux maladies chroniques et Pass'Sport Santé généralisé."
+  },
+  {
+   "ref": "sante/sante-scolaire-jeunes",
+   "position": "Santé mentale des jeunes priorité nationale avec dépistage précoce et suivi, et contrôles renforcés sur l'EVARS."
+  },
+  {
+   "ref": "sante/sante-mentale",
+   "position": "Santé mentale des jeunes priorité nationale avec dépistage précoce et suivi, formation et recrutement de spécialistes et plus de places en établissements spécialisés."
+  },
+  {
+   "ref": "sante/personnels-soignants",
+   "position": "Mieux rémunérer les soignants, améliorer leurs conditions, concentrer leurs missions sur le soin et les associer aux décisions ; faciliter les reconversions."
+  },
+  {
+   "ref": "sante/alimentation",
+   "position": "Nutriscore obligatoire à l'échelle nationale et européenne, taxe accrue sur les boissons sucrées et cantine saine, locale et bio avec plus d'options végétariennes."
+  },
+  {
+   "ref": "sante/financement-hopital",
+   "position": "Met fin à la T2A au profit d'un financement global, territorial et pluriannuel, sort de l'ONDAM annuel pour la prévention et bâtit un modèle piloté localement."
+  },
+  {
+   "ref": "sante/dependance-ehpad",
+   "position": "Repère les personnes fragiles, coordonne les aides, garantit l'aide à domicile et recentre les Ehpad sur les personnes très dépendantes."
+  },
+  {
+   "ref": "sante/pilotage-strategie",
+   "position": "Projet territorial de santé co-construit par professionnels, hôpitaux, élus, usagers et État, et refonte de la carte sanitaire."
+  },
+  {
+   "ref": "sante/acces-delais-urgences",
+   "position": "Repense la carte sanitaire et développe des solutions locales : centres et maisons de santé, dispensaires, permanences mobiles, centres intermédiaires pour petites urgences."
+  },
+  {
+   "ref": "sante/sante-environnement",
+   "position": "Interdit glyphosate, néonicotinoïdes et objets du quotidien contenant des PFAS, crée des zones sans pesticides près des captages, écoles et établissements sensibles, règlements européens air et eau."
+  },
+  {
+   "ref": "sante/sante-travail",
+   "position": "Stratégie « Zéro mort au travail », congé menstruel avec télétravail et discussions sur l'adaptation aux chaleurs extrêmes dès les cent premiers jours."
+  },
+  {
+   "ref": "sante/formation-medecins",
+   "position": "Intègre hôpitaux non universitaires et centres de soins à la formation, facilite les reconversions vers les métiers de la santé et forme plus de spécialistes de santé mentale."
+  },
+  {
+   "ref": "sante/recherche-sante",
+   "position": "Fait de la prévention et de la recherche une priorité face aux maladies chroniques (cancers, cardiovasculaires, diabète)."
+  },
+  {
+   "ref": "sante/sante-femmes-reproductive",
+   "position": "Contraception gratuite, remboursement des protections périodiques, recherche sur endométriose et cancer du sein, effectivité de l'IVG, droit à l'IVG dans la charte européenne et congé menstruel."
+  },
+  {
+   "ref": "sante/drogues",
+   "position": "Organise une convention citoyenne sur la politique des drogues, notamment la légalisation du cannabis."
+  },
+  {
+   "ref": "sante/professions-sante",
+   "position": "Soutient l'installation, diversifie les pratiques, valorise les évolutions de carrière et encourage l'exercice mixte ville-hôpital et les structures regroupées."
+  },
+  {
+   "ref": "sante/secteur-prive-financiarisation",
+   "position": "Contre la financiarisation : fin de la T2A à l'hôpital, financement global, territorial et pluriannuel, actes remboursés actualisés."
+  },
+  {
+   "ref": "sante/chaleur-climat",
+   "position": "Plan national d'accès à la fraîcheur avec ombrage urbain, refuges climatiques, piscines gratuites et climatiseurs d'urgence, dès les cent premiers jours ; discussions sur le travail en chaleur extrême."
+  },
+  {
+   "ref": "sante/violences-enfance",
+   "position": "Mieux contrôler et former les professionnels en contact avec l'enfance, la santé ou l'éducation et simplifier la chaîne de signalement."
+  },
+  {
+   "ref": "sante/sante-trans-intersexes",
+   "position": "Garantit l'autodétermination de genre et encadre les parcours de transition pour assurer liberté, sécurité et accès aux soins."
+  },
+  {
+   "ref": "sante/discriminations-soins",
+   "position": "Formation obligatoire sur les discriminations pour forces de l'ordre, magistrats, travailleurs sociaux et personnels médicaux."
+  }
+ ]
+}

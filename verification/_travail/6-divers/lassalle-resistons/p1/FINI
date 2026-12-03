@@ -1,0 +1,22 @@
+Je viens de passer le validateur : il donne 0 erreur sur les 33 affirmations et les 9 chiffrages écrits. Il me reste à confirmer le décompte exact avant de conclure.
+
+TERMINÉ 33 affirmations, 9 chiffrages
+
+Aucun passage illisible dans ce document.
+
+- **Affirmations :** j'ai relevé les énoncés vérifiables du programme (référendums sous de Gaulle, 27 000 lits supprimés, salaires des enseignants, répartition des aides de la PAC, loi SRU, APL, etc.). Toutes sont de type `constat` ou `prevision`, avec `document_statut: "ancien"`. Il n'y a pas de `budget-global` : le programme ne contient aucun chiffrage d'ensemble.
+- **Sources citées :** Lassalle ne cite aucune source pour ses chiffres. Toutes les `source_citee` sont donc à `null`.
+- **Chiffrages :** il n'y a pas de coût ni de financement chiffré. Les lignes b relèvent seulement des modes de financement ou de perte de recette non chiffrés :
+  - zones franches ;
+  - défiscalisation pour l'apprentissage ;
+  - garantie de l'État sur le prêt étudiant ;
+  - affectation des recettes du cannabis ;
+  - achat d'entreprises par la BPI ;
+  - appels d'offres à la place des crédits d'impôt ;
+  - aides pour les séjours scolaires ;
+  - aide de l'État aux TPE et PMI.
+  
+  Il y a aussi une source implicite : le régime local d'Alsace-Moselle, cité comme modèle pour la mesure 032.
+- **Non relevé :** je n'ai pas retenu les envolées d'opinion sur l'État symbole ni sur l'outre-mer, ni les formules du type « c'est insuffisant ».
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/6-divers/lassalle-resistons/p1: 33 affirmations, 9 chiffrages, 0 erreur(s)

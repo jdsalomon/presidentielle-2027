@@ -1,0 +1,49 @@
+{
+ "unite": "markovic-parti-animaliste/sante",
+ "a_examiner": [
+  {
+   "ref": "sante/couverture-remboursement",
+   "position": "Prise en charge totale d'un rendez-vous annuel chez un nutritionniste formé à la nutrition végétale (document antérieur)."
+  },
+  {
+   "ref": "sante/prevention",
+   "position": "Promeut l'activité physique pour tous, une semaine européenne contre la sédentarité et des campagnes de sensibilisation ; observatoire des morsures (documents antérieurs)."
+  },
+  {
+   "ref": "sante/alimentation",
+   "position": "Promeut la végétalisation : réduction de 50 % de la consommation de produits animaux d'ici 2029, repas végétaux au moins un jour sur deux en restauration collective, interdiction des nitrites et nitrates, étiquetage Score et campagnes d'information (documents antérieurs)."
+  },
+  {
+   "ref": "sante/pilotage-strategie",
+   "position": "Intègre un module de santé globale dans la formation des professionnels et les approches One Health, dont l'alimentation végétale, dans le programme européen de santé (documents antérieurs)."
+  },
+  {
+   "ref": "sante/sante-environnement",
+   "position": "Non-renouvellement du glyphosate, interdiction des PFAS dès 2026, interdiction des pesticides dans un km autour des zones habitées, réduction de 70 % des antimicrobiens en élevage (documents antérieurs)."
+  },
+  {
+   "ref": "sante/sante-travail",
+   "position": "Prévention des TMS et accidents du travail, cadences d'abattage réduites de moitié et rotation obligatoire des postes dans les abattoirs de plus de 50 salariés (documents antérieurs)."
+  },
+  {
+   "ref": "sante/formation-medecins",
+   "position": "Intègre à la formation des soignants des cours de nutrition végétale (5 % des heures du cursus) et un module sur la santé globale (documents antérieurs)."
+  },
+  {
+   "ref": "sante/pandemies-crises",
+   "position": "Appels à projets de recherche sur les maladies infectieuses émergentes et taxe sur les activités à haut risque pandémique (documents antérieurs)."
+  },
+  {
+   "ref": "sante/recherche-sante",
+   "position": "Appels à projets de recherche sur les maladies infectieuses émergentes et financement de la biosurveillance des métaux lourds dans l'alimentation (documents antérieurs)."
+  },
+  {
+   "ref": "sante/violences-enfance",
+   "position": "Formation continue des professionnels au dépistage de parents à risque, protection des auteurs de signalement, meilleur recueil de la parole des victimes et sensibilisation au lien entre violences envers animaux et violences intrafamiliales (documents antérieurs)."
+  },
+  {
+   "ref": "sante/sante-animale",
+   "position": "Garantit l'accès aux soins vétérinaires en cas de maltraitance animale (document antérieur)."
+  }
+ ]
+}

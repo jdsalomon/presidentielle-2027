@@ -1,0 +1,24 @@
+Les 10 mesures sont écrites dans `e01.jsonl` et le validateur final passe sans erreur (10/10, 0 erreur). Sept sont chiffrées, deux sont marquées inestimables (306 et 319), et 306 est aussi un doublon de 128.
+
+| Mesure | Fourchette (Md€/an) | Méthode et remarques |
+|---|---|---|
+| 007 EPR2 | 0,14 à 1,5 | Seul le prêt d'État bonifié compte, car EDF est hors administrations publiques. 1,5 Md€ vers 2035 d'après la Cour des comptes (novembre 2026), 137 M€ au budget 2027. |
+| 128 Contrats pour différence, −15 % sur la facture | 3,2 à 10,1 | Calcul : 15 % de la facture des ménages au tarif réglementé (bas), ou de la consommation totale à un prix moyen que j'ai supposé (haut). |
+| 129 Suppression des CEE électricité et de la CTA (part abonnement) | 2,6 à 4,8 | CTA : 0,6 à 1,3, déduit des chiffres de la CRE. CEE électricité : 2,0 à 3,5, d'après des hypothèses de part dans l'obligation. |
+| 241 Éolien en mer | 0,5 à 2,1 | Calcul sur la cible de 15 GW en 2035, avec un surcoût que j'ai supposé de 10 à 40 €/MWh. |
+| 243 Un million de pompes à chaleur | 0,4 à 0,8 | MaPrimeRénov' de 2 à 4 k€ en moyenne par pompe (hypothèse), lissée sur 5 ans. |
+| 244 Dividende climatique | 2,6 à 9,0 | Recettes du marché carbone ETS2 reversées aux ménages (7 à 9 Md€ pour la France, 37 % reversables directement). |
+| 288 Sanctuaires de fraîcheur | 0,1 à 0,4 | Part que j'ai supposée de 5 à 15 % des 2,3 Md€/an de besoins d'adaptation d'I4CE. |
+| 306 Contrats pour différence industriels | inestimable | Sous-ensemble de 128 (`doublon_de` = 128). |
+| 319 « Grands réseaux » | inestimable | Part publique non précisée. Les 100 Md€ d'investissements de RTE d'ici 2040 sont financés par le tarif d'acheminement, pas par l'État. |
+| 320 Plan État–grandes villes | 0,3 à 1,0 | Part que j'ai supposée de 15 à 45 % des 2,3 Md€/an d'I4CE. |
+
+Quelques limites à connaître :
+- **Confiance faible** pour 128, 129, 241, 243, 244, 288 et 320, et moyenne pour 007. Les parts et les prix unitaires sont des hypothèses écrites dans chaque ligne.
+- **Sources de presse** pour deux chiffres : les recettes ETS2 (Reporterre) et le détail de 1,3 Md€ pour l'éolien en mer en 2027 (Selectra).
+- **Cour des comptes (007)** : son chiffre de 1,5 Md€ vient de JeChange, car je n'ai pas trouvé la note sur ccomptes.fr. La source officielle citée est son rapport sur la filière EPR, qui ne porte que sur le fait qu'EDF ne peut plus financer seule les réacteurs.
+- **Chevauchements** : 128 et 129 se recouvrent (la baisse de facture de 129 fait partie des −15 % de 128), et le budget de 4,5 Md€/an que le candidat chiffre déjà (c004) peut recouper 007, 243, 288 et 320. Je n'ai rien déduit, mais chaque ligne le signale.
+
+TERMINÉ 10 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/villepin-la-france-humaniste/energie-climat: 10/10 mesures chiffrées, 0 erreur(s)

@@ -1,0 +1,19 @@
+Les 5 éléments « transports » de Glucksmann sont vérifiés et écrits dans `f01.jsonl`. Les 2 incohérences et omissions sont dans `f02.jsonl`. Le validateur final passe sans erreur.
+
+| Élément | Verdict | Remarque |
+|---|---|---|
+| a061 (100 à 200 € d'économies par mois) | invérifiable | L'Ademe indique une recharge trois fois moins chère et un entretien 40 % moins cher, mais aucun chiffre mensuel. |
+| c013 (financement du leasing et des pompes à chaleur) | invérifiable | Le livret ne rattache aucun montant à ces mesures. |
+| c014 (financement du Pass jeunes) | invérifiable | Le coût du Pass n'est pas donné. |
+| 023 (1 million de voitures en leasing social, 100 € par mois) | approximatif | Cela fait quatre fois le volume de l'édition 2025, soit 200 000 véhicules par an. Le loyer de 100 € est le bas de la fourchette 2025 (100 à 200 €). |
+| 361 (Pass à 1 € par jour) | approximatif | 1 € par jour fait 365 € par an, du même ordre que l'Imagine R francilien (392,30 € en 2025-2026). |
+
+- **Sources officielles non consultées :** les pages d'Île-de-France Mobilités et de la RATP ont refusé l'accès (403). Pour 361, le tarif Imagine R vient donc d'un site privé, et l'élément n'a pas de verdict « faux » ou « trompeur ».
+- **Aide par véhicule :** l'aide d'environ 7 400 € par voiture vient de la presse, sans texte officiel. J'ai écrit dans les fichiers qu'elle n'est pas vérifiée.
+- **Calcul indicatif :** avec cette aide, 1 million de véhicules coûteraient environ 7,4 Md€. Ce calcul est signalé comme tel dans les fichiers.
+- **Omission :** aucun coût n'est donné pour les mesures de transport dans les 200 Md€ annoncés.
+- **Incohérence :** le projet de 2025 ne chiffre aucun total et décrit trois piliers de financement. Le livret de 2026 annonce 200 Md€, dont 50 Md€ sur une seule année, sans reprendre ces piliers ni dire comment le reste est financé.
+
+TERMINÉ 5 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/glucksmann-place-publique-ps/transports: 5/5 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

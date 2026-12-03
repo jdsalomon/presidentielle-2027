@@ -1,0 +1,20 @@
+{
+ "examinees": [
+  "retailleau-les-republicains-015",
+  "retailleau-les-republicains-274",
+  "retailleau-les-republicains-284",
+  "retailleau-les-republicains-287",
+  "retailleau-les-republicains-288",
+  "retailleau-les-republicains-596",
+  "retailleau-les-republicains-597",
+  "retailleau-les-republicains-684"
+ ],
+ "partiels": [
+  {
+   "ref": "retailleau-les-republicains-597",
+   "couverture": "partielle",
+   "couvert": "L'enveloppe du pré-apprentissage obligatoire des décrocheurs : revenu d'engagement 0,8 Md€ au plus, sas 0,6 Md€, prime à l'embauche 0,8 Md€ au maximum.",
+   "non_couvert": "Le dossier numérique unique n'est pas chiffré. Ses lignes détaillées ne le comprennent pas. Il déclenche automatiquement les offres d'apprentissage, de formation ou de service, et garantit qu'aucun jeune ne reste plus de 45 jours sans solution après le brevet. Ni son développement ni son exploitation, ni le coût des offres que ce dossier déclenche pour tous les jeunes, ne sont donnés."
+  }
+ ]
+}

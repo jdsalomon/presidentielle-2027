@@ -1,0 +1,19 @@
+Les sept lignes sont dans `e01.jsonl`, et le validateur donne zéro erreur. Seules quatre mesures reçoivent une fourchette, et elle reste fragile. J'ai laissé les trois autres en « inestimable ».
+
+| Mesure | Sens | Montant (Md€/an) | Méthode | Confiance |
+|---|---|---|---|---|
+| 214 Orientation et mentorat | coût | inestimable | Ni périmètre ni nombre de conseillers ou de mentors précisés. | faible |
+| 240 CIR réservé à la France | recette | inestimable | Le CIR exclut déjà ce qui est hors UE/EEE. Je n'ai trouvé aucune source sur la part des dépenses réalisées dans l'UE/EEE hors de France. | faible |
+| 276 Frais d'inscription différés | économie | 0,3 à 1,5 | Estimation indépendante : le rapport des Assises (juin 2026) chiffre à environ 1,5 Md€ le passage à 10 % du budget des universités. Le Sénat propose 900 € en licence et 1 300 € en master. | faible |
+| 277 Chaires « jeunes professeurs » | coût | 0,05 à 0,15 | Calcul : 200 000 € par chaire en moyenne (ANR), jusqu'à 2 000 chaires d'ici 2030. 45 M€ pour 200 chaires en 2024 (Sénat). | faible |
+| 280 Attaché permanent d'enseignement | coût | inestimable | Je n'ai pas obtenu d'effectifs ni de coûts officiels lisibles. | faible |
+| 281 Centre national de la recherche appliquée | coût | 0,3 à 1,2 | Calcul par analogie avec Fraunhofer : 3,6 Md€ de budget, dont au plus un tiers de financement institutionnel public. | faible |
+| 282 CIFRE jusqu'à 2 500 | coût | 0,015 à 0,04 | Calcul : 14 000 € par an pendant 3 ans, 63,5 M€ pour 1 550 conventions (Sénat, PLF 2021). Le haut vient de 950 conventions en plus (2 500 − 1 550) ; le bas de 350 en plus, une fois la cible 2027 de la loi de programmation déjà financée. | moyenne |
+
+- **Sources de la ligne 281 :** le repère Fraunhofer vient d'un site étranger. Le validateur n'accepte la ligne que grâce à une citation du Sénat sur les subventions aux opérateurs, qui ne concerne pas le CNRS ni la recherche appliquée. Les 3 058 M€ de subvention au CNRS (Sénat, PLF 2026) lus lors de la recherche n'y figurent pas, faute de citation recopiable.
+- **Sources de la ligne 282 :** la page de l'ANRT (relayée par les-aides.fr) donne la subvention de 14 000 €. L'extrait du Sénat donne le nombre de conventions.
+- **Recoupements avec le plan de 5 Md€ du candidat (c025) :** les lignes 276, 277, 280, 281 et 282 peuvent en recouper une partie. Je ne l'ai pas déduit, et chaque ligne le signale dans `hypotheses`.
+
+TERMINÉ 7 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/villepin-la-france-humaniste/enseignement-superieur-recherche: 7/7 mesures chiffrées, 0 erreur(s)

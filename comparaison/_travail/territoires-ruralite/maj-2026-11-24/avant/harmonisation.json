@@ -1,0 +1,20 @@
+{
+ "fusions": [
+  {
+   "sujet": "echelons",
+   "valeurs": [
+    "Supprimer les régions, renforcer communes et départements",
+    "Supprimer les régions, commune et département"
+   ],
+   "valeur": "Supprimer les régions, commune et département"
+  },
+  {
+   "sujet": "medecins",
+   "valeurs": [
+    "Réguler l'installation et créer des centres de santé publics",
+    "Réguler l'installation et créer des centres de santé"
+   ],
+   "valeur": "Réguler l'installation et créer des centres de santé"
+  }
+ ]
+}

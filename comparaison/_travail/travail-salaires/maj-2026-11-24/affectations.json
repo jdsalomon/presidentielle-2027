@@ -1,0 +1,421 @@
+{
+ "nouveaux_sujets": [
+  {
+   "slug": "justice-prudhommale",
+   "question": "Quelle organisation de la justice du travail (prud'hommes) et quelle composition des juridictions ?",
+   "description": "Composition des conseils de prud'hommes, place des juges professionnels et des conseillers issus des organisations syndicales et patronales, règlement des litiges du travail."
+  },
+  {
+   "slug": "statut-artistes",
+   "question": "Quel statut social et quel revenu garanti pour les artistes et les professionnels de la création ?",
+   "description": "Statut des artistes et auteurs, portabilité des droits sociaux, reconnaissance du temps de création comme travail, revenu minimal garanti."
+  }
+ ],
+ "affectations": [
+  {
+   "id": "cazeneuve-la-convention-004",
+   "sujets": [
+    "fp-salaires"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-011",
+   "sujets": [
+    "egalite-fh"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-013",
+   "sujets": [
+    "egalite-fh"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-029",
+   "sujets": [
+    "penibilite-retraite"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-031",
+   "sujets": [
+    "penibilite-retraite",
+    "discriminations",
+    "emplois"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-032",
+   "sujets": [
+    "penibilite-retraite"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-070",
+   "sujets": [
+    "apprentissage-jeunes",
+    "formation"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-080",
+   "sujets": [
+    "emplois"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-083",
+   "sujets": [
+    "fp-salaires"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-096",
+   "sujets": [
+    "formation",
+    "chomage"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-097",
+   "sujets": [
+    "formation"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-098",
+   "sujets": [
+    "apprentissage-jeunes"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-099",
+   "sujets": [
+    "apprentissage-jeunes",
+    "precarite"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-100",
+   "sujets": [
+    "precarite",
+    "apprentissage-jeunes"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-127",
+   "sujets": [
+    "numerique-ia"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-130",
+   "sujets": [
+    "prix"
+   ]
+  },
+  {
+   "id": "attal-renaissance-205",
+   "sujets": [
+    "apprentissage-jeunes"
+   ]
+  },
+  {
+   "id": "attal-renaissance-224",
+   "sujets": [
+    "code-travail"
+   ]
+  },
+  {
+   "id": "philippe-horizons-260",
+   "sujets": [
+    "revenus-sociaux",
+    "handicap"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-024",
+   "sujets": [
+    "justice-prudhommale"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-038",
+   "sujets": [
+    "discriminations"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-039",
+   "sujets": [
+    "discriminations"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-058",
+   "sujets": [
+    "immigration"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-101",
+   "sujets": [
+    "statut-artistes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-115",
+   "sujets": [
+    "partage-valeur"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-116",
+   "sujets": [
+    "partage-valeur",
+    "hausse-salaires"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-117",
+   "sujets": [
+    "cotisations"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-124",
+   "sujets": [
+    "prix"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-126",
+   "sujets": [
+    "prix"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-128",
+   "sujets": [
+    "prix"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-135",
+   "sujets": []
+  },
+  {
+   "id": "villepin-la-france-humaniste-150",
+   "sujets": [
+    "conges"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-154",
+   "sujets": [
+    "emplois"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-170",
+   "sujets": [
+    "apprentissage-jeunes",
+    "emplois"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-175",
+   "sujets": [
+    "code-travail"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-176",
+   "sujets": [
+    "smic"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-177",
+   "sujets": [
+    "duree",
+    "code-travail"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-178",
+   "sujets": [
+    "democratie-entreprise"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-179",
+   "sujets": [
+    "democratie-entreprise"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-180",
+   "sujets": [
+    "sante-securite",
+    "penibilite-retraite",
+    "apprentissage-jeunes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-181",
+   "sujets": [
+    "sante-securite"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-182",
+   "sujets": [
+    "chomage",
+    "formation"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-184",
+   "sujets": [
+    "numerique-ia",
+    "democratie-entreprise"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-187",
+   "sujets": [
+    "penibilite-retraite"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-200",
+   "sujets": [
+    "emplois",
+    "cotisations"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-211",
+   "sujets": [
+    "democratie-entreprise",
+    "sante-securite"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-212",
+   "sujets": [
+    "partage-valeur"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-213",
+   "sujets": [
+    "apprentissage-jeunes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-214",
+   "sujets": [
+    "apprentissage-jeunes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-215",
+   "sujets": [
+    "sante-securite"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-216",
+   "sujets": [
+    "cotisations",
+    "sante-securite"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-219",
+   "sujets": [
+    "egalite-fh"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-225",
+   "sujets": [
+    "immigration",
+    "egalite-fh"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-244",
+   "sujets": [
+    "prix"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-247",
+   "sujets": [
+    "egalite-fh",
+    "hausse-salaires"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-251",
+   "sujets": [
+    "egalite-fh"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-252",
+   "sujets": [
+    "egalite-fh"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-255",
+   "sujets": [
+    "fp-salaires"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-278",
+   "sujets": [
+    "formation"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-279",
+   "sujets": [
+    "formation"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-280",
+   "sujets": [
+    "precarite",
+    "fp-salaires"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-305",
+   "sujets": [
+    "emplois",
+    "formation"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-309",
+   "sujets": [
+    "emplois",
+    "cotisations"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-315",
+   "sujets": [
+    "statut-artistes",
+    "revenus-sociaux"
+   ]
+  }
+ ]
+}

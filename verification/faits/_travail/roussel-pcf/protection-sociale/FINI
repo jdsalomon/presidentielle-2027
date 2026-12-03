@@ -1,0 +1,17 @@
+Les 29 éléments sont vérifiés et le validateur donne zéro erreur. Voici les points à connaître :
+
+- **Verdict `faux` (a241) :** la CSG ne représente pas « presque la moitié » de la branche maladie. Elle en représente environ 23 %, selon le rapport d'évaluation de la Sécurité sociale. Ce PDF était illisible pour l'outil. Le 23 % vient donc d'un résumé de recherche, et l'extrait recopié ne confirme que le total de 128 Md€ de CSG, ce qui est signalé dans la ligne.
+- **Sources non lues directement :** les PDF de la Cour des comptes et de la Drees, la page de l'ONU sur la Convention et le rapport de la CNCDH n'ont pas pu être lus. Les éléments a235, c019 et c020 reposent donc sur des comptes rendus ou des résumés, et la ligne le dit.
+- **Chiffres du candidat non retrouvés :** 5,5 millions de ménages (a151), 8 millions de personnes handicapées (a150), 8,5 % de discriminations multiples (a152), 31,7 et 2,2 Md€ de recettes de la branche autonomie (a233), seuil de 3,6 SMIC (a240).
+- **Évaluation indépendante manquante :** pour le prélèvement sur les revenus financiers (a243, c010), je n'ai trouvé aucune évaluation indépendante. Le calcul interne est juste (183 Md€ pour 59 Md€ à 10 %), mais l'assiette d'environ 591 Md€ n'est pas retrouvée dans les comptes nationaux.
+- **Quatre incohérences ou omissions dans f04 :**
+  - le statut de la CNSA est décrit de deux façons ;
+  - les seuils de SMIC ne correspondent à aucun texte consulté ;
+  - les montants de recettes 2024 diffèrent de ceux du Sénat ;
+  - le coût des mesures n'est pas chiffré.
+
+Fichiers produits dans `verification/faits/_travail/roussel-pcf/protection-sociale/` : `f01.jsonl` à `f04.jsonl`.
+
+TERMINÉ 29 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/roussel-pcf/protection-sociale: 29/29 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

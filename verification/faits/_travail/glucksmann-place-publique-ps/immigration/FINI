@@ -1,0 +1,10 @@
+J'ai vérifié l'élément a043 (immigration, Glucksmann). Le validateur ne signale aucune erreur sur les deux fichiers.
+
+- **a043 : verdict « approximatif ».** L'OIM compte au moins 2 185 morts ou disparus en Méditerranée en 2025 et environ 35 800 depuis 2014. Le constat de mortalité est donc étayé. Les chiffres annuels sont toutefois en baisse en 2025 par rapport à 2024. Le jugement « ni humaine, ni efficace » ne repose sur aucun indicateur que l'on puisse mesurer, et le texte n'en cite aucun.
+- **Incohérence ajoutée (a045 / a054).** Le projet de 2025 ne chiffre pas de total, alors que le livret de novembre 2026 affirme que chaque engagement sera financé (200 Md€ sur le quinquennat, 50 Md€ sur les hauts patrimoines). Aucun document examiné ne permet de rapprocher ces montants d'un budget d'ensemble. C'est une incohérence faible, que je n'ai pas appuyée sur une source externe.
+
+Fichiers : `f01.jsonl` (la ligne a043) et `f02.jsonl` (l'incohérence).
+
+TERMINÉ 1 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/glucksmann-place-publique-ps/immigration: 1/1 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

@@ -1,0 +1,31 @@
+Les 12 éléments sont vérifiés et le validateur final ne signale aucune erreur. Les lignes sont dans `f01.jsonl`, `f02.jsonl` et `f03.jsonl` (omissions), dans `verification/faits/_travail/melenchon-lfi/travail-salaires/`.
+
+| Verdict | Éléments |
+|---|---|
+| faux | a016 (pouvoir d'achat), a076 (17 chômeurs par emploi vacant), a089 (80 % des femmes) |
+| trompeur | a068 (deux crises inflationnistes), a088 (écart de 22 %) |
+| approximatif | a046, a067, a075, a079 |
+| invérifiable | a077, a212 |
+| surestime | a213 |
+
+- **a016 :** l'Insee donne -0,4 % en 2025 après +2,7 % en 2024, donc une seule baisse annuelle. Le chiffre annuel 2026 n'est pas publié, donc la seconde année de baisse n'est pas établie.
+- **a076 :** je calcule environ 5,7 chômeurs par emploi vacant (2,63 millions de chômeurs pour 458 000 emplois vacants). Les périmètres diffèrent, mais l'écart avec 17 est trop grand pour s'expliquer ainsi. La date de la cinquième semaine de congés payés n'a pas été vérifiée.
+- **a089 :** lue littéralement, la phrase est contredite : 23,2 % des femmes à temps partiel le sont faute de temps complet. Le chiffre de 80 % est proche de la part de femmes parmi les salariés à temps partiel (77,9 %).
+- **a088 :** le 22 % correspond au revenu salarial. À temps de travail identique, l'écart est de 14,0 %. Je n'ai pas retrouvé les 70 % de travailleurs pauvres.
+- **a079 :** la France a bien le taux d'incidence brut le plus élevé de l'UE selon Eurostat (3,61 pour 100 000 en 2024). Mais les 1 000 décès par an dépendent d'un périmètre non précisé : 764 décès par accident du travail en 2024, 1 297 en ajoutant trajet et maladies professionnelles.
+- **a077, a212 :** ce sont des jugements sans donnée mesurable, d'où `invérifiable`.
+- **a213 :** « des millions d'emplois » se compare à environ 350 000 emplois attribués par la Dares aux 35 heures, et à 2,6 millions de chômeurs.
+
+Deux omissions dans le budget d'ensemble, d'après le document de LFI :
+- **SMIC :** la hausse du SMIC à 1 700 € net, l'indexation des salaires et le blocage du prix du carburant n'ont aucune ligne de coût. Les 37,5 Md€ de « relance par les revenus » sont déjà épuisés par quatre lignes (17 + 8 + 3 + 9,5).
+- **Temps de travail :** aucun coût n'est chiffré pour la réduction du temps de travail dans les 81,7 Md€ de dépenses.
+
+Les chiffres de recettes et de dépenses (a009, a010) sont cohérents entre eux : 106,4 − 81,7 = 24,7 Md€, et 37,5 + 22,2 + 10 + 12 = 81,7 Md€.
+
+Limites de la vérification :
+- **Sources secondaires :** deux sources sont des sites tiers qui reprennent la Dares. Il s'agit de TPE Actu pour les 60 % de femmes au Smic et de Wikipédia pour les 350 000 emplois, car la page de la revue de l'IRES et celle d'Ouest-France étaient inaccessibles.
+- **SMIC net :** le montant de 1 477,93 € vient du tableau de service-public.gouv.fr. Je n'ai pas pu en confirmer la date de revalorisation.
+
+TERMINÉ 12 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/melenchon-lfi/travail-salaires: 12/12 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

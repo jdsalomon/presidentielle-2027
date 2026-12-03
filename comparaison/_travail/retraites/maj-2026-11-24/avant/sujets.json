@@ -1,0 +1,385 @@
+{
+ "theme": "retraites",
+ "mesures_lues": 199,
+ "ecartees": [
+  "ruffin-debout-001",
+  "ruffin-debout-140",
+  "ruffin-debout-469",
+  "ruffin-debout-528",
+  "tondelier-les-ecologistes-506",
+  "tondelier-les-ecologistes-508",
+  "becht-sans-etiquette-095",
+  "dupont-aignan-debout-la-france-175",
+  "retailleau-les-republicains-041",
+  "retailleau-les-republicains-086",
+  "collovati-le-peuple-francais-013",
+  "collovati-le-peuple-francais-065",
+  "egger-solution-democratique-034"
+ ],
+ "sujets": [
+  {
+   "slug": "age-legal",
+   "question": "Quel âge de départ à la retraite (âge légal, âge du taux plein) et quelle trajectoire pour y parvenir ?",
+   "description": "Âge d'ouverture des droits ou de départ, abrogation ou prolongation de la réforme de 2023, indexation sur l'espérance de vie, calendrier de mise en œuvre.",
+   "mesures": [
+    "kazib-revolution-permanente-006",
+    "kazib-revolution-permanente-007",
+    "melenchon-lfi-028",
+    "melenchon-lfi-029",
+    "glucksmann-place-publique-ps-149",
+    "glucksmann-place-publique-ps-152",
+    "roussel-pcf-001",
+    "roussel-pcf-330",
+    "ruffin-debout-022",
+    "tondelier-les-ecologistes-439",
+    "tondelier-les-ecologistes-440",
+    "attal-renaissance-027",
+    "attal-renaissance-057",
+    "becht-sans-etiquette-092",
+    "philippe-horizons-084",
+    "philippe-horizons-085",
+    "lisnard-nouvelle-energie-150",
+    "retailleau-les-republicains-022",
+    "retailleau-les-republicains-023",
+    "retailleau-les-republicains-539",
+    "retailleau-les-republicains-540",
+    "retailleau-les-republicains-541",
+    "retailleau-les-republicains-542",
+    "retailleau-les-republicains-543",
+    "retailleau-les-republicains-643",
+    "retailleau-les-republicains-661",
+    "retailleau-les-republicains-717",
+    "le-pen-rn-111",
+    "le-pen-rn-112",
+    "philippot-les-patriotes-034",
+    "collovati-le-peuple-francais-084",
+    "collovati-le-peuple-francais-085",
+    "lassalle-resistons-071",
+    "rohou-mei-023",
+    "tinland-republique-citoyenne-374"
+   ]
+  },
+  {
+   "slug": "duree-cotisation",
+   "question": "Quelle durée de cotisation (annuités ou trimestres) pour obtenir une pension à taux plein ?",
+   "description": "Nombre d'annuités ou de trimestres exigés, ou leur suppression au profit d'autres critères.",
+   "mesures": [
+    "kazib-revolution-permanente-006",
+    "kazib-revolution-permanente-007",
+    "melenchon-lfi-029",
+    "attal-renaissance-027",
+    "philippe-horizons-084",
+    "retailleau-les-republicains-540",
+    "retailleau-les-republicains-642",
+    "retailleau-les-republicains-643",
+    "le-pen-rn-111",
+    "le-pen-rn-112",
+    "collovati-le-peuple-francais-084",
+    "lassalle-resistons-071",
+    "rohou-mei-022"
+   ]
+  },
+  {
+   "slug": "penibilite-carrieres-longues",
+   "question": "Comment prendre en compte la pénibilité, les carrières longues et l'invalidité dans les conditions de départ ?",
+   "description": "Départs anticipés, critères de pénibilité, droits spécifiques par métier, carrières longues, inaptitude et handicap.",
+   "mesures": [
+    "kazib-revolution-permanente-007",
+    "kazib-revolution-permanente-053",
+    "kazib-revolution-permanente-054",
+    "melenchon-lfi-1207",
+    "melenchon-lfi-503",
+    "glucksmann-place-publique-ps-150",
+    "glucksmann-place-publique-ps-152",
+    "mikolajczak-equinoxe-195",
+    "roussel-pcf-329",
+    "ruffin-debout-011",
+    "tondelier-les-ecologistes-058",
+    "tondelier-les-ecologistes-440",
+    "tondelier-les-ecologistes-443",
+    "philippe-horizons-085",
+    "philippe-horizons-086",
+    "philippe-horizons-087",
+    "retailleau-les-republicains-660",
+    "retailleau-les-republicains-661",
+    "le-pen-rn-111",
+    "tinland-republique-citoyenne-374",
+    "villepin-la-france-humaniste-NON-DECLARE-010"
+   ]
+  },
+  {
+   "slug": "pension-minimale",
+   "question": "Quel niveau de pension minimale ou de minimum vieillesse garantir ?",
+   "description": "Minimum contributif, ASPA, plancher de pension au SMIC ou autre seuil, protection des petites pensions.",
+   "mesures": [
+    "kazib-revolution-permanente-049",
+    "melenchon-lfi-030",
+    "melenchon-lfi-1096",
+    "glucksmann-place-publique-ps-150",
+    "mikolajczak-equinoxe-002",
+    "roussel-pcf-327",
+    "roussel-pcf-332",
+    "tondelier-les-ecologistes-444",
+    "tondelier-les-ecologistes-445",
+    "attal-renaissance-035",
+    "becht-sans-etiquette-096",
+    "dupont-aignan-debout-la-france-319",
+    "lisnard-nouvelle-energie-151",
+    "retailleau-les-republicains-617",
+    "tinland-republique-citoyenne-202"
+   ]
+  },
+  {
+   "slug": "indexation-revalorisation",
+   "question": "Comment les pensions doivent-elles être indexées ou revalorisées ?",
+   "description": "Indexation sur l'inflation, les prix ou les salaires, revalorisations générales ou rattrapages du montant des pensions.",
+   "mesures": [
+    "arthaud-lutte-ouvriere-001",
+    "arthaud-lutte-ouvriere-002",
+    "labib-npa-revolutionnaires-003",
+    "labib-npa-revolutionnaires-004",
+    "melenchon-lfi-003",
+    "mikolajczak-equinoxe-002",
+    "roussel-pcf-326",
+    "roussel-pcf-332",
+    "tondelier-les-ecologistes-189",
+    "tondelier-les-ecologistes-445",
+    "philippe-horizons-220",
+    "dupont-aignan-debout-la-france-021",
+    "le-pen-rn-204",
+    "asselineau-upr-140",
+    "lassalle-resistons-113",
+    "tinland-republique-citoyenne-376",
+    "tinland-republique-citoyenne-378"
+   ]
+  },
+  {
+   "slug": "calcul-pension",
+   "question": "Selon quelles règles calculer le montant de la pension (taux de remplacement, décote, surcote, période de référence) ?",
+   "description": "Taux de remplacement, meilleures années, décote et majorations, mécanismes d'ajustement du montant de la pension.",
+   "mesures": [
+    "melenchon-lfi-340",
+    "roussel-pcf-325",
+    "roussel-pcf-326",
+    "becht-sans-etiquette-093",
+    "retailleau-les-republicains-022",
+    "retailleau-les-republicains-539",
+    "retailleau-les-republicains-640",
+    "branco-les-ruches-321",
+    "collovati-le-peuple-francais-085"
+   ]
+  },
+  {
+   "slug": "hautes-pensions-fiscalite",
+   "question": "Faut-il modifier la fiscalité et les prélèvements sur les pensions, ou plafonner les plus hautes ?",
+   "description": "Abattement fiscal de 10 %, CSG sur les pensions, exonérations, sous-indexation, baisse ou plafonnement des hautes pensions.",
+   "mesures": [
+    "glucksmann-place-publique-ps-131",
+    "mikolajczak-equinoxe-001",
+    "mikolajczak-equinoxe-003",
+    "mikolajczak-equinoxe-004",
+    "tondelier-les-ecologistes-182",
+    "tondelier-les-ecologistes-189",
+    "dupont-aignan-debout-la-france-059",
+    "dupont-aignan-debout-la-france-338",
+    "le-pen-rn-175",
+    "branco-les-ruches-323",
+    "rohou-mei-024",
+    "tinland-republique-citoyenne-189",
+    "tinland-republique-citoyenne-375"
+   ]
+  },
+  {
+   "slug": "capitalisation",
+   "question": "Quelle place donner à la capitalisation et à l'épargne retraite à côté de la répartition ?",
+   "description": "Création, extension ou refus d'un pilier de capitalisation, plans d'épargne retraite, dotations à la naissance, incitations fiscales, fléchage de l'épargne salariale.",
+   "mesures": [
+    "melenchon-lfi-337",
+    "roussel-pcf-331",
+    "tondelier-les-ecologistes-442",
+    "tondelier-les-ecologistes-450",
+    "attal-renaissance-067",
+    "attal-renaissance-068",
+    "attal-renaissance-118",
+    "becht-sans-etiquette-094",
+    "philippe-horizons-088",
+    "philippe-horizons-089",
+    "dupont-aignan-debout-la-france-017",
+    "lisnard-nouvelle-energie-152",
+    "retailleau-les-republicains-024",
+    "retailleau-les-republicains-025",
+    "retailleau-les-republicains-026",
+    "retailleau-les-republicains-167",
+    "retailleau-les-republicains-545",
+    "retailleau-les-republicains-607",
+    "retailleau-les-republicains-718",
+    "asselineau-upr-138",
+    "villepin-la-france-humaniste-NON-DECLARE-011"
+   ]
+  },
+  {
+   "slug": "systeme-points-repartition",
+   "question": "Quelle architecture pour le système de retraite : répartition, points ou comptes ?",
+   "description": "Maintien de la répartition, passage à un système par points, refus ou principe constitutionnel, simplification du calcul.",
+   "mesures": [
+    "roussel-pcf-331",
+    "tondelier-les-ecologistes-442",
+    "becht-sans-etiquette-092",
+    "lisnard-nouvelle-energie-152",
+    "asselineau-upr-137",
+    "lassalle-resistons-070",
+    "lassalle-resistons-072",
+    "rohou-mei-095",
+    "villepin-la-france-humaniste-NON-DECLARE-010"
+   ]
+  },
+  {
+   "slug": "regimes",
+   "question": "Faut-il aligner, fusionner ou supprimer certains régimes de retraite et leurs avantages spécifiques ?",
+   "description": "Convergence ou fermeture des régimes spéciaux, fusion des caisses, retraites des élus et responsables politiques.",
+   "mesures": [
+    "kazib-revolution-permanente-052",
+    "glucksmann-place-publique-ps-151",
+    "retailleau-les-republicains-027",
+    "retailleau-les-republicains-028",
+    "retailleau-les-republicains-541",
+    "branco-les-ruches-321",
+    "branco-les-ruches-722",
+    "collovati-le-peuple-francais-105",
+    "egger-solution-democratique-033",
+    "tinland-republique-citoyenne-189"
+   ]
+  },
+  {
+   "slug": "gouvernance",
+   "question": "Qui doit piloter et décider des évolutions du système de retraite ?",
+   "description": "Rôle des partenaires sociaux, agence ou haut conseil, référendum, consultation, règle d'équilibre, méthode de réforme.",
+   "mesures": [
+    "glucksmann-place-publique-ps-153",
+    "tondelier-les-ecologistes-441",
+    "philippe-horizons-090",
+    "lisnard-nouvelle-energie-153",
+    "retailleau-les-republicains-545",
+    "asselineau-upr-139",
+    "egger-solution-democratique-032",
+    "lassalle-resistons-112",
+    "villepin-la-france-humaniste-NON-DECLARE-005",
+    "villepin-la-france-humaniste-NON-DECLARE-010"
+   ]
+  },
+  {
+   "slug": "financement",
+   "question": "Comment financer les retraites et assurer l'équilibre du système ?",
+   "description": "Cotisations, impôts, exonérations, nouvelles ressources, nombre de cotisants, équilibre financier et lutte contre la fraude.",
+   "mesures": [
+    "kazib-revolution-permanente-051",
+    "melenchon-lfi-337",
+    "melenchon-lfi-338",
+    "glucksmann-place-publique-ps-151",
+    "glucksmann-place-publique-ps-154",
+    "roussel-pcf-333",
+    "tondelier-les-ecologistes-441",
+    "tondelier-les-ecologistes-446",
+    "tondelier-les-ecologistes-447",
+    "tondelier-les-ecologistes-448",
+    "becht-sans-etiquette-093",
+    "philippe-horizons-090",
+    "dupont-aignan-debout-la-france-036",
+    "branco-les-ruches-322",
+    "legendre-a-nous-maintenant-007",
+    "legendre-a-nous-maintenant-044",
+    "rohou-mei-022",
+    "rohou-mei-025"
+   ]
+  },
+  {
+   "slug": "emploi-seniors-cumul",
+   "question": "Comment favoriser l'emploi des seniors, la retraite progressive et le cumul emploi-retraite ?",
+   "description": "Exonérations de cotisations des seniors, cumul emploi-retraite, retraite progressive, travail au-delà de l'âge de départ.",
+   "mesures": [
+    "glucksmann-place-publique-ps-154",
+    "attal-renaissance-027",
+    "becht-sans-etiquette-120",
+    "philippe-horizons-091",
+    "dupont-aignan-debout-la-france-022",
+    "lisnard-nouvelle-energie-014",
+    "retailleau-les-republicains-087",
+    "retailleau-les-republicains-088",
+    "retailleau-les-republicains-640",
+    "retailleau-les-republicains-641",
+    "retailleau-les-republicains-642",
+    "le-pen-rn-004",
+    "collovati-le-peuple-francais-087",
+    "rohou-mei-023"
+   ]
+  },
+  {
+   "slug": "validation-trimestres",
+   "question": "Quelles périodes et activités doivent ouvrir des droits ou valider des trimestres ?",
+   "description": "Études, stages, chômage, minima sociaux, maladie, bénévolat, mandats d'élu, engagement, carrières hachées ou incomplètes.",
+   "mesures": [
+    "kazib-revolution-permanente-050",
+    "melenchon-lfi-1117",
+    "melenchon-lfi-336",
+    "melenchon-lfi-350",
+    "glucksmann-place-publique-ps-150",
+    "roussel-pcf-328",
+    "ruffin-debout-076",
+    "tondelier-les-ecologistes-058",
+    "becht-sans-etiquette-070",
+    "becht-sans-etiquette-233",
+    "dupont-aignan-debout-la-france-266",
+    "dupont-aignan-debout-la-france-440",
+    "collovati-le-peuple-francais-051",
+    "collovati-le-peuple-francais-086",
+    "lassalle-resistons-073"
+   ]
+  },
+  {
+   "slug": "droits-familiaux",
+   "question": "Quels droits familiaux et conjugaux (réversion, majorations) maintenir ou unifier ?",
+   "description": "Pensions de réversion, majorations pour enfants, droits conjugaux, règles de remariage.",
+   "mesures": [
+    "tondelier-les-ecologistes-451",
+    "dupont-aignan-debout-la-france-362",
+    "lisnard-nouvelle-energie-273",
+    "tinland-republique-citoyenne-377"
+   ]
+  },
+  {
+   "slug": "retraites-etranger",
+   "question": "Quelles règles pour les retraites des expatriés, des étrangers et des pensions versées à l'étranger ?",
+   "description": "Droits des Français de l'étranger, conditions de résidence ou de cotisation pour percevoir une pension, contrôle des versements.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-245",
+    "dupont-aignan-debout-la-france-246",
+    "dupont-aignan-debout-la-france-247",
+    "dupont-aignan-debout-la-france-248",
+    "dupont-aignan-debout-la-france-249",
+    "retailleau-les-republicains-617",
+    "retailleau-les-republicains-620",
+    "collovati-le-peuple-francais-014",
+    "collovati-le-peuple-francais-088"
+   ]
+  },
+  {
+   "slug": "retraite-agricole",
+   "question": "Comment améliorer la retraite des agriculteurs ?",
+   "description": "Réforme ou alignement des régimes agricoles, statut garantissant une retraite digne aux agriculteurs.",
+   "mesures": [
+    "melenchon-lfi-201",
+    "ruffin-debout-121",
+    "dupont-aignan-debout-la-france-319"
+   ]
+  },
+  {
+   "slug": "investissement-fonds",
+   "question": "Selon quels critères les fonds de retraite doivent-ils investir ?",
+   "description": "Investissements responsables, exclusion des secteurs polluants ou fossiles pour le Fonds de réserve et les caisses.",
+   "mesures": [
+    "melenchon-lfi-339",
+    "tondelier-les-ecologistes-449"
+   ]
+  }
+ ]
+}

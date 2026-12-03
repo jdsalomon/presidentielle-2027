@@ -1,0 +1,137 @@
+{
+ "unite": "tondelier-les-ecologistes/numerique-ia",
+ "a_examiner": [
+  {
+   "ref": "numerique-ia/ia-regulation",
+   "position": "Marquage obligatoire des contenus IA, comités d'éthique, IA Act II avec droit au retrait, traçabilité des données d'entraînement, règlement sur la sobriété et responsabilité humaine dans le militaire."
+  },
+  {
+   "ref": "numerique-ia/education-numerique",
+   "position": "Refonde l'éducation scientifique et numérique : esprit critique, sobriété des données, code et plateformes éducatives ouvertes."
+  },
+  {
+   "ref": "numerique-ia/industrie-numerique",
+   "position": "Soutient un CHIPS Act 2 pour les semi-conducteurs en Europe avec une puce IA européenne."
+  },
+  {
+   "ref": "numerique-ia/taxation-numerique",
+   "position": "Relève la taxe sur les services numériques de 3 à 5 % avec un seuil abaissé à 5 Md€ de chiffre d'affaires, et taxe les grandes entreprises technologiques au niveau européen."
+  },
+  {
+   "ref": "numerique-ia/surveillance",
+   "position": "Applique strictement l'interdiction de la reconnaissance faciale en temps réel, supprime les fichiers attentatoires aux libertés et encadre la vidéosurveillance."
+  },
+  {
+   "ref": "numerique-ia/dematerialisation",
+   "position": "Garantit des guichets physiques, un droit opposable à la non-connexion administrative, un écosystème numérique unifié et l'accès de tous au numérique."
+  },
+  {
+   "ref": "numerique-ia/souverainete-cloud",
+   "position": "Héberge les données sensibles sur des data centers en France détenus et gérés par des acteurs européens, avec clouds industriels sécurisés et contrôle démocratique d'EuroHPC."
+  },
+  {
+   "ref": "numerique-ia/ia-services-publics",
+   "position": "Priorise open source et IA souveraines, en vérifiant qu'elles améliorent le service et les conditions de travail, avec dialogue social technologique."
+  },
+  {
+   "ref": "numerique-ia/cyber",
+   "position": "Augmente les moyens contre la cybercriminalité et de l'ANSSI, crée des pôles cyber dans les grandes juridictions et une stratégie de résilience à la guerre hybride."
+  },
+  {
+   "ref": "numerique-ia/defense-numerique",
+   "position": "Refuse l'autonomie technologique dans la guerre (responsabilité humaine des systèmes IA), développe une résilience à la guerre hybride et s'oppose aux méga-constellations."
+  },
+  {
+   "ref": "numerique-ia/acces-internet",
+   "position": "Fournit aux personnes en grande précarité un accès gratuit ou très abordable à Internet et du matériel reconditionné, avec formations et feuilles de route locales pour les 16 millions de personnes éloignées du numérique ; propose aussi un internet contrôlé en détention."
+  },
+  {
+   "ref": "numerique-ia/logiciels-libres",
+   "position": "Généralise le libre en « open source first » dans les appels d'offres et priorise open source et IA souveraines dans les services publics."
+  },
+  {
+   "ref": "numerique-ia/ecrans-mineurs",
+   "position": "Recommande l'interdiction des écrans avant trois ans, les interdit à l'école avant six ans, interdit la publicité aux enfants et les loot boxes."
+  },
+  {
+   "ref": "numerique-ia/criminalite-en-ligne",
+   "position": "Crée des pôles cyber dans les juridictions, lutte contre les arnaques en ligne, la propagande jihadiste et le trafic de stupéfiants sur les réseaux, avec obligations accrues pour les plateformes."
+  },
+  {
+   "ref": "numerique-ia/ia-travail",
+   "position": "Instaure un droit social numérique (déconnexion, transparence algorithmique, non-surveillance), présomption de salariat des plateformes et avis conforme du CSE avant tout déploiement d'IA."
+  },
+  {
+   "ref": "numerique-ia/reg-plateformes",
+   "position": "Étend le statut d'éditeur aux grandes plateformes, impose neutralité algorithmique, modération renforcée avec amendes durcies, ARCOM indépendante et dotée de pouvoirs, et quadruple les moyens européens d'application du DSA."
+  },
+  {
+   "ref": "numerique-ia/datacenters",
+   "position": "Supprime le label « projet d'intérêt national majeur », rétablit la CNDP, planifie la consommation électrique et fixe des seuils maximums conditionnant les permis."
+  },
+  {
+   "ref": "numerique-ia/open-data",
+   "position": "Promeut l'ouverture intégrale des données publiques en formats utilisables et non commercialisables, sous licences creative commons."
+  },
+  {
+   "ref": "numerique-ia/donnees-perso",
+   "position": "Loi sur les libertés numériques (portabilité, interdiction du ciblage comportemental), interdiction des courtiers de données en Europe et droit à la mort numérique simplifié."
+  },
+  {
+   "ref": "numerique-ia/plateformes-commerce",
+   "position": "Aligne les locations courtes sur les obligations hôtelières, limite les licences en zones tendues et met fin au dumping fiscal et environnemental de l'e-commerce."
+  },
+  {
+   "ref": "numerique-ia/europe-numerique",
+   "position": "IA Act II, quadruplement des moyens de la Commission pour appliquer DSA, DMA et RGPD, et CHIPS Act 2 avec puce IA européenne."
+  },
+  {
+   "ref": "numerique-ia/ia-droit-auteur",
+   "position": "Rémunère les œuvres utilisées pour entraîner les IA, accorde aux artistes un droit d'opposition et crée une licence permettant au chercheur de fixer l'usage de ses recherches."
+  },
+  {
+   "ref": "numerique-ia/publicite",
+   "position": "Encadre strictement la publicité (ARCOM, influenceurs), interdit celle des produits fossiles ou malsains, les écrans publicitaires numériques et la publicité aux enfants."
+  },
+  {
+   "ref": "numerique-ia/culture-numerique",
+   "position": "Étend la taxe CNC aux plateformes de streaming, impose quotas et responsabilités de diffuseur, droits voisins pour les médias, et encadre les jeux vidéo (jouabilité, crunch, loot boxes, e-sport)."
+  },
+  {
+   "ref": "numerique-ia/travail-plateformes",
+   "position": "Transpose la directive sur la présomption de salariat des travailleurs de plateformes."
+  },
+  {
+   "ref": "numerique-ia/prestations-algos",
+   "position": "Automatise le versement des aides sociales contre le non-recours, avec protection face aux indus."
+  },
+  {
+   "ref": "numerique-ia/justice-numerique",
+   "position": "Développe les moyens numériques de la Justice pour faciliter les recours en ligne, avec revalorisation des métiers."
+  },
+  {
+   "ref": "numerique-ia/recherche-open-access",
+   "position": "Développe l'open access et crée une licence permettant au chercheur de fixer les conditions d'usage de ses recherches."
+  },
+  {
+   "ref": "numerique-ia/telecoms",
+   "position": "Renforce les attributions de l'ARCEP pour viser l'intérêt général, avec devoir d'alerte environnemental."
+  },
+  {
+   "ref": "numerique-ia/monnaie-crypto",
+   "position": "Soutient l'euro numérique sans opérateurs extra-européens, encadre fintech et crypto (avoirs limités à 20 000 €) et lutte contre blanchiment et circuits clandestins."
+  },
+  {
+   "ref": "numerique-ia/algo-orientation",
+   "position": "Remplace ParcourSup et MonMaster par une plateforme d'orientation sans lettres de motivation ni mention du lycée, avec algorithmes publiés."
+  },
+  {
+   "ref": "numerique-ia/ecologie-numerique",
+   "position": "Écoconception obligatoire, interdiction de l'obsolescence logicielle, durées minimales de mises à jour (10 ans téléphones, 15 ans ordinateurs), low tech, garantie à 10 ans et règlement européen de sobriété."
+  },
+  {
+   "ref": "numerique-ia/teletravail",
+   "position": "Instaure un droit opposable à la déconnexion et de non-surveillance en télétravail, avec sanctions, et rend obligatoire une charte de télétravail négociée."
+  }
+ ]
+}

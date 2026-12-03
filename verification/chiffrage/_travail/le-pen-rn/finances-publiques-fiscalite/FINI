@@ -1,0 +1,25 @@
+J'ai chiffré les 8 mesures dans `e01.jsonl`, et le validateur sort à 0 erreur. Je l'ai lancé une seule fois, en version complète, sans passer par `--partiel`, puisqu'il n'y avait qu'un fichier.
+
+| Réf. | Mesure | Estimation (Md€/an) | Méthode | Confiance |
+|---|---|---|---|---|
+| 055 | Impôts sur l'héritage direct supprimés pour les familles modestes et les classes moyennes | perte de recettes de 2 à 6 | calcul | faible |
+| 056 | Donations exonérées jusqu'à 100 000 € par descendant tous les 10 ans | perte de recettes de 1 à 2,5 | calcul | faible |
+| 076 | Impôts de production au niveau moyen européen | perte de recettes de 20 à 42 | calcul | faible |
+| 091 | Impôt sur le revenu supprimé pour les moins de 30 ans | perte de recettes de 2 à 3,7 | estimation indépendante (Institut Montaigne) | moyenne |
+| 095 | Fiscalité supprimée sur les transmissions de TPE/PME/ETI après 10 ans de détention | perte de recettes de 1,3 à 3,5 | calcul | faible |
+| 114 | Plan de baisse de la dépense publique (prélèvements obligatoires de 46 à 40 % du PIB) | économie de 170 à 255 | calcul, objectif d'ensemble, non additionné | faible |
+| 120 | Ministère de la lutte contre les fraudes | coût de 0,01 à 0,15 | calcul | faible |
+| 127 | Taxe de 33 % sur les profits exceptionnels en cas de crise | recette de 0,3 à 15,7, pour une année de crise seulement | estimation indépendante | faible |
+
+Quelques points à connaître avant de reprendre ces chiffres :
+- **Seuils inventés (055).** Le programme ne définit pas de seuil d'exonération. J'ai supposé un seuil de 300 000 € à 1 M€ par héritier. Je n'ai pas pu relire le rapport de la Cour des comptes pour la répartition par tranche, donc la fourchette n'est qu'un ordre de grandeur.
+- **Chiffrages du candidat déjà comptés.** Pour 076, j'ai retranché les 16,2 Md€ déjà chiffrés (CFE, CVAE, C3S). Pour 095, j'ai retranché les 0,5 Md€ déjà chiffrés pour le Dutreil.
+- **Dutreil (095).** Le chiffre de 5,5 Md€ vient de la Cour des comptes, et l'administration le conteste (0,8 Md€ au PLF 2025). L'extension à l'agriculture et aux secteurs critiques est une hypothèse de ma part, sans donnée officielle.
+- **Moins de 30 ans (091).** Les chiffrages de l'Institut Montaigne datent de 2022 et ne sont pas actualisés.
+- **Ministère des fraudes (120).** Les effectifs et le coût moyen par agent sont mes hypothèses. L'extrait sourcé ne porte que sur la baisse de 19 % des effectifs de contrôle fiscal. Je n'ai trouvé aucun chiffre sur le coût d'un ministère.
+- **Taxe sur les profits exceptionnels (127).** Elle est conditionnelle à une crise, donc le rendement est nul en année normale. L'écart entre bas et haut vient de la définition de l'assiette, ici l'énergie seule ou tous les secteurs. Le haut vient du rapport de l'Assemblée n° 807, qui cite l'Institut des politiques publiques. Je n'ai pas lu sa phrase en entier.
+- **Dates des pages (Fipeco, IFRAP).** Je n'ai pas pu relever la date exacte de publication. J'ai mis « 2025 » dans le champ `date`.
+
+TERMINÉ 8 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/le-pen-rn/finances-publiques-fiscalite: 8/8 mesures chiffrées, 0 erreur(s)

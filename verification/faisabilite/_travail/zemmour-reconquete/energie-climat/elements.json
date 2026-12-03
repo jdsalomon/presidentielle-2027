@@ -1,0 +1,13 @@
+{
+ "unite": "zemmour-reconquete/energie-climat",
+ "a_examiner": [
+  {
+   "ref": "energie-climat/eolien-solaire",
+   "position": "Fin du soutien public aux renouvelables intermittentes (8 Md€ par an)."
+  },
+  {
+   "ref": "energie-climat/financement-transition",
+   "position": "Suppression de l'Ademe (3,4 Md€ par an)."
+  }
+ ]
+}

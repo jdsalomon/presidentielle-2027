@@ -1,0 +1,26 @@
+Les 9 éléments sont vérifiés et le validateur passe sans erreur. J'ai écrit `f01.jsonl` (les 9 lignes) et `f02.jsonl` (2 incohérences ou omissions).
+
+Verdicts :
+- **Exact (2) :** a048 (femmes, écarts et violences) et a090 (3 Md€ demandés par la Fondation des femmes).
+- **Approximatif (4) :**
+  - a047 : l'Insee compte environ 23 % d'immigrés et de descendants, pas un tiers.
+  - a085 : le rang actuel de la France, 15e, est confirmé, mais pas son rang 2017.
+  - a094 : la source citée est générique et le Défenseur des droits n'est pas une association.
+  - a226 : des cas locaux sont documentés, sans statistique nationale.
+- **Invérifiable (3) :** a092 et 451 (le milliard pour le plan antiraciste, sans estimation indépendante), et c021.
+
+Pour c021, je n'ai pas pu ouvrir le baromètre 2023 de l'Observatoire : le PDF était illisible ou trop volumineux. La recherche indique 27 % de victimes, contre « un sur quatre » dans le programme.
+
+Limites de la vérification :
+- Les pages du ministère de l'Intérieur (SSMSI) ont renvoyé une erreur 403. Les chiffres de violences conjugales et anti-LGBT+ viennent donc de la recherche, et la ligne le précise.
+- Les discriminations au travail et au logement (a047) et l'accès aux services publics (a094) n'ont pas été vérifiés sur une source ouverte.
+
+Le dernier fichier contient :
+- **Omission :** le milliard pour le plan antiraciste n'apparaît pas dans le document de chiffrage d'octobre 2026, d'après ma recherche sur « racisme » dans ce document.
+- **Incohérence :** le livre alloue « les 3 milliards » aux violences sexistes et sexuelles, alors que le document de chiffrage les présente comme un total dont 2,6 Md€ supplémentaires.
+
+Le total du chiffrage d'ensemble (a009, a010) est cohérent : 106,4 − 81,7 = 24,7.
+
+TERMINÉ 9 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/melenchon-lfi/egalite-droits-libertes: 9/9 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

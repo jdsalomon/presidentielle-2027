@@ -1,0 +1,13 @@
+{
+ "unite": "polony-nous-sommes-la-france/energie-climat",
+ "a_examiner": [
+  {
+   "ref": "energie-climat/mix-sortie-fossiles",
+   "position": "Produire son énergie d'ici dix ans."
+  },
+  {
+   "ref": "energie-climat/industrie-relocalisation",
+   "position": "Redonner à la France sa puissance industrielle d'ici dix ans."
+  }
+ ]
+}

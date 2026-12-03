@@ -1,0 +1,11 @@
+Les deux éléments sont vérifiés et la validation finale ne signale aucune erreur. Les lignes sont dans `f01.jsonl`, et l'omission que j'ai relevée est dans `f02.jsonl`.
+
+- **roussel-pcf-a019 (« Des usines ferment, les services publics reculent ») : approximatif.**
+  - Côté usines, Trendeo compte en 2025 un solde net de -63 sites industriels, le plus bas depuis 2013. C'est une source privée, pas une source officielle.
+  - Côté services publics, aucun indicateur global ne montre un recul. Les dépenses des administrations publiques atteignent 57,3 % du PIB en 2025 (Insee), en hausse de 2,5 % en valeur. Un recul sur certains services ou territoires n'est pas exclu, mais je ne l'ai pas mesuré.
+- **roussel-pcf-c065 (financer « à hauteur des besoins ») : invérifiable.** Le texte ne donne ni montant ni définition des « besoins », donc je ne peux établir aucun ordre de grandeur. Je n'ai trouvé aucun chiffrage indépendant de ce volet.
+- **Omission signalée (liée à c065 et a072).** Le « développement massif » des services publics n'est chiffré nulle part parmi les éléments examinés, alors que le volet scolaire du Plan Jeunesse l'est (8,5 Md€ par an). Je n'ai pas vérifié a072, comme demandé.
+
+TERMINÉ 2 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/roussel-pcf/etat-services-publics: 2/2 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

@@ -1,0 +1,12 @@
+L'élément a197 est jugé `approximatif`. Le validateur ne signale aucune erreur.
+
+- **Part des dépenses publiques :** « moins d'un dixième » se confirme. La défense (54 Md€) et l'ordre et la sécurité publics (52 Md€) pèsent environ 6,3 % des 1 672 Md€ de dépenses publiques de 2024 (Insee Première 2093). Avec la diplomatie, on arrive à environ 7 %.
+- **Part du budget de l'État :** « un cinquième » est arrondi à la baisse. La loi de finances 2026 donne Défense 66,48 Md€, Sécurités 25,84 Md€, Justice 12,97 Md€ et Action extérieure 3,45 Md€. Cela fait environ 108,7 Md€ sur 448,29 Md€ de crédits des missions, soit environ 24 %, donc plutôt un quart.
+- **Limite de la source budgétaire :** je n'ai pas consulté le document budgétaire officiel. Les montants des missions viennent d'un site agrégateur qui reprend la loi de finances 2026, et je l'ai écrit dans l'explication.
+- **Incohérence relevée :** j'ai classé une omission entre a197 et a252. La page demande de remettre à niveau les moyens de la police et de la justice sans les chiffrer. Elle annonce par ailleurs 200 Md€ d'économies sans détail, donc on ne sait pas si ces dépenses y sont comptées.
+
+Les lignes sont dans `f01.jsonl` et `f02.jsonl`, sous `verification/faits/_travail/lisnard-nouvelle-energie/defense/`.
+
+TERMINÉ 1 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/lisnard-nouvelle-energie/defense: 1/1 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

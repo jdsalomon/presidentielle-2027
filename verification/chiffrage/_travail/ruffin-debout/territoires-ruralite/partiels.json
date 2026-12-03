@@ -1,0 +1,14 @@
+{
+ "examinees": [
+  "ruffin-debout-079",
+  "ruffin-debout-172"
+ ],
+ "partiels": [
+  {
+   "ref": "ruffin-debout-172",
+   "couverture": "partielle",
+   "couvert": "Les chiffrages rattachés portent sur la rénovation des bâtiments. Le premier est 1,5 Md€ par an supplémentaires, pour un soutien moyen de 40 % de l'État à la rénovation énergétique des bâtiments des collectivités et du médico-social (besoin d'environ 4 Md€/an). Le second est l'annexe 2, soit 1,6 Md€ en 2027 et 2,4 Md€ par an en moyenne sur 5 ans pour la rénovation et l'adaptation des bâtiments publics.",
+   "non_couvert": "Le chiffrage propre de la dotation « reconstruction écologique » : aucun montant n'est donné pour elle. Restent à chiffrer le cofinancement de la végétalisation et de l'ombrage des espaces publics, et l'ingénierie mise à disposition des collectivités, notamment les plus petites. Ces postes ne figurent pas dans les lignes détaillées de rénovation énergétique des bâtiments."
+  }
+ ]
+}

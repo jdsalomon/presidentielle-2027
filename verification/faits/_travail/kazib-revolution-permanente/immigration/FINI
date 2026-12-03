@@ -1,0 +1,10 @@
+Les deux éléments sont vérifiés et le validateur ne signale aucune erreur. Les lignes sont dans `f01.jsonl`.
+
+- **a056 (« quelques dizaines de milliers de réfugiés ») : `faux`.** Eurostat compte 669 400 primo-demandeurs d'asile dans l'UE en 2025 et 912 400 en 2024. Le pic de 2015 est à 1 216 860 demandeurs. Le chiffre de 2022, année du programme, n'est pas dans les pages consultées. La capacité de l'UE à absorber ces arrivées est un jugement que les données ne tranchent pas : seul l'ordre de grandeur est contredit.
+- **a057 (« on ne part que contraint et forcé »): `invérifiable`.** Les pages du HCR (unhcr.org, ReliefWeb, PDF du rapport) ont toutes renvoyé une erreur 403, donc je n'ai pas pu recopier d'extrait. Les chiffres du HCR, issus de la recherche web seulement, portent de toute façon sur les déplacements forcés, pas sur l'ensemble des migrations. La ligne a donc une liste de sources vide.
+
+Je n'ai trouvé aucune incohérence ni omission à signaler. Je n'ai lu que les deux passages de la page 46, ce qui ne suffit pas pour comparer ce programme à un chiffrage d'ensemble.
+
+TERMINÉ 2 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/kazib-revolution-permanente/immigration: 2/2 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

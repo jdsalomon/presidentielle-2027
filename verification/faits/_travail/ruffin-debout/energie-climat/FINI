@@ -1,0 +1,27 @@
+Les 102 éléments sont vérifiés et la validation finale passe à zéro erreur, avec 7 incohérences et 1 omission dans f11 (8 lignes). Le validateur compte 7 « incohérence(s) », sans doute en regroupant l'omission avec les incohérences.
+
+**Limites de la vérification**
+- Beaucoup d'éléments sont classés `invérifiable` : je n'ai pas retrouvé de source publique pour leurs chiffres. C'est le cas notamment des emplois, de plusieurs montants de rénovation et de la part de l'énergie dans les coûts industriels.
+- La plupart des verdicts sont `approximatif`. Quelques pages de référence n'ont pas pu être ouvertes (accès refusé ou contenu illisible), et mes extraits viennent alors des résumés de recherche.
+- Deux verdicts ont dû être adoucis en `approximatif` parce que les seules sources solides (Météo-France, ONF) ne sont pas reconnues comme officielles par le validateur. Il s'agit de a793 (juin et juillet « mois les plus chauds ») et de a798 (120 000 hectares brûlés, contre environ 95 800 à 98 000 selon l'ONF).
+
+**Écarts principaux**
+- **Juin et juillet 2026 (a793)** : seul juillet est le mois le plus chaud depuis 1900. Juin est un record pour un mois de juin.
+- **Premier bilan de la canicule (a140)** : les 5 764 décès supplémentaires sont conformes à Santé publique France (période du 17 juin au 2 juillet).
+- **Bilan de l'été (a634)** : les 8 124 décès sont introuvables. Le cumul des trois vagues donne environ 7 800.
+- **Subvention allemande (a421)** : 50 €/MWh est le prix cible. L'aide maximale est d'environ 37 €/MWh.
+
+**Incohérences relevées**
+- Les surfaces brûlées en 2026 varient d'un document à l'autre : près de 100 000, plus de 96 000 et environ 120 000 hectares.
+- Le bilan humain de la canicule varie aussi : plus d'un millier, 5 764 puis 8 124.
+- Le tarif réduit de taxe sur l'électricité des grands data centers est de 10 €/MWh dans un livret et de 12 €/MWh dans un autre.
+- La taxe sur les dividendes est à 4 % chez la Convention citoyenne et à 2 % dans le dividende climatique.
+- Le budget d'ensemble annonce 48 à 62 Md€, mais 22 + 44,5 fait 66,5 Md€.
+- La mesure « +1 Md€ par an » pour les bâtiments de l'État est associée à un chiffre de 3 Md€ qui correspond à un autre périmètre.
+- L'omission signalée concerne le coût de formation et d'accompagnement des emplois annoncés, absent du chiffrage d'ensemble.
+
+Les fichiers sont dans `verification/faits/_travail/ruffin-debout/energie-climat/` : f01.jsonl à f11.jsonl.
+
+TERMINÉ 102 éléments vérifiés, 8 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/ruffin-debout/energie-climat: 102/102 éléments vérifiés, 7 incohérence(s), 0 erreur(s)

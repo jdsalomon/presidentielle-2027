@@ -1,0 +1,113 @@
+{
+ "unite": "ruffin-debout/entreprises-industrie",
+ "a_examiner": [
+  {
+   "ref": "entreprises-industrie/reindustrialisation",
+   "position": "Plan « 100 produits » à relocaliser, éolien, électrification des fours verriers, aides ciblées contre la concurrence déloyale et fabrication locale exigée dans les renouvelables."
+  },
+  {
+   "ref": "entreprises-industrie/protectionnisme-douanes",
+   "position": "Protections aux frontières, quotas et barrières douanières ciblés sur 100 produits stratégiques, prix planchers à l'import, contrôle du MACF et renforcement de la DGCCRF et des douanes, sanctions dissuasives."
+  },
+  {
+   "ref": "entreprises-industrie/financement-epargne",
+   "position": "Fonds propres patients pour ETI et PME manufacturières et avantages de l'assurance-vie conditionnés à au moins 5 % en fonds propres d'industries non cotées (70 Md€ mobilisables)."
+  },
+  {
+   "ref": "entreprises-industrie/aides-publiques",
+   "position": "Conditionne l'argent public au maintien des emplois, à l'investissement et à la formation sous peine de remboursement, cible les aides sur PME et ETI industrielles, utilise les aides d'État européennes pour les secteurs menacés et rationalise les niches (10 Md€ dès 2027)."
+  },
+  {
+   "ref": "entreprises-industrie/fiscalite-societes",
+   "position": "Crée une contribution exceptionnelle sur les surprofits pétroliers et du raffinage (environ 2 Md€)."
+  },
+  {
+   "ref": "entreprises-industrie/cir-recherche",
+   "position": "Recentre le CIR sur PME et ETI industrielles et le conditionne à la localisation des emplois (3 Md€ dès 2027) ; conditionne CIR et crédit d'impôt innovation du conseil informatique aux communs numériques."
+  },
+  {
+   "ref": "entreprises-industrie/nationalisations-pole-public",
+   "position": "Rend l'État majoritaire dans des pôles ciblés (santé, défense, numérique), pôle public du médicament, nationalisations possibles pour les entreprises stratégiques, et encadre les privatisations futures."
+  },
+  {
+   "ref": "entreprises-industrie/investissements-etrangers",
+   "position": "Interdit la vente à des fonds étrangers d'industries subventionnées ou stratégiques, étude publique pour chaque rachat, vote de la commission des affaires économiques, système d'alerte et nationalisations possibles."
+  },
+  {
+   "ref": "entreprises-industrie/souverainete-numerique",
+   "position": "Politique industrielle open source et communs numériques, SecNumCloud réservé aux acteurs européens, Chips Act 2, régulation des data centers, LaSuite, standards ouverts et Volontariat national de l'IA."
+  },
+  {
+   "ref": "entreprises-industrie/industrie-defense",
+   "position": "Monte au capital des entreprises de défense les plus subventionnées et vise près de 100 % de fabrication française des composants."
+  },
+  {
+   "ref": "entreprises-industrie/libre-echange",
+   "position": "Sort des traités avec les pays ne respectant pas les exigences sociales et environnementales, refuse le CETA, stoppe les négociations en cours et déclenche les sauvegardes du Mercosur."
+  },
+  {
+   "ref": "entreprises-industrie/commande-publique",
+   "position": "Buy French Act visant 80 % de commande publique localisée, près de 100 % de fabrication française pour la défense, SecNumCloud renforcé et exclusion des cabinets de conseil en conflit d'intérêts."
+  },
+  {
+   "ref": "entreprises-industrie/formation-industrie",
+   "position": "Plus de BTS dans les villes petites et moyennes, soutiens à l'alternance recentrés sur ouvriers et techniciens, doublement des formations de reconversion financées."
+  },
+  {
+   "ref": "entreprises-industrie/cout-travail",
+   "position": "Lisse les réductions de cotisations : moins fortes près du Smic et plus progressives pour « désmicardiser » les salaires (5 Md€ dès 2027)."
+  },
+  {
+   "ref": "entreprises-industrie/gouvernance-salaries",
+   "position": "Un tiers de salariés au conseil d'administration et une demi-journée par mois de discussion sur le travail sans hiérarchie."
+  },
+  {
+   "ref": "entreprises-industrie/prix-energie-industrie",
+   "position": "Électricité au coût de production via un service public, contrats de long terme avec acheteur unique public (70 % puis 85 % de la production), tarifs réseau au plus bas, subventions alignées sur l'Allemagne (environ 50 €/MWh) et priorité d'accès au réseau à l'industrie."
+  },
+  {
+   "ref": "entreprises-industrie/medicament",
+   "position": "Pôle public « à 2 étages » : production publique des médicaments essentiels et participation majoritaire dans des pôles de médicaments innovants."
+  },
+  {
+   "ref": "entreprises-industrie/foncier-projets",
+   "position": "L'État prend en charge 100 % des surcoûts de remobilisation des friches (environ 1 Md€ par an) et encadre entrepôts, plateformes et data centers."
+  },
+  {
+   "ref": "entreprises-industrie/economie-circulaire",
+   "position": "Fin de la concurrence entre éco-organismes, bonus réparation accru, taxe « balai », programme de recyclage, loi d'écoconception, consigne du verre et recharge des piles."
+  },
+  {
+   "ref": "entreprises-industrie/decarbonation-rse",
+   "position": "Responsabilité pénale des dirigeants (présomption de connaissance, délit de faute systémique, délégation de pouvoir encadrée, délit de manquement au devoir de vigilance), négociations de branche tous les 3 ans et 100 % des aides à la transition conditionnées à des empreintes écologiques minimales."
+  },
+  {
+   "ref": "entreprises-industrie/filiere-automobile",
+   "position": "Leasing social de petites voitures électriques françaises pour 3 millions d'automobilistes, soutien au rétrofit, bonus conditionnés au recyclage des matériaux critiques et gestion des flottes publiques."
+  },
+  {
+   "ref": "entreprises-industrie/filieres-agro-bois-textile",
+   "position": "Gestion et acquisition publiques des forêts privées délaissées pour garantir aux industries du bois des prix stables."
+  },
+  {
+   "ref": "entreprises-industrie/matieres-premieres",
+   "position": "Recyclage et raffinage européens ou nationaux des matériaux critiques des batteries, avec bonus électrique conditionné."
+  },
+  {
+   "ref": "entreprises-industrie/prix-marges",
+   "position": "Impose la transparence, voire l'encadrement des marges, et la contractualisation selon les principes du commerce équitable."
+  },
+  {
+   "ref": "entreprises-industrie/transparence-controle",
+   "position": "Rendre publics les montants versés aux acteurs externes pour chaque privatisation déjà effectuée."
+  },
+  {
+   "ref": "entreprises-industrie/licenciements-sous-traitance",
+   "position": "Principe du « broyeur-payeur », portabilité des droits pour les sous-traitants (régime le plus favorable) et contrôle de l'usage abusif de l'intérim."
+  },
+  {
+   "ref": "entreprises-industrie/etiquetage-origine",
+   "position": "Label Origin'Info obligatoire pour 100 % des produits de grande consommation avec sanctions, et extension de l'étiquetage aux produits non alimentaires, « Made in France » à partir de 50 % de valeur ajoutée en France."
+  }
+ ]
+}

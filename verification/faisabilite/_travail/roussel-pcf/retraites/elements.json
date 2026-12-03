@@ -1,0 +1,41 @@
+{
+ "unite": "roussel-pcf/retraites",
+ "a_examiner": [
+  {
+   "ref": "retraites/age-legal",
+   "position": "Défendre la retraite à 60 ans, financée par des cotisations étendues au capital et aux dividendes (100 milliards d'euros par an), et abroger la réforme des retraites."
+  },
+  {
+   "ref": "retraites/penibilite-carrieres-longues",
+   "position": "Reconnaître la pénibilité et les longues carrières pour des départs anticipés."
+  },
+  {
+   "ref": "retraites/pension-minimale",
+   "position": "Aucune pension inférieure au SMIC, et revalorisation des petites retraites."
+  },
+  {
+   "ref": "retraites/indexation-revalorisation",
+   "position": "Indexer les pensions sur les salaires et l'inflation, calculées sur les 10 meilleures années, et revaloriser les petites retraites."
+  },
+  {
+   "ref": "retraites/capitalisation",
+   "position": "S'opposer à toute évolution vers la capitalisation et la retraite à points."
+  },
+  {
+   "ref": "retraites/financement",
+   "position": "Instaurer l'égalité salariale femmes-hommes, qui apporterait 6 à 10 milliards de cotisations à la CNAV."
+  },
+  {
+   "ref": "retraites/validation-trimestres",
+   "position": "Prendre en compte carrières incomplètes, études, implications familiales, formation dès 18 ans et inactivité subie (chômage, maternité, maladie, accident du travail, invalidité, handicap), avec prise en charge des cotisations."
+  },
+  {
+   "ref": "retraites/systeme-points-repartition",
+   "position": "S'opposer à toute évolution vers la capitalisation et la retraite à points."
+  },
+  {
+   "ref": "retraites/calcul-pension",
+   "position": "Taux de remplacement net de 75 % du revenu net d'activité, primes comprises, avec calcul sur les 10 meilleures années."
+  }
+ ]
+}

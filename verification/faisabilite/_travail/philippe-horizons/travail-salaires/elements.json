@@ -1,0 +1,69 @@
+{
+ "unite": "philippe-horizons/travail-salaires",
+ "a_examiner": [
+  {
+   "ref": "travail-salaires/apprentissage-jeunes",
+   "position": "Rétablir les prépa apprentissage et concentrer l'effort sur les métiers de production."
+  },
+  {
+   "ref": "travail-salaires/fp-salaires",
+   "position": "Augmenter de 20 % le salaire des enseignants pendant le quinquennat, pour atteindre la moyenne européenne, surtout en milieu de carrière."
+  },
+  {
+   "ref": "travail-salaires/formation",
+   "position": "Droit à la reconversion pour les salariés dont le métier est menacé par l'IA."
+  },
+  {
+   "ref": "travail-salaires/cotisations",
+   "position": "Supprimer les cotisations patronales au-delà de la 37e heure (plus de 1 000 € par an pour un salarié au SMIC faisant 2 h de plus par semaine)."
+  },
+  {
+   "ref": "travail-salaires/hausse-salaires",
+   "position": "Augmenter le salaire net en baissant la dépense sociale : une partie des économies sur retraites, chômage et arrêts maladie redistribuée aux salariés."
+  },
+  {
+   "ref": "travail-salaires/duree",
+   "position": "Mettre fin aux 35 h obligatoires et laisser chaque entreprise fixer son temps de travail par le dialogue social."
+  },
+  {
+   "ref": "travail-salaires/smic",
+   "position": "Accélérer de façon maîtrisée et financée la convergence du SMIC de Mayotte avec l'Hexagone (87,5 % du niveau national), en accompagnant les petites entreprises."
+  },
+  {
+   "ref": "travail-salaires/conges",
+   "position": "Créer le temps partiel parental : après un congé parental, travailler à 80 % payé 100 % pendant deux mois."
+  },
+  {
+   "ref": "travail-salaires/chomage",
+   "position": "Limiter l'indemnisation chômage à 12 mois au lieu de 18, sauf pour les seniors."
+  },
+  {
+   "ref": "travail-salaires/penibilite-retraite",
+   "position": "Négocier la prise en compte de la pénibilité avec les partenaires sociaux ; développer l'emploi des seniors, la retraite progressive et le cumul emploi-retraite."
+  },
+  {
+   "ref": "travail-salaires/immigration",
+   "position": "Fixer des quotas pour choisir l'immigration de travail, notamment dans les métiers en tension."
+  },
+  {
+   "ref": "travail-salaires/numerique-ia",
+   "position": "Droit à la reconversion pour les salariés dont le métier est menacé par l'IA ; adapter enseignement, recrutement et formation continue."
+  },
+  {
+   "ref": "travail-salaires/handicap",
+   "position": "Permet le cumul intégral de l'AAH et des revenus du travail pendant un an après la reprise d'un emploi, contre 6 mois aujourd'hui."
+  },
+  {
+   "ref": "travail-salaires/revenus-sociaux",
+   "position": "Permet le cumul intégral de l'AAH et des revenus du travail pendant un an après la reprise d'un emploi, contre 6 mois aujourd'hui."
+  },
+  {
+   "ref": "travail-salaires/heures-sup",
+   "position": "Exonérer d'impôt et de cotisations salariales les heures au-delà de 35 h ; supprimer les cotisations patronales au-delà de la 37e heure."
+  },
+  {
+   "ref": "travail-salaires/arrets-maladie",
+   "position": "Trois jours de carence pour tous, privé et public ; période incompressible de 3 à 6 mois entre arrêt maladie et rupture conventionnelle."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "unite": "legendre-a-nous-maintenant/immigration",
+ "a_examiner": [
+  {
+   "ref": "immigration/eloignement",
+   "position": "Renvoie les migrants clandestins dans leur pays d'origine."
+  },
+  {
+   "ref": "immigration/asile-criteres",
+   "position": "Accueille temporairement les migrants humanitaires, qui repartent quand la situation politique le permet."
+  },
+  {
+   "ref": "immigration/immigration-travail",
+   "position": "N'accepte plus les migrants économiques sans demande préalable auprès de l'ambassade de France de leur pays."
+  },
+  {
+   "ref": "immigration/naturalisation",
+   "position": "Exclut l'accès à la nationalité pour les migrants humanitaires et la naturalisation de leurs enfants nés en France, qui doivent être déclarés à leurs ambassades."
+  },
+  {
+   "ref": "immigration/asile-lieu-procedure",
+   "position": "Oblige les migrants humanitaires à faire les démarches légales pour être identifiés à leur arrivée."
+  },
+  {
+   "ref": "immigration/asile-accueil-droits",
+   "position": "Fait fournir aux migrants humanitaires des travaux bénévoles en contrepartie et n'accueille que ceux dont un contribuable se porte financièrement garant."
+  },
+  {
+   "ref": "immigration/prestations-sociales",
+   "position": "Ne fait bénéficier d'aucune aide les migrants clandestins (estimés à 650 000)."
+  }
+ ]
+}

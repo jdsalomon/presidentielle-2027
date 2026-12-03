@@ -1,0 +1,27 @@
+Les 8 éléments sont vérifiés et le validateur final passe sans erreur (8/8, 1 incohérence, 0 erreur).
+
+| Réf. | Verdict |
+|---|---|
+| a004 (amendes impayées) | approximatif : 1,1 Md€ pour les seules amendes forfaitaires délictuelles (Cour des comptes, avril 2026). Le site demarchesadministratives.fr calcule environ 22 Md€ pour toutes les amendes, mais ce chiffre n'est pas officiel. |
+| a005 (pays du Nord) | invérifiable : le Sénat ne couvre que le Danemark parmi les pays nordiques. |
+| a006 (droit syndical) | approximatif : le constat est juste. Il omet les associations professionnelles de militaires et la condamnation de la France par la CEDH en 2014. |
+| a078 (confiance dans la Justice) | approximatif : 49 % de confiance en 2024 selon le ministère de la Justice, mais l'étude ne mesure pas l'évolution. |
+| a079 (sanction trop tardive) | approximatif : environ 12 mois en moyenne, avec de fortes différences selon la procédure. |
+| a080 (trafiquants « intouchables ») | invérifiable : c'est une perception, non mesurable. |
+| a081 (consommateurs) | approximatif : le lien entre demande et trafic est établi, mais la part de chaque consommateur n'est pas chiffrée. |
+| a082 (mineurs) | exact : le Sénat documente le recours des réseaux aux mineurs. |
+
+L'incohérence signalée concerne a009 et a010. Le livret annonce un redressement « par une moindre dépense », mais un quart de l'effort repose sur « la croissance et l'emploi ». Cela représente environ 37 Md€ sur les 150 Md€ annoncés, qui ne sont pas des baisses de dépense.
+
+Quelques limites sont à connaître :
+- Plusieurs PDF officiels (rapport du Sénat, Références statistiques Justice) n'étaient pas lisibles. J'ai donc utilisé des pages HTML ou des relais de presse.
+- Les chiffres de délais de la Justice et du sondage du Conseil national des barreaux viennent de ces relais, et j'ai écrit dans les fichiers qu'ils sont de seconde main.
+- Pour a079, l'extrait recopié est court et ne contient pas le chiffre de 12,2 mois.
+- La page Acteurs Publics date de 2022. Elle appuie l'exclusion des préfets du droit syndical, mais pas son état actuel.
+- Les éléments a008, a009 et a010 n'ont pas été vérifiés un par un, comme demandé.
+
+Les fichiers sont dans `verification/faits/_travail/philippe-horizons/securite-justice/` : `f01.jsonl` pour les 8 éléments et `f02.jsonl` pour l'incohérence.
+
+TERMINÉ 8 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/philippe-horizons/securite-justice: 8/8 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

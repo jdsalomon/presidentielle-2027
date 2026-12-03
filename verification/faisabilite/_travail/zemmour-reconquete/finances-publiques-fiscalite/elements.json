@@ -1,0 +1,57 @@
+{
+ "unite": "zemmour-reconquete/finances-publiques-fiscalite",
+ "a_examiner": [
+  {
+   "ref": "finances-publiques-fiscalite/sectoriel",
+   "position": "Mettre fin à la politique de la Ville (8 Md€ par an)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/is",
+   "position": "Baisser les impôts et alléger les charges des entreprises pour rapprocher net et brut."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cotis",
+   "position": "Supprimer la CSG sur le travail (+10 % de revenus) et alléger les charges des entreprises."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/effectifs",
+   "position": "Ne pas remplacer 800 000 départs administratifs sur le quinquennat (40 Md€), gains de l'IA (5 Md€) et lutte contre les gabegies."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/successions",
+   "position": "Fin des droits de succession pour faciliter la transmission des entreprises familiales."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/energie",
+   "position": "Fin du soutien public aux renouvelables intermittentes (8 Md€/an) et baisse de 40 centimes des taxes sur les carburants."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ue",
+   "position": "Retour au budget de l'UE pré-Covid et économies sur la dotation française (14 Md€ par an)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/fortune",
+   "position": "Fin de l'impôt sur la fortune."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ir",
+   "position": "Supprimer la CSG sur les revenus du travail pour une hausse de revenus de 10 % des actifs."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/subventions",
+   "position": "Privatiser l'audiovisuel public (4 Md€), supprimer les subventions aux associations politisées (1 à 2 Md€), à la presse (0,2 Md€) et aux syndicats (0,1 Md€)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/prestations",
+   "position": "Réserver RSA, APL et allocations familiales aux citoyens français (15 à 20 Md€/an) et limiter le RSA à trois ans pour les personnes aptes au travail (4,8 Md€/an)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/sud",
+   "position": "Supprimer l'APD et l'Agence française de développement, pour 14 à 15 Md€ par an."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/taxes-autres",
+   "position": "Augmenter le coût des visas (0,7 Md€ par an)."
+  }
+ ]
+}

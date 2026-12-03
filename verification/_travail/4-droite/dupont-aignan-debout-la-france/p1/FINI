@@ -1,0 +1,20 @@
+TERMINÉ 166 affirmations, 41 chiffrages
+
+Le validateur donne 0 erreur sur l'ensemble (a01 à a08, b01 à b04). Le dossier est `verification/_travail/4-droite/dupont-aignan-debout-la-france/p1/`.
+
+Points à signaler :
+- **Index du site** (`notre-projet-index.md`) : simple sommaire de navigation, sans affirmation ni chiffrage.
+- **Tableaux du cahier rouge et du plan de financement** : le texte extrait aligne les nombres sans les rattacher à leur ligne (les trajectoires annuelles par mesure). Je n'ai relevé que les montants lisibles dans les puces et les paragraphes, et les totaux (ressources, dépenses, excédent). Je n'ai pas ouvert les pages du PDF. Les lignes du tableau « Produire en France » (crédit d'impôt, fonds, IS) restent donc non relevées une par une.
+- **Contradictions entre documents** : certaines sont relevées en b, d'autres seulement ici.
+  - **Tarif réglementé de l'électricité** : 10 c€/kWh dans le livret économie, 11 c€/kWh dans le plan de financement. Seule cette note le signale, sans ligne b.
+  - **Fonds de relocalisation** : 4 Md€ dans le corps du livret « Produire en France », 10 Md€ dans son résumé (ligne b04, mesure 008).
+  - **Participation gaullienne** : 1 point d'IS pour 5 % d'actionnariat salarié dans le livret économie, pour 2 % dans « Produire en France » (b04, mesure 029).
+  - **Crédit d'impôt production** : « réduction de moitié de l'IS » dans « Produire en France », sans montant en euros (b04, mesure 009). Les autres documents le chiffrent à environ 4 Md€/an.
+  - **Solde contributeur à l'UE** : 15 Md€ dans les documents économiques, 10,7 Md€ net dans le livret agriculture (a112).
+  - **Loi du 23 mars 2019** : exécution hors les murs des peines de moins de six mois dans le livret sécurité (a101), de moins d'un an dans le livret justice (a147).
+  - **Cotisations agricoles** : « alléger » dans les documents économiques, « supprimer » dans le livret agriculture (b03, mesure 054).
+- **Commande publique** : la phrase du livret « Produire en France » (« 75 % … soit 200 milliards d'euros chaque année ») est ambiguë. J'ai recopié le texte tel quel (a166).
+- **Aucune mesure ni source** n'est liée aux lignes b pour les mesures sans chiffrage propre.
+- **Liens a↔mesures** : certains rattachements de b01 (santé) et de a-lignes sont approximatifs, faute de lien explicite dans le texte.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/4-droite/dupont-aignan-debout-la-france/p1: 166 affirmations, 41 chiffrages, 0 erreur(s)

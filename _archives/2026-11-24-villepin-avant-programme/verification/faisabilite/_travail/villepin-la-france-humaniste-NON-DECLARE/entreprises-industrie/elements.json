@@ -1,0 +1,49 @@
+{
+ "unite": "villepin-la-france-humaniste-NON-DECLARE/entreprises-industrie",
+ "a_examiner": [
+  {
+   "ref": "entreprises-industrie/reindustrialisation",
+   "position": "Porte l'industrie de 10 à 14 % de la valeur ajoutée."
+  },
+  {
+   "ref": "entreprises-industrie/etat-strategue",
+   "position": "Un Plan placé sous l'autorité du Président : nouveau nucléaire, IA souveraine, sûre et sobre."
+  },
+  {
+   "ref": "entreprises-industrie/normes-simplification",
+   "position": "Divise par quatre le volume des codes et met fin aux surtranspositions."
+  },
+  {
+   "ref": "entreprises-industrie/cir-recherche",
+   "position": "Porte la R&D à 3 % du PIB et réserve le CIR à la France."
+  },
+  {
+   "ref": "entreprises-industrie/souverainete-numerique",
+   "position": "Plan sous l'autorité du Président : nouveau nucléaire et IA souveraine, sûre et sobre."
+  },
+  {
+   "ref": "entreprises-industrie/gouvernance-salaries",
+   "position": "Réserve un tiers des sièges aux salariés dans les entreprises d'au moins 1 000 salariés, généralise l'actionnariat collectif et garantit 1 € de participation pour 2 € de dividendes."
+  },
+  {
+   "ref": "entreprises-industrie/transmission-entreprises",
+   "position": "Transmission du vivant sans droits de succession tant qu'il n'y a pas de revente."
+  },
+  {
+   "ref": "entreprises-industrie/foncier-projets",
+   "position": "Refonte radicale du régime d'autorisation des projets."
+  },
+  {
+   "ref": "entreprises-industrie/decarbonation-rse",
+   "position": "Électrification massive des usages, pour les ménages comme pour l'industrie."
+  },
+  {
+   "ref": "entreprises-industrie/impots-production",
+   "position": "Propose l'abolition des impôts de production."
+  },
+  {
+   "ref": "entreprises-industrie/dividendes-finance",
+   "position": "Garantir un euro de participation aux résultats pour deux euros de dividendes."
+  }
+ ]
+}

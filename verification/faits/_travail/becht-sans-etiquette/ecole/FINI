@@ -1,0 +1,19 @@
+J'ai vérifié les 5 éléments du thème « école » et relevé 2 incohérences ou omissions. Le validateur final passe à zéro erreur. Les lignes sont dans `f01.jsonl` (éléments) et `f02.jsonl` (incohérences et omissions).
+
+| Réf. | Verdict | Constat principal |
+|---|---|---|
+| a034 | approximatif | La DEPP (JDC 2024) donne 13 % de jeunes en difficulté de lecture, soit environ 1 sur 8 et non 1 sur 5. |
+| a035 | approximatif | Le 26e rang à PISA 2022 est confirmé par Telos, une source secondaire. Le 9e rang de 2000 et les rangs en recherche (5e puis 10e) ne sont pas retrouvés. |
+| a036 | faux | 79,4 % d'une génération est bachelière en 2024 (Insee) et le taux de réussite est de 91,6 % en 2025 (DEPP). Aucun des deux ne donne 95 %. |
+| a066 | approximatif | Les valeurs 1,5 et 1,8 SMIC (aujourd'hui), 1,8 et 2,3 SMIC (il y a 30 ans) correspondent au tableau du Sénat, mais elles datent de 2020 et 1990. |
+| c003 | approximatif | Par extrapolation du coût du point d'indice, la revalorisation coûterait environ 10 Md€ par an. La part financée par la baisse du nombre d'élèves n'est pas chiffrée. |
+
+- **a034 :** je l'avais d'abord noté « trompeur ». Le validateur a refusé ce verdict, car la seule source ouverte pour la lecture était secondaire. Je l'ai ramené à « approximatif ».
+- **a036 :** le verdict « faux » porte sur le 95 %. Le 79 % pour 2000 n'a pas pu être confirmé. Un tableau tiers donne 62,8 % pour cette année.
+- **Pages inaccessibles :** les pages education.gouv.fr et OCDE renvoyaient une erreur 403, et la note SIES (taux de passage en L2, 49,1 %) est un PDF illisible pour l'outil. Je n'ai donc pas pu en recopier d'extrait, et ce chiffre figure dans `f01.jsonl` sans extrait. Le rang de la France en recherche vient d'un résumé de recherche, faute de page ouverte.
+- **Incohérence a129 / a138 :** le programme annonce environ 100 Md€ de dépenses nouvelles, mais seulement environ 45 Md€ par an dégagés pour investir.
+- **Omission c003 / a129 :** la revalorisation des enseignants (environ 10 Md€) n'apparaît pas dans la liste des 100 Md€.
+
+TERMINÉ 5 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/becht-sans-etiquette/ecole: 5/5 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

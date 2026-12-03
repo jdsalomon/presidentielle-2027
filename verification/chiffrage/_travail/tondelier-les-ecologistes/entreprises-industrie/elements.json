@@ -1,0 +1,65 @@
+{
+ "unite": "tondelier-les-ecologistes/entreprises-industrie",
+ "a_chiffrer": [
+  {
+   "ref": "tondelier-les-ecologistes-025",
+   "texte": "[tondelier-les-ecologistes-025] Soutenir et accompagner la reconversion de la filière du bâtiment vers la construction et la rénovation à haute qualité environnementale, via des matériaux biosourcés ou géosourcés — Rénover les formations initiales et continues ; soutenir la mise en réseau des artisans au niveau local. | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 21"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-094",
+   "texte": "[tondelier-les-ecologistes-094] Réaliser un diagnostic préalable des ressources naturelles avant implantation industrielle, privilégier la réimplantation d'activités de production plutôt que les entrepôts géants du commerce international et engager un plan de remise en état des friches industrielles | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 44"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-124",
+   "texte": "[tondelier-les-ecologistes-124] Soutenir les TPE, PME et associations par des dispositifs ciblés, stables et proportionnés, comme un ajustement à la baisse du taux réduit de l'impôt sur les sociétés et de la taxe sur les salaires | incidence estimée : baisse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 55"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-148",
+   "texte": "[tondelier-les-ecologistes-148] Créer un prêt long terme à taux zéro pour les PME et ETI afin de financer leurs investissements de réduction des émissions de gaz à effet de serre, et un guichet unique d'accompagnement à la transition — Accès à des lignes de crédit pour financer une stratégie durable et le passage à une comptabilité RSE. | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 60"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-153",
+   "texte": "[tondelier-les-ecologistes-153] Soutenir les créateurs d'entreprise : suspendre les cotisations patronales à l'URSSAF sur les premiers salariés des entreprises nouvelles tant qu'elles n'atteignent pas un seuil minimal de chiffre d'affaires, dans la limite des deux premières années — Simplifier les demandes et les sites internet (Urssaf, Impôts…) ; faciliter la reprise par des salariés ou de nouveaux entrepreneurs avec des avantages fiscaux pour la forme coopérative. | chiffres donnés : deux premières années (duree) | incidence estimée : baisse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 61"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-158",
+   "texte": "[tondelier-les-ecologistes-158] Mettre fin au dumping fiscal et environnemental de l'e-commerce (exonération de droits de douane pour les colis, sous-déclaration, contournement de la TVA) par un système d'amende et une responsabilisation des plateformes | incidence estimée : hausse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 63"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-210",
+   "texte": "[tondelier-les-ecologistes-210] Créer un fonds pour soutenir les salariés cherchant à reprendre leurs entreprises | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 70"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-218",
+   "texte": "[tondelier-les-ecologistes-218] Étendre les indices de durabilité à d'autres objets que les téléviseurs et lave-linges et en faire une condition de mise sur le marché avec une note minimale, augmenter le bonus réparation et rendre gratuite la labellisation pour les réparateurs | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 73"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-231",
+   "texte": "[tondelier-les-ecologistes-231] Appliquer de manière stricte la loi contre la fast fashion : seuil de 5000 nouveaux modèles annuels, refus de la distinction fast fashion / ultra fast fashion, malus progressif selon l'impact environnemental — Vérifier l'interdiction de la publicité et de la promotion des entreprises concernées ; sanctionner les contournements. | chiffres donnés : 5000 nouveaux modèles annuels (cible) | incidence estimée : hausse-recettes | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 75"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-233",
+   "texte": "[tondelier-les-ecologistes-233] Créer un fonds souverain assis sur un « livret industrie » rémunéré au même taux garanti que le livret A, ciblé vers des entreprises françaises produisant la majeure partie de leur valeur ajoutée en Europe — Investissements conditionnés à des critères de performance environnementale et sociale. | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 77"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-236",
+   "texte": "[tondelier-les-ecologistes-236] Instituer un droit de préemption sur les machines-outils et autres actifs nécessaires à l'activité en cas de fermeture d'usine, permettant aux collectivités de relancer l'activité avec la participation des salariés | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 77"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-237",
+   "texte": "[tondelier-les-ecologistes-237] Développer la sobriété compétitive des productions industrielles en soutenant les procédés d'électrification via les CEE et en mutualisant les investissements bas carbone stratégiques avec garanties publiques, notamment pour l'hydrogène décarboné par électrolyse — Soutien au développement des low tech. | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 77"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-238",
+   "texte": "[tondelier-les-ecologistes-238] Conditionner les aides aux entreprises à des contrats de transition visant l'électrification de la production et l'amélioration des conditions de travail, et simplifier et amplifier les aides à l'achat de fours électriques, pompes à chaleur, chaudières électriques industrielles et compresseurs mécaniques de vapeur — Clauses de remboursement en cas de délocalisation ; hydrogène bas carbone lorsque pertinent. | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 77"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-804",
+   "texte": "[tondelier-les-ecologistes-804] Créer une administration publique des mandataires et liquidateurs judiciaires afin que l'avenir des entreprises et les projets de reprise soient envisagés en fonction du maintien de la production et de l'emploi et pas uniquement de la protection des créanciers | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 186"
+  },
+  {
+   "ref": "tondelier-les-ecologistes-805",
+   "texte": "[tondelier-les-ecologistes-805] Créer un dispositif de prévention des défaillances d'entreprise (formation des dirigeants, accompagnement par les chambres consulaires) et développer le soutien psychologique et l'accompagnement à la réinsertion des entrepreneurs ayant dû déposer le bilan | incidence estimée : depense | où : corpus/2-gauche/tondelier-les-ecologistes/2026-07-programme-pour-une-prosperite-ecologique.md, p. 186"
+  }
+ ]
+}

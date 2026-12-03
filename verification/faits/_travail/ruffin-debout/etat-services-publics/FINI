@@ -1,0 +1,26 @@
+J'ai fini : les 11 éléments sont vérifiés et le validateur final donne zéro erreur. Voici l'état des lieux avant la ligne de clôture.
+
+**Limites**
+- Plusieurs pages n'ont pas pu être ouvertes : la fiche de La Procure (403), les rapports de la Cour des comptes (connexion refusée) et les PDF du Sénat et de la HATVP. Les extraits viennent des pages que j'ai pu lire.
+- Faute de passage retrouvé, a037 (Mauduit) est classé `approximatif` avec une source candidat `introuvable`.
+- a062 (loi de 2019) est `invérifiable` : aucune donnée consultée n'établit le lien causal affirmé.
+- Pour a044, les effectifs 51 et 26 n'ont pas été retrouvés. Seul le « 51 % » de France Télévisions l'est, et 26 sur 51 fait bien 51 %.
+
+**Verdicts**
+- `exact` : a048 et c014 (rapport du Sénat sur le conseil : plus d'un milliard d'euros en 2021, dont 893,9 M€ pour les ministères).
+- `approximatif` : tous les autres. Les écarts :
+  - **a386 (DGCCRF) :** 2 812 agents correspond à 2022, pas à 2025.
+  - **a514 (Scribe) :** les 257,4 M€ incluent le temps perdu par les enquêteurs.
+  - **a736 (Fonds vert) :** 3 588 projets ne sont pas des établissements, et le fonds date de 2023.
+  - **c011 (Lituanie) :** l'interdiction dure un an et vise l'entreprise que l'agent supervisait.
+  - **c104 (Villeurbanne) :** seul un droit au non-numérique est documenté, pas le refus de l'algorithme décisionnel.
+
+**Incohérences** (2)
+- Le plan annonce 48 à 62 Md€, mais 22 Md€ de baisse de dépenses plus 26 à 44,5 Md€ de recettes donnent 48 à 66,5 Md€.
+- « Sans réduire les crédits ministériels » cohabite avec 22 Md€ de baisse des dépenses. Cette seconde incohérence est plus fragile : les passages cités ne disent pas quelles dépenses portent la baisse.
+
+Les fichiers sont dans `verification/faits/_travail/ruffin-debout/etat-services-publics/` (`f01.jsonl` et `f02.jsonl`).
+
+TERMINÉ 11 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/ruffin-debout/etat-services-publics: 11/11 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

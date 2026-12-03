@@ -1,0 +1,18 @@
+La mesure zemmour-reconquete-003 est chiffrée et les deux validations (`--partiel` puis complète) passent avec zéro erreur. Je n'ai pas d'autre étape en cours.
+
+**Résultat :** j'estime l'économie à **6 à 10 Md€ par an**, avec une confiance faible. Le candidat annonce 15 à 20 Md€. La ligne est dans `verification/chiffrage/_travail/zemmour-reconquete/protection-sociale/e01.jsonl`.
+
+- **Borne basse (6 Md€) :** l'Institut Montaigne chiffrait en 2022 cette mesure à 6,7 Md€ par an, et *Le Monde* à environ 6 Md€ (cité par Les Surligneurs).
+- **Borne haute (10 Md€) :** les foyers étrangers perçoivent environ 9 Md€ de prestations des CAF, soit 13 % du total (CNAF, 2019). J'y ajoute environ 1 Md€ pour le minimum vieillesse.
+- **Chiffre OCDE écarté :** les 20,7 Md€ (2018) portent sur les « immigrés », naturalisés compris, donc au-delà du champ de la mesure.
+
+Quelques points sont fragiles :
+- Le 1 Md€ de minimum vieillesse est une hypothèse de ma part, sans source précise. Je l'ai écrit comme telle dans la ligne.
+- Les extraits des pages de l'Institut Montaigne et des Surligneurs viennent de résumés renvoyés par l'outil de lecture, pas d'une copie directe du texte. Ils sont à relire sur les pages si on veut les citer mot pour mot, et un des extraits est en anglais.
+- Je n'ai pas trouvé le chiffre de 9 Md€ dans un document officiel de la CNAF. Je l'ai repris d'articles de presse et de fact-checking.
+- Le RSA des étrangers est probablement compté à la fois ici et dans la ligne 004 (RSA limité à trois ans).
+- Le droit européen et les statuts protégés, comme celui des réfugiés, limiteraient l'économie réelle.
+
+TERMINÉ 1 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/zemmour-reconquete/protection-sociale: 1/1 mesures chiffrées, 0 erreur(s)

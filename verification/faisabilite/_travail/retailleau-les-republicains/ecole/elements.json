@@ -1,0 +1,121 @@
+{
+ "unite": "retailleau-les-republicains/ecole",
+ "a_examiner": [
+  {
+   "ref": "ecole/enseignements-nouveaux",
+   "position": "Réserve nationale des sciences intervenant dans les classes et enseignement de l'économie dès la seconde."
+  },
+  {
+   "ref": "ecole/numerique",
+   "position": "Zéro écran à l'école primaire, téléphone interdit jusqu'à la fin du lycée, IA pour les élèves seulement à partir du lycée, formation des professeurs, plan « Numérique éducatif » et filière française."
+  },
+  {
+   "ref": "ecole/salaires",
+   "position": "Aligner le début de carrière sur la moyenne européenne (+135 € nets) et combler au moins la moitié de l'écart en milieu de carrière (+300 € nets), sur le traitement, financé par la décrue démographique (3 Md€ par an) sans impôt nouveau ; primes revues, contrats de mission de 5 ans mieux rémunérés, indemnité pour postes difficiles."
+  },
+  {
+   "ref": "ecole/voie-pro",
+   "position": "Confier les lycées professionnels aux Régions jusqu'à fusion avec les CFA, apprentissage dès la quatrième et 100 % d'alternance, référentiels définis avec les branches, hausse de 30 % des effectifs de l'enseignement agricole d'ici 2030."
+  },
+  {
+   "ref": "ecole/sante",
+   "position": "Transférer la santé scolaire aux départements pour bâtir un bloc de compétences autour de la santé de l'enfant."
+  },
+  {
+   "ref": "ecole/arts-sport",
+   "position": "Une « Classe Culture » pilotée par les professeurs avec budget propre dans chaque école et établissement."
+  },
+  {
+   "ref": "ecole/fondamentaux",
+   "position": "100 % des élèves sachant lire, écrire et compter en sixième, programmes du primaire recentrés, fin des « éducations à », anglais prioritaire, quinze minutes de lecture par jour, deux niveaux de mathématiques en seconde."
+  },
+  {
+   "ref": "ecole/formation-ens",
+   "position": "Créer une École Normale du Professorat par académie (formation sur cinq ans), licences centrées sur les fondamentaux du primaire, formation continue d'au moins cinq jours par an dans le second degré, formation à l'IA et aux troubles de l'apprentissage."
+  },
+  {
+   "ref": "ecole/pilotage",
+   "position": "Créer une instance nationale d'évaluation sur le modèle de l'Ofsted, supprimer le Conseil supérieur des programmes et réduire les programmes à de grandes orientations."
+  },
+  {
+   "ref": "ecole/orientation",
+   "position": "Transférer l'orientation aux régions et aux 500 missions locales avec gouvernance régions/entreprises, stages de découverte de la sixième à la terminale, séance d'orientation après le brevet."
+  },
+  {
+   "ref": "ecole/discipline",
+   "position": "Autorité du professeur, pouvoirs des chefs d'établissement et conseils de discipline restaurés jusqu'à l'exclusion définitive, établissements disciplinaires, professeur dépositaire de l'autorité publique, uniforme encouragé, contrat d'engagement des familles, conseils des droits et devoirs des familles."
+  },
+  {
+   "ref": "ecole/pedagogie-notes",
+   "position": "Rétablir la note chiffrée à la place des codes de couleurs, la distribution des prix, un programme de détection des talents et la remise des diplômes le 14 juillet."
+  },
+  {
+   "ref": "ecole/handicap",
+   "position": "État employeur unique des AESH avec contrat unique et carrière, simplification pour les familles, classes adaptées dys/autistes, unités médico-sociales dans l'école, nouvelles places en établissements, module de formation à l'ENP."
+  },
+  {
+   "ref": "ecole/civique-laicite",
+   "position": "Neutralité de la loi de 2004 étendue aux accompagnateurs de sorties, laïcité sans accommodement, contrat d'engagement des familles conditionnant l'admission."
+  },
+  {
+   "ref": "ecole/recrutement",
+   "position": "Régionaliser les concours après la licence (agrégation nationale), ouvrir une seconde voie aux talents du privé avec un an de formation rémunéré puis contrat de 5 ans, contrats de mission de 5 ans et indemnité pour disciplines rares."
+  },
+  {
+   "ref": "ecole/prive",
+   "position": "Mettre fin à la règle du « 80-20 », réaffirmer la liberté de choisir l'école comme liberté constitutionnelle, supprimer la carte scolaire, évaluer publiquement public et privé par une instance nationale."
+  },
+  {
+   "ref": "ecole/carte-mixite",
+   "position": "Supprimer la carte scolaire, refonder l'éducation prioritaire en l'étendant au rural, développer Cités éducatives, bourses au mérite et internats d'excellence, carte du primaire pluriannuelle négociée."
+  },
+  {
+   "ref": "ecole/college-brevet",
+   "position": "Fin du collège unique avec examen d'entrée en sixième et groupes de niveau, passage de classe après acquisition des savoirs, redoublement et orientation décidés par les conseils de classe, brevet conditionnant l'entrée au lycée."
+  },
+  {
+   "ref": "ecole/lycee-bac",
+   "position": "Relever substantiellement le niveau du bac, deux niveaux de mathématiques dès la seconde, bac et brevet remis le 14 juillet."
+  },
+  {
+   "ref": "ecole/autonomie-gouvernance",
+   "position": "Autonomie comme règle (1 000 Établissements publics innovants d'ici 2032, programmes réduits à de grandes orientations), statut de directeur d'école, autorité académique par région avec « qui paie co-décide », lycées professionnels et orientation aux régions, santé scolaire aux départements."
+  },
+  {
+   "ref": "ecole/superieur",
+   "position": "Les universités choisissent leurs étudiants sur critères transparents via un Parcoursup refondé intégrant les résultats du bac et des délais raccourcis ; réhabiliter les classes préparatoires."
+  },
+  {
+   "ref": "ecole/protection-enfance",
+   "position": "Criblage continu de tout adulte au contact d'enfants sur le modèle britannique, signalement obligatoire, liste nationale d'interdiction, référent protection dans chaque école, formation annuelle, le harceleur part."
+  },
+  {
+   "ref": "ecole/budget",
+   "position": "Financer intégralement la revalorisation des professeurs par la décrue démographique (1,7 million d'élèves de moins), plus de 3 Md€ par an en fin de quinquennat, sans impôt nouveau ni économie sur l'école."
+  },
+  {
+   "ref": "ecole/rythmes",
+   "position": "Ramener les vacances de seize à quatorze semaines et permettre aux collèges de passer les cours à cinquante minutes pour libérer du temps d'ateliers."
+  },
+  {
+   "ref": "ecole/soutien-periscolaire",
+   "position": "Répondre à chaque difficulté détectée par une remise à niveau et une remédiation, avec des « ordonnances » individuelles."
+  },
+  {
+   "ref": "ecole/obligation-famille",
+   "position": "Rendre aux parents qui le souhaitent la liberté d'instruire leur enfant en famille jusqu'à six ans."
+  },
+  {
+   "ref": "ecole/metier-conditions",
+   "position": "Contrats de mission de 5 ans renouvelables, autorité restaurée (liberté pédagogique, dernier mot en conseil de classe), protection juridique dans chaque rectorat, IA pour rendre jusqu'à treize heures par semaine."
+  },
+  {
+   "ref": "ecole/ecoles-proximite",
+   "position": "Pas de fermeture de classe rurale sans consultation obligatoire du conseil municipal et carte du primaire pluriannuelle négociée avec les communes."
+  },
+  {
+   "ref": "ecole/decrochage",
+   "position": "Pré-apprentissage obligatoire de six à douze mois avec remise à niveau, immersion en entreprise et internats d'insertion, revenu de 500 euros conditionné à l'assiduité, coût 0,6 Md€."
+  }
+ ]
+}

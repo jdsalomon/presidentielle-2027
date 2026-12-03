@@ -1,0 +1,105 @@
+{
+ "unite": "lisnard-nouvelle-energie/finances-publiques-fiscalite",
+ "a_examiner": [
+  {
+   "ref": "finances-publiques-fiscalite/sectoriel",
+   "position": "Rééquilibrer le budget vers le régalien, plan de remise à niveau de la police sur 10 ans et budget de la justice rattrapant la moyenne européenne."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/aides-ent",
+   "position": "Faire entrer les énergies renouvelables dans le droit commun et réinvestir les économies dans le nucléaire."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/is",
+   "position": "Concilier compétitivité fiscale nationale et autonomie du bloc communal, par exemple par une part nationale et locale de l'IS."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cotis",
+   "position": "Faire évoluer les autres régimes vers la capitalisation (116 Md€ capitalisés), transférer les charges non contributives vers la valeur ajoutée, heures supplémentaires des soignants exonérées."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cadre",
+   "position": "Règle d'or limitant les déficits de fonctionnement (pas l'investissement), loi pluriannuelle de santé et intérêts moratoires automatiques de l'État aligné sur la loi LME."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/effectifs",
+   "position": "Supprimer la moitié des 1 200 agences et opérateurs (480 000 agents), basculer 450 000 fonctionnaires des bureaux vers le terrain (tâches administratives de 33 à 25 %), revue fonctionnelle en 45 jours, moins de contrôleurs."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ue",
+   "position": "Harmoniser les règles fiscales et sociales agricoles et conditionner les transferts de cohésion à l'État de droit."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/fortune",
+   "position": "Supprimer l'IFI pour le remplacer par une fiscalité foncière sur valeurs vénales actualisées et rétablir l'imposition de l'usufruitier sur la valeur de l'usufruit."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/successions",
+   "position": "Réformer les droits de succession sur les entreprises."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/energie",
+   "position": "Faire entrer les renouvelables dans le droit commun et réinvestir les économies dans le nucléaire."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/trajectoire",
+   "position": "Baisser la dépense publique de 8 points de PIB en 10 ans, sous 50 % du PIB, par la réforme de l'État, des retraites, de la santé et la décentralisation ; plan anti-gaspillage 5 ans, équilibre structurel puis reflux de la dette, sans annulation."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/local",
+   "position": "Étudier un partage de recettes nationales pour financer les compétences transférées et une part nationale et locale de l'IS."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/niches",
+   "position": "Proposer des incitations fiscales aux entreprises qui investissent dans la santé de leurs salariés."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/capital",
+   "position": "Favoriser l'investissement en capital dans les entreprises et relever à 50 € le seuil de déclaration des intérêts."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/agri",
+   "position": "Supprimer les impôts de production agricoles, libérer l'amortissement et créer un compte épargne aléas défiscalisé ; harmoniser les règles fiscales européennes."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/prestations",
+   "position": "Remplacer l'AME par une aide d'urgence limitée aux soins vitaux, 700 M€ d'économies réaffectés aux déserts médicaux."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/tva",
+   "position": "Étudier une TVA « compétitivité / relocalisation » pour baisser les charges sur les salaires, question non tranchée."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ecotaxe",
+   "position": "Prix du carbone et fiscalité verte selon le pollueur-payeur, à taxation totale constante, avec redistribution aux perdants."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/defense",
+   "position": "Rééquilibrer le budget vers l'État régalien, dont la défense."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/sante",
+   "position": "Instaurer une loi pluriannuelle de santé, conditionner les programmes de prévention à des résultats mesurables et converger les tarifs public-privé."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/pme",
+   "position": "Exonérer de CFE et d'URSSAF toute entreprise nouvelle pendant douze mois puis cotiser sur les revenus réels ; avantages fiscaux et sociaux pour médecins en zone sous-dense et reprise par les salariés."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/immo",
+   "position": "Exonération de plein droit de la taxe sur les locaux vacants pendant les travaux autorisés."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/impots-production",
+   "position": "Supprimer C3S et, le cas échéant, CVAE (11,5 Md€) pour diviser par deux les impôts de production (2 % à 1 % du PIB) et supprimer ceux de l'agriculture."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/famille",
+   "position": "Relancer la politique familiale par des allocations financières, notamment le déplafonnement du quotient familial."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ecole-privee",
+   "position": "Instaurer progressivement un chèque-éducation : financement public équivalent que la famille choisisse le public ou le privé, financièrement neutre."
+  }
+ ]
+}

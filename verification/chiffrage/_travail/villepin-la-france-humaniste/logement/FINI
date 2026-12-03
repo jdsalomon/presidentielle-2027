@@ -1,0 +1,19 @@
+Le validateur ne signale aucune erreur sur les 5 lignes de `e01.jsonl`. Seules 3 des 5 mesures ont un montant. Les deux autres sont `inestimable`. Les fourchettes reposent sur des sources partielles.
+
+| Mesure | Fourchette (Md€/an) | Méthode | Confiance |
+|---|---|---|---|
+| 118 : 500 000 logements dont 100 000 sociaux | 0,3 à 2,0 | Calcul : aides à la pierre supplémentaires | faible |
+| 119 : statut de logement social coopératif | inestimable | Le mécanisme d'apport n'est pas défini | faible |
+| 121 : statut unique du bailleur privé (amortissement) | 1,0 à 3,0 de perte de recettes | Estimation indépendante | faible |
+| 122 : Banque publique du logement | inestimable | Ni dotation, ni volume de prêts, ni garantie annoncés | faible |
+| 152 : 30 000 places d'hébergement | 0,25 à 0,9 | Calcul : 30 000 places au coût par place du programme 177 | faible |
+
+- **118 :** seul le surcoût des aides à la pierre est compté. Les coûts fiscaux du logement social (TVA réduite, exonération de taxe foncière) ne sont pas chiffrés, faute de source. L'estimation est donc basse sur ce point.
+- **119 :** la mesure est classée comme doublon de la 118, car les logements coopératifs entrent dans les 100 000 logements sociaux.
+- **121 :** un amortissement du locatif privé existe déjà depuis la loi de finances 2026 (dispositif Jeanbrun). Si le statut du candidat est identique, l'effet net serait proche de zéro. Je n'ai trouvé aucune étude d'impact ni note de Bercy chiffrant ce dispositif. La fourchette repose sur le coût du Pinel (Cour des comptes, 7,3 Md€ sur 2014-2023) et sur des chiffres de presse spécialisée (2 à 3 Md€/an). Une autre estimation, citée par la presse, donne un rendement positif pour l'État.
+- **152 :** le coût par place vient de l'hébergement d'urgence, soit environ 11 300 € par an d'après la Banque des Territoires, à partir de la revue de dépenses IGF-IGAS-IGA. Le coût d'accompagnement du « logement d'abord » n'est pas inclus.
+- **Extraits :** la plupart des PDF et des pages ne se laissaient pas lire. Plusieurs extraits viennent donc de ce que les moteurs de recherche en citaient, pas d'une lecture de la page. Je ne les ai pas revérifiés sur les documents d'origine, ce qui vaut surtout pour les sources de la Cour des comptes, du Sénat et de l'IGF-IGAS-IGA.
+
+TERMINÉ 3 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/villepin-la-france-humaniste/logement: 5/5 mesures chiffrées, 0 erreur(s)

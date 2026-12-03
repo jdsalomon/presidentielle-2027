@@ -1,0 +1,29 @@
+{
+ "unite": "lassalle-resistons/retraites",
+ "a_examiner": [
+  {
+   "ref": "retraites/age-legal",
+   "position": "Établir l'âge de la retraite en fonction des annuités de cotisation, avec un suivi précoce, pour adapter la société au papy-boom."
+  },
+  {
+   "ref": "retraites/indexation-revalorisation",
+   "position": "Garantir par la Constitution le maintien absolu du pouvoir d'achat des retraités face à l'inflation, sans discrimination fiscale ou sociale pesant sur eux."
+  },
+  {
+   "ref": "retraites/validation-trimestres",
+   "position": "Permettre aux étudiants, en alternance ou formation longue, de percevoir une première dotation et ainsi de cotiser."
+  },
+  {
+   "ref": "retraites/duree-cotisation",
+   "position": "Établir l'âge de la retraite en fonction des annuités de cotisation, dès le plus jeune âge."
+  },
+  {
+   "ref": "retraites/gouvernance",
+   "position": "Reconnaître aux 17,8 millions de retraités le statut de troisième partenaire social, à parité avec syndicats et employeurs, avec accès au CESE, COR, comité de suivi et aux caisses."
+  },
+  {
+   "ref": "retraites/systeme-points-repartition",
+   "position": "Maintenir la retraite par répartition et créer un organisme aidant au calcul simple des points acquis."
+  }
+ ]
+}

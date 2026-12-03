@@ -1,0 +1,25 @@
+{
+ "unite": "villepin-la-france-humaniste-NON-DECLARE/numerique-ia",
+ "a_examiner": [
+  {
+   "ref": "numerique-ia/ia-strategie",
+   "position": "Plan sous l'autorité du Président : nouveau nucléaire et IA souveraine, sûre et sobre."
+  },
+  {
+   "ref": "numerique-ia/taxation-numerique",
+   "position": "Assujettit les dépenses d'IA des entreprises à la CSG."
+  },
+  {
+   "ref": "numerique-ia/sante-numerique",
+   "position": "Garantit l'accès rapide à un professionnel de santé par un maillage renforcé et les nouvelles technologies."
+  },
+  {
+   "ref": "numerique-ia/ia-travail",
+   "position": "Crée un rendez-vous technologique dans les conseils sociaux, négocie transformations, reconversions et partage des gains de productivité, et assujettit les dépenses d'IA à la CSG."
+  },
+  {
+   "ref": "numerique-ia/publicite",
+   "position": "Interdit par la loi toute publicité ciblant enfants et jeunes pour des aliments trop gras, salés ou sucrés."
+  }
+ ]
+}

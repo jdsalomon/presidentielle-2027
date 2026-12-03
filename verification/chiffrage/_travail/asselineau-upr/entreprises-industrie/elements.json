@@ -1,0 +1,17 @@
+{
+ "unite": "asselineau-upr/entreprises-industrie",
+ "a_chiffrer": [
+  {
+   "ref": "asselineau-upr-006",
+   "texte": "[asselineau-upr-006] Diminuer de 50 % les charges patronales pour les petites et moyennes entreprises — Vise à compenser l'augmentation des salaires pour les PME (moins de 50 millions d'euros de chiffre d'affaires annuel). | chiffres donnés : 50 % des charges patronales (cible) ; 50 millions d'euros de chiffre d'affaires annuel (autre) | incidence estimée : baisse-recettes | où : corpus/6-divers/asselineau-upr/programme-2022-REFERENCE-pas-2027.md, p. 6 (https://upr.fr/post-img/uploads/2022/10/20220215_Programme-presi-leg-2022.pdf) | document ANTÉRIEUR à la campagne 2027"
+  },
+  {
+   "ref": "asselineau-upr-071",
+   "texte": "[asselineau-upr-071] Investir dans la production de composants électroniques de haut niveau en France | incidence estimée : depense | où : corpus/6-divers/asselineau-upr/programme-2022-REFERENCE-pas-2027.md, p. 14 (https://upr.fr/post-img/uploads/2022/10/20220215_Programme-presi-leg-2022.pdf) | document ANTÉRIEUR à la campagne 2027"
+  },
+  {
+   "ref": "asselineau-upr-104",
+   "texte": "[asselineau-upr-104] Rapatrier la production en France, grâce au contrôle des mouvements de marchandises et de capitaux, pour diminuer l'empreinte écologique — Ouverture d'usines dotées des technologies les plus avancées et les moins polluantes ; les importations contribuent pour 57 % à l'empreinte écologique de la France. | incidence estimée : depense | où : corpus/6-divers/asselineau-upr/programme-2022-REFERENCE-pas-2027.md, p. 18 (https://upr.fr/post-img/uploads/2022/10/20220215_Programme-presi-leg-2022.pdf) | document ANTÉRIEUR à la campagne 2027"
+  }
+ ]
+}

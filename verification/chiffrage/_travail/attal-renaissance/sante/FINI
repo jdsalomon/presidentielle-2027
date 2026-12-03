@@ -1,0 +1,11 @@
+Les deux lignes sont dans `e01.jsonl`, et le validateur ne signale aucune erreur, en mode partiel comme en mode complet.
+
+- **attal-renaissance-046 (assistant médical IA)** : classé `inestimable`, sans montant. Je n'ai trouvé aucune estimation officielle ni indépendante de cette commande publique. Il manque le cahier des charges, le mode de rémunération des prestataires et le nombre d'utilisateurs. Les montants voisins (assistant conversationnel de l'État, enveloppes France 2030) concernent d'autres outils.
+- **attal-renaissance-058 (plan contre la dérive des arrêts maladie)** : économie de 0,5 à 1,0 Md€ par an, avec une confiance faible.
+  - Les bornes viennent des chiffrages de la Cour des comptes (mai 2024) pour des mesures isolées : 470 M€ pour la fin de l'indemnisation des arrêts de moins de 8 jours, 945 M€ pour un délai de carence de 7 jours.
+  - Ces deux montants figurent dans un article de `demarchesadministratives.fr`. La Cour les chiffre bien, mais je n'ai pas pu les relire dans son rapport, dont le PDF était illisible par l'outil. Le communiqué de la Cour, que j'ai pu lire, ne donne que le coût de 12 Md€ en 2022.
+  - Le programme ne détaille pas le plan : la fourchette est donc une hypothèse sur son contenu. Le candidat ne chiffre rien sur ce plan, donc je n'ai rien retranché.
+
+TERMINÉ 2 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/attal-renaissance/sante: 2/2 mesures chiffrées, 0 erreur(s)

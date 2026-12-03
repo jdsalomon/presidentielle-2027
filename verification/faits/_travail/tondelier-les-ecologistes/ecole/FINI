@@ -1,0 +1,15 @@
+L'affirmation a054 est exacte : le chiffre vient de l'Insee et le validateur ne signale aucune erreur.
+
+- **Données de référence :** l'Insee (enquête Emploi 2024, publiée le 18/11/2025) donne 83 % des 25-34 ans enfants de cadres ou de professions intellectuelles supérieures diplômés du supérieur, contre 37 % des enfants d'ouvriers.
+- **Ce qui manque dans le programme :** il ne cite aucune source et ne précise ni la tranche d'âge ni l'année.
+- **Autres chiffres :** le ministère de l'Enseignement supérieur publie des chiffres voisins sur d'autres périmètres. Pour les 25-29 ans et des catégories plus larges, il donne 68 % contre 37 %, ce qui ne contredit pas l'écart.
+- **Incohérences et omissions :** je n'en ai trouvé aucune sur cet élément. Je n'ai donc pas créé de dernier fichier. La validation finale passe sans lui.
+
+Le fichier est `verification/faits/_travail/tondelier-les-ecologistes/ecole/f01.jsonl`. L'extrait recopié est la première moitié de la phrase de l'Insee, car l'outil de lecture de la page ne renvoie qu'environ 125 caractères à la fois.
+
+Sources :
+- [Insee, Inégalités sociales dans l'enseignement scolaire](https://www.insee.fr/fr/statistiques/8612522)
+
+TERMINÉ 1 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/tondelier-les-ecologistes/ecole: 1/1 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

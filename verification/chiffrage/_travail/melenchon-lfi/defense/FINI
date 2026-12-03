@@ -1,0 +1,31 @@
+Les 16 mesures sont écrites dans `e01.jsonl` et `e02.jsonl`, et le validateur passe sans erreur.
+
+Sur les 16, 13 sont chiffrées et 3 sont déclarées inestimables : la 711, la 946 et la 953. La 711 renvoie à la 712. La 946 dépend d'un périmètre d'entreprises non précisé. La 953 n'a pas de format de forces cible.
+
+Un seul chiffre est une estimation officielle de la mesure : l'économie de la 594 (service militaire volontaire, 44 à 60 M€ par an, d'après le Sénat). Les autres sont des calculs ou des ordres de grandeur, avec une confiance faible : la plupart partent d'une hypothèse de pourcentage sur les budgets de la loi de programmation militaire, car aucun budget dédié n'existe.
+
+| Mesure | Sens | Fourchette (Md€ par an) | Base |
+|---|---|---|---|
+| 064 avion spatial | coût | 0,2 – 0,6 | hypothèse de 2 à 6 Md€ sur 10 ans, ancrée sur le budget spatial de la loi de programmation et sur Space Rider |
+| 379 bilan de santé, remise à niveau, permis | coût | 0,9 – 2,1 | 850 000 jeunes par classe d'âge (Cour des comptes) × coût moyen du permis |
+| 592 conscription de 9 mois | coût | 10 – 20 | 850 000 jeunes × 9 mois de SMIC brut (1 823 €, info.gouv.fr), plus encadrement dans la fourchette haute |
+| 594 abroger le service militaire volontaire | économie | 0,044 – 0,06 | Sénat : 53 M€ en 2022, 56 M€ en 2023 |
+| 595 garde nationale | coût | 0,2 – 1,0 | surcoût de 1 Md€ estimé pour la réserve (audition à l'Assemblée, 2023) |
+| 712 surveillance maritime | coût | 0,2 – 0,8 | 5 à 20 % des crédits de la Marine (3,986 Md€) |
+| 724 neutralisation dans l'espace | coût | 0,3 – 1,0 | hypothèse sur le budget spatial de la loi de programmation |
+| 943 « encapacitants » stratégiques | coût | 0,5 – 1,5 | hypothèse sur les lignes renseignement et cyber de la loi de programmation |
+| 944 armée de technologies de rupture | coût | 1,0 – 3,0 | hypothèse sur les lignes innovation, espace, cyber et drones |
+| 945 alternative à Starlink | coût | 0,2 – 1,0 | IRIS² à 15,6 Md€, dont 11,6 Md€ de fonds publics européens, lissés sur 12 ans |
+| 948 fonds marins | coût | 0,05 – 0,3 | hypothèse, faute de budget dédié |
+| 955 adaptation climatique des matériels | coût | 0,3 – 0,6 | 0,5 à 1 % de la mission Défense 2027 (63,4 Md€) |
+| 956 condition militaire, santé des armées, ATHOS | coût | 0,05 – 0,3 | hypothèse sur les 487,6 M€ du service de santé et les 9,6 M€ de mesures pour les blessés |
+
+Limites des sources :
+- Plusieurs pages et PDF (ccomptes.fr, Sénat, LPM actualisée) n'étaient pas lisibles. Certains extraits viennent donc des résumés de recherche et non d'une lecture directe de la page.
+- Pour la 592, le « SMIC revalorisé » n'est pas précisé, et j'ai calculé au SMIC actuel.
+- Les prix du permis viennent de sites commerciaux. Le dernier relevé de l'UFC-Que Choisir date de 2016.
+- Les mesures 724, 943, 944 et 945 se recoupent en partie : leurs fourchettes ne doivent pas être additionnées sans précaution.
+
+TERMINÉ 16 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/melenchon-lfi/defense: 16/16 mesures chiffrées, 0 erreur(s)

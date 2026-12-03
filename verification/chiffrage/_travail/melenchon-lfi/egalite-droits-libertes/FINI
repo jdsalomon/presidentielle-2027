@@ -1,0 +1,26 @@
+Le validateur passe sans erreur : les 11 mesures sont dans `e01.jsonl` (10 mesures) et `e02.jsonl` (1 mesure). Je n'ai lancé que la validation finale, pas le contrôle `--partiel` après chaque fichier.
+
+Dix mesures sont chiffrées en estimations petites, de l'ordre de quelques millions à quelques dizaines de millions d'euros par an. Une est déclarée inestimable.
+
+- **Défenseur des droits (356) :** 0,006 à 0,016 Md€, soit +20 à +50 % sur 31,2 M€ (PLF 2026).
+- **Plan LGBTI (406) :** 0,005 à 0,02 Md€, à partir de la base DILCRAH (8,4 M€ en 2023, dont 45 % pour l'anti-LGBT+) et de l'enveloppe de 2 M€ par an des centres LGBT+.
+- **Fonds enfants de féminicides (433) :** 0,004 à 0,013 Md€, soit 124 orphelins en 2024 × 30 000 à 100 000 € par enfant.
+- **Permanences d'aide aux femmes victimes (434) :** 0,01 à 0,03 Md€, en proportion des 95,6 M€ du programme 137.
+- **Abolition de la prostitution et accompagnement (438) :** 0,015 à 0,06 Md€, pour 5 000 à 15 000 personnes accompagnées à 3 000-4 000 € par an.
+- **Planning familial et associations féministes/LGBTI (441) :** 0,015 à 0,05 Md€.
+- **Traumatisme psychique lié au racisme (458) :** inestimable. Le public visé et le barème de réparation manquent, et le milliard déjà chiffré pour la mesure 451 recouvre peut-être une partie de cette mesure.
+- **Observatoire de la laïcité (802) :** 0,0002 à 0,0006 Md€. L'ordre de grandeur vient d'une réponse ministérielle de l'Assemblée sur les comptes de 2013, que j'ai recalculée sur douze mois.
+- **Miviludes (806) :** 0,0003 à 0,0014 Md€, à partir de 1 M€ en 2024 puis 700 000 € en 2025.
+- **Dispositifs indépendants dans l'enseignement supérieur et la recherche (1044) :** 0,004 à 0,012 Md€, à partir du budget de 3,5 M€ par an contre les violences sexistes et sexuelles.
+- **Personnels permanents des cellules dans l'enseignement supérieur (1045) :** 0,01 à 0,04 Md€.
+
+Presque toutes les estimations reposent sur des hypothèses de ma part (hausse en pourcentage, montant par bénéficiaire, nombre de postes), écrites dans le champ `hypotheses`. La confiance est donc « faible » partout, sauf « moyenne » pour l'Observatoire de la laïcité et la Miviludes.
+
+Trois sources sont plus fragiles :
+- **Pages non lues directement :** pour l'enseignement supérieur, la page du ministère de l'Enseignement supérieur m'a renvoyé une erreur 403. J'ai cité à la place le communiqué du ministère de l'Égalité. Les PDF de la DILCRAH et de la Justice n'étaient pas lisibles par l'outil, donc leurs extraits viennent des résumés de recherche.
+- **Miviludes 2025 :** les 700 000 € viennent d'un exposé des motifs d'amendement, pas de la loi de finances votée.
+- **Postes de l'enseignement supérieur :** le nombre de postes pour la mesure 1045 (150 à 400) n'est appuyé par aucune source officielle.
+
+TERMINÉ 11 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/melenchon-lfi/egalite-droits-libertes: 11/11 mesures chiffrées, 0 erreur(s)

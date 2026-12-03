@@ -1,0 +1,17 @@
+Les cinq éléments sont vérifiés et le validateur donne zéro erreur. Je n'ai trouvé aucune incohérence ni omission sur ces cinq éléments, donc je n'ai pas créé de dernier fichier pour elles. Il n'y a qu'un fichier, `f01.jsonl`.
+
+| Réf. | Verdict | Résumé |
+|---|---|---|
+| a031 | approximatif | Les contrôles d'identité visant les étrangers en situation irrégulière sont documentés dans les gares et les trains (opération des 18 et 19 juin 2025, 4 000 membres des forces de l'ordre). Je n'ai rien trouvé sur les transports urbains, et « rafles » est une qualification. |
+| a032 | invérifiable | Je n'ai trouvé aucune statistique sur les travailleurs devenus sans papiers faute de renouvellement. Seule la baisse des premières régularisations est chiffrée : −42 % sur neuf mois de 2025. |
+| a033 | invérifiable | Il n'y a pas de donnée nationale par secteur que j'aie pu ouvrir, car la page du ministère de l'Intérieur a renvoyé une erreur 403. L'Insee donne des chiffres régionaux (Bourgogne-Franche-Comté) et un taux d'emploi national de 62,4 % en 2024. L'affirmation « aucun hôpital ne peut tourner sans… » suppose en plus un scénario que les données ne permettent pas de trancher. |
+| a034 | exact | Ruffin a déclaré le 28 avril 2026 sur France 2 : « Moi, je suis hostile à l'immigration pour le travail. » |
+| a048 | approximatif | Le durcissement sous Darmanin puis Retailleau est documenté (« expulser plus et régulariser moins »). Le mot « xénophobe » est une appréciation que les données ne permettent pas de confirmer ni d'infirmer. |
+
+Les sources de a031, a032, a034 et a048 sont surtout de la presse ou des associations (franceinfo, InfoMigrants, La Cimade). C'est suffisant pour les verdicts retenus, qui ne sont ni « faux » ni « trompeur ».
+
+J'avais d'abord écrit une date précise pour la circulaire Retailleau (23 janvier 2025) sans l'avoir vérifiée. Ma recherche donnait le 25. Je l'ai remplacée par « en janvier 2025 » avant de lancer le validateur.
+
+TERMINÉ 5 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/arthaud-lutte-ouvriere/immigration: 5/5 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

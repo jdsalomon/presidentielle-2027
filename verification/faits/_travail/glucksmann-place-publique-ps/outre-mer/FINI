@@ -1,0 +1,18 @@
+L'élément a036 est jugé **approximatif**. Le validateur ne signale aucune erreur.
+
+- **Chômage :** il est conforme aux données de l'Insee pour 2025. Chez les 15-24 ans, il va de 33,6 % en Guyane à 45,0 % en Martinique, et atteint 40,2 % à Mayotte. En France, il est de 19,8 %. Tous âges confondus, il va de 13,4 % (Martinique) à 24,9 % (Mayotte), contre 7,7 % en France.
+- **Monopoles :** les auditions du Sénat décrivent des marchés très concentrés, avec des écarts de prix de 37 à 42 % avec la métropole. Elles parlent plutôt d'oligopoles que de monopoles. Les mots « injustes » et « absurdes » relèvent du jugement et ne se vérifient pas.
+- **Services publics défaillants :** je n'ai trouvé aucune donnée chiffrée comparable, donc ce point reste qualitatif.
+- **Source :** le candidat n'en cite aucune.
+
+J'ai aussi relevé une omission, qui vise surtout les éléments de contexte (a045, a054) : aucun chiffrage d'ensemble ne relie les montants du livret écologie (200 Md€ et 50 Md€) aux autres mesures. Le projet de juin 2025 ne chiffre aucun total. Le constat sur les Outre-mer n'est associé à aucun montant dans ces éléments.
+
+Les fichiers sont `f01.jsonl` (la vérification) et `f02.jsonl` (l'omission).
+
+TERMINÉ 1 éléments vérifiés, 1 incohérences
+
+Sources :
+- [Insee, Chômage dans les régions](https://www.insee.fr/fr/statistiques/8733061?sommaire=8733125)
+- [Sénat, La lutte contre la vie chère outre-mer : pansements ou vrais remèdes ?](https://www.senat.fr/rap/r24-514/r24-51419.html)
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/glucksmann-place-publique-ps/outre-mer: 1/1 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

@@ -1,0 +1,21 @@
+TERMINÉ 86 mesures
+
+Le validateur donne 0 erreur et 0 avertissement. Les mesures sont dans `p1/01.jsonl` (28), `02.jsonl` (40) et `03.jsonl` (18).
+
+Le manifeste n'a pas de mesures numérotées, donc tous les `numero_officiel` sont à `null`.
+
+Doutes et choix d'extraction :
+- **Mesures conditionnelles ou en question rhétorique.** J'ai gardé le chèque énergie contre baisse des prix (019), l'APL contre encadrement des loyers (020) et le salaire minimum pour les agriculteurs (028). Je les ai notés `intention`, avec la formulation interrogative signalée dans `detail`.
+- **Mesures laissées de côté** parce qu'elles sont hypothétiques ou sans engagement :
+  - la baisse de 10 % des prestations de Sécurité sociale, formulée au conditionnel ;
+  - l'âge de la retraite à 65 ans, simple exemple de référendum possible ;
+  - l'AME, jugée « humanitaire mais incohérent » sans engagement ;
+  - le regroupement familial, les visas étudiants et le projet de fusion nucléaire ;
+  - le Mercosur et les barrages, intégrés au `detail` de la mesure 045 sur la renégociation des directives.
+- **Citations coupées par des lignes blanches.** Les citations 046, 051 à 053 viennent de passages dont les lignes sont séparées par des lignes vides dans le corpus. Le validateur les a acceptées.
+- **Citations partagées.** Les mesures 069 et 070 (aucune aide aux clandestins, renvoi des clandestins) partagent la même citation, comme 072 et 073 (unanimité dans l'UE, veto à l'ONU).
+- **Fichiers découpés.** `02.jsonl` a été ramené à 40 lignes pour respecter la limite, et le surplus est passé dans `03.jsonl`.
+- **Création du dossier.** Bash a refusé `mkdir`. Le dossier de sortie a été créé par l'outil Write, qui crée les dossiers manquants.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/legendre-a-nous-maintenant/p1: 86 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : entreprises-industrie 15, finances-publiques-fiscalite 10, institutions-democratie 8, immigration 8, ecole 8, securite-justice 6, energie-climat 5, protection-sociale 4, agriculture-alimentation 4, environnement-biodiversite 4, europe-international 4, territoires-ruralite 3, defense 2, sante 1, logement 1, retraites 1, enseignement-superieur-recherche 1, numerique-ia 1

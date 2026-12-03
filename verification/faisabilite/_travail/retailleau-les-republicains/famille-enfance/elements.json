@@ -1,0 +1,77 @@
+{
+ "unite": "retailleau-les-republicains/famille-enfance",
+ "a_examiner": [
+  {
+   "ref": "famille-enfance/ecole-scolarite",
+   "position": "Réaffirme la liberté de choisir l'école, rend l'instruction en famille possible jusqu'à six ans et applique la règle que le harceleur part. Crée des établissements disciplinaires, impose un contrat d'engagement aux familles, instaure zéro écran en primaire et développe bourses au mérite et internats d'excellence."
+  },
+  {
+   "ref": "famille-enfance/service-national",
+   "position": "Réduit les dépenses d'emploi et jeunesse (contrats aidés, service civique, SNU) pour 1,0 Md€ d'économies."
+  },
+  {
+   "ref": "famille-enfance/petite-enfance",
+   "position": "Aligne les micro-crèches sur le régime des MAM et permet à la PMI d'autoriser une micro-crèche en entreprise en moins de six mois. Supprime le plafond du crédit d'impôt famille, relève à 7 000 € l'exonération de la participation de l'employeur à la garde, et revalorise les professionnels."
+  },
+  {
+   "ref": "famille-enfance/justice-mineurs",
+   "position": "Abaisse la majorité pénale à quinze ans en l'inscrivant dans la Constitution et réforme l'excuse de minorité par référendum (printemps 2028). Crée au moins un établissement disciplinaire par académie pour les élèves exclus à répétition."
+  },
+  {
+   "ref": "famille-enfance/numerique-enfants",
+   "position": "Instaure zéro écran à l'école primaire et interdit le téléphone dans les établissements jusqu'à la fin du lycée. Recentre la CNIL sur la protection des mineurs et des familles."
+  },
+  {
+   "ref": "famille-enfance/autonomie-financiere-jeunes",
+   "position": "Conditionne tout revenu public avant 25 ans à une formation, un travail ou un service, avec un recentrage de 5 Md€ finançant un revenu d'engagement, un sas de pré-apprentissage et une prime à l'embauche de 7 000 €."
+  },
+  {
+   "ref": "famille-enfance/allocations-familiales",
+   "position": "Instaure un Revenu familial de 240 € par mois et par enfant dès le premier enfant, jusqu'à 18 ans, qui remplace 12 dispositifs (40,3 Md€, à budget constant), doublé à 480 € pour le troisième enfant. Il est géré via la DGFiP, conditionné à 5 ans de résidence et d'activité pour les étrangers et suspendable par la justice. PAJE, ASF, APL et AEEH sont conservées."
+  },
+  {
+   "ref": "famille-enfance/fiscalite-familles",
+   "position": "Allège la fiscalité des familles et de la transmission d'entreprises (3,0 Md€ rendus aux ménages). Permet de déduire de l'impôt 50 %, 75 % ou 100 % des intérêts d'emprunt de la résidence principale selon 1, 2 ou 3 enfants et plus, avec une réduction plafonnée à 400 € majorés de 400 € par enfant."
+  },
+  {
+   "ref": "famille-enfance/immigration-familles-mna",
+   "position": "Divise par deux le regroupement familial dès 2027 à droit constant (1,5 Md€ d'économies) et le durcit par référendum (été 2028). Vérifie la minorité des MNA, reprend l'évaluation de l'âge par l'État et négocie des accords de raccompagnement."
+  },
+  {
+   "ref": "famille-enfance/emploi-formation-jeunes",
+   "position": "Instaure un pré-apprentissage obligatoire de six à douze mois pour les décrocheurs, avec revenu d'engagement de 500 € conditionné. Garantit qu'aucun jeune ne reste plus de 45 jours sans solution, fait des missions locales le pivot du dispositif et réserve les postes aux jeunes avant tout visa de travail. Réduit de 1,0 Md€ contrats aidés, service civique et SNU."
+  },
+  {
+   "ref": "famille-enfance/prevention-violences-enfants",
+   "position": "Impose sans attendre qu'aucun adulte ne reste seul hors de vue avec un enfant, avec des locaux transparents. Prévoit une formation annuelle obligatoire, un référent protection de l'enfance formé par école et structure, et l'obligation de signaler le moindre doute, le silence étant sanctionné."
+  },
+  {
+   "ref": "famille-enfance/transmission-patrimoine",
+   "position": "Organise un choc de transmission de trois ans relevant le plafond des dons exonérés à 150 000 € pour les moins de 30 ans et 100 000 € pour les moins de 40 ans. Allège la fiscalité des familles et permet aux grands-parents d'aider leurs petits-enfants."
+  },
+  {
+   "ref": "famille-enfance/pedocriminalite-penal",
+   "position": "Inscrit sur une liste nationale et interdit définitivement d'exercer un métier au contact d'enfants toute personne condamnée pour violence sexuelle sur mineur."
+  },
+  {
+   "ref": "famille-enfance/controle-honorabilite",
+   "position": "Instaure un criblage systématique et continu de tout adulte approchant un enfant, sur le modèle du Disclosure and Barring Service britannique, avec signalement obligatoire des adultes écartés. Interdit définitivement d'exercer au contact d'enfants les personnes condamnées et impose la règle de ne jamais laisser un adulte seul hors de vue d'un enfant. Veut aussi prioriser le recrutement de femmes dans l'animation de la petite enfance."
+  },
+  {
+   "ref": "famille-enfance/conge-parental",
+   "position": "Étend le congé de naissance jusqu'aux six mois de l'enfant, facultatif, ouvert à l'un ou l'autre parent et indemnisé à 70 % du salaire dans la limite du plafond de la Sécurité sociale (environ 700 M€). Le congé maternité actuel reste inchangé."
+  },
+  {
+   "ref": "famille-enfance/responsabilite-parents",
+   "position": "Rend obligatoires dans les communes de plus de 5 000 habitants des conseils des droits et devoirs des familles, pouvant réduire ou suspendre les allocations. Permet la suspension du Revenu familial par la justice et impose un contrat d'engagement scolaire aux familles."
+  },
+  {
+   "ref": "famille-enfance/pilotage-politique-jeunesse",
+   "position": "Fait des missions locales le pivot unique du dispositif, sous la responsabilité des régions. Garantit par un dossier numérique unique qu'aucun jeune ne reste plus de 45 jours sans solution après le brevet."
+  },
+  {
+   "ref": "famille-enfance/logement-familles",
+   "position": "Attribue le logement social en priorité aux actifs, avec priorité renforcée aux familles avec enfants, et réexamine la situation des locataires tous les cinq ans. Déduit une quote-part des intérêts d'emprunt pour les familles, refonde le PTZ pour les primo-accédants et facilite la mobilité (transfert de prêt, loyer garanti pour changer de logement)."
+  }
+ ]
+}

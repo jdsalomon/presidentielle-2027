@@ -1,0 +1,13 @@
+Les 25 éléments ont chacun leur ligne de vérification et le validateur final ne signale aucune erreur. Les fichiers f01 à f03 existaient déjà et ont été validés sans modification. J'ai ajouté f04.jsonl pour les trois éléments qui manquaient : a183, a185 et a210.
+
+- **a183 (abattements de donation) : exact.** Service-public.gouv.fr confirme 31 865 € par petit-enfant, 7 967 € par neveu ou nièce, et une période de 15 ans.
+- **a185 (assurance-vie) : exact.** France Assureurs donne un encours de 2 162 Md€ à fin juin 2026. Le chiffre de 20 millions de détenteurs vient d'un résumé de recherche (bilan annuel France Assureurs, janvier 2026), car le PDF n'était pas lisible. J'ai écrit cette limite dans la ligne.
+- **a210 (intérêts de la dette et impôt sur le revenu en 2027) : faux.** Le projet de loi de finances 2027 prévoit environ 102,5 Md€ de recettes d'impôt sur le revenu. La charge d'intérêts est de 91,2 Md€ au sens large (72,9 Md€ pour l'État), donc inférieure dans les deux cas. Le montant de 102,5 Md€ vient aussi d'un résumé de recherche, non recopié depuis une page ouverte, et la ligne le signale.
+
+Le dossier contient aussi un fichier `r01.jsonl` et un `revision.json` datés du 20 novembre, qui proposent une révision de a092, c011 et 082. Le validateur final ne signale aucune erreur, mais je n'ai pas vérifié s'il prend en compte `r01.jsonl`. Je n'y ai pas touché.
+
+Le validateur compte 4 incohérences, alors que f03 contient 5 entrées : 4 de type incohérence et 1 omission (le coût des mesures non chiffrées dans les 150 Md€). Je rapporte donc 4 incohérences.
+
+TERMINÉ 25 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/finances-publiques-fiscalite: 25/25 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

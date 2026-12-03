@@ -1,0 +1,41 @@
+{
+ "unite": "ruffin-debout/securite-justice",
+ "a_examiner": [
+  {
+   "ref": "securite-justice/protection-enfance",
+   "position": "Renforcer l'encadrement des animateurs par les équipes pédagogiques pour prévenir les violences sexuelles."
+  },
+  {
+   "ref": "securite-justice/independance-justice",
+   "position": "Fin de l'inviolabilité du Président et du privilège de juridiction des ministres, suppression de la Cour de justice de la République, parquet indépendant du pouvoir de nomination du Gouvernement, contre-pouvoirs renforcés."
+  },
+  {
+   "ref": "securite-justice/securite-civile-resilience",
+   "position": "Renforcer dès maintenant les moyens des pompiers et de la sécurité civile, soutenir les victimes et préparer les territoires aux crues et aux feux."
+  },
+  {
+   "ref": "securite-justice/probite-elus",
+   "position": "Casier n°2 vierge pour les atteintes à l'ordre social et à la probité comme condition d'éligibilité, et départ immédiat d'un ministre mis en examen."
+  },
+  {
+   "ref": "securite-justice/fraude",
+   "position": "Supprimer la CJIP actuelle, cantonnée à la corruption entre firmes avec extranéité."
+  },
+  {
+   "ref": "securite-justice/squat-expulsions",
+   "position": "Abroger la loi Kasbarian-Bergé et revenir à la prévention des expulsions."
+  },
+  {
+   "ref": "securite-justice/pompiers",
+   "position": "+20 000 sapeurs-pompiers professionnels d'ici 2030 (+10 % par an), revalorisation de 10 % des salaires et de 15 % de l'indemnité des volontaires, nouveaux financements des SDIS, équipements (cagoules filtrantes, détecteurs de CO), statut de travailleurs essentiels."
+  },
+  {
+   "ref": "securite-justice/feux-forets-flotte",
+   "position": "Flotte d'une trentaine de Canadair ou équivalents (900 M€ sur 5 ou 6 ans), retour à au moins 5 000 camions-citernes, détection par drones."
+  },
+  {
+   "ref": "securite-justice/justice-environnement",
+   "position": "Responsabilité pénale des dirigeants : présomption de connaissance, délit de faute systémique, encadrement de la délégation de pouvoir, délit de manquement au devoir de vigilance, sanctions dissuasives."
+  }
+ ]
+}

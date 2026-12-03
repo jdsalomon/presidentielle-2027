@@ -1,0 +1,57 @@
+{
+ "unite": "philippe-horizons/energie-climat",
+ "a_chiffrer": [
+  {
+   "ref": "philippe-horizons-072",
+   "texte": "[philippe-horizons-072] Intégrer un volet environnemental au futur service national — Les jeunes pourront participer à des missions de débroussaillage, d'entretien des forêts ou de sensibilisation du public. | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/themes/adaptation-climatique.md (https://www.edouardphilippe.fr/programme/adaptation-climatique)"
+  },
+  {
+   "ref": "philippe-horizons-224",
+   "texte": "[philippe-horizons-224] Lancer 8 réacteurs nucléaires supplémentaires, en plus des 6 déjà prévus, soit 14 nouveaux réacteurs | chiffres donnés : 8 réacteurs (cible) ; 6 réacteurs (reference) ; 14 réacteurs (cible) | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 7 ; corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 34"
+  },
+  {
+   "ref": "philippe-horizons-226",
+   "texte": "[philippe-horizons-226] Engager un plan Messmer des énergies de la Terre, géothermie et biométhane — En investissant dans les technologies de rupture et en déployant les solutions en lien avec les collectivités et les agriculteurs. | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 34 ; corpus/3-centre/philippe-horizons/themes/energie.md (https://www.edouardphilippe.fr/programme/energie)"
+  },
+  {
+   "ref": "philippe-horizons-227",
+   "texte": "[philippe-horizons-227] Électrifier massivement nos usages pour sortir du pétrole et du gaz — Accompagner les Français pour que cette électrification ne pèse pas sur leur pouvoir d'achat. | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 34 ; corpus/3-centre/philippe-horizons/themes/energie.md (https://www.edouardphilippe.fr/programme/energie)"
+  },
+  {
+   "ref": "philippe-horizons-228",
+   "texte": "[philippe-horizons-228] Concentrer MaPrimRenov sur le changement de chauffage | incidence estimée : economie | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 34"
+  },
+  {
+   "ref": "philippe-horizons-232",
+   "texte": "[philippe-horizons-232] Créer un opérateur public unique de l'adaptation en fusionnant les quatre agences existantes | chiffres donnés : quatre agences (reference) | incidence estimée : economie | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 34 ; corpus/3-centre/philippe-horizons/themes/adaptation-climatique.md (https://www.edouardphilippe.fr/programme/adaptation-climatique)"
+  },
+  {
+   "ref": "philippe-horizons-237",
+   "texte": "[philippe-horizons-237] Climatiser massivement les lieux qui accueillent des personnes fragiles — Notamment les crèches, les écoles, les EHPAD et les logements sociaux. | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 7 ; corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 34"
+  },
+  {
+   "ref": "philippe-horizons-238",
+   "texte": "[philippe-horizons-238] Étendre le soutien du fonds chaleur aux réseaux de froid — Pour rafraîchir notamment les crèches, les écoles, les EHPAD et les logements sociaux. | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 34 ; corpus/3-centre/philippe-horizons/themes/adaptation-climatique.md (https://www.edouardphilippe.fr/programme/adaptation-climatique)"
+  },
+  {
+   "ref": "philippe-horizons-241",
+   "texte": "[philippe-horizons-241] Multiplier les plantations d'arbres pour donner de l'ombre aux villes | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/themes/adaptation-climatique.md (https://www.edouardphilippe.fr/programme/adaptation-climatique)"
+  },
+  {
+   "ref": "philippe-horizons-242",
+   "texte": "[philippe-horizons-242] Lancer un plan baignade national : rendre nos rivières baignables et rénover nos piscines | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 35 ; corpus/3-centre/philippe-horizons/themes/adaptation-climatique.md (https://www.edouardphilippe.fr/programme/adaptation-climatique)"
+  },
+  {
+   "ref": "philippe-horizons-249",
+   "texte": "[philippe-horizons-249] Investir massivement dans la capture de carbone | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/themes/energie.md (https://www.edouardphilippe.fr/programme/energie)"
+  },
+  {
+   "ref": "philippe-horizons-253",
+   "texte": "[philippe-horizons-253] Baisser le prix de l'électricité pour les industriels | incidence estimée : baisse-recettes | où : corpus/3-centre/philippe-horizons/le-programme-15-themes.md (https://www.edouardphilippe.fr/programme)"
+  },
+  {
+   "ref": "philippe-horizons-254",
+   "texte": "[philippe-horizons-254] Rénover les bâtiments publics dans le cadre du plan d'adaptation climatique | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/le-programme-15-themes.md (https://www.edouardphilippe.fr/programme)"
+  }
+ ]
+}

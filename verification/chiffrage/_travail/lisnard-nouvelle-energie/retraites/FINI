@@ -1,0 +1,18 @@
+Les trois mesures sont écrites dans `e01.jsonl`, et le validateur ne signale aucune erreur, en mode partiel comme en mode complet.
+
+- **150, âge légal à 65 ans :** économie de 4 à 9 Md€ par an, méthode `estimation-officielle`, confiance moyenne.
+  - Je pars de l'estimation de la direction générale du Trésor reprise dans le rapport du Sénat : passer de 62 à 64 ans économise environ 13 Md€ pour les retraites. Elle ajoute environ 5 Md€ de prestations hors retraites, soit environ 4 Md€ net par année d'âge.
+  - Le bas de la fourchette compte un an de plus que les 64 ans de la loi de 2023. Le haut part de l'âge en vigueur aujourd'hui (62 ans 9 mois, réforme suspendue jusqu'en 2028).
+  - Aucune estimation officielle de 64 à 65 ans n'existe : j'ai supposé un effet proportionnel à chaque année d'âge.
+- **151, socle de pension et minimum-vieillesse à 1000 €/mois :** inestimable, confiance faible.
+  - Le minimum-vieillesse à 1000 € est déjà inférieur à l'ASPA actuelle (1 012 € fin 2024 d'après la DREES), donc son effet net est proche de zéro.
+  - Le candidat ne donne pas le montant du socle universel « sans condition », ni son articulation avec les pensions existantes. Je n'ai pas pu le chiffrer.
+  - Aucune source n'est jointe à cette ligne : je n'ai pas réussi à lire les fiches DREES (PDF illisibles par l'outil).
+- **153, Agence Centrale Publique de Retraite :** économie de 0,9 à 1,8 Md€ par an, méthode `calcul`, confiance faible.
+  - Les charges de gestion du système de retraites sont de 8,8 Md€ en 2023 (Cour des comptes). J'ai supposé une économie de 10 à 20 % par mutualisation.
+  - Je cite aussi l'Institut Montaigne (note de 2020, environ 1 à 2 Md€) dans le calcul, mais seulement d'après un résumé de recherche, sans l'avoir ouvert : il n'est pas dans les sources vérifiées.
+  - Les coûts de transition ne sont pas comptés.
+
+TERMINÉ 2 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/lisnard-nouvelle-energie/retraites: 3/3 mesures chiffrées, 0 erreur(s)

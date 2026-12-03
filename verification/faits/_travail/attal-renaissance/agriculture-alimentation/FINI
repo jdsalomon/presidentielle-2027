@@ -1,0 +1,16 @@
+J'ai vérifié les 6 éléments et rédigé leurs lignes dans `f01.jsonl`. Le validateur final passe sans erreur. Les six verdicts sont « approximatif », parce que chaque constat est en partie juste.
+
+- **a082 (normes) :** les importations doivent respecter les limites de résidus de pesticides de l'UE. Des pesticides interdits dans l'UE restent pourtant autorisés dans plusieurs pays d'Amérique du Sud. Le constat vaut donc pour les modes de production, pas pour les normes sanitaires du produit fini.
+- **a090 (revenu et Egalim) :** le bilan du Sénat d'octobre 2019 va dans le même sens, mais il ne porte que sur Egalim 1. Je n'ai pas pu lire les conclusions de l'évaluation de l'Assemblée sur Egalim 2.
+- **a114 (Attal Premier ministre) :** l'abandon de la hausse de la fiscalité du gazole non routier et la réduction des délais de recours datent de son gouvernement. La pérennisation du dispositif TODE vient de la loi de financement de la Sécurité sociale pour 2025, après son départ de Matignon. Je n'ai pas pu consulter le décret ni la date de promulgation de cette loi sur Légifrance.
+- **a117 (exploitants) :** l'Insee compte environ 1,59 million d'exploitations en 1970 et près de 390 000 en 2020. La perte d'environ 1,2 million concerne donc les exploitations, pas les exploitants, dont je n'ai pas trouvé le nombre pour 1970.
+- **a139 (budget agricole européen) :** la proposition initiale de juillet 2025 baisse la PAC de 20 %, de 387 à 300 milliards d'euros, selon le Sénat. Un relèvement à 408,7 milliards proposé en janvier 2026 ne repose que sur une source, que je n'ai pas recoupée.
+- **a157 (Mercosur) :** l'accord ne modifie pas les normes sanitaires et phytosanitaires de l'UE. L'écart porte sur les méthodes de production, pas sur les normes sanitaires du produit. La page de la Commission européenne a renvoyé une erreur 403, donc je me suis appuyé sur Euronews.
+
+Aucun de ces verdicts ne s'appuie sur une source officielle de l'UE ou de l'État lue en direct (les extraits viennent du Sénat, de l'Insee, d'Euronews, de Web-agri et de Cogedis), ce qui m'a conduit à ne retenir aucun verdict « faux » ou « trompeur ».
+
+Je n'ai trouvé aucune incohérence ni omission à signaler, y compris par rapport au chiffrage d'ensemble a071 (150 milliards d'euros d'économies, aucun impôt en plus). Je ne disposais ni du détail de ses lignes ni du chiffrage des mesures agricoles. Je n'ai donc pas créé de second fichier.
+
+TERMINÉ 6 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/agriculture-alimentation: 6/6 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

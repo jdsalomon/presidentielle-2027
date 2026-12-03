@@ -1,0 +1,14 @@
+TERMINÉ 70 mesures
+
+Le validateur donne 0 erreur et 0 avertissement. Les mesures sont dans `01.jsonl` (24), `02.jsonl` (15) et `03.jsonl` (31). Le candidat ne numérote pas ses mesures, donc `numero_officiel` vaut `null` partout et aucun numéro officiel ne peut manquer.
+
+- **Programme sans mesures sectorielles :** le programme de Mlekuz ne porte que sur le processus constituant (référendum d'initiative constituante, assemblée tirée au sort, VIe République). Il n'y a rien sur la santé, les retraites ou l'immigration. 62 mesures sur 70 sont donc en `institutions-democratie`.
+- **Origine du texte :** le « programme détaillé » est le livre blanc de l'ONG Démocratie Ouverte, repris avec l'accord de ses auteurs. Il porte la mention « VERSION NON DÉFINITIVE ».
+- **Mesure 024 :** les trois voies de déclenchement du référendum (art. 89, art. 11, changement de régime) sont présentées comme des options sans choix arrêté. Je l'ai classée `intention`, avec cette précision dans `detail`.
+- **Mesures 015 et 016 :** ces deux lignes partagent la même phrase source de la page web, découpée en deux actions séparables : la dissolution, puis la nomination du Premier ministre.
+- **Mesure 041 :** ses chiffres (200 000 citoyens, 17 000 communes) sont de simples références, donc la précision est `precise` et non `chiffree`.
+- **Aucun passage illisible :** un seul fragment a été lu par OCR (page 10, « oeuvre. »), sans effet sur les mesures.
+- **Script temporaire :** j'ai tenté d'abord de générer le fichier avec un script dans `/tmp`, hors du dossier autorisé. La commande a été refusée et rien n'a été créé. J'ai ensuite écrit les fichiers directement dans le dossier de sortie.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/mlekuz-trajectoire/p1: 70 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : institutions-democratie 62, culture-medias-sport 6, numerique-ia 1, travail-salaires 1

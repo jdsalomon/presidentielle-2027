@@ -1,0 +1,57 @@
+{
+ "unite": "lisnard-nouvelle-energie/institutions-democratie",
+ "a_examiner": [
+  {
+   "ref": "institutions-democratie/referendum-usage",
+   "position": "Référendum pour arbitrer en cas de blocage lié à des règles supranationales, et référendum constitutionnel pour valider le schéma État/Province/Bloc communal."
+  },
+  {
+   "ref": "institutions-democratie/constitution-droits",
+   "position": "Supprime le principe de précaution de la Constitution pour établir un principe de responsabilité."
+  },
+  {
+   "ref": "institutions-democratie/reforme-ue",
+   "position": "Négocie un Traité de démocratisation de l'Europe renforçant Conseil européen et Parlement, et redéfinit les compétences européennes."
+  },
+  {
+   "ref": "institutions-democratie/pouvoirs-parlement",
+   "position": "Droit d'initiative réservé sur un périmètre législatif, contrôle renforcé du gouvernement et diagnostic préalable avant toute nouvelle norme."
+  },
+  {
+   "ref": "institutions-democratie/echelons",
+   "position": "Trois niveaux (État / Province / Bloc communal) avec quarante ou cinquante provinces remplaçant départements et régions, validé par référendum constitutionnel."
+  },
+  {
+   "ref": "institutions-democratie/justice-independance",
+   "position": "Transforme le CSM en Conseil supérieur de la justice plus pluraliste et ne couvre plus par la hiérarchie les manquements de la justice."
+  },
+  {
+   "ref": "institutions-democratie/competences-locales",
+   "position": "Transfère aux collectivités l'essentiel des compétences de l'État hors régalien et un pouvoir normatif, avec subsidiarité ascendante constitutionnalisée."
+  },
+  {
+   "ref": "institutions-democratie/nominations",
+   "position": "Nomme dès le premier jour un gouvernement de douze ministres et fait déposer dans les trente jours une loi d'habilitation pour transformer l'État par ordonnances."
+  },
+  {
+   "ref": "institutions-democratie/president-pouvoirs",
+   "position": "Recentre le Président sur préparer et prendre les grandes décisions (avec le Haut-Commissariat au Plan), gérer les crises majeures et assurer le lien entre les composantes de la Nation."
+  },
+  {
+   "ref": "institutions-democratie/immigration-constitution",
+   "position": "Inscrit la primauté du droit national en matière migratoire dans la Constitution pour rendre inapplicables les décisions contraires de la CJUE et de la CEDH ; un référendum sera nécessaire."
+  },
+  {
+   "ref": "institutions-democratie/droit-europeen",
+   "position": "Bras de fer avec la CEDH, primauté du droit national en matière migratoire inscrite dans la Constitution, référendum en cas de blocage supranational avec révision de la hiérarchie des normes."
+  },
+  {
+   "ref": "institutions-democratie/regle-or",
+   "position": "Instaure une règle d'or de limitation des déficits publics, appliquée au fonctionnement mais pas à l'investissement."
+  },
+  {
+   "ref": "institutions-democratie/simplification",
+   "position": "Recentre la loi sur les grands principes (hors fiscalité et droit pénal), codes simplifiés, réécriture du droit sur des principes clairs, diagnostic préalable, rapport annuel des contradictions avec réponse législative sous douze mois."
+  }
+ ]
+}

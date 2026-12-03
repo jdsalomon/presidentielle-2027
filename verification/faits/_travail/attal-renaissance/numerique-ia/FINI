@@ -1,0 +1,12 @@
+Les 27 éléments ont chacun leur ligne et le validateur ne signale plus aucune erreur. Les quatre incohérences et omissions étaient déjà dans f04.jsonl. Je les ai relues sans les modifier. Elles sont donc avant f05 et non dans le dernier fichier, ce que le validateur accepte.
+
+J'ai ajouté f05.jsonl pour les cinq éléments restants :
+- **a180 (SpaceX) :** approximatif. Les contrats NASA sont documentés (2,6 Md$ en 2014), mais le texte ne parle ni des capitaux privés ni de Starlink.
+- **a190 (3 à 5 h d'écran) :** approximatif. Santé publique France donne 4 h 11 pour les 6-17 ans, mais la donnée date de 2015. Les moins de 12 ans sont en dessous de 3 h.
+- **a191 (« experts unanimes ») :** approximatif. Les effets cités sont ceux que l'Anses retient, mais elle note l'absence de consensus sur l'addiction. Je n'ai pas pu ouvrir la page de l'Anses, et je m'appuie sur un relais, la Fédération Addiction. Le validateur refusait « trompeur » sans source officielle.
+- **a192 (adoption le 21 juillet, censure le 14 août) :** exact. La censure vise le seul article 1er.
+- **a193 (750 000 enfants, plus d'un an) :** invérifiable. Je n'ai trouvé aucune donnée officielle sur la classe d'âge de 15 ans ni sur la durée d'une nouvelle procédure.
+
+TERMINÉ 27 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/numerique-ia: 27/27 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

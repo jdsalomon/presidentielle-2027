@@ -1,0 +1,14 @@
+TERMINÉ 60 affirmations, 4 chiffrages
+
+Le validateur donne 0 erreur sur les fichiers a01 à a03 et b01. Les deux documents ont été lus en entier.
+
+- **Aucun chiffrage global.** Le candidat ne donne ni coût total, ni montant d'économies ou de recettes, ni solde pour son programme. Il refuse d'ailleurs la « formule magique » et dit définir la politique avant son financement. Aucune affirmation de type `budget-global` n'a donc été écrite.
+- **Aucune source citée.** Les 60 affirmations n'ont presque jamais de `source_citee` (une seule, « chefs militaires », a52). Les chiffres sont avancés sans référence : dette de 1 400 Md€, pauvreté à 15,4 %, exonérations de 66 à 80 Md€, 130 dossiers par enquêteur, etc.
+- **Peu de coûts ou de financements.** Les 4 lignes `b` sont des financements non chiffrés : réduction des aides fiscales pour la baisse des impôts de production, financements innovants avec les collectivités, retour de l'épargne privée pour la puissance de calcul IA, complément possible des collectivités pour l'avance jeunesse. Aucune mesure n'a de coût chiffré, y compris les aides de 2 000 € et 3 000 € pour les jeunes.
+- **Prévisions.** Deux seulement : « centaines de milliers d'emplois » du bâtiment écologique (a42) et « huit cent mille emplois » si les 55-64 ans atteignaient le niveau d'emploi allemand (a50).
+- **Synthèse.** La synthèse reprend la lettre, sans chiffre nouveau. Je l'ai rattachée comme source supplémentaire de 14 affirmations, en gardant la citation de la lettre. La synthèse écrit « Lyhanna » pour l'affaire du Gers, nom absent de la lettre.
+- **Passages illisibles.** Aucun. Les pages marquées « texte en image, OCR » ne contiennent que des bandeaux ou des citations mises en exergue.
+
+Un doute : j'ai classé a50 (800 000 emplois) en `prevision` parce qu'il justifie la mesure sur l'emploi des seniors. C'est pourtant un potentiel théorique de gain d'emplois, pas un effet annoncé d'une mesure.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/2-gauche/cazeneuve-la-convention/p1: 60 affirmations, 4 chiffrages, 0 erreur(s)

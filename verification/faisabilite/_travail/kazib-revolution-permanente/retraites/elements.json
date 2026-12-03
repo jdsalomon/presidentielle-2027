@@ -1,0 +1,33 @@
+{
+ "unite": "kazib-revolution-permanente/retraites",
+ "a_examiner": [
+  {
+   "ref": "retraites/age-legal",
+   "position": "Retraite à 60 ans sans condition d'annuité, et à 55 ans pour les métiers pénibles, également sans condition d'annuité."
+  },
+  {
+   "ref": "retraites/penibilite-carrieres-longues",
+   "position": "Retraite à 55 ans pour les métiers pénibles sans condition d'annuité, avec critères collectifs de pénibilité par métier, entreprise, établissement, service ou atelier, et droits ouverts à tous les salariés des secteurs dangereux, comme pour l'amiante."
+  },
+  {
+   "ref": "retraites/pension-minimale",
+   "position": "Minimum vieillesse ou pensions au moins au niveau du SMIC quel que soit le nombre de trimestres, revalorisés comme les minima sociaux pour couvrir tous les besoins."
+  },
+  {
+   "ref": "retraites/financement",
+   "position": "Remplacer le financement par cotisations sur les salaires par un impôt sur le grand patronat."
+  },
+  {
+   "ref": "retraites/validation-trimestres",
+   "position": "Ne plus décompter du calcul des annuités les périodes de minima sociaux, de congé maladie ou de longue durée."
+  },
+  {
+   "ref": "retraites/duree-cotisation",
+   "position": "Retraite à 60 ans, et à 55 ans pour les métiers pénibles, sans conditions d'annuité."
+  },
+  {
+   "ref": "retraites/regimes",
+   "position": "Aligner l'ensemble des régimes sur les plus favorables."
+  }
+ ]
+}

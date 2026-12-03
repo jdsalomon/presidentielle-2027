@@ -1,0 +1,19 @@
+Les 50 éléments sont vérifiés et le validateur final passe : 50/50 éléments, 4 incohérences, 0 erreur.
+
+Certaines vérifications reposent sur des sources secondaires ou incomplètes :
+- **Pages officielles illisibles :** les PDF des Douanes (tableau sectoriel), de la feuille de route verre et de la Cour des comptes (rapport de 2024) n'ont pas pu être lus. J'ai donc recopié des extraits issus de synthèses de presse ou de résultats de recherche, pas des pages officielles.
+- **Éléments classés `invérifiable` :** a049, a154, a196, a198, a199, a357, a407, a422, a684, c073, c078 et c122.
+- **Verdicts `trompeur` :** a053 (les 262 M€ incluent environ 97 M€ de frais fiscaux) et a359 (les 10 % de subventions et le facteur 8 concernent les entreprises chinoises).
+- **Verdicts à nuancer :** certains `approximatif` reposent sur des données partielles, notamment a334, dont la valeur de 2010 reste non confirmée.
+
+Les 4 lignes de fin de fichier sont :
+- **Total du budget :** a675, a676 et a790. Les lignes détaillées donnent 48 à 66,5 Md€ (22 + 26 à 22 + 44,5), contre 48 à 62 Md€ annoncés.
+- **Omission de chiffrage :** les mesures du volet industrie (friches, électricité, participations, « 100 produits ») ne figurent pas dans le total de 5,7 et 12,6 Md€ (a791, 305, c078, c073).
+- **Eurolysine :** le livret présente les droits de 50 % comme efficaces, puis comme neutralisés par la baisse des prix chinoise (a389 et a390).
+- **Emplois industriels :** l'Insee donne environ 834 000 emplois perdus, contre « près d'un million » dans le livret (a335 et a336).
+
+Les fichiers sont dans `verification/faits/_travail/ruffin-debout/entreprises-industrie/` (f01.jsonl à f06.jsonl).
+
+TERMINÉ 50 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/ruffin-debout/entreprises-industrie: 50/50 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

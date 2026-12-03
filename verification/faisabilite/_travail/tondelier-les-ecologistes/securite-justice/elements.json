@@ -1,0 +1,185 @@
+{
+ "unite": "tondelier-les-ecologistes/securite-justice",
+ "a_examiner": [
+  {
+   "ref": "securite-justice/pol-effectifs",
+   "position": "Allonger la formation initiale et continue, encadrer les premières affectations et mettre en place un plan de prévention de la souffrance au travail."
+  },
+  {
+   "ref": "securite-justice/justice-moyens",
+   "position": "Créer 9 000 postes de magistrats, 10 000 de greffiers et 7 000 d'attachés de justice sur dix ans, revaloriser les salaires, numérique, justice familiale en 3 à 6 mois."
+  },
+  {
+   "ref": "securite-justice/protection-enfance",
+   "position": "Imprescriptibilité des crimes sur mineurs, crime d'inceste, attestation d'honorabilité étendue, suspension de l'autorité parentale pendant l'enquête, repérage systématique, contrôle des structures de l'ASE, plan contre la prostitution juvénile."
+  },
+  {
+   "ref": "securite-justice/violences-femmes",
+   "position": "Loi intégrale dotée de 3 Md€, juridictions spécialisées dans chaque tribunal, centres d'urgence 24h/24, plus de TGD et bracelets anti-rapprochement, meilleur accueil en commissariat, formation de la haute fonction publique, maisons des familles."
+  },
+  {
+   "ref": "securite-justice/etrangers-delinquants",
+   "position": "Supprimer les OQTF automatiques ou inapplicables et en finir avec la rétention administrative."
+  },
+  {
+   "ref": "securite-justice/pol-proximite",
+   "position": "Créer une police nationale de proximité hors politique du chiffre et installer des commissariats de proximité dans les zones sensibles."
+  },
+  {
+   "ref": "securite-justice/independance-justice",
+   "position": "Supprimer la Cour de justice de la République, aligner le parquet sur le siège (avis conforme du CSM) et renforcer l'indépendance de la justice administrative."
+  },
+  {
+   "ref": "securite-justice/justice-mineurs",
+   "position": "Primauté de l'éducatif, limiter les comparutions immédiates, irresponsabilité pénale à 13 ans, abroger la loi Attal de 2025, suspendre 20 nouveaux CEF et transformer les 51 existants en centres d'insertion."
+  },
+  {
+   "ref": "securite-justice/securite-civile-resilience",
+   "position": "Adapter missions et moyens de la sécurité civile au climat et doubler les moyens matériels."
+  },
+  {
+   "ref": "securite-justice/narco-enquetes",
+   "position": "Renforcer moyens financiers et cyber, JIRS dans chaque cour d'appel avec le PNACO et l'OFAST, saisie des avoirs, contrôle des ports et aéroports, rapport de force avec les pays refuge, coopération européenne et cellule européenne de renseignement financier."
+  },
+  {
+   "ref": "securite-justice/probite-elus",
+   "position": "Inéligibilité à vie et démission pour les élus condamnés pour détournement ou corruption, durcir la prise illégale d'intérêts et le pantouflage, soutenir les associations anticorruption."
+  },
+  {
+   "ref": "securite-justice/terro-strategie",
+   "position": "Plan de prévention dans les zones de recrutement, réponse pénale contre recruteurs jihadistes et extrême droite violente, lutte contre les circuits financiers, encadrement des mineurs, coopération internationale, cellule européenne de renseignement financier, révision de l'opération Sentinelle."
+  },
+  {
+   "ref": "securite-justice/drogues-politique",
+   "position": "Légaliser et encadrer le cannabis, avec distribution par structures à but non lucratif, dépénaliser l'usage de toutes les drogues et pérenniser la réduction des risques."
+  },
+  {
+   "ref": "securite-justice/places-prison",
+   "position": "Moratoire sur la construction de nouvelles places de prison, hors remplacement des prisons insalubres."
+  },
+  {
+   "ref": "securite-justice/detention-conditions",
+   "position": "Numerus clausus à 100 % des capacités (133 % actuellement), rénovation des lieux de détention, accès aux droits et aux soins, travail rémunéré, bureaux de vote, unités de vie familiale, une activité hebdomadaire opposable."
+  },
+  {
+   "ref": "securite-justice/acces-justice",
+   "position": "Améliorer l'aide juridictionnelle (ouverte au pré-contentieux), regrouper les centres d'accès au droit et créer des points dans les zones isolées, permanences juridiques."
+  },
+  {
+   "ref": "securite-justice/fraude",
+   "position": "Supprimer la CJIP, lutte prioritaire contre blanchiment et corruption par les JIRS, restitution des biens mal acquis."
+  },
+  {
+   "ref": "securite-justice/pol-deontologie",
+   "position": "Interdire les contrôles d'identité aléatoires avec récépissé, remplacer IGPN et IGGN par un organisme indépendant rattaché à la Défenseure des droits, port du matricule et caméras, protéger les lanceurs d'alerte, abroger les dispositions de la loi Cazeneuve sur l'ouverture du feu."
+  },
+  {
+   "ref": "securite-justice/squat-expulsions",
+   "position": "Systématiser la saisine de la commission de surendettement avant toute expulsion pour impayés et ouvrir le Fonds social logement et la trêve hivernale aux résidents mobiles."
+  },
+  {
+   "ref": "securite-justice/incivilites-amendes",
+   "position": "Mettre fin aux amendes forfaitaires délictuelles, dépénaliser la mendicité agressive, indexer les amendes sur le revenu pour les infractions les plus graves."
+  },
+  {
+   "ref": "securite-justice/islamisme",
+   "position": "Saisine obligatoire d'un juge judiciaire pour les dissolutions, abrogation de la loi séparatisme au profit de la police des cultes de 1905, meilleure réponse pénale contre les recruteurs jihadistes."
+  },
+  {
+   "ref": "securite-justice/surveillance-techno",
+   "position": "Appliquer l'interdiction de la reconnaissance faciale en temps réel, encadrer la vidéosurveillance avec évaluation indépendante et priorité à la présence humaine."
+  },
+  {
+   "ref": "securite-justice/alternatives-peines",
+   "position": "Développer la justice restaurative, la probation, le placement extérieur et la semi-liberté, renforcer les SPIP et les possibilités de TIG."
+  },
+  {
+   "ref": "securite-justice/discriminations-haine",
+   "position": "Tolérance zéro sur les actes racistes, islamophobes ou antisémites, sanctions plus fortes des discours de haine et propos anti-LGBTQIA+, exclusion des marchés publics des entreprises condamnées pour discrimination."
+  },
+  {
+   "ref": "securite-justice/frontieres",
+   "position": "Mettre fin aux violences, à la militarisation et aux refoulements illégaux aux frontières, démanteler Frontex au profit d'une agence de protection des droits fondamentaux et remettre en cause les accords du Touquet."
+  },
+  {
+   "ref": "securite-justice/statistiques-performance",
+   "position": "Créer une police de proximité pour sortir de la politique bureaucratique du chiffre."
+  },
+  {
+   "ref": "securite-justice/renseignement",
+   "position": "Accroître la coopération européenne (bases partagées, opérations communes) et sortir de la dépendance aux renseignements et outils américains."
+  },
+  {
+   "ref": "securite-justice/prostitution",
+   "position": "Renforcer les moyens contre la traite, le proxénétisme et les violences, et développer les programmes de sortie et de réinsertion."
+  },
+  {
+   "ref": "securite-justice/pompiers",
+   "position": "Statut modernisé du pompier volontaire avec rémunération revalorisée, protection sociale renforcée et validation des compétences."
+  },
+  {
+   "ref": "securite-justice/feux-forets-flotte",
+   "position": "Doubler les moyens matériels de la sécurité civile (flotte aérienne, unités interrégionales, stocks stratégiques)."
+  },
+  {
+   "ref": "securite-justice/justice-environnement",
+   "position": "Plus d'inspecteurs ICPE et amende maximale à 500 000 €, programme de protection de la forêt guyanaise, référé unique environnemental, transposition de la directive sur la criminalité environnementale."
+  },
+  {
+   "ref": "securite-justice/ecole-securite",
+   "position": "Mobiliser la communauté éducative : formation de tous au plan pHARe et postes spécialisés dans chaque académie."
+  },
+  {
+   "ref": "securite-justice/maintien-ordre",
+   "position": "Nouvelle doctrine fondée sur dialogue, désescalade et force strictement proportionnée avec équipes de liaison (ELI), interdire LBD40 et grenades mutilantes, démanteler les unités type BRAV-M."
+  },
+  {
+   "ref": "securite-justice/justice-economique",
+   "position": "Échevinage et juges citoyens et syndicaux dans les tribunaux de commerce, administration publique des mandataires, échevinage aux prud'hommes, sanctions commerciales systématiques et risque pénal limité aux entreprises de plus de 10 salariés."
+  },
+  {
+   "ref": "securite-justice/passeurs",
+   "position": "Créer un parquet européen contre le trafic d'êtres humains et réformer le délit d'aide à l'entrée et au séjour pour protéger les militants humanitaires."
+  },
+  {
+   "ref": "securite-justice/lois-liberticides",
+   "position": "Abroger les dispositions liberticides des lois Sécurité globale, Séparatisme et état d'urgence permanent, les perquisitions administratives et mesures de surveillance hors suivi judiciaire, supprimer les fichiers attentatoires, encadrer les dissolutions."
+  },
+  {
+   "ref": "securite-justice/detention-regime-securite",
+   "position": "Revaloriser le travail des agents pénitentiaires, les associer au suivi des détenus et garantir leur sécurité."
+  },
+  {
+   "ref": "securite-justice/aide-victimes",
+   "position": "Remboursement intégral du psychotraumatisme, centres d'urgence 24h/24, meilleur accueil en commissariat, bureaux d'aide dans les juridictions, prise en charge des frais de procédure, mémorial du terrorisme, accompagnement des victimes du narcotrafic."
+  },
+  {
+   "ref": "securite-justice/pol-judiciaire",
+   "position": "Placer les effectifs judiciaires sous la seule autorité des procureurs et corriger les déséquilibres de la réforme Darmanin."
+  },
+  {
+   "ref": "securite-justice/narco-prevention",
+   "position": "Protéger les enfants de l'entrée dans le trafic, soutenir projets sociaux et économiques des quartiers par fonds publics, accompagner les victimes du narcotrafic et leurs familles."
+  },
+  {
+   "ref": "securite-justice/cyber",
+   "position": "Plus de moyens contre la cybercriminalité et pour l'ANSSI, pôles cyber dans chaque grande juridiction, lutte contre les arnaques en ligne."
+  },
+  {
+   "ref": "securite-justice/justice-internationale",
+   "position": "Campagne diplomatique pour l'application des mandats d'arrêt de la CPI (Poutine, Netanyahou, Gallant…), soutien à la CPI contre les sanctions américaines, Cour pénale internationale de l'environnement, soutien à la justice ukrainienne, lutte contre les violences sexuelles en conflit."
+  },
+  {
+   "ref": "securite-justice/ingerence-etrangere",
+   "position": "Stratégie de résistance militaire et de résilience civile (désinformation, sabotage, cyberattaques), interdictions ciblées de médias étrangers sous sanctions européennes et formation de relais dans la société civile."
+  },
+  {
+   "ref": "securite-justice/rapatriement-djihadistes",
+   "position": "Faire revenir les prisonniers français de Syrie avec réponse pénale, judiciaire et sociale, et procédures policières et judiciaires en cas de menace avérée."
+  },
+  {
+   "ref": "securite-justice/lieux-culte",
+   "position": "Assurer la sécurité de tous les lieux cultuels et culturels (juifs, musulmans, catholiques, protestants) en renforçant si nécessaire la protection policière."
+  }
+ ]
+}

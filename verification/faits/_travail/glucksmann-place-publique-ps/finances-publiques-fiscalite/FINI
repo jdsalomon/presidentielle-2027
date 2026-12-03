@@ -1,0 +1,20 @@
+Les 11 éléments sont vérifiés et le validateur final ne signale aucune erreur. Les fichiers sont `f01.jsonl` (10 éléments), `f02.jsonl` (l'élément 352) et `f03.jsonl` (4 incohérences ou omissions).
+
+Verdicts :
+- **Approximatif (6)** : a055, a057, c012, c016 et 352. Un sixième, a057, est compté ici avec 352, qui porte le même chiffre de 50 Md€.
+- **Invérifiable (5)** : a046, a047, c004, c009, c017 et c018. Aucun ne donne de montant exploitable ; c004, c017 et c018 ont tout de même un ordre de grandeur en comparaison.
+
+Précisions sur les limites de la vérification :
+- **PDF illisibles** : les rapports de France Stratégie et de la Cour des comptes n'ont pas pu être lus (WebFetch n'extrait pas ces PDF). Je n'ai donc pas cité d'extrait de ces deux rapports, et a046 et a047 restent invérifiables.
+- **Contribution à 50 Md€** : le seuil de 100 M€ et le taux de 5 % ne figurent pas dans le livret. Ils viennent de la presse (Vert). Le calcul de 5 % sur environ 1 000 Md€ de patrimoines tient en statique. Les estimations sur l'impôt plancher de 2 % divergent d'un facteur dix, et je n'ai trouvé aucune estimation indépendante d'un prélèvement unique à 5 %.
+- **Source du candidat pour a055** : classée « introuvable », car les « études de référence » ne sont pas nommées. L'ordre de grandeur est compatible avec l'I4CE.
+
+Incohérences et omissions relevées :
+- **Désendettement ou stabilisation** : le projet de 2025 promet un « désendettement », le livret de 2026 seulement une « stabilisation de la dette en 2032 ». La dette est à 115,6 % du PIB fin 2025 (Insee).
+- **Baisse des dépenses** : la promesse d'une baisse durable des dépenses de l'État cohabite avec 200 Md€ d'argent public sur le quinquennat.
+- **Financement non chiffré** : seuls 50 Md€ sur 200 sont chiffrés dans les documents. La presse cite 40 Md€ d'emprunt européen et près de 15 Md€ de superprofits.
+- **Livret à 2,5 %** : le coût de l'écart avec le taux actuel de 1,7 % n'apparaît dans aucun chiffrage.
+
+TERMINÉ 11 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/glucksmann-place-publique-ps/finances-publiques-fiscalite: 11/11 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

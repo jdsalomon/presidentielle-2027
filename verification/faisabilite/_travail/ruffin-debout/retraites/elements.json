@@ -1,0 +1,21 @@
+{
+ "unite": "ruffin-debout/retraites",
+ "a_examiner": [
+  {
+   "ref": "retraites/age-legal",
+   "position": "Fixer la retraite à 60 ans, mesure forte du programme dans la continuité du Nouveau Front Populaire."
+  },
+  {
+   "ref": "retraites/penibilite-carrieres-longues",
+   "position": "Droit à la retraite anticipée : un trimestre supplémentaire pour quatre cotisés dans un métier exposé, octroyé automatiquement à la place du C3P ; 4,4 millions de salariés concernés."
+  },
+  {
+   "ref": "retraites/validation-trimestres",
+   "position": "Statut du bénévolat incluant la validation de trimestres de retraite au titre de l'engagement associatif."
+  },
+  {
+   "ref": "retraites/retraite-agricole",
+   "position": "Créer un statut rendant la vie de paysan vivable : retraites, congés, mêmes droits que les autres."
+  }
+ ]
+}

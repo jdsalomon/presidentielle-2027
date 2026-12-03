@@ -1,0 +1,13 @@
+Les 15 éléments ont chacun une ligne de vérification, et le validateur indique zéro erreur. Les fichiers f01 à f03 existaient déjà, je les ai relus et validés. Il manquait seulement a198, que j'ai ajouté dans f04.jsonl.
+
+- **Ordre :** a198 est dans f04, donc après les lignes c014 à c031 de f02 et après les incohérences de f03. Le validateur ne signale rien, mais l'ordre de la liste n'est pas respecté. Je n'ai pas réécrit f02 et f03 pour le rétablir.
+- **a198 (réutilisation des eaux usées) :** verdict approximatif. Le chiffre français, moins de 1 %, est confirmé. Le 14 % espagnol est le haut d'une fourchette de 7 à 14 % selon les sources, et je n'ai pas trouvé de source officielle (Eurostat ou Commission européenne) qui le confirme. L'explication « c'est la réglementation, pas la technique » n'est pas mesurée. Je n'ai consulté que de la presse spécialisée.
+- **Autres éléments :** je n'ai pas modifié les verdicts de f01 à f03.
+- **Incohérences et omissions :** f03 en signale trois.
+  - L'objectif de 1 000 milliards de litres économisés par an équivaut à toutes les fuites du pays.
+  - Le texte dit que le prix de l'eau risque d'exploser, mais aussi que le plan ne le fait pas monter.
+  - Le bouclier tarifaire n'est chiffré ni dans les 600 millions d'euros redéployés ni dans les 150 milliards d'économies.
+
+TERMINÉ 15 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/environnement-biodiversite: 15/15 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

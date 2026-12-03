@@ -1,0 +1,24 @@
+Les quatre mesures sont chiffrées dans `e01.jsonl`, et le validateur ne signale aucune erreur. Les estimations sont des calculs de ma part, de confiance faible : aucune estimation officielle ni indépendante n'existe pour ces mesures.
+
+| Réf. | Mesure | Fourchette (Md€/an) | Méthode |
+|---|---|---|---|
+| 001 | Augmentation de 300 à 500 € par mois des salaires, allocations et pensions | 99,5 – 165,8 | Calcul : pensions (17,2 M de retraités × 3 600 à 6 000 €), agents publics (6,07 M) et minima sociaux (4,36 M) |
+| 002 | Indexation sur la hausse réelle des prix | 4,4 – 10,8 | Calcul : 1 % du point d'indice = 2,4 Md€, plus un écart de 0,5 à 1,5 point sur les pensions et minima sociaux |
+| 003 | SMIC à 2 200 € net | 7,7 – 14,8 | Calcul : coût direct pour les employeurs publics seulement |
+| 006 | Embauches dans les hôpitaux, Ehpad, l'éducation et les transports | 9,6 – 37,5 | Calcul : 200 000 à 500 000 emplois × 48 000 à 75 000 € par emploi |
+
+Ces fourchettes reposent sur des hypothèses de ma part, écrites dans chaque ligne :
+- **001 :** le privé (environ 75 à 125 Md€ à la charge des employeurs) est exclu. Les autres allocations (chômage, famille, logement) sont exclues faute de chiffres sourcés, donc le haut est sous-estimé.
+- **002 :** l'écart entre hausse « réelle » et officielle des prix (0,5 à 1,5 point) n'est mesuré par aucune source. C'est la partie la plus fragile.
+- **003 :** la part d'agents publics sous 2 200 € net (35 à 45 %) et l'écart moyen à combler (300 à 450 €) sont mes hypothèses. Le surcoût du privé n'est pas compté ; je l'estime à environ 40 à 60 Md€ par an.
+- **006 :** « centaines de milliers » est lu comme 200 000 à 500 000 emplois. Le coût moyen par emploi vient d'un article d'Acteurs Publics qui reprend un rapport de l'Assemblée nationale.
+
+Les mesures 001, 002 et 003 se recoupent en partie : leurs totaux ne doivent pas être additionnés tels quels.
+
+Sur les sources :
+- **Extraits non recopiés des pages officielles :** les PDF de la DREES étaient illisibles par l'outil de lecture. Pour les 370 Md€ de pensions, l'extrait vient donc d'un site qui reprend la DREES, et pour les 30,6 Md€ de minima sociaux d'un article de la Banque des Territoires.
+- **Source officielle de la ligne 002 :** elle repose sur l'extrait DREES des 17,2 M de retraités, qui ne porte pas sur les 370 Md€.
+
+TERMINÉ 4 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/arthaud-lutte-ouvriere/travail-salaires: 4/4 mesures chiffrées, 0 erreur(s)

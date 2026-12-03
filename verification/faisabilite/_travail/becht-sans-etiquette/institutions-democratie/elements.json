@@ -1,0 +1,57 @@
+{
+ "unite": "becht-sans-etiquette/institutions-democratie",
+ "a_examiner": [
+  {
+   "ref": "institutions-democratie/ric",
+   "position": "RIC sur tout sujet de l'article 34 avec 2 % du corps électoral en six mois, deux sujets retenus par an, contrôle du Conseil constitutionnel, débat de six mois (50 citoyens tirés au sort pour le oui, 50 pour le non) ; adoption à la majorité avec au moins 50 % de participation."
+  },
+  {
+   "ref": "institutions-democratie/referendum-usage",
+   "position": "Soumet chaque grande réforme à une consultation en ligne ou en mairie, après trois courtes vidéos (pour, contre, blanc)."
+  },
+  {
+   "ref": "institutions-democratie/participation",
+   "position": "Consultations locales numériques en continu, consultation en ligne ou en mairie sur chaque grande réforme, commission de contrôle de la gestion publique de 50 citoyens tirés au sort pour deux ans, débat de six mois avant chaque RIC."
+  },
+  {
+   "ref": "institutions-democratie/constitution-droits",
+   "position": "Enrichit l'article 1er pour l'égalité sans distinction (sexe, orientation, identité de genre, santé, handicap) et inscrit une Haute Autorité pour la transparence publique et la vie privée."
+  },
+  {
+   "ref": "institutions-democratie/pouvoirs-parlement",
+   "position": "Fait revenir pour l'essentiel l'initiative des lois aux parlementaires, hors textes budgétaires."
+  },
+  {
+   "ref": "institutions-democratie/reforme-ue",
+   "position": "Europe des 3 cercles et Confédération de 6 à 10 États volontaires autour de l'axe franco-allemand, Parlement élu à la proportionnelle avec prime majoritaire, Président du Conseil confédéral et cinq ministres, litiges réglés par la Cour de justice."
+  },
+  {
+   "ref": "institutions-democratie/transparence",
+   "position": "Récapitulatif annuel des prélèvements et prestations par foyer, factures publiques en ligne, Haute Autorité pour la transparence publique inscrite dans la Constitution."
+  },
+  {
+   "ref": "institutions-democratie/echelons",
+   "position": "Permet aux territoires volontaires de supprimer une strate : des départements fusionnent en Province reprenant les compétences des Régions, avec 15 Md€ d'économies."
+  },
+  {
+   "ref": "institutions-democratie/vote-blanc",
+   "position": "Quand le vote blanc atteint la moitié des votants, l'élection est annulée et rejouée dans les trois mois, le sortant restant en fonction."
+  },
+  {
+   "ref": "institutions-democratie/immigration-constitution",
+   "position": "Resserre l'asile avec un nombre annuel limité d'éligibles fixé par le Parlement ; réforme de la Constitution et révision du droit européen pour permettre ces règles."
+  },
+  {
+   "ref": "institutions-democratie/medias-sondages",
+   "position": "Agence indépendante de vérification financée par un euro par an et par abonné, contrôlée par des citoyens tirés au sort ; l'ARCOM peut demander un meilleur équilibre entre bonnes et mauvaises nouvelles."
+  },
+  {
+   "ref": "institutions-democratie/redevabilite",
+   "position": "Distribue à chaque foyer en début de mandat la liste des engagements, que les citoyens cochent au fil du temps lorsqu'ils sont tenus."
+  },
+  {
+   "ref": "institutions-democratie/dissolution",
+   "position": "Limite le droit de dissolution aux crises graves et à l'après-présidentielle."
+  }
+ ]
+}

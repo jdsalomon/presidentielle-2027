@@ -1,0 +1,19 @@
+Les 25 positions sont examinées, et la validation complète passe avec 0 erreur. Les lignes sont dans `p01.jsonl` à `p04.jsonl`, sous `verification/faisabilite/_travail/lisnard-nouvelle-energie/finances-publiques-fiscalite/`.
+
+Une validation sans erreur ne garantit pas le fond. À relire avant publication :
+
+- **Raisonnements non étayés :** certaines explications juridiques et politiques reposent sur mes connaissances générales, sans extrait propre à chaque point. C'est le cas notamment de l'égalité devant l'impôt, du rôle des partenaires sociaux, ou des aides d'État pour les incitations liées à la santé des salariés. Plusieurs sources citées pour les « accords » ne donnent que la règle de procédure.
+- **Positions des acteurs :** pour beaucoup de mesures, je n'ai pas cherché les positions actuelles des groupes, des États membres ou des fédérations. Les lignes le disent le plus souvent.
+- **Sources secondaires :** quand la page officielle était illisible ou refusée, certains extraits viennent de la presse ou de sites privés (LCP, Public Sénat, MoneyVox, Mer et Marine, Seban, Haufe, iFRAP).
+- **Extraits à contrôler :** les pages ont été lues par un outil qui en restitue le contenu. Les extraits sont à comparer mot pour mot aux originaux, surtout ceux raccourcis par « […] ».
+- **Précédents fragiles :**
+  - Pour la suppression de l'IFI, le résultat repose sur un article de presse, et la ligne le signale.
+  - Pour la Suède (chèque-éducation), l'extrait tiré d'IZA décrit la méthode. Le résultat vient du résumé de l'IFAU.
+  - Pour le Canada, le chiffre du FMI sur le déficit ne précise pas le périmètre des administrations dans l'extrait retenu.
+- **Dates imprécises :** quelques sources ont une date approximative, comme le témoignage au Sénat canadien (« 1990s »).
+
+Un point d'actualité à surveiller : selon LCP (23 novembre 2026), le président de la République pourrait convoquer le Congrès en janvier 2027 sur la règle d'or votée en 2011. La ligne « cadre » serait alors à revoir.
+
+TERMINÉ 25 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/lisnard-nouvelle-energie/finances-publiques-fiscalite: 25/25 positions examinées, 0 erreur(s)

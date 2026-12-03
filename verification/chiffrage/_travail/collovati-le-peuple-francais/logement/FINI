@@ -1,0 +1,17 @@
+La mesure 097 (maisons abandonnées) n'a pas pu être chiffrée. Je l'ai classée `inestimable`, avec une confiance `faible`. La validation passe sans erreur.
+
+Mes recherches (Sénat, DGCL, Banque des Territoires) ne donnent que le cadre juridique. Je n'ai trouvé ni nombre de biens traités par an, ni coût moyen d'une acquisition par la commune. La ligne précise ce qui manquerait pour calculer:
+- le nombre d'acquisitions par an avec la procédure simplifiée;
+- le prix d'achat et la valeur de revente;
+- la part des travaux de sûreté que les propriétaires ne rembourseraient pas;
+- le partage des coûts entre l'État et les communes.
+
+Le seul repère trouvé est un stock d'environ 1,15 million de logements privés vacants depuis plus de 2 ans (présentation de la DREAL Grand Est, d'après les données LOVAC). Je n'ai pas ouvert cette présentation. Je ne m'en suis pas servi, car un logement vacant n'est pas un bien abandonné et le stock ne donne pas un flux d'acquisitions. La ligne n'a donc aucune source (`sources_verification` est vide, ce que `inestimable` permet).
+
+Dans `hypotheses`, j'ai écrit que l'impact net est probablement inférieur à 1 Md€ par an. Les communes revendent ou réutilisent les biens, et les propriétaires remboursent les travaux. Je n'ai aucune donnée pour le démontrer.
+
+Le fichier est `verification/chiffrage/_travail/collovati-le-peuple-francais/logement/e01.jsonl`.
+
+TERMINÉ 1 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/collovati-le-peuple-francais/logement: 1/1 mesures chiffrées, 0 erreur(s)

@@ -1,0 +1,29 @@
+Les 34 éléments sont vérifiés et le validateur sort à zéro erreur. Les 7 incohérences ou omissions sont dans `f04.jsonl`, avec les fichiers `f01` à `f03` pour les éléments.
+
+Verdicts :
+- **Exacts (4)** : les 1 153 organismes du Sénat (a022 et c232), les plus de 140 produits d'IA recensés par la DINUM (a393) et les 5,9 millions d'agents fin 2024 (a660).
+- **Approximatifs (18)** : surtout les chiffrages et prévisions sur l'IA. Les calculs tiennent, mais certains montants viennent du candidat et non des sources qu'il cite, comme les 5 Md€ de coût attribués au rapport des inspections.
+- **Surestimés (8)** : les chiffrages de la fiche « Faire mieux ».
+  - 400 000 départs non remplacés à 25 Md€ (c001, 002) : le coût de 62 000 € est celui de l'agent moyen, alors que FIPECO retient environ 28 000 € pour un nouvel agent.
+  - Fonctions support des opérateurs, 5 Md€ (c002, 005) : le Sénat parle d'environ 550 M€ d'économies.
+  - Agences et opérateurs, 7,5 Md€ (c003, 004) : le Sénat écarte les « milliards d'euros illusoires ».
+  - Trois jours de carence, 3 Md€ (c006, 008) : l'IGAS-IGF chiffre à 289 M€ pour toute la fonction publique.
+- **Trompeur (1)** : « dites-le-nous une fois » jamais tenu (a487), alors que le programme date de 2013 et a supprimé des démarches.
+- **Invérifiables (3 éléments)** : le temps passé en tâches répétitives (a409), le plan cyber à 0,5 Md€ (c177, 403) et l'audit des agences (c311, qui n'a pas de montant).
+
+Les incohérences portent sur :
+- 150 000 contre 125 000 postes entre la fiche presse et le livret IA ;
+- des agents « sans économie » comptés dans les 25 Md€ ;
+- le risque de double compte entre les 15 Md€ d'IA et les autres lignes ;
+- la suppression des 1 153 structures contre un simple audit ;
+- la date du rapport des inspections (avril ou 2 juillet) ;
+- une ventilation des 146 Md€ qui ne couvre que 96 Md€.
+
+Limites :
+- Plusieurs PDF officiels (rapport des inspections, DGAFP, Ravignon) n'étaient pas lisibles en texte. Certains extraits viennent donc de reprises ou de synthèses : IFRAP pour le rapport des inspections, AOC pour l'étude Turing, Acteurs Publics pour Ravignon.
+- Pour la ligne c005 (doublons État-collectivités, 4 Md€), faute de source officielle relue, le verdict est resté « approximatif ».
+- Le gain de 60 % sur les achats de l'État (a385) n'a pas pu être relu dans le rapport.
+
+TERMINÉ 34 éléments vérifiés, 7 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/retailleau-les-republicains/etat-services-publics: 34/34 éléments vérifiés, 7 incohérence(s), 0 erreur(s)

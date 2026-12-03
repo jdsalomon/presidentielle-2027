@@ -1,0 +1,21 @@
+{
+ "unite": "attal-renaissance/transports",
+ "a_examiner": [
+  {
+   "ref": "transports/fiscalite-carburants",
+   "position": "Aide directe, temporaire et ciblée aux professionnels dépendants de leur véhicule, aide des entreprises à leurs salariés sans charges ni impôts, et soutiens ciblés plutôt qu'une baisse de taxe générale."
+  },
+  {
+   "ref": "transports/voiture-electrique",
+   "position": "Développer massivement l'électrique, amplifier le leasing social et l'ouvrir à l'occasion, étendre le bonus à l'occasion et multiplier les bornes."
+  },
+  {
+   "ref": "transports/motorisations-alternatives",
+   "position": "Électrifier les poids lourds."
+  },
+  {
+   "ref": "transports/mobilite-solidaire",
+   "position": "Accompagnement financier direct, temporaire et ciblé aux professionnels dépendants de leur véhicule, en priorité en territoires ruraux."
+  }
+ ]
+}

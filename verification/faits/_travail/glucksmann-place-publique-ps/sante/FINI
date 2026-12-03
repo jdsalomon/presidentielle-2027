@@ -1,0 +1,16 @@
+Les 4 éléments sont vérifiés dans `f01.jsonl`, et les 2 incohérences et omissions sont dans `f02.jsonl`. La validation finale passe avec zéro erreur.
+
+- **a019, renoncement aux soins : approximatif.** Les baromètres d'opinion donnent 63 % (FHF x Ipsos, édition 2024) puis 73 % (édition de mars 2026) sur cinq ans. La mesure officielle DREES sur 12 mois est de 6,7 % en 2024, dont 2,0 % pour raisons financières. Le candidat ne précise ni la période ni l'enquête.
+- **a020, désert médical et quartier défavorisé : approximatif.** Dans les quartiers prioritaires, 40 % des habitants déclarent avoir renoncé à un soin pour raisons financières, contre 26 % dans les unités urbaines environnantes. Les écarts d'espérance de vie que j'ai trouvés portent sur les catégories sociales, pas sur le lieu de résidence. Le mot « entraîne » affirme un lien de causalité.
+- **a021, système de santé en crise : approximatif.** La moitié des patients passent plus de 3 heures aux urgences (DREES, enquête 2023). 21 % viennent faute de rendez-vous en ville, contre 14 % en 2013. Je n'ai rien trouvé sur les fermetures de services ni sur la financiarisation.
+- **a022, virage de la prévention : invérifiable.** C'est une proposition conditionnelle sur l'avenir. La Cour des comptes juge les résultats médiocres malgré un effort financier comparable à celui des voisins, mais aucune source ne relie la prévention à la soutenabilité financière.
+
+Les deux autres lignes :
+- **Incohérence a045 / a054 :** le projet de 2025 ne chiffre pas de total, alors que le livret de 2026 affirme que chaque engagement sera financé. Les deux ne se recoupent pas dans un budget d'ensemble.
+- **Omission :** aucun coût n'est donné pour les mesures de santé parmi les éléments fournis. Je n'ai pas relu le programme en entier.
+
+Plusieurs extraits viennent de pages d'agrégation ou de sources secondaires, pas des sources primaires : Public Sénat pour la DREES, l'Institut Montaigne pour le renoncement en quartiers prioritaires. Les PDF de la DREES et du Sénat ne se sont pas ouverts en texte lisible. Le passage de l'Insee sur l'espérance de vie par catégorie sociale vient aussi de l'Institut Montaigne. Je n'ai pas relu les passages du candidat dans le corpus, et je me suis appuyé sur les citations fournies.
+
+TERMINÉ 4 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/glucksmann-place-publique-ps/sante: 4/4 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

@@ -1,0 +1,22 @@
+Les 7 éléments sont vérifiés et écrits dans `f01.jsonl`, et `f02.jsonl` contient les 2 incohérences et omissions. Le validateur final passe avec 0 erreur.
+
+Plusieurs pages de référence n'ont pas pu être lues en entier, et ces limites sont notées dans les explications :
+- **Cour des comptes (a041, a042) :** le PDF de mai 2025 a refusé la connexion. Ses chiffres viennent des résumés de recherche et de l'article d'Acteurs Publics.
+- **Fiche DREES sur la complémentaire santé solidaire (a045) :** le PDF était illisible. L'extrait vient du résultat de recherche.
+- **Suède (a044) :** je n'ai trouvé aucune page lisible de l'OCDE sur l'assurance privée suédoise.
+
+| Réf. | Verdict | Raison principale |
+|---|---|---|
+| a040 | invérifiable | Les pénuries de médicaments restent élevées. Le superlatif « le plus performant au monde » et les qualificatifs « débordés » et « généralisés » n'ont pas pu être confrontés à une source officielle. |
+| a041 | approximatif | Le 23 % de la masse salariale et les 7 Md€ concordent avec la Cour (période 2014-2021). Les 300 000 ETP dépassent les 265 129 personnes comptées pour 2023. Les 72 000 administratifs et 30 000 secrétaires médicaux ne correspondent pas aux parts relevées (12 % et 6 % des non-soignants). |
+| a042 | trompeur | Les chiffres bruts de l'OCDE sont exacts : 34 % en France, 22 % en Allemagne, 25 % en Italie. Pour l'Espagne, Fipeco donne 23 % dans l'édition récente et 24 % dans une autre. La Cour estime que l'écart disparaît après harmonisation des définitions (environ 20 % en France, comparable à l'Allemagne). |
+| a043 | approximatif | Les complémentaires affichent 8,8 Md€ de charges de gestion en 2024 et 18,8 % des cotisations, contre 20 à 25 % annoncés. Je n'ai pas retrouvé le 7 Md€ ni le 5 % de l'assurance maladie. Ces ratios ne reposent pas sur la même base que celui des complémentaires. |
+| a044 | invérifiable | Les complémentaires financent 12,8 % de la consommation de soins et de biens médicaux en 2024 (13,0 % en 2019), ce qui correspond au « 13 % ». La comparaison avec la Suède n'a pas pu être vérifiée. |
+| a045 | approximatif | Le non-recours à la complémentaire santé solidaire est de 44 % en 2021 (DREES), contre « près de 40 % » annoncé. L'expression « alternatives aux complémentaires » n'est pas définie dans le programme. |
+| c007 | approximatif | Supprimer les charges de gestion (8,8 Md€ au plus) ne couvre pas les 33 Md€ que les complémentaires prennent en charge. L'équilibre repose sur un transfert de cotisations non précisé. |
+
+Dans `f02.jsonl`, l'incohérence concerne a041 : les ETP détaillés totalisent 202 000 sur les 300 000 annoncés. L'omission concerne c007 : le transfert des 33 Md€ de dépenses et les autres mesures coûteuses ne figurent dans aucun chiffrage du passage consulté.
+
+TERMINÉ 7 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/branco-les-ruches/sante: 7/7 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

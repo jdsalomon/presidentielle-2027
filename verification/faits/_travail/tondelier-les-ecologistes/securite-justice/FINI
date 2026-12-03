@@ -1,0 +1,19 @@
+Les 7 éléments sont vérifiés dans `f01.jsonl`, et le validateur ne signale aucune erreur. Cinq éléments restent sans verdict tranché ou avec une réserve, faute de pages lisibles.
+
+| Réf. | Verdict | Point clé |
+|---|---|---|
+| a079 | approximatif | La France compte 11,3 juges pour 100 000 habitants (CEPEJ, 2022), contre une médiane européenne de 17. Le « deux fois moins » vaut pour la moyenne (environ 22) et pour les procureurs, pas pour la médiane. La moyenne vient d'un résumé de presse, pas du rapport. |
+| a080 | approximatif | Le « une personne sur dix » vient d'un sondage IFOP de 2020, déclaratif. Il ne s'agit pas d'une mesure officielle de l'inceste. |
+| a081 | invérifiable | Aucune page consultée ne donne la part des décisions civiles. Le PDF des Chiffres clés 2026 était illisible pour l'outil. |
+| a082 | invérifiable | L'INSEE donne 16 % pour le droit de la famille (2024), mais hors ruptures d'union. Je n'ai pas pu établir si la part dépasse un tiers en les incluant. |
+| a086 | invérifiable | Le site de la DGSI m'a renvoyé une erreur 403. Aucune série officielle ne distingue l'ultradroite ou les masculinistes. |
+| a087 | trompeur | Le Sénat attribue les 120 Md€ à l'Union européenne entière. L'attribution à la France vient d'une étude privée de Rand Europe (2016), reprise par Anticor. |
+| c023 | invérifiable | La contribution citoyenne existe (article 41-1, 10° du code de procédure pénale) et va à des associations d'aide aux victimes. Je n'ai trouvé aucun montant annuel. |
+
+Pour a086 et c023, la liste de sources est vide. Les extraits recopiés mot pour mot n'étaient pas disponibles, et je n'ai pas voulu en inventer.
+
+Je n'ai trouvé aucune incohérence ou omission établie par les sources, donc je n'ai pas créé de fichier d'incohérences.
+
+TERMINÉ 7 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/tondelier-les-ecologistes/securite-justice: 7/7 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

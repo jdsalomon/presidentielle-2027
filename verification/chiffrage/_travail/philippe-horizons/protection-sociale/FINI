@@ -1,0 +1,24 @@
+Les 10 mesures ont une ligne et le validateur final ne signale aucune erreur. Deux sont marquées `inestimable` (256 et 261). Les 8 autres sont chiffrées, avec une confiance « faible » pour la plupart.
+
+J'ai repris `e01.jsonl` (mesures 092 à 095) en y ajoutant le champ `operation_financiere` manquant, puis écrit `e02.jsonl` (256 à 263).
+
+| Mesure | Résultat (Md€ par an) | Base du chiffrage |
+|---|---|---|
+| 092 chômage à 12 mois | économie de 5 à 6 | document interne de l'Unédic relayé par la presse |
+| 093 RSA −30 % | économie de 1,7 à 3,5 | 30 % de 11,5 Md€ (DREES) ; le bas est une hypothèse |
+| 094 trois jours de carence | économie de 0,29 | chiffrage des inspections pour la fonction publique ; rien pour le privé |
+| 095 contrôles des arrêts maladie | économie de 0,03 à 0,05 | 49 M€ de fraudes stoppées en 2025 ; hausse de 50 à 100 % supposée |
+| 256 solution pour chaque personne handicapée | inestimable | ni nombre de personnes sans solution ni coût unitaire ; les parties chiffrables sont en 257, 259 et 263 |
+| 257 listes d'attente IME | coût de 0,3 à 0,65 | 10 000 enfants en attente × 49 000 à 65 000 € par place, soit 500 M€ pour 7 700 à 10 200 jeunes (Cour des comptes, mai 2026) |
+| 259 répit de 15 jours | coût de 0,3 à 2,3 | 1,8 million d'aidants « les plus impactés » (DREES) × 0,65 à 1,25 k€ |
+| 260 cumul AAH d'un an | coût de 0,03 à 0,1 | 15 000 à 50 000 reprises d'emploi par an × environ 2 000 € ; ce nombre est une hypothèse |
+| 261 délais MDPH | inestimable | aucun chiffrage des effectifs supplémentaires nécessaires |
+| 263 100 000 logements inclusifs | coût de 0,3 à 1,0 | 100 000 × 3 000 à 10 000 € d'aide à la vie partagée ; investissement immobilier non compté |
+
+Limites à connaître :
+- **Fiabilité des sources :** je n'ai pas pu lire les PDF officiels, dont le rapport de la Cour des comptes sur l'amendement Creton et le dossier DREES n° 110. Pour 257 et 259, les chiffres de base viennent donc de la presse ou de résumés de recherche. Je le signale dans les hypothèses de chaque ligne, et les extraits cités sont recopiés de ces résumés.
+- **Ordres de grandeur seulement :** la ligne 092 repose sur un document interne de l'Unédic relayé par la presse, et la ligne 260 sur une hypothèse de nombre de reprises d'emploi.
+
+TERMINÉ 8 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/philippe-horizons/protection-sociale: 10/10 mesures chiffrées, 0 erreur(s)

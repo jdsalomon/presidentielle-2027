@@ -1,0 +1,18 @@
+Les 4 éléments sont vérifiés et le validateur final ne donne aucune erreur. Deux des quatre verdicts sont « invérifiable », parce que je n'ai pas pu confirmer la lecture du texte par une page lisible.
+
+- **a043** (armées « sous-dimensionnées ») : invérifiable. C'est un jugement sans indicateur chiffré ni norme de référence. La loi d'actualisation de la LPM ajoute 36 Md€ sur 2026-2030, ce qui va dans le même sens sans trancher. Le PDF de l'Ifri était illisible par l'outil.
+- **a044** (quatre SNLE, porte-avions nucléaire, trois océans) : exact. Le Sénat décrit cinq forces de souveraineté en Atlantique, dans l'océan Indien et dans le Pacifique. La source sur les quatre SNLE est un site privé, et le rapport du Sénat date de 2022. « Peu de tout » reste un jugement non chiffré.
+- **a047** (« au-dessus de 3,5 % du PIB » durable) : invérifiable. C'est une hypothèse conditionnelle. L'OTAN fixe au moins 3,5 % pour 2035, alors que la LPM actualisée vise 2,5 % en 2030.
+- **c011** (LPM 2031-2036 visant 3,5 %) : approximatif. La cible est cohérente avec l'OTAN, mais elle tombe au terme d'une LPM qui s'achève après 2035. Aucun montant en euros n'est donné.
+
+Les pages vie-publique et le PDF de l'Ifri n'ont pas pu être lus. Les extraits viennent de l'Assemblée nationale, de l'OTAN, du Sénat et d'un site privé pour les SNLE.
+
+J'ai relevé deux points à la fin :
+- **Incohérence :** a047 parle de maintenir « au-dessus de 3,5 % », alors que la proposition 50 vise « 3,5 % ». Le seuil est tantôt un plancher, tantôt une cible.
+- **Omission :** le coût de la hausse de 2,5 % à 3,5 % du PIB n'apparaît dans aucun chiffrage.
+
+Les lignes sont dans `f01.jsonl` (les 4 éléments) et `f02.jsonl` (les 2 relevés) du dossier de travail.
+
+TERMINÉ 4 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste/defense: 4/4 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

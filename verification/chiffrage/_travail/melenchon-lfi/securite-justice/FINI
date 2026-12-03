@@ -1,0 +1,13 @@
+Les 24 mesures ont une ligne et le validateur ne signale aucune erreur.
+
+- **Champ `operation_financiere`** : j'ai ajouté `false` aux 23 lignes déjà écrites (`e01` à `e03`).
+- **Mesure 839** : la ligne retirée par la relecture est refaite dans `e04.jsonl`.
+  - Le montant brut de 1,3 à 2,2 Md€ n'est plus compté : la dépense de police municipale passe des communes à l'État, ce qui n'a pas d'effet net sur l'ensemble des administrations publiques.
+  - Je retiens seulement le surcoût d'alignement des rémunérations et des primes sur la police nationale : 0,1 à 0,5 Md€ par an, confiance faible.
+  - L'écart de +8 % à +40 % sur la masse salariale transférée est une hypothèse de ma part, faute de source sur l'écart de primes.
+  - Aucune création de poste n'est comptée, celles de la police de proximité étant déjà dans la mesure 838.
+- **Source de 839** : le site de la Cour des comptes (`ccomptes.fr`) était inaccessible. L'extrait, qui reprend les chiffres de la Cour (rapport d'octobre 2020 : 776 M€ de masse salariale non chargée et 484 M€ de cotisations, pour 23 934 policiers municipaux en 2019), vient d'une page de l'iFRAP qui les cite. Les chiffres datent de 2019 et ne sont pas actualisés.
+
+TERMINÉ 24 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/melenchon-lfi/securite-justice: 24/24 mesures chiffrées, 0 erreur(s)

@@ -1,0 +1,168 @@
+{
+ "positions": [
+  {
+   "sujet": "age-legal",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Durée de cotisation plutôt qu'âge légal",
+   "position": "Privilégie la durée de cotisation plutôt qu'un nouveau recul de l'âge légal, en reprenant sur des bases nouvelles et négociées la trajectoire d'allongement de 2014, avec les partenaires sociaux et sans brutalité. Donne aussi la liberté de travailler plus longtemps à qui le souhaite.",
+   "mesures": [
+    "cazeneuve-la-convention-028",
+    "cazeneuve-la-convention-032"
+   ]
+  },
+  {
+   "sujet": "age-legal",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Système par points à âge choisi",
+   "position": "Crée un étage de solidarité professionnelle par points et par répartition, géré par les partenaires sociaux, avec départ à l'âge souhaité selon une formule universelle intégrant points acquis, valeur du point et espérance de vie selon le métier.",
+   "mesures": [
+    "villepin-la-france-humaniste-187"
+   ]
+  },
+  {
+   "sujet": "duree-cotisation",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Durée de cotisation plutôt qu'âge légal",
+   "position": "Privilégie la durée de cotisation plutôt qu'un nouveau recul de l'âge légal, en reprenant sur des bases nouvelles et négociées la trajectoire d'allongement de 2014, avec les partenaires sociaux.",
+   "mesures": [
+    "cazeneuve-la-convention-028"
+   ]
+  },
+  {
+   "sujet": "penibilite-carrieres-longues",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Trimestres et critères de pénibilité rétablis",
+   "position": "Rétablit la pénibilité (postures contraignantes, port de charges, vibrations, risques chimiques) ouvrant droit au départ anticipé, et redonne sa cohérence aux carrières longues : ceux entrés à seize ou dix-huit ans doivent partir avant ceux qui ont étudié jusqu'à vingt-cinq ans.",
+   "mesures": [
+    "cazeneuve-la-convention-029",
+    "cazeneuve-la-convention-030"
+   ]
+  },
+  {
+   "sujet": "pension-minimale",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Retraite minimum garantie par l'État",
+   "position": "Institue un étage de solidarité d'État, parmi trois étages obligatoires, garantissant une retraite minimum.",
+   "mesures": [
+    "villepin-la-france-humaniste-186"
+   ]
+  },
+  {
+   "sujet": "calcul-pension",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Correction pour carrières interrompues",
+   "position": "Corriger les retraites pénalisées par les carrières interrompues.",
+   "mesures": [
+    "cazeneuve-la-convention-012"
+   ]
+  },
+  {
+   "sujet": "calcul-pension",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Formule universelle par points",
+   "position": "Calcul par une formule universelle intégrant les points acquis, la valeur du point au départ et l'espérance de vie selon le métier ; les partenaires sociaux fixent chaque année la valeur du point dans une bande de fluctuation prédéterminée. Des points additionnels couvrent pénibilité et écarts d'espérance de vie.",
+   "mesures": [
+    "villepin-la-france-humaniste-187"
+   ]
+  },
+  {
+   "sujet": "capitalisation",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Épargne de capitalisation complémentaire",
+   "position": "Faire constituer à chaque salarié un patrimoine pour un complément de retraite, par capitalisation en complément de la répartition.",
+   "mesures": [
+    "collovati-le-peuple-francais-135"
+   ]
+  },
+  {
+   "sujet": "capitalisation",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Capitalisation publique",
+   "position": "Crée une retraite par capitalisation publique à rendement fixe dans le Fonds France (15 milliards d'euros par an sur comptes individuels), un livret universel à la naissance au rendement garanti abondé par les droits de succession, et l'abondement par les dividendes des autoroutes. Le Fonds France réunit 1 200 à 1 500 Md€ d'actifs publics.",
+   "mesures": [
+    "villepin-la-france-humaniste-188",
+    "villepin-la-france-humaniste-234",
+    "villepin-la-france-humaniste-235",
+    "villepin-la-france-humaniste-302"
+   ]
+  },
+  {
+   "sujet": "systeme-points-repartition",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Trois étages : solidarité, points et capitalisation publique",
+   "position": "Système à trois étages obligatoires : un étage de solidarité d'État garantissant une retraite minimum, un étage professionnel majoritaire par points et par répartition géré par les partenaires sociaux, et un étage de capitalisation publique à rendement fixe (15 milliards d'euros par an) sur comptes individuels.",
+   "mesures": [
+    "villepin-la-france-humaniste-186",
+    "villepin-la-france-humaniste-187",
+    "villepin-la-france-humaniste-188"
+   ]
+  },
+  {
+   "sujet": "regimes",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Fusion et alignement des régimes",
+   "position": "Regroupe le régime général et l'ARRCO-AGIRC dans un étage de solidarité professionnelle unique par points et par répartition, géré par les partenaires sociaux.",
+   "mesures": [
+    "villepin-la-france-humaniste-187"
+   ]
+  },
+  {
+   "sujet": "gouvernance",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Référendum",
+   "position": "Méthode de consensus sur un an : commission d'experts et de citoyens, conférence sociale tripartite, convention citoyenne tirée au sort, débat parlementaire jusqu'en avril 2028, puis référendum : le dernier mot est donné au peuple.",
+   "mesures": [
+    "villepin-la-france-humaniste-185"
+   ]
+  },
+  {
+   "sujet": "financement",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Nouvelles ressources",
+   "position": "Finance une capitalisation publique via le Fonds France (1 200 à 1 500 Md€ d'actifs publics en caisse inaliénable), avec 15 milliards d'euros par an, un livret à la naissance abondé par les droits de succession et les dividendes des autoroutes.",
+   "mesures": [
+    "villepin-la-france-humaniste-188",
+    "villepin-la-france-humaniste-234",
+    "villepin-la-france-humaniste-235",
+    "villepin-la-france-humaniste-302"
+   ]
+  },
+  {
+   "sujet": "emploi-seniors-cumul",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Insertion des seniors",
+   "position": "Aménagement des postes, retraites progressives, sanctions contre les discriminations à l'embauche et accompagnement des transitions ; atteindre le taux d'emploi allemand des 55-64 ans (quinze points d'écart) représenterait huit cent mille emplois. Liberté de travailler plus longtemps pour qui le souhaite.",
+   "mesures": [
+    "cazeneuve-la-convention-031",
+    "cazeneuve-la-convention-032"
+   ]
+  },
+  {
+   "sujet": "validation-trimestres",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Prise en compte des parcours hachés",
+   "position": "Corriger les retraites pénalisées par les carrières interrompues.",
+   "mesures": [
+    "cazeneuve-la-convention-012"
+   ]
+  },
+  {
+   "sujet": "validation-trimestres",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Trimestres pour le bénévolat",
+   "position": "Crée des trimestres associatifs pour les bénévoles exerçant des responsabilités régulières pendant plusieurs années.",
+   "mesures": [
+    "villepin-la-france-humaniste-193"
+   ]
+  },
+  {
+   "sujet": "investissement-fonds",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Fonds France à exigence de performance",
+   "position": "Le Fonds France réunit 1 200 à 1 500 Md€ d'actifs publics en une caisse inaliénable, avec un pôle de gestion unique soumis à des exigences de performance financière et à une responsabilité devant le Parlement.",
+   "mesures": [
+    "villepin-la-france-humaniste-234"
+   ]
+  }
+ ]
+}

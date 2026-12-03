@@ -1,0 +1,26 @@
+Les six éléments sont vérifiés et le validateur ne signale aucune erreur. Les lignes sont dans `f01.jsonl`, et les incohérences et omissions dans `f02.jsonl`.
+
+| Réf. | Verdict | Raison principale |
+|---|---|---|
+| a006 | faux | La note de Bayrou (2021) propose deux leviers, la natalité et l'immigration, et décrit l'apport migratoire comme « pas une solution d'évidence ». |
+| a058 | approximatif | « Peu qualifiée » est étayé par le Conseil d'analyse économique (37,8 % des immigrés au plus au niveau du brevet, contre 18,9 % des natifs). « Massive » n'est pas confirmé : le flux de 2019 est de 0,41 % de la population, contre environ 0,85 % pour l'OCDE. |
+| 148 | surestime | 1,3 Md€ représente environ 94 % du coût total de l'AME (1,38 Md€ en 2025). Les soins urgents resteraient financés. |
+| 149 | surestime | Aucun chiffrage officiel du visa pour soins. Les créances hospitalières sur les non-résidents non assurés sont d'au moins 140 M€, cumulées sur plusieurs années, contre 1 Md€ annoncé. |
+| 150 | approximatif | Le rapport Rodwell-Lefèvre (octobre 2025) estime le surcoût à environ 2 Md€ par an, mais ses auteurs jugent le chiffre imprécis. |
+| 151 | invérifiable | Je n'ai trouvé ni le nombre de personnes concernées ni une estimation indépendante. |
+
+Quelques limites sur les sources :
+- Plusieurs pages étaient bloquées : Ouest-France, Cairn, sante.gouv.fr et Légifrance.
+- Le flux de 0,41 % de la population (a058) vient d'un résumé de recherche, pas d'une page ouverte.
+- Pour a006, l'extrait est de l'article d'Hérodote.net, pas de la note de Bayrou elle-même.
+- Le chiffre de 1,3 Md€ pour l'accord de 1968 vient de LCP, dont l'extrait confirme seulement que l'estimation est imprécise. Les 2 Md€ viennent de la même page.
+
+Les deux entrées de `f02.jsonl` :
+- **Incohérence :** le livret annonce de 46 à 40 % du PIB de prélèvements, alors que le contre-budget 2026 ne prévoit qu'une baisse nette de 14 Md€ (45 Md€ de baisses pour 31 Md€ de hausses).
+- **Omission :** les mesures immigration cumulent 11,91 Md€ sans traitement précisé des doubles comptages ni des coûts de mise en œuvre.
+
+Les totaux du contre-budget (a066 à a073) tiennent aux arrondis près.
+
+TERMINÉ 6 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/le-pen-rn/immigration: 6/6 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

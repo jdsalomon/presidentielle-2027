@@ -1,0 +1,85 @@
+{
+ "unite": "ruffin-debout/institutions-democratie",
+ "a_examiner": [
+  {
+   "ref": "institutions-democratie/ric",
+   "position": "RIC législatif, abrogatif et constitutionnel dès l'arrivée au pouvoir, par révision de l'article 11 : pétition d'1 million de signataires, contrôle du Conseil constitutionnel, question rédigée par le CESE en six mois, vote 4 à 6 mois après."
+  },
+  {
+   "ref": "institutions-democratie/referendum-usage",
+   "position": "Soumet à référendum l'interdiction de la publicité pour les produits polluants, une taxe de 4 % sur les dividendes (2 % sous 10 M€) et l'interdiction des vols intérieurs avec alternative en train de moins de 4 heures ; les propositions des États généraux peuvent aller au référendum."
+  },
+  {
+   "ref": "institutions-democratie/participation",
+   "position": "États généraux déclenchables par pétition d'1 million de signatures, résolution du Parlement ou demande présidentielle, autour d'une assemblée de 250 membres (150 tirés au sort), congé citoyen, inscription dans la Constitution, premiers États généraux dès l'élection ; Assemblée des Jeunesses de 577 membres, conventions et assemblées sur l'IA."
+  },
+  {
+   "ref": "institutions-democratie/pouvoirs-parlement",
+   "position": "Révise la Constitution pour rééquilibrer au profit du législatif avec des moyens d'expertise renforcés, permet aux parlementaires de s'opposer aux nominations à la majorité simple (article 13) et soumet les décisions sur les fleurons industriels à la commission des affaires économiques."
+  },
+  {
+   "ref": "institutions-democratie/probite",
+   "position": "Exige un casier vierge, des impôts à jour et l'absence de conflit d'intérêts des candidats et ministres ; gestion des actifs par un tiers indépendant ; fusion des organes dans une Haute Autorité à la Probité dotée de pouvoirs d'enquête et de sanction."
+  },
+  {
+   "ref": "institutions-democratie/transparence",
+   "position": "Publie les missions de conseil commandées par l'État, une empreinte de décision sur chaque texte important, les notes des représentants d'intérêts et les montants versés aux acteurs externes des privatisations."
+  },
+  {
+   "ref": "institutions-democratie/constituante",
+   "position": "Convoque, après ceux de la fiscalité, des États généraux de la démocratie pour demander au peuple quelle République il veut, quitte à changer de République, dès l'arrivée au pouvoir."
+  },
+  {
+   "ref": "institutions-democratie/justice-independance",
+   "position": "Abroge le pouvoir de nomination des magistrats du parquet par le Gouvernement ; le garde des Sceaux garde les grandes orientations de politique pénale."
+  },
+  {
+   "ref": "institutions-democratie/competences-locales",
+   "position": "Bâtit un État moins jacobin qui co-construit les politiques publiques avec les élus locaux et les forces vives."
+  },
+  {
+   "ref": "institutions-democratie/social-entreprise",
+   "position": "Un tiers de salariés au conseil d'administration, une demi-journée par mois de discussion sans hiérarchie, codécision sur les outils numériques."
+  },
+  {
+   "ref": "institutions-democratie/nominations",
+   "position": "Permet aux parlementaires de s'opposer à une nomination à la majorité simple (article 13), nomination des dirigeants d'établissements publics par un collège selon une procédure publique, stages d'immersion des ministres."
+  },
+  {
+   "ref": "institutions-democratie/lobbying",
+   "position": "Empreinte de décision publique sur chaque texte, registre simplifié et étendu, interdiction des cadeaux et du passage direct lobby-État, cahier des visiteurs du soir, plafond de dépenses des lobbies et consultation publique par défaut."
+  },
+  {
+   "ref": "institutions-democratie/cumul-mandats",
+   "position": "Met fin au cumul des fonctions ministérielles avec des responsabilités exécutives locales."
+  },
+  {
+   "ref": "institutions-democratie/nature-regime",
+   "position": "Rééquilibre les pouvoirs au profit du législatif avec des moyens renforcés, et donne plus de garanties à la justice, aux médias, aux associations et aux lanceurs d'alerte."
+  },
+  {
+   "ref": "institutions-democratie/pantouflage",
+   "position": "Refroidissement de dix ans pour les ministres sortants, contrôle de la Haute Autorité à la Probité pour les reconversions, droit de regard étendu à 5 ans, interdiction du rétro-pantouflage et du passage direct lobby-État."
+  },
+  {
+   "ref": "institutions-democratie/ecole-universite",
+   "position": "Plus d'élèves élus dans les conseils, CVL décisionnaire avec budget propre, Conseil de pilotage éducatif, éducation civique par le vote et la délibération, fin des représentants d'intérêts privés dans les conseils d'universités."
+  },
+  {
+   "ref": "institutions-democratie/avantages-sommet",
+   "position": "Met fin aux avantages personnels des présidents et ministres, supprime la rente post-mandat, aligne leur salaire sur l'échelle des salaires et économise 20 M€ sur le budget de l'Élysée."
+  },
+  {
+   "ref": "institutions-democratie/gouvernance-ecologique",
+   "position": "Respecte et étend les prérogatives des parlements locaux de l'eau avec des collèges de citoyens tirés au sort ; gouvernance des éco-organismes révisée avec la société civile."
+  },
+  {
+   "ref": "institutions-democratie/vote-16-ans",
+   "position": "Abaisse le droit de vote à 16 ans pour toutes les élections, avec renforcement de la citoyenneté dans les établissements."
+  },
+  {
+   "ref": "institutions-democratie/responsabilite-penale",
+   "position": "Supprime la CJR, met fin à l'inviolabilité du Président et au privilège de juridiction des ministres ; un ministre mis en examen quitte le Gouvernement."
+  }
+ ]
+}

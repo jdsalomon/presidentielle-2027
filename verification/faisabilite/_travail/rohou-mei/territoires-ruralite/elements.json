@@ -1,0 +1,53 @@
+{
+ "unite": "rohou-mei/territoires-ruralite",
+ "a_examiner": [
+  {
+   "ref": "territoires-ruralite/amenagement",
+   "position": "Combattre le mitage, freiner l'étalement, grouper l'habitat dans les bourgs et près des gares, réduire les mobilités imposées et abroger les dispositions affaiblissant les documents d'urbanisme."
+  },
+  {
+   "ref": "territoires-ruralite/soins",
+   "position": "Garantir l'accessibilité de la santé sur tout le territoire avec une utilisation responsable des ressources."
+  },
+  {
+   "ref": "territoires-ruralite/agri",
+   "position": "Intangibilité des terres agricoles dans les documents d'urbanisme, maraîchage périurbain et circuits courts."
+  },
+  {
+   "ref": "territoires-ruralite/democratie",
+   "position": "Élection directe majoritaire à deux tours des exécutifs (maire, présidents de département et région, Président) et association des habitants aux décisions locales."
+  },
+  {
+   "ref": "territoires-ruralite/sp",
+   "position": "Évaluer le coût de la fermeture des services publics au regard de ses coûts climatiques et environnementaux."
+  },
+  {
+   "ref": "territoires-ruralite/asso",
+   "position": "Équipements sportifs, jardins familiaux, soutien aux associations et maisons de la nature pour l'accès aux activités sportives, culturelles et de nature."
+  },
+  {
+   "ref": "territoires-ruralite/zan",
+   "position": "Mettre en œuvre le ZAN, intangibilité des terres agricoles dans les documents d'urbanisme, préservation du sol vivant et construction vers les secteurs déjà urbanisés."
+  },
+  {
+   "ref": "territoires-ruralite/logement",
+   "position": "Orienter la construction vers les secteurs déjà urbanisés et privilégier rénovation et transformation du bâti existant."
+  },
+  {
+   "ref": "territoires-ruralite/climat",
+   "position": "Plus de place à la nature en ville et pratiques urbaines nouvelles (tramway, vélo, arbres, parcs, interdiction des tours)."
+  },
+  {
+   "ref": "territoires-ruralite/mobilite",
+   "position": "Place beaucoup plus importante aux tramways, transports publics locaux, vélo et marche dans les villes."
+  },
+  {
+   "ref": "territoires-ruralite/enr",
+   "position": "Éolien industriel encadré (pas en milieux naturels, mâts de 60 m, distance de 10 fois la hauteur) et autonomisation énergétique des petites communautés."
+  },
+  {
+   "ref": "territoires-ruralite/commerce",
+   "position": "Mettre un terme au développement des centres commerciaux périphériques."
+  }
+ ]
+}

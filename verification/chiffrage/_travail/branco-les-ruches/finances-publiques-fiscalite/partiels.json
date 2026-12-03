@@ -1,0 +1,27 @@
+{
+ "examinees": [
+  "branco-les-ruches-280",
+  "branco-les-ruches-281",
+  "branco-les-ruches-282",
+  "branco-les-ruches-283",
+  "branco-les-ruches-285",
+  "branco-les-ruches-286",
+  "branco-les-ruches-287",
+  "branco-les-ruches-298",
+  "branco-les-ruches-343"
+ ],
+ "partiels": [
+  {
+   "ref": "branco-les-ruches-282",
+   "couverture": "partielle",
+   "couvert": "3 Md€ d'économies annuelles issues de la suppression des allocations scolaires et du chèque énergie.",
+   "non_couvert": "Le coût de la mise à disposition de fournitures scolaires de base par une manufacture nationale pour tout étudiant n'est pas chiffré."
+  },
+  {
+   "ref": "branco-les-ruches-287",
+   "couverture": "partielle",
+   "couvert": "Économie de gestion d'un milliard d'euros ; 150 M€ d'économies annuelles pour la seule suppression du FNAL et du FIVA.",
+   "non_couvert": "Le coût de la prise en charge différentielle par le budget de l'État et le rendement de la TVA intracommunautaire différenciée qui remplacent les cotisations ne sont pas chiffrés (seulement décrits comme mécanisme de financement)."
+  }
+ ]
+}

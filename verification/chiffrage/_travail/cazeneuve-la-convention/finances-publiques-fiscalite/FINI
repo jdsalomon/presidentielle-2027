@@ -1,0 +1,17 @@
+Les cinq mesures sont écrites dans `e01.jsonl` et la validation finale passe sans erreur. Quatre sont chiffrées, avec une confiance faible partout. La cinquième est inestimable. Le candidat n'a aucun chiffrage antérieur à déduire. Les montants sont en Md€ par an, en régime de croisière.
+
+| Réf. | Mesure | Sens | Fourchette | Base |
+|---|---|---|---|---|
+| 053 | Fiscalité des très grandes fortunes et des rentes | recette | 7,5 à 15 | Hypothèse : un impôt plancher de 2 % sur les patrimoines de plus de 100 M€ (le programme ne fixe ni seuil ni taux). Le CAE (via Public Sénat) donne 15 Md€ de rendement brut, ramené à moins de 7,5 Md€ avec les réactions des contribuables. |
+| 054 | Rééquilibrer travail et capital | recette | 0 à 3,6 | Hypothèse : suppression du prélèvement forfaitaire unique (flat tax). L'Institut Montaigne chiffre 3,2 à 3,6 Md€. La borne basse est 0, car le même texte évoque une perte possible si l'assiette réagit. |
+| 055 | Moins de niches fiscales | recette | 2 à 5 | Calcul : 2 à 5 % des 105,6 Md€ de dépenses fiscales de 2025. Les pourcentages sont mon hypothèse, car le programme ne désigne aucune niche. |
+| 056 | Baisse des impôts de production, financée par les aides fiscales | perte de recette | 0 à 2 | Net proche de 0 puisque la mesure est financée par la réduction des aides fiscales. La borne haute de 2 Md€ est un écart plausible, sans source. |
+| 057 | Vérité budgétaire et maîtrise de la dette | objectif global | non chiffré | Aucune cible de déficit ou de dette n'est fixée. Je rappelle seulement la dette à 117,5 % du PIB (Insee, T1 2026). |
+
+- **Double compte (055 et 056) :** le produit des niches de 055 sert à financer la baisse de 056. Il ne faut pas additionner les deux au-delà du solde net.
+- **Source de 055 :** je n'ai pas pu lire de document officiel pour le coût des niches, car les PDF du PLF et du Sénat étaient illisibles. La ligne s'appuie sur Fipeco et sur la note de la Cour des comptes reprise par Legifiscal. Le validateur refusait la presse seule, et c'est Fipeco qui l'a fait passer.
+- **Chiffres de 056 :** je n'ai pas non plus trouvé de rendement annuel sourcé pour la CVAE et la C3S (cotisation sur la valeur ajoutée et contribution sociale de solidarité). La ligne repose sur le chiffrage de l'Institut Montaigne (7,3 Md€ cumulés sur 2024-2027).
+
+TERMINÉ 4 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/cazeneuve-la-convention/finances-publiques-fiscalite: 5/5 mesures chiffrées, 0 erreur(s)

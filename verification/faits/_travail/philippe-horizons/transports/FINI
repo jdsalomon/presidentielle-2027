@@ -1,0 +1,16 @@
+Les deux éléments sont vérifiés et jugés exacts. La validation finale passe sans erreur. Les lignes sont dans `verification/faits/_travail/philippe-horizons/transports/f01.jsonl`.
+
+- **philippe-horizons-a026 (fret ferroviaire sous 10 %) : exact.** Le SDES donne 9 % du transport terrestre de marchandises en 2024, contre 89 % pour la route, et l'Autorité de régulation des transports 9,1 %. Une autre publication de l'Autorité avance 9,6 %, ce qui reste sous 10 %. Le bilan 2025 n'est pas encore publié.
+- **philippe-horizons-a086 (« beaucoup de Français achètent d'occasion ») : exact.** En 2025, l'occasion représente 76,9 % des achats de voitures particulières, selon le SDES. Ce chiffre porte sur tous les acquéreurs, pas seulement les ménages.
+
+Je n'ai pas ajouté de ligne d'incohérence ou d'omission, faute d'élément solide. Les trois éléments de chiffrage d'ensemble (a008, a009, a010) sont cohérents entre eux : les parts de l'effort font bien un total de 100 %. Je n'ai pas pu établir que le plan fret ou l'aide à l'électrique d'occasion manquent dans un chiffrage. Je n'ai pas relu le corpus pour cela, donc je ne les signale pas comme omissions.
+
+Pour a026, l'extrait SDES est celui renvoyé par l'outil de lecture de la page, pas un copier-coller direct, parce que l'outil limite les citations. Le validateur l'a accepté.
+
+TERMINÉ 2 éléments vérifiés, 0 incohérences
+
+Sources :
+- [Bilan annuel des transports en 2024 (SDES)](https://www.statistiques.developpement-durable.gouv.fr/bilan-annuel-des-transports-en-2024)
+- [Immatriculations de voitures en 2025 (SDES)](https://www.statistiques.developpement-durable.gouv.fr/immatriculations-de-voitures-en-2025-le-marche-du-neuf-baisse-celui-de-loccasion-resiste)
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/philippe-horizons/transports: 2/2 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

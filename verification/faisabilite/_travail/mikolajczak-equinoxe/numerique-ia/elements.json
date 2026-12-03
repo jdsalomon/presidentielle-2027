@@ -1,0 +1,53 @@
+{
+ "unite": "mikolajczak-equinoxe/numerique-ia",
+ "a_examiner": [
+  {
+   "ref": "numerique-ia/ia-regulation",
+   "position": "Soumet à autorisation parentale les compagnons IA pour les moins de 16 ans."
+  },
+  {
+   "ref": "numerique-ia/ia-strategie",
+   "position": "Finance les infrastructures françaises de calcul (0,25 Md€) et la recherche en IA (0,2 Md€) en 2027."
+  },
+  {
+   "ref": "numerique-ia/dematerialisation",
+   "position": "Maintient les guichets France Services et l'accompagnement téléphonique, et préremplit les démarches avec les données déjà détenues."
+  },
+  {
+   "ref": "numerique-ia/souverainete-cloud",
+   "position": "Finance des infrastructures françaises de calcul et de cloud de confiance (santé, justice, éducation, défense) : 0,25 Md€ en 2027."
+  },
+  {
+   "ref": "numerique-ia/ia-services-publics",
+   "position": "Déploie l'IA dans les services publics au service des agents et usagers (0,05 Md€ en 2027)."
+  },
+  {
+   "ref": "numerique-ia/cyber",
+   "position": "Finance la cybersécurité (0,2 Md€ en 2027)."
+  },
+  {
+   "ref": "numerique-ia/ecrans-mineurs",
+   "position": "Soumet à autorisation parentale l'usage des compagnons IA par les moins de 16 ans."
+  },
+  {
+   "ref": "numerique-ia/sante-numerique",
+   "position": "Ordonnance numérique, déprescriptions et référentiels HAS (1,4 Md€ d'économies en 2027), fin des demandes abusives de certificats."
+  },
+  {
+   "ref": "numerique-ia/ia-formation",
+   "position": "Constitue un socle commun de compétences incluant l'utilisation éclairée de l'IA, dans un France 2050."
+  },
+  {
+   "ref": "numerique-ia/reg-plateformes",
+   "position": "Régule à l'échelle européenne les fonctionnalités des plateformes (algorithmes opaques, dark patterns, chatbots IA)."
+  },
+  {
+   "ref": "numerique-ia/controle-investissements",
+   "position": "Étend le contrôle des investissements étrangers au numérique, à l'agroalimentaire et aux médias, avec classement des secteurs stratégiques en trois niveaux."
+  },
+  {
+   "ref": "numerique-ia/preference-souveraine",
+   "position": "Fait privilégier la souveraineté par la commande publique française et européenne (défense, énergie, numérique)."
+  }
+ ]
+}

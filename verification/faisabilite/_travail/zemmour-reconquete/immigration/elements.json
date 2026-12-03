@@ -1,0 +1,41 @@
+{
+ "unite": "zemmour-reconquete/immigration",
+ "a_examiner": [
+  {
+   "ref": "immigration/eloignement",
+   "position": "Remigre les étrangers en situation irrégulière, délinquants et chômeurs de longue durée."
+  },
+  {
+   "ref": "immigration/volume-flux",
+   "position": "Veut arrêter l'immigration légale et illégale en reprenant le contrôle des frontières, maintenant."
+  },
+  {
+   "ref": "immigration/controle-frontieres",
+   "position": "Arrête l'immigration légale et illégale en reprenant le contrôle des frontières."
+  },
+  {
+   "ref": "immigration/etudiants",
+   "position": "Met fin à la gratuité des études pour les étudiants étrangers (4 Md€ par an)."
+  },
+  {
+   "ref": "immigration/prestations-sociales",
+   "position": "Réserve les prestations non contributives (RSA, APL, allocations familiales) aux Français (15 à 20 Md€ par an) et l'aide juridictionnelle (0,1 Md€ par an)."
+  },
+  {
+   "ref": "immigration/ame-sante",
+   "position": "Met fin à l'AME (1,3 Md€ par an)."
+  },
+  {
+   "ref": "immigration/hebergement-logement",
+   "position": "Interdit l'hébergement d'urgence aux irréguliers (0,7 Md€ par an) et réserve le logement social aux Français."
+  },
+  {
+   "ref": "immigration/couts-taxes",
+   "position": "Augmente le coût des visas (0,7 Md€ par an)."
+  },
+  {
+   "ref": "immigration/priorite-nationale",
+   "position": "Réserve le logement social aux Français."
+  }
+ ]
+}

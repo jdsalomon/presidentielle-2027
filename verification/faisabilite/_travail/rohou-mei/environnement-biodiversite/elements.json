@@ -1,0 +1,65 @@
+{
+ "unite": "rohou-mei/environnement-biodiversite",
+ "a_examiner": [
+  {
+   "ref": "environnement-biodiversite/agriculture-modele",
+   "position": "Généraliser la contractualisation des objectifs environnementaux (eau, air, biodiversité, paysage) entre agriculteurs, État et collectivités et faire de la préservation du sol vivant un objectif d'aménagement."
+  },
+  {
+   "ref": "environnement-biodiversite/biodiversite-protection",
+   "position": "Restaurer les milieux (cours d'eau, captages, zones humides, vieillissement de forêts, continuités), préserver le sol vivant et garder exceptionnelles les dérogations aux espèces protégées."
+  },
+  {
+   "ref": "environnement-biodiversite/zan",
+   "position": "Mettre en œuvre le dispositif zéro artificialisation nette."
+  },
+  {
+   "ref": "environnement-biodiversite/constitution-principes",
+   "position": "Instaurer un pacte juridique pour la nature, volet du Livre blanc proposant une refondation de la protection du vivant par des mesures juridiques, institutionnelles, scientifiques et territoriales."
+  },
+  {
+   "ref": "environnement-biodiversite/nature-en-ville",
+   "position": "Donner plus de place à la nature en ville (arbres, parcs, jardins) et stimuler par la loi de nouvelles pratiques urbaines (tramway, vélo, arbres, parcs, pas de tours)."
+  },
+  {
+   "ref": "environnement-biodiversite/institutions-controle",
+   "position": "Créer un Défenseur de l'Environnement indépendant, mieux coordonner les règles, renforcer l'indépendance des autorités de contrôle et de l'expertise scientifique (agrément des bureaux d'études, publication des données)."
+  },
+  {
+   "ref": "environnement-biodiversite/friches-urbanisme",
+   "position": "Orienter prioritairement la construction vers les secteurs déjà urbanisés et privilégier rénovation, réhabilitation et transformation du bâti existant."
+  },
+  {
+   "ref": "environnement-biodiversite/forets",
+   "position": "Restaurer les milieux naturels, dont le vieillissement naturel d'une partie des forêts."
+  },
+  {
+   "ref": "environnement-biodiversite/reemploi-reparation",
+   "position": "Développer une économie de la réparation et de la durée : allonger la durée de vie, réparer, réutiliser, recycler."
+  },
+  {
+   "ref": "environnement-biodiversite/eolien",
+   "position": "Pas d'éolien en milieux naturels ni en montagne, mâts de 60 mètres au plus, aucune éolienne visible d'un village, distance d'au moins 10 fois la hauteur, et abrogation des dispositions limitant les recours contre les ICPE."
+  },
+  {
+   "ref": "environnement-biodiversite/justice-ecocide",
+   "position": "Élargir les compétences du Tribunal International aux délits écologiques affectant l'avenir de l'Humanité et protéger l'accès au recours environnemental des citoyens et associations."
+  },
+  {
+   "ref": "environnement-biodiversite/simplification-normes",
+   "position": "Abroger les ordonnances de 2014 et les dispositions Lecornu réduisant la capacité de contester une ICPE (éoliennes notamment) et protéger l'accès au recours environnemental."
+  },
+  {
+   "ref": "environnement-biodiversite/ogm-semences",
+   "position": "Interdire la culture des OGM en France et en Europe (risque pour la biodiversité, dépendance de l'agriculture à quelques groupes)."
+  },
+  {
+   "ref": "environnement-biodiversite/international-env",
+   "position": "Élargir les compétences du Tribunal International aux délits écologiques dès lors que l'avenir de l'Humanité est affecté."
+  },
+  {
+   "ref": "environnement-biodiversite/transport-mobilite",
+   "position": "Stimuler par la loi tramway et vélo, stationnements périphériques gratuits, arbres, parcs sécurisés, interdiction de construire des tours et architecture douce."
+  }
+ ]
+}

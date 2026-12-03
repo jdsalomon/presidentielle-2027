@@ -1,0 +1,49 @@
+{
+ "unite": "melenchon-lfi/retraites",
+ "a_examiner": [
+  {
+   "ref": "retraites/age-legal",
+   "position": "Abroger dès l'année prochaine la réforme Borne (64 ans), pour un coût de 9 milliards d'euros, puis revenir à la retraite à 60 ans avec 40 annuités sur un mandat."
+  },
+  {
+   "ref": "retraites/penibilite-carrieres-longues",
+   "position": "Reconnaître la pénibilité dans les carrières et les droits à la retraite (contraintes physiques, travail de nuit, horaires alternants), avec effectifs portés à 120 % de l'effectif cible. Pour la forêt : reconnaître la pénibilité et préserver la retraite anticipée."
+  },
+  {
+   "ref": "retraites/pension-minimale",
+   "position": "Pension minimum au niveau du SMIC revalorisé pour une carrière complète, et minimum vieillesse (ASPA) au niveau du seuil de pauvreté (1 337 euros par mois)."
+  },
+  {
+   "ref": "retraites/indexation-revalorisation",
+   "position": "Indexer sur l'inflation toutes les pensions, allocations familiales et APL, dès 2027."
+  },
+  {
+   "ref": "retraites/capitalisation",
+   "position": "Supprimer les avantages fiscaux de la capitalisation pour financer la répartition."
+  },
+  {
+   "ref": "retraites/financement",
+   "position": "Supprimer les avantages fiscaux de la capitalisation pour financer la répartition et revenir sur la non-compensation des exonérations de cotisations."
+  },
+  {
+   "ref": "retraites/validation-trimestres",
+   "position": "Comptabiliser le RSA et les stages et apprentissages pour la retraite, et maintenir pleinement les trimestres des élus locaux."
+  },
+  {
+   "ref": "retraites/duree-cotisation",
+   "position": "Retraite à 60 ans avec 40 annuités de cotisations pour le taux plein, objectif sur un mandat."
+  },
+  {
+   "ref": "retraites/calcul-pension",
+   "position": "Supprimer la décote, double peine pour les retraités, en particulier les femmes et les plus précaires."
+  },
+  {
+   "ref": "retraites/retraite-agricole",
+   "position": "Garantir aux agriculteurs une retraite digne par une réforme du système de protection sociale agricole."
+  },
+  {
+   "ref": "retraites/investissement-fonds",
+   "position": "Interdire au Fonds de réserve pour les retraites d'investir dans des secteurs polluants."
+  }
+ ]
+}

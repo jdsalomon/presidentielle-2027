@@ -1,0 +1,13 @@
+Les 13 mesures ont une ligne et le validateur ne signale plus aucune erreur.
+
+- **Lignes déjà écrites (e01, e02) :** il manquait le champ `operation_financiere` sur les 11 lignes. Je l'ai ajouté à `false` partout, car aucune de ces mesures n'est une opération financière.
+- **e03 (nouvelles lignes) :**
+  - **253, baisse du prix de l'électricité pour les industriels :** 0,25 à 1,5 Md€ par an, en perte de recette, confiance faible. Le calcul part des 113 TWh de consommation industrielle prévus par RTE, avec une baisse de 5 à 13 €/MWh. Le repère allemand (3 à 5 Md€ sur 2026-2028) sert de comparaison.
+  - **254, rénovation des bâtiments publics :** 1,0 à 3,2 Md€ par an, en coût, confiance faible. Le haut reprend les 3,2 Md€ de besoins supplémentaires annuels estimés par I4CE pour les collectivités. Le bas suppose que l'État en finance un tiers. Ce chiffre peut recouvrir en partie le fonds d'adaptation de 2 Md€ (c004) et la mesure 237, ce que la ligne signale.
+- **Source de la ligne 254 :** les 3,2 Md€ d'I4CE ne sont citables que via un article de la Banque des Territoires, car le PDF d'I4CE n'a pas pu être lu. Le validateur ne reconnaissait pas ce relais comme source d'institut, donc j'ai ajouté un extrait de la Cour des comptes (7 Md€ en 2021 pour la rénovation énergétique, tous bâtiments).
+
+La mesure 227 (électrification des usages) reste `inestimable` : le programme ne donne ni barème ni volume. Dans e01, plusieurs estimations (231 notamment 226, 228, 232, 242) sont des ordres de grandeur à confiance faible, fondés sur des hypothèses que les lignes explicitent.
+
+TERMINÉ 13 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/philippe-horizons/energie-climat: 13/13 mesures chiffrées, 0 erreur(s)

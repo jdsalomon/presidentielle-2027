@@ -1,0 +1,28 @@
+{
+ "fusions": [
+  {
+   "sujet": "impots-production",
+   "valeurs": [
+    "Supprimer les impôts de production",
+    "Abolir les impôts de production"
+   ],
+   "valeur": "Supprimer les impôts de production"
+  },
+  {
+   "sujet": "fortune",
+   "valeurs": [
+    "Rétablir l'impôt sur la fortune",
+    "Rétablir l'ISF"
+   ],
+   "valeur": "Rétablir l'ISF"
+  },
+  {
+   "sujet": "energie",
+   "valeurs": [
+    "Supprimer les subventions aux éoliennes",
+    "Supprimer les subventions à l'éolien"
+   ],
+   "valeur": "Supprimer les subventions à l'éolien"
+  }
+ ]
+}

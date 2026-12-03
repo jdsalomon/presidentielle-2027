@@ -1,0 +1,18 @@
+Verdict sur a001 : approximatif. La somme des lignes détaillées du programme 2022 (p. 8) donne environ 27,7 Md€, soit le total annoncé arrondi à la baisse, donc le calcul est juste. Le candidat ne cite aucune source. Aucune estimation indépendante du plan n'a été trouvée.
+
+- **Postes dominants :** l'UE (12 Md€) et le CICE (10 Md€) représentent plus de 80 % du total. Leur base de calcul n'est pas sourcée.
+- **Prélèvement UE :** la France a versé près de 23 Md€ en 2025, et la loi de finances prévoyait 28,4 Md€ pour 2026 (Touteleurope). Le programme ne dit pas si ses 12 Md€ sont bruts ou nets des fonds reçus (98,5 Md€ sur 2021-2024).
+- **Affirmations non tranchées :** « le plus grand plan des 50 dernières années » et « sans dégrader les services publics » ne s'appuient sur aucune donnée trouvée.
+- **Limite des sources :** l'extrait de Touteleurope vient de la page web, car le PDF du Sénat n'était pas lisible. Mes recherches sur les économies prévues au budget 2026 n'ont donné aucun chiffre sur les dépenses de l'État utilisable comme comparaison.
+
+J'ai relevé quatre points dans f02.jsonl : deux incohérences, deux omissions.
+- **Économies comptées plusieurs fois (incohérence) :** les mêmes économies financent à la fois la baisse de l'impôt sur le revenu, les logements et l'outre-mer.
+- **Surcoût du SMIC (incohérence) :** la hausse de 24 % du SMIC et l'alignement des rémunérations publiques alourdissent la masse salariale, sans montant de recettes ni de dépenses associé.
+- **Dépenses sans financement (omission) :** hôpital, justice, police, défense, AAH et recherche ne sont chiffrés nulle part, comme les 98 autres mesures sans chiffrage.
+- **Fonds européens non déduits (omission) :** les fonds européens perdus ne sont pas retranchés des 12 Md€.
+
+Le validateur indique 1/1 élément vérifié, 4 incohérences, 0 erreur.
+
+TERMINÉ 1 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/asselineau-upr/budget: 1/1 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

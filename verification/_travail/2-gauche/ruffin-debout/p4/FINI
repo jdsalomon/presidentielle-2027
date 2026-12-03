@@ -1,0 +1,11 @@
+TERMINÉ 186 affirmations, 77 chiffrages
+
+Le validateur donne 0 erreur sur les deux fichiers : `2026-10-plan-de-redressement.md` et `2026-10-urgence-climat.md`.
+
+- **Chiffres contradictoires entre les deux plans.** Le plan de redressement parle de plus de 96 000 hectares brûlés (a002), le plan « Urgence climat » d'environ 120 000 (a156). Les moyens matériels de la sécurité civile coûtent environ 3,5 Md€ d'investissements dans le premier plan (a115) et un peu plus de 1,5 Md€ sur 5 ans dans le second (a170). J'ai relevé chaque chiffre tel quel, sans les réconcilier.
+- **Tableaux et graphiques illisibles.** Je n'ai pas relevé le tableau 2 (contrôle fiscal comparé), les valeurs des graphiques 1 à 5 ni le tableau des quinze dépenses fiscales (hors le CIR et le total). Le texte extrait est trop mélangé pour rattacher chaque nombre à son libellé. Je n'ai pas ouvert le PDF pour les lire.
+- **Citations courtes ou tronquées.** Certaines citations sont des fragments de ligne, car le texte est coupé par l'OCR et par les notes de bas de page. C'est le cas de a023 (« 57,5 % ») et de plusieurs lignes du tableau de synthèse du plan de redressement (annexes 1 et 2).
+- **URL reconstituée.** Pour a166 et le chiffrage associé, j'ai recollé l'URL Sud Radio, coupée en deux lignes dans le corpus (« obt » / « enir-des-moyens »).
+- **Plan de redressement, pages 1 à 5 et page 32.** Les pages 1 à 5 sont la couverture, le contexte et une page de titre. La page 32 est un texte introductif. Je n'y ai relevé que le bilan de canicule (a001) et les finances publiques (a003, a004).
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/2-gauche/ruffin-debout/p4: 186 affirmations, 77 chiffrages, 0 erreur(s)

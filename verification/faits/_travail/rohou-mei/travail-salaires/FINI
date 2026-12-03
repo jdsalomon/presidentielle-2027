@@ -1,0 +1,13 @@
+Les trois éléments sont vérifiés dans `f01.jsonl`. Le validateur donne zéro erreur, en mode partiel et en mode final.
+
+- **rohou-mei-a012** : `invérifiable`. La phrase juge une relation structurelle (« ne permettent plus »), et aucune donnée officielle ne la tranche. En 2026, l'Insee prévoit une croissance de 0,4 %, 52 000 emplois salariés détruits et un chômage à 8,6 % en fin d'année. Cela ne permet ni de confirmer ni de contredire une rupture du lien entre croissance et emploi.
+- **rohou-mei-a014** : `approximatif`. France Stratégie et la Dares projettent près de 800 000 postes à pourvoir par an d'ici 2030, dont environ 90 % par remplacement de départs en fin de carrière. L'ordre de grandeur « centaines de milliers » est bon. Mais c'est un flux annuel projeté, pas un stock d'emplois vacants, et il couvre tous les départs, pas seulement ceux de la génération de l'après-guerre.
+- **rohou-mei-a015** : `invérifiable`. L'Insee confirme que le chômage de longue durée est à 2,1 % au 3e trimestre 2026, son plus haut niveau depuis le 2e trimestre 2022. Aucune source ouverte ne mesure la part due à l'inadaptation des compétences ou à la robotisation. Les PDF du COE et de France Stratégie sur les causes étaient illisibles avec l'outil.
+
+**Incohérences et omissions** : je n'en ai trouvé aucune sur ces trois éléments, donc je n'ai pas ajouté de dernier fichier.
+
+Pour a014, la page France Stratégie ouverte porte la projection publiée vers 2022. Je n'ai pas trouvé d'actualisation.
+
+TERMINÉ 3 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/rohou-mei/travail-salaires: 3/3 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

@@ -1,0 +1,404 @@
+{
+ "positions": [
+  {
+   "sujet": "smic",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Revalorisation du SMIC confiée aux partenaires sociaux",
+   "position": "Confie la revalorisation annuelle du SMIC aux partenaires sociaux, dont le périmètre réservé inclut la fixation des salaires.",
+   "mesures": [
+    "villepin-la-france-humaniste-176"
+   ]
+  },
+  {
+   "sujet": "hausse-salaires",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Négociation et partage des dividendes avec les salariés",
+   "position": "Pose le principe de 1 € de participation salariale pour 2 € de dividendes, dont la moitié pour la moitié la plus basse des salaires, et ouvre des négociations interprofessionnelle et de branches pour revaloriser les métiers à prédominance féminine (soin, éducation, lien, transition).",
+   "mesures": [
+    "villepin-la-france-humaniste-116",
+    "villepin-la-france-humaniste-247"
+   ]
+  },
+  {
+   "sujet": "fp-salaires",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Revalorisation des enseignants et de la petite enfance sans chiffrage",
+   "position": "Promet des rémunérations revalorisées et des effectifs suffisants dans la petite enfance, et des enseignants mieux formés et mieux payés, sans chiffrage.",
+   "mesures": [
+    "cazeneuve-la-convention-004",
+    "cazeneuve-la-convention-083"
+   ]
+  },
+  {
+   "sujet": "fp-salaires",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "+10 % pour les métiers pédagogiques",
+   "position": "Revalorise les métiers pédagogiques d'au moins 10 % et crée un statut d'attaché permanent d'enseignement à l'université pour faire reculer la précarité.",
+   "mesures": [
+    "villepin-la-france-humaniste-255",
+    "villepin-la-france-humaniste-280"
+   ]
+  },
+  {
+   "sujet": "cotisations",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Transfert des charges vers la TVA, la CSG ou la valeur ajoutée",
+   "position": "Bascule plus de 200 milliards d'euros de cotisations non contributives vers la CSG sur dix ans (+200 € nets mensuels en moyenne, plus de 100 € au SMIC, 3 % de masse salariale de compétitivité). Conditionne les exonérations à la qualité au travail et, pour les entreprises de plus de 1 000 salariés, à des Contrats d'Intérêt Général ; redéploie une partie des exonérations éteintes en 150 000 emplois associatifs.",
+   "mesures": [
+    "villepin-la-france-humaniste-117",
+    "villepin-la-france-humaniste-200",
+    "villepin-la-france-humaniste-216",
+    "villepin-la-france-humaniste-309"
+   ]
+  },
+  {
+   "sujet": "partage-valeur",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Étendre la participation et l'actionnariat collectif",
+   "position": "Applique la participation à toutes les entreprises de plus de 50 salariés (incitations dès 10), pose 1 € de participation pour 2 € de dividendes dont la moitié pour la moitié la plus basse des salaires, et généralise l'actionnariat collectif.",
+   "mesures": [
+    "villepin-la-france-humaniste-115",
+    "villepin-la-france-humaniste-116",
+    "villepin-la-france-humaniste-212"
+   ]
+  },
+  {
+   "sujet": "duree",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Durée fixée par la négociation",
+   "position": "Laisse davantage de latitude à la négociation sur le temps de travail, la durée du travail relevant du périmètre réservé aux partenaires sociaux.",
+   "mesures": [
+    "villepin-la-france-humaniste-177"
+   ]
+  },
+  {
+   "sujet": "conges",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Reconnaissance des aidants",
+   "position": "Définit un plan de soutien aux 11 millions d'aidants : définition dans le code du travail, case « aidant familial », reconnaissance de qualité de travailleur aidant (RQTA) sur le modèle de la RQTH, dispositif national pour le demi-million de jeunes aidants.",
+   "mesures": [
+    "villepin-la-france-humaniste-150"
+   ]
+  },
+  {
+   "sujet": "egalite-fh",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Résorber les écarts sans dispositif précis",
+   "position": "Veut résorber les écarts de salaire femmes-hommes, en notant que les lois ont été impuissantes, et briser les plafonds de verre dans les responsabilités économiques ou politiques.",
+   "mesures": [
+    "cazeneuve-la-convention-011",
+    "cazeneuve-la-convention-013"
+   ]
+  },
+  {
+   "sujet": "egalite-fh",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Transparence et sanctions renforcées",
+   "position": "Impose la transposition de la directive européenne de 2023 sur la transparence salariale, inscrit le droit à l'égalité salariale à l'article 1er de la Constitution, revalorise par la négociation les métiers féminisés, impose 40 % de chaque sexe parmi les cadres dirigeants dès 2028 (entreprises de 250 salariés) et fait de l'emploi des femmes immigrées une priorité.",
+   "mesures": [
+    "villepin-la-france-humaniste-219",
+    "villepin-la-france-humaniste-225",
+    "villepin-la-france-humaniste-247",
+    "villepin-la-france-humaniste-251",
+    "villepin-la-france-humaniste-252"
+   ]
+  },
+  {
+   "sujet": "precarite",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "CDI norme pour les jeunes et encadrement des stages",
+   "position": "Veut faire du CDI de nouveau la norme pour les jeunes et encadrer le recours abusif aux stages.",
+   "mesures": [
+    "cazeneuve-la-convention-099",
+    "cazeneuve-la-convention-100"
+   ]
+  },
+  {
+   "sujet": "precarite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Réduire la précarité dans l'enseignement universitaire",
+   "position": "Fait reculer l'emploi précaire dans l'enseignement universitaire et crée un statut d'attaché permanent d'enseignement, ouvert aux enseignants du second degré et aux docteurs, pour les cycles de licence.",
+   "mesures": [
+    "villepin-la-france-humaniste-280"
+   ]
+  },
+  {
+   "sujet": "code-travail",
+   "candidat": "attal-renaissance",
+   "valeur": "Code du travail réduit à un socle, négociation prioritaire",
+   "position": "Remplace le Code du travail (11 000 articles) par une Constitution du travail d'une cinquantaine de pages posant les grands principes, le reste se négociant en branches et entreprises ; propose aussi de rapprocher entre pays volontaires impôts, droit du travail, banques et télécoms.",
+   "mesures": [
+    "attal-renaissance-079",
+    "attal-renaissance-224"
+   ]
+  },
+  {
+   "sujet": "code-travail",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Périmètre réservé aux partenaires sociaux",
+   "position": "Inscrit une Charte des droits sociaux dans la Constitution avec un périmètre réservé aux partenaires sociaux (durée du travail, fixation des salaires) et laisse plus de latitude à la négociation sur le temps de travail.",
+   "mesures": [
+    "villepin-la-france-humaniste-175",
+    "villepin-la-france-humaniste-177"
+   ]
+  },
+  {
+   "sujet": "democratie-entreprise",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Salariés au conseil d'administration",
+   "position": "Réserve 30 % des sièges (un tiers selon la synthèse) des conseils des entreprises de plus de 1 000 salariés aux salariés, instaure un principe de syndicalisation avec chèque syndical, un dialogue social technologique dans les entreprises de plus de 50 salariés exposées à l'IA, et rétablit CHSCT et délégués du personnel.",
+   "mesures": [
+    "villepin-la-france-humaniste-178",
+    "villepin-la-france-humaniste-179",
+    "villepin-la-france-humaniste-184",
+    "villepin-la-france-humaniste-211"
+   ]
+  },
+  {
+   "sujet": "sante-securite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Objectif zéro mort au travail",
+   "position": "Fixe l'objectif de zéro accident du travail mortel en 2032, renforce la prévention, rétablit les CHSCT et délégués du personnel, convoque une conférence sociale sur la qualité de vie au travail et conditionne les exonérations de charges à la qualité au travail.",
+   "mesures": [
+    "villepin-la-france-humaniste-180",
+    "villepin-la-france-humaniste-181",
+    "villepin-la-france-humaniste-211",
+    "villepin-la-france-humaniste-215",
+    "villepin-la-france-humaniste-216"
+   ]
+  },
+  {
+   "sujet": "penibilite-retraite",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Reconnaître la pénibilité par des départs anticipés",
+   "position": "Rétablit la pénibilité ouvrant droit au départ anticipé, soutient l'emploi des seniors (postes aménagés, retraites progressives, sanctions des discriminations) et laisse la liberté de travailler plus longtemps.",
+   "mesures": [
+    "cazeneuve-la-convention-029",
+    "cazeneuve-la-convention-031",
+    "cazeneuve-la-convention-032"
+   ]
+  },
+  {
+   "sujet": "penibilite-retraite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Pénibilité négociée avec les partenaires sociaux",
+   "position": "Crée un étage de solidarité professionnelle par points et par répartition géré par les partenaires sociaux, avec départ à l'âge souhaité et pénibilité prise en compte par des points additionnels ; convoque une conférence sociale sur le travail des seniors.",
+   "mesures": [
+    "villepin-la-france-humaniste-180",
+    "villepin-la-france-humaniste-187"
+   ]
+  },
+  {
+   "sujet": "chomage",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Protéger les transitions professionnelles",
+   "position": "Veut protéger les transitions professionnelles à la manière scandinave.",
+   "mesures": [
+    "cazeneuve-la-convention-096"
+   ]
+  },
+  {
+   "sujet": "chomage",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Sécurité sociale professionnelle et revenu de transition",
+   "position": "Met en œuvre une sécurité sociale professionnelle incluant assurance chômage et service public de l'emploi, avec un revenu de transition garanti jusqu'à deux ans et un droit à la requalification adossé au CPF.",
+   "mesures": [
+    "villepin-la-france-humaniste-182"
+   ]
+  },
+  {
+   "sujet": "emplois",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Emploi des seniors et filière du bâtiment écologique",
+   "position": "Vise l'emploi des seniors (huit cent mille emplois au niveau allemand) et une filière française et européenne du bâtiment écologique créant des centaines de milliers d'emplois.",
+   "mesures": [
+    "cazeneuve-la-convention-031",
+    "cazeneuve-la-convention-080"
+   ]
+  },
+  {
+   "sujet": "emplois",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Garantie d'emploi ou de formation pour les jeunes et insertion",
+   "position": "Rétablit dès 2028 les crédits de l'IAE, garantit un emploi ou une formation aux 18-25 ans sans emploi ni formation, crée 150 000 emplois associatifs au SMIC, 100 territoires pilotes de réindustrialisation par les compétences et des Contrats d'Intérêt Général avec les entreprises de plus de 1 000 salariés.",
+   "mesures": [
+    "villepin-la-france-humaniste-154",
+    "villepin-la-france-humaniste-170",
+    "villepin-la-france-humaniste-200",
+    "villepin-la-france-humaniste-305",
+    "villepin-la-france-humaniste-309"
+   ]
+  },
+  {
+   "sujet": "formation",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Crédit formation tout au long de la vie",
+   "position": "Garantit la formation tout au long de la vie face à l'IA, protège les transitions professionnelles à la scandinave et redonne leur dignité aux métiers manuels, techniques et industriels et à l'apprentissage.",
+   "mesures": [
+    "cazeneuve-la-convention-070",
+    "cazeneuve-la-convention-096",
+    "cazeneuve-la-convention-097"
+   ]
+  },
+  {
+   "sujet": "formation",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Sécurité sociale professionnelle et droit à la requalification",
+   "position": "Instaure une sécurité sociale professionnelle avec revenu de transition (jusqu'à deux ans) adossée au CPF, fait des universités les opérateurs de la formation continue, rend la VAE gratuite au bout de dix ans et crée 100 contrats territoriaux de réindustrialisation par les compétences.",
+   "mesures": [
+    "villepin-la-france-humaniste-182",
+    "villepin-la-france-humaniste-278",
+    "villepin-la-france-humaniste-279",
+    "villepin-la-france-humaniste-305"
+   ]
+  },
+  {
+   "sujet": "apprentissage-jeunes",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Développer l'apprentissage et les filières professionnelles",
+   "position": "Valorise les métiers manuels, techniques et industriels et l'apprentissage, généralise l'apprentissage dès le premier cycle universitaire, encadre les stages abusifs et fait du CDI la norme pour les jeunes.",
+   "mesures": [
+    "cazeneuve-la-convention-070",
+    "cazeneuve-la-convention-098",
+    "cazeneuve-la-convention-099",
+    "cazeneuve-la-convention-100"
+   ]
+  },
+  {
+   "sujet": "apprentissage-jeunes",
+   "candidat": "attal-renaissance",
+   "valeur": "Développer l'apprentissage et les filières professionnelles",
+   "position": "Valorise les métiers manuels, techniques et industriels et fait signer à chaque lycéen professionnel dès la première un contrat avec une entreprise partenaire garantissant à l'obtention du diplôme un emploi, une alternance ou une poursuite d'études.",
+   "mesures": [
+    "attal-renaissance-024",
+    "attal-renaissance-205"
+   ]
+  },
+  {
+   "sujet": "apprentissage-jeunes",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Garantie d'emploi ou de formation et accompagnement des jeunes",
+   "position": "Garantit un emploi ou une formation aux 18-25 ans sans emploi ni formation, conclut un pacte pluriannuel pour l'emploi, le logement, la santé mentale et les droits civiques des jeunes, crée un service d'orientation et de mentorat pour lycéens et étudiants et réunit une conférence sociale incluant l'entrée dans l'emploi.",
+   "mesures": [
+    "villepin-la-france-humaniste-170",
+    "villepin-la-france-humaniste-180",
+    "villepin-la-france-humaniste-213",
+    "villepin-la-france-humaniste-214"
+   ]
+  },
+  {
+   "sujet": "handicap",
+   "candidat": "philippe-horizons",
+   "valeur": "Cumul AAH et revenus du travail pendant un an",
+   "position": "Permet le cumul intégral de l'AAH et des revenus du travail pendant un an après la reprise d'un emploi, contre 6 mois aujourd'hui.",
+   "mesures": [
+    "philippe-horizons-260"
+   ]
+  },
+  {
+   "sujet": "immigration",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Immigration de travail régulée selon les besoins",
+   "position": "Fixe une politique migratoire par un Livre blanc issu d'une conférence de consentement d'un an puis une loi de programmation pluriannuelle avec objectifs annuels glissants par catégorie (dont travail), et fait de l'emploi des femmes immigrées une priorité.",
+   "mesures": [
+    "villepin-la-france-humaniste-058",
+    "villepin-la-france-humaniste-225"
+   ]
+  },
+  {
+   "sujet": "prix",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Pouvoir d'achat par une logique d'ensemble, sans mesure unique",
+   "position": "Refuse la formule magique et propose une logique d'ensemble : travail qui paie, loyer supportable, facture d'énergie maîtrisée, services publics allégeant les dépenses contraintes, fiscalité mieux placée.",
+   "mesures": [
+    "cazeneuve-la-convention-130"
+   ]
+  },
+  {
+   "sujet": "prix",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Baisser les prix de l'énergie",
+   "position": "Garantit via des contrats pour différence 95 % de la facture d'électricité à prix proche du coût de production (−15 %), propose un million de véhicules électriques en leasing social, des cartes-mobilité de 100 € dans les communes de moins de 3 500 habitants et un dividende climatique.",
+   "mesures": [
+    "villepin-la-france-humaniste-124",
+    "villepin-la-france-humaniste-126",
+    "villepin-la-france-humaniste-128",
+    "villepin-la-france-humaniste-244"
+   ]
+  },
+  {
+   "sujet": "numerique-ia",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Réflexion collective sur l'IA dans l'entreprise",
+   "position": "Organise dans l'entreprise une réflexion collective, objet de délibération, sur le déploiement des outils d'IA.",
+   "mesures": [
+    "cazeneuve-la-convention-127"
+   ]
+  },
+  {
+   "sujet": "numerique-ia",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Dialogue social technologique",
+   "position": "Institue un rendez-vous périodique d'information et de consultation sur les stratégies technologiques dans les comités sociaux des entreprises de plus de 50 salariés exposées à l'IA, pour négocier les transformations, reconversions et le partage des gains de productivité.",
+   "mesures": [
+    "villepin-la-france-humaniste-184"
+   ]
+  },
+  {
+   "sujet": "discriminations",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Sanctions contre les discriminations à l'embauche des seniors",
+   "position": "Prévoit des sanctions contre les discriminations à l'embauche dans son volet emploi des seniors.",
+   "mesures": [
+    "cazeneuve-la-convention-031"
+   ]
+  },
+  {
+   "sujet": "discriminations",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Renforcer la prévention et les sanctions",
+   "position": "Donne au Défenseur des droits un pouvoir de sanction financière contre les discriminations (emploi, logement, services, soins) et rend obligatoire le CV anonyme dans les entreprises de plus de 50 salariés.",
+   "mesures": [
+    "villepin-la-france-humaniste-038",
+    "villepin-la-france-humaniste-039"
+   ]
+  },
+  {
+   "sujet": "revenus-sociaux",
+   "candidat": "philippe-horizons",
+   "valeur": "Cumul AAH et revenus du travail pendant un an",
+   "position": "Permet le cumul intégral de l'AAH et des revenus du travail pendant un an après la reprise d'un emploi, contre 6 mois aujourd'hui.",
+   "mesures": [
+    "philippe-horizons-260"
+   ]
+  },
+  {
+   "sujet": "revenus-sociaux",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Revenu garanti de 1 000 € pour les artistes",
+   "position": "Crée un statut des artistes avec un revenu garanti de 1 000 € par mois, des droits et des moyens de création, via des chambres des artistes départementales, régionales et nationales.",
+   "mesures": [
+    "villepin-la-france-humaniste-315"
+   ]
+  },
+  {
+   "sujet": "justice-prudhommale",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Un juge professionnel dans chaque formation prud'homale",
+   "position": "Assure la présence d'un juge professionnel dans toute formation prud'homale, aux côtés de deux conseillers issus des organisations syndicales et patronales.",
+   "mesures": [
+    "villepin-la-france-humaniste-024"
+   ]
+  },
+  {
+   "sujet": "statut-artistes",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Statut des artistes avec revenu garanti de 1 000 €",
+   "position": "Crée un statut national des artistes avec revenu garanti de 1 000 € par mois via des chambres des artistes, et porte un statut européen de l'artiste avec portabilité intégrale des droits sociaux et reconnaissance du temps de création comme temps de travail.",
+   "mesures": [
+    "villepin-la-france-humaniste-101",
+    "villepin-la-france-humaniste-315"
+   ]
+  }
+ ]
+}

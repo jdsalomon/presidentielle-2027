@@ -1,0 +1,69 @@
+{
+ "unite": "philippot-les-patriotes/ecole",
+ "a_examiner": [
+  {
+   "ref": "ecole/enseignements-nouveaux",
+   "position": "Investir massivement dans la formation d'ingénieurs et développeurs dès le lycée."
+  },
+  {
+   "ref": "ecole/numerique",
+   "position": "Faire de l'École un sanctuaire sans IA."
+  },
+  {
+   "ref": "ecole/salaires",
+   "position": "Revaloriser la carrière des enseignants, notamment sur le plan salarial."
+  },
+  {
+   "ref": "ecole/voie-pro",
+   "position": "Revaloriser la voie professionnelle, qualifiante et connectée aux besoins économiques, et parcours différenciés dès 14 ans y compris l'apprentissage."
+  },
+  {
+   "ref": "ecole/arts-sport",
+   "position": "Enseignement structuré de l'histoire artistique et culturelle, enseignement du goût et du style."
+  },
+  {
+   "ref": "ecole/fondamentaux",
+   "position": "Recentrer le primaire sur français, calcul, histoire, géographie et sciences de base, la moitié du temps scolaire au français, transmission d'une culture commune."
+  },
+  {
+   "ref": "ecole/formation-ens",
+   "position": "Recentrer la formation sur la maîtrise des savoirs disciplinaires et reconnaître pleinement l'autorité des enseignants."
+  },
+  {
+   "ref": "ecole/pilotage",
+   "position": "Hiérarchie claire, directives appliquées partout et pilotage national assumé."
+  },
+  {
+   "ref": "ecole/discipline",
+   "position": "Reconnaître pleinement l'autorité des enseignants."
+  },
+  {
+   "ref": "ecole/handicap",
+   "position": "Revaloriser les métiers de l'accompagnement du handicap : mieux rémunérés, formés et soutenus."
+  },
+  {
+   "ref": "ecole/civique-laicite",
+   "position": "Culture commune (histoire de France, langue, principes), éducation civique exigeante dans le secondaire, laïcité, universalisme et assimilation comme piliers."
+  },
+  {
+   "ref": "ecole/college-brevet",
+   "position": "Fin du collège unique avec parcours différenciés dès 14 ans, y compris vers l'apprentissage."
+  },
+  {
+   "ref": "ecole/autonomie-gouvernance",
+   "position": "Rendre à l'Éducation nationale une hiérarchie claire, des directives appliquées partout et un pilotage national assumé."
+  },
+  {
+   "ref": "ecole/obligation-famille",
+   "position": "Revenir sur les restrictions instaurées contre l'école à la maison."
+  },
+  {
+   "ref": "ecole/langues-outremer",
+   "position": "Plan d'investissement dans les Outre-mer : réseaux, offre de soins, soutien à l'école républicaine, continuité territoriale."
+  },
+  {
+   "ref": "ecole/influence-privee",
+   "position": "Libérer l'École de l'emprise des normes européennes et des multinationales du numérique."
+  }
+ ]
+}

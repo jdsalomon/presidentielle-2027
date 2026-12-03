@@ -1,0 +1,41 @@
+{
+ "unite": "retailleau-les-republicains/famille-enfance",
+ "a_chiffrer": [
+  {
+   "ref": "retailleau-les-republicains-067",
+   "texte": "[retailleau-les-republicains-067] Alléger la fiscalité des familles et de la transmission d'entreprises — Financé par les économies générales. | chiffres donnés : 3,0 Md€ rendus aux ménages (montant) | incidence estimée : baisse-recettes | où : corpus/4-droite/retailleau-les-republicains/fiches-comptes-publics-2026-10.md, p. 16 (https://www.avecretailleau.fr/api/media/file/20261011_Fiches_presse_comptes_publics_mise_en_page%20(1).pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-151",
+   "texte": "[retailleau-les-republicains-151] Renforcer les aides destinées aux jeunes NEETs (ni en emploi, ni en études, ni en formation) | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-02-produire-plus-pour-vivre-mieux.md, p. 31 (https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-271",
+   "texte": "[retailleau-les-republicains-271] Conditionner le Revenu familial à une résidence régulière en France et à l'exercice d'une activité professionnelle depuis au moins cinq ans, et en permettre la suspension temporaire par décision de justice en cas de défaillance éducative — Les ressortissants étrangers devront justifier de cinq années de résidence en France et d'exercice d'une activité professionnelle pour bénéficier pleinement des dispositifs familiaux. | chiffres donnés : 5 ans de résidence et d'activité professionnelle (duree) | incidence estimée : economie | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-05-famille.md, p. 4 (https://republicains.fr/wp-content/uploads/2026/05/LR_Famille_vFinale.pdf) ; corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-05-famille.md, p. 11 (https://republicains.fr/wp-content/uploads/2026/05/LR_Famille_vFinale.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-289",
+   "texte": "[retailleau-les-republicains-289] Revaloriser les professionnels de la petite enfance : améliorer leurs statuts et conditions d'exercice et leur ouvrir un accès prioritaire au logement social à proximité de leur lieu de travail | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-05-famille.md, p. 21 (https://republicains.fr/wp-content/uploads/2026/05/LR_Famille_vFinale.pdf) ; corpus/4-droite/retailleau-les-republicains/mesures/creer-plus-de-places-de-garde.md (https://www.avecretailleau.fr/projet/mesure/creer-plus-de-places-de-garde)"
+  },
+  {
+   "ref": "retailleau-les-republicains-489",
+   "texte": "[retailleau-les-republicains-489] Rendre obligatoires, dans les communes de plus de 5 000 habitants, des conseils des droits et devoirs des familles pour responsabiliser les parents d'élèves violents ou durablement absentéistes, jusqu'à réduire ou suspendre leurs allocations — Allocations regroupées en un « Revenu familial » (cf. propositions sur la politique familiale). | chiffres donnés : 5 000 habitants seuil de population (cible) | incidence estimée : economie | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-09-ecole.md, p. 33 (https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-490",
+   "texte": "[retailleau-les-republicains-490] Instaurer un criblage systématique et continu : aucun adulte (enseignant, animateur, vacataire, accompagnateur, bénévole) n'approchera un enfant sans avoir été contrôlé, sur le modèle du Disclosure and Barring Service britannique — Vérification avant la prise de poste puis surveillance permanente alertant l'employeur le jour même d'une condamnation ; contrôle partout où il y a des enfants (école, périscolaire, clubs de sport, colonies, soutien scolaire, aumôneries), même pour deux mois, même bénévole ; accès au fichier garanti aux employeurs. | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-09-ecole.md, p. 34 (https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf) ; corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-09-ecole.md, p. 7 (https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-662",
+   "texte": "[retailleau-les-republicains-662] Conditionner le Revenu familial à une résidence régulière en France et à l'exercice d'une activité professionnelle depuis au moins cinq ans | chiffres donnés : cinq ans (duree) | incidence estimée : economie | où : corpus/4-droite/retailleau-les-republicains/mesures/verser-240-euros-par-mois-par-enfant-mineur.md (https://www.avecretailleau.fr/projet/mesure/verser-240-euros-par-mois-par-enfant-mineur)"
+  },
+  {
+   "ref": "retailleau-les-republicains-663",
+   "texte": "[retailleau-les-republicains-663] Permettre la suspension temporaire du Revenu familial par décision de justice en cas de défaillance éducative | incidence estimée : economie | où : corpus/4-droite/retailleau-les-republicains/mesures/verser-240-euros-par-mois-par-enfant-mineur.md (https://www.avecretailleau.fr/projet/mesure/verser-240-euros-par-mois-par-enfant-mineur)"
+  },
+  {
+   "ref": "retailleau-les-republicains-597",
+   "texte": "[retailleau-les-republicains-597] Garantir par un dossier numérique unique qu'aucun jeune ne reste plus de 45 jours sans solution après le brevet — Le dossier déclenche automatiquement les offres d'apprentissage, de formation ou de service disponibles dans le bassin d'emploi. | chiffres donnés : 45 jours jours (cible) | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/mesures/ne-laisser-aucun-jeune-hors-radar.md (https://www.avecretailleau.fr/projet/mesure/ne-laisser-aucun-jeune-hors-radar) | CHIFFRAGE PARTIEL du candidat : L'enveloppe du pré-apprentissage obligatoire des décrocheurs : revenu d'engagement 0,8 Md€ au plus, sas 0,6 Md€, prime à l'embauche 0,8 Md€ au maximum. — À CHIFFRER ICI, SEULEMENT CETTE PARTIE : Le dossier numérique unique n'est pas chiffré. Ses lignes détaillées ne le comprennent pas. Il déclenche automatiquement les offres d'apprentissage, de formation ou de service, et garantit qu'aucun jeune ne reste plus de 45 jours sans solution après le brevet. Ni son développement ni son exploitation, ni le coût des offres que ce dossier déclenche pour tous les jeunes, ne sont donnés."
+  }
+ ]
+}

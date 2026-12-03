@@ -1,0 +1,15 @@
+Les cinq éléments sont vérifiés et le validateur final donne zéro erreur. Les lignes sont dans `f01.jsonl` et l'omission trouvée dans `f02.jsonl`.
+
+| Réf. | Verdict | Point principal |
+|---|---|---|
+| a013 | approximatif | L'Insee compte 2,32 millions d'actifs en emploi sous le seuil à 60 % en 2024. Le « million » du candidat correspond au seuil à 50 % (1,21 million en 2023), sans que le seuil soit précisé. |
+| a014 | approximatif | Les dépenses pré-engagées pèsent 30,3 % du revenu disponible brut (Insee). Je n'ai pas trouvé de ventilation par niveau de vie, et l'alimentation n'entre pas dans la définition de l'Insee. La hausse de la fortune des plus riches n'est pas vérifiée. |
+| a015 | approximatif | Eurostat place la France en tête de l'UE en 2024 (3,61 décès pour 100 000 personnes employées). Eurostat précise que la méthode de déclaration française peut gonfler ce taux. La comparaison porte sur un taux, pas sur un nombre de morts. |
+| a016 | invérifiable | La note d'étape d'octobre 2024 indique que l'entrée en entreprise à but d'emploi conduit le plus souvent à sortir du RSA. Elle ne donne aucun chiffre sur les sorties du chômage. Le rapport final de 2025 n'a pas pu être consulté, car la page Dares était bloquée. |
+| c005 | invérifiable (source `introuvable`) | Je n'ai pas trouvé de proposition de la Confédération européenne des syndicats pour plafonner les écarts de salaires dans une entreprise. Elle dénonce un écart de 110 fois entre les PDG et le salaire moyen, et demande plus de conventions collectives. Son rapport de 2023 sur l'égalité salariale était un PDF illisible. |
+
+J'ai relevé une omission (a045 et a054). Le projet de 2025 ne chiffre aucun total, alors que le livret de 2026 annonce 200 milliards d'euros de dépenses. Aucune des mesures du thème travail-salaires ne figure dans un chiffrage d'ensemble.
+
+TERMINÉ 5 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/glucksmann-place-publique-ps/travail-salaires: 5/5 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

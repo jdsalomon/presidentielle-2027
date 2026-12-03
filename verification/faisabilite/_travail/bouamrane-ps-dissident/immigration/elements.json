@@ -1,0 +1,25 @@
+{
+ "unite": "bouamrane-ps-dissident/immigration",
+ "a_examiner": [
+  {
+   "ref": "immigration/eloignement",
+   "position": "Reconduit ceux qui se maintiennent irrégulièrement sur le territoire."
+  },
+  {
+   "ref": "immigration/asile-criteres",
+   "position": "Maintient la France comme terre d'asile."
+  },
+  {
+   "ref": "immigration/integration",
+   "position": "Accueille dignement ceux qui ont le droit de rester, première des trois exigences d'une politique migratoire juste."
+  },
+  {
+   "ref": "immigration/asile-accueil-droits",
+   "position": "Accueille dignement ceux qui ont le droit de rester."
+  },
+  {
+   "ref": "immigration/codeveloppement",
+   "position": "Agit à la source des migrations par le développement et la coopération."
+  }
+ ]
+}

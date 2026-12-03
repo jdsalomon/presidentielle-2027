@@ -1,0 +1,14 @@
+TERMINÉ 88 mesures
+
+Le validateur donne 0 erreur et 0 avertissement. Aucun numéro officiel de 1 à 20 ne manque.
+
+- **Fichiers écrits :** `01.jsonl` et `02.jsonl` reprennent les 20 propositions « justice sociale » (24 puis 16 mesures). `03.jsonl` contient la fin de ce document puis les propositions 1 à 5 du programme économique. `04.jsonl` contient les propositions 6 à 20 de ce dernier.
+- **`projet-france-2027.md` :** ce document ne contient aucune mesure. C'est une page d'accueil qui renvoie vers les deux programmes de 20 propositions et affiche des teasers de chroniques (éducation, fiscalité, écologie, agriculture, IA, culture, institutions, Europe). Les textes complets de ces chroniques ne figurent pas dans le corpus, donc je n'en ai extrait aucune mesure.
+- **Numérotation :** les deux programmes numérotent chacun leurs propositions de 1 à 20. Les `numero_officiel` « N°1 » à « N°20 » apparaissent donc deux fois, une fois par programme. Seul le fichier source dans `sources` permet de les distinguer.
+- **Pages :** les deux sources étant des pages web, toutes les `page` valent `null`.
+- **Citations partagées :** quand une même phrase du candidat regroupe plusieurs actions, j'ai découpé en plusieurs lignes qui partagent la même citation. C'est le cas des propositions 4 (retraites), 5 (logement), 15 (industrie) et 17 (écologie).
+- **Proposition 7 du programme économique :** je l'ai découpée en deux lignes. La première (« Neuf impôts, un code de quarante pages ») est citée avec la phrase sur la majorité des trois cinquièmes, la seule que le texte donne pour cette proposition. Les « neuf impôts » et les « quarante pages » ne figurent que dans le titre.
+- **Mesures vagues :** certaines propositions sont des orientations sans action précise (« Faire reculer toutes les discriminations », « Dividende climatique »). Je les ai marquées `intention`.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/villepin-la-france-humaniste-NON-DECLARE/p1: 88 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : travail-salaires 14, sante 14, finances-publiques-fiscalite 9, energie-climat 7, entreprises-industrie 5, logement 5, retraites 4, securite-justice 4, institutions-democratie 3, numerique-ia 3, protection-sociale 3, egalite-droits-libertes 3, immigration 3, transports 3, enseignement-superieur-recherche 2, territoires-ruralite 2, famille-enfance 1, ecole 1, etat-services-publics 1, europe-international 1

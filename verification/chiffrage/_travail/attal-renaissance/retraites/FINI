@@ -1,0 +1,11 @@
+Le fichier `e01.jsonl` est écrit avec les trois mesures, et le validateur ne signale aucune erreur, en partiel comme en final.
+
+- **035 Petites pensions : inestimable.** Le programme ne donne ni le seuil des « petites pensions » ni la forme de la protection. Selon la forme, le coût irait de quelques dizaines de millions d'euros à plusieurs milliards. Je n'ai pas retenu d'hypothèse. Le validateur compte quand même cette mesure comme chiffrée.
+- **057 Nouvelle réforme des retraites : économie de 6,2 à 11,8 Md€.** C'est le chiffrage de l'Institut Montaigne pour le report de l'âge légal à 64 ans, avec 6,2 Md€ en 2027 et 11,8 Md€ en 2030. Le candidat parle d'allonger la durée de cotisation, sans paramètres, donc cette mesure proche sert d'approximation et la confiance est faible. Le rapport du Sénat donne 17,7 Md€ en 2030 pour les seules mesures paramétriques de la réforme de 2023. Aucun chiffrage du candidat ne porte sur les retraites, donc je n'ai rien déduit des 150 Md€ d'économies.
+- **068 Plan d'épargne retraite de 1 000 € à la naissance : coût de 0,64 à 0,66 Md€ par an.** Le bas vient de 643 905 naissances en 2025 (INSEE) multipliées par 1 000 €. Le haut est le chiffre de franceinfo, 660 M€. L'avantage fiscal sur les abondements n'est pas compté, faute de plafond ni de taux.
+
+Deux limites sur les sources : les PDF de la Cour des comptes et de l'Assemblée n'étaient pas lisibles, donc je n'ai pas pu en recopier d'extrait. Et franceinfo est de la presse, utilisée ici seulement comme second point de comparaison.
+
+TERMINÉ 2 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/attal-renaissance/retraites: 3/3 mesures chiffrées, 0 erreur(s)

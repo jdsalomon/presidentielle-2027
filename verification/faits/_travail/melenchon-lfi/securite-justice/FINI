@@ -1,0 +1,20 @@
+J'ai vérifié les 6 éléments du thème « securite-justice » pour Mélenchon, et la validation finale passe sans erreur.
+
+| Réf. | Verdict | Résumé |
+|---|---|---|
+| a124 | approximatif | Plus de vingt lois antiterroristes depuis 1986 (CNCDH), donc sur environ quarante ans et pas trente. La loi SILT de 2017 a fait entrer des mesures de l'état d'urgence dans le droit commun, pas le régime lui-même. |
+| a125 | invérifiable | C'est une affirmation causale. Aucune donnée de référence ne mesure l'effet de l'ensemble des lois sécuritaires sur la sécurité ou sur les garanties démocratiques. |
+| a126 | approximatif | 86 % des personnes jugent la justice trop lente et 49 % lui font confiance (enquête du ministère de la Justice, octobre 2025). Je n'ai trouvé aucune donnée sur l'indépendance dans les affaires politico-financières. |
+| a127 | approximatif | Les crédits ont augmenté de 37 % depuis 2015 et atteindraient 10,7 Md€ en 2026. Les délais se dégradent : le stock d'affaires criminelles est passé de 2 368 à 4 593 entre 2019 et 2024. Le verdict dépend de l'indicateur choisi. |
+| a128 | approximatif | Les cours criminelles départementales, sans jurés, sont compétentes pour environ 57 % des crimes qui relevaient des assises. Les jurés siègent toujours dans les autres affaires, ils n'ont donc pas « quasiment disparu ». |
+| a227 | approximatif | Sur 239 brigades annoncées, 80 ont ouvert en 2024 et aucune des 57 prévues en 2025. Le budget 2026 doit en permettre 58. Le gel est exact pour 2025, mais le déploiement n'est pas abandonné. |
+
+Je n'ai pas pu recopier certains extraits mot pour mot, car l'outil de lecture des pages limite les citations. Pour a128 et a126, les extraits viennent donc de pages qui reprennent les sources officielles (Wikipédia, Village de la Justice) et pas des textes officiels eux-mêmes.
+
+J'ai relevé une omission. Le document de chiffrage d'ensemble (81,7 Md€ de dépenses) ne mentionne ni la justice, ni la gendarmerie, ni les jurés. Seule l'expression « justice fiscale » y apparaît. Le coût des mesures de justice, de jurés et de brigades n'est donc pas identifiable dans le bilan. Les chiffres a009 et a010 sont cohérents entre eux : 106,4 − 81,7 = 24,7 Md€.
+
+Les fichiers sont `f01.jsonl` (les 6 éléments) et `f02.jsonl` (l'omission) dans `verification/faits/_travail/melenchon-lfi/securite-justice/`.
+
+TERMINÉ 6 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/melenchon-lfi/securite-justice: 6/6 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

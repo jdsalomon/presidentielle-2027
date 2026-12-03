@@ -1,0 +1,16 @@
+Je viens de finir : la validation finale passe avec zéro erreur. Voici le bilan.
+
+- **a037 (« manque de moyens criant », enseignants « sous-payés ») : approximatif.**
+  - Les salaires des enseignants expérimentés sont sous la moyenne OCDE. D'après le Café pédagogique, qui reprend *Regards sur l'éducation 2025*, l'écart est d'environ 14 % en milieu de carrière.
+  - En début de carrière, l'écart est faible, environ 2 % sous la moyenne.
+  - Sur les moyens en général, les indicateurs divergent. Dans le second degré, la France dépense plus par élève que la moyenne OCDE. Dans le primaire, elle dépense moins.
+  - Les pages OCDE ont renvoyé une erreur 403, et je n'ai pas ouvert le rapport de la Cour des comptes. Je me suis donc appuyé sur des articles de presse qui les citent, et je l'ai noté dans l'explication.
+- **Omission signalée.**
+  - Le projet prévoit de revaloriser le salaire de tous les enseignants sur 5 ans et de réduire le nombre d'élèves par enseignant en primaire, sans en donner le coût.
+  - Le document ne chiffre pas de total, et le seul montant global (a054, 200 Md€) porte sur la transition écologique.
+
+Fichiers écrits : `f01.jsonl` (la vérification) et `f02.jsonl` (l'omission).
+
+TERMINÉ 1 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/glucksmann-place-publique-ps/ecole: 1/1 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

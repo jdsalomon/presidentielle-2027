@@ -1,0 +1,12 @@
+TERMINÉ 45 affirmations, 6 chiffrages
+
+Le validateur donne 0 erreur sur l'ensemble.
+
+- **Aucun chiffrage de coût ni de financement.** Les deux documents ne chiffrent aucune mesure en euros. Les seuls éléments de financement sont des pistes sans montant : prêt à taux zéro, arbitrage des crédits publics et taxe sur la consommation d'énergie. Le programme demande lui-même « Est-ce suffisant ? » à leur sujet. Il y a aussi l'ajustement des annuités de cotisation pour les retraites, et la formule « en contrepartie » pour le ferroviaire. Je les ai notés tels quels, sans montant.
+- **Une seule source citée.** Aucune des 45 affirmations ne cite de source. La seule source relevée est le Livre blanc pour la protection de l'environnement, que le projet 2027 invoque pour les mesures environnementales (b02).
+- **Pas de numéros de page.** Les deux documents sont des pages web, donc `page` vaut null partout.
+- **Doublons dans le texte.** Dans le programme permanent, la section « Se rendre indépendant des énergies fossiles » est répétée deux fois. Je l'ai relevée une seule fois.
+- **Texte daté.** Le programme parle de l'administration Bush, de la guerre en Irak et du traité constitutionnel européen. Ce sont des passages anciens, mais le fichier est classé `programme-2027`, donc je n'ai pas mis `ancien`.
+- **Affirmations de portée discutable.** J'ai retenu a038 et a039 (10 chapitres et 39 propositions, « mesures réalistes, applicables et évaluables ») au titre de ce que le candidat dit de son propre programme. J'ai écarté les passages purement d'opinion, comme « monstres de béton et d'acier » ou les attaques contre les natalistes.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/6-divers/rohou-mei/p1: 45 affirmations, 6 chiffrages, 0 erreur(s)

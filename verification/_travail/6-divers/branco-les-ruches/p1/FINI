@@ -1,0 +1,14 @@
+TERMINÉ 53 affirmations, 13 chiffrages
+
+Le validateur donne 0 erreur sur a01.jsonl, a02.jsonl et b01.jsonl.
+
+- **Programme sans chiffrage d'ensemble :** le document n'en donne pas, donc aucune affirmation `budget-global`.
+- **Chiffres sans source :** presque tous les chiffres sont avancés sans source citée.
+  - Les seules exceptions sont les décrets R. 4544-9 à R. 4544-11 (affirmation a028) et la référence au modèle suisse des aides agricoles (b01).
+  - Les mentions « Rendement estimé à 80 milliards » (TCI) et « Estimation de 5 milliards » (héritage) n'ont pas de source non plus.
+- **Incohérence dans le texte, mesure 283 :** le texte chiffre « Près de deux milliards d'euros d'économies annuelles » pour une surtaxe foncière, qui est en réalité une recette. Je l'ai relevé tel quel dans a015.
+- **Incohérence dans le texte, services d'État :** les pages 11 et 24 donnent deux formules différentes pour le service d'État (un an ou dix-huit mois, contre six mois communs puis douze ou six mois). Ce n'est pas une affirmation, je ne l'ai pas relevé.
+- **Texte abîmé :** la ligne « Suppression de 3plus de 00 taxes… » (page 6) est illisible, et je l'ai laissée de côté. Le cadre de la formule d'imposition du patrimoine immobilier (page 53) manque aussi ; le texte ne contient que « où n désigne… ».
+- **Lignes déjà dans les mesures :** je n'ai pas repris en `b` les chiffres déjà présents dans le champ `chiffres` des mesures (par exemple 281, 282, 285, 286, 298, 336, 337, 343, 399), sauf quand ils apportaient un financement ou une source.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/6-divers/branco-les-ruches/p1: 53 affirmations, 13 chiffrages, 0 erreur(s)

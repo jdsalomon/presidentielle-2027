@@ -1,0 +1,22 @@
+Les six mesures sont dans `e01.jsonl` et le validateur ne signale aucune erreur. Trois ont un montant et trois sont inestimables.
+
+| Réf. | Mesure | Estimation | Méthode | Confiance |
+|---|---|---|---|---|
+| 133 | Renforcement de la DGCCRF | 0,003 à 0,02 Md€ par an | calcul | faible |
+| 135 | Modernisation de l'industrie agroalimentaire par le fonds souverain | inestimable | – | faible |
+| 287 | Paiement des services hydrologiques des agriculteurs | 0,2 à 0,8 Md€ par an | calcul | faible |
+| 294 | Statut des exploitations familiales (400 000 fermes) | inestimable | – | faible |
+| 296 | Fonds de transition vers le bio (20 % des fermes) | 0,02 à 0,18 Md€ par an | calcul | faible |
+| 297 | Prêts de consolidation garantis par BPI France | inestimable | – | faible |
+
+- **133 (DGCCRF) :** le coût moyen par agent, de 60 000 à 70 000 € par an, est une hypothèse sans source. Le Sénat propose un renfort de 49 postes et je suppose jusqu'à 300 agents.
+- **287 (eau) :** le calcul applique 90 à 130 € par hectare (Insee) à 10 à 25 % de la surface agricole, ce qui est une hypothèse de ma part.
+- **296 (bio) :** la fourchette va de 0,02 Md€, coût net de prêts à taux nul, à 0,18 Md€, équivalent de l'aide de conversion de 350 € par hectare. Je n'ai pas pu ouvrir de page qui porte ce chiffre de 350 €. La source citée est une page du ministère de l'Agriculture, et son extrait ne contient pas ce chiffre.
+- **Inestimables :** pour 135, 294 et 297, le programme ne donne ni enveloppe, ni niveau de revenu minimum garanti, ni volume de garanties. Chaque ligne dit ce qui manque.
+- **Double compte :** pour 287, 294 et 296, le candidat chiffre déjà 1,5 Md€ par an pour la stratégie de transformation de l'agriculture (c028). Ces mesures peuvent en faire partie, et les lignes le signalent.
+
+Plusieurs PDF (Sénat, Agence Bio 2025) n'étaient pas lisibles. J'ai donc repris les extraits de pages accessibles, notamment des chiffres Agence Bio de 2024.
+
+TERMINÉ 3 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/villepin-la-france-humaniste/agriculture-alimentation: 6/6 mesures chiffrées, 0 erreur(s)

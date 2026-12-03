@@ -1,0 +1,17 @@
+J'ai écrit les 7 lignes dans `e01.jsonl`, et le validateur final donne zéro erreur. Seules 4 mesures sur 7 ont un chiffre, toutes à faible confiance. Les 3 autres sont `inestimable`.
+
+| Mesure | Chiffrage | Méthode |
+|---|---|---|
+| 014, amplifier le réarmement | 3,8 à 7,6 Md€ par an de coût | La loi de programmation militaire (LPM) actualisée fixe 76,3 Md€ en 2030 (ministère des Armées). Le haut de la fourchette est l'option de la commission du Sénat : 83,9 Md€ en 2030, soit 7,6 Md€ d'écart. Le bas en est la moitié. Le candidat ne donne aucun montant : ce repère est mon hypothèse. |
+| 059, revue des programmes d'armement | inestimable | Aucune cible d'économie ni périmètre précisé. Le sens de l'effet net n'est même pas établi, car une revue peut aussi révéler des surcoûts. |
+| 088, diviser par deux la dépendance logistique | inestimable | La cible est en part des équipements européens, sans assiette en euros, calendrier ni surcoût de substitution. |
+| 089, DARPA européenne | 1 à 3,8 Md€ par an de coût | Le bas est le budget annuel de l'Agence de l'innovation de défense (AID), environ 1 Md€. Le haut est le budget de la DARPA américaine, environ 3,8 Md€. La page de la Cour des comptes n'a pas pu être ouverte : ce terme n'est donc pas recopié. C'est le budget total au niveau européen, la quote-part française n'étant pas fixée. |
+| 090, dôme de fer européen | 10 à 50 Md€ par an de coût | Bruegel parle de « centaines de milliards » pour un bouclier aérien européen. J'ai lissé 100 à 500 Md€ sur 10 ans. Les 500 Md€ viennent du commissaire européen à la défense, d'après la presse : c'est une piste, pas une source. C'est un total européen, sans la part française. |
+| 108, fonds d'investissement défense | 0,15 à 0,24 Md€ | Calcul d'après Ace Aéro Partenaires, où l'État a mis 150 M€ sur 630 M€ (24 %). Opération financière : elle touche la dette, pas le déficit. La taille et la part publique du fonds sont des hypothèses. |
+| 156, préférence européenne dans les achats | inestimable | Ni la part visée, ni la part actuelle, ni l'écart de prix ne sont connus. |
+
+L'enveloppe de 36 Md€ de la LPM actualisée sert de base pour 014 et n'est pas recomptée.
+
+TERMINÉ 7 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/attal-renaissance/defense: 7/7 mesures chiffrées, 0 erreur(s)

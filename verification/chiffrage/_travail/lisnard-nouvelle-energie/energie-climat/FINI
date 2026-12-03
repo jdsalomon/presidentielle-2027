@@ -1,0 +1,21 @@
+Les six mesures sont chiffrées dans `verification/chiffrage/_travail/lisnard-nouvelle-energie/energie-climat/e01.jsonl`. La validation passe avec 0 erreur.
+
+| Mesure | Effet | Md€ par an | Confiance |
+|---|---|---|---|
+| 128 : fin du régime dérogatoire des renouvelables | économie brute, avant réinvestissement | 0 à 2,6 | faible |
+| 129 : réacteurs prolongés à 60 ans | coût public net (travaux payés par EDF, orientation déjà prévue) | 0 | moyenne |
+| 130 : EPR de nouvelle génération | coût net par rapport au programme de six EPR2 déjà prévu | 0 | moyenne |
+| 131 : mini-réacteurs | coût | 0 à 0,24 | faible |
+| 132 : recherche sur le laser pour les déchets | coût | 0,01 à 0,1 | faible |
+| 136 : captage de CO2, hydrogène, piles à combustible | coût | 0 à 0,9 | faible |
+
+Points à vérifier avant de reprendre ces chiffres :
+
+- **128, source :** le haut de la fourchette vient des 115 Md€ sur 45 ans attribués à Matignon, repris par Public Sénat. Les pages officielles sur la PPE3 que j'ai essayé d'ouvrir ont refusé l'accès (erreur 403). Ce chiffre peut aussi couvrir plus que les seules renouvelables électriques.
+- **128, réinvestissement :** comme le candidat veut réinvestir les économies, la mesure prise dans son ensemble est à peu près neutre pour le solde public. J'ai inscrit l'économie brute, les dépenses nucléaires figurant sur leurs propres lignes (129 à 132). C'est un écart avec la règle des consignes, qui voudrait un net proche de zéro sur la ligne elle-même. Si vous préférez l'appliquer à la lettre, il faut mettre 128 à zéro.
+- **132 :** la part de 5 à 50 % de la dépense de recherche de 2013 (195 M€) est mon hypothèse, sans source.
+- **131 et 136 :** les hauts de fourchette supposent respectivement une nouvelle enveloppe équivalente à celle de France 2030 et un doublement du soutien à l'hydrogène. Le candidat n'indique aucun montant.
+
+TERMINÉ 6 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/lisnard-nouvelle-energie/energie-climat: 6/6 mesures chiffrées, 0 erreur(s)

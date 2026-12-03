@@ -1,0 +1,113 @@
+---
+candidat: "Bruno Retailleau"
+parti: "Les Républicains"
+document: "l-ia"
+source_url: "https://www.avecretailleau.fr/projet/theme/l-ia"
+fichier_original: "programmes/4-droite/retailleau-les-republicains/themes-avecretailleau/l-ia.pdf"
+telecharge_le: "2026-11-19"
+type: "page-web"
+pages: "-"
+texte: "DOM rendu (html2txt)"
+---
+L'IA · Le projet · Bruno Retailleau 2027
+Bruno Retailleau Avatar IA
+Bonjour, posez-moi votre question ou dites-moi ce que vous recherchez.
+Écrivez votre message
+Donnez
+Discutez
+Bonjour, posez-moi votre question
+Retour
+Le projet Thème n° 10
+# L'IA .
+L’IA n'est pas une technologie de plus : c'est une infrastructure de civilisation, et elle décidera du rang des nations. Ni fascination naïve, ni peur stérile : il existe une troisième voie, française, et nous l'appelons mettre l'IA au service des Français. La France a tout pour décider, ses ingénieurs, son électricité, ses entreprises, son histoire. Il lui manque la volonté. Nous l'aurons.
+« Les nations qui hésitent aujourd'hui sur l'IA dépendront demain. Nous ne dépendrons pas. . »
+## Les mesures .
+15 mesures
+93 Le projet · L'IA
+Données souveraines
+Protéger les données sensibles sous juridiction européenne .
+Voir la mesure
+94 Le projet · L'IA
+Former la nation
+Former des millions d’actifs à l’IA en deux ans .
+Voir la mesure
+95 Le projet · L'IA
+Talents
+Faire revenir les talents français et attirer les experts de l’IA .
+Voir la mesure
+96 Le projet · L'IA
+Taxe actionnariat salarié
+Supprimer la taxe qui pénalise l'actionnariat salarié .
+Voir la mesure
+97 Le projet · L'IA
+Verrous réglementaires
+Lever les freins réglementaires à l’innovation en IA .
+Voir la mesure
+98 Le projet · L'IA
+Croissance entreprises IA
+Financer la croissance des entreprises d’IA .
+Voir la mesure
+99 Le projet · L'IA
+Data centers souverains
+Construire nos data centers souverains .
+Voir la mesure
+100 Le projet · L'IA
+IA en entreprise
+Équiper les entreprises françaises en intelligence artificielle .
+Voir la mesure
+101 Le projet · L'IA
+Statut des cadres
+Ouvrir un statut d'indépendant aux cadres les plus qualifiés .
+Voir la mesure
+102 Le projet · L'IA
+État simplifié
+Simplifier les démarches et réduire les tâches administratives grâce à l’IA .
+Voir la mesure
+103 Le projet · L'IA
+L'IA
+Créer Marianne, l'assistant administratif de chaque Français .
+Voir la mesure
+104 Le projet · L'IA
+Buy European First
+Acheter européen pour les besoins numériques essentiels de l’État .
+Voir la mesure
+105 Le projet · L'IA
+IA de défense
+Multiplier par cinq les moyens de l’IA de défense .
+Voir la mesure
+106 Le projet · L'IA
+Cybersécurité
+Protéger les services publics et les entreprises contre les cyberattaques .
+Voir la mesure
+107 Le projet · L'IA
+Guerre informationnelle
+Répondre à la guerre informationnelle .
+Voir la mesure
+10.01 Protéger les données sensibles sous juridiction européenne . 10.02 Former des millions d’actifs à l’IA en deux ans . 10.03 Faire revenir les talents français et attirer les experts de l’IA . 10.04 Supprimer la taxe qui pénalise l'actionnariat salarié . 10.05 Lever les freins réglementaires à l’innovation en IA . 10.06 Financer la croissance des entreprises d’IA . 10.07 Construire nos data centers souverains . 10.08 Équiper les entreprises françaises en intelligence artificielle . 10.09 Ouvrir un statut d'indépendant aux cadres les plus qualifiés . 10.10 Simplifier les démarches et réduire les tâches administratives grâce à l’IA . 10.11 Créer Marianne, l'assistant administratif de chaque Français . 10.12 Acheter européen pour les besoins numériques essentiels de l’État . 10.13 Multiplier par cinq les moyens de l’IA de défense . 10.14 Protéger les services publics et les entreprises contre les cyberattaques . 10.15 Répondre à la guerre informationnelle . Voir le projet complet Les questions fréquentes
+Thème n° 10 L'IA .
+2027
+Le livret Nos propositions .
+L’IA n'est pas une technologie de plus : c'est une infrastructure de civilisation, et elle décidera du rang des nations. Ni fascination naïve, ni peur stérile : il existe une troisième voie, française, et nous l'appelons mettre l'IA au service des Français. La France a tout pour décider, ses ingénieurs, son électricité, ses entreprises, son histoire. Il lui manque la volonté. Nous l'aurons.
+Téléchargez le livret
+## La FAQ .
+6 question s
+L'IA Copier la FAQ
+Q1 Pourquoi récupérer nos données si elles sont déjà captées par des étrangers ?
+Parce que la donnée est la matière première de l'IA, et celui qui la contrôle contrôle l'avenir technologique. Aujourd'hui, les plateformes extra-européennes tirent seules la valeur de nos données. Je veux créer des espaces de données sectoriels souverains, EuroDatas, pour que nos champions entraînent leurs modèles sur des données européennes de qualité. Une IA entraînée sur des corpus français connaîtra notre droit, notre histoire, nos territoires. C'est la condition pour que l'IA parle notre langue et serve nos intérêts.
+Mesure citée Verser 240 euros par mois par enfant mineur
+Q2 Comment former des millions de Français à l'IA sans exploser le budget ?
+Je redéploie les économies de la réforme de la formation professionnelle pour financer cette montée en compétences. Nous formerons plusieurs millions d'actifs avec un socle minimum de vingt heures, en trois étages : plans de développement en entreprise, compte personnel de formation rénové, et abondement ciblé pour ceux sans employeur. Nous doublerons aussi le nombre d'ingénieurs spécialisés. Le coût nouveau reste limité à environ 1,5 milliard d'euros, car nous réaffectons les économies existantes.
+Mesure citée Doubler le Revenu familial pour le troisième enfant
+Q3 Comment rapatrier nos talents sans coûter cher à l'État ?
+Les meilleurs Français de la tech dispersés à l'étranger ne paient aujourd'hui aucun impôt en France : il n'y a donc aucune recette à perdre. Je leur propose une exonération totale d'impôt sur le revenu pendant cinq ans, des missions d'envergure, du capital amorçage et des chaires académiques. Je supprime aussi la contribution patronale sur l'actionnariat salarié, ce qui s'autofinance par la valeur retenue dans nos entreprises. C'est un investissement sans dépense nette.
+Mesure citée Logement social : priorité aux actifs et à leurs familles
+Q4 Faut-il vraiment assouplir les règles sur l'IA et les données ?
+La France ne peut pas s'imposer plus que l'Europe n'exige, sinon elle se condamne à l'immobilisme. Je recentre la CNIL sur ses missions essentielles (protection des mineurs, des familles, des publics vulnérables, abus des grandes plateformes) et j'instaure un régime expérimental de trois ans de dérogation au RGPD et à l'AI Act pour les projets stratégiques. Le bon principe est clair : protéger lucidement, expérimenter vite, corriger ensuite. Une autorité forte est nécessaire ; une autorité qui paralyse ne l'est pas.
+Mesure citée Baisser le coût du crédit immobilier des familles
+Q5 Peut-on vraiment créer des champions européens face aux géants américains ?
+Oui, si nous leur donnons la masse critique. Aujourd'hui manque le financement des tickets intermédiaires, de 5 à 50 millions d'euros, qui permet à une ETI de changer d'échelle. Je demande au niveau européen des exceptions au droit de la concurrence pour les rapprochements dans le cloud, les logiciels critiques et les data centers. Je dédie aussi un compartiment de la BPI à l'IA. Surtout, je porte la capacité souveraine de calcul à environ 1 gigawatt d'ici 2030, financée majoritairement par des capitaux privés et européens.
+Mesure citée Prolonger le congé jusqu'aux six mois de l'enfant
+Q6 L'IA va-t-elle détruire des emplois publics et privés ?
+Non, elle va les transformer. Dans le secteur public, je gagne l'équivalent de 250 000 emplois à l'horizon 2032 : 125 000 agents redéployés du back-office vers le contact, le soin, l'enquête et le contrôle, et 125 000 départs à la retraite non remplacés, sans aucun licenciement. Dans les entreprises, l'IA automatise les tâches répétitives et libère du temps pour la valeur ajoutée. Mieux vaut un salarié français assisté par une IA qu'une chaîne entière délocalisée faute de compétitivité. Ces gains de productivité sont la condition du maintien et de la relocalisation de l'emploi.
+Mesure citée Ouvrir plus de places de crèche
+Toute la FAQ du projet

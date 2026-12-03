@@ -1,0 +1,17 @@
+Les cinq éléments sont vérifiés et la validation finale passe sans erreur. Les extraits de la vérification de l'accord de 1968 viennent du Sénat et de franceinfo (le rapport de l'Assemblée nationale n'était pas lisible). Ceux sur l'Algérie, le règlement européen, les aides et l'Espagne viennent de pages ouvertes avec WebFetch ou de résultats de recherche (OCDE, pour les aides). Les communiqués officiels du Conseil de l'UE et la page du ministère de l'Intérieur étaient inaccessibles (403).
+
+| Réf. | Verdict | Points clés |
+|---|---|---|
+| a032 | approximatif | L'accord reste dérogatoire sur plusieurs points. Trois avenants l'ont rapproché du droit commun, et le Sénat indique que le regroupement familial a été totalement aligné. |
+| a033 | approximatif | La faible coopération sur les laissez-passer consulaires est documentée par la presse, mais ils ont repris progressivement en 2026. « Hostilité » ne se mesure pas, et je n'ai trouvé aucune statistique officielle. |
+| a040 | exact | Le règlement autorise les centres de retour dans des pays tiers, avec l'accord du pays concerné. Le texte n'exige pas que ce pays soit « de la région ». La citation vient d'ECRE, une ONG critique du texte. La publication au Journal officiel n'est pas confirmée. |
+| a054 | invérifiable | Aucune étude récente ne mesure l'effet des aides sur le choix de la France. L'OCDE (2013) indique que la plupart des immigrés viennent pour l'emploi. |
+| a055 | invérifiable | La Commission craint des déplacements vers d'autres États après la régularisation espagnole. Aucune étude ne mesure d'effet sur « tous » les voisins. |
+
+Une incohérence est signalée (a008, a009, a010). Le livret dit que le redressement passera « par une moindre dépense, pas par des prélèvements supplémentaires ». Pourtant, un quart de l'effort est attribué à « la croissance et l'emploi », ce qui relève de recettes. Le chiffre de 150 milliards n'a pas été vérifié ici.
+
+Fichiers écrits dans `verification/faits/_travail/philippe-horizons/immigration/` : `f01.jsonl` (les cinq éléments) et `f02.jsonl` (l'incohérence).
+
+TERMINÉ 5 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/philippe-horizons/immigration: 5/5 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

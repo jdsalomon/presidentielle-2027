@@ -1,0 +1,77 @@
+{
+ "unite": "branco-les-ruches/logement",
+ "a_examiner": [
+  {
+   "ref": "logement/renovation-energetique-aides",
+   "position": "Moratoire sur les aides à l'isolation (MaPrimeRénov'…), réorientées vers l'électrification du chauffage et les rénovations globales ; fin des CEE ; taxe sur l'accaparement immobilier affectée à une agence d'État de rénovation."
+  },
+  {
+   "ref": "logement/logement-social-production",
+   "position": "Étatiser la gestion des logements sociaux avec attribution sous un an, contrôle fiscal triennal, loyers actualisés semestriellement et bail limité à 5 ans renouvelable une fois ; politique pénale contre les abus des bailleurs publics."
+  },
+  {
+   "ref": "logement/fiscalite-immobiliere",
+   "position": "Surtaxe sur l'accaparement immobilier visant les 3 % de polypropriétaires, coefficient sur la taxe foncière selon le nombre de propriétés, cadastre actualisé tous les trois ans, imposition des transactions récurrentes, exonération de DMTO en cas d'héritage."
+  },
+  {
+   "ref": "logement/logements-vacants",
+   "position": "Déclaration des logements inoccupés plus de douze mois, sous peine d'amende selon la façade, les niveaux et les années d'inoccupation."
+  },
+  {
+   "ref": "logement/foncier",
+   "position": "Renforcer la taxe sur la vente de terrains nus devenus constructibles, plan contre la spéculation immobilière et agence citoyenne d'accès aux bâtiments sous-exploités."
+  },
+  {
+   "ref": "logement/zan-etalement-densification",
+   "position": "Plan d'arrêt et de reconversion des sols artificialisés durcissant le ZAN, reconversion des friches, fin des ZAC et ZAI, interdiction du rezonage des espaces incendiés."
+  },
+  {
+   "ref": "logement/logement-jeunes-etudiants",
+   "position": "Créer une cité universitaire au centre des principales villes et une deuxième cité universitaire internationale à Paris."
+  },
+  {
+   "ref": "logement/meubles-touristiques",
+   "position": "Interdire les plateformes commerciales étrangères (Airbnb, Uber…) et créer des alternatives françaises."
+  },
+  {
+   "ref": "logement/aides-personnelles-logement",
+   "position": "Supprimer APL, ALF, ALS, primes au déménagement, Visale, Loca-Pass, Action Logement, Ma prime adapt' et autres aides."
+  },
+  {
+   "ref": "logement/urbanisme-procedures",
+   "position": "Politique nationale mettant fin aux ZAC et ZAI, avec critères écologiques et esthétiques stricts."
+  },
+  {
+   "ref": "logement/logement-seniors",
+   "position": "Grand plan vieillesse nationalisant la dépendance et incitant fortement aux regroupements familiaux et au logement transgénérationnel."
+  },
+  {
+   "ref": "logement/attribution-parc-social",
+   "position": "Restreindre l'attribution aux classes les plus défavorisées, avec attribution sous un an, contrôle fiscal triennal, loyers actualisés selon revenu et patrimoine et bail de 5 ans renouvelable une fois."
+  },
+  {
+   "ref": "logement/financement-epargne-credit",
+   "position": "Supprimer APL, Action Logement, Visale, Loca-Pass, Mobili-Jeune et autres dispositifs."
+  },
+  {
+   "ref": "logement/reconversion-friches-bureaux",
+   "position": "Réorienter massivement les friches industrielles et créer une agence citoyenne d'accès aux bâtiments sous-exploités ou non exploités."
+  },
+  {
+   "ref": "logement/accessibilite-handicap",
+   "position": "Abroger la loi ELAN et fusionner ANRU, ANAH, OPH…"
+  },
+  {
+   "ref": "logement/garantie-loyers",
+   "position": "Créer une garantie universelle des loyers."
+  },
+  {
+   "ref": "logement/droit-au-logement",
+   "position": "Instaurer des droits opposables au travail et au logement sur une durée limitée."
+  },
+  {
+   "ref": "logement/gouvernance-locataires-service-public",
+   "position": "Abroger la loi ELAN et fusionner l'ANRU, l'ANAH, les OPH…"
+  }
+ ]
+}

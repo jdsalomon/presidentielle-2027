@@ -1,0 +1,24 @@
+TERMINÉ 364 mesures
+
+Le validateur donne 0 erreur et 0 avertissement sur les 10 fichiers (`01.jsonl` à `10.jsonl`, au plus 40 mesures chacun). Les id vont de 001 à 364. Becht ne numérote pas ses mesures, donc `numero_officiel` vaut `null` partout et il n'y a pas de numéro manquant à vérifier.
+
+**Passages écartés, parce qu'ils ne contiennent pas de mesure :**
+- Les parties 1, 2 et 11 sont du récit, du diagnostic et des slogans.
+- Le sommaire est une table des matières.
+- Dans la partie 3, seuls les engagements repris plus loin dans le livre ont été extraits, avec la partie 3 comme source supplémentaire.
+
+**Une seule ligne pour les mesures présentes à plusieurs endroits :**
+- Les 5 refondations (page web, `page: null`) n'ont pas de lignes propres : elles sont ajoutées comme source des mesures détaillées du livre (carburants de synthèse, cancer, protection universelle, centres de redressement, RIC, 15 services de proximité, Phyto Zéro, provinces).
+- Le Fonds Marianne, le CDI universel, la normes, le rabot et la Confédération cumulent plusieurs sources.
+
+**Doutes :**
+- **Chiffres projetés :** les économies de la partie 10 (rabot, croissance, fraude, etc.) sont extraites comme objectifs chiffrés, pas comme engagements de dépense. Je les ai gardées par prudence (« mieux vaut une mesure de trop »).
+- **Formules au conditionnel :** « pourrait », « pourraient » et « quitte à » (études de médecine ramenées à 8 ans, drones médicaux, facturation aux urgences, pacte intergénérationnel). J'ai gardé la mesure et signalé le conditionnel dans `detail`.
+- **Dotations aux communes :** la « dotation communale de sécurité » de 10 € par habitant (partie 8) et la « dotation sécurité » pour 10 000 policiers municipaux (partie 7) sont gardées séparées. Le texte ne dit pas si c'est la même.
+- **Citations tronquées :** quelques citations s'arrêtent à une coupure de page ou de ligne (par exemple « …la complexité et de la durée des »), pour rester dans une seule page et correspondre au corpus.
+- **Ordre des id :** la mesure 141 (préférence européenne dans la commande publique de santé) a été oubliée puis ajoutée en fin de `04.jsonl`, avant la partie sécurité. Son id est donc hors de l'ordre de lecture strict.
+
+Mon premier appel Bash (un `cd` avec `ls`/`cat`) a été refusé, et je suis passé par les outils de lecture. Les appels suivants au validateur ont fonctionné.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/3-centre/becht-sans-etiquette/p1: 364 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : securite-justice 41, sante 38, culture-medias-sport 30, immigration 25, europe-international 22, ecole 22, protection-sociale 20, defense 19, entreprises-industrie 15, etat-services-publics 14, outre-mer 14, finances-publiques-fiscalite 13, enseignement-superieur-recherche 12, egalite-droits-libertes 12, institutions-democratie 11, famille-enfance 10, logement 8, agriculture-alimentation 7, travail-salaires 7, territoires-ruralite 6, environnement-biodiversite 5, numerique-ia 4, retraites 4, energie-climat 3, transports 2

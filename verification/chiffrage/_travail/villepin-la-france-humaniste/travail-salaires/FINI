@@ -1,0 +1,23 @@
+J'ai écrit les six lignes dans `e01.jsonl`, et le validateur passe sans erreur.
+
+Plusieurs PDF officiels (rapport de l'Assemblée sur le contrat d'engagement jeune, DREES, Références statistiques Justice) étaient illisibles avec WebFetch. J'ai donc repris certains extraits des résultats de recherche sans ouvrir le PDF. Ça concerne les 118 200 affaires prud'homales, les 740 M€ d'allocations du contrat d'engagement jeune et le prix moyen de 2 400 € d'une VAE. Les extraits du texte du candidat, du SMIC, de l'Insee et du Journal du Net viennent de pages ouvertes.
+
+| Mesure | Fourchette (Md€/an) | Méthode | Confiance |
+|---|---|---|---|
+| 024 Juge professionnel aux prud'hommes | coût de 0,03 à 0,1 | calcul | faible |
+| 170 Garantie emploi ou formation pour les 18-25 ans | coût de 2,0 à 6,0, net du contrat d'engagement jeune existant | calcul | faible |
+| 178 Chèque syndical | coût de 0,15 à 0,7 | calcul | faible |
+| 200 150 000 emplois associatifs au SMIC | coût de 2,4 à 3,6 | calcul | moyenne |
+| 216 Exonérations conditionnées à la qualité au travail | aucun montant | inestimable | faible |
+| 279 VAE gratuite au bout de dix ans | coût de 0,04 à 0,25 | calcul | faible |
+
+- **024 :** le coût d'un magistrat (120 000 à 170 000 € par poste, greffe compris) est une hypothèse de ma part, sans source officielle.
+- **170 :** le nombre de jeunes de 18 à 25 ans concernés (0,8 à 1 million) et les coûts unitaires sont des hypothèses. Seul le surcroît par rapport au contrat d'engagement jeune est compté.
+- **178 :** le candidat ne donne pas le montant du chèque. J'ai retenu 50 à 100 € par adhérent, en prenant pour repère les 47 à 55 € versés chez Axa.
+- **200 :** les 150 000 emplois sont comptés comme une dépense. Je n'ai pas déduit leur financement par les extinctions de niches, déjà chiffré à 35 Md€ par an dans la mesure 049, pour ne pas le compter deux fois.
+- **216 :** le critère de « qualité au travail », les exonérations visées et les sanctions ne sont pas définis, donc aucun ordre de grandeur n'est défendable.
+- **279 :** « au bout de dix ans » est ambigu. J'ai retenu dix ans d'expérience.
+
+TERMINÉ 6 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/villepin-la-france-humaniste/travail-salaires: 6/6 mesures chiffrées, 0 erreur(s)

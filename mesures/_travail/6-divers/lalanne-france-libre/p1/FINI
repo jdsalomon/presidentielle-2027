@@ -1,0 +1,14 @@
+TERMINÉ 30 mesures
+
+Le validateur donne 0 erreur et 0 avertissement. Le programme ne numérote pas ses mesures, donc `numero_officiel` vaut `null` partout. La page est une page web, donc `page` vaut `null`.
+
+Le texte est lisible : les puces « - ✓ » vides sont des artefacts de mise en page, sans contenu perdu.
+
+Deux points de jugement :
+- **Mesures découpées.** J'ai séparé les propositions qui regroupent deux actions adoptables séparément : franc et Banque de France, RIC et assemblée constituante, élus et hauts fonctionnaires, Francophonie et amitié franco-russe. Les lignes issues d'une même phrase partagent la même citation.
+- **Mesures floues.** Plusieurs mesures n'ont aucune action identifiable ni chiffre (par exemple le refus du contrôle social, la souveraineté alimentaire, la refonte de la Justice). Je les ai classées `intention`.
+
+Aucun chiffre, aucune échéance et aucun instrument ne figurent dans la source. Les seules exceptions sont l'instrument `constitution` pour l'interdiction de discriminer selon le statut médical et pour le RIC, et `loi` pour l'abrogation des lois liberticides. Pour cette dernière, la source dit « abrogation », que j'ai rattachée à une loi.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/lalanne-france-libre/p1: 30 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : europe-international 6, institutions-democratie 5, finances-publiques-fiscalite 3, egalite-droits-libertes 3, securite-justice 3, agriculture-alimentation 3, entreprises-industrie 2, etat-services-publics 2, defense 1, famille-enfance 1, transports 1

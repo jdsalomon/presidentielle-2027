@@ -1,0 +1,37 @@
+{
+ "unite": "tinland-republique-citoyenne/immigration",
+ "a_examiner": [
+  {
+   "ref": "immigration/volume-flux",
+   "position": "Veut reconnaître la citoyenneté universelle et la liberté de circulation pour tous, en œuvrant à la fin progressive de la condition d'étranger."
+  },
+  {
+   "ref": "immigration/asile-criteres",
+   "position": "Reste ouvert face à la détresse des personnes cherchant asile, hospitalité et solutions pour elles et leurs familles."
+  },
+  {
+   "ref": "immigration/integration",
+   "position": "Processus d'intégration plus participatif, centré sur la motivation à intégrer la population, son histoire, sa culture et ses valeurs, dans toutes les démarches d'entrée ; la France reste terre d'accueil."
+  },
+  {
+   "ref": "immigration/droit-sol",
+   "position": "Nationalité de droit pour toute personne née en France ou avec un parent français, naturalisation ouverte après dix ans de résidence permanente."
+  },
+  {
+   "ref": "immigration/naturalisation",
+   "position": "Naturalisation ouverte après dix ans de résidence permanente, avec un processus d'intégration plus participatif centré sur la motivation des prétendants."
+  },
+  {
+   "ref": "immigration/prestations-sociales",
+   "position": "Accorde le revenu universel aux étrangers résidant de manière permanente depuis cinq ans (avec droit de vote, accès à la fonction publique), sous condition de casier vierge."
+  },
+  {
+   "ref": "immigration/codeveloppement",
+   "position": "Aide les pays en difficulté pour que les forces vives ne fuient plus, avec maintien ou retour au pays dans les meilleures conditions."
+  },
+  {
+   "ref": "immigration/vote-etrangers",
+   "position": "Après cinq ans de résidence permanente et sans casier, accorde droit de vote et d'éligibilité aux locales et européennes et droit de vote aux nationales ; réserve aux Français l'éligibilité aux législatives et les fonctions exécutives."
+  }
+ ]
+}

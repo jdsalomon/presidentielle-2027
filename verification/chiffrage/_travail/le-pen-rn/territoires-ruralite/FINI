@@ -1,0 +1,17 @@
+Les deux mesures sont chiffrées dans `e01.jsonl`. Le validateur passe sans erreur, en mode partiel comme en mode final. Les deux estimations ont une confiance « faible » : le programme ne donne ni montant ni liste de projets.
+
+- **le-pen-rn-052 (millefeuille territorial), économie de 1,5 à 4,1 Md€ par an.** C'est un calcul.
+  - Le haut de la fourchette vient de la Cour des comptes (finances publiques locales 2024). Elle préconise −100 000 emplois territoriaux d'ici 2030. L'économie de 4,1 Md€ par an est rapportée par la Banque des Territoires. Ce montant ne figure pas dans l'extrait que j'ai pu lire sur le site de la Cour.
+  - Le bas de la fourchette vient du rapport Ravignon (mai 2024). Il chiffre à 7,5 Md€ le coût de l'enchevêtrement des compétences, dont 6 Md€ pour les collectivités et 1,5 Md€ pour l'État. J'en ai retenu 20 %, soit 1,5 Md€. Ce taux est une hypothèse de ma part, sans source. Je l'ai écrit dans le fichier.
+  - Je n'ai pas recompté ce que le candidat chiffre déjà : 5 Md€ de baisse de DGF (le-pen-rn-159) et 0,04 Md€ pour la suppression des CESER (le-pen-rn-157).
+- **le-pen-rn-124 (infrastructures et désenclavement), coût de 1,7 à 2,3 Md€ par an.** C'est un calcul, ramené à l'année sur 2023-2027.
+  - Je pars du cadrage gouvernemental de 17,5 Md€ sur 2023-2027, repris par Maire-info d'après le rapport du Conseil d'orientation des infrastructures (COI).
+  - Le bas vient du scénario « planification écologique » du COI. Le Sénat l'établit à 26 Md€ sur 2023-2027, soit (26 − 17,5) / 5 = 1,7 Md€ par an.
+  - Le haut vient du scénario « priorité aux infrastructures », à 28,9 Md€ selon Maire-info, soit (28,9 − 17,5) / 5 = 2,3 Md€ par an.
+  - Le volet numérique n'est pas compté, faute de montant propre.
+
+Je n'ai pas pu lire le rapport du COI lui-même (PDF illisible). Le cadrage de 17,5 Md€, le scénario à 28,9 Md€ et le montant de 4,1 Md€ reposent donc sur de la presse. Les extraits recopiés de la Cour des comptes et du Sénat, eux, viennent de pages officielles.
+
+TERMINÉ 2 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/le-pen-rn/territoires-ruralite: 2/2 mesures chiffrées, 0 erreur(s)

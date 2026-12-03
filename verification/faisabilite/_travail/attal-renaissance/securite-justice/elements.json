@@ -1,0 +1,57 @@
+{
+ "unite": "attal-renaissance/securite-justice",
+ "a_examiner": [
+  {
+   "ref": "securite-justice/justice-moyens",
+   "position": "Recruter 3 000 magistrats et greffiers et déployer l'IA à tous les étages du traitement judiciaire."
+  },
+  {
+   "ref": "securite-justice/protection-enfance",
+   "position": "Imprescriptibilité, parquet national de lutte contre la pédocriminalité, attestation d'honorabilité obligatoire, surveillance renforcée des prédateurs, plaintes traitées sous 48 heures, service de renseignement spécialisé, prison ferme requise."
+  },
+  {
+   "ref": "securite-justice/peines-severite",
+   "position": "Instaurer la perpétuité réelle pour les violeurs en série et prédateurs sexuels dangereux, et faire requérir systématiquement la prison ferme pour la pédocriminalité en série."
+  },
+  {
+   "ref": "securite-justice/justice-mineurs",
+   "position": "Comparution immédiate pour les mineurs récidivistes, traitement des procédures en moins de trois mois, TIG et sanctions éducatives."
+  },
+  {
+   "ref": "securite-justice/amenagements-peines",
+   "position": "Supprimer le JAP, dont les postes s'ajoutent aux recrutements de magistrats et greffiers."
+  },
+  {
+   "ref": "securite-justice/squat-expulsions",
+   "position": "Amendes forfaitaires délictuelles, délit de maintien illicite avec expulsion par le préfet, juge statuant sous 48 heures, responsable de convoi, dossier administratif préalable, facturation au tarif des campings."
+  },
+  {
+   "ref": "securite-justice/incivilites-amendes",
+   "position": "Multiplier les AFD lors des occupations illégales de terrains avec saisies renforcées, et faire payer aux casseurs ce qu'ils ont détruit."
+  },
+  {
+   "ref": "securite-justice/surveillance-techno",
+   "position": "Interconnecter complètement les fichiers de la police, gendarmerie, justice et Éducation nationale."
+  },
+  {
+   "ref": "securite-justice/alternatives-peines",
+   "position": "Développer pour les mineurs les TIG et sanctions éducatives de réparation."
+  },
+  {
+   "ref": "securite-justice/renseignement",
+   "position": "Créer un service de renseignement spécialisé adossé à l'OFMIN pour identifier prédateurs et réseaux criminels."
+  },
+  {
+   "ref": "securite-justice/parents-responsabilite",
+   "position": "Faire assumer aux parents les dégradations commises par leurs enfants, y compris le parent sans la garde."
+  },
+  {
+   "ref": "securite-justice/dangerosite",
+   "position": "Surveillance renforcée des prédateurs sexuels sur le modèle des fichés S et perpétuité réelle pour les plus dangereux."
+  },
+  {
+   "ref": "securite-justice/maltraitance-animale",
+   "position": "Amende forfaitaire délictuelle dès le premier acte de maltraitance et fichier national des personnes interdites de détenir un animal."
+  }
+ ]
+}

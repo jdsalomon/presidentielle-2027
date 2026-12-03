@@ -1,0 +1,65 @@
+{
+ "unite": "becht-sans-etiquette/logement",
+ "a_examiner": [
+  {
+   "ref": "logement/logement-social-production",
+   "position": "Préférer partout les petites unités disséminées aux grands ensembles des années soixante, quitte à réviser les critères de la loi pour laisser du temps aux communes."
+  },
+  {
+   "ref": "logement/logements-vacants",
+   "position": "Réseaux de solidarité avec les communes ayant des logements vides et orientation des demandeurs vers les territoires excédentaires, en finissant avec les nuits d'hôtel."
+  },
+  {
+   "ref": "logement/sans-abrisme-hebergement",
+   "position": "Porter les places d'urgence au niveau des besoins (dont femmes fuyant un conjoint violent), réseaux de solidarité avec communes à logements vides et fin des nuits d'hôtel."
+  },
+  {
+   "ref": "logement/normes-materiaux-filiere",
+   "position": "Exiger que tout logement neuf résiste aux chaleurs, vents et pluies et ménage des réserves de résilience."
+  },
+  {
+   "ref": "logement/sru",
+   "position": "Réviser les critères de la loi pour laisser le temps aux communes, avec une préférence pour les petites unités dispersées."
+  },
+  {
+   "ref": "logement/expulsions-squat-impayes",
+   "position": "Concours de la force publique accordé automatiquement pour expulser les squatteurs."
+  },
+  {
+   "ref": "logement/adaptation-chaleur",
+   "position": "Exiger que tout logement neuf résiste aux fortes chaleurs, vents violents et pluies diluviennes et prévoie des réserves de résilience."
+  },
+  {
+   "ref": "logement/construction-volume",
+   "position": "Veut rénover l'existant pour faire disparaître l'insalubre et construire du neuf, largement avec le privé, sans objectif chiffré, vu la hausse des besoins (recomposition des couples, maintien à domicile des aînés)."
+  },
+  {
+   "ref": "logement/etrangers-logement",
+   "position": "Instruire les demandes d'asile uniquement dans des centres fermés où les demandeurs sont logés et nourris, pour éviter les campements indignes."
+  },
+  {
+   "ref": "logement/attribution-parc-social",
+   "position": "Priorité de logement à ceux qui servent la société (aides-soignantes, infirmières, pompiers) près de leur travail."
+  },
+  {
+   "ref": "logement/reconversion-friches-bureaux",
+   "position": "Faciliter procédures, réhabilitation des friches, reconversion des bureaux vidés, division des grandes maisons, habitat participatif et résidences seniors, étudiantes ou intergénérationnelles."
+  },
+  {
+   "ref": "logement/habitat-indigne-controle",
+   "position": "Rénover l'existant pour faire disparaître l'insalubre, largement avec le privé."
+  },
+  {
+   "ref": "logement/logement-salaries-agents",
+   "position": "Priorité de logement à ceux qui servent la société (aides-soignantes, infirmières, pompiers) près de leur travail."
+  },
+  {
+   "ref": "logement/habitat-alternatif-partage",
+   "position": "Faciliter procédures pour habitat participatif, division des grandes maisons et résidences seniors, étudiantes ou intergénérationnelles."
+  },
+  {
+   "ref": "logement/violences-conjugales-logement",
+   "position": "Places d'hébergement d'urgence pour femmes fuyant un conjoint violent et réseau d'appartements ou familles refuges dans chaque commune."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+Le fichier 16 est écrit, mais je n'ai pas pu le valider : l'accès à Bash vient d'être refusé, et le validateur ne se lance que par là. Je m'arrête donc sans contourner ce refus et je ne peux pas encore écrire « TERMINÉ ».
+
+**État actuel**
+- `page-candidature.md` ne contient aucune mesure (cookies, appel aux parrainages et aux dons). Je n'en ai rien extrait.
+- Les deux programmes sont des documents anciens (`REFERENCE-pas-2027`). Rien n'est publié pour 2027 sur ces sujets, donc je les ai extraits avec `document_statut: "ancien"`.
+- Les fichiers `01.jsonl` à `16.jsonl` sont dans `mesures/_travail/6-divers/markovic-parti-animaliste/p1/`, et les id vont de `001` à `570`.
+- Les fichiers `01.jsonl` à `15.jsonl` (563 mesures) ont passé le validateur avec 0 erreur et 0 avertissement.
+- Le fichier `16.jsonl` (7 mesures, id 564 à 570) n'a pas été validé. Je n'ai donc pas vérifié que ses citations et ses pages correspondent bien au corpus. Les 570 mesures sont écrites mais pas toutes contrôlées.
+- Le programme 2024 est entièrement couvert (id 001 à 403) et le programme 2022 aussi (404 à 570). Les mesures présentes dans les deux ont une seule ligne avec les deux sources.
+- Ces programmes n'ont pas de mesures numérotées, donc il n'y a pas de numéro officiel à vérifier.
+
+**Pour finir**
+Il faut relancer `python3 -I outils/valider_mesures.py mesures/_travail/6-divers/markovic-parti-animaliste/p1`. Vous pouvez le faire vous-même, ou m'autoriser à nouveau Bash pour que je le lance et corrige ce qui ressort.
+
+**Erreur de ma part**
+Une fois, j'ai utilisé `cd` dans une commande alors que vous l'aviez interdit. J'ai revenu au dossier du projet juste après, et je n'ai rien écrit hors du dossier `p1`.
+
+**Doutes**
+- J'ai gardé séparées deux mesures qui se ressemblent mais ont des dates différentes (fin de l'élevage intensif en 2030 dans le programme 2024, en 2027 dans celui de 2022). Il en va de même pour la fin de la pêche industrielle (2030 en 2024, 2027 en 2022).
+- Les fusions de doublons reposent sur mon appréciation de ce qui est « la même mesure ».
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/markovic-parti-animaliste/p1: 570 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : agriculture-alimentation 148, environnement-biodiversite 122, securite-justice 54, enseignement-superieur-recherche 37, institutions-democratie 28, sante 26, finances-publiques-fiscalite 21, europe-international 20, culture-medias-sport 20, entreprises-industrie 19, ecole 17, energie-climat 9, travail-salaires 9, territoires-ruralite 9, transports 8, famille-enfance 7, protection-sociale 6, etat-services-publics 5, numerique-ia 3, logement 1, egalite-droits-libertes 1

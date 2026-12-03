@@ -1,0 +1,27 @@
+Les 10 mesures sont écrites dans `e01.jsonl`. La validation finale passe sans erreur. Sept sont chiffrées et trois sont déclarées inestimables.
+
+| Mesure | Sens | Montant (Md€/an) | Méthode | Confiance |
+|---|---|---|---|---|
+| 008 Aide militaire Ukraine, Moldavie, Arménie | coût | 1,5 à 4,5 | calcul | faible |
+| 009 Hausse du budget de l'UE | coût | 10 à 16 | estimation officielle | moyenne |
+| 010 Ressources propres de l'UE | recette | 4 à 6 | estimation officielle | moyenne |
+| 332 Partenariat Afrique et Méditerranée | – | inestimable | inestimable | faible |
+| 335 Coalition internationale pour la démocratie | – | inestimable | inestimable | faible |
+| 336 Fonds européen féministe | coût | 0,05 à 0,2 | calcul | faible |
+| 337 Dépénalisation de l'homosexualité | – | inestimable | inestimable | faible |
+| 339 Aide publique au développement à 0,7 % du RNB | coût | 8 à 10 | calcul | moyenne |
+| 370 MACF et devoir de vigilance | recette | 0,1 à 0,5 | calcul | faible |
+| 372 Solidarité financière climat | coût | 0 à 1 | calcul | faible |
+
+- **008 :** le programme ne donne aucun montant. J'ai supposé que l'aide actuelle (environ 1,4 Md€ par an d'après l'Institut de Kiel) est multipliée par 2 à 4. La source officielle retenue est le Sénat, qui chiffre à 1,2 Md€ le financement interministériel du soutien à l'Ukraine. Je n'ai pas pu lire les PDF du ministère des Armées ni de la Cour des comptes. Le chiffre de Kiel passe donc par un site relais, qui n'est pas une source officielle.
+- **009 et 010 :** la fourchette vient de la contribution française au budget de l'UE, qui passerait de 26 Md€ à 36 Md€ avec les nouvelles ressources propres, ou 42 Md€ sans (Sénat). J'ai marqué 010 comme doublon de 009, car ses ressources financent en partie la hausse de 009.
+- **332 :** classée inestimable et marquée doublon de 339, car l'aide au développement est couverte par 339.
+- **335 et 337 :** classées inestimables, faute de montant, de périmètre ou d'enveloppe dans le programme.
+- **339 :** l'aide publique au développement était de 13,0 Md€ en 2025, soit 0,43 % du RNB. Le RNB implicite est d'environ 3 026 Md€, donc 0,7 % représente 21,2 Md€. L'écart est de 8,2 Md€, ou 9,7 Md€ si l'aide retombe à 0,38 % en 2026.
+- **336 :** je pars du fonds féministe français, qui mobilise 250 M€ sur cinq ans. Le fonds européen supposé fait 1 à 4 fois sa taille.
+- **370 :** le MACF doit rapporter environ 1,4 Md€ par an au budget de l'UE (Commission). Pour la France, l'effet passe par une contribution nationale réduite, d'où une fourchette basse.
+- **372 :** la France fournit déjà 7,4 Md€ par an de financement climat, contre un engagement de 6 Md€. Tenir l'engagement ne coûte donc rien de plus. La borne haute de 1 Md€ suppose un engagement relevé.
+
+TERMINÉ 7 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/glucksmann-place-publique-ps/europe-international: 10/10 mesures chiffrées, 0 erreur(s)

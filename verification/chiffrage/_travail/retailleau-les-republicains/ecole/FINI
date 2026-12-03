@@ -1,0 +1,25 @@
+Les 14 mesures sont écrites dans `e01.jsonl` (10 mesures) et `e02.jsonl` (4 mesures). Le validateur donne zéro erreur. Presque tous les montants reposent sur des hypothèses fortes (confiance « faible »).
+
+**Sources.** Plusieurs extraits viennent de résumés de recherche et non de pages ouvertes. Les PDF du ministère, du Sénat et de l'Assemblée nationale étaient illisibles avec l'outil de lecture. C'est le cas du panorama DEPP, du rapport de l'Assemblée sur le privé, de la Cour des comptes (formation continue, EPIDE, centres éducatifs fermés) et du programme budgétaire sur les bourses. Les extraits recopiés d'une page ouverte viennent du Sénat (AESH, formation continue), du Café pédagogique et de L'Étudiant.
+
+**Résultats (Md€ par an, en régime de croisière sauf mention) :**
+- **157, sur-amortissement des lycées professionnels :** inestimable, car le taux, la durée et l'assiette manquent. Cette ligne n'a aucune source.
+- **413, contrats de mission :** 0,13 à 0,51, par calcul.
+- **415, indemnité de pénurie :** 0,05 à 0,20, par calcul.
+- **422, cinq jours de formation continue :** 0,09 à 0,30, par calcul avec l'indemnité de 120 € par jour.
+- **428, Classe Culture :** 0,09 à 0,23, par calcul.
+- **441, plan Numérique éducatif :** 0,2 à 0,4, avec l'écart France-Allemagne comme borne haute.
+- **442, formation des professeurs à l'IA :** 0,02 à 0,06 par an, soit 0,10 à 0,31 en coût ponctuel étalé sur cinq ans.
+- **450, fin du « 80-20 » :** 0,09 à 0,45 de coût brut, dont l'effet net pourrait être proche de zéro.
+- **453, instance d'évaluation type Ofsted :** 0,1 à 0,5, à partir du budget de l'Ofsted en 2024-25.
+- **467, prix et détection des talents :** 0,02 à 0,08.
+- **471, bourses et internats d'excellence :** 0,03 à 0,19.
+- **472, employeur unique pour les AESH :** 0,5 à 1,9 pour l'État, avec un coût net public plus faible puisque les communes cessent de payer le périscolaire.
+- **481, établissements disciplinaires :** 0,04 à 0,2.
+- **674, mieux payer les professeurs :** 0,1 à 2,5, uniquement la part au-delà des 3 Md€ que le candidat chiffre déjà (c179).
+
+**Recoupements.** Les mesures 413, 415 et 481 (primes et contrats de mission) peuvent se recouper entre elles. Les mesures 422 et 442 (jours de formation) aussi, et 442 recoupe en partie le chiffrage de l'IA par le candidat (c248). Aucune n'est marquée `doublon_de`, mais chaque ligne signale le risque.
+
+TERMINÉ 14 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/retailleau-les-republicains/ecole: 14/14 mesures chiffrées, 0 erreur(s)

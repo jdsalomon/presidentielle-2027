@@ -1,0 +1,23 @@
+Les 9 lignes sont dans `e01.jsonl` et la validation finale passe sans erreur. Six mesures ont une fourchette chiffrée et trois sont inestimables. La plupart des chiffres reposent sur des hypothèses fortes (confiance « faible »). Visale est la seule mesure en confiance « moyenne ».
+
+| Mesure | Fourchette (Md€/an) | Méthode et base |
+|---|---|---|
+| 037 MaPrimeRénov’ | 1 à 3 | Estimation indépendante : le budget 2026 est de 3,6 Md€ (France Rénov’) ; I4CE estime à environ 3 Md€ les subventions supplémentaires nécessaires pour les logements privés. |
+| 238 Fonds foncier | 0,5 à 1 | Calcul : j'ai pris comme haut de fourchette la dotation de 1 Md€ du FNAP que propose la Fondation pour le Logement. |
+| 240 Logements sociaux | 0,4 à 1 | Estimation indépendante : 190 à 220 M€ pour 20 000 PLAI de plus par an (Fondation Abbé Pierre et USH), avec l'hypothèse de +40 000 logements. |
+| 241 BRS | 0,1 à 0,4 | Calcul : 20 000 logements par an, avec une aide publique de 5 000 à 20 000 € par logement. |
+| 246 Visale | 0,05 à 0,15 | Calcul : la convention 2023-2027 coûte 520 M€ sur 5 ans, soit environ 0,104 Md€ par an, avec une extension de +50 % à +150 %. |
+| 249 Logement d’abord | 0,3 à 1,5 | Calcul : environ 10 600 € par place d’hébergement (2,15 Md€ pour 203 000 places, Sénat) ; j'ai supposé 30 000 à 100 000 logements adaptés en plus, à 10 000–15 000 € par an. |
+| 242 Rénovation et passoires | inestimable | Doublon de 037, pour ne pas compter deux fois. |
+| 243 Vacance | inestimable | Mesure trop vague : ni nombre de logements visés, ni aide unitaire. |
+| 247 Loi Kasbarian | inestimable | Le coût dépend d'un mécanisme d'indemnisation que le candidat ne décrit pas, et je n'ai trouvé aucun montant officiel des indemnisations actuelles. |
+
+Points à connaître avant d'utiliser ces chiffres :
+- **Extraits non vérifiés :** les extraits d'I4CE et de Maire-info viennent des résumés de recherche, pas d'une lecture de la page. Les PDF d'I4CE et du ministère de l'Écologie étaient illisibles.
+- **Source officielle pour Visale :** Légifrance donne les 2 100 000 garanties, mais le montant de 520 M€ vient de Politique du logement, que je n'ai pas pu recouper dans le texte officiel.
+- **Visale hors budget de l'État :** le dispositif est financé par la PEEC (Action Logement). Son coût n'entre dans les finances publiques que si l'État compense.
+- **Montants unitaires hypothétiques :** l'aide par logement BRS et le coût du logement adapté sont mes hypothèses, sans source officielle.
+
+TERMINÉ 6 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/glucksmann-place-publique-ps/logement: 9/9 mesures chiffrées, 0 erreur(s)

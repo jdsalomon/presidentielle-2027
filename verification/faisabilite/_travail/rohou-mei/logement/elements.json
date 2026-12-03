@@ -1,0 +1,33 @@
+{
+ "unite": "rohou-mei/logement",
+ "a_examiner": [
+  {
+   "ref": "logement/renovation-energetique-aides",
+   "position": "Faire de l'isolation du parc le grand chantier de la transition, avec déductions fiscales amplifiées, pistes de financement (PTZ, arbitrage des crédits, taxe sur la consommation d'énergie) et priorité à la rénovation du bâti existant."
+  },
+  {
+   "ref": "logement/fiscalite-immobiliere",
+   "position": "Favoriser fiscalement les matériaux économes (bois, argile, pierre) face au béton et à l'aluminium, et amplifier les déductions pour isolation et énergies renouvelables dans l'ancien."
+  },
+  {
+   "ref": "logement/normes-materiaux-filiere",
+   "position": "Fixer par réglementation la performance énergétique des constructions neuves, favoriser fiscalement bois, argile et pierre face au béton et à l'aluminium, et bâtiments publics exemplaires sans grandes structures métal et verre."
+  },
+  {
+   "ref": "logement/zan-etalement-densification",
+   "position": "Mettre en œuvre le ZAN, grouper l'habitat dans les bourgs sans dérogation et construire en priorité dans les secteurs déjà urbanisés."
+  },
+  {
+   "ref": "logement/urbanisme-procedures",
+   "position": "Abroger les dispositions des dix dernières années réduisant l'influence des documents d'urbanisme, retrouver l'esprit de la loi ALUR et renforcer la participation des habitants."
+  },
+  {
+   "ref": "logement/financement-epargne-credit",
+   "position": "Pistes évoquées : prêt à taux zéro, arbitrage des crédits publics et taxe sur la consommation d'énergie au-delà d'un seuil par personne, sans certitude de suffisance."
+  },
+  {
+   "ref": "logement/droit-au-logement",
+   "position": "Garantir l'égalité d'accès au logement parmi quatre égalités fondamentales et l'accès à un logement digne."
+  }
+ ]
+}

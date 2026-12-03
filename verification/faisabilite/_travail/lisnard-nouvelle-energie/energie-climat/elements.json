@@ -1,0 +1,45 @@
+{
+ "unite": "lisnard-nouvelle-energie/energie-climat",
+ "a_examiner": [
+  {
+   "ref": "energie-climat/eolien-solaire",
+   "position": "Mettre fin au régime dérogatoire (prix de marché, urbanisme) des renouvelables et réinvestir les économies dans le nucléaire."
+  },
+  {
+   "ref": "energie-climat/nucleaire-nouveau",
+   "position": "Construire des EPR de nouvelle génération, déployer des mini-réacteurs et réinvestir dans le nucléaire les sommes économisées sur le régime dérogatoire des renouvelables."
+  },
+  {
+   "ref": "energie-climat/fiscalite-carbone-fossiles",
+   "position": "Instaurer un prix du carbone et une fiscalité verte pollueur-payeur à taxation totale constante, avec redistribution aux perdants."
+  },
+  {
+   "ref": "energie-climat/nucleaire-existant",
+   "position": "Prolonger la durée de vie des réacteurs jusqu'à 60 ans."
+  },
+  {
+   "ref": "energie-climat/agriculture-biomasse-carbone",
+   "position": "Permettre aux agriculteurs et forestiers de vendre le carbone stocké, accélérer le « 4 pour 1000 » et l'agriculture de conservation, filière d'engrais azotés décarbonés (5 Mt, 30 à 45 TWh), programme international de fixation du carbone."
+  },
+  {
+   "ref": "energie-climat/nucleaire-surete-dechets",
+   "position": "Développer la R&D sur les technologies laser pour le traitement des déchets nucléaires."
+  },
+  {
+   "ref": "energie-climat/location-passoires-dpe",
+   "position": "Supprimer l'interdiction, la remplacer par un bonus-malus incitatif et réformer le DPE en supprimant les indicateurs d'énergie primaire."
+  },
+  {
+   "ref": "energie-climat/diplomatie-climat",
+   "position": "Programme international de fixation du carbone et interventions ciblées sur les « super-pollueurs » avec une diplomatie de réciprocité écologique."
+  },
+  {
+   "ref": "energie-climat/hydrogene-captage",
+   "position": "Filières d'excellence sur le captage de CO2, l'électrolyse, l'hydrogénation et les piles à combustible à méthanol, et filière d'engrais azotés décarbonés."
+  },
+  {
+   "ref": "energie-climat/inondations-littoral",
+   "position": "Évaluation contradictoire des études hydrologiques des PPRI, régimes distincts entre risque fort et modéré, révision tous les dix ans, présomption d'utilité des ouvrages hydrauliques existants."
+  }
+ ]
+}

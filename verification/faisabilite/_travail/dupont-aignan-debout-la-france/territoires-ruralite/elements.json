@@ -1,0 +1,125 @@
+{
+ "unite": "dupont-aignan-debout-la-france/territoires-ruralite",
+ "a_examiner": [
+  {
+   "ref": "territoires-ruralite/echelons",
+   "position": "Supprime l'échelon régional, les conseillers régionaux, les intercommunalités inutiles et le CESE (10 Md€ d'économies par an après 3 ans), consacre la commune et rend la clause de compétence générale au département ; fusions de communes et départements sur volontariat."
+  },
+  {
+   "ref": "territoires-ruralite/finances",
+   "position": "Revaloriser les dotations de fonctionnement des communes de moins de 5 000 habitants, surtout moins de 1 000, financées par la suppression des frais des conseils régionaux."
+  },
+  {
+   "ref": "territoires-ruralite/amenagement",
+   "position": "Fonds pour les territoires oubliés avec incitations fiscales (4 Md€ d'investissements supplémentaires, plus de 7 Md€ par an avec le fonds de relocalisation)."
+  },
+  {
+   "ref": "territoires-ruralite/soins",
+   "position": "Arrêt immédiat des fermetures de maternités, réouverture de lits, hôpital avec urgences, scanner et IRM à moins de 45 minutes, maisons et camions de santé."
+  },
+  {
+   "ref": "territoires-ruralite/agri",
+   "position": "Rémunérer les services rendus par les agriculteurs des zones à handicap naturel (haies, pratiques traditionnelles)."
+  },
+  {
+   "ref": "territoires-ruralite/sp",
+   "position": "Améliorer le réseau France Services, avec une maison dans chaque préfecture et sous-préfecture."
+  },
+  {
+   "ref": "territoires-ruralite/securite",
+   "position": "Élargir le champ d'action des polices municipales, interopérables avec la police nationale, et état d'urgence ciblé contre le narcotrafic."
+  },
+  {
+   "ref": "territoires-ruralite/maires",
+   "position": "Améliore indemnités, pouvoirs de police et protection fonctionnelle des maires et élus municipaux, et allège les normes."
+  },
+  {
+   "ref": "territoires-ruralite/ville",
+   "position": "Plan global de reprise en main de la souveraineté intérieure : opérations de terrain, judiciaires, financières et administratives."
+  },
+  {
+   "ref": "territoires-ruralite/entreprises",
+   "position": "Fonds de relocalisation de 4 Md€ par an via la CDC, fonds pour territoires oubliés avec incitations fiscales (plus de 7 Md€ par an pour la ruralité) et primes d'aménagement du territoire."
+  },
+  {
+   "ref": "territoires-ruralite/medecins",
+   "position": "Bourse d'études contre installation de 5 ans en zone sous-dotée, forte baisse des cotisations des médecins installés en désert, consultation revalorisée et maisons et camions de santé."
+  },
+  {
+   "ref": "territoires-ruralite/zan",
+   "position": "Plus de liberté aux communes pour les zones constructibles des PLU, par un moratoire sur les dispositions ZAN."
+  },
+  {
+   "ref": "territoires-ruralite/sru",
+   "position": "Inclure l'accession sociale dans le quota et limiter les nouveaux logements sociaux à la location-accession quand plus de 50 % des résidences principales sont sociales."
+  },
+  {
+   "ref": "territoires-ruralite/logement",
+   "position": "Conversion de bureaux, communes constructrices de logement social, maire présidant les attributions et « maison à 1 euro » pour les biens abandonnés avec fonds pour le million de logements vacants ruraux."
+  },
+  {
+   "ref": "territoires-ruralite/normes",
+   "position": "Réduire de moitié les normes pour redonner vie à la ruralité et alléger celles qui pèsent sur les maires."
+  },
+  {
+   "ref": "territoires-ruralite/fiscalite",
+   "position": "Revoir la fiscalité locale pour restaurer autonomie et responsabilité autour de la commune et du département, et augmenter la TASCOM au profit d'un fonds pour les commerces ruraux."
+  },
+  {
+   "ref": "territoires-ruralite/rail",
+   "position": "Maintenir et rénover le réseau traditionnel et supprimer l'ouverture à la concurrence."
+  },
+  {
+   "ref": "territoires-ruralite/mobilite",
+   "position": "Rendre gratuites les autoroutes autour de l'Île-de-France pour limiter le trafic des poids lourds."
+  },
+  {
+   "ref": "territoires-ruralite/enr",
+   "position": "Stopper les projets éoliens (9 Md€ en 2025) et réutiliser la chaleur des centres de données pour le chauffage urbain."
+  },
+  {
+   "ref": "territoires-ruralite/etat",
+   "position": "Dissout l'OFB en rattachant ses fonctionnaires aux préfectures et délocalise vers les villes préfectures et sous-préfectures les administrations non nécessaires en métropole."
+  },
+  {
+   "ref": "territoires-ruralite/eau",
+   "position": "Revoir la loi NOTRe et annuler le transfert obligatoire de la compétence eau aux intercommunalités."
+  },
+  {
+   "ref": "territoires-ruralite/culture",
+   "position": "Fonds de sauvegarde avec déductions fiscales (66 %, plafond 7 500 €) pour les dons aux communes de moins de 1 000 habitants."
+  },
+  {
+   "ref": "territoires-ruralite/commerce",
+   "position": "Augmenter la TASCOM au profit d'un fonds pour commerces ruraux et rétablir l'autorisation au-dessus de 1 000 m²."
+  },
+  {
+   "ref": "territoires-ruralite/autonomie",
+   "position": "100 000 places de crèches en 5 ans et multiplication des Maisons de la Famille."
+  },
+  {
+   "ref": "territoires-ruralite/intercom",
+   "position": "Supprime les intercommunalités inutiles, rétablit la liberté d'adhésion (abrogation de la loi NOTRe, fin du transfert obligatoire de l'eau), interdit les fusions forcées et garantit un seuil de représentation aux petites communes."
+  },
+  {
+   "ref": "territoires-ruralite/meubles",
+   "position": "Harmoniser l'abattement fiscal des locations touristiques avec les locations standards et donner plus de pouvoirs aux maires pour encadrer les locations saisonnières."
+  },
+  {
+   "ref": "territoires-ruralite/statuts",
+   "position": "Mettre un terme à la création de collectivités à statut particulier, qui mine le caractère unitaire du pays."
+  },
+  {
+   "ref": "territoires-ruralite/ecoles",
+   "position": "Mettre un terme au regroupement pédagogique excessif qui ferme mécaniquement des classes."
+  },
+  {
+   "ref": "territoires-ruralite/numerique",
+   "position": "Supprimer les zones blanches et garantir le très haut débit partout, avec lourdes pénalités pour les opérateurs défaillants."
+  },
+  {
+   "ref": "territoires-ruralite/sport",
+   "position": "Déployer un plan piscine à 1 €."
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "unite": "kazib-revolution-permanente/travail-salaires",
+ "a_examiner": [
+  {
+   "ref": "travail-salaires/emplois",
+   "position": "Pour les jeunes des quartiers, du travail en CDI par la réduction du temps de travail avec augmentation des salaires."
+  },
+  {
+   "ref": "travail-salaires/fp-salaires",
+   "position": "Salaire équivalent au salaire médian pour les magistrats et fonctionnaires du ministère de la Justice."
+  },
+  {
+   "ref": "travail-salaires/hausse-salaires",
+   "position": "Augmenter les salaires de 500 € par salarié."
+  },
+  {
+   "ref": "travail-salaires/duree",
+   "position": "Répartir le travail pour une semaine de 28 h sans baisse de salaire."
+  },
+  {
+   "ref": "travail-salaires/smic",
+   "position": "Porter le SMIC à 2 000 € net par mois."
+  },
+  {
+   "ref": "travail-salaires/precarite",
+   "position": "Fin de la sous-traitance et CDI pour tous, même travail même salaire, titularisation de tous les précaires."
+  },
+  {
+   "ref": "travail-salaires/chomage",
+   "position": "S'opposer à toute réduction des prestations allouées aux chômeurs."
+  },
+  {
+   "ref": "travail-salaires/penibilite-retraite",
+   "position": "Retraite à 55 ans sans condition d'annuité pour les métiers pénibles, critères collectifs de pénibilité, droits ouverts comme pour l'amiante."
+  },
+  {
+   "ref": "travail-salaires/licenciements",
+   "position": "Interdire les licenciements, ouvrir les livres de comptes des entreprises qui licencient, nationaliser sans indemnité et sous contrôle des travailleurs celles qui ferment ou licencient."
+  },
+  {
+   "ref": "travail-salaires/prix",
+   "position": "Gel des prix de tous les produits de première nécessité, loyers compris ; comités populaires de quartier et de consommateurs pour surveiller prix et inflation réelle."
+  },
+  {
+   "ref": "travail-salaires/indexation",
+   "position": "Indexation des salaires sur l'inflation."
+  },
+  {
+   "ref": "travail-salaires/egalite-fh",
+   "position": "Égalité salariale entre hommes et femmes, dans le public comme dans le privé (écart moyen de 17 % cité)."
+  },
+  {
+   "ref": "travail-salaires/reprise-coop",
+   "position": "Nationaliser sans indemnité ni rachat et sous contrôle des travailleurs les entreprises qui ferment ou licencient, ainsi que l'industrie et les services essentiels."
+  },
+  {
+   "ref": "travail-salaires/ecart-max",
+   "position": "Plafonner la rémunération des élus de l'assemblée au salaire médian."
+  },
+  {
+   "ref": "travail-salaires/horaires",
+   "position": "Interdiction du travail de nuit, des horaires décalés et du travail du dimanche imposé dans les secteurs non essentiels."
+  },
+  {
+   "ref": "travail-salaires/plateformes",
+   "position": "Soutenir la reconnaissance du caractère de salariés des travailleurs ubérisés, avec droits sociaux, salariaux et syndicaux."
+  },
+  {
+   "ref": "travail-salaires/revenus-sociaux",
+   "position": "Allocation universelle à hauteur du SMIC pour ceux sans revenus ou avec des pertes considérables."
+  },
+  {
+   "ref": "travail-salaires/discriminations",
+   "position": "Commissions de lutte contre les VSS indépendantes des directions sur les lieux de travail et d'études."
+  }
+ ]
+}

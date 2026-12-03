@@ -1,0 +1,28 @@
+Les 15 éléments du thème « santé » sont vérifiés et le validateur final ne signale aucune erreur. Il compte 2 incohérences.
+
+Les lignes sont dans `f01.jsonl` (11 éléments), `f02.jsonl` (4 éléments) et `f03.jsonl` (les 2 incohérences). `f01` dépasse donc la limite de 10 éléments par fichier. Le validateur l'a accepté.
+
+Verdicts principaux :
+- **Faux (a011) :** le déficit de 16 Md€ est bien l'estimation 2025 de la CNAM. En revanche, la dette des administrations de sécurité sociale pèse 293,1 Md€ sur 3 460,5 Md€, soit environ 8,5 % de la dette publique, et non 60 %.
+- **Exact (a029) :** les arrêts de plus de six mois font bien 7 % des arrêts et 45 % de la dépense, d'après la reprise du rapport CNAM par Previssima.
+- **Approximatif (a028, a030, a439, c023 à c025, 029 à 031) :**
+  - Les IJ maladie sont de 12,1 Md€ en 2024 (Drees). La hausse est d'environ 38 % depuis 2019 (calcul sur +6,6 % par an), contre « +40 % » annoncé.
+  - Les projections de 17 et 13 Md€ en 2032 sont cohérentes avec les taux de 5 % et 1 % par an.
+  - Le chiffre « un quart des 15-29 ans » correspond à 22 % des 18-29 ans (Santé publique France, 2024).
+  - Pour les chiffrages de mesures, les calculs internes tiennent (1,7 + 1,0 + 0,7 + 0,6 = 4,0 Md€), mais aucune estimation indépendante n'existe.
+- **Trompeur (a663) :** le chiffre de 43 minutes vient d'un pilote de Microsoft 365 Copilot au NHS (90 organisations, plus de 30 000 agents). Il ne porte pas sur les comptes rendus de consultation ni sur les courriers de sortie.
+- **Surestimé (a410) :** la durée médiane aux urgences est déjà d'environ 3 heures en 2023 (Drees), donc le point de départ de « sept heures » ne correspond pas à la médiane. Les délais de remboursement et de demande de retraite n'ont pas été retrouvés.
+- **Invérifiables (a031, a363) :** aucune donnée trouvée sur les gains d'efficience réinvestis, ni sur « deux heures de soin par jour » pour l'infirmière.
+
+Limites de la vérification :
+- Plusieurs PDF (Cour des comptes RALFSS 2024 et 2026, fiche Drees sur les IJ, rapport complet de la CNAM) n'étaient pas lisibles par l'outil. Je n'en ai donc recopié aucun extrait. Les extraits viennent de pages lisibles (Previssima, TPE Actu, Drees, Insee, franceinfo, communiqué CNAM).
+- Pour c024, j'ai classé la source CNAM en « introuvable » : le communiqué ne mentionne pas les prescripteurs atypiques, mais le rapport complet n'a pas pu être lu.
+- La part de 59 % des arrêts de plus de trois mois dans la dépense est un calcul à partir de la fiche, sans chiffre CNAM.
+
+Les deux incohérences relevées :
+- **Omission :** le plafonnement des arrêts (31 jours, puis 62 jours) est déjà en vigueur depuis le 1er septembre 2026. La fiche ne dit pas s'il est compté dans la base de 17 Md€.
+- **Incohérence :** les 4,0 Md€ additionnent des mesures qui portent sur les mêmes arrêts longs, sans traiter leur recouvrement.
+
+TERMINÉ 15 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/retailleau-les-republicains/sante: 15/15 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

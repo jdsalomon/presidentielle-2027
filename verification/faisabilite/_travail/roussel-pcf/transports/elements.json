@@ -1,0 +1,93 @@
+{
+ "unite": "roussel-pcf/transports",
+ "a_examiner": [
+  {
+   "ref": "transports/autoroutes",
+   "position": "Nationaliser les autoroutes, dont la privatisation est qualifiée de « scandaleux hold-up »."
+  },
+  {
+   "ref": "transports/reseau-ferroviaire",
+   "position": "Relancer TER, Intercités et trains de nuit sur plusieurs liaisons nommées, défendre les petites lignes capillaires et augmenter les places vélos dans les trains et l'accès aux gares."
+  },
+  {
+   "ref": "transports/fret-report-modal",
+   "position": "Porter le fret ferroviaire à 30 % avec un plan de 4 Md€, reconstruire Fret SNCF, développer le wagon isolé, fret maritime et fluvial à 10 %, 10 Md€ pour les ports, trajectoire vers 1 Md€/an pour VNF, et à terme restreindre voire interdire le camion quand une alternative ferrée existe."
+  },
+  {
+   "ref": "transports/transports-locaux",
+   "position": "Recettes dédiées estimées à 8 Md€ par an, financement inspiré du Grand Paris Express, soutien aux SERM, développement de l'autocar rural (jusqu'à la gratuité) et clarification des compétences du transport scolaire."
+  },
+  {
+   "ref": "transports/gratuite-tarification",
+   "position": "Tendre vers la gratuité des TER et des transports en commun, construite progressivement avec les collectivités et financée par les entreprises et la puissance publique (taxe bureaux, versement mobilités, taxe billets d'avion, abonnements pris en charge jusqu'à 75 % par les employeurs)."
+  },
+  {
+   "ref": "transports/secteur-public",
+   "position": "Entreprise publique unique et intégrée pour le ferroviaire, pôle public de transport de voyageurs, gestion 100 % publique des aéroports, nationalisation des autoroutes."
+  },
+  {
+   "ref": "transports/voiture-electrique",
+   "position": "Petite voiture électrique française avec aide à l'achat, prêt à taux zéro, prime à la conversion jusqu'à 10 000 €, bonus recalibré (moins de 1,8 t et 35 000 €), sanctions sur les obligations d'achat des entreprises, financement par la taxe sur la masse."
+  },
+  {
+   "ref": "transports/industrie-auto",
+   "position": "Produire en France une petite voiture électrique abordable avec aide à l'achat, et augmenter la production automobile française et de la filière, y compris des modèles thermiques vertueux."
+  },
+  {
+   "ref": "transports/maritime-ports",
+   "position": "Porter à 10 milliards d'euros l'investissement public dans les ports, développer le fret maritime et fluvial à 10 % de part modale et investir massivement dans les infrastructures portuaires et ferroviaires."
+  },
+  {
+   "ref": "transports/outre-mer",
+   "position": "Diminuer le coût des trajets en avion pour les Ultramarins plutôt que restreindre leurs déplacements."
+  },
+  {
+   "ref": "transports/fiscalite-vehicules",
+   "position": "Réformer le malus pour les très gros véhicules, changer les barèmes de la taxe sur la masse et restreindre le bonus aux véhicules de moins de 1,8 t et 35 000 €."
+  },
+  {
+   "ref": "transports/velo",
+   "position": "Réseau de 100 000 km de pistes cyclables (500 M€ puis 1 Md€ par an) pour 15 % de part modale en 2030, apprentissage du vélo à l'école, plus de places dans les trains et Agence nationale vélos."
+  },
+  {
+   "ref": "transports/fiscalite-aerien",
+   "position": "Taxes progressives sur les usagers réguliers du transport aérien, fin de l'absence de taxation du kérosène, interdiction de vendre des billets sous le niveau des taxes, et évolution de la taxe sur l'aviation d'affaires."
+  },
+  {
+   "ref": "transports/accessibilite",
+   "position": "Abroger l'ordonnance de 2014 et finir avec les reports, programmer la mise en accessibilité des transports en commun, financer le transport adapté et accompagner les collectivités."
+  },
+  {
+   "ref": "transports/motorisations-alternatives",
+   "position": "Électrifier les usages dans le transport, l'agriculture et le logement et décarboner des secteurs industriels clés."
+  },
+  {
+   "ref": "transports/organisation-ferroviaire",
+   "position": "Entreprise publique unique et intégrée, abrogation des lois de transposition des paquets ferroviaires et de la LOM, arrêt immédiat de l'ouverture à la concurrence, pôle public de transport de voyageurs, statut de haut niveau des salariés, reconstruction de Fret SNCF et place aux comités d'usagers."
+  },
+  {
+   "ref": "transports/covoiturage",
+   "position": "Mener une réflexion sur la location sociale de véhicules pour usagers occasionnels, par exemple via un service public dédié."
+  },
+  {
+   "ref": "transports/permis",
+   "position": "Permis de conduire gratuit pour les moins de 25 ans, financé (environ 1 Md€) par une taxe majorée sur les concessionnaires d'autoroutes, et lutte contre l'uberisation des auto-écoles en ligne."
+  },
+  {
+   "ref": "transports/grande-vitesse-intercites",
+   "position": "Relancer Intercités et trains de nuit sur des liaisons nommées et poursuivre la grande vitesse (Grand Projet Sud-Ouest, Paris-Normandie, Provence-Côte d'Azur, etc.) pour concurrencer l'aérien et la route."
+  },
+  {
+   "ref": "transports/aerien-regulation",
+   "position": "Gestion 100 % publique de l'aviation et des aéroports en revenant sur les privatisations, et régulation plus forte pour restreindre le volume global du secteur aérien."
+  },
+  {
+   "ref": "transports/prix-billets-train",
+   "position": "Faire baisser de 30 % les billets de train en réduisant les péages ferroviaires versés à SNCF Réseau (40 % du prix du billet) et en trouvant d'autres financements."
+  },
+  {
+   "ref": "transports/mobilite-solidaire",
+   "position": "Mener une réflexion sur la location sociale de véhicules pour usagers occasionnels, par exemple via un service public dédié."
+  }
+ ]
+}

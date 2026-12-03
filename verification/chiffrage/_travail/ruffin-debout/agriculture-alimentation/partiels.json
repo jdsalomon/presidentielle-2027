@@ -1,0 +1,21 @@
+{
+ "examinees": [
+  "ruffin-debout-131",
+  "ruffin-debout-309",
+  "ruffin-debout-518"
+ ],
+ "partiels": [
+  {
+   "ref": "ruffin-debout-131",
+   "couverture": "partielle",
+   "couvert": "Le chiffrage c034 ne donne que l'ordre de grandeur unitaire des paiements : 100 € à 150 € par hectare.",
+   "non_couvert": "Le coût global de la généralisation des PSE (nombre d'hectares concernés, montant total) et son financeur ne sont pas chiffrés. L'annexe 2 (c182) précise d'ailleurs que les PSE sont non chiffrés."
+  },
+  {
+   "ref": "ruffin-debout-518",
+   "couverture": "partielle",
+   "couvert": "Les moyens humains de l'ONF, soit environ 200 M€ par an en fin de montée en charge (c157), repris en annexe 2 (c182) : 0,04 Md€ en 2027 et 0,2 Md€ par an en moyenne sur 5 ans.",
+   "non_couvert": "Les acquisitions de forêts et les PSE sont explicitement exclus du chiffrage c182 (« hors acquisitions et PSE non chiffrés »). Le coût de la prise en gestion publique de 3 millions d'hectares au-delà des moyens humains de l'ONF reste à chiffrer."
+  }
+ ]
+}

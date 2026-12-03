@@ -1,0 +1,17 @@
+Les cinq mesures sont chiffrées dans `e01.jsonl`, et la validation finale passe à zéro erreur. Aucune n'a d'estimation officielle ni indépendante propre : toutes sont des calculs à partir de données officielles, avec une confiance « faible ».
+
+| Mesure | Montant (Md€/an) | Base du calcul |
+|---|---|---|
+| 344, AME intégrée au régime général | 0,2 à 0,6 | Dépense actuelle d'AME de 1,4 Md€ (Sénat), plus l'abrogation des restrictions et un renforcement de 0 à 20 % |
+| 520, alphabétisation et cours de français | 0,06 à 0,18 | Crédits de formation linguistique de l'OFII de 116,9 M€ (Sénat), augmentés de 50 à 150 % |
+| 993, HCR et conférence annuelle | 0,03 à 0,12 | Contribution française au HCR d'environ 130 M USD en 2024, augmentée de 25 à 100 % |
+| 998, accueil, hébergement et guichet unique | 0,2 à 0,5 | 916 M€ pour environ 120 000 places (Cour des comptes), capacité accrue de 20 à 50 % |
+| 1003, accès aux droits des femmes victimes de violences | 0,01 à 0,05 | Environ 11 200 femmes par an (37 200 femmes adultes demandeuses d'asile × 30 %), à 1 000-4 000 € chacune |
+
+- **Hypothèses :** le programme du candidat ne donne aucune cible chiffrée. Les hausses retenues (« renforcer », « en nombre suffisant ») et le coût par femme pour la mesure 1003 sont donc mes hypothèses, écrites dans le champ `hypotheses`.
+- **Recoupements :** pour la mesure 993, seule la hausse au-delà de l'indexation déjà chiffrée par le candidat (7 Md€, c020) est comptée. Pour la mesure 998, seule l'extension de l'accueil propre aux migrants est comptée, car les 3 Md€ du candidat pour les logements d'urgence (006) peuvent en couvrir une partie.
+- **Sources :** les extraits des pages Sénat sont des fragments tirés des réponses de l'outil de lecture, qui n'a pas recopié ces pages mot pour mot.
+
+TERMINÉ 5 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/melenchon-lfi/immigration: 5/5 mesures chiffrées, 0 erreur(s)

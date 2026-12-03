@@ -1,0 +1,25 @@
+Les 63 éléments du thème « sante » sont vérifiés, avec 7 incohérences ou omissions relevées. Le validateur final passe sans erreur, mais il compte 6 incohérences : la 7ᵉ ligne est une omission, comptée à part.
+
+Cinq limites sont à connaître :
+- Le site de la Cour des comptes (`ccomptes.fr`) était inaccessible, et plusieurs pages gouvernementales ont renvoyé une erreur 403. Plusieurs extraits viennent donc de reprises dans la presse ou de résumés. Les verdicts concernés sont plus prudents (`approximatif` ou `invérifiable`).
+- La numérotation des propositions de la Cour (la 4 et la 15) n'a pas pu être relue.
+- Le rapport Isaac-Sibille, la note de l'IAG, l'étude Meisters sur la solitude et l'Atlas du Conseil national de l'ordre des médecins n'ont pas pu être lus. Les éléments a165, a173 et c093 sont `invérifiable`.
+- Plusieurs extraits (a031, c016, c126, c130) sont des titres de pages, pas des phrases recopiées sur le chiffre.
+- Le validateur a refusé « surestime » pour la fraude (019), car seule la presse appuyait ce verdict ; il est devenu `approximatif`.
+
+**Principaux constats**
+- **Fraude à l'Assurance maladie (a031, c024, 019) :** le candidat retient 1,0 Md€ dès 2027. La Cour des comptes parle de fraudes détectées et stoppées (1,5 Md€ visés en 2029), et l'Assurance maladie prévoit 0,45 Md€ pour 2027. Le candidat cite lui-même ce dernier chiffre sans l'utiliser.
+- **Total hospitalier de 3,15 Md€ (a078) :** il se reconstitue (2,1 + 0,65 + 0,4). Mais 1,6 Md€ sont des dépenses de salaires et de lits, pas de l'investissement au sens strict.
+- **Cures thermales (015, c019) :** 0,7 Md€ sont attribués aux seules cures à la page 19, alors que la fiche les chiffre 0,3 Md€. Le 0,7 Md€ est le total de trois mesures (0,21 + 0,18 + 0,3).
+- **Gestion des établissements de santé (018, c022) :** le total annoncé est 0,6 Md€, mais la somme des lignes est 0,55 Md€.
+- **Tarifs imagerie, biologie, radiothérapie et transport sanitaire (016, 021) :** 0,4 + 0,3 Md€, alors que l'Assurance maladie prévoit 0,3 Md€ pour l'ensemble de ces filières, transports compris. Il y a un risque de double compte.
+- **Maternités (a099) :** 784 communes en 1980 et 416 en 2017, `invérifiable`.
+- **Solitude (a165) :** le chiffre de 10 % de dépenses en plus n'a pas été retrouvé chez Meisters et al., `invérifiable`.
+- **Belgique (c125) :** le message belge adopté est « L'alcool nuit à la santé », pas « est dangereux pour la santé ».
+- **Omission :** le report du déremboursement vers les complémentaires et les patients n'est pas chiffré, alors que le candidat affirme ne pas toucher à l'accès aux soins.
+
+Les fichiers sont dans `verification/faits/_travail/mikolajczak-equinoxe/sante/` : `f01.jsonl` à `f07.jsonl`.
+
+TERMINÉ 63 éléments vérifiés, 7 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/mikolajczak-equinoxe/sante: 63/63 éléments vérifiés, 6 incohérence(s), 0 erreur(s)

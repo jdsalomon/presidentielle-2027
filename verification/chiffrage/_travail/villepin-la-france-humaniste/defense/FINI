@@ -1,0 +1,14 @@
+J'ai chiffré les trois mesures dans `e01.jsonl`, et le validateur ne signale aucune erreur. Les trois estimations ont une confiance faible.
+
+- **052, LPM et 3,5 % du PIB : de 24 à 41 Md€ par an de coût.** J'ai pris 3,5 % du PIB 2025, soit 104,7 Md€ (PIB de 2 991,1 Md€ selon l'Insee). J'en ai retranché deux niveaux de départ. Le premier est les 2,7 % du PIB prévus en 2030 par l'actualisation de la LPM, d'où 24 Md€. Le second est le budget Défense du PLF 2027, 63,4 Md€ hors pensions, d'où 41 Md€. Cette fourchette haute est surévaluée, parce que la définition OTAN inclut les pensions. Le PIB est supposé constant.
+- **053, filières de défense et instrument DGA pour les drones : de 0,3 à 1,0 Md€ par an de coût.** Le candidat ne donne aucun montant. Je suis parti du budget d'innovation de défense existant, environ 1 Md€ par an, dont 10 Md€ prévus sur 2024-2030. J'ai supposé que le nouvel instrument en représente de 30 % à 100 %. Les champions européens et la maîtrise des chaînes de valeur ne sont pas chiffrés. Il y a un risque de double compte partiel avec la mesure 052.
+- **054, service militaire volontaire de 1 600 à 5 000 places : de 0,10 à 0,15 Md€ par an de coût.** Cela fait 3 400 places supplémentaires. Le rapport du Sénat de 2023 donne un coût de 37 860 à 44 170 € par volontaire. Les réserves ne sont pas chiffrées, faute de cible d'effectifs.
+
+Plusieurs sources n'ont pas pu être relues directement :
+- **PDF illisibles :** les PDF du Sénat, de France Stratégie et de l'Assemblée n'ont pas pu être lus par l'outil de lecture.
+- **Source du coût par volontaire (054) :** les chiffres du rapport sur le service militaire volontaire viennent du résumé d'une recherche. L'extrait recopié dans le fichier est la recommandation n° 3 du rapport, qui ne porte pas ce chiffre.
+- **Mention du 2,7 % (052) :** l'actualisation de la LPM (2,7 % en 2030) n'apparaît que dans le compte rendu de séance du Sénat. Le projet de loi lui-même n'a pas été lu.
+
+TERMINÉ 3 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/villepin-la-france-humaniste/defense: 3/3 mesures chiffrées, 0 erreur(s)

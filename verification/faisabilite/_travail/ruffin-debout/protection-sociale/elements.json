@@ -1,0 +1,65 @@
+{
+ "unite": "ruffin-debout/protection-sociale",
+ "a_examiner": [
+  {
+   "ref": "protection-sociale/fraude",
+   "position": "Renforcer la lutte contre la fraude aux cotisations (au moins 1 Md€/an à 3-5 ans) et maintenir l'interdiction des algorithmes décisionnels pour les allocataires."
+  },
+  {
+   "ref": "protection-sociale/garantie-emploi",
+   "position": "Généraliser Territoires zéro chômeur de longue durée axé sur les travaux écologiques, garantie d'emploi civique pour les jeunes au Smic, France Travail renforcé avec référent transition écologique."
+  },
+  {
+   "ref": "protection-sociale/acces-droits",
+   "position": "Guichet unique des aides aux vacances avec notification automatique des droits, et maintien de l'interdiction des algorithmes décisionnels pour les droits et contrôles."
+  },
+  {
+   "ref": "protection-sociale/financement-secu",
+   "position": "Contribution sur l'utilisation des algorithmes pour compenser les pertes de recettes liées à l'automatisation."
+  },
+  {
+   "ref": "protection-sociale/logement-aides",
+   "position": "Abroger la loi Kasbarian-Bergé et revenir à la prévention des expulsions ; relancer les logements très sociaux avec seuil d'attribution aux sans-abri."
+  },
+  {
+   "ref": "protection-sociale/hebergement-urgence",
+   "position": "Plan quinquennal privilégiant le logement, 8 000 places d'urgence supplémentaires par an en zones tendues, transformation vers le logement accompagné, relance des PLAI."
+  },
+  {
+   "ref": "protection-sociale/scolarite-handicap",
+   "position": "Statut d'AESH dans la fonction publique avec temps plein, continuité entre scolaire et médico-social, RASED complet dans chaque circonscription."
+  },
+  {
+   "ref": "protection-sociale/energie-eau",
+   "position": "Intégrer la chaleur excessive dans la définition de la précarité énergétique."
+  },
+  {
+   "ref": "protection-sociale/hebergement-aines",
+   "position": "25 000 places par an en résidences autonomie, habitat inclusif et partagé pour recentrer les Ehpad sur les cas lourds, et nouvelles places en Ehpad dans les zones en tension."
+  },
+  {
+   "ref": "protection-sociale/jeunes-revenu",
+   "position": "Garantie jeune universelle sans condition (RSA mensuel + accompagnement intensif) pour les NEET, garantie d'emploi civique au Smic, bourses élargies, relevées à 1 114 €/mois, annualisées et indexées, missions locales renforcées."
+  },
+  {
+   "ref": "protection-sociale/alimentation",
+   "position": "Soutenir les expérimentations inspirées de la sécurité sociale de l'alimentation dans tous les territoires."
+  },
+  {
+   "ref": "protection-sociale/maintien-domicile",
+   "position": "Diffuser plus largement les travaux d'adaptation du domicile à l'autonomie ou au handicap (moins de 40 000 logements par an aujourd'hui)."
+  },
+  {
+   "ref": "protection-sociale/statuts-protection",
+   "position": "Statut des travailleurs essentiels avec revenu digne (7 millions de personnes) et statut du bénévolat avec protection sociale partielle et trimestres de retraite."
+  },
+  {
+   "ref": "protection-sociale/climat",
+   "position": "Bases d'une Sécurité climatique, programme de solidarité climatique, sanctuaires de fraîcheur, incendies extrêmes en CatNat, consultations psychologiques gratuites, Fonds Barnier à 1 Md€ en 2027."
+  },
+  {
+   "ref": "protection-sociale/salaires",
+   "position": "Statut des travailleurs essentiels avec un revenu digne du service rendu, sans tout renvoyer à la négociation collective."
+  }
+ ]
+}

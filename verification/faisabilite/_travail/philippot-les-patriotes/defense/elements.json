@@ -1,0 +1,37 @@
+{
+ "unite": "philippot-les-patriotes/defense",
+ "a_examiner": [
+  {
+   "ref": "defense/otan",
+   "position": "Quitter l'OTAN, condition de l'indépendance de la France."
+  },
+  {
+   "ref": "defense/defense-europeenne",
+   "position": "Rejette la création d'une armée européenne."
+  },
+  {
+   "ref": "defense/dissuasion-maintien",
+   "position": "Conserver la dissuasion sans la partager avec l'Europe, tout partage étant jugé trahison des intérêts nationaux."
+  },
+  {
+   "ref": "defense/ukraine",
+   "position": "Couper les financements de la guerre en Ukraine (10 Md€ part française d'un plan de 50 Md€)."
+  },
+  {
+   "ref": "defense/marine-espaces-maritimes",
+   "position": "Intégrer pleinement les Outre-mer dans les politiques de défense, d'énergie, d'agriculture et d'économie bleue."
+  },
+  {
+   "ref": "defense/dissuasion-europe",
+   "position": "Conserver la dissuasion sans la partager avec l'Europe."
+  },
+  {
+   "ref": "defense/cloud-souverain-donnees",
+   "position": "Héberger les données stratégiques sur des serveurs publics ou contrôlés par l'ANSSI, sous loi française."
+  },
+  {
+   "ref": "defense/conflits-regionaux",
+   "position": "Lancer une initiative pour la paix dans le monde, en Ukraine comme au Moyen-Orient, par le dialogue et la diplomatie."
+  }
+ ]
+}

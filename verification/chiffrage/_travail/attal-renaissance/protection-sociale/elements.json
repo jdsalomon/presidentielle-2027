@@ -1,0 +1,17 @@
+{
+ "unite": "attal-renaissance/protection-sociale",
+ "a_chiffrer": [
+  {
+   "ref": "attal-renaissance-002",
+   "texte": "[attal-renaissance-002] Réformer le modèle social pour inciter davantage à l’activité et réduire son coût budgétaire — L’effort doit d’abord porter sur la dépense sociale, qui représente plus de la moitié des dépenses publiques. | incidence estimée : economie | où : corpus/3-centre/attal-renaissance/chantiers/dette-de-letat.md (https://attalpresident.fr/programme/dette-de-letat)"
+  },
+  {
+   "ref": "attal-renaissance-040",
+   "texte": "[attal-renaissance-040] Écrire à chaque Français éligible à une aide pour qu’aucun ne passe à côté de ses droits | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/aides-directes-plutot-que-baisses-de-taxes.md (https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes)"
+  },
+  {
+   "ref": "attal-renaissance-103",
+   "texte": "[attal-renaissance-103] Atteindre l’équilibre strict de la Sécurité sociale en 2032 — L’équilibre de l’ensemble des comptes publics est visé en 2037. | chiffres donnés : 2037 année (date) | échéance : 2032 | incidence estimée : economie | où : corpus/3-centre/attal-renaissance/mesures/equilibre-securite-sociale.md (https://attalpresident.fr/programme/mesures/equilibre-securite-sociale) ; corpus/3-centre/attal-renaissance/mes-chantiers-capitaux.md (https://attalpresident.fr/programme)"
+  }
+ ]
+}

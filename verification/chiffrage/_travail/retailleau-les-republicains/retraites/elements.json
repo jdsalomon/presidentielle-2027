@@ -1,0 +1,57 @@
+{
+ "unite": "retailleau-les-republicains/retraites",
+ "a_chiffrer": [
+  {
+   "ref": "retailleau-les-republicains-023",
+   "texte": "[retailleau-les-republicains-023] Supprimer le couperet des 67 ans — Deux années de retraite rendues à ceux qui n'ont pas tous leurs trimestres. | chiffres donnés : 67 ans âge (reference) ; 65 ans (cible) ; 67 ans (reference) | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/fiches-comptes-publics-2026-10.md, p. 8 (https://www.avecretailleau.fr/api/media/file/20261011_Fiches_presse_comptes_publics_mise_en_page%20(1).pdf) ; corpus/4-droite/retailleau-les-republicains/mesures/supprimer-le-couperet-des-67-ans.md (https://www.avecretailleau.fr/projet/mesure/supprimer-le-couperet-des-67-ans)"
+  },
+  {
+   "ref": "retailleau-les-republicains-026",
+   "texte": "[retailleau-les-republicains-026] Flécher par défaut l'intéressement et la participation vers la capitalisation retraite, supprimer le forfait social et encourager l'abondement volontaire | chiffres donnés : 25 % % (taux) | incidence estimée : baisse-recettes | où : corpus/4-droite/retailleau-les-republicains/fiches-comptes-publics-2026-10.md, p. 8 (https://www.avecretailleau.fr/api/media/file/20261011_Fiches_presse_comptes_publics_mise_en_page%20(1).pdf) ; corpus/4-droite/retailleau-les-republicains/mesures/preserver-et-renforcer-l-epargne-retraite-volontaire.md (https://www.avecretailleau.fr/projet/mesure/preserver-et-renforcer-l-epargne-retraite-volontaire)"
+  },
+  {
+   "ref": "retailleau-les-republicains-087",
+   "texte": "[retailleau-les-republicains-087] Avant l'âge légal, instaurer un seuil « zéro cotisation senior anticipé » : exonération totale de cotisations retraite et chômage pour les salariés ayant tous leurs trimestres — Pour les salariés ne relevant d'aucun dispositif spécifique existant (carrières longues, pénibilité, bonification pour enfants, etc.). Au salaire médian : environ +300 € nets par mois pour le salarié, -450 € de coût employeur. | chiffres donnés : 300 € par mois (montant) ; 450 € par mois (montant) ; près de 3 400 euros nets par an € (montant) ; 15 % % du salaire brut (montant) | incidence estimée : baisse-recettes | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-01-competitivite-pouvoir-d-achat.md, p. 13 (https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf) ; corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-01-competitivite-pouvoir-d-achat.md, p. 26 (https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-088",
+   "texte": "[retailleau-les-republicains-088] Après l'âge légal, créer un « cumul emploi-retraite rénové » remplaçant la surcote et le cumul actuel — Exonération de toutes les cotisations sociales hors CSG-CRDS pour l'employeur et le salarié ; cumul partiel, la pension étant minorée de 30 % du revenu d'activité ; suppression du délai de carence de six mois pour conserver ou reprendre son emploi chez le même employeur et des limites aux temps partiels (24 heures hebdomadaires). | chiffres donnés : 30 % du revenu d'activité (taux) ; 6 mois délai de carence (reference) ; six mois mois (reference) ; six mois (reference) ; environ 15 % du salaire brut (taux) | incidence estimée : baisse-recettes | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-01-competitivite-pouvoir-d-achat.md, p. 13 (https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf) ; corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-01-competitivite-pouvoir-d-achat.md, p. 26 (https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-541",
+   "texte": "[retailleau-les-republicains-541] Appliquer les mêmes âges de départ (63 et 65 ans) aux salariés du privé et aux agents publics | incidence estimée : economie | où : corpus/4-droite/retailleau-les-republicains/mesures/d.md (https://www.avecretailleau.fr/projet/mesure/d)"
+  },
+  {
+   "ref": "retailleau-les-republicains-542",
+   "texte": "[retailleau-les-republicains-542] Faire évoluer les âges de départ avec l'espérance de vie, selon une formule inscrite dans la loi — Le lien avec l'espérance de vie figurait déjà dans la réforme Fillon de 2003 sans avoir été appliqué. | incidence estimée : economie | où : corpus/4-droite/retailleau-les-republicains/mesures/d.md (https://www.avecretailleau.fr/projet/mesure/d)"
+  },
+  {
+   "ref": "retailleau-les-republicains-543",
+   "texte": "[retailleau-les-republicains-543] Appliquer la réforme progressivement : droit actuel pour un départ en 2027, puis écart de pension entre ancien et nouveau système plafonné à 3 % en 2028, 6 % en 2029 et 12 % en 2030, avant le plein régime en 2031 | chiffres donnés : 3 % % d'écart plafonné (taux) ; 6 % % d'écart plafonné (taux) ; 12 % % d'écart plafonné (taux) | échéance : plein régime en 2031 | incidence estimée : economie | où : corpus/4-droite/retailleau-les-republicains/mesures/d.md (https://www.avecretailleau.fr/projet/mesure/d)"
+  },
+  {
+   "ref": "retailleau-les-republicains-607",
+   "texte": "[retailleau-les-republicains-607] Ouvrir l'incitation fiscale à l'épargne retraite à tous : déduction PER portée à 50 000 euros par an et crédit d'impôt de 30 % pour les non-imposables — Aucun produit d'épargne retraite n'est fermé, aucun encours n'est touché (PER, Préfon, épargne salariale, assurance-vie). | chiffres donnés : 50 000 euros par an € par an (cible) ; 30 % % (taux) | incidence estimée : baisse-recettes | où : corpus/4-droite/retailleau-les-republicains/mesures/preserver-et-renforcer-l-epargne-retraite-volontaire.md (https://www.avecretailleau.fr/projet/mesure/preserver-et-renforcer-l-epargne-retraite-volontaire)"
+  },
+  {
+   "ref": "retailleau-les-republicains-640",
+   "texte": "[retailleau-les-republicains-640] Majorer de 5 % par année travaillée, pour toute la retraite, la pension de celui qui continue à plein temps après 65 ans sans liquider, dès que la carrière est complète — La surcote est une augmentation définitive, versée chaque mois. | chiffres donnés : 5 % par année travaillée (taux) ; 65 ans (cible) | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/mesures/rendre-le-travail-toujours-gagnant-apres-65-ans.md (https://www.avecretailleau.fr/projet/mesure/rendre-le-travail-toujours-gagnant-apres-65-ans) ; corpus/4-droite/retailleau-les-republicains/mesures/rendre-le-travail-toujours-gagnant-pour-ceux-qui-ont.md (https://www.avecretailleau.fr/projet/mesure/rendre-le-travail-toujours-gagnant-pour-ceux-qui-ont)"
+  },
+  {
+   "ref": "retailleau-les-republicains-641",
+   "texte": "[retailleau-les-republicains-641] Rénover le cumul emploi-retraite après 65 ans : cumul de la pension et d'un salaire jusqu'à 24 heures par semaine, sans cotisations sociales et sans délai de carence — Pension versée au taux plein dès le premier jour ; le salaire ne paie aucune cotisation hors CSG-CRDS et impôt sur le revenu ; la pension est ajustée d'un montant égal à 30 % du salaire pendant le cumul et retrouve son montant plein à l'arrêt. | chiffres donnés : 24 heures par semaine (cible) ; 30 % du salaire (taux) | incidence estimée : baisse-recettes | où : corpus/4-droite/retailleau-les-republicains/mesures/rendre-le-travail-toujours-gagnant-apres-65-ans.md (https://www.avecretailleau.fr/projet/mesure/rendre-le-travail-toujours-gagnant-apres-65-ans) ; corpus/4-droite/retailleau-les-republicains/mesures/rendre-le-travail-toujours-gagnant-pour-ceux-qui-ont.md (https://www.avecretailleau.fr/projet/mesure/rendre-le-travail-toujours-gagnant-pour-ceux-qui-ont)"
+  },
+  {
+   "ref": "retailleau-les-republicains-642",
+   "texte": "[retailleau-les-republicains-642] Supprimer les cotisations retraite et chômage sur le salaire de celui qui a commencé tôt et réunit sa carrière complète avant 63 ans (43 années cotisées) et continue de travailler, soit environ 14 % de salaire net en plus — Allège aussi le coût du travail pour l'employeur. Pour les finances publiques, l'effet devient neutre, voire positif, dès que 10 % de seniors supplémentaires choisissent de prolonger leur activité. | chiffres donnés : 14 % de salaire net (taux) ; 43 années cotisées (cible) | incidence estimée : baisse-recettes | où : corpus/4-droite/retailleau-les-republicains/mesures/rendre-le-travail-toujours-gagnant-pour-ceux-qui-ont.md (https://www.avecretailleau.fr/projet/mesure/rendre-le-travail-toujours-gagnant-pour-ceux-qui-ont)"
+  },
+  {
+   "ref": "retailleau-les-republicains-643",
+   "texte": "[retailleau-les-republicains-643] Garantir le taux plein dès 63 ans, par dérogation au barème, à celui qui a sa carrière complète | chiffres donnés : 63 ans (cible) | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/mesures/rendre-le-travail-toujours-gagnant-pour-ceux-qui-ont.md (https://www.avecretailleau.fr/projet/mesure/rendre-le-travail-toujours-gagnant-pour-ceux-qui-ont)"
+  },
+  {
+   "ref": "retailleau-les-republicains-717",
+   "texte": "[retailleau-les-republicains-717] Pouvoir partir dès 63 ans, avec un taux plein garanti à 65 ans | chiffres donnés : 63 ans (cible) ; 65 ans (cible) | incidence estimée : economie | où : corpus/4-droite/retailleau-les-republicains/themes-avecretailleau/retraites.md (https://www.avecretailleau.fr/projet/theme/retraites)"
+  }
+ ]
+}

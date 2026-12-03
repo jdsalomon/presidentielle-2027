@@ -1,0 +1,19 @@
+Les huit éléments sont vérifiés et le validateur final passe à zéro erreur. Je n'ai trouvé aucune incohérence ni omission entre ces éléments, donc je n'ai pas créé de second fichier.
+
+Verdicts, dans l'ordre :
+- **a029**, tribunaux engorgés et manque de moyens : approximatif. Environ 88 000 procédures réexaminées après l'affaire Lyhanna, mais une partie des stocks est chez la police et la gendarmerie. Aucun bilan officiel du stock n'a été trouvé.
+- **a030**, sous-effectif des magistrats : exact. Eurostat donne 11,15 juges pour 100 000 habitants en France, contre 19,04 pour la moyenne de l'Union européenne.
+- **a038**, état d'urgence dans le droit commun : approximatif. La loi du 30 octobre 2017 a transposé des mesures de l'état d'urgence, pas l'état d'urgence lui-même.
+- **a048**, hausse des violences : exact. Le SSMSI donne environ +8 % pour les violences sexuelles et +5 % pour les violences physiques en 2025.
+- **a049**, 94 % des plaintes pour viol : approximatif. Le chiffre de l'IPP porte sur les classements sans suite, ce qui n'est pas identique à « n'aboutissent jamais à un procès ».
+- **a050**, prison « machine à récidive » : invérifiable. La phrase est qualitative et aucune donnée n'établit l'effet « école du crime ».
+- **a051**, recrutement des primo-délinquants faute d'alternatives : invérifiable. Le recrutement de jeunes est documenté, pas le lien de cause avec l'absence d'alternatives.
+- **a052**, l'OFAST et les petites mains : invérifiable. Je n'ai trouvé aucun bilan officiel comparant interpellations de petites mains, de têtes de réseau et avoirs saisis.
+
+Plusieurs pages officielles (SSMSI, CEPEJ, IPP) ont renvoyé une erreur 403 ou 404, et les PDF du ministère de la Justice étaient illisibles. Pour a048, a049, a050 et a052, l'extrait vient donc d'un résultat de recherche ou d'une reprise par un tiers, ce que j'ai indiqué dans chaque explication. Les verdicts a048 (exact) et a049 (approximatif) reposent sur ces reprises, pas sur la page officielle.
+
+Le fichier est `verification/faits/_travail/villepin-la-france-humaniste/securite-justice/f01.jsonl`.
+
+TERMINÉ 8 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste/securite-justice: 8/8 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

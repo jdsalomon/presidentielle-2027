@@ -1,0 +1,13 @@
+TERMINÉ 58 mesures
+
+Le validateur donne 0 erreur et 0 avertissement. Les mesures sont dans `01.jsonl` (29 mesures, sections 1 à 4 et engagement numéro un) et `02.jsonl` (29 mesures, sections 5 à 13).
+
+- **Colonnes entrelacées :** le PDF est en deux colonnes, et pdftotext mélange les lignes des colonnes. Pour que le validateur retrouve les citations, la plupart sont de courts fragments d'une seule ligne (par exemple « D. Le président veillera à ce que »). Elles sont exactes, mais plusieurs ne sont pas assez parlantes seules. L'intitulé et le détail portent le sens.
+- **Numéros officiels :** aucune mesure n'est numérotée par le candidat. Les lettres A, B, C… des sections ne sont pas des numéros officiels, donc `numero_officiel` vaut `null` partout.
+- **Engagement numéro un :** la réforme de l'article 89 est découpée en trois lignes : la réforme par l'article 11, le seuil de 700 000 signatures en 18 mois, et le référendum obligatoire sur les révisions constitutionnelles.
+- **Mesures de méthode :** une grande partie du programme décrit la façon dont le président se comportera (arbitre, soumission à référendum, transparence). Je les ai extraites comme mesures, avec `precision: "intention"` quand l'action n'est pas identifiable.
+- **Mesures chiffrées :** le programme n'en contient presque pas.
+- **Écart de procédure :** mon premier script de génération a été refusé par le Bash. J'ai donc écrit les fichiers directement avec les outils d'écriture, puis lancé le validateur seul.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/egger-solution-democratique/p1: 58 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : institutions-democratie 17, finances-publiques-fiscalite 6, europe-international 6, securite-justice 4, sante 4, environnement-biodiversite 3, energie-climat 3, immigration 3, defense 2, retraites 2, ecole 2, entreprises-industrie 1, etat-services-publics 1, territoires-ruralite 1, outre-mer 1, famille-enfance 1, enseignement-superieur-recherche 1

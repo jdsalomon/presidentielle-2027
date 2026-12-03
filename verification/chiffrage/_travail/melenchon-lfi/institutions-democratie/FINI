@@ -1,0 +1,17 @@
+Les trois mesures sont chiffrées dans `e01.jsonl`, et le validateur ne signale aucune erreur. Les trois estimations sont de confiance faible, parce que les mesures du programme sont vagues.
+
+| Réf. | Mesure | Estimation (Md€/an) | Méthode |
+|---|---|---|---|
+| 786 | Droit à la formation professionnelle des élus à la sortie du mandat | 0,02 à 0,1 | Calcul |
+| 873 | Assemblées citoyennes régionales | 0,03 à 0,1 | Calcul |
+| 1117 | Aller plus loin que la loi du 22 décembre 2025 sur le statut de l'élu local | 0,05 à 0,25 | Calcul |
+
+- **786 :** le droit à la formation des élus existe déjà et se finance par une cotisation de 1 % sur les indemnités. Le fonds a reçu environ 20 M€ en 2023, d'après le rapport de gestion de l'AMF. Je n'ai pas pu relire ce PDF, qui était illisible, donc ce chiffre n'est pas appuyé sur un extrait recopié. La borne basse reprend ce fonds, la borne haute en est environ cinq fois le montant.
+- **873 :** j'ai multiplié le coût d'une assemblée citoyenne par 18 régions, à raison d'une assemblée par an et par région. Le coût unitaire va de 1,85 M€ (conseil de citoyens allemand) à 5,9 M€ (Convention citoyenne pour le climat, source Sénat). Le nombre de 18 régions est celui de la géographie administrative, sans source citée. Le programme ne dit rien de la périodicité ni de la taille.
+- **1117 :** la loi existante coûte 50 à 55 M€ (indemnités des maires et adjoints). J'ai pris de 1 à environ 5 fois ce coût pour les mesures ajoutées. La source du coût est la Banque des Territoires, qui cite l'entourage de la ministre, car je n'ai pas trouvé de chiffrage officiel. La page du ministère n'apporte que le contenu de la loi (bonification de retraite), sans coût. Cette mesure recoupe en partie la 786 sur la formation, sans doublon strict.
+
+Aucune de ces trois mesures n'est couverte par un chiffrage du candidat.
+
+TERMINÉ 3 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/melenchon-lfi/institutions-democratie: 3/3 mesures chiffrées, 0 erreur(s)

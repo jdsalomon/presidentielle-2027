@@ -1,0 +1,57 @@
+{
+ "unite": "asselineau-upr/travail-salaires",
+ "a_examiner": [
+  {
+   "ref": "travail-salaires/emplois",
+   "position": "Créer un million d'emplois sur trois ans grâce au choc de compétitivité après la sortie de l'euro ; réduire progressivement les emplois aidés si le marché du travail redevient dynamique (3 Md€ par an)."
+  },
+  {
+   "ref": "travail-salaires/apprentissage-jeunes",
+   "position": "Redonner de la valeur aux diplômes des filières techniques et professionnelles, stages-découverte de l'artisanat en quatrième."
+  },
+  {
+   "ref": "travail-salaires/cotisations",
+   "position": "Diminuer de 50 % les charges patronales des PME, abattement de 5 % pour les entreprises respectant l'égalité salariale, annuler la hausse de la CSG du quinquennat précédent."
+  },
+  {
+   "ref": "travail-salaires/formation",
+   "position": "Redonner leur plein rôle aux organismes de formation liés aux chambres des métiers et à la formation continue des adultes."
+  },
+  {
+   "ref": "travail-salaires/fp-salaires",
+   "position": "Revoir l'échelle des rémunérations du secteur public, d'abord les fonctionnaires de terrain (hôpital, police, gendarmerie, armée, enseignants), pour l'aligner sur la hausse du SMIC ; réévaluer chercheurs et soldes des militaires."
+  },
+  {
+   "ref": "travail-salaires/smic",
+   "position": "Augmenter le SMIC brut de 24 % sur le quinquennat (environ +4,8 % par an), avec effet mécanique sur les salaires du privé."
+  },
+  {
+   "ref": "travail-salaires/conges",
+   "position": "Faire rémunérer par la CAF le congé parental d'éducation pour les trois premiers enfants, à hauteur d'un an par enfant ; faciliter par la loi l'aménagement du travail des aidants."
+  },
+  {
+   "ref": "travail-salaires/precarite",
+   "position": "Mettre fin au système des travailleurs détachés grâce à la sortie de l'Union européenne."
+  },
+  {
+   "ref": "travail-salaires/chomage",
+   "position": "Supprimer les allocations après deux refus d'embauche correspondant aux critères du demandeur, dans les dernières années du quinquennat ; revaloriser l'indemnisation des intermittents de +24 %."
+  },
+  {
+   "ref": "travail-salaires/egalite-fh",
+   "position": "Abattement supplémentaire de 5 % de charges pour les entreprises respectant scrupuleusement l'égalité salariale."
+  },
+  {
+   "ref": "travail-salaires/reprise-coop",
+   "position": "Favoriser les reprises par des coopératives salariales des sites que les multinationales veulent fermer."
+  },
+  {
+   "ref": "travail-salaires/partage-valeur",
+   "position": "Relancer et approfondir les dispositifs incitatifs de participation des salariés au capital."
+  },
+  {
+   "ref": "travail-salaires/handicap",
+   "position": "Pérenniser pour le quinquennat l'aide à l'embauche des travailleurs handicapés et porter à 7 % la proportion d'emplois réservés dans les entreprises de plus de 500 salariés."
+  }
+ ]
+}

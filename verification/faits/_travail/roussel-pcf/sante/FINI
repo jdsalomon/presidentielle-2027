@@ -1,0 +1,24 @@
+Les 9 éléments du thème « santé » de Roussel sont vérifiés et le validateur final ne signale aucune erreur. Les lignes sont dans `f01.jsonl` et les 2 incohérences dans `f02.jsonl` (`verification/faits/_travail/roussel-pcf/sante/`).
+
+Verdicts :
+- **a058, sous-déclaration des AT-MP : exact.** La commission de juin 2024 l'estime entre 2,0 et 3,8 Md€ par an.
+- **a066, un médecin scolaire pour 13 000 élèves : approximatif.** La Cour des comptes donne 12 572 élèves par médecin en 2018 ; aucun décompte officiel plus récent n'existe.
+- **a198, recul de l'accès aux soins et financiarisation : approximatif.** Seule la baisse de 10,5 % des lits en dix ans est confirmée ; le reste est un récit non mesuré.
+- **a199, démutualisation : approximatif.** Les mutuelles passent de 53 % à 47 % des cotisations entre 2012 et 2022, mais 96 % de la population reste couverte.
+- **a201, espérance de vie : trompeur.** Le gain d'environ 20 ans est juste et l'écart « presque 6 ans » arrondit 5,3 ans à la hausse. En revanche l'espérance de vie est à un record en 2025, alors que le candidat parle d'un recul. La mortalité infantile a légèrement augmenté, de 3,5 ‰ en 2011 à 4,0 ‰ en 2022.
+- **a202, part du PIB consacrée à la santé : approximatif.** Les chiffres 2024 de la DREES sont plus bas : États-Unis 17,2 %, Allemagne 12,3 %, France 11,4 %, UE-27 10,3 %.
+- **a203, ANI 2013 et transferts vers les complémentaires : invérifiable.** Je n'ai pas pu ouvrir de page confirmant la règle des 50 % ni mesurant les transferts.
+- **a204, ONDAM : invérifiable.** « Étrangler » est un jugement sur les effets de l'ONDAM, et le rapport 2026 de la Cour des comptes n'était pas lisible par l'outil.
+- **c063, financement du remboursement à 100 % : invérifiable.** Le candidat ne donne aucun montant.
+
+Deux limites :
+- Plusieurs PDF (DREES, Cour des comptes) étaient illisibles par WebFetch. Pour a199, a201 et a202, certains extraits viennent donc de passages cités dans les résultats de recherche plutôt que de la page ouverte.
+- Le chiffre de 1946 (59,9 ans pour les hommes, 65,2 ans pour les femmes) vient d'un résultat de recherche et n'a pas été lu sur la page Insee.
+
+Incohérences :
+- **a201 et a202** : le même cahier affirme un recul de l'espérance de vie après l'austérité et un système de santé parmi les plus performants.
+- **c063** (omission) : le coût du remboursement à 100 % n'est chiffré nulle part, et le volet santé est absent du chiffrage d'ensemble fourni.
+
+TERMINÉ 9 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/roussel-pcf/sante: 9/9 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

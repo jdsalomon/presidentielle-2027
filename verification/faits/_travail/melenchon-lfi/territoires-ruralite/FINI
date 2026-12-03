@@ -1,0 +1,28 @@
+Les 9 éléments sont vérifiés et le validateur passe sans erreur. Je n'ai pas pu ouvrir le rapport IGEDD sur l'Agenda rural (erreur 403), ni lire le PDF de la Cour des comptes sur les finances locales 2025. Pour ce dernier, j'ai utilisé la page de la Banque des Territoires qui le reprend.
+
+| Élément | Verdict |
+|---|---|
+| a136 (coupes budgétaires et mise en concurrence des communes) | approximatif |
+| a216 (un Français sur trois en zone rurale) | approximatif |
+| a219 (communes rurales sans commerce, 62 % contre 25 % en 1980) | approximatif |
+| a221 (baisse des dotations, perte d'autonomie fiscale et d'investissement) | approximatif |
+| a222 (88 % des communes) | approximatif |
+| a223 (Agenda rural et ANCT incapables de répondre aux besoins d'ingénierie) | invérifiable |
+| a231 (transports en commun supprimés en zone rurale) | approximatif |
+| c026 (fonds de soutien communal) | invérifiable |
+| c027 (ingénierie publique gratuite) | invérifiable |
+
+- **a136, a221 :** la baisse de la DGF est établie (près de 11 Md€ nets entre 2014 et 2017), mais elle est ancienne. La Cour des comptes juge le bloc communal en bonne santé en 2024, et l'investissement des collectivités a augmenté de 4,9 Md€. Je n'ai pas pu établir l'effet des lois NOTRe et 3DS.
+- **a216, a222 :** les 33 % de population et les 88 % des communes sont ceux de l'Insee pour les seules communes rurales. L'ajout des « villes moyennes » élargit le périmètre sans changer le chiffre. La partie « inégalité d'accès aux droits » n'a pas d'indicateur officiel unique.
+- **a219 :** les chiffres sont repris d'une fiche de la préfecture de Haute-Savoie, qui s'appuie sur l'Insee, sans que j'aie retrouvé la donnée primaire. 21 000 communes représentent environ 68 % des 30 775 communes rurales de l'Insee, pas 62 %.
+- **a231 :** la Cour constate une offre rurale moins développée, mais l'offre nationale a progressé de 7,7 % entre 2019 et 2023 et les régions n'ont supprimé aucune ligne TER.
+- **a223 :** des évaluations publiques vont dans le sens d'une insuffisance, mais « incapables » n'est pas mesurable.
+- **c026, c027 :** le programme ne donne aucun montant pour ces deux mesures.
+
+J'ai ajouté une omission : ces deux mesures ne figurent pas dans le chiffrage d'ensemble (81,7 Md€ de dépenses), dont le seul passage sur les collectivités concerne le pôle public bancaire. Les totaux a009 et a010 sont cohérents entre eux : 106,4 − 81,7 = 24,7.
+
+Les lignes sont dans `f01.jsonl` (les 9 éléments) et `f02.jsonl` (l'omission), dans `verification/faits/_travail/melenchon-lfi/territoires-ruralite/`.
+
+TERMINÉ 9 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/melenchon-lfi/territoires-ruralite: 9/9 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

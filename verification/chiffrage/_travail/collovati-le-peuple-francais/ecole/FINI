@@ -1,0 +1,26 @@
+Les 7 mesures sont chiffrées dans `e01.jsonl`, et le validateur ne signale plus aucune erreur. Les chiffrages reposent surtout sur des hypothèses de ma part, avec une confiance «faible» pour six d'entre eux. Je n'ai trouvé aucune estimation officielle ou indépendante pour ces mesures, donc tout est calculé. Plusieurs pages du ministère (DEPP, éducation.gouv.fr) renvoyaient une erreur 403. Pour ces pages, certains extraits viennent des résumés de recherche, pas de la page ouverte.
+
+| Mesure | Sens | Md€ par an | Base du calcul |
+|---|---|---|---|
+| 025, rédiger tous les cours | coût | 0,002 à 0,06 | 750 à 10 000 enseignants détachés pendant 2 à 4 mois, soit 0,01 à 0,3 Md€ en une fois, lissé sur 5 ans |
+| 063, retenues du samedi | coût | 0,04 à 0,17 | 3 à 6 % des 5,6 millions d'élèves du second degré, encadrés en heures supplémentaires à 42-52 € |
+| 067, sport au primaire | coût | 0,03 à 1,1 | le dispositif des 30 minutes existe déjà, il faudrait du matériel ou des intervenants payés |
+| 068, sport au collège | coût | 0,01 à 0,2 | matériel seul, ou 1 heure de plus par semaine et par classe |
+| 069, sport au lycée | coût | 0,01 à 0,13 | idem, pour les classes de lycée |
+| 071, chantiers pilotes | coût | 0,002 à 0,06 | recouvre 025 (marqué doublon), à ne pas additionner |
+| 137, fin de l'uniforme | économie | 0 à 0,002 | l'État a déjà arrêté le cofinancement de l'expérimentation, donc l'économie nette est quasi nulle |
+
+- **Uniforme (137):** la généralisation aurait coûté 2 à 2,4 Md€. Y renoncer est une dépense évitée, pas une économie sur le budget actuel.
+- **Hypothèses mal sourcées:** le coût complet d'un enseignant (5 800 à 7 500 € par mois), la part du collège (60 %) et du lycée (40 %), et le matériel sportif sont mes estimations. Le seul chiffre public utilisé pour le salaire est le net moyen de 3 010 € par mois.
+- **Taux horaire:** il est compris entre 42 € (heure supplémentaire d'un certifié) et 52 € (moyenne DEPP de 1 265 € pour 24,4 heures).
+
+TERMINÉ 7 mesures chiffrées
+
+Sources :
+- [Banque des Territoires, uniforme : mention passable](https://www.banquedesterritoires.fr/uniforme-lecole-mention-passable-et-avenir-incertain)
+- [Banque des Territoires, l'uniforme au placard](https://www.banquedesterritoires.fr/leducation-nationale-range-luniforme-au-placard)
+- [Banque des Territoires, bilan du Sénat sur les 30 minutes](https://www.banquedesterritoires.fr/30-minutes-dactivite-physique-lecole-un-maigre-bilan-selon-le-senat)
+- [Sénat, taux d'encadrement](https://www.senat.fr/rap/l25-139-313/l25-139-3135.html)
+- [Vie-publique, salaire moyen des enseignants](https://www.vie-publique.fr/en-bref/299897-enseignants-titulaires-un-salaire-moyen-de-2920-euros-net)
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/collovati-le-peuple-francais/ecole: 7/7 mesures chiffrées, 0 erreur(s)

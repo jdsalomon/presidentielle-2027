@@ -1,0 +1,29 @@
+{
+ "unite": "batho-generation-ecologie/sante",
+ "a_examiner": [
+  {
+   "ref": "sante/deserts-medicaux",
+   "position": "Veut mettre fin aux déserts médicaux en régulant l'installation des médecins et en créant des centres de santé, avec une proposition de loi prête (87 % du territoire concerné, 86 % de soutien)."
+  },
+  {
+   "ref": "sante/hopital-capacites",
+   "position": "Assure par l'adaptation climatique la robustesse des infrastructures, à commencer par écoles et hôpitaux."
+  },
+  {
+   "ref": "sante/alimentation",
+   "position": "Nutri-Score obligatoire, interdiction de la publicité pour les produits nocifs et des ingrédients toxiques établis."
+  },
+  {
+   "ref": "sante/pilotage-strategie",
+   "position": "Crée un Défenseur de la santé humaine et animale avec pouvoirs d'enquête, saisissable par les citoyens, et inscrit la pleine santé dans la Constitution."
+  },
+  {
+   "ref": "sante/sante-environnement",
+   "position": "Retire immédiatement les autorisations des pesticides CMR et perturbateurs endocriniens (sortie en cinq ans) et inscrit la pleine santé dans la Constitution."
+  },
+  {
+   "ref": "sante/chaleur-climat",
+   "position": "Assure la robustesse des infrastructures et services publics par l'adaptation climatique, à commencer par écoles et hôpitaux."
+  }
+ ]
+}

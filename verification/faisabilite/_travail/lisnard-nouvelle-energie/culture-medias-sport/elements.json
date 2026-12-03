@@ -1,0 +1,25 @@
+{
+ "unite": "lisnard-nouvelle-energie/culture-medias-sport",
+ "a_examiner": [
+  {
+   "ref": "culture-medias-sport/edu-artistique",
+   "position": "Faire de l'EAC une réalité tout au long de la scolarité, structurée autour d'un répertoire national de grandes œuvres de l'esprit."
+  },
+  {
+   "ref": "culture-medias-sport/patrimoine",
+   "position": "Transformer l'avis conforme des ABF en avis simple hors façade principale, toiture visible et éléments classés, délai de deux mois (avis réputé favorable), sans opposition aux travaux d'isolation adaptés."
+  },
+  {
+   "ref": "culture-medias-sport/journalistes",
+   "position": "Envisager un délit spécifique de recel de violation du secret de l'instruction."
+  },
+  {
+   "ref": "culture-medias-sport/ecole-culture-histoire",
+   "position": "Renforcer littérature française, langues anciennes, histoire et géographie, initiation au grec, latin et philosophie dès le primaire, et EAC autour d'un répertoire de grandes œuvres."
+  },
+  {
+   "ref": "culture-medias-sport/sport-sante",
+   "position": "Supprimer l'obligation de certificat médical annuel pour les loisirs sans risque particulier, le maintenir pour les sports à forte contrainte et les pathologies chroniques."
+  }
+ ]
+}

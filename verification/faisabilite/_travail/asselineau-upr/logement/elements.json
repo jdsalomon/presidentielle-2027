@@ -1,0 +1,21 @@
+{
+ "unite": "asselineau-upr/logement",
+ "a_examiner": [
+  {
+   "ref": "logement/renovation-energetique-aides",
+   "position": "Poursuivre et amplifier les programmes d'isolation des bâtiments publics et privés."
+  },
+  {
+   "ref": "logement/foncier",
+   "position": "Limiter les acquisitions par des fonds ou particuliers étrangers dans les zones les plus tendues, par le contrôle des mouvements de capitaux."
+  },
+  {
+   "ref": "logement/expulsions-squat-impayes",
+   "position": "Allonger la flagrance de 48 heures à 7 jours, créer une procédure accélérée (moins de trois mois) pour squatteurs ou locataires auteurs de graves dégradations, et dissoudre certaines associations pro-squat."
+  },
+  {
+   "ref": "logement/construction-volume",
+   "position": "Mettre en chantier 80 000 logements par an en plus de ceux prévus, aux meilleures normes énergétiques, en partie financés par les fonds cessant d'aller à l'UE, avec réhabilitation de l'ancien."
+  }
+ ]
+}

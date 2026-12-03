@@ -1,0 +1,37 @@
+{
+ "unite": "legendre-a-nous-maintenant/entreprises-industrie",
+ "a_examiner": [
+  {
+   "ref": "entreprises-industrie/reindustrialisation",
+   "position": "Démondialisation : relocalisation, hausse des volumes produits en France, autonomie sur médicaments, masques, engrais, semences, redonne vie à des sites industriels."
+  },
+  {
+   "ref": "entreprises-industrie/tpe-pme-commerce",
+   "position": "Supprime les impôts et ne prélève que des charges sociales symboliques pendant les trois premières années d'une entreprise."
+  },
+  {
+   "ref": "entreprises-industrie/protectionnisme-douanes",
+   "position": "Prône la démondialisation et le rapatriement des activités de base."
+  },
+  {
+   "ref": "entreprises-industrie/aides-publiques",
+   "position": "Réduit les aides diverses aux entreprises."
+  },
+  {
+   "ref": "entreprises-industrie/medicament",
+   "position": "Rétablit l'autonomie sur les dépendances stratégiques (médicaments, masques, vaccins, engrais, semences)."
+  },
+  {
+   "ref": "entreprises-industrie/foncier-projets",
+   "position": "Redonne vie à des sites industriels éloignés des villes avec les pouvoirs publics."
+  },
+  {
+   "ref": "entreprises-industrie/economie-circulaire",
+   "position": "Met fin à l'obsolescence programmée par des durées de garantie, développe recyclage et réparation, élimine progressivement jetables et emballages non essentiels et impose les 5R à la grande distribution."
+  },
+  {
+   "ref": "entreprises-industrie/justice-commerciale",
+   "position": "Sauver les activités viables (70 000 défaillances en 2025) via chambres de commerce en première ligne, procédures d'alerte, intervention de l'État et seniors « anges gardiens »."
+  }
+ ]
+}

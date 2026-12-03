@@ -1,0 +1,13 @@
+J'ai vérifié les 4 éléments du thème « ecole » pour Asselineau. Un point est signalé en fin de fichier : une omission de chiffrage. La validation finale ne signale aucune erreur.
+
+- **a028** (bac « vidé de sa substance ») : invérifiable. C'est un jugement. Les faits, eux, sont exacts : les épreuves communes de contrôle continu ont été supprimées en 2021 et la répartition 60 % épreuves finales / 40 % contrôle continu est maintenue.
+- **a029** (remises de prix abolies après mai 1968) : approximatif. Elles ont bien disparu vers 1968, mais plutôt par recul progressif et par les réformes d'Edgar Faure que par une abolition unique. La seule source retrouvée est un blog d'historien (Educpros), pas un texte réglementaire.
+- **a030** (le nivellement n'avantage que les enfants aisés) : approximatif. Le lien entre origine sociale et résultats est établi : en 2022, le score PISA en mathématiques est de 422 pour les élèves les plus défavorisés contre 535 pour les plus favorisés (INSEE). En revanche, rien ne démontre que le « nivellement » avantage « que » les enfants aisés. La note DEPP sur PISA 2022 était inaccessible (erreur 403).
+- **a032** (excursions habituelles en Extrême-Orient) : approximatif. C'est confirmé pour le Japon (voyages scolaires organisés vers Kyoto, Nara ou Hiroshima). Je n'ai trouvé aucune source fiable pour la Chine ou la Corée du Sud.
+- **Omission** (a032 et a001) : les excursions « systématiques » n'ont aucun coût dans le chiffrage d'ensemble. Le chiffrage annonce 27 milliards d'économies par an sans dégrader les services publics.
+
+Les lignes sont dans `f01.jsonl` (éléments) et `f02.jsonl` (omission).
+
+TERMINÉ 4 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/asselineau-upr/ecole: 4/4 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

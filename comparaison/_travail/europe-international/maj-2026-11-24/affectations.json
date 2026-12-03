@@ -1,0 +1,391 @@
+{
+ "nouveaux_sujets": [
+  {
+   "slug": "culture-europeenne",
+   "question": "Quelle politique européenne de la culture et quel financement de la création (statut des artistes, fonds, prélèvements sur plateformes et IA) ?",
+   "description": "Statut européen de l'artiste, portabilité des droits sociaux, fonds européen de la création et taxation des plateformes, maisons de ventes et contenus générés par IA."
+  },
+  {
+   "slug": "regulation-internationale-ia",
+   "question": "Quelle gouvernance mondiale de l'intelligence artificielle (traité, agence internationale, droits fondamentaux numériques) ?",
+   "description": "Création d'une instance ou d'un traité international sur l'IA, sur le modèle de l'AIEA ou de la coopération nucléaire, et déclarations universelles de droits liés au numérique."
+  }
+ ],
+ "affectations": [
+  {
+   "id": "cazeneuve-la-convention-002",
+   "sujets": [
+    "palestine-etat"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-022",
+   "sujets": [
+    "securite-criminalite"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-105",
+   "sujets": [
+    "defense-europeenne",
+    "preference-europeenne"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-106",
+   "sujets": [
+    "otan",
+    "defense-europeenne"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-107",
+   "sujets": [
+    "dissuasion-desarmement",
+    "defense-europeenne"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-108",
+   "sujets": [
+    "defense-europeenne"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-110",
+   "sujets": [
+    "droit-international-justice"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-111",
+   "sujets": [
+    "onu-reforme"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-112",
+   "sujets": [
+    "puissances-alignement",
+    "afrique"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-113",
+   "sujets": [
+    "regles-budgetaires-ue"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-114",
+   "sujets": [
+    "politique-industrielle"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-115",
+   "sujets": [
+    "politique-industrielle"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-116",
+   "sujets": [
+    "libre-echange",
+    "protection-commerciale"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-117",
+   "sujets": [
+    "defense-europeenne"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-118",
+   "sujets": [
+    "asile-ue"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-119",
+   "sujets": [
+    "institutions-ue"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-125",
+   "sujets": [
+    "numerique-ia"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-129",
+   "sujets": [
+    "numerique-ia"
+   ]
+  },
+  {
+   "id": "attal-renaissance-197",
+   "sujets": [
+    "politique-industrielle"
+   ]
+  },
+  {
+   "id": "attal-renaissance-199",
+   "sujets": [
+    "dissuasion-desarmement",
+    "defense-europeenne"
+   ]
+  },
+  {
+   "id": "attal-renaissance-202",
+   "sujets": [
+    "regulation-internationale-ia"
+   ]
+  },
+  {
+   "id": "attal-renaissance-223",
+   "sujets": [
+    "institutions-ue"
+   ]
+  },
+  {
+   "id": "attal-renaissance-224",
+   "sujets": [
+    "social-ue",
+    "institutions-ue"
+   ]
+  },
+  {
+   "id": "attal-renaissance-225",
+   "sujets": [
+    "bce-monnaie",
+    "institutions-ue"
+   ]
+  },
+  {
+   "id": "attal-renaissance-226",
+   "sujets": [
+    "politique-industrielle",
+    "preference-europeenne"
+   ]
+  },
+  {
+   "id": "attal-renaissance-227",
+   "sujets": [
+    "energie-ue",
+    "environnement-climat-ue",
+    "budget-ue"
+   ]
+  },
+  {
+   "id": "attal-renaissance-228",
+   "sujets": [
+    "institutions-ue"
+   ]
+  },
+  {
+   "id": "attal-renaissance-229",
+   "sujets": [
+    "institutions-ue"
+   ]
+  },
+  {
+   "id": "attal-renaissance-230",
+   "sujets": [
+    "elargissement-ue"
+   ]
+  },
+  {
+   "id": "attal-renaissance-231",
+   "sujets": [
+    "institutions-ue"
+   ]
+  },
+  {
+   "id": "attal-renaissance-232",
+   "sujets": [
+    "ukraine-soutien",
+    "russie"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-041",
+   "sujets": [
+    "numerique-ia"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-042",
+   "sujets": [
+    "numerique-ia"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-045",
+   "sujets": [
+    "numerique-ia",
+    "protection-commerciale"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-055",
+   "sujets": [
+    "migrations-pays-origine"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-096",
+   "sujets": [
+    "defense-europeenne",
+    "institutions-ue"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-097",
+   "sujets": [
+    "otan",
+    "defense-europeenne"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-098",
+   "sujets": [
+    "politique-industrielle",
+    "education-recherche-europe"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-099",
+   "sujets": [
+    "protection-commerciale"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-100",
+   "sujets": [
+    "preference-europeenne"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-101",
+   "sujets": [
+    "culture-europeenne"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-102",
+   "sujets": [
+    "regulation-internationale-ia"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-103",
+   "sujets": [
+    "regulation-internationale-ia",
+    "droit-international-justice"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-104",
+   "sujets": [
+    "environnement-international"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-105",
+   "sujets": [
+    "espace-poles"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-106",
+   "sujets": [
+    "palestine-etat",
+    "israel-pression"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-107",
+   "sujets": [
+    "ukraine-soutien",
+    "ukraine-paix",
+    "elargissement-ue"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-108",
+   "sujets": [
+    "armes-exportations",
+    "dissuasion-desarmement"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-109",
+   "sujets": [
+    "droits-femmes-humains"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-110",
+   "sujets": [
+    "aide-developpement"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-111",
+   "sujets": [
+    "diplomatie-influence"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-112",
+   "sujets": [
+    "diplomatie-influence"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-113",
+   "sujets": [
+    "culture-europeenne"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-114",
+   "sujets": [
+    "francophonie"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-245",
+   "sujets": [
+    "primaute-droit-surtransposition"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-252",
+   "sujets": [
+    "social-ue"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-295",
+   "sujets": [
+    "pac-agriculture"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-314",
+   "sujets": [
+    "culture-europeenne"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-319",
+   "sujets": [
+    "politique-industrielle"
+   ]
+  }
+ ]
+}

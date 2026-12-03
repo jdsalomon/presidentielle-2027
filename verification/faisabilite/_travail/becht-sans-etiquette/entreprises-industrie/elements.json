@@ -1,0 +1,77 @@
+{
+ "unite": "becht-sans-etiquette/entreprises-industrie",
+ "a_examiner": [
+  {
+   "ref": "entreprises-industrie/reindustrialisation",
+   "position": "Autonomie dans cinq domaines vitaux (se nourrir, se soigner, se défendre, se déplacer, se loger), « économie de la Vie », trois grands projets industriels outre-mer, retour dans les cinq premières puissances économiques."
+  },
+  {
+   "ref": "entreprises-industrie/tpe-pme-commerce",
+   "position": "Crée des « Incubateurs des Cités » pour aider les jeunes à créer leur entreprise, tournés vers l'Afrique."
+  },
+  {
+   "ref": "entreprises-industrie/protectionnisme-douanes",
+   "position": "Mesures miroirs dans chaque loi, contrôles aux frontières renforcés, taxe environnementale et sociale aux frontières et chambre dédiée au commerce électronique."
+  },
+  {
+   "ref": "entreprises-industrie/normes-simplification",
+   "position": "Supprime la moitié des normes et procédures en 2 ans (plus de 400 000 normes, près de 80 Md€ gagnés par les entreprises), passe à une logique de résultat et de confiance, cesse la surtransposition systématique, réduit décrets et circulaires et impose une visite de terrain avant toute décision de l'État."
+  },
+  {
+   "ref": "entreprises-industrie/financement-epargne",
+   "position": "Crée le « Fonds Marianne », accueillant un cinquième de l'épargne nationale, investi sur le sol français avec garantie de l'État."
+  },
+  {
+   "ref": "entreprises-industrie/cir-recherche",
+   "position": "Refonde la recherche dans un cadre DEF-I-TECH concentré sur les priorités technologiques et crée un statut de chercheur-entrepreneur."
+  },
+  {
+   "ref": "entreprises-industrie/investissements-etrangers",
+   "position": "Interdit le rachat des entreprises stratégiques par des puissances étrangères et renforce l'intelligence économique."
+  },
+  {
+   "ref": "entreprises-industrie/souverainete-numerique",
+   "position": "Fait de la France un leader de l'ordinateur quantique et de la nouvelle génération d'IA, avec des « Airbus du numérique »."
+  },
+  {
+   "ref": "entreprises-industrie/industrie-defense",
+   "position": "Modernise les armées (Titan, SCAF, hypersonique, espace, cyber), industrie de drones et robots et filière nationale de munitions petits calibres."
+  },
+  {
+   "ref": "entreprises-industrie/commande-publique",
+   "position": "Instaure une préférence européenne dans la commande publique de médicaments et de matériel de santé."
+  },
+  {
+   "ref": "entreprises-industrie/formation-industrie",
+   "position": "Plan Ingénieurs (de 45 000 à 90 000 par an en 7 ans) et plan Techniciens (plus de 1,5 million formés par l'apprentissage en entreprise)."
+  },
+  {
+   "ref": "entreprises-industrie/gouvernance-salaries",
+   "position": "Renforce intéressement et participation jusqu'à l'actionnariat salarié, sans droit de vote en assemblée mais avec une voix au conseil d'administration."
+  },
+  {
+   "ref": "entreprises-industrie/medicament",
+   "position": "Nouvelle politique industrielle du médicament avec 20 Md€ de recherche en santé sur 7 ans, préférence européenne dans la commande publique, moyens aux laboratoires et biotechs."
+  },
+  {
+   "ref": "entreprises-industrie/foncier-projets",
+   "position": "Déroge au ZAN pour les nouvelles activités et libère des terrains non agricoles pour des usines, dans l'esprit de Notre-Dame."
+  },
+  {
+   "ref": "entreprises-industrie/filieres-agro-bois-textile",
+   "position": "Relocalise la filière textile : reconstruire les machines et tisser en France le lin produit en France."
+  },
+  {
+   "ref": "entreprises-industrie/outre-mer",
+   "position": "Trois grands projets industriels, plans Hub Outre-Mer, industrie et biotechnologies marines, France Bleu Océan, Fonds Marianne et pôles de recherche, tourisme de qualité."
+  },
+  {
+   "ref": "entreprises-industrie/matieres-premieres",
+   "position": "« Mine verte » ouverte en 2 ans, diplomatie des métaux et société nationale de stocks stratégiques."
+  },
+  {
+   "ref": "entreprises-industrie/spatial-naval",
+   "position": "Concevoir un vaisseau spatial non habité vers d'autres étoiles et lancer France Bleu Océan : navires rapides et sans pollution conçus en 10 ans, construits en outre-mer."
+  }
+ ]
+}

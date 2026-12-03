@@ -1,0 +1,24 @@
+J'ai examiné les 8 positions. Le validateur ne signale aucune erreur sur `p01.jsonl`. Plusieurs sources officielles étaient inaccessibles, et les verdicts en tiennent compte.
+
+**Sources officielles non ouvertes :** ccomptes.fr a refusé la connexion. EUR-Lex a renvoyé des pages vides. Légifrance et le Conseil constitutionnel n'ont donné que partiellement les textes demandés (l'arrêté du 22 octobre 2024 s'est ouvert). Pour certains thèmes, l'extrait vient donc d'un site de presse ou d'un cabinet d'avocats. Quand le contenu n'était pas confirmé en source officielle, je l'ai dit dans l'explication.
+
+| Position | Voie | Juridique | Politique |
+|---|---|---|---|
+| salaires | sans-objet | sans-objet | sans-objet |
+| voie-pro | loi | incertain | majorité suffit |
+| santé | loi | possible | majorité suffit |
+| fondamentaux | règlement | possible | majorité suffit |
+| collège-brevet | loi | incertain | autres acteurs |
+| cantine | droit européen | incertain | autres acteurs |
+| métier-conditions | loi | possible | majorité suffit |
+| personnels-vie scolaire | loi | possible | majorité suffit |
+
+- **Cantine (80 % français) :** je n'ai pas pu ouvrir la directive 2014/24/UE ni la jurisprudence de la CJUE. Un guide d'acheteurs indique que le « localisme » est interdit dans les marchés publics. Faute de source officielle ouverte, je n'ai pas mis « bloque-en-l-etat » (règle 3) et j'ai conclu à `incertain`. Pour cette position, le précédent Egalim est donné avec « pas d'évaluation trouvée » : les chiffres de 2023 (25,3 % de produits durables, dont 12,1 % de bio) viennent de la presse agricole.
+- **Brevet d'orientation :** l'extrait sur le choix de l'orientation par la famille vient d'un cabinet d'avocats, pas d'une source officielle. Le précédent (tri précoce, Hanushek et Woessmann, NBER) repose sur un résumé de l'abstract et porte sur une sélection à 10 ans.
+- **Visites médicales :** le rapport de la Cour des comptes de 2020 n'a pas pu être consulté. Le taux de 18 % en 2018 vient d'un article de presse. L'extrait cité est la phrase « alors qu'elle est en principe universelle ».
+- **Non-enseignants :** le Sénat indique que les administratifs ne sont que 4,3 % des effectifs, et 17 % des non-enseignants. Le programme ne définit pas le ratio de 23 %, ce que j'ai signalé. Je n'ai trouvé aucun précédent évalué.
+- **Fondamentaux, non-enseignants, personnels de vie scolaire :** `precedents` est vide, avec la mention « Aucun précédent évalué trouvé dans le temps imparti ». Pour l'apprentissage, le précédent est l'évaluation IPP (80 500 embauches attribuées à l'aide exceptionnelle de 2020).
+
+TERMINÉ 8 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/le-pen-rn/ecole: 8/8 positions examinées, 0 erreur(s)

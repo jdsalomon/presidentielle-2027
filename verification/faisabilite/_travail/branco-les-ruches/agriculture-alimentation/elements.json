@@ -1,0 +1,129 @@
+{
+ "unite": "branco-les-ruches/agriculture-alimentation",
+ "a_examiner": [
+  {
+   "ref": "agriculture-alimentation/commerce-international",
+   "position": "Bloquer les négociations de traités de libre-échange, rétablir prix planchers et prix minimum d'entrée, clauses de contrôle sanitaire compensant les écarts de coûts et interdire progressivement les importations de soja et maïs d'élevage."
+  },
+  {
+   "ref": "agriculture-alimentation/souverainete-alimentaire",
+   "position": "Plan quinquennal de spécialisation agro-industrielle, production locale obligatoire des intrants et nourritures du bétail, arrêt progressif des importations de soja et maïs et obligations de provenance accrues."
+  },
+  {
+   "ref": "agriculture-alimentation/pac",
+   "position": "Faire passer la PAC vers un cadre extra-communautaire, unifier les aides sur le modèle suisse, les lier à l'unité de main-d'œuvre, plafonner à 70 K€ par actif avec dégressivité et plafonner les aides GNR et serres chauffées."
+  },
+  {
+   "ref": "agriculture-alimentation/bio-agroecologie",
+   "position": "Supprimer HVE et Demeter, contrôler effectivement le label AB et lancer un plan quinquennal d'agro-industrie et d'agroforesterie."
+  },
+  {
+   "ref": "agriculture-alimentation/installation-foncier",
+   "position": "Réforme agraire, contrôle étatique des transactions foncières avec préemptions, taxation des grandes exploitations et égalisation des aides à l'installation (fin de la DJA)."
+  },
+  {
+   "ref": "agriculture-alimentation/prix-planchers",
+   "position": "Rétablir les prix planchers garantis et un prix minimum d'entrée dans un plan de sauvetage, et instaurer un minimum vital pour toute fonction agricole non industrielle."
+  },
+  {
+   "ref": "agriculture-alimentation/etiquetage-information",
+   "position": "Obligations de provenance accrues, traçabilité systématisée à l'exploitation près (à trois ans), lutte contre la fraude à la provenance, et suppression de HVE et Demeter avec contrôle effectif du label AB."
+  },
+  {
+   "ref": "agriculture-alimentation/circuits-courts-transformation",
+   "position": "Défiscaliser (TVA incluse) les produits en circuits courts répondant à des critères environnementaux et sociaux, et remplacer les coopératives par un dispositif étatique avec logistique d'État d'appui aux petits exploitants."
+  },
+  {
+   "ref": "agriculture-alimentation/pesticides",
+   "position": "Interdire à cinq ans les pesticides CMR de catégorie 1 et perturbateurs endocriniens, réduire les CMR 2 et reconnaître les cancérogènes en maladies professionnelles."
+  },
+  {
+   "ref": "agriculture-alimentation/grande-distribution",
+   "position": "Mesures de contrainte contre l'oligopole des quatre grandes centrales d'achat et répression des ventes à perte imposées par coopératives et grande distribution."
+  },
+  {
+   "ref": "agriculture-alimentation/fiscalite-dette",
+   "position": "Moratoire et restructuration de la dette des agriculteurs, taxation des grandes exploitations, plafonnement des plus-values et aides à 70K par actif."
+  },
+  {
+   "ref": "agriculture-alimentation/elevage-conditions",
+   "position": "Interdire progressivement élevages en cage et élevage laitier intensif, et mettre fin à l'abattage systématique en cas de difficultés sanitaires secondaires."
+  },
+  {
+   "ref": "agriculture-alimentation/formation-recherche",
+   "position": "Systématiser les formations à la durabilité des sols et créer des « écoles de la mer » sur les quatre façades maritimes et en outre-mer."
+  },
+  {
+   "ref": "agriculture-alimentation/nutrition-sante",
+   "position": "Surtaxer et abaisser les teneurs maximales en sel, sucre et gras saturés des ultra-transformés, +10 points de TVA, interdire la publicité pour les aliments transformés et celle destinée aux enfants, et la franchise des groupes de restauration internationaux."
+  },
+  {
+   "ref": "agriculture-alimentation/foret-gestion",
+   "position": "Plan forêt réduisant les coupes rases, rétablissant l'ONF et avec politique industrielle de la filière bois sous direction de l'État."
+  },
+  {
+   "ref": "agriculture-alimentation/artificialisation",
+   "position": "Concentrer les subventions photovoltaïques sur les emprises existantes, fin de l'agrivoltaïsme ailleurs, et remplacement de la compensation agricole par un contrôle discrétionnaire."
+  },
+  {
+   "ref": "agriculture-alimentation/intrants-energie",
+   "position": "Obligation de production locale des intrants et nourritures pour le bétail et plafonnement des aides au GNR et aux serres chauffées au gaz."
+  },
+  {
+   "ref": "agriculture-alimentation/ogm-semences",
+   "position": "Encadrer radicalement les NGT, lutter contre la propriété intellectuelle sur les semences et développer une graineterie coopérative nationale."
+  },
+  {
+   "ref": "agriculture-alimentation/gouvernance-agricole",
+   "position": "Supprimer DPR, GAEC, SAFER, CGAAER, contributions obligatoires étendues et organismes, remplacer les coopératives par un dispositif étatique et créer une charte constitutionnelle du droit du vivant."
+  },
+  {
+   "ref": "agriculture-alimentation/aleas-climatiques",
+   "position": "Fonds assurantiel public de couverture universelle remplaçant les subventions aux assurances privées, avec indemnisation rapide dès un seuil de pertes."
+  },
+  {
+   "ref": "agriculture-alimentation/simplification-normes",
+   "position": "Service d'accompagnement pour les obligations déclaratives, suppression du contrat d'engagement et de la compensation agricole, épuration des normes et certifications, délais d'autorisation réduits."
+  },
+  {
+   "ref": "agriculture-alimentation/protection-sociale-agri",
+   "position": "Aligner les droits assurantiels des agriculteurs sur ceux du régime général et instaurer un minimum vital pour toute fonction agricole non industrielle."
+  },
+  {
+   "ref": "agriculture-alimentation/outre-mer",
+   "position": "Agriculture vivrière visant l'autosuffisance, fin de la monoculture imposée, pépinières agricoles et réforme agraire."
+  },
+  {
+   "ref": "agriculture-alimentation/prix-alimentation-consommateurs",
+   "position": "Défiscaliser (TVA incluse) les produits de circuits courts respectant des critères environnementaux et sociaux, +10 points de TVA sur les aliments très transformés, et interdire aux banques les placements spéculant sur les matières premières agricoles."
+  },
+  {
+   "ref": "agriculture-alimentation/peche",
+   "position": "Loi sur la pêche mettant fin au chalutage en eaux profondes et renégociant les quotas, fonds de financement des flottes en RUP et écoles de la mer."
+  },
+  {
+   "ref": "agriculture-alimentation/filiere-bois",
+   "position": "Politique industrielle intégrée de la filière bois sous direction de l'État et financement de scieries, fabriques de meubles et papeteries nationales."
+  },
+  {
+   "ref": "agriculture-alimentation/gaspillage",
+   "position": "Plateforme numérique de redistribution des invendus entre producteurs, distributeurs et associations."
+  },
+  {
+   "ref": "agriculture-alimentation/pollution-eau-sols",
+   "position": "Campagne d'analyse de l'épuisement des terres, diagnostic périodique obligatoire de santé des sols et formations à leur conservation."
+  },
+  {
+   "ref": "agriculture-alimentation/aquaculture",
+   "position": "Restructurer la production piscicole vivrière."
+  },
+  {
+   "ref": "agriculture-alimentation/foret-propriete-onf",
+   "position": "Rétablir l'ONF dans un plan forêt avec politique industrielle de la filière bois sous la direction de l'État."
+  },
+  {
+   "ref": "agriculture-alimentation/modernisation-innovation",
+   "position": "Plan de robotisation des grandes exploitations avec filières nationales de machines, filière robotique et concours agricoles de haute technologie."
+  }
+ ]
+}

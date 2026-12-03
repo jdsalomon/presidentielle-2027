@@ -1,0 +1,14 @@
+TERMINÉ 227 mesures
+
+Le validateur donne 0 erreur et 0 avertissement. Il ne signale plus aucun numéro officiel manquant, ce qui est plausible puisque les pages thématiques recensent toute la numérotation (N°01 à N°133).
+
+- **Reprise :** `01.jsonl` (24 mesures) était complet et valide, avec les 4 premiers documents de ma liste. J'ai continué avec les 26 autres fichiers `mesures/` (`02` à `06`), puis les 12 pages `themes-avecretailleau/` (`07` à `12`).
+- **Pages thématiques :** ce sont surtout des index. Pour chaque mesure listée que les autres fichiers ne couvrent pas, j'ai créé une ligne avec son titre comme citation. J'y ai ajouté le détail des FAQ, notamment les chiffres et modalités. Les mesures déjà extraites ont reçu la page thématique comme source supplémentaire. Cela concerne N°05 (fusionné avec N°121) et N°35 (fusionné avec N°16).
+- **Fiches du dossier `mesures/` :** `retablir-l-evaluation-qui-dit-la-verite-et-la-selection-au.md` contient en réalité la mesure N°20 (internats disciplinaires). `supprimer-l-ofb-et-accelerer-les-autorisations-sanitaires.md` contient la mesure N°49 (OFB), sans volet « autorisations sanitaires ».
+- **Lignes intitulées « intention » :** plusieurs mesures des pages thématiques n'ont qu'un titre, sans détail ni FAQ (par ex. N°18, N°53, N°100, N°114).
+- **Mesures déjà couvertes :** quelques mesures des pages thématiques (N°35, N°77, N°65) sont fusionnées avec des lignes déjà extraites. Les « Mesure citée » des FAQ sont parfois sans rapport avec la question posée. Je me suis fié au contenu des réponses et non à ces étiquettes.
+- **Doublons éventuels avec les autres parties :** les mesures des pages thématiques qui n'ont pas de fiche dans ma liste (par ex. N°47 à N°58, N°93 à N°106) seront probablement aussi extraites par les agents des parties 1 à 3, avec des fichiers sources différents. Les numéros officiels permettront de les fusionner.
+- **Rien d'illisible** dans les fichiers traités.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/4-droite/retailleau-les-republicains/p4: 227 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : immigration 31, ecole 24, agriculture-alimentation 23, logement 22, energie-climat 19, entreprises-industrie 17, numerique-ia 15, retraites 11, travail-salaires 10, institutions-democratie 10, famille-enfance 10, protection-sociale 9, finances-publiques-fiscalite 9, etat-services-publics 6, enseignement-superieur-recherche 3, egalite-droits-libertes 2, europe-international 2, transports 1, environnement-biodiversite 1, securite-justice 1, defense 1

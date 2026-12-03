@@ -1,0 +1,37 @@
+{
+ "unite": "asselineau-upr/defense",
+ "a_examiner": [
+  {
+   "ref": "defense/budget-defense",
+   "position": "Porter le budget de la défense à au moins 3 % du PIB en fin de quinquennat (contre 1,9 % en 2019) et supprimer les coûts de l'appartenance à l'OTAN (400 M€ d'économies)."
+  },
+  {
+   "ref": "defense/production-armement-souverain",
+   "position": "Doter la défense des techniques les plus modernes en revalorisant la filière française, tout en préservant la rusticité."
+  },
+  {
+   "ref": "defense/otan",
+   "position": "Engager le retrait de l'OTAN dès les premiers jours, supprimer ses coûts (400 M€), désengager les forces des interventions de l'OTAN."
+  },
+  {
+   "ref": "defense/posture-strategique",
+   "position": "Refonte complète du Livre blanc réaffirmant le rôle défensif des armées (« erga omnes », sans ennemi préétabli)."
+  },
+  {
+   "ref": "defense/condition-militaire",
+   "position": "Augmenter les soldes, valoriser l'uniforme, mettre fin à l'alignement sur le statut de salarié et favoriser la reconversion civile en fin de carrière."
+  },
+  {
+   "ref": "defense/format-armees-equipements",
+   "position": "Doter la défense des techniques d'armement les plus modernes tout en préservant la rusticité."
+  },
+  {
+   "ref": "defense/interventions-exterieures",
+   "position": "Désengager les forces des interventions de l'OTAN pour les concentrer sur l'indépendance nationale."
+  },
+  {
+   "ref": "defense/livre-blanc-lpm",
+   "position": "Refonte complète du Livre blanc de la défense, réaffirmant le rôle défensif des armées."
+  }
+ ]
+}

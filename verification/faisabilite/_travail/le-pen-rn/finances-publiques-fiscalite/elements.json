@@ -1,0 +1,137 @@
+{
+ "unite": "le-pen-rn/finances-publiques-fiscalite",
+ "a_examiner": [
+  {
+   "ref": "finances-publiques-fiscalite/sectoriel",
+   "position": "Supprimer le fonds vert hors inondations et feux (0,46 Md€) et le plan vélo, réserver les chèques apprentissage avant la licence (1,6 Md€), augmenter les frais des étudiants étrangers (1,1 Md€) et affecter la CVEC au budget général."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/aides-ent",
+   "position": "Élargir le suramortissement pour la robotisation aux ETI (+10 points) et acheter des golden shares dans ATOS, Arcelor et Opella (0,496 Md€)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/is",
+   "position": "Taxe de 33 % sur les profits exceptionnels, taxes sur rachats d'actions (8,4 Md€), superdividendes et réseau des géants du numérique, IS minimal mondial de 25 %, exonération d'IS 5 ans pour jeunes créateurs, ETI exemptées du super-IS."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cotis",
+   "position": "Exonération de la hausse de cotisations pendant 3 à 5 ans pour des augmentations de salaire de 10 %, suppression de la taxe sur les avantages sociaux (0,95 Md€) et de la hausse de taxe sur les ruptures conventionnelles."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cadre",
+   "position": "Commission d'audit des comptes de la Nation (programme 2024) et alignement de la nomenclature des comptes publics sur les partenaires européens, réduisant l'écart avec l'Allemagne de 1,1 point de PIB."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/effectifs",
+   "position": "Réduire fortement les agences et autorités (réinternalisation), baisser de 20 % leurs subventions (7,7 Md€), baisser le train de vie de l'État (0,513 Md€), supprimer les CESER et simplifier le millefeuille territorial."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ue",
+   "position": "Baisser la contribution de la France à l'UE (8,7 Md€) et plaider pour un taux minimal d'IS de 25 %."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/fortune",
+   "position": "Remplacer l'IFI par un impôt sur la fortune financière (4 Md€), excluant résidence principale, biens professionnels et œuvres d'art détenues depuis 10 ans."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/successions",
+   "position": "Supprimer les droits sur l'héritage direct des familles modestes et classes moyennes, donations exonérées jusqu'à 100 000 € par descendant tous les 10 ans, fin de la fiscalité sur transmissions de TPE/PME/ETI après 10 ans de détention."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/energie",
+   "position": "TVA réduite sur les énergies (10,96 Md€), fin des tarifs de rachat des énergies intermittentes (7,2 Md€), rebudgétisation des CEE (6 Md€), redevance d'accès au marché historique, niche biocarburant préservée."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/trajectoire",
+   "position": "Grand plan de réduction de la dépense publique pour ramener les prélèvements obligatoires de 46 à 40 % du PIB à moyen terme : un tiers des économies aux déficits, un tiers aux baisses d'impôts des ménages, un tiers aux entreprises."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ir",
+   "position": "Supprimer l'IR des moins de 30 ans, indexer barème et CSG sur l'inflation (1,9 Md€), supprimer l'impôt des médecins et infirmiers retraités reprenant du service, supprimer l'abattement forfaitaire retraités tout en gardant l'abattement de 10 %."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/local",
+   "position": "Baisser la DGF pour les régions et EPCI (5 Md€)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/banques",
+   "position": "Créer sous l'égide de la Caisse des Dépôts un fonds souverain flécher l'épargne vers les secteurs productifs, doté d'abord de biens nationaux, avec rendement minimum et garantie en capital."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/niches",
+   "position": "Supprimer la niche des journalistes et conseillers régionaux (0,1 Md€) mais préserver les niches sur frais de scolarité, ALD, biocarburant, médaille du travail et Madelin."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/fraude",
+   "position": "Ministère dédié à la lutte contre les fraudes, plan de lutte (3,5 Md€), accès des organismes sociaux aux fichiers, contrôle des bénéficiaires vivants."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/subventions",
+   "position": "Privatisation de l'audiovisuel public (programme 2024) ou baisse de sa dotation (0,154 Md€), baisse des subventions associatives hors intérêt général (3,2 Md€), suppression des aides à la presse (0,177 Md€) et de la taxe streaming."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/capital",
+   "position": "Créer une taxe sur les transactions financières intra-journalières (3 Md€)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/agri",
+   "position": "Supprimer la baisse des crédits de la mission Agriculture (0,5 Md€ en 2026)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/prestations",
+   "position": "Prestations non contributives conditionnées à cinq ans d'activité à temps plein (6,1 Md€), AME remplacée par une aide d'urgence vitale (1,3 Md€), fin du visa pour soins (1 Md€), contrôle des bénéficiaires vivants, dégel des prestations et indexation des retraites."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/tva",
+   "position": "TVA supprimée sur 100 produits de première nécessité (3,5 Md€), baisse sur les énergies (10,96 Md€), suppression de la taxe petit colis, contrôle de la baisse de TVA énergie."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ecotaxe",
+   "position": "Supprimer la hausse du malus auto, la hausse 2025 des taxes aériennes (0,72 Md€) et créer un crédit d'impôt péages pour transporteurs routiers (0,15 Md€)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/sante",
+   "position": "Remplacer l'AME par une aide d'urgence vitale (1,3 Md€), médicaments à l'unité (0,55 Md€), contrôle de l'ALD (0,45 Md€) ; supprimer la taxe vapotage et la taxe sur les OCAM."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/pme",
+   "position": "Exonérer d'impôt sur les sociétés pendant 5 ans les entreprises créées par un jeune de moins de 30 ans."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/sud",
+   "position": "Rationaliser l'aide publique au développement, pour 2,3 Md€ d'économies en 2026."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/logement",
+   "position": "Remplacer « Ma Primrenov » par « 100%Renov » (3,4 Md€ en 2026)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cir",
+   "position": "Pérenniser et simplifier le CIR et le crédit d'impôt innovation, en évitant le détournement par les entreprises qui délocalisent."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/impots-production",
+   "position": "Supprimer la CFE (8,8 Md€) et la CVAE (2,6 Md€), C3S supprimée dans des zones de revitalisation (4,8 Md€), impôts de production au niveau moyen européen."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/famille",
+   "position": "Part fiscale pleine dès le deuxième enfant (2,86 Md€), demi-part généralisée pour veufs et veuves (1 Md€) et prêt public à taux zéro converti en subvention au 3e enfant."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/dette",
+   "position": "Réformer la gestion des bons du Trésor à taux fixe et intérêt précompté (2,5 Md€ en 2026)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/bce",
+   "position": "Négocier un mandat de la BCE tourné vers l'emploi, la productivité et les projets de long terme, et améliorer l'efficience de ses outils pour les investissements structurants."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/outremer",
+   "position": "Pérenniser la défiscalisation évaluée tous les trois ans, annuler la réforme LODEOM (0,35 Md€), préserver les aides à l'investissement, augmenter la mission Outre-mer (0,7 Md€) et réformer l'octroi de mer."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/taxes-autres",
+   "position": "Créer un timbre sur les visas touristiques (0,8 Md€) et supprimer le visa pour soins (1 Md€)."
+  }
+ ]
+}

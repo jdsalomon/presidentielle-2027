@@ -1,0 +1,18 @@
+Je viens de terminer la vérification des 3 éléments et d'ajouter les incohérences. Le validateur final passe sans erreur. Il me reste à faire le bilan.
+
+**Verdicts** (fichiers `f01.jsonl` et `f02.jsonl`) :
+- **a001** : exact. La dette est passée de 112,6 % à 115,7 % du PIB en 2025 (Insee), et le PLF 2027 la prévoit à 119,3 % fin 2026. La charge d'intérêts augmente aussi. Le déficit a baissé en 2025, de 5,8 % à 5,1 %. « Capacité à décider » ne se mesure pas.
+- **a002** : invérifiable. Le schéma « étranglement, humiliation, purge » est une interprétation historique. Aucune donnée ne permet de dire que la France est « à l'étranglement ».
+- **082** : approximatif, calcul juste. Passer de 5,4 % (prévision 2026) à 2,5 % du PIB en 2032 représente environ 105 Md€. Depuis une trajectoire sans mesure supérieure à 6,5 %, l'écart dépasse 145 Md€. Ce calcul repose sur ma propre hypothèse de croissance nominale d'environ 3 % par an, qui n'est pas officielle. Reporterre rapporte pour le même candidat 90 Md€ et 2 % du PIB, ce qui ne correspond pas au programme publié. Je n'ai trouvé aucun chiffrage indépendant du programme.
+
+**Incohérences et omissions** :
+- Les « 150 Md€ d'économies » incluent apparemment le quart de l'effort attribué à la croissance. Ce quart n'est pas une économie de dépenses.
+- Le corpus ne donne aucun chiffrage par mesure, ni trajectoire annuelle, ni hypothèses de croissance. On ne peut donc pas vérifier que la somme des mesures atteint 150 Md€.
+
+Deux limites :
+- Le PDF de l'avis du HCFP n'a pas pu être lu, car le texte est compressé. Je me suis appuyé sur le rapport du Sénat pour les prévisions du PLF.
+- Les chiffres de charge d'intérêts (79,2 puis 91,2 Md€) viennent d'un résultat de recherche relayant le PLF. Je n'ai pas ouvert de page officielle qui les porte, donc ils n'apparaissent pas comme extraits dans les sources. L'extrait cité pour la charge d'intérêts ne confirme que la tendance à la hausse.
+
+TERMINÉ 3 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/philippe-horizons/finances-publiques-fiscalite: 3/3 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

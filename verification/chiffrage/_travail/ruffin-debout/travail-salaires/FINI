@@ -1,0 +1,43 @@
+Les 20 mesures sont chiffrées dans `e01.jsonl` et `e02.jsonl`, et la validation finale passe sans erreur. Beaucoup d'extraits ne sont pas recopiés mot pour mot depuis les pages (voir plus bas).
+
+**Les montants, en Md€ par an**
+
+| Mesure | Fourchette | Sens |
+|---|---|---|
+| 001 statut des essentiels | inestimable | |
+| 002 « broyeur-payeur » | 0,4–2,6 | recette |
+| 012 plan de formation national | 0,9–1,8 | coût |
+| 013 droit opposable au Bac | 0,4–1,2 | coût |
+| 017 intérim, inspecteurs | 0,03–0,08 | coût |
+| 021 SMIC à 1 600 € | 8–13 | coût |
+| 134 TZCLD généralisé | 1,3–7,9 | coût |
+| 135 communication métiers écologiques | 0,003–0,01 | coût |
+| 138 référents France Travail | 0,01–0,05 | coût |
+| 140 statut pour la reconstruction écologique | inestimable | |
+| 142 contrôles chaleur | 0,01–0,025 | coût |
+| 143 chômage technique canicule | 0,03–0,4 | coût |
+| 206 communication réparation et réemploi | 0,002–0,005 | coût |
+| 318 recentrer l'alternance | 0 | économie |
+| 319 doubler les PTP | 0,5–0,65 | coût |
+| 402 congé citoyen | 0,0006–0,004 | coût |
+| 455 garantie d'emploi civique | 2–6 | coût |
+| 469 stages alignés sur l'apprentissage | 0,05–0,2 | coût |
+| 470 contrôles sécurité des jeunes | 0,01–0,03 | coût |
+| 472 renfort des inspecteurs | 0,03–0,08 | coût |
+
+- **SMIC (021)** : j'ai mis à l'échelle le chiffrage de l'Institut Montaigne de 2024 (19 Md€ pour +14,4 %). Le Smic net actuel est de 1 477,93 €, donc la hausse nécessaire est de +8,3 %. Je lis « 1 600 € » comme un net mensuel. En brut, le coût serait quasi nul.
+- **Doublons déclarés** : 140 recouvre 001, 206 recouvre 135, et 142, 470 et 472 recouvrent 017. Ces cinq lignes ne doivent pas être additionnées aux lignes qu'elles recouvrent.
+- **318 (alternance)** : j'ai mis 0. Le candidat chiffre déjà 6 Md€ d'économie sur l'apprentissage du supérieur, et je n'ai trouvé aucune économie supplémentaire.
+- **Les deux « inestimable »** : 001 (le niveau du « revenu digne » et son financeur ne sont pas précisés) et 140 (périmètre des métiers inconnu).
+
+**Fragilités**
+- **Confiance** : elle est « faible » partout, sauf 319 (« moyenne »). Les effectifs de bénéficiaires, les durées et les parts de coût public sont des hypothèses écrites dans chaque ligne.
+- **Extraits non recopiés** : plusieurs extraits viennent de résumés de moteur de recherche, car certaines pages (PDF, CESE, Cour des comptes) n'ont pas pu être ouvertes.
+  - Le cas le plus faible est l'amendement II-CF1982, cité pour 50 000 € par ETP d'inspecteur (lignes 017, 138, 142, 470 et 472). Seul le titre de la page est recopié, et le chiffre de 25 M€ pour 500 ETP n'a pas été revérifié.
+  - Les autres extraits concernés sont ceux de la Cour des comptes (SIG, note sur l'apprentissage) et de la réponse ministérielle sur la Convention citoyenne.
+  - Le point est signalé dans les `hypotheses` de chaque ligne concernée.
+- **Taux de 75 % (143)** : il vient du chômage intempéries du BTP, sans source officielle revérifiée.
+
+TERMINÉ 20 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/ruffin-debout/travail-salaires: 20/20 mesures chiffrées, 0 erreur(s)

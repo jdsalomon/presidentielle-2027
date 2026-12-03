@@ -1,0 +1,21 @@
+Les 12 éléments sont vérifiés et le validateur final ne signale aucune erreur. Les fichiers sont dans `verification/faits/_travail/lisnard-nouvelle-energie/securite-justice/` : `f01.jsonl` (10 éléments), `f02.jsonl` (2 éléments) et `f03.jsonl` (2 omissions).
+
+Sur le fond :
+- **Invérifiables (6 éléments)** : a106, a110, a189, a242, a246 et c021. Pour a189, les ordres de grandeur sont compatibles avec le bilan 2025 du service statistique du ministère de l'Intérieur (SSMSI), mais je n'ai pas pu ouvrir les séries depuis 2017.
+- **Approximatifs (5 éléments)** :
+  - a190 : le 37 % vient bien de la Cour des comptes (2021), mais il ne concerne que la police nationale.
+  - a243 : les violences physiques augmentent de 5 % en 2025, ce qui est une hausse réelle mais pas une « explosion ».
+  - a244 : sur 2014-2024, la part de la sécurité monte et celle de la protection sociale baisse, à l'inverse de l'affirmation.
+  - a245 : la loi de 1941 est bien l'origine de la police d'État, mais les structures actuelles viennent aussi de réformes ultérieures.
+  - a247 : le 81 % est un sondage CSA de 2022 commandé par un think tank (80 % en 2025).
+- **Trompeur (1 élément)** : a248. Les 0,20 % du PIB et les chiffres sur les juges sont proches des données du Conseil de l'Europe (CEPEJ), mais « de loin le plus faible d'Europe » n'est pas démontré.
+
+Limites de la vérification :
+- Plusieurs pages officielles ont refusé l'accès (403 ou 429). Certaines données viennent donc de résumés de recherche et non de la page d'origine, ce que j'ai signalé dans les explications.
+- Je n'ai recopié des extraits que sur des pages ouvertes avec succès.
+
+Les deux omissions de `f03.jsonl` portent sur le plan de remise à niveau de la police, financé sans montant, et sur l'absence de financement pour la justice.
+
+TERMINÉ 12 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/lisnard-nouvelle-energie/securite-justice: 12/12 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

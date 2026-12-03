@@ -1,0 +1,24 @@
+Les 12 éléments du thème « santé » sont vérifiés et le validateur passe sans erreur.
+
+- **Faux (1)** : l'obésité des jeunes qui aurait doublé en dix ans (a032). Santé publique France constate une stabilité entre 2006 et 2015 chez les 6-17 ans, et la HAS donne 4 % d'obésité. Aucune donnée nationale postérieure à 2015 n'établit un doublement.
+- **Exacts (3)** : le Portugal et l'obésité infantile (a034), le coût des anticancéreux (a046) et la directive européenne de 2002 sur le bruit (c017).
+- **Approximatifs (7)** :
+  - a059 : 6,3 millions de personnes sans médecin traitant selon la Cour des comptes, contre « six millions ».
+  - a060 : le chiffre de 87 % est daté de 2023 dans la source retrouvée, pas de 2024.
+  - a061 : les délais médians sont d'environ un mois à un mois et demi, pas « plusieurs mois ».
+  - a062 : les fermetures de lits sont documentées, mais elles ralentissent.
+  - c015 : le protocole de Montréal vise les substances qui appauvrissent la couche d'ozone, pas les PFAS, et la durée de 5 à 10 ans vient du programme.
+  - c018 : le règlement européen s'applique seulement en cas de crise déclarée.
+  - c022 : les recommandations de la HAS sur les mineurs ne sont pas publiées, leur publication est prévue fin 2027.
+- **Invérifiable (1)** : la taxe sur les médicaments sous brevets (c019), faute d'un taux, d'une assiette ou d'un rendement chiffrés.
+- **Une omission** : l'extension de l'Ageps (c018) et le pôle européen de recherche (c019) n'ont pas de coût chiffré dans les passages examinés. Je n'ai pas trouvé d'autre incohérence interne.
+
+Quelques extraits sont plus faibles que ce que demandent les consignes :
+- Pour la directive de 2002 (c017) et le règlement de 2025 (c018), EUR-Lex n'a pas pu être ouvert. L'extrait recopié est l'intitulé du texte tel que listé par la recherche.
+- Pour les 87 % (a060), l'extrait vient de The Conversation, pas du texte gouvernemental d'origine.
+- Pour les lits fermés (a062), l'extrait vient d'un résumé de presse de l'étude de la DREES.
+- Pour les 6,3 millions (a059), je cite l'article d'UFC-Que Choisir qui reprend le rapport de la Cour des comptes.
+
+TERMINÉ 12 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/tondelier-les-ecologistes/sante: 12/12 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

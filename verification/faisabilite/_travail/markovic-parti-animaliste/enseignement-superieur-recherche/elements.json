@@ -1,0 +1,25 @@
+{
+ "unite": "markovic-parti-animaliste/enseignement-superieur-recherche",
+ "a_examiner": [
+  {
+   "ref": "enseignement-superieur-recherche/formation-sante",
+   "position": "Intégrer à la formation des professionnels de santé de la nutrition orientée vers le végétal (5 % des heures) et un module sur la santé globale."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/recherche-sante",
+   "position": "Appels à projets sur les maladies infectieuses émergentes (approche santé animale-environnement-humaine) et financement de la biosurveillance des métaux lourds dans l'alimentation."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/valorisation",
+   "position": "Déclaration obligatoire des liens d'intérêt entre chercheurs et groupes agroalimentaires."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/experimentation-animale",
+   "position": "Feuille de route européenne vers l'arrêt de l'usage scientifique des animaux, interdiction d'ici 2034 dans la législation chimique, fin dans les cursus supérieurs d'ici 2029, interdiction immédiate des primates, chiens et chats dans les expériences sévères ou modérées, 450 M€ de subventions pour les méthodes alternatives, transparence et comités d'éthique paritaires."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/recherche-agri-env",
+   "position": "Financer la recherche sur pratiques agricoles végétales vertueuses, protéines durables, culture biologique végétalienne, algues, mycoprotéines et fermentation de précision, ainsi que sur la faune sauvage, les coraux et les nuisances aux animaux."
+  }
+ ]
+}

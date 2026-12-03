@@ -1,0 +1,15 @@
+Les six éléments sont vérifiés et la validation finale passe sans erreur. Les fichiers sont `f01.jsonl` (les six éléments) et `f02.jsonl` (une incohérence), dans `verification/faits/_travail/legendre-a-nous-maintenant/ecole/`.
+
+- **a017 (aucun frais d'éducation, unique au monde) : faux.** La France fait payer des droits d'inscription à l'université : 178 € en licence et 254 € en master en 2025-2026, selon le Sénat. En Allemagne, Eurydice indique qu'il n'y a aucun frais de scolarité dans les cycles 1 et 2, dans aucun Land.
+- **a078 (1,2 million de personnes, dont 820 000 enseignants) : approximatif.** Le total de 1,2 million est conforme (Sénat, rentrée 2024). Les enseignants sont environ 853 000 (public et privé), contre 820 000 annoncés, et les autres personnels environ 350 000, contre 380 000. Je n'ai pas pu lire le Panorama DEPP, donc cette répartition est déduite par différence.
+- **a079 (coût global de 65 Md€) : sous-estime.** 65 Md€ correspond à la mission « Enseignement scolaire » hors pensions : 64,49 Md€ dans le PLF 2026. La dépense intérieure d'éducation, tous niveaux et tous financeurs, est de 197,1 Md€ en 2024.
+- **a080 (24ᵉ place) : approximatif.** Dans PISA 2022, la France est 26ᵉ en mathématiques, 28ᵉ en lecture et 26ᵉ en sciences. Je n'ai pas pu ouvrir l'OCDE, donc l'extrait vient de Telos.
+- **a081 (bac réussi par 96 % des élèves) : approximatif.** Les 96 % correspondent au seul bac général (96,2 %). Tous baccalauréats confondus, le taux définitif est de 91,6 % en 2025. Je voulais conclure « trompeur », mais cela exige une source officielle. Les pages DEPP renvoyaient une erreur 403 ou un PDF illisible, et le chiffre vient d'une dépêche AEF, d'où « approximatif ».
+- **a082 (pas besoin de 15 ans pour apprendre à lire et à écrire) : invérifiable.** C'est un jugement pédagogique. Aucune donnée officielle ne mesure la durée nécessaire.
+- **Incohérence (a017 et a079) :** le document décrit une gratuité « de la maternelle à l'Université », mais chiffre le coût à 65 Md€, un montant qui n'inclut pas l'enseignement supérieur.
+
+TERMINÉ 6 éléments vérifiés, 1 incohérences
+
+Sources : [Sénat, PLF 2026 enseignement supérieur](https://www.senat.fr/rap/l25-139-323/l25-139-32317.html), [Sénat, PLF 2026 enseignement scolaire](https://www.senat.fr/rap/l25-139-313/l25-139-313_mono.html), [Eurydice, Allemagne](https://eurydice.eacea.ec.europa.eu/countries/germany/national-student-fee), [Insee, dépenses d'éducation](https://www.insee.fr/fr/statistiques/8612572?sommaire=8612596), [Telos, PISA 2022](https://www.telos-eu.com/fr/societe/pisa-2022-ou-en-est-la-france.html), [AEF info, bac 2025](https://www.aefinfo.fr/depeche/746433-une-legere-hausse-de-la-reussite-au-baccalaureat-2025-une-quasi-stabilite-pour-le-dnb-resultats-definitifs-depp)
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/legendre-a-nous-maintenant/ecole: 6/6 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

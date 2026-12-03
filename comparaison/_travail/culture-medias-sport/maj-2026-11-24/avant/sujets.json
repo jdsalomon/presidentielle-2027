@@ -1,0 +1,1013 @@
+{
+ "theme": "culture-medias-sport",
+ "mesures_lues": 537,
+ "ecartees": [
+  "melenchon-lfi-024",
+  "melenchon-lfi-069",
+  "melenchon-lfi-1223",
+  "melenchon-lfi-626",
+  "melenchon-lfi-718",
+  "ruffin-debout-063",
+  "ruffin-debout-074",
+  "ruffin-debout-093",
+  "ruffin-debout-135",
+  "ruffin-debout-206",
+  "ruffin-debout-387",
+  "tondelier-les-ecologistes-564",
+  "tondelier-les-ecologistes-746",
+  "tondelier-les-ecologistes-848",
+  "attal-renaissance-069",
+  "retailleau-les-republicains-209",
+  "retailleau-les-republicains-443",
+  "branco-les-ruches-065",
+  "branco-les-ruches-418"
+ ],
+ "sujets": [
+  {
+   "slug": "fin-culture",
+   "question": "Quel niveau et quel mode de financement public pour la culture et la création ?",
+   "description": "Budget global de la culture, pérennité des subventions, soutien à la création indépendante, commandes publiques.",
+   "mesures": [
+    "melenchon-lfi-596",
+    "melenchon-lfi-599",
+    "melenchon-lfi-607",
+    "batho-generation-ecologie-007",
+    "roussel-pcf-094",
+    "ruffin-debout-102",
+    "tondelier-les-ecologistes-357",
+    "becht-sans-etiquette-294",
+    "dupont-aignan-debout-la-france-070",
+    "retailleau-les-republicains-013",
+    "philippot-les-patriotes-154",
+    "branco-les-ruches-643",
+    "branco-les-ruches-649",
+    "branco-les-ruches-651",
+    "branco-les-ruches-653",
+    "lassalle-resistons-075",
+    "lassalle-resistons-081"
+   ]
+  },
+  {
+   "slug": "territoires-culture",
+   "question": "Comment répartir l'offre culturelle sur le territoire et entre État et collectivités ?",
+   "description": "Équipements de proximité, itinérance, rééquilibrage hors de Paris, compétences culturelles des collectivités, DRAC.",
+   "mesures": [
+    "melenchon-lfi-1034",
+    "melenchon-lfi-1126",
+    "melenchon-lfi-1127",
+    "melenchon-lfi-598",
+    "melenchon-lfi-881",
+    "glucksmann-place-publique-ps-273",
+    "ruffin-debout-097",
+    "tondelier-les-ecologistes-347",
+    "tondelier-les-ecologistes-348",
+    "tondelier-les-ecologistes-357",
+    "tondelier-les-ecologistes-358",
+    "tondelier-les-ecologistes-359",
+    "becht-sans-etiquette-239",
+    "becht-sans-etiquette-295",
+    "becht-sans-etiquette-297",
+    "asselineau-upr-064",
+    "branco-les-ruches-649",
+    "branco-les-ruches-652"
+   ]
+  },
+  {
+   "slug": "tarifs-culture",
+   "question": "Faut-il étendre la gratuité ou encadrer les tarifs d'accès aux lieux culturels ?",
+   "description": "Gratuité des musées et bibliothèques, tarification abordable, prêt de matériel, prix des biens culturels.",
+   "mesures": [
+    "melenchon-lfi-600",
+    "glucksmann-place-publique-ps-252",
+    "ruffin-debout-101",
+    "tondelier-les-ecologistes-156",
+    "tondelier-les-ecologistes-346",
+    "lassalle-resistons-077",
+    "tinland-republique-citoyenne-330"
+   ]
+  },
+  {
+   "slug": "pass-culture",
+   "question": "Que faire du Pass Culture ?",
+   "description": "Maintien, suppression, réorientation vers le collectif ou élargissement du dispositif.",
+   "mesures": [
+    "melenchon-lfi-623",
+    "glucksmann-place-publique-ps-276",
+    "ruffin-debout-098",
+    "ruffin-debout-099",
+    "ruffin-debout-100",
+    "tondelier-les-ecologistes-346",
+    "retailleau-les-republicains-013",
+    "branco-les-ruches-645"
+   ]
+  },
+  {
+   "slug": "edu-artistique",
+   "question": "Quelle place pour l'éducation et l'enseignement artistiques et culturels ?",
+   "description": "EAC à l'école, conservatoires, écoles supérieures d'art, pratiques artistiques scolaires et périscolaires.",
+   "mesures": [
+    "melenchon-lfi-622",
+    "melenchon-lfi-623",
+    "melenchon-lfi-627",
+    "melenchon-lfi-628",
+    "batho-generation-ecologie-003",
+    "glucksmann-place-publique-ps-268",
+    "glucksmann-place-publique-ps-274",
+    "glucksmann-place-publique-ps-275",
+    "glucksmann-place-publique-ps-276",
+    "ruffin-debout-103",
+    "ruffin-debout-104",
+    "ruffin-debout-372",
+    "ruffin-debout-379",
+    "tondelier-les-ecologistes-282",
+    "tondelier-les-ecologistes-352",
+    "tondelier-les-ecologistes-353",
+    "tondelier-les-ecologistes-354",
+    "becht-sans-etiquette-311",
+    "becht-sans-etiquette-312",
+    "becht-sans-etiquette-313",
+    "lisnard-nouvelle-energie-116",
+    "retailleau-les-republicains-428",
+    "philippot-les-patriotes-151",
+    "philippot-les-patriotes-158",
+    "branco-les-ruches-437",
+    "branco-les-ruches-460",
+    "branco-les-ruches-522",
+    "branco-les-ruches-654",
+    "tinland-republique-citoyenne-330"
+   ]
+  },
+  {
+   "slug": "patrimoine",
+   "question": "Quels moyens pour protéger, restaurer et valoriser le patrimoine bâti ?",
+   "description": "Financement de la restauration, petit patrimoine, monuments historiques, mécénat patrimonial, règles des ABF.",
+   "mesures": [
+    "melenchon-lfi-1128",
+    "tondelier-les-ecologistes-349",
+    "tondelier-les-ecologistes-350",
+    "tondelier-les-ecologistes-351",
+    "attal-renaissance-095",
+    "becht-sans-etiquette-296",
+    "dupont-aignan-debout-la-france-079",
+    "dupont-aignan-debout-la-france-080",
+    "lisnard-nouvelle-energie-245",
+    "le-pen-rn-059",
+    "philippot-les-patriotes-154",
+    "philippot-les-patriotes-155",
+    "asselineau-upr-061",
+    "asselineau-upr-062",
+    "asselineau-upr-063",
+    "branco-les-ruches-657"
+   ]
+  },
+  {
+   "slug": "grands-projets",
+   "question": "Quels nouveaux grands équipements, musées ou projets mémoriels créer ?",
+   "description": "Création de musées, cités, centres nationaux et projets culturels emblématiques.",
+   "mesures": [
+    "tondelier-les-ecologistes-784",
+    "becht-sans-etiquette-221",
+    "becht-sans-etiquette-298",
+    "becht-sans-etiquette-330",
+    "becht-sans-etiquette-331",
+    "asselineau-upr-065",
+    "branco-les-ruches-655",
+    "lassalle-resistons-153"
+   ]
+  },
+  {
+   "slug": "metiers-art",
+   "question": "Comment soutenir les métiers d'art ?",
+   "description": "Protection, valorisation et promotion des savoir-faire des métiers d'art.",
+   "mesures": [
+    "ruffin-debout-096",
+    "becht-sans-etiquette-251",
+    "becht-sans-etiquette-315"
+   ]
+  },
+  {
+   "slug": "statut-artistes",
+   "question": "Quel statut social pour les artistes, auteurs et intermittents du spectacle ?",
+   "description": "Régime des intermittents, continuité de revenus des artistes-auteurs, indemnisation chômage.",
+   "mesures": [
+    "melenchon-lfi-320",
+    "melenchon-lfi-608",
+    "melenchon-lfi-609",
+    "glucksmann-place-publique-ps-280",
+    "roussel-pcf-132",
+    "tondelier-les-ecologistes-342",
+    "asselineau-upr-066",
+    "branco-les-ruches-634",
+    "lassalle-resistons-079"
+   ]
+  },
+  {
+   "slug": "ia-droit-auteur",
+   "question": "Comment protéger le droit d'auteur et les créateurs, notamment face à l'IA ?",
+   "description": "Rémunération des œuvres utilisées par l'IA, marquage des contenus, réforme du droit d'auteur.",
+   "mesures": [
+    "melenchon-lfi-610",
+    "melenchon-lfi-770",
+    "batho-generation-ecologie-006",
+    "glucksmann-place-publique-ps-281",
+    "tondelier-les-ecologistes-249",
+    "tondelier-les-ecologistes-369",
+    "becht-sans-etiquette-304",
+    "dupont-aignan-debout-la-france-214",
+    "branco-les-ruches-646",
+    "branco-les-ruches-647"
+   ]
+  },
+  {
+   "slug": "fiscalite-culture",
+   "question": "Quelle fiscalité et quel mécénat pour la culture ?",
+   "description": "Niches fiscales du mécénat, TVA, redistribution des profits du secteur culturel.",
+   "mesures": [
+    "melenchon-lfi-605",
+    "melenchon-lfi-607",
+    "glucksmann-place-publique-ps-282",
+    "mikolajczak-equinoxe-054",
+    "philippot-les-patriotes-156",
+    "branco-les-ruches-644"
+   ]
+  },
+  {
+   "slug": "cinema-streaming-musique",
+   "question": "Comment soutenir et réguler le cinéma, la musique et les plateformes de diffusion ?",
+   "description": "CNC, chronologie des médias, quotas, taxes sur le streaming, obligations de diffusion.",
+   "mesures": [
+    "melenchon-lfi-601",
+    "tondelier-les-ecologistes-363",
+    "tondelier-les-ecologistes-364",
+    "tondelier-les-ecologistes-370",
+    "becht-sans-etiquette-301",
+    "retailleau-les-republicains-129",
+    "le-pen-rn-177",
+    "asselineau-upr-067",
+    "branco-les-ruches-636",
+    "branco-les-ruches-638",
+    "branco-les-ruches-639",
+    "branco-les-ruches-646",
+    "branco-les-ruches-647",
+    "collovati-le-peuple-francais-039"
+   ]
+  },
+  {
+   "slug": "livre",
+   "question": "Quelle politique pour le livre et l'édition ?",
+   "description": "Prix unique, libraires, édition indépendante, fêtes et soutien au livre.",
+   "mesures": [
+    "melenchon-lfi-602",
+    "tondelier-les-ecologistes-362",
+    "becht-sans-etiquette-306",
+    "becht-sans-etiquette-307",
+    "becht-sans-etiquette-308",
+    "branco-les-ruches-648"
+   ]
+  },
+  {
+   "slug": "jeu-video",
+   "question": "Quelle politique pour le jeu vidéo ?",
+   "description": "Soutien à la filière, droits des joueurs, régulation des pratiques commerciales et du travail.",
+   "mesures": [
+    "melenchon-lfi-603",
+    "melenchon-lfi-604",
+    "tondelier-les-ecologistes-365",
+    "tondelier-les-ecologistes-366",
+    "tondelier-les-ecologistes-367",
+    "tondelier-les-ecologistes-368",
+    "becht-sans-etiquette-300"
+   ]
+  },
+  {
+   "slug": "diplo-culturelle",
+   "question": "Quelle diplomatie culturelle et d'influence extérieure ?",
+   "description": "Instituts français, Alliances, médias internationaux, chaînes et partenariats culturels extérieurs.",
+   "mesures": [
+    "melenchon-lfi-1019",
+    "melenchon-lfi-1035",
+    "glucksmann-place-publique-ps-277",
+    "becht-sans-etiquette-300",
+    "becht-sans-etiquette-308",
+    "becht-sans-etiquette-309",
+    "becht-sans-etiquette-332",
+    "dupont-aignan-debout-la-france-152",
+    "branco-les-ruches-642"
+   ]
+  },
+  {
+   "slug": "europe-culture",
+   "question": "Quelle protection de la culture au niveau européen et international ?",
+   "description": "Exception culturelle, libre-échange, Europe Créative, défense de la souveraineté culturelle.",
+   "mesures": [
+    "glucksmann-place-publique-ps-283",
+    "glucksmann-place-publique-ps-284",
+    "glucksmann-place-publique-ps-285",
+    "dupont-aignan-debout-la-france-153",
+    "philippot-les-patriotes-159"
+   ]
+  },
+  {
+   "slug": "francophonie",
+   "question": "Quelle politique de la francophonie ?",
+   "description": "Institutions francophones, médias, académie, parlement, priorités de coopération.",
+   "mesures": [
+    "melenchon-lfi-1025",
+    "melenchon-lfi-1026",
+    "melenchon-lfi-1027",
+    "melenchon-lfi-1030",
+    "melenchon-lfi-1034",
+    "tondelier-les-ecologistes-889",
+    "becht-sans-etiquette-317",
+    "dupont-aignan-debout-la-france-069",
+    "dupont-aignan-debout-la-france-145",
+    "dupont-aignan-debout-la-france-151",
+    "le-pen-rn-058",
+    "asselineau-upr-212",
+    "asselineau-upr-213",
+    "branco-les-ruches-005",
+    "branco-les-ruches-226"
+   ]
+  },
+  {
+   "slug": "langue-francaise",
+   "question": "Comment protéger et promouvoir l'usage de la langue française ?",
+   "description": "Lois linguistiques, usage dans les institutions, l'enseignement supérieur, la recherche et l'administration.",
+   "mesures": [
+    "melenchon-lfi-1025",
+    "becht-sans-etiquette-316",
+    "becht-sans-etiquette-320",
+    "dupont-aignan-debout-la-france-152",
+    "dupont-aignan-debout-la-france-154",
+    "dupont-aignan-debout-la-france-155",
+    "dupont-aignan-debout-la-france-156",
+    "dupont-aignan-debout-la-france-157",
+    "dupont-aignan-debout-la-france-158",
+    "dupont-aignan-debout-la-france-159",
+    "dupont-aignan-debout-la-france-160",
+    "dupont-aignan-debout-la-france-214",
+    "asselineau-upr-075",
+    "branco-les-ruches-422"
+   ]
+  },
+  {
+   "slug": "langues-regionales",
+   "question": "Quelle place pour les langues régionales et ultramarines ?",
+   "description": "Enseignement, reconnaissance, charte européenne, co-officialité, cultures d'Outre-mer.",
+   "mesures": [
+    "melenchon-lfi-906",
+    "tondelier-les-ecologistes-360",
+    "tondelier-les-ecologistes-361",
+    "tondelier-les-ecologistes-631",
+    "becht-sans-etiquette-318",
+    "lassalle-resistons-045",
+    "tinland-republique-citoyenne-239",
+    "tinland-republique-citoyenne-271",
+    "tinland-republique-citoyenne-274",
+    "tinland-republique-citoyenne-277"
+   ]
+  },
+  {
+   "slug": "memoire-histoire",
+   "question": "Quelle politique de mémoire, de commémoration et de restitution ?",
+   "description": "Reconnaissance de crimes et génocides, archives, colonisation, restitutions de biens culturels.",
+   "mesures": [
+    "melenchon-lfi-464",
+    "melenchon-lfi-466",
+    "melenchon-lfi-467",
+    "melenchon-lfi-468",
+    "melenchon-lfi-469",
+    "melenchon-lfi-906",
+    "glucksmann-place-publique-ps-278",
+    "glucksmann-place-publique-ps-279",
+    "tondelier-les-ecologistes-603",
+    "tondelier-les-ecologistes-631",
+    "tondelier-les-ecologistes-784",
+    "tondelier-les-ecologistes-879",
+    "tondelier-les-ecologistes-880",
+    "tondelier-les-ecologistes-881",
+    "tondelier-les-ecologistes-882",
+    "branco-les-ruches-726",
+    "tinland-republique-citoyenne-239"
+   ]
+  },
+  {
+   "slug": "fetes-distinctions",
+   "question": "Quelles fêtes, commémorations et distinctions nationales instituer ?",
+   "description": "Jours fériés, fêtes nationales, ordres et décorations, cérémonies.",
+   "mesures": [
+    "melenchon-lfi-1129",
+    "melenchon-lfi-464",
+    "becht-sans-etiquette-286",
+    "becht-sans-etiquette-287",
+    "becht-sans-etiquette-299",
+    "becht-sans-etiquette-307",
+    "branco-les-ruches-034",
+    "collovati-le-peuple-francais-036",
+    "lassalle-resistons-082"
+   ]
+  },
+  {
+   "slug": "audiovisuel-financement",
+   "question": "Quel avenir pour le financement et le périmètre de l'audiovisuel public ?",
+   "description": "Privatisation, dotation, redevance, missions, publicité et production.",
+   "mesures": [
+    "melenchon-lfi-601",
+    "melenchon-lfi-809",
+    "glucksmann-place-publique-ps-173",
+    "tondelier-les-ecologistes-743",
+    "becht-sans-etiquette-302",
+    "retailleau-les-republicains-013",
+    "le-pen-rn-051",
+    "le-pen-rn-155",
+    "zemmour-reconquete-021",
+    "branco-les-ruches-627",
+    "branco-les-ruches-628",
+    "branco-les-ruches-640",
+    "branco-les-ruches-641",
+    "tinland-republique-citoyenne-104",
+    "tinland-republique-citoyenne-266"
+   ]
+  },
+  {
+   "slug": "audiovisuel-gouvernance",
+   "question": "Quelle gouvernance et quelle indépendance pour l'audiovisuel public ?",
+   "description": "Nomination des dirigeants, droits des usagers, holding, pluralisme.",
+   "mesures": [
+    "melenchon-lfi-813",
+    "melenchon-lfi-815",
+    "tondelier-les-ecologistes-667",
+    "tondelier-les-ecologistes-741",
+    "tondelier-les-ecologistes-743",
+    "tondelier-les-ecologistes-744"
+   ]
+  },
+  {
+   "slug": "concentration-medias",
+   "question": "Comment limiter la concentration et la propriété des médias ?",
+   "description": "Lois anti-concentration, transparence de l'actionnariat, expropriation, contrôle des investissements étrangers.",
+   "mesures": [
+    "melenchon-lfi-597",
+    "melenchon-lfi-807",
+    "melenchon-lfi-808",
+    "glucksmann-place-publique-ps-175",
+    "mikolajczak-equinoxe-162",
+    "roussel-pcf-065",
+    "tondelier-les-ecologistes-340",
+    "tondelier-les-ecologistes-341",
+    "tondelier-les-ecologistes-740",
+    "tondelier-les-ecologistes-801",
+    "becht-sans-etiquette-305",
+    "asselineau-upr-100",
+    "branco-les-ruches-019",
+    "branco-les-ruches-052",
+    "branco-les-ruches-629"
+   ]
+  },
+  {
+   "slug": "aides-presse",
+   "question": "Quelles aides publiques et quel financement pour la presse ?",
+   "description": "Maintien, suppression, refonte des aides, taxes sur les plateformes, droits voisins.",
+   "mesures": [
+    "melenchon-lfi-814",
+    "glucksmann-place-publique-ps-173",
+    "tondelier-les-ecologistes-748",
+    "tondelier-les-ecologistes-749",
+    "tondelier-les-ecologistes-750",
+    "becht-sans-etiquette-303",
+    "le-pen-rn-156",
+    "le-pen-rn-161",
+    "zemmour-reconquete-023",
+    "branco-les-ruches-627",
+    "branco-les-ruches-630",
+    "branco-les-ruches-631",
+    "collovati-le-peuple-francais-081",
+    "lassalle-resistons-081",
+    "tinland-republique-citoyenne-104"
+   ]
+  },
+  {
+   "slug": "arcom",
+   "question": "Quel rôle et quels pouvoirs pour l'Arcom ?",
+   "description": "Maintien, suppression ou refonte du régulateur, sanctions, attribution des fréquences.",
+   "mesures": [
+    "melenchon-lfi-456",
+    "melenchon-lfi-816",
+    "glucksmann-place-publique-ps-317",
+    "tondelier-les-ecologistes-568",
+    "tondelier-les-ecologistes-745",
+    "becht-sans-etiquette-276",
+    "philippot-les-patriotes-096",
+    "zemmour-reconquete-012",
+    "branco-les-ruches-635",
+    "branco-les-ruches-636",
+    "branco-les-ruches-637",
+    "branco-les-ruches-638",
+    "branco-les-ruches-644",
+    "mlekuz-trajectoire-039",
+    "tinland-republique-citoyenne-262"
+   ]
+  },
+  {
+   "slug": "journalistes",
+   "question": "Comment garantir l'indépendance et la liberté des journalistes ?",
+   "description": "Statut des rédactions, procédures bâillons, protection, clause de conscience, droit de la presse.",
+   "mesures": [
+    "melenchon-lfi-810",
+    "melenchon-lfi-811",
+    "melenchon-lfi-818",
+    "melenchon-lfi-819",
+    "roussel-pcf-065",
+    "ruffin-debout-070",
+    "tondelier-les-ecologistes-341",
+    "tondelier-les-ecologistes-667",
+    "tondelier-les-ecologistes-742",
+    "tondelier-les-ecologistes-747",
+    "lisnard-nouvelle-energie-192",
+    "asselineau-upr-100",
+    "branco-les-ruches-158",
+    "branco-les-ruches-159",
+    "branco-les-ruches-180",
+    "branco-les-ruches-632",
+    "branco-les-ruches-633",
+    "tinland-republique-citoyenne-260"
+   ]
+  },
+  {
+   "slug": "desinformation",
+   "question": "Comment lutter contre la désinformation et réguler les plateformes d'information ?",
+   "description": "Délit de désinformation, responsabilité des plateformes, vérification, ingérences.",
+   "mesures": [
+    "melenchon-lfi-456",
+    "melenchon-lfi-812",
+    "glucksmann-place-publique-ps-174",
+    "tondelier-les-ecologistes-247",
+    "tondelier-les-ecologistes-751",
+    "becht-sans-etiquette-275",
+    "tinland-republique-citoyenne-294"
+   ]
+  },
+  {
+   "slug": "sondages-campagne",
+   "question": "Comment encadrer les sondages et le temps de parole en campagne ?",
+   "description": "Régulation des instituts de sondage, interdictions, égalité de temps de parole.",
+   "mesures": [
+    "melenchon-lfi-820",
+    "tondelier-les-ecologistes-752",
+    "branco-les-ruches-037",
+    "branco-les-ruches-073"
+   ]
+  },
+  {
+   "slug": "publicite",
+   "question": "Faut-il restreindre la publicité, et sur quels produits ou supports ?",
+   "description": "Publicité extérieure, produits polluants, alimentaires, enfants, tabac, paris, télévision.",
+   "mesures": [
+    "melenchon-lfi-193",
+    "melenchon-lfi-194",
+    "melenchon-lfi-195",
+    "melenchon-lfi-196",
+    "melenchon-lfi-620",
+    "melenchon-lfi-655",
+    "batho-generation-ecologie-005",
+    "batho-generation-ecologie-014",
+    "mikolajczak-equinoxe-052",
+    "mikolajczak-equinoxe-202",
+    "tondelier-les-ecologistes-223",
+    "tondelier-les-ecologistes-255",
+    "branco-les-ruches-620",
+    "branco-les-ruches-621",
+    "branco-les-ruches-641",
+    "branco-les-ruches-705",
+    "collovati-le-peuple-francais-039",
+    "tinland-republique-citoyenne-152",
+    "tinland-republique-citoyenne-336"
+   ]
+  },
+  {
+   "slug": "education-medias",
+   "question": "Quelle éducation aux médias et à l'information ?",
+   "description": "Enseignement des médias, esprit critique, éducation aux images et au numérique.",
+   "mesures": [
+    "melenchon-lfi-623",
+    "glucksmann-place-publique-ps-272",
+    "tondelier-les-ecologistes-657",
+    "tondelier-les-ecologistes-751",
+    "tinland-republique-citoyenne-294",
+    "tinland-republique-citoyenne-296"
+   ]
+  },
+  {
+   "slug": "medias-locaux",
+   "question": "Comment soutenir les médias locaux, associatifs et ultramarins ?",
+   "description": "Fréquences, fonds radiophonique, déserts informationnels, information d'Outre-mer.",
+   "mesures": [
+    "melenchon-lfi-816",
+    "melenchon-lfi-817",
+    "tondelier-les-ecologistes-476",
+    "tondelier-les-ecologistes-741",
+    "tondelier-les-ecologistes-748",
+    "asselineau-upr-160"
+   ]
+  },
+  {
+   "slug": "sport-acces",
+   "question": "Comment faciliter l'accès financier à la pratique sportive ?",
+   "description": "Pass'Sport, gratuité, aide aux licences, pass pour seniors et salariés.",
+   "mesures": [
+    "melenchon-lfi-611",
+    "glucksmann-place-publique-ps-291",
+    "ruffin-debout-083",
+    "tondelier-les-ecologistes-371",
+    "tondelier-les-ecologistes-387",
+    "tondelier-les-ecologistes-507",
+    "tondelier-les-ecologistes-607",
+    "dupont-aignan-debout-la-france-076",
+    "dupont-aignan-debout-la-france-083",
+    "rohou-mei-010",
+    "tinland-republique-citoyenne-329"
+   ]
+  },
+  {
+   "slug": "equipements-sportifs",
+   "question": "Quel plan pour construire et rénover les équipements sportifs ?",
+   "description": "Piscines, équipements de proximité, accessibilité, investissements et ouverture des installations.",
+   "mesures": [
+    "melenchon-lfi-537",
+    "melenchon-lfi-616",
+    "melenchon-lfi-618",
+    "tondelier-les-ecologistes-373",
+    "tondelier-les-ecologistes-385",
+    "becht-sans-etiquette-248",
+    "becht-sans-etiquette-323",
+    "philippe-horizons-242",
+    "dupont-aignan-debout-la-france-083",
+    "asselineau-upr-135",
+    "branco-les-ruches-523"
+   ]
+  },
+  {
+   "slug": "sport-ecole",
+   "question": "Quelle place pour le sport à l'école ?",
+   "description": "Heures d'EPS, natation, clubs scolaires, activités périscolaires, rythmes.",
+   "mesures": [
+    "melenchon-lfi-622",
+    "melenchon-lfi-624",
+    "melenchon-lfi-625",
+    "ruffin-debout-372",
+    "tondelier-les-ecologistes-283",
+    "tondelier-les-ecologistes-474",
+    "becht-sans-etiquette-324",
+    "philippe-horizons-243",
+    "asselineau-upr-135",
+    "branco-les-ruches-456",
+    "branco-les-ruches-460",
+    "branco-les-ruches-522",
+    "collovati-le-peuple-francais-067",
+    "collovati-le-peuple-francais-068",
+    "collovati-le-peuple-francais-069",
+    "lassalle-resistons-109",
+    "legendre-a-nous-maintenant-080",
+    "tinland-republique-citoyenne-329"
+   ]
+  },
+  {
+   "slug": "sport-sante",
+   "question": "Quel rôle du sport dans la santé et la prévention ?",
+   "description": "Sport sur ordonnance, activité physique adaptée, seniors, certificat médical.",
+   "mesures": [
+    "glucksmann-place-publique-ps-292",
+    "mikolajczak-equinoxe-208",
+    "mikolajczak-equinoxe-225",
+    "tondelier-les-ecologistes-410",
+    "becht-sans-etiquette-111",
+    "lisnard-nouvelle-energie-275",
+    "markovic-parti-animaliste-102",
+    "villepin-la-france-humaniste-NON-DECLARE-042"
+   ]
+  },
+  {
+   "slug": "financement-sport-amateur",
+   "question": "Comment financer le sport amateur et les clubs ?",
+   "description": "Taxes sur retransmissions et transferts, dotations aux clubs, moyens de la politique sportive.",
+   "mesures": [
+    "melenchon-lfi-612",
+    "melenchon-lfi-617",
+    "glucksmann-place-publique-ps-294",
+    "tondelier-les-ecologistes-372",
+    "becht-sans-etiquette-322"
+   ]
+  },
+  {
+   "slug": "sport-pro",
+   "question": "Comment réguler le sport professionnel et ses fédérations ?",
+   "description": "Multipropriété, investisseurs étrangers, gouvernance, supporters, paris, dopage, statut des sportifs.",
+   "mesures": [
+    "melenchon-lfi-613",
+    "melenchon-lfi-614",
+    "melenchon-lfi-619",
+    "melenchon-lfi-620",
+    "glucksmann-place-publique-ps-295",
+    "tondelier-les-ecologistes-376",
+    "tondelier-les-ecologistes-378",
+    "tondelier-les-ecologistes-379",
+    "tondelier-les-ecologistes-380",
+    "asselineau-upr-136",
+    "branco-les-ruches-519",
+    "branco-les-ruches-520",
+    "branco-les-ruches-521",
+    "collovati-le-peuple-francais-099"
+   ]
+  },
+  {
+   "slug": "sport-egalite",
+   "question": "Comment promouvoir l'égalité, l'inclusion et lutter contre les violences dans le sport ?",
+   "description": "Sport féminin, handisport, discriminations, violences, diffusion télévisée.",
+   "mesures": [
+    "melenchon-lfi-615",
+    "melenchon-lfi-616",
+    "melenchon-lfi-621",
+    "glucksmann-place-publique-ps-291",
+    "glucksmann-place-publique-ps-293",
+    "tondelier-les-ecologistes-382",
+    "tondelier-les-ecologistes-383",
+    "tondelier-les-ecologistes-384",
+    "tondelier-les-ecologistes-385",
+    "tondelier-les-ecologistes-386",
+    "tondelier-les-ecologistes-532",
+    "tondelier-les-ecologistes-575",
+    "becht-sans-etiquette-285"
+   ]
+  },
+  {
+   "slug": "sport-grands-evenements",
+   "question": "Quelle politique pour le haut niveau et les grands événements sportifs ?",
+   "description": "Objectifs olympiques, candidatures, impact environnemental, fêtes du sport.",
+   "mesures": [
+    "tondelier-les-ecologistes-374",
+    "tondelier-les-ecologistes-381",
+    "becht-sans-etiquette-321",
+    "becht-sans-etiquette-325",
+    "lassalle-resistons-082"
+   ]
+  },
+  {
+   "slug": "vie-associative",
+   "question": "Quel soutien à la vie associative, au bénévolat et à l'éducation populaire ?",
+   "description": "Subventions, conventions pluriannuelles, statut du bénévole, emplois aidés.",
+   "mesures": [
+    "melenchon-lfi-1123",
+    "melenchon-lfi-1125",
+    "melenchon-lfi-229",
+    "melenchon-lfi-231",
+    "glucksmann-place-publique-ps-289",
+    "mikolajczak-equinoxe-063",
+    "mikolajczak-equinoxe-221",
+    "mikolajczak-equinoxe-224",
+    "mikolajczak-equinoxe-225",
+    "roussel-pcf-124",
+    "roussel-pcf-226",
+    "roussel-pcf-361",
+    "ruffin-debout-075",
+    "ruffin-debout-076",
+    "ruffin-debout-077",
+    "ruffin-debout-078",
+    "ruffin-debout-080",
+    "ruffin-debout-081",
+    "ruffin-debout-082",
+    "ruffin-debout-085",
+    "ruffin-debout-086",
+    "tondelier-les-ecologistes-657",
+    "becht-sans-etiquette-287"
+   ]
+  },
+  {
+   "slug": "jeunesse-vacances",
+   "question": "Comment favoriser les départs en vacances et activités de loisirs des jeunes ?",
+   "description": "Colonies, séjours, animateurs, BAFA, accueils de loisirs.",
+   "mesures": [
+    "melenchon-lfi-1124",
+    "glucksmann-place-publique-ps-287",
+    "ruffin-debout-084",
+    "ruffin-debout-087",
+    "ruffin-debout-089",
+    "ruffin-debout-090",
+    "ruffin-debout-379",
+    "tondelier-les-ecologistes-470",
+    "lassalle-resistons-050"
+   ]
+  },
+  {
+   "slug": "tourisme",
+   "question": "Quelle politique du tourisme et des vacances ?",
+   "description": "Tourisme durable, surfréquentation, tourisme social, accessibilité des vacances, filières d'excellence.",
+   "mesures": [
+    "melenchon-lfi-1153",
+    "melenchon-lfi-1155",
+    "melenchon-lfi-1156",
+    "melenchon-lfi-217",
+    "ruffin-debout-073",
+    "ruffin-debout-091",
+    "ruffin-debout-094",
+    "ruffin-debout-095",
+    "ruffin-debout-096",
+    "tondelier-les-ecologistes-048",
+    "becht-sans-etiquette-253",
+    "le-pen-rn-098",
+    "lassalle-resistons-152",
+    "markovic-parti-animaliste-178",
+    "markovic-parti-animaliste-366",
+    "markovic-parti-animaliste-520"
+   ]
+  },
+  {
+   "slug": "animaux-loisirs",
+   "question": "Quelles pratiques de loisirs impliquant des animaux interdire ou encadrer ?",
+   "description": "Chasse, corrida, cirques, zoos, équitation, courses hippiques, pêche de loisir.",
+   "mesures": [
+    "melenchon-lfi-182",
+    "tondelier-les-ecologistes-070",
+    "tondelier-les-ecologistes-074",
+    "becht-sans-etiquette-292",
+    "lassalle-resistons-097",
+    "markovic-parti-animaliste-178",
+    "markovic-parti-animaliste-203",
+    "markovic-parti-animaliste-328",
+    "markovic-parti-animaliste-329",
+    "markovic-parti-animaliste-330",
+    "markovic-parti-animaliste-331",
+    "markovic-parti-animaliste-332",
+    "markovic-parti-animaliste-333",
+    "markovic-parti-animaliste-334",
+    "markovic-parti-animaliste-335",
+    "markovic-parti-animaliste-336",
+    "markovic-parti-animaliste-337",
+    "markovic-parti-animaliste-339",
+    "markovic-parti-animaliste-361",
+    "markovic-parti-animaliste-366",
+    "markovic-parti-animaliste-424",
+    "markovic-parti-animaliste-520",
+    "markovic-parti-animaliste-555",
+    "markovic-parti-animaliste-556",
+    "markovic-parti-animaliste-557",
+    "markovic-parti-animaliste-558",
+    "markovic-parti-animaliste-559",
+    "markovic-parti-animaliste-560",
+    "markovic-parti-animaliste-561",
+    "markovic-parti-animaliste-562",
+    "markovic-parti-animaliste-563",
+    "markovic-parti-animaliste-564",
+    "tinland-republique-citoyenne-144",
+    "tinland-republique-citoyenne-162"
+   ]
+  },
+  {
+   "slug": "canicule",
+   "question": "Comment adapter l'accès aux équipements culturels et sportifs en cas de canicule ?",
+   "description": "Horaires étendus, piscines, cinémas pendant les vagues de chaleur.",
+   "mesures": [
+    "mikolajczak-equinoxe-092",
+    "mikolajczak-equinoxe-093",
+    "mikolajczak-equinoxe-101"
+   ]
+  },
+  {
+   "slug": "lieux-proximite",
+   "question": "Quels lieux de sociabilité et de convivialité de proximité développer ?",
+   "description": "Maisons du peuple, tiers-lieux, communs, ouverture des bâtiments publics.",
+   "mesures": [
+    "melenchon-lfi-1123",
+    "melenchon-lfi-1124",
+    "melenchon-lfi-421",
+    "glucksmann-place-publique-ps-289",
+    "mikolajczak-equinoxe-220",
+    "mikolajczak-equinoxe-221",
+    "ruffin-debout-079",
+    "tondelier-les-ecologistes-348",
+    "tondelier-les-ecologistes-474",
+    "tondelier-les-ecologistes-475",
+    "branco-les-ruches-456",
+    "branco-les-ruches-692",
+    "lassalle-resistons-093"
+   ]
+  },
+  {
+   "slug": "liberte-expression",
+   "question": "Quelle protection de la liberté de création et d'expression ?",
+   "description": "Inscription constitutionnelle, lois restrictives, propos haineux, accueil d'artistes menacés.",
+   "mesures": [
+    "melenchon-lfi-462",
+    "batho-generation-ecologie-008",
+    "tondelier-les-ecologistes-340",
+    "tondelier-les-ecologistes-343",
+    "dupont-aignan-debout-la-france-258",
+    "philippot-les-patriotes-149"
+   ]
+  },
+  {
+   "slug": "egalite-culture",
+   "question": "Comment lutter contre les discriminations et violences dans la culture ?",
+   "description": "Parité, violences sexuelles, protection des enfants, valorisation des femmes artistes.",
+   "mesures": [
+    "melenchon-lfi-606",
+    "tondelier-les-ecologistes-344",
+    "tondelier-les-ecologistes-345",
+    "tondelier-les-ecologistes-351",
+    "tondelier-les-ecologistes-356",
+    "tondelier-les-ecologistes-532",
+    "becht-sans-etiquette-314"
+   ]
+  },
+  {
+   "slug": "ecologie-culture",
+   "question": "Quelle transition écologique des activités culturelles et sportives ?",
+   "description": "Décarbonation, écoconception, plastique, sports motorisés, impact des clubs.",
+   "mesures": [
+    "tondelier-les-ecologistes-355",
+    "tondelier-les-ecologistes-374",
+    "tondelier-les-ecologistes-375",
+    "tondelier-les-ecologistes-377"
+   ]
+  },
+  {
+   "slug": "savoirs-recherche",
+   "question": "Comment diffuser les savoirs scientifiques auprès du public ?",
+   "description": "Rôle des universités, culture scientifique, accès aux revues, encyclopédie.",
+   "mesures": [
+    "melenchon-lfi-1087",
+    "melenchon-lfi-1088",
+    "melenchon-lfi-1091",
+    "melenchon-lfi-575",
+    "melenchon-lfi-580",
+    "dupont-aignan-debout-la-france-158",
+    "asselineau-upr-075"
+   ]
+  },
+  {
+   "slug": "ecole-culture-histoire",
+   "question": "Quel contenu culturel et historique de l'enseignement scolaire ?",
+   "description": "Histoire, littérature, lecture, classes culture, langues anciennes, culture commune.",
+   "mesures": [
+    "becht-sans-etiquette-320",
+    "dupont-aignan-debout-la-france-156",
+    "lisnard-nouvelle-energie-115",
+    "lisnard-nouvelle-energie-116",
+    "retailleau-les-republicains-427",
+    "retailleau-les-republicains-467",
+    "retailleau-les-republicains-549",
+    "philippot-les-patriotes-085",
+    "philippot-les-patriotes-151",
+    "zemmour-reconquete-043",
+    "asselineau-upr-063",
+    "branco-les-ruches-439",
+    "collovati-le-peuple-francais-061"
+   ]
+  },
+  {
+   "slug": "orientation-culturelle",
+   "question": "Quelle orientation générale de la politique culturelle ?",
+   "description": "Ambition culturelle, culture nationale, haute culture, élitisme ou démocratisation, droits culturels.",
+   "mesures": [
+    "batho-generation-ecologie-007",
+    "roussel-pcf-037",
+    "tondelier-les-ecologistes-352",
+    "becht-sans-etiquette-310",
+    "dupont-aignan-debout-la-france-070",
+    "retailleau-les-republicains-501",
+    "philippot-les-patriotes-150",
+    "philippot-les-patriotes-152",
+    "philippot-les-patriotes-157",
+    "branco-les-ruches-643",
+    "branco-les-ruches-650",
+    "branco-les-ruches-656"
+   ]
+  },
+  {
+   "slug": "architecture-paysage",
+   "question": "Quelle place pour l'architecture, le paysage et le beau dans l'aménagement ?",
+   "description": "Architecture soutenable, préservation des paysages, critère esthétique.",
+   "mesures": [
+    "le-pen-rn-068",
+    "philippot-les-patriotes-157",
+    "rohou-mei-050",
+    "rohou-mei-089"
+   ]
+  },
+  {
+   "slug": "media-democratie",
+   "question": "Quel rôle des médias dans les processus démocratiques participatifs ?",
+   "description": "Retransmission et information télévisée autour des assemblées et débats citoyens.",
+   "mesures": [
+    "ruffin-debout-403",
+    "mlekuz-trajectoire-033",
+    "mlekuz-trajectoire-038",
+    "mlekuz-trajectoire-039",
+    "mlekuz-trajectoire-046",
+    "mlekuz-trajectoire-063",
+    "mlekuz-trajectoire-064",
+    "mlekuz-trajectoire-065",
+    "tinland-republique-citoyenne-178"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+Les 13 lignes sont écrites et le validateur donne zéro erreur, en mode `--partiel` comme en mode final.
+
+- **Champ manquant :** j'ai ajouté `operation_financiere: false` aux 12 lignes déjà écrites dans `e01.jsonl` et `e02.jsonl`.
+- **Mesure 179 refaite :** elle est dans `e03.jsonl`, avec un effet net nul.
+  - Les postes de juges de l'application des peines (JAP) sont réaffectés, pas supprimés, donc aucune économie budgétaire.
+  - L'équivalent en postes, environ 430 JAP × 54 500 € ≈ 0,02 Md€, figure dans le calcul mais n'est pas compté.
+  - Le sens reste `economie`, avec 0 pour le bas et le haut de la fourchette.
+  - Sources : Sénat, rapport sur l'exécution des peines (430 JAP en exercice) et PLF 2026 Justice (coût moyen par agent). Confiance faible.
+- **Ordre des lignes :** la 179 est dans `e03.jsonl`, après la 180 et la 181 de `e02.jsonl`. Le validateur ne l'a pas signalé.
+- **Extrait du Sénat :** je n'ai pas lu la page en entier. L'extrait « 430 juges de l'application des peines en exercice » vient de ce que l'outil de lecture a renvoyé pour les 100 000 premiers caractères.
+
+TERMINÉ 13 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/attal-renaissance/securite-justice: 13/13 mesures chiffrées, 0 erreur(s)

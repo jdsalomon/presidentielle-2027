@@ -1,0 +1,93 @@
+{
+ "unite": "retailleau-les-republicains/etat-services-publics",
+ "a_examiner": [
+  {
+   "ref": "etat-services-publics/organisation-gouvernement",
+   "position": "Créer un ministère de plein exercice de l'IA et nommer un directeur technologique de l'État."
+  },
+  {
+   "ref": "etat-services-publics/effectifs",
+   "position": "Ne pas remplacer 400 000 départs en retraite sur le quinquennat sans licenciement (25 Md€), ou 125 000 grâce à l'IA avec 125 000 agents redéployés vers le terrain ; non-renouvellement de contrats dans les opérateurs ; plan de recrutement cyber (0,5 Md€)."
+  },
+  {
+   "ref": "etat-services-publics/remuneration",
+   "position": "Revaloriser le traitement des professeurs (+135 € nets par mois en début de carrière, +300 € en cœur de carrière, 3 Md€ par an) et doubler la RAFP sur les primes."
+  },
+  {
+   "ref": "etat-services-publics/agences-operateurs",
+   "position": "Supprimer ou rapatrier les 1 153 agences et opérateurs (7,5 Md€), supprimer l'OFB, fusionner les caisses au niveau régional, auditer les agences et recentrer la CNIL."
+  },
+  {
+   "ref": "etat-services-publics/simplification-normes",
+   "position": "Supprimer ou recentrer les cent règles les plus pénalisantes dès le lendemain de l'élection, loi annuelle de simplification, règle du « un pour un » en valeur, autorité de veto, interdiction de la surtransposition, évaluation préalable opposable."
+  },
+  {
+   "ref": "etat-services-publics/decentralisation",
+   "position": "Plus de libertés aux collectivités contre un effort budgétaire, 4 Md€ d'économies sur les doublons État-collectivités, déréglementation, adaptations locales et contrats logement sous l'autorité du préfet."
+  },
+  {
+   "ref": "etat-services-publics/simplification-demarches",
+   "position": "Échange de données obligatoire entre administrations, assistant numérique « Marianne » (environ 1 Md€), guichet unique pour les familles d'enfants handicapés, dossier numérique unique pour les jeunes."
+  },
+  {
+   "ref": "etat-services-publics/depense-publique",
+   "position": "« Faire mieux » 56 Md€ (non-remplacement de 400 000 départs, suppression d'agences, base zéro) et « faire moins » 32 Md€ (dispositifs supprimés, trois politiques au tamis), plus 15 Md€ par an grâce à l'IA."
+  },
+  {
+   "ref": "etat-services-publics/evaluation-pilotage",
+   "position": "Budgets en base zéro (programmes de plus de 500 M€ évalués négativement supprimés), contrats de performance pour la Sécurité sociale, audit des agences, inspection générale du numérique, instance d'évaluation des établissements scolaires."
+  },
+  {
+   "ref": "etat-services-publics/transparence",
+   "position": "Publier chaque année les gains de l'IA service par service et le score de souveraineté des outils de l'État."
+  },
+  {
+   "ref": "etat-services-publics/ia-administration",
+   "position": "250 000 emplois publics équivalents gagnés grâce à l'IA (125 000 agents redéployés, 125 000 départs non remplacés), 15 Md€ d'économies par an, assistant IA pour chaque agent et « Marianne » pour les usagers, ministère de l'IA, lutte contre la fraude et loi de dérogations."
+  },
+  {
+   "ref": "etat-services-publics/souverainete-numerique",
+   "position": "Hébergement SecNumCloud sous juridiction européenne, « Buy European First », score de souveraineté, directeur technologique de l'État, plan Vauban numérique (2,3 Md€), recrutement cyber, inspection générale du numérique."
+  },
+  {
+   "ref": "etat-services-publics/statut-contractuels",
+   "position": "Contrats de mission de cinq ans renouvelables, mieux rémunérés, pour affecter les professeurs sur postes à profil et territoires à besoins."
+  },
+  {
+   "ref": "etat-services-publics/conseil-externalisation",
+   "position": "Confier au privé immobilier, achats et systèmes d'information : gisement de 5 Md€ dans 32 Md€ d'économies."
+  },
+  {
+   "ref": "etat-services-publics/commande-publique",
+   "position": "Commande publique comme levier industriel, « Buy European First » sur les couches critiques du numérique, pourcentage de souveraineté, achats alimentaires valorisant qualité et traçabilité, marchés ouverts aux agriculteurs."
+  },
+  {
+   "ref": "etat-services-publics/gestion-hopital-ecole",
+   "position": "Autonomie pour tous les établissements, programmes réduits à de grandes orientations, suppression du Conseil supérieur des programmes, statut de directeur d'école et écoles primaires en établissements de plein exercice."
+  },
+  {
+   "ref": "etat-services-publics/acces-droits",
+   "position": "Compte social unique retraçant les aides non contributives, fusion régionale des caisses avec guichet unique, outils d'échange de données et contrôle par l'IA, revenu familial géré par la DGFiP."
+  },
+  {
+   "ref": "etat-services-publics/fraude-controles",
+   "position": "Contrôles sur le marché, au moins 50 % portant sur les produits importés à effectifs constants, datamining par l'IA, lutte contre la fraude fiscale (5 Md€), plus de moyens pour DGCCRF et FranceAgriMer, contrôles recentrés sur la fraude."
+  },
+  {
+   "ref": "etat-services-publics/planification",
+   "position": "Commissariat au Plan pilotant la feuille de route de sept secteurs stratégiques."
+  },
+  {
+   "ref": "etat-services-publics/confiance-erreur",
+   "position": "Erreur non intentionnelle non sanctionnée, charge de la preuve sur l'administration, accompagner avant de sanctionner, délais d'instruction opposables avec silence valant acceptation, contrôle a posteriori."
+  },
+  {
+   "ref": "etat-services-publics/laicite-protection",
+   "position": "Permettre d'étendre la neutralité du service public aux usagers et créer un service de protection juridique des professeurs dans chaque rectorat."
+  },
+  {
+   "ref": "etat-services-publics/temps-travail",
+   "position": "1 623 heures effectives, trois jours de carence, fermeture des régimes spéciaux restants et mêmes âges de départ (63 et 65 ans) que dans le privé."
+  }
+ ]
+}

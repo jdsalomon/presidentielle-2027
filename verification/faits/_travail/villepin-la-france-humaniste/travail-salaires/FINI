@@ -1,0 +1,21 @@
+Les 7 éléments sont vérifiés dans `f01.jsonl`, et le validateur final passe sans erreur. `f02.jsonl` contient une incohérence et une omission.
+
+Verdicts :
+- **a001, c001 (bascule vers la CSG) :** approximatif. Aucun chiffrage indépendant n'existe. Un point de CSG rapporte 17,9 Md€ en 2025, donc 200 Md€ valent environ 11 points. Les gains de +200 € et +100 € sont proportionnels entre eux (environ 5,5 % du brut dans les deux cas). Le gain net dépend d'hypothèses que le programme ne documente pas.
+- **a067 (médian et Smic) :** approximatif. Le salaire net médian de 2 190 € est environ 57 % au-dessus du Smic net de 2024, et le Smic vaut 62,5 % du médian selon le groupe d'experts. « À peine moitié plus » sous-estime donc un peu l'écart, mais le tassement des salaires est confirmé.
+- **a068 (effets du Smic) :** approximatif. Le risque pour l'emploi des moins qualifiés est documenté par les experts. L'effet inflationniste sur les classes moyennes ne l'est pas : sur 2021-2025, le Smic a augmenté d'environ 17 % contre environ 15 % pour les prix.
+- **a084 (précarisation) :** approximatif. La part des emplois précaires est passée de 7 % au milieu des années 1980 à 13,8 % en 2000, puis à 16 % en 2024. La hausse date donc surtout de 1985-2000. Temps partiel subi, auto-entrepreneuriat et stagnation des revenus des classes moyennes n'ont pas pu être chiffrés.
+- **a085 (grèves, management) :** approximatif. La France est parmi les premiers en Europe pour les jours de grève. Les « études récentes » ne sont pas identifiées, d'où `source_candidat: introuvable`.
+- **c021 (150 000 emplois associatifs) :** approximatif. Le programme ne chiffre pas la mesure. Mon calcul donne 3,4 à 4,5 Md€ par an.
+
+Incohérence et omission :
+- **Incohérence (a001, c001) :** le gain net de 200 € par mois (environ 48 Md€ par an) et le gain de compétitivité de 3 % de la masse salariale (environ 22 Md€) font environ 70 Md€ par an, loin des 200 Md€ basculés.
+- **Omission (c021, a068) :** le coût des 150 000 emplois n'apparaît dans aucun chiffrage.
+
+Limites :
+- Les pages info.gouv.fr et CNEWS ont renvoyé une erreur 403. L'extrait sur le Smic de c021 vient d'un résultat de recherche, et les chiffres de grève viennent d'une reprise de presse des données de l'ETUI (institut syndical européen).
+- Le coût employeur au Smic repose sur des simulateurs privés, pas sur des sources officielles.
+
+TERMINÉ 7 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste/travail-salaires: 7/7 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

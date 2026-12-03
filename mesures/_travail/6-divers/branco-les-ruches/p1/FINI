@@ -1,0 +1,18 @@
+TERMINÉ 738 mesures
+
+Le validateur donne 0 erreur et 0 avertissement sur les 19 fichiers (`01.jsonl` à `19.jsonl`, au plus 40 mesures chacun). Le programme n'a pas de numérotation officielle : `numero_officiel` vaut `null` partout, donc rien ne manque de ce côté.
+
+Quelques points à connaître :
+
+- **Mesures de la synthèse :** les mesures de la page 6 (priorités) sont fusionnées dans les lignes correspondantes, avec la page 6 en source. Quatre mesures qui n'apparaissent que dans cette synthèse sont en fin de `19.jsonl` (ids 734 à 738), hors ordre de lecture.
+- **Options à trancher par référendum :** drogues, prostitution, service d'État, architecture du Parlement. Chaque option est une ligne, ou regroupée en une ligne avec les variantes en `detail`.
+- **Doublons :** les mesures présentes à plusieurs endroits sont fusionnées avec toutes leurs sources : le service d'État (pages 11 et 24), la hausse de 30 % de la recherche (pages 33 et 36), les médias en SCOP (pages 9 et 50), l'UPF (pages 8 et 23), la sortie de l'UE, le RIC et d'autres.
+- **Citations :** quand une phrase contient des guillemets français ou une espace avant les deux-points, j'ai cité un fragment plus court. Je ne voulais pas risquer une différence de caractères avec le corpus.
+- **Texte peu clair :** la mesure sur le taux de conversion des « bourgeoisies » (id 274) est classée `intention`. Le texte source est ambigu.
+- **Texte du programme :** je l'ai extrait tel quel, y compris les fautes (« 1 millions de drones », « Contributions obligatoires étendues (sic) »), sans correction ni jugement.
+- **Autres pages :** les pages 1 à 5, 57 et 58 sont des illustrations, des poèmes ou du texte de diagnostic, sans mesure. Les pages 4, 7, 14 et 59 ont de l'OCR sans contenu supplémentaire.
+
+Un `sed` a été refusé en cours de route. Je l'avais lancé avec un `cd`, ce qui est interdit ici. J'ai fait les corrections avec Edit.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/branco-les-ruches/p1: 738 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : securite-justice 121, finances-publiques-fiscalite 54, sante 54, etat-services-publics 50, agriculture-alimentation 47, ecole 43, culture-medias-sport 41, institutions-democratie 37, defense 29, enseignement-superieur-recherche 27, numerique-ia 26, famille-enfance 24, entreprises-industrie 24, protection-sociale 22, travail-salaires 21, europe-international 18, energie-climat 16, transports 15, egalite-droits-libertes 13, logement 13, environnement-biodiversite 11, outre-mer 10, territoires-ruralite 9, immigration 9, retraites 4

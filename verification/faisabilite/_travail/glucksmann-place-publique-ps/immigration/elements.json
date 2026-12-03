@@ -1,0 +1,57 @@
+{
+ "unite": "glucksmann-place-publique-ps/immigration",
+ "a_examiner": [
+  {
+   "ref": "immigration/eloignement",
+   "position": "Met fin à la politique du chiffre sur les OQTF et applique celles qui sont délivrées."
+  },
+  {
+   "ref": "immigration/volume-flux",
+   "position": "Propose d'abroger la loi immigration de 2024."
+  },
+  {
+   "ref": "immigration/immigration-travail",
+   "position": "Crée des voies légales et sécurisées d'immigration de travail avec accords bilatéraux (visas multi-entrées contre réadmission) et inclut l'immigration légale de travail dans un plan pour accroître le nombre de cotisants."
+  },
+  {
+   "ref": "immigration/integration",
+   "position": "Programme des cours de français universels jusqu'au niveau A2 et crée des guichets uniques pour les primo-arrivants, sur le modèle portugais."
+  },
+  {
+   "ref": "immigration/schengen-ue",
+   "position": "Harmonise les procédures d'asile dans l'UE et établit un mécanisme européen de répartition mettant fin à Dublin."
+  },
+  {
+   "ref": "immigration/regularisation",
+   "position": "Veut faciliter les démarches de régularisation des travailleurs sans papiers."
+  },
+  {
+   "ref": "immigration/asile-lieu-procedure",
+   "position": "Harmonise les procédures d'asile dans l'UE, établit un mécanisme de répartition mettant fin à Dublin et refuse l'externalisation."
+  },
+  {
+   "ref": "immigration/asile-accueil-droits",
+   "position": "Ouvre le droit au travail, sans autorisation spécifique, dès l'enregistrement de la demande d'asile."
+  },
+  {
+   "ref": "immigration/titres-sejour",
+   "position": "Généralise la carte de séjour pluriannuelle comme titre de référence."
+  },
+  {
+   "ref": "immigration/talents",
+   "position": "Lance « France Libertés » : visas et bourses pour chercheurs menacés et hébergement sécurisé de leurs données et travaux."
+  },
+  {
+   "ref": "immigration/vote-etrangers",
+   "position": "Ouvre le droit de vote aux extracommunautaires aux élections locales."
+  },
+  {
+   "ref": "immigration/centres-retour",
+   "position": "Refuse l'externalisation des politiques migratoires et d'asile."
+  },
+  {
+   "ref": "immigration/sauvetage-mer",
+   "position": "Crée une force européenne de sauvetage en mer et reconnaît un « devoir de sauver »."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "unite": "kazib-revolution-permanente/retraites",
+ "a_chiffrer": [
+  {
+   "ref": "kazib-revolution-permanente-006",
+   "texte": "[kazib-revolution-permanente-006] Retraite à 60 ans, sans conditions d'annuité | chiffres donnés : 60 ans âge de départ (cible) | incidence estimée : depense | où : corpus/1-extreme-gauche/kazib-revolution-permanente/depliant-anasse-2027.md, p. 3 (https://anasse2027.fr/programme/depliant-anasse-2027.pdf) ; corpus/1-extreme-gauche/kazib-revolution-permanente/page-programme-6-axes.md (https://anasse2027.fr/programme)"
+  },
+  {
+   "ref": "kazib-revolution-permanente-007",
+   "texte": "[kazib-revolution-permanente-007] Retraite à 55 ans pour les métiers pénibles, sans conditions d'annuité | chiffres donnés : 55 ans âge de départ (cible) | incidence estimée : depense | où : corpus/1-extreme-gauche/kazib-revolution-permanente/depliant-anasse-2027.md, p. 3 (https://anasse2027.fr/programme/depliant-anasse-2027.pdf) ; corpus/1-extreme-gauche/kazib-revolution-permanente/page-programme-6-axes.md (https://anasse2027.fr/programme)"
+  },
+  {
+   "ref": "kazib-revolution-permanente-049",
+   "texte": "[kazib-revolution-permanente-049] Minimum vieillesse ou pensions au moins au niveau du SMIC, quel que soit le nombre de trimestres cotisés — Revalorisation, comme tous les minima sociaux, de façon à garantir l'ensemble des besoins. | incidence estimée : depense | où : corpus/1-extreme-gauche/kazib-revolution-permanente/programme-2022-REFERENCE-pas-2027.md, p. 19 (https://anasse2027.fr/programme/programme-2022.pdf) | document ANTÉRIEUR à la campagne 2027"
+  },
+  {
+   "ref": "kazib-revolution-permanente-050",
+   "texte": "[kazib-revolution-permanente-050] Ne plus décompter du calcul des annuités les périodes de minima sociaux, de congé maladie ou de longue durée | incidence estimée : depense | où : corpus/1-extreme-gauche/kazib-revolution-permanente/programme-2022-REFERENCE-pas-2027.md, p. 19 (https://anasse2027.fr/programme/programme-2022.pdf) | document ANTÉRIEUR à la campagne 2027"
+  },
+  {
+   "ref": "kazib-revolution-permanente-051",
+   "texte": "[kazib-revolution-permanente-051] Remplacer le financement des retraites par cotisations sur les salaires par un impôt sur le grand patronat | incidence estimée : hausse-recettes | où : corpus/1-extreme-gauche/kazib-revolution-permanente/programme-2022-REFERENCE-pas-2027.md, p. 19 (https://anasse2027.fr/programme/programme-2022.pdf) | document ANTÉRIEUR à la campagne 2027"
+  },
+  {
+   "ref": "kazib-revolution-permanente-052",
+   "texte": "[kazib-revolution-permanente-052] Alignement de l'ensemble des régimes de retraite sur les plus favorables | incidence estimée : depense | où : corpus/1-extreme-gauche/kazib-revolution-permanente/programme-2022-REFERENCE-pas-2027.md, p. 19 (https://anasse2027.fr/programme/programme-2022.pdf) | document ANTÉRIEUR à la campagne 2027"
+  }
+ ]
+}

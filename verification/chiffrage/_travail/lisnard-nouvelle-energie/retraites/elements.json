@@ -1,0 +1,17 @@
+{
+ "unite": "lisnard-nouvelle-energie/retraites",
+ "a_chiffrer": [
+  {
+   "ref": "lisnard-nouvelle-energie-150",
+   "texte": "[lisnard-nouvelle-energie-150] Porter l'âge légal de la retraite à 65 ans, avant toute réforme d'ensemble — Impératif national urgent pour des raisons d'équilibre financier ; à défaut, les pensions devraient baisser alors qu'il faut augmenter les petites retraites. | chiffres donnés : 65 ans ans (cible) | incidence estimée : economie | où : corpus/4-droite/lisnard-nouvelle-energie/pages/reussir-une-nouvelle-ambition-francaise.md (https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-151",
+   "texte": "[lisnard-nouvelle-energie-151] Conserver un socle de pension minimale par répartition pour tous les retraités, attribué sans condition dès 65 ans, complété par un minimum-vieillesse à hauteur de 1000 euros par mois | chiffres donnés : 1000 euros par mois € par mois (cible) ; 65 ans ans (cible) | incidence estimée : depense | où : corpus/4-droite/lisnard-nouvelle-energie/pages/reussir-une-nouvelle-ambition-francaise.md (https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-153",
+   "texte": "[lisnard-nouvelle-energie-153] Créer une Agence Centrale Publique de Retraite en charge de l'ensemble de la gestion, qui remplacera tous les organismes actuels | incidence estimée : economie | où : corpus/4-droite/lisnard-nouvelle-energie/pages/reussir-une-nouvelle-ambition-francaise.md (https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/)"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+Les 4 éléments sont vérifiés et le validateur final donne 0 erreur.
+
+- **a005 (4 parties, 25 chapitres, 258 propositions) : exact.** Le total de 258 et les 4 parties concordent avec la numérotation. Les pages du candidat ne listent que 24 titres de chapitres, car le chapitre 8 n'y figure pas. Je l'ai noté comme incohérence.
+- **a006 (plus de 5 000 comptes rendus de cafés humanistes) : invérifiable.** Seul le site du candidat donne ce chiffre.
+- **a007 (plus de 150 auditions des cercles idées) : invérifiable.** Même situation.
+- **a009 (solde naturel négatif pour la première fois depuis 1945) : approximatif.**
+  - L'Insee confirme un solde naturel de -6 000 en 2025, le premier depuis la fin de la Seconde Guerre mondiale (Insee Première n° 2087, publié le 13/01/2026).
+  - Le candidat écrit que la France « perd de la population ». C'est inexact, car la population a continué de croître grâce au solde migratoire, estimé à +176 000.
+
+Le fichier d'incohérences (f02) contient une seule ligne, sur le chapitre 8 absent des pages consultées. Le chapitre 7 y est aussi présenté avec 8 propositions (n° 66 à 73), alors que la liste détaillée lui en rattache 16 (066 à 081).
+
+TERMINÉ 4 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste/autre: 4/4 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

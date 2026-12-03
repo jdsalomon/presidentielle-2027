@@ -1,0 +1,31 @@
+Les 31 éléments sont vérifiés et le validateur final passe sans aucune erreur. Il compte 4 incohérences ou omissions.
+
+Deux limites sur les sources :
+- Certaines pages (Unicef, DREES, Commission des comptes de la Sécurité sociale) n'ont pas pu être ouvertes, soit parce que l'accès était refusé, soit parce que le PDF était illisible. Pour celles-là, j'ai repris des extraits des résumés de recherche. Cela concerne notamment `a052`, `a020`, `a207`, `a215` et `c022`.
+- Les montants du RSA, de l'AAH et de l'ASPA viennent de sites tiers qui relaient les décrets. Je n'ai pas pu les contrôler sur service-public.fr.
+
+**Verdicts**
+- **Exacts (5)** :
+  - `a185`, `a203`, `a204` (le calcul est juste), `a214` et `a215`.
+  - `c023`, sur la source Insee, est aussi exact et conforme.
+- **Faux (2)** :
+  - `a073` : « sept personnes sur dix ont renoncé à se soigner » est contredit par l'enquête Ipsos (environ 3 sur 10).
+  - `a198` : le taux de pauvreté des 18-29 ans est de 18,6 % selon l'Insee, pas de 45 %.
+- **Trompeurs (2)** :
+  - `a196` : « majoritaire » ne tient pas avec le tiers de non-recours au RSA.
+  - `a207` : les 6,5 Md€ et les 296 € datent de 2017, alors que la Banque de France mesure 108 € par an en 2024 pour les clients fragiles.
+- **Sous-estimé (1)** : `031`. Le coût d'abrogation de l'assurance chômage est annoncé à 3 Md€. L'Unédic estime à environ 4,5 Md€ par an, en 2027, l'effet de la seule réforme de 2023.
+- **Source déformée (2)** : `a191` et `c022`. Les 67 Md€ d'ALERTE ne sont qu'une part du coût total, qui s'élève à 119 Md€.
+- **Approximatifs (les 19 autres)**, par exemple :
+  - `a020` : les 700 Md€ de la Sécurité sociale sont un arrondi par excès (677 Md€ de prestations sociales en 2024 selon la DREES).
+  - `a178` : « dix millions » de pauvres arrondit 9,8 millions.
+
+**Incohérences et omissions**
+- Le chiffrage d'ensemble ne finance que 9,5 Md€ pour la garantie d'autonomie des jeunes. Mon calcul pour la garantie complète donne environ 31 Md€ par an (9,8 millions de pauvres × 263 € d'écart moyen × 12), soit environ 21 Md€ de plus.
+- Le texte écrit « non-recours majoritaire » tout en citant un tiers pour le RSA.
+- Le poste « Mettre en sécurité sociale » (12 Md€) ne comprend ni la retraite à 60 ans, ni le minimum de pension au niveau du Smic.
+- Le candidat affirme que l'éradication de la pauvreté coûterait « beaucoup moins cher » que les 67 Md€ cités. Il ne publie pas son calcul, et ALERTE ne chiffre pas une éradication complète.
+
+TERMINÉ 31 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/melenchon-lfi/protection-sociale: 31/31 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

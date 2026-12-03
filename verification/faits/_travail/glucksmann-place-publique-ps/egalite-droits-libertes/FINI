@@ -1,0 +1,11 @@
+Les trois éléments sont vérifiés et la validation finale passe sans erreur. Les lignes sont dans `f01.jsonl`, et l'omission est dans `f02.jsonl`.
+
+- **a040 (charges familiales, temps partiel, précarité des mères seules) : exact.** L'Insee indique que les femmes en emploi sont trois fois plus souvent à temps partiel que les hommes. Le taux de pauvreté des familles monoparentales est de 34,0 % en 2024. Le temps partiel n'est « contraint » que pour une partie des femmes. La page sur la pauvreté ne détaille pas le sexe des parents isolés : ce point vient d'un résumé de recherche que je n'ai pas ouvert.
+- **a041 (absence de coordination nationale contre les discriminations anti-LGBT+) : approximatif.** Une coordination nationale existe : la DILCRAH et le plan national 2023-2026. Aucun indicateur ne mesure la « dispersion » des actions. Le PDF du comité de suivi 2026 était illisible. Les chiffres sur les comités locaux (98 en 2025) viennent aussi d'un résumé de recherche et ne figurent pas dans la ligne citée.
+- **a042 (« des millions de Français » discriminés) : approximatif.** Selon l'enquête Trajectoires et Origines 2 (Insee-Ined, 2019-2020), 24 % des immigrés et 25 % de leurs descendants déclarent une discrimination. Le motif d'origine est cité par 69 % des descendants concernés, et la religion par 7 % des personnes concernées. L'ordre de grandeur de plusieurs millions est plausible, mais je n'ai pas calculé l'effectif.
+
+J'ai relevé une omission, entre a045 et a054. Le projet de 2025 ne chiffre aucun total. Le livret de 2026 ne chiffre que le volet écologique, alors qu'il affirme que « chacun de nos engagements » sera financé. Les mesures du thème égalité, droits et libertés ne figurent dans aucun chiffrage consulté.
+
+TERMINÉ 3 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/glucksmann-place-publique-ps/egalite-droits-libertes: 3/3 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

@@ -1,0 +1,21 @@
+J'ai vérifié l'élément a071 (150 Md€ d'économies, aucune hausse d'impôt) et je le classe **approximatif**. Le validateur ne signale aucune erreur.
+
+- **Ce qui tient :** le texte du candidat s'engage bien à n'augmenter aucun impôt, et affirme que les deux tiers des économies portent sur le modèle social.
+- **Ce qui n'est pas démontré :** le « ligne par ligne » ne ressort d'aucun tableau. Seuls 25 Md€ sont identifiables dans ses documents : 20 Md€ de frein d'urgence en 2027 et 5 Md€ pour l'assurance chômage, et ces deux lignes peuvent se recouper.
+- **La période :** son site annonce 150 Md€ sur le quinquennat, mais la trajectoire court sur dix ans (zéro déficit en 2037). franceinfo parle de 120 à 150 Md€ sans préciser la période.
+- **Le déficit de départ :** l'Insee donne 152,5 Md€ de déficit en 2025, soit 5,1 % du PIB, et 57,3 % du PIB de dépenses publiques. Le programme cite 5,4 % pour 2026, au-dessus de la cible du gouvernement d'environ 5 %.
+- **Une réserve :** je n'ai pas pu lire la note France Positive (PDF illisible), qui chiffrerait 16 Md€ seulement. Je ne l'ai pas citée comme source de vérification, elle reste mentionnée dans la ligne.
+
+Le dernier fichier contient 6 entrées :
+- **Incohérences :**
+  - Les mêmes économies sociales sont affectées à plusieurs usages : remplacer les impôts, droit au brut, plan IA, salaires des professeurs.
+  - La période des 150 Md€ est ambiguë (mandat ou dix ans).
+  - L'assurance chômage est chiffrée à « plus de 4 Md€ » dans un document et à 5 Md€ dans d'autres.
+  - Les suppressions de postes et d'échelon de collectivité sont comptées dans le total sans être chiffrées.
+- **Omissions :** droit au brut, revalorisation des professeurs, plan IA de 200 Md€, défense, CVAE et plan d'épargne retraite de 1 000 € à la naissance n'ont aucun coût dans le budget d'ensemble.
+
+Les fichiers sont dans `verification/faits/_travail/attal-renaissance/budget/` (`f01.jsonl` et `f02.jsonl`).
+
+TERMINÉ 1 éléments vérifiés, 6 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/budget: 1/1 éléments vérifiés, 6 incohérence(s), 0 erreur(s)

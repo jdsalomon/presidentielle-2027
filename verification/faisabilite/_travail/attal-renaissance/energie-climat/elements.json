@@ -1,0 +1,61 @@
+{
+ "unite": "attal-renaissance/energie-climat",
+ "a_examiner": [
+  {
+   "ref": "energie-climat/eolien-solaire",
+   "position": "Accélérer l'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie."
+  },
+  {
+   "ref": "energie-climat/mix-sortie-fossiles",
+   "position": "Plan Messmer II : réduire les fossiles à 40 % de la consommation d'énergie en 2030, 30 % en 2035, neutralité carbone en 2050."
+  },
+  {
+   "ref": "energie-climat/nucleaire-nouveau",
+   "position": "Sécuriser le programme de 14 EPR avec un objectif d'un réacteur construit par an, et viser environ 75 €/MWh pour le nouveau nucléaire (moins de 50 € pour les industriels exposés)."
+  },
+  {
+   "ref": "energie-climat/prix-electricite-gaz",
+   "position": "Stabilité des prix de l'électricité pour cinq ans ; viser environ 75 €/MWh pour le nouveau nucléaire et moins de 50 € pour les industriels exposés."
+  },
+  {
+   "ref": "energie-climat/renovation-logements",
+   "position": "Rénovation thermique massive, simplification des contraintes des ABF et isolation sanctuarisée dans les bâtiments des publics fragiles."
+  },
+  {
+   "ref": "energie-climat/hydro-geo-autres-enr",
+   "position": "Multiplier par cinq les capacités de géoénergie d'ici 2035, doubler les fonds à 160 M€ par an dès 2027, réponse aux dossiers en 90 jours, alléger les règles de forage, plan de formation ; accélérer l'hydraulique et les réseaux de chaleur."
+  },
+  {
+   "ref": "energie-climat/vehicules-electriques",
+   "position": "Amplifier le leasing social et l'ouvrir à l'occasion, étendre le bonus à l'occasion, électrifier les poids lourds et multiplier les bornes."
+  },
+  {
+   "ref": "energie-climat/planification-trajectoire",
+   "position": "Tripler le rythme de réduction des émissions d'ici 2030 (de 1,8 % à 5 % par an), neutralité en 2050, loi de programmation décennale incluant l'énergie, écologie parmi trois priorités."
+  },
+  {
+   "ref": "energie-climat/chaleur-batiments-villes",
+   "position": "Plan d'urgence de climatisation des établissements scolaires et médico-sociaux, droit à la climatisation en copropriété, rénovation thermique massive, assouplissement des contraintes des ABF."
+  },
+  {
+   "ref": "energie-climat/industrie-relocalisation",
+   "position": "Développer une industrie décarbonée créatrice d'emplois sur le territoire."
+  },
+  {
+   "ref": "energie-climat/electrification-chauffage",
+   "position": "Développer massivement l'électrique, augmenter de 10 % la consommation d'électricité d'ici 2028 en remplaçant pétrole et gaz, développer pompes à chaleur, géothermie et réseaux de chaleur."
+  },
+  {
+   "ref": "energie-climat/mines-matieres",
+   "position": "Rouvrir le dossier minier en France et en Europe et viser 30 % des besoins couverts par réutilisation et recyclage."
+  },
+  {
+   "ref": "energie-climat/chaleur-travail",
+   "position": "Garantir dans tous les espaces de travail des mesures concrètes pour les fortes chaleurs, plutôt qu'un congé climatique financé par la Sécurité sociale."
+  },
+  {
+   "ref": "energie-climat/recherche-energies-futur",
+   "position": "Réunir les meilleurs ingénieurs européens autour de la fusion nucléaire."
+  }
+ ]
+}

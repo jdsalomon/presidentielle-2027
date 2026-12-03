@@ -1,0 +1,13 @@
+L'élément outre-mer a203 est classé « approximatif ». La validation finale passe sans erreur.
+
+- **Ce que dit la CRE :** le coût moyen de production dans les zones non interconnectées est de 369 €/MWh en 2025 (362 en 2024). Cette moyenne porte sur tous les moyens de production, pas sur le diesel seul. Elle est compatible avec la fourchette de 300 à 400 €/MWh.
+- **Ce qui reste invérifiable :** je n'ai trouvé aucune source officielle pour les « près de 600 €/MWh » des biocarburants importés, ni pour le prix attendu d'une Micro-STEP (le « double » annoncé).
+- **Source du candidat :** il n'en cite aucune, donc `absente`.
+
+J'ai relevé une incohérence sur les autres éléments. Le candidat présente les 146 Md€ de réduction du déficit comme répartis en trois lignes : « faire mieux » (56 Md€), « faire moins » (32 Md€) et « être juste » (8 Md€). Ces trois lignes font 96 Md€. Dans le sommaire des fiches, elles relèvent toutes du bloc « État ». Les 50 Md€ restants viennent d'autres blocs (sphère sociale, collectivités), qui ne figurent pas dans cette ventilation. Les autres totaux que j'ai recoupés tiennent : 21 + 30 = 51, puis 51 + 14 = 65 (a015), et 7,5 + 4 + 3 à 4 = 15 à 15,5 (a389).
+
+Les fichiers sont `f01.jsonl` (l'élément vérifié) et `f02.jsonl` (l'incohérence), dans `verification/faits/_travail/retailleau-les-republicains/outre-mer/`.
+
+TERMINÉ 1 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/retailleau-les-republicains/outre-mer: 1/1 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

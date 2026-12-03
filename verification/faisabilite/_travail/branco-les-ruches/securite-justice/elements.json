@@ -1,0 +1,169 @@
+{
+ "unite": "branco-les-ruches/securite-justice",
+ "a_examiner": [
+  {
+   "ref": "securite-justice/pol-effectifs",
+   "position": "Allonger et refondre la formation avec des écoles départementales et outre-mer, ramener la gendarmerie dans les structures de défense, accélérer les 200 casernes promises, moderniser l'immobilier, réviser les dispositifs de protection des politiques."
+  },
+  {
+   "ref": "securite-justice/justice-moyens",
+   "position": "Délais maximum de jugement par matière sous peine de responsabilité de l'État et des magistrats, transcription par IA, simplification de la procédure civile (un an par instance), réforme des décrets Magendie et de la justice familiale, attachés administratifs."
+  },
+  {
+   "ref": "securite-justice/protection-enfance",
+   "position": "Plan national contre la pédocriminalité avec autorisation administrative et enquêtes de personnalité pour les postes liés à l'enfance, renseignement dédié, Pharos étendu, contrôle de l'ASE, avocat pour l'enfant placé, mesures éducatives à J+8, Code de l'enfance."
+  },
+  {
+   "ref": "securite-justice/violences-femmes",
+   "position": "Plan spécifique contre les violences sexuelles et conjugales au sein des communautés LGBT+."
+  },
+  {
+   "ref": "securite-justice/etrangers-delinquants",
+   "position": "Réduire les temps de rétention administrative, systématiser les TIG pour infraction au séjour et mettre fin aux tribunaux d'exception aux lieux d'arrivée."
+  },
+  {
+   "ref": "securite-justice/pol-proximite",
+   "position": "Supprimer les BAC au profit d'une police de proximité, adopter une présence urbaine sur points fixes (« plantons ») et financer un garde champêtre par commune."
+  },
+  {
+   "ref": "securite-justice/peines-severite",
+   "position": "Mettre fin au modèle Badinter (peines réelles, exécution des peines courtes) et créer une peine d'indignité nationale décennale."
+  },
+  {
+   "ref": "securite-justice/independance-justice",
+   "position": "Cour des peuples, défenseur des peuples élu, procureur de la nation élu, séparation siège et parquet, élection et révocation des magistrats, jurés citoyens, publication des instructions individuelles après cinq ans, comités de poursuites, transparence sur les magistrats."
+  },
+  {
+   "ref": "securite-justice/justice-mineurs",
+   "position": "Rendre obligatoire l'assistance d'un avocat pour chaque enfant placé ou faisant l'objet d'une mesure éducative, avec consultation d'un assistant social avant l'audience."
+  },
+  {
+   "ref": "securite-justice/procedure-penale",
+   "position": "Droit commun en toute matière, collégialité obligatoire, garde à vue limitée à 24 heures, prescription de 3 ans (délits) et 10 ans (crimes), fin de l'intime conviction, transformation de l'audience, confidentialité renforcée, double expertise à l'aveugle, partie civile réduite."
+  },
+  {
+   "ref": "securite-justice/securite-civile-resilience",
+   "position": "Renforcer la défense civile (UIISC), dronification de la lutte anti-incendie et programme européen de bombardiers d'eau."
+  },
+  {
+   "ref": "securite-justice/narco-enquetes",
+   "position": "Parquets financiers et anti-criminalité organisée aux moyens décuplés, doubler les douaniers (10 % des marchandises contrôlées), responsabilité des armateurs, moyens outre-mer avec doublement des moyens d'enquête."
+  },
+  {
+   "ref": "securite-justice/amenagements-peines",
+   "position": "Mettre fin au modèle Badinter avec peines réelles et exécution des peines courtes, et simplifier le régime de réduction des peines."
+  },
+  {
+   "ref": "securite-justice/probite-elus",
+   "position": "Créer pour dix ans un Tribunal populaire et un Comité de clémence, de droit spécial et rétroactif, pour les atteintes à la probité, et transformer la CJR en haute cour à jury tiré au sort."
+  },
+  {
+   "ref": "securite-justice/terro-strategie",
+   "position": "Mettre fin à Vigipirate et scinder le parquet crimes contre l'humanité et le PNAT."
+  },
+  {
+   "ref": "securite-justice/drogues-politique",
+   "position": "Option référendaire de réforme « portugaise » : dépénalisation de l'usage et monopole d'État sous licences, alternative à une justice d'exception ; monopoles d'État sur alcool, cigarettes et autres drogues, plan contre les stupéfiants synthétiques de bas niveau."
+  },
+  {
+   "ref": "securite-justice/detention-conditions",
+   "position": "Réaffirmer l'encellulement individuel avec un plan prévoyant des cellules collectives de 6 à 12 personnes, plus de crédits pour les centres d'instruction pénitentiaire, visite trimestrielle des maisons d'arrêt par les présidents de cour, politique immobilière digne."
+  },
+  {
+   "ref": "securite-justice/acces-justice",
+   "position": "Guichet unique, justice de proximité sur le modèle des Kobān, audiences foraines, fonctions juridictionnelles déléguées aux maires, gratuité des procédures civiles courantes, service public de la Défense, revalorisation de l'aide juridictionnelle, numerus clausus des avocats."
+  },
+  {
+   "ref": "securite-justice/fraude",
+   "position": "Peines renforcées et parquets financiers aux moyens décuplés, fusion des organes anticorruption, ciblage de personnalités soupçonnées, délit de non-déclaration de comptes à l'étranger, programme de dénonciation avec récompenses, signalement automatique dès 50 000 € de manque à gagner."
+  },
+  {
+   "ref": "securite-justice/pol-municipales",
+   "position": "Municipaliser la police nationale hors police judiciaire et unités de maintien de l'ordre, et financer un garde champêtre par commune."
+  },
+  {
+   "ref": "securite-justice/pol-deontologie",
+   "position": "Créer un récépissé, enregistrer les interventions, imposer le matricule, créer un corps d'inspection indépendant, systématiser les sanctions et la saisine citoyenne, refondre le syndicalisme policier et poursuivre les violences du maintien de l'ordre via un comité de poursuites."
+  },
+  {
+   "ref": "securite-justice/incivilites-amendes",
+   "position": "Contraventionnaliser l'outrage, conditionné à une preuve matérielle."
+  },
+  {
+   "ref": "securite-justice/discriminations-haine",
+   "position": "Scinder l'office de lutte contre les crimes contre l'humanité et les services de lutte contre la « haine en ligne » (abandon de la politique ADL), plan contre les VSS dans les communautés LGBT+."
+  },
+  {
+   "ref": "securite-justice/statistiques-performance",
+   "position": "Refondre l'évaluation statistique et mettre fin aux primes à la performance."
+  },
+  {
+   "ref": "securite-justice/renseignement",
+   "position": "Renouveler les directions des services, renforcer le contre-espionnage de la DGSI, publier les échanges renseignement-parquets et instaurer un mécanisme FOIA sur le secret-défense (10 ans)."
+  },
+  {
+   "ref": "securite-justice/prostitution",
+   "position": "Option référendaire entre légalisation avec maisons closes à l'allemande et répression à 360° (ou statu quo), concentration de la répression sur les filières de mineurs, criminalisation du proxénétisme visant des mineurs de 18 ans."
+  },
+  {
+   "ref": "securite-justice/feux-forets-flotte",
+   "position": "Renforcer la défense civile (UIISC), programme de dronification de la lutte anti-incendie et programme européen de bombardiers d'eau."
+  },
+  {
+   "ref": "securite-justice/justice-environnement",
+   "position": "Augmenter le nombre d'inspecteurs ICPE et relever le plafond des amendes à 500 000 euros (contre 15 000)."
+  },
+  {
+   "ref": "securite-justice/maintien-ordre",
+   "position": "Abandonner les outils intermédiaires, mettre fin aux unités non spécialisées en maintien de l'ordre, dissoudre les BRAV-M et créer un comité de poursuites sur les violences politiques passées."
+  },
+  {
+   "ref": "securite-justice/pouvoirs-protection-forces",
+   "position": "Restreindre l'attribution de la protection fonctionnelle aux mis en cause."
+  },
+  {
+   "ref": "securite-justice/justice-economique",
+   "position": "Réformer intégralement les prud'hommes au profit d'un tirage au sort."
+  },
+  {
+   "ref": "securite-justice/securite-routiere",
+   "position": "Limiter strictement la répression par radars mobiles, fondée sur l'accidentologie, et mettre fin aux limitations sur les tronçons non accidentogènes."
+  },
+  {
+   "ref": "securite-justice/lois-liberticides",
+   "position": "Fin des cours d'assises spéciales, notes blanches, gardes à vue de 96 heures en stupéfiants, et abandon des poursuites antiterroristes contre les mouvements syndicaux et politiques."
+  },
+  {
+   "ref": "securite-justice/narco-exception",
+   "position": "Option référendaire d'une justice d'exception quinquennale (rétention administrative de 24 mois non renouvelable, perquisitions étendues), alternative à la réforme « portugaise » ; par ailleurs retour à une justice de droit commun en matière de stupéfiants."
+  },
+  {
+   "ref": "securite-justice/dangerosite",
+   "position": "Mettre fin à la rétention de sûreté."
+  },
+  {
+   "ref": "securite-justice/aide-victimes",
+   "position": "Prise en charge psycho-psychiatrique ambulatoire intégralement gratuite des victimes de violences sexuelles et pédocriminelles, une consultation hebdomadaire minimum sur cinq ans renouvelables."
+  },
+  {
+   "ref": "securite-justice/pol-judiciaire",
+   "position": "Abroger la réforme de la DPJ et recréer un corps d'investigation, transférer la DNPJ au garde des Sceaux et reverser à la PJ les effectifs judiciaires de la DGSI."
+  },
+  {
+   "ref": "securite-justice/jures-citoyens",
+   "position": "Jurés citoyens inscrits dans la Constitution, élection et révocation des magistrats, jurés d'assises rétablis et intégrés en correctionnelle, un seul magistrat professionnel."
+  },
+  {
+   "ref": "securite-justice/amnistie-militants",
+   "position": "Loi d'amnistie et commission de réparation pour gilets jaunes, convois des libertés, soignants sanctionnés et militants politiques réprimés, et réinstauration de la grâce collective."
+  },
+  {
+   "ref": "securite-justice/ingerence-etrangere",
+   "position": "Convoquer les principales ambassades, démanteler les dispositifs d'espionnage visibles, expulser les services étrangers hostiles et renforcer le contre-espionnage de la DGSI."
+  },
+  {
+   "ref": "securite-justice/poursuites-scandales",
+   "position": "Lever le secret des conseils de défense Covid, lancer de nombreuses enquêtes et poursuites (santé publique, contrats privés, aides publiques, cabinets de conseil, cessions de fleurons, souveraineté, scandales sanitaires), comité de poursuites sur les échanges avec la magistrature, saisine des fichiers de renseignement."
+  }
+ ]
+}

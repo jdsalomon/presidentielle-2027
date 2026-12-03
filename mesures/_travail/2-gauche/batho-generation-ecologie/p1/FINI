@@ -1,0 +1,13 @@
+TERMINÉ 37 mesures
+
+Le validateur donne 0 erreur et 0 avertissement. Les fichiers sont `01.jsonl` à `04.jsonl` dans `mesures/_travail/2-gauche/batho-generation-ecologie/p1/`, avec les id 001 à 037.
+
+- **Page de synthèse :** `priorites-republique-terrestre.md` ne contient que les quatre intitulés de priorités, sans mesure distincte. Je n'en ai tiré aucune ligne et elle ne figure donc dans aucune `sources`.
+- **Ordre des fichiers :** `01` = beauté, `02` = pleine santé, `03` = République terrestre, `04` = sécurité climatique.
+- **Pages :** ce sont des pages web, donc `page` vaut `null` partout. Aucun numéro officiel n'est donné par la candidate.
+- **Découpage :** j'ai séparé plusieurs propositions en actions distinctes (pesticides et aides agricoles, Nutriscore et publicité, règle de constance et contrôle a posteriori, etc.).
+- **Doublon volontaire :** les lignes 030 (ministère de la sécurité civile) et 031 (loi de programmation pour les pompiers) viennent de la même phrase. Les deux actions pourraient être adoptées séparément.
+- **Points tranchés pour la catégorie et la précision :** certaines mesures sont classées `intention` parce que la source ne dit pas l'action concrète (par exemple 004 sur les paysages et 025 sur le présidentialisme). Pour le droit au beau (002), la catégorie `territoires-ruralite` est un choix par défaut.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/batho-generation-ecologie/p1: 37 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : institutions-democratie 6, energie-climat 5, agriculture-alimentation 3, sante 3, securite-justice 3, territoires-ruralite 2, environnement-biodiversite 2, culture-medias-sport 2, finances-publiques-fiscalite 2, etat-services-publics 2, ecole 1, numerique-ia 1, outre-mer 1, travail-salaires 1, europe-international 1, protection-sociale 1, entreprises-industrie 1

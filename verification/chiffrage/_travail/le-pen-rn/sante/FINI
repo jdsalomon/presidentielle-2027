@@ -1,0 +1,12 @@
+Les 9 mesures ont une ligne et le validateur ne signale plus aucune erreur. Sur ces 9 lignes, 4 sont `inestimable` : les mesures 004, 005, 036 et 037.
+
+- **`e01.jsonl`** : j'ai ajouté le champ `operation_financiere: false` aux 8 lignes déjà présentes. Je n'ai pas modifié leur contenu.
+- **`e02.jsonl`** : j'ai refait la mesure 118 (10 % de postes administratifs) en effet net.
+  - **Montant** : de 0 à 0,1 Md€ par an d'économie, avec une confiance faible.
+  - **Raisonnement** : les postes sont déplacés vers les services opérationnels, pas supprimés, donc le net est proche de zéro. Selon franceinfo, la part d'administratifs à Valenciennes est proche de la moyenne des hôpitaux français, environ une personne sur dix.
+  - **Sources** : franceinfo et la DREES (1,07 million de salariés dans le secteur hospitalier public en 2022). Le validateur refusait la presse seule, d'où la DREES.
+  - **Plafond** : les 0,1 Md€ sont une hypothèse de ma part. Je n'ai pas pu relire le rapport de la Cour des comptes sur le centre hospitalier de Valenciennes, le site étant inaccessible.
+
+TERMINÉ 9 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/le-pen-rn/sante: 9/9 mesures chiffrées, 0 erreur(s)

@@ -1,0 +1,109 @@
+{
+ "unite": "lisnard-nouvelle-energie/sante",
+ "a_chiffrer": [
+  {
+   "ref": "lisnard-nouvelle-energie-001",
+   "texte": "[lisnard-nouvelle-energie-001] Garantir la liberté d'installation des médecins et instaurer un conventionnement différencié selon les besoins définis localement — Besoins définis par les élus et les communautés soignantes pour orienter l'offre là où elle manque le plus ; la Sécurité sociale rembourse mieux les actes dans les zones sous-dotées que dans les zones saturées. | incidence estimée : depense | où : corpus/4-droite/lisnard-nouvelle-energie/2026-05-livret-sante.md, p. 8 (https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf) ; corpus/4-droite/lisnard-nouvelle-energie/2026-05-livret-sante.md, p. 3 (https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-002",
+   "texte": "[lisnard-nouvelle-energie-002] Permettre le libre accès du patient à tout professionnel compétent avec remboursement plein — Spécialiste, infirmier en pratique avancée, kinésithérapeute, pharmacien, pour fluidifier les parcours et réduire les délais ; accès direct aux infirmiers, kinés, pharmaciens pour désengorger les généralistes. | incidence estimée : depense | où : corpus/4-droite/lisnard-nouvelle-energie/2026-05-livret-sante.md, p. 8 (https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf) ; corpus/4-droite/lisnard-nouvelle-energie/pages/sante.md (https://www.unenouvelleenergie.fr/notre-programme/sante/)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-004",
+   "texte": "[lisnard-nouvelle-energie-004] Doubler le nombre d'étudiants en médecine formés d'ici 2030 — Adapter les capacités de formation aux besoins du pays plutôt qu'aux seules capacités d'accueil existantes et repenser l'organisation du cursus universitaire pour le rendre plus efficace, moderne et soutenable. | chiffres donnés : doubler nombre d'étudiants formés (cible) | échéance : d'ici 2030 | incidence estimée : depense | où : corpus/4-droite/lisnard-nouvelle-energie/livre-noir-de-la-bureaucratie.md, p. 9 (https://www.unenouvelleenergie.fr/api/media/file/Nouvelle_energie_Livre_noir_pages_20_24_inversees.pdf) ; corpus/4-droite/lisnard-nouvelle-energie/2026-05-livret-sante.md, p. 4 (https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-009",
+   "texte": "[lisnard-nouvelle-energie-009] Développer des centres de formation dans les zones rurales pour y favoriser l'implantation de professionnels | incidence estimée : depense | où : corpus/4-droite/lisnard-nouvelle-energie/2026-05-livret-sante.md, p. 8 (https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-010",
+   "texte": "[lisnard-nouvelle-energie-010] Exonérer de cotisation foncière des entreprises les médecins libéraux en zone sous-dense, réduire leurs prélèvements sociaux pendant cinq ans et accélérer la déductibilité des investissements du cabinet | chiffres donnés : cinq premières années ans (duree) | incidence estimée : baisse-recettes | où : corpus/4-droite/lisnard-nouvelle-energie/2026-05-livret-sante.md, p. 8 (https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-012",
+   "texte": "[lisnard-nouvelle-energie-012] Faciliter la transmission de patientèle libérale, notamment par l'exonération des plus-values professionnelles lors de la cession en zone sous-dense | incidence estimée : baisse-recettes | où : corpus/4-droite/lisnard-nouvelle-energie/2026-05-livret-sante.md, p. 8 (https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-013",
+   "texte": "[lisnard-nouvelle-energie-013] Revaloriser les rémunérations des soignants par les économies issues de la débureaucratisation, en fonction de l'expérience et des responsabilités, avec un objectif chiffré de progression salariale sur 5 ans — Revalorisation fondée sur les responsabilités, non sur les statuts. | chiffres donnés : 5 ans ans (duree) | incidence estimée : depense | où : corpus/4-droite/lisnard-nouvelle-energie/2026-05-livret-sante.md, p. 8 (https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf) ; corpus/4-droite/lisnard-nouvelle-energie/pages/sante.md (https://www.unenouvelleenergie.fr/notre-programme/sante/)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-014",
+   "texte": "[lisnard-nouvelle-energie-014] Rétablir et pérenniser l'exonération de cotisations sociales pour l'ensemble des soignants libéraux en cumul emploi-retraite | incidence estimée : baisse-recettes | où : corpus/4-droite/lisnard-nouvelle-energie/2026-05-livret-sante.md, p. 8 (https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-018",
+   "texte": "[lisnard-nouvelle-energie-018] Exonérer fiscalement les heures supplémentaires pour les soignants en établissement sanitaire, médico-social, social, éducatif ou en lieu d'exercice coordonné | incidence estimée : baisse-recettes | où : corpus/4-droite/lisnard-nouvelle-energie/2026-05-livret-sante.md, p. 8 (https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-025",
+   "texte": "[lisnard-nouvelle-energie-025] Organiser le suivi coordonné des malades chroniques (diabète, maladies cardiovasculaires, obésité sévère) par des équipes de proximité associant médecin, infirmier, diététicien et coach en activité physique — Pour prévenir les complications et réduire les hospitalisations évitables. | incidence estimée : depense | où : corpus/4-droite/lisnard-nouvelle-energie/2026-05-livret-sante.md, p. 9 (https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf) ; corpus/4-droite/lisnard-nouvelle-energie/2026-05-livret-sante.md, p. 4 (https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-028",
+   "texte": "[lisnard-nouvelle-energie-028] Déployer des actions de prévention vers le public : vaccination des personnes vulnérables et des seniors, dépistage de l'hypertension et prévention du diabète, portés par les infirmiers et pharmaciens — Actions menées directement auprès des populations concernées. | incidence estimée : depense | où : corpus/4-droite/lisnard-nouvelle-energie/2026-05-livret-sante.md, p. 9 (https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-030",
+   "texte": "[lisnard-nouvelle-energie-030] Engager un plan de recrutement d'infirmiers scolaires pour le suivi sanitaire effectif — Leur confier la réalisation des bilans de santé à des âges clés et le premier niveau de prévention psychologique. | incidence estimée : depense | où : corpus/4-droite/lisnard-nouvelle-energie/2026-05-livret-sante.md, p. 9 (https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-031",
+   "texte": "[lisnard-nouvelle-energie-031] Mettre en place une stratégie nationale de santé mentale : dépistage précoce, accès simplifié aux soins psychiques, renforcement massif de la pédopsychiatrie, coordination avec les acteurs de terrain | incidence estimée : depense | où : corpus/4-droite/lisnard-nouvelle-energie/2026-05-livret-sante.md, p. 9 (https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-032",
+   "texte": "[lisnard-nouvelle-energie-032] Proposer des incitations fiscales pour les entreprises qui investissent dans la santé de leurs salariés | incidence estimée : baisse-recettes | où : corpus/4-droite/lisnard-nouvelle-energie/2026-05-livret-sante.md, p. 9 (https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-033",
+   "texte": "[lisnard-nouvelle-energie-033] Instaurer des bilans de santé obligatoires à des âges clés pour favoriser la détection précoce | incidence estimée : depense | où : corpus/4-droite/lisnard-nouvelle-energie/2026-05-livret-sante.md, p. 9 (https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-034",
+   "texte": "[lisnard-nouvelle-energie-034] Prévenir les chutes chez les plus de 65 ans par l'activité physique adaptée, l'aménagement des domiciles et l'adaptation de l'espace public | chiffres donnés : 65 ans ans (autre) | incidence estimée : depense | où : corpus/4-droite/lisnard-nouvelle-energie/2026-05-livret-sante.md, p. 9 (https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-035",
+   "texte": "[lisnard-nouvelle-energie-035] Conditionner le financement de chaque programme de prévention à des résultats mesurables — Taux de dépistage atteint, réduction de l'incidence d'une pathologie ciblée, évolution des comportements à risque ; sans évaluation, pas de reconduction. | incidence estimée : economie | où : corpus/4-droite/lisnard-nouvelle-energie/2026-05-livret-sante.md, p. 9 (https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-038",
+   "texte": "[lisnard-nouvelle-energie-038] Renforcer la lutte contre la fraude (actes fictifs, abus de prescriptions, arrêts de travail injustifiés) avec la Carte Vitale biométrique et un contrôle automatisé ciblé | incidence estimée : economie | où : corpus/4-droite/lisnard-nouvelle-energie/2026-05-livret-sante.md, p. 10 (https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-039",
+   "texte": "[lisnard-nouvelle-energie-039] Digitaliser l'intégralité des flux entre professionnels et établissements de santé et en confier le contrôle de cohérence à l'intelligence artificielle, en restaurant l'entente préalable pour les prothèses dentaires et en la renforçant pour les actes les plus coûteux | incidence estimée : economie | où : corpus/4-droite/lisnard-nouvelle-energie/2026-05-livret-sante.md, p. 10 (https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-040",
+   "texte": "[lisnard-nouvelle-energie-040] Renforcer la formation médicale continue et la rendre effective pour tous les praticiens, afin de réduire à la source les prescriptions de routine non fondées sur l'état de l'art | incidence estimée : depense | où : corpus/4-droite/lisnard-nouvelle-energie/2026-05-livret-sante.md, p. 10 (https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-042",
+   "texte": "[lisnard-nouvelle-energie-042] Encourager l'investissement dans l'innovation médicale et numérique (IA diagnostique, robotique chirurgicale, télésurveillance des maladies chroniques, partage sécurisé des données) | incidence estimée : depense | où : corpus/4-droite/lisnard-nouvelle-energie/2026-05-livret-sante.md, p. 10 (https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-046",
+   "texte": "[lisnard-nouvelle-energie-046] Relocaliser les productions critiques de médicaments et dispositifs médicaux en créant un écosystème favorable — Allègement fiscal et administratif, simplification réglementaire, soutien aux filières industrielles stratégiques. | incidence estimée : baisse-recettes | où : corpus/4-droite/lisnard-nouvelle-energie/2026-05-livret-sante.md, p. 10 (https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-048",
+   "texte": "[lisnard-nouvelle-energie-048] Créer un consortium pharmaceutique européen, sur le modèle d'Airbus, pour mutualiser la demande, garantir des prix et relocaliser les chaînes de valeur | incidence estimée : depense | où : corpus/4-droite/lisnard-nouvelle-energie/pages/sante.md (https://www.unenouvelleenergie.fr/notre-programme/sante/)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-049",
+   "texte": "[lisnard-nouvelle-energie-049] Créer des clusters français de biotechnologie et de médecine génomique | incidence estimée : depense | où : corpus/4-droite/lisnard-nouvelle-energie/pages/sante.md (https://www.unenouvelleenergie.fr/notre-programme/sante/)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-050",
+   "texte": "[lisnard-nouvelle-energie-050] Généraliser les maisons de santé pluridisciplinaires à l'échelle de chaque canton — Pour soulager l'hôpital par la relance de la médecine de ville. | incidence estimée : depense | où : corpus/4-droite/lisnard-nouvelle-energie/pages/sante.md (https://www.unenouvelleenergie.fr/notre-programme/sante/) ; corpus/4-droite/lisnard-nouvelle-energie/2026-05-livret-sante.md, p. 4 (https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf)"
+  },
+  {
+   "ref": "lisnard-nouvelle-energie-242",
+   "texte": "[lisnard-nouvelle-energie-242] Différencier au niveau européen les dispositifs médicaux à faible risque (classes I et IIa) avec procédures allégées, créer un fonds national de prise en charge partielle des coûts MDR pour les fabricants de moins de 50 salariés et rendre les délais opposables aux organismes notifiés avec indemnités de retard | chiffres donnés : 50 salariés salariés (cible) | incidence estimée : depense | où : corpus/4-droite/lisnard-nouvelle-energie/livre-noir-de-la-bureaucratie.md, p. 6 (https://www.unenouvelleenergie.fr/api/media/file/Nouvelle_energie_Livre_noir_pages_20_24_inversees.pdf)"
+  }
+ ]
+}

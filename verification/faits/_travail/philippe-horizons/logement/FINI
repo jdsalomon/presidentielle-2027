@@ -1,0 +1,23 @@
+Les 8 éléments ont une ligne de vérification, et la validation finale passe avec zéro erreur. Les lignes de f01 et f02 (reprises de l'exécution précédente) étaient déjà valides. J'ai ajouté a090, a091, a092 et c013 dans f03.jsonl. Les 3 incohérences et omissions étaient déjà dans f02.jsonl, donc je n'ai pas créé de dernier fichier pour elles.
+
+| Élément | Verdict |
+|---|---|
+| a021 (274 000 mises en chantier) | approximatif : l'Insee donne 264 800 (juillet 2026) |
+| a022 (7 000 € de gain sur 100 000 €) | surestime : les droits de mutation d'un primo-accédant représentent environ 5 810 € |
+| a023 (11 millions de m² de bureaux vacants) | approximatif : la source officielle donne « plus de 9 millions » |
+| a024 (seuil de 40 % de logement social) | invérifiable |
+| a090 (logement, première dépense contrainte) | approximatif : le logement pèse environ trois quarts des dépenses contraintes, mais sa part du revenu est stable depuis dix ans |
+| a091 (vente aux occupants, fonds propres et accession) | invérifiable |
+| a092 (TVA du neuf affectée aux communes) | invérifiable : aucune estimation indépendante trouvée |
+| c013 (fonds propres dégagés) | invérifiable : le programme ne donne aucun montant |
+
+Plusieurs pages que j'ai tenté d'ouvrir ont refusé l'accès ou étaient illisibles (rapports USH, ANCOLS, IGEDD, Compte du logement). Pour a090, la part de 30 % des dépenses contraintes vient d'un site qui reprend l'Insee, pas de la publication d'origine. C'est signalé dans les lignes concernées.
+
+Les trois lignes de f02.jsonl :
+- **a022 (incohérence) :** le titre de la mesure limite l'exonération aux moins de 35 ans, mais son texte n'impose aucune condition d'âge. Les « frais de notaire » ne se confondent pas non plus avec les droits de mutation.
+- **a010 (incohérence) :** le livret exclut tout prélèvement supplémentaire, mais prévoit de taxer plus fortement les bureaux vacants non transformés.
+- **a008 et a010 (omission) :** aucune des mesures logement n'est chiffrée dans le total d'environ 150 milliards d'euros d'économies.
+
+TERMINÉ 8 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/philippe-horizons/logement: 8/8 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

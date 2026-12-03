@@ -1,0 +1,20 @@
+TERMINÉ 100 mesures
+
+Le validateur donne 0 erreur et 0 avertissement. Les numéros N°1 à N°40 du programme permanent sont tous présents, et le validateur n'en signale aucun de manquant. Les fichiers sont `01.jsonl` à `04.jsonl`, avec les id `rohou-mei-001` à `100` :
+- `01` : programme permanent, mesures N°1 à N°17 (25 lignes).
+- `02` : énergie, transports, habitat et territoire, N°18 à N°30 (27 lignes).
+- `03` : international et démocratie, N°31 à N°40 (19 lignes).
+- `04` : propositions du projet 2027 qui n'ont pas d'équivalent dans le programme permanent (29 lignes).
+
+Points à connaître :
+- Les deux documents sont des pages web, donc `page` vaut `null` partout.
+- Les mesures communes aux deux documents sont fusionnées en une ligne avec les deux sources.
+- Le bloc « énergie (a à k) » est répété deux fois à l'identique dans le programme permanent. Je l'ai traité une seule fois.
+- Les mesures non numérotées de ce bloc (thorium, éolien, isolation, ferroviaire…) n'ont pas de numéro officiel.
+- Certaines lignes sont des intentions ou des pistes plutôt que des engagements fermes : financement de la transition énergétique (id 038), propositions « Nos priorités » du projet 2027. Je les ai marquées `intention`.
+- Le programme permanent semble dater de 2007-2008 (traité constitutionnel européen, guerre d'Irak, Bush), avec quelques ajouts récents (Lecornu, N°40). Il est traité comme `programme-2027`, puisque le site le présente comme le programme actuel du MEI.
+- La citation de la mesure N°35 sur l'éolien contient « de de » dans le corpus (faute d'origine), recopiée telle quelle.
+- J'ai lancé une commande Bash inutile qui a été refusée. Cela n'a rien changé aux fichiers.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/rohou-mei/p1: 100 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : institutions-democratie 11, territoires-ruralite 11, energie-climat 11, agriculture-alimentation 9, europe-international 9, transports 8, environnement-biodiversite 8, logement 5, entreprises-industrie 4, defense 4, retraites 4, travail-salaires 3, ecole 3, famille-enfance 3, protection-sociale 2, finances-publiques-fiscalite 1, culture-medias-sport 1, immigration 1, etat-services-publics 1, sante 1

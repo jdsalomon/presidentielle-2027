@@ -1,0 +1,17 @@
+Les 5 éléments sont vérifiés et le validateur final donne 0 erreur. Deux sources n'ont pas pu être ouvertes (erreur 403), ce qui limite les verdicts de c010 et c011.
+
+| Réf. | Verdict | Résumé |
+|---|---|---|
+| a041 | trompeur | Le Sénat compte 911 ETPT en moins entre 2007 et 2022. La majorité vient de transferts vers d'autres administrations (513) et seulement 398 sont des suppressions nettes. |
+| a050 | trompeur | L'Insee donne -0,5 % sur un an au T4 2025, mais l'emploi reste 2,1 % au-dessus de fin 2019, donc « chute libre » ne colle pas. Le point bas de 2016 n'a pas pu être confirmé par une série Insee. Le « dumping » des États-Unis et de la Chine n'a pas été vérifié. |
+| a051 | exact | Le Citepa donne 16,9 % des émissions nationales en 2024 (pré-estimation). |
+| c010 | invérifiable | Le programme ne donne aucun montant. La page BNP Paribas qui évoque 0,2 Md€ de CEE fléchés vers l'industrie était inaccessible. |
+| c011 | invérifiable | La Déclaration de Séville évoque la taxation des ressources naturelles en général, pas la fiscalité minière. Le texte officiel de l'ONU était inaccessible. J'ai repris la phrase depuis un résultat de recherche, et la source du candidat est classée « déformée ». |
+
+J'ai ajouté une omission dans f02 : la réintégration de 1000 postes à la DGCCRF et le financement de l'électrification industrielle par les CEE ne sont rattachés à aucun montant dans les passages vérifiés. Cette omission est la seule ligne de la dernière étape. Je n'ai trouvé aucune incohérence interne dans ces passages.
+
+Les fichiers sont dans `verification/faits/_travail/tondelier-les-ecologistes/entreprises-industrie/` (`f01.jsonl` et `f02.jsonl`).
+
+TERMINÉ 5 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/tondelier-les-ecologistes/entreprises-industrie: 5/5 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

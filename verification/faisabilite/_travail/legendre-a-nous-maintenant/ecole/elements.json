@@ -1,0 +1,29 @@
+{
+ "unite": "legendre-a-nous-maintenant/ecole",
+ "a_examiner": [
+  {
+   "ref": "ecole/enseignements-nouveaux",
+   "position": "Enseignements de savoir-faire et savoir-être, journées de reforestation, sport, cuisine, échecs, alimentation saine et respect de la nature."
+  },
+  {
+   "ref": "ecole/numerique",
+   "position": "Enseigner l'usage positif des réseaux sociaux."
+  },
+  {
+   "ref": "ecole/orientation",
+   "position": "Intensifier les stages en entreprises et à l'étranger."
+  },
+  {
+   "ref": "ecole/discipline",
+   "position": "Enseigner la discipline et le respect, non négociables."
+  },
+  {
+   "ref": "ecole/lycee-bac",
+   "position": "Réfléchir à la pertinence de maintenir le bac, réussi par 96 % des élèves."
+  },
+  {
+   "ref": "ecole/rythmes",
+   "position": "Réduire la durée globale de scolarité de 15 à 12 ans, présenté comme une piste."
+  }
+ ]
+}

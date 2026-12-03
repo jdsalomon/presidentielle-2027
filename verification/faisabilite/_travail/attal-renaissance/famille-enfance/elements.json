@@ -1,0 +1,53 @@
+{
+ "unite": "attal-renaissance/famille-enfance",
+ "a_examiner": [
+  {
+   "ref": "famille-enfance/ecole-scolarite",
+   "position": "Adapte les rythmes de l'école au rythme des jeunes et se soucie de la santé mentale de chacun."
+  },
+  {
+   "ref": "famille-enfance/petite-enfance",
+   "position": "Crée un livret d'épargne garde d'enfant sur le modèle du livret A pour financer des places en crèche (3 milliards d'euros). Forme 200 000 professionnels de la petite enfance d'ici 2030."
+  },
+  {
+   "ref": "famille-enfance/justice-mineurs",
+   "position": "Instaure la comparution immédiate pour les mineurs récidivistes, quitte à faire évoluer la Constitution. Impose le traitement des procédures en moins de trois mois et développe TIG et sanctions éducatives."
+  },
+  {
+   "ref": "famille-enfance/numerique-enfants",
+   "position": "Interdit les réseaux sociaux aux moins de 15 ans."
+  },
+  {
+   "ref": "famille-enfance/fiscalite-familles",
+   "position": "Sort les pensions alimentaires reçues pour les enfants du revenu imposable du parent qui en a la charge, ce qui abaisse le revenu fiscal de référence."
+  },
+  {
+   "ref": "famille-enfance/transmission-patrimoine",
+   "position": "Permet aux grands-parents de transmettre à leurs petits-enfants comme à leurs enfants. Ouvre à chaque naissance un plan d'épargne retraite de 1 000 €, abondable jusqu'aux 18 ans de l'enfant avec avantage fiscal."
+  },
+  {
+   "ref": "famille-enfance/pedocriminalite-penal",
+   "position": "Rend imprescriptibles les crimes sexuels sur mineurs, crée un parquet national de lutte contre la pédocriminalité et un service de renseignement spécialisé. Instaure la perpétuité réelle pour les prédateurs les plus dangereux, une surveillance renforcée et des premiers actes d'enquête sous 48 heures."
+  },
+  {
+   "ref": "famille-enfance/controle-honorabilite",
+   "position": "Rend l'attestation d'honorabilité obligatoire pour tous les employeurs publics et privés au contact de mineurs, avant l'embauche, et permet aux parents de l'exiger pour une baby-sitter."
+  },
+  {
+   "ref": "famille-enfance/responsabilite-parents",
+   "position": "Fait assumer aux parents les dégradations commises par leurs enfants, y compris le parent qui n'a pas la garde."
+  },
+  {
+   "ref": "famille-enfance/conciliation-aidants-deuil",
+   "position": "Adapte les horaires entre employeur et salarié à la situation personnelle (garde alternée, proche dépendant), en maintenant les heures mensuelles."
+  },
+  {
+   "ref": "famille-enfance/separation-justice-familiale",
+   "position": "Verse automatiquement la pension alimentaire dès la séparation et la sort du revenu imposable du parent qui a la charge de l'enfant. Offre dans chaque CAF un accompagnement du parcours de séparation."
+  },
+  {
+   "ref": "famille-enfance/monoparentalite",
+   "position": "Crée une carte « famille monoparentale » (transports, loisirs, culture, vacances, accès facilité à la garde) et un droit au répit pour les parents seuls, avec des heures de garde mobilisables en soirée, le week-end ou en urgence."
+  }
+ ]
+}

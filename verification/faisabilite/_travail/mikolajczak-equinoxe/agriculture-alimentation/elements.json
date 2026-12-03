@@ -1,0 +1,73 @@
+{
+ "unite": "mikolajczak-equinoxe/agriculture-alimentation",
+ "a_examiner": [
+  {
+   "ref": "agriculture-alimentation/commerce-international",
+   "position": "Clauses de sauvegarde sanitaires, sociales et environnementales, prix minimum d'importation par droits de douane, suspension ou renégociation des traités au cas par cas."
+  },
+  {
+   "ref": "agriculture-alimentation/souverainete-alimentaire",
+   "position": "Privilégier les approvisionnements locaux sur les importations et étendre le contrôle des investissements étrangers à l'agroalimentaire."
+  },
+  {
+   "ref": "agriculture-alimentation/pac",
+   "position": "Maintenir, sous conditions, la dotation FEADER des régions (0,1 Md€ de coût, 2027)."
+  },
+  {
+   "ref": "agriculture-alimentation/bio-agroecologie",
+   "position": "Accompagner l'agriculture biologique : crédit d'impôt porté à 6 000 €, conversion et maintien, 10 000 emplois aidés (0,37 Md€, 2027)."
+  },
+  {
+   "ref": "agriculture-alimentation/installation-foncier",
+   "position": "Soutenir l'installation de 5 000 à 9 000 jeunes par an avec bonus bio et petites exploitations (0,15 Md€), et aider les collectivités à sécuriser le foncier."
+  },
+  {
+   "ref": "agriculture-alimentation/etiquetage-information",
+   "position": "Nutri-Score obligatoire et affichage systématique de l'éco-score."
+  },
+  {
+   "ref": "agriculture-alimentation/circuits-courts-transformation",
+   "position": "Soutenir les collectivités : foncier agroécologique, installation de fermes, petites structures de transformation et tiers-lieux de commercialisation."
+  },
+  {
+   "ref": "agriculture-alimentation/pesticides",
+   "position": "Respecter les recommandations de l'Anses et les interdictions européennes, mettre fin aux dérogations d'urgence et financer la recherche d'alternatives (0,03 Md€, 2027)."
+  },
+  {
+   "ref": "agriculture-alimentation/grande-distribution",
+   "position": "Obligation de transparence sur marges et approvisionnements de la grande distribution, et encadrement des marges sur les produits bio et locaux."
+  },
+  {
+   "ref": "agriculture-alimentation/formation-recherche",
+   "position": "Adapter les diplômes agricoles vers plus de pratique, gestion et agroécologie, et faciliter la VAE."
+  },
+  {
+   "ref": "agriculture-alimentation/restauration-collective",
+   "position": "Minimum de deux repas végétariens par semaine en restauration collective, avec davantage de bio et de local."
+  },
+  {
+   "ref": "agriculture-alimentation/nutrition-sante",
+   "position": "Interdire la publicité pour les produits gras, salés, sucrés ou ultra-transformés, taxe santé, prix minimum de l'alcool (0,5 € pour 10 g) et éducation à l'alimentation à l'école primaire."
+  },
+  {
+   "ref": "agriculture-alimentation/foret-gestion",
+   "position": "Accélérer le débroussaillement et la création de pare-feux (0,4 Md€, 2027)."
+  },
+  {
+   "ref": "agriculture-alimentation/aleas-climatiques",
+   "position": "Soutenir l'assurance récolte (0,05 Md€, 2027)."
+  },
+  {
+   "ref": "agriculture-alimentation/reduction-conso-animale",
+   "position": "Au minimum deux repas végétariens par semaine en restauration collective."
+  },
+  {
+   "ref": "agriculture-alimentation/securite-sociale-alimentation",
+   "position": "Poursuivre les expérimentations territoriales : chaque foyer reçoit une somme mensuelle à dépenser dans des commerces conventionnés, les participants cotisant selon leurs moyens."
+  },
+  {
+   "ref": "agriculture-alimentation/droit-alimentation",
+   "position": "Inscrire dans la Constitution l'alimentation durable comme droit structurant."
+  }
+ ]
+}

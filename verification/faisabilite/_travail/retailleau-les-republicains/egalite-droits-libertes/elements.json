@@ -1,0 +1,57 @@
+{
+ "unite": "retailleau-les-republicains/egalite-droits-libertes",
+ "a_examiner": [
+  {
+   "ref": "egalite-droits-libertes/laicite-principes",
+   "position": "Inscrire la laïcité et les racines judéo-chrétiennes dans la Constitution, préciser que nul ne peut invoquer sa religion pour s'exonérer de la règle commune, étendre la neutralité aux usagers, sécuriser les crèches de Noël."
+  },
+  {
+   "ref": "egalite-droits-libertes/nationalite-vote",
+   "position": "Supprimer le droit du sol (référendum législatif à l'été 2028) et naturalisation par décret après dix ans de vie en France, casier vierge, autonomie financière et assimilation vérifiée."
+  },
+  {
+   "ref": "egalite-droits-libertes/lois-securitaires",
+   "position": "Interdire la consultation de contenus djihadistes (inscrit dans la Constitution), renforcer la surveillance des radicalisés par référendum au printemps 2028, perquisitions administratives et fouille des téléphones contre l'immigration irrégulière."
+  },
+  {
+   "ref": "egalite-droits-libertes/donnees-numerique",
+   "position": "Recentrer la CNIL sur la protection des mineurs, des publics vulnérables et les abus des grandes plateformes, après audit, à moyens constants."
+  },
+  {
+   "ref": "egalite-droits-libertes/ecole-laicite",
+   "position": "Laïcité sans accommodement, neutralité étendue aux accompagnateurs de sorties, uniforme encouragé, contrat d'engagement signé par chaque famille dont le non-respect entraîne l'exclusion."
+  },
+  {
+   "ref": "egalite-droits-libertes/mixite-ecole",
+   "position": "Supprimer la carte scolaire et la règle non écrite du 80-20, et réaffirmer la liberté de choisir l'école."
+  },
+  {
+   "ref": "egalite-droits-libertes/islamisme-cultes",
+   "position": "Dissoudre les associations communautaristes, possible seulement après la révision constitutionnelle."
+  },
+  {
+   "ref": "egalite-droits-libertes/associations",
+   "position": "Retrait et remboursement des subventions au titre du CER (3 Md€ d'économies), agrément environnemental strict et réversible, dissolution des associations communautaristes, transparence des financements étrangers, fin des subventions à l'agribashing."
+  },
+  {
+   "ref": "egalite-droits-libertes/asile-immigration",
+   "position": "Subordonner le mariage à la régularité du séjour, aligner les conjoints de Français sur les mêmes règles avec transcription avant visa, renverser la présomption de validité des actes d'état civil de certains pays, perquisitions administratives et fouille des téléphones."
+  },
+  {
+   "ref": "egalite-droits-libertes/constitution-egalite",
+   "position": "Dernier mot au peuple via le Congrès (trois cinquièmes) quand une loi est censurée, protéger les lois des interprétations de traités non acceptées, inscrire laïcité et racines judéo-chrétiennes."
+  },
+  {
+   "ref": "egalite-droits-libertes/signes-religieux",
+   "position": "Étendre la neutralité de la loi de 2004 aux accompagnateurs de sorties scolaires et permettre d'étendre la neutralité du service public aux usagers."
+  },
+  {
+   "ref": "egalite-droits-libertes/instruction-ecole-liberte",
+   "position": "Rendre la liberté d'instruire en famille jusqu'à six ans et réaffirmer la liberté de choisir l'école, l'école libre restant soumise aux mêmes programmes et au contrôle pédagogique de l'État."
+  },
+  {
+   "ref": "egalite-droits-libertes/surveillance-biometrie",
+   "position": "Autoriser la vision par ordinateur sous contrôle parlementaire et avis d'une autorité indépendante, avec interdiction de la reconnaissance faciale en temps réel dans l'espace public."
+  }
+ ]
+}

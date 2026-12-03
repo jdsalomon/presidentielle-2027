@@ -1,0 +1,73 @@
+{
+ "unite": "tinland-republique-citoyenne/egalite-droits-libertes",
+ "a_examiner": [
+  {
+   "ref": "egalite-droits-libertes/laicite-principes",
+   "position": "Aucun représentant salarié ni culte subventionné directement ; part d'impôt affectable au culte choisi ; liberté de conscience et reconnaissance de tous les cultes comme héritage spirituel."
+  },
+  {
+   "ref": "egalite-droits-libertes/expression-presse",
+   "position": "Liberté totale et indépendance de la presse, abrogation de la loi Gayssot, fin de la loi Hadopi."
+  },
+  {
+   "ref": "egalite-droits-libertes/nationalite-vote",
+   "position": "Citoyenneté universelle et liberté de circulation ; après cinq ans de résidence, revenu universel, droit de vote à toutes les élections, éligibilité locale et européenne et accès à la fonction publique, sous condition de casier vierge."
+  },
+  {
+   "ref": "egalite-droits-libertes/vss-justice-protection",
+   "position": "Statut de victime pour les femmes, mise en examen directe des agresseurs et éloignement immédiat des hommes violents, femmes et enfants restant au domicile ; lutte contre toutes les violences."
+  },
+  {
+   "ref": "egalite-droits-libertes/lois-securitaires",
+   "position": "Retrait immédiat de la loi sur le renseignement du 5 mai 2015."
+  },
+  {
+   "ref": "egalite-droits-libertes/donnees-numerique",
+   "position": "Abroger le décret d'application de l'article 20 de la loi de programmation militaire."
+  },
+  {
+   "ref": "egalite-droits-libertes/hebergement-victimes",
+   "position": "Éloigner immédiatement l'homme violent du domicile conjugal, les femmes et enfants restant au domicile pour éviter une double peine."
+  },
+  {
+   "ref": "egalite-droits-libertes/discriminations-outils",
+   "position": "Garantir à tous le respect des identités individuelles, sexuelles, culturelles, ethniques et religieuses."
+  },
+  {
+   "ref": "egalite-droits-libertes/asile-immigration",
+   "position": "Reconnaître la citoyenneté universelle et la liberté de circulation et rester ouvert à ceux qui cherchent asile et hospitalité."
+  },
+  {
+   "ref": "egalite-droits-libertes/constitution-egalite",
+   "position": "Permettre à tout citoyen de saisir le Conseil constitutionnel contre une loi, un décret ou leur application, et garantir les libertés individuelles."
+  },
+  {
+   "ref": "egalite-droits-libertes/pma-filiation-gpa",
+   "position": "Encadrement strict de la PMA et de la GPA."
+  },
+  {
+   "ref": "egalite-droits-libertes/prostitution",
+   "position": "Dépénalisation totale de la prostitution volontaire avec maisons closes dans un cadre sanitaire et sécuritaire optimal."
+  },
+  {
+   "ref": "egalite-droits-libertes/racisme-plans-sanctions",
+   "position": "Programme de reconnaissance de toutes les cultures des DOM-TOM pour stopper les « racismes » anti-blanc ou noir."
+  },
+  {
+   "ref": "egalite-droits-libertes/financement-cultes",
+   "position": "Aucun culte subventionné directement ; les citoyens peuvent affecter une part de leur impôt au culte de leur choix ou à une association."
+  },
+  {
+   "ref": "egalite-droits-libertes/surveillance-biometrie",
+   "position": "Réglementation stricte de la vidéosurveillance, non-adhésion au projet INDECT, accès immédiat aux dossiers des renseignements généraux."
+  },
+  {
+   "ref": "egalite-droits-libertes/police-deontologie",
+   "position": "Réforme totale de la police et de la gendarmerie, renvoi immédiat sans indemnités des auteurs d'abus, sélection des candidats pour leur empathie."
+  },
+  {
+   "ref": "egalite-droits-libertes/langues-outremer",
+   "position": "Co-officialité de la langue corse avec le français, programme étendu aux peuples breton et basque, reconnaissance de toutes les cultures des DOM-TOM."
+  }
+ ]
+}

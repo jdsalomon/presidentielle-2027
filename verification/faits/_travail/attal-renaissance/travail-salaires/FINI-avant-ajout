@@ -1,0 +1,24 @@
+J'ai vérifié les 20 éléments du thème « travail-salaires » pour Gabriel Attal. La validation finale passe sans erreur. J'ai écrit trois fichiers dans `verification/faits/_travail/attal-renaissance/travail-salaires/` : `f01.jsonl` (éléments 1 à 10), `f02.jsonl` (éléments 11 à 20) et `f03.jsonl` (les 4 incohérences et omissions).
+
+**Verdicts :**
+- **Faux (1) :** a048, les 3 300 € net. L'écart de croissance de la productivité est de 0,6 point par an entre les États-Unis et la France (1997-2019), soit environ 13 % sur 20 ans, pas 50 %.
+- **Trompeur (2) :** a049 (110 heures), a084 (congé climatique).
+- **Exact (1) :** a105 (salaire médian de 2 200 €).
+- **Invérifiable (2) :** a051 (âge d'entrée sur le marché du travail) et a109 (l'IA qui paie les hausses de salaires).
+- **Surestime (1) :** c020. Les dépenses de chômage et d'indemnités journalières maladie totalisent environ 49 Md€ pour un coût annoncé d'environ 40 Md€, ce qui exigerait de les réduire d'environ 80 %.
+- **Approximatif (13) :** tous les autres.
+
+**Réserves sur les sources :**
+- La page Urssaf était inaccessible. Pour a106 (rapport entre net et coût employeur), je n'ai que des simulateurs privés. Le verdict est donc un ordre de grandeur.
+- Les PDF de l'OCDE (Education at a Glance 2024) et du Secrétariat général du gouvernement n'ont pas pu être lus. Pour a050, a051 et a059, j'ai utilisé l'Insee et un article de Contrepoints qui reprend le chiffre.
+- Certains extraits (a089, a127, c020) viennent des résumés de recherche et non d'une page ouverte.
+
+**Incohérences et omissions (4) :**
+- **c008 / c020 :** le programme baisse les charges salariales mais finance par des économies sur le chômage et les indemnités journalières. Or les cotisations salariales maladie et chômage ont été supprimées en 2018.
+- **a108 / c020 :** le coût de 40 Md€ n'est pas couvert par les économies annoncées.
+- **a071 / a108 :** « aucun impôt » face à une hausse de TVA non exclue à terme, d'après la presse.
+- **Omission :** le coût du droit au brut n'apparaît pas dans les 150 Md€ d'économies.
+
+TERMINÉ 20 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/travail-salaires: 20/20 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

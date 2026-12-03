@@ -1,0 +1,23 @@
+Les 9 éléments sont vérifiés et le validateur ne signale aucune erreur. Il compte 2 incohérences ou omissions. Les lignes sont dans `f01.jsonl` (les 9 éléments) et `f02.jsonl` (les incohérences).
+
+| Élément | Verdict | Point clé |
+|---|---|---|
+| a017 | approximatif | La dette a augmenté d'environ 1 277 Md€ depuis fin 2017 (Insee, T1 2026). Le chiffre de 1 400 Md€ est arrondi à la hausse. |
+| a018 | approximatif | L'OFCE confirme le poids des baisses d'impôts non financées. Il attribue aussi 44 à 47 % de la hausse de la dette 2007-2023 aux crises. |
+| a024 | approximatif | France Stratégie estime le coût de la suppression de l'ISF à 4,5 Md€ en 2022, contre « plus de cinq » annoncé. Je n'ai lu cette estimation que dans un article de presse, pas dans le rapport. |
+| a032 | exact | Les impôts de production représentent 4,4 % du PIB en France en 2020, contre environ 1 % ou moins en Allemagne (Eurostat, repris par l'Institut Montaigne). Les données les plus récentes que j'ai trouvées datent de 2020 à 2022. |
+| a034 | approximatif | Les 117,5 % et l'écart de 19 points sont exacts (Insee). La zone euro est à 88,9 % au T1 2026 (Eurostat), pas « stable autour de 86 % ». |
+| a035 | approximatif | Le Sénat écrit que la charge de la dette « devrait devenir à terme » le premier poste, et la classe deuxième dans le PLF 2026, derrière l'Enseignement scolaire. Le classement dépend du périmètre retenu (pensions incluses ou non). La page du Sénat ne donne pas elle-même ce classement détaillé. |
+| a036 | invérifiable | Aucune donnée publique sur le nombre d'experts. |
+| a037 | invérifiable | C'est une qualification de la démarche du candidat, sans donnée mesurable. |
+| c001 | invérifiable | Le passage ne donne aucun montant, ni pour la baisse d'impôts ni pour les économies sur les aides fiscales. |
+
+Les deux lignes de `f02.jsonl` sont les suivantes :
+- **Incohérence (a017 et a034) :** la hausse de 1 400 Md€ ne correspond pas aux 117,5 % du PIB cités dans le même document. Ce niveau de dette représente environ 1 277 Md€ de plus que fin 2017.
+- **Omission (a037 et c001) :** le candidat dénonce des « financements de façade », mais ne chiffre pas le financement de sa propre baisse des impôts de production.
+
+Pour a035 et a032, les pages ouvertes ne m'ont pas permis de recopier les extraits plus précis que j'espérais, notamment le PDF de Fipeco.
+
+TERMINÉ 9 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/cazeneuve-la-convention/finances-publiques-fiscalite: 9/9 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

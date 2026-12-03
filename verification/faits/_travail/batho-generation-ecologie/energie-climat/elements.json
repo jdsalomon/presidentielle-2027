@@ -1,0 +1,95 @@
+{
+ "unite": "batho-generation-ecologie/energie-climat",
+ "a_verifier": [
+  {
+   "ref": "batho-generation-ecologie-a018",
+   "texte": "[batho-generation-ecologie-a018] AFFIRMATION (constat) : Les souffrances de l'été 2026, la vie chère et l'aggravation de la dette ont une même cause : la dépendance aux énergies fossiles à l'origine du réchauffement climatique | source citée par le candidat : aucune | citation : « Les souffrances de l’été 2026, la vie chère et l’aggravation de la dette ont une même cause : notre dépendance aux énergies fossiles à l’origine du réchauffement climatique. » | où : corpus/2-gauche/batho-generation-ecologie/priorites/la-securite-climatique-et-la-paix.md (https://delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/)"
+  },
+  {
+   "ref": "batho-generation-ecologie-a019",
+   "texte": "[batho-generation-ecologie-a019] AFFIRMATION (constat) : Le climat tempéré qui a permis le développement de notre civilisation est en train de disparaître | source citée par le candidat : aucune | citation : « Notre civilisation a pu se développer grâce à un climat tempéré qui est en train de disparaître. » | où : corpus/2-gauche/batho-generation-ecologie/priorites/la-securite-climatique-et-la-paix.md (https://delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/)"
+  },
+  {
+   "ref": "batho-generation-ecologie-a020",
+   "texte": "[batho-generation-ecologie-a020] AFFIRMATION (constat) : Toutes les recommandations face au choc climatique figurent dans les rapports du Haut Conseil pour le Climat, de la Cour des comptes, du Shift Project et de nombreux experts | source citée par le candidat : Haut Conseil pour le Climat, Cour des comptes, Shift Project, rapports | citation : « Toutes les recommandations sont dans les rapports du Haut Conseil pour le Climat, de la Cour des comptes, ou encore du Shift Project et de nombreux experts. » | où : corpus/2-gauche/batho-generation-ecologie/priorites/la-securite-climatique-et-la-paix.md (https://delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/)"
+  },
+  {
+   "ref": "batho-generation-ecologie-a021",
+   "texte": "[batho-generation-ecologie-a021] AFFIRMATION (constat) : La dépendance de la France aux énergies fossiles importées lui coûte 60 milliards d'euros chaque année | chiffres : 60 mds € par an | source citée par le candidat : aucune | citation : « C’est ce que notre dépendance aux énergies fossiles importées coûte à la France chaque année. » | où : corpus/2-gauche/batho-generation-ecologie/priorites/la-securite-climatique-et-la-paix.md (https://delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/)"
+  },
+  {
+   "ref": "batho-generation-ecologie-a022",
+   "texte": "[batho-generation-ecologie-a022] AFFIRMATION (constat) : C'est comme si chaque ménage français versait 450 euros par an aux États-Unis de Trump et à la Russie de Poutine pour rouler, se chauffer et faire marcher l'économie | chiffres : 450 euros par an et par ménage | source citée par le candidat : aucune | citation : « C’est comme si chaque ménage français versait 450 euros par an aux États-Unis de Trump et à la Russie de Poutine pour rouler, se chauffer et faire marcher notre économie. » | où : corpus/2-gauche/batho-generation-ecologie/priorites/la-securite-climatique-et-la-paix.md (https://delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/)"
+  },
+  {
+   "ref": "batho-generation-ecologie-c002",
+   "texte": "[batho-generation-ecologie-c002] CHIFFRAGE (source) : Haut Conseil pour le Climat, Cour des comptes, Shift Project — rapports dont les recommandations seraient appliquées face au changement climatique | mesures : Placer la science au cœur des décisions démocratiques et appliquer les recommandations du Haut Conseil pour le Climat, d | source citée par le candidat : Haut Conseil pour le Climat, Cour des comptes, Shift Project | citation : « Toutes les recommandations sont dans les rapports du Haut Conseil pour le Climat, de la Cour des comptes, ou encore du Shift Project et de nombreux experts. » | où : corpus/2-gauche/batho-generation-ecologie/priorites/la-securite-climatique-et-la-paix.md (https://delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/)"
+  }
+ ],
+ "contexte": [],
+ "refs_contexte": [
+  "batho-generation-ecologie-001",
+  "batho-generation-ecologie-002",
+  "batho-generation-ecologie-003",
+  "batho-generation-ecologie-004",
+  "batho-generation-ecologie-005",
+  "batho-generation-ecologie-006",
+  "batho-generation-ecologie-007",
+  "batho-generation-ecologie-008",
+  "batho-generation-ecologie-009",
+  "batho-generation-ecologie-010",
+  "batho-generation-ecologie-011",
+  "batho-generation-ecologie-012",
+  "batho-generation-ecologie-013",
+  "batho-generation-ecologie-014",
+  "batho-generation-ecologie-015",
+  "batho-generation-ecologie-016",
+  "batho-generation-ecologie-017",
+  "batho-generation-ecologie-018",
+  "batho-generation-ecologie-019",
+  "batho-generation-ecologie-020",
+  "batho-generation-ecologie-021",
+  "batho-generation-ecologie-022",
+  "batho-generation-ecologie-023",
+  "batho-generation-ecologie-024",
+  "batho-generation-ecologie-025",
+  "batho-generation-ecologie-026",
+  "batho-generation-ecologie-027",
+  "batho-generation-ecologie-028",
+  "batho-generation-ecologie-029",
+  "batho-generation-ecologie-030",
+  "batho-generation-ecologie-031",
+  "batho-generation-ecologie-032",
+  "batho-generation-ecologie-033",
+  "batho-generation-ecologie-034",
+  "batho-generation-ecologie-035",
+  "batho-generation-ecologie-036",
+  "batho-generation-ecologie-037",
+  "batho-generation-ecologie-a001",
+  "batho-generation-ecologie-a002",
+  "batho-generation-ecologie-a003",
+  "batho-generation-ecologie-a004",
+  "batho-generation-ecologie-a005",
+  "batho-generation-ecologie-a006",
+  "batho-generation-ecologie-a007",
+  "batho-generation-ecologie-a008",
+  "batho-generation-ecologie-a009",
+  "batho-generation-ecologie-a010",
+  "batho-generation-ecologie-a011",
+  "batho-generation-ecologie-a012",
+  "batho-generation-ecologie-a013",
+  "batho-generation-ecologie-a014",
+  "batho-generation-ecologie-a015",
+  "batho-generation-ecologie-a016",
+  "batho-generation-ecologie-a017",
+  "batho-generation-ecologie-a018",
+  "batho-generation-ecologie-a019",
+  "batho-generation-ecologie-a020",
+  "batho-generation-ecologie-a021",
+  "batho-generation-ecologie-a022",
+  "batho-generation-ecologie-a023",
+  "batho-generation-ecologie-a024",
+  "batho-generation-ecologie-c001",
+  "batho-generation-ecologie-c002"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "unite": "philippe-horizons/travail-salaires",
+ "a_chiffrer": [
+  {
+   "ref": "philippe-horizons-128",
+   "texte": "[philippe-horizons-128] Augmenter le salaire net en baissant la dépense sociale — Une partie des économies sur les retraites, l'assurance chômage et les arrêts maladie sera redistribuée en pouvoir d'achat pour les salariés. | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 26 ; corpus/3-centre/philippe-horizons/themes/travail.md (https://www.edouardphilippe.fr/programme/travail)"
+  },
+  {
+   "ref": "philippe-horizons-130",
+   "texte": "[philippe-horizons-130] Exonérer d'impôt et de cotisations salariales les heures travaillées au-delà de 35 heures | chiffres donnés : 35 heures heures par semaine (cible) | incidence estimée : baisse-recettes | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 26 ; corpus/3-centre/philippe-horizons/themes/travail.md (https://www.edouardphilippe.fr/programme/travail)"
+  },
+  {
+   "ref": "philippe-horizons-131",
+   "texte": "[philippe-horizons-131] Supprimer les cotisations patronales au-delà de la 37e heure — Pour un salarié au SMIC qui travaille deux heures de plus par semaine, le gain sera de plus de 1 000 € par an. | chiffres donnés : 37e heure heure hebdomadaire (cible) ; plus de 1 000 € par an (autre) | incidence estimée : baisse-recettes | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 26 ; corpus/3-centre/philippe-horizons/themes/travail.md (https://www.edouardphilippe.fr/programme/travail)"
+  },
+  {
+   "ref": "philippe-horizons-132",
+   "texte": "[philippe-horizons-132] Soutenir l'apprentissage : rétablir les prépa apprentissage et concentrer l'effort sur les métiers de production | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 26 ; corpus/3-centre/philippe-horizons/le-programme-15-themes.md (https://www.edouardphilippe.fr/programme)"
+  },
+  {
+   "ref": "philippe-horizons-133",
+   "texte": "[philippe-horizons-133] Instaurer un droit à la reconversion pour les salariés dont le métier est menacé par l'intelligence artificielle — Pour que personne ne soit laissé seul face à l'arrivée de l'IA dans le monde du travail. | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 26 ; corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 32"
+  }
+ ]
+}

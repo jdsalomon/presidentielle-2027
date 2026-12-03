@@ -1,0 +1,812 @@
+{
+ "theme": "defense",
+ "mesures_lues": 430,
+ "ecartees": [
+  "roussel-pcf-198",
+  "ruffin-debout-056",
+  "ruffin-debout-440",
+  "tondelier-les-ecologistes-326",
+  "tondelier-les-ecologistes-867",
+  "becht-sans-etiquette-104",
+  "becht-sans-etiquette-157",
+  "dupont-aignan-debout-la-france-298",
+  "dupont-aignan-debout-la-france-410",
+  "retailleau-les-republicains-265",
+  "branco-les-ruches-394",
+  "rohou-mei-096",
+  "tinland-republique-citoyenne-259"
+ ],
+ "sujets": [
+  {
+   "slug": "budget-defense",
+   "question": "Quel niveau d'effort budgétaire consacrer à la défense ?",
+   "description": "Hausse, maintien ou réorientation du budget des armées, trajectoire de la LPM, objectif de 5 % du PIB, arbitrage avec les dépenses sociales.",
+   "mesures": [
+    "kazib-revolution-permanente-029",
+    "kazib-revolution-permanente-103",
+    "labib-npa-revolutionnaires-010",
+    "melenchon-lfi-939",
+    "batho-generation-ecologie-020",
+    "bouamrane-ps-dissident-028",
+    "cazeneuve-la-convention-102",
+    "cazeneuve-la-convention-103",
+    "glucksmann-place-publique-ps-005",
+    "mikolajczak-equinoxe-068",
+    "roussel-pcf-060",
+    "roussel-pcf-153",
+    "roussel-pcf-420",
+    "attal-renaissance-003",
+    "attal-renaissance-014",
+    "attal-renaissance-187",
+    "dupont-aignan-debout-la-france-060",
+    "lisnard-nouvelle-energie-087",
+    "le-pen-rn-018",
+    "asselineau-upr-018",
+    "asselineau-upr-202",
+    "legendre-a-nous-maintenant-076",
+    "tinland-republique-citoyenne-251",
+    "villepin-la-france-humaniste-052"
+   ]
+  },
+  {
+   "slug": "otan",
+   "question": "Quelle relation la France doit-elle avoir avec l'OTAN ?",
+   "description": "Maintien, sortie du commandement intégré ou de l'organisation, interopérabilité et coûts de l'appartenance.",
+   "mesures": [
+    "melenchon-lfi-067",
+    "melenchon-lfi-722",
+    "melenchon-lfi-936",
+    "cazeneuve-la-convention-106",
+    "roussel-pcf-015",
+    "roussel-pcf-389",
+    "roussel-pcf-418",
+    "philippe-horizons-080",
+    "dupont-aignan-debout-la-france-129",
+    "philippot-les-patriotes-111",
+    "asselineau-upr-001",
+    "asselineau-upr-018",
+    "asselineau-upr-204",
+    "asselineau-upr-209",
+    "branco-les-ruches-003",
+    "branco-les-ruches-255",
+    "lassalle-resistons-143",
+    "legendre-a-nous-maintenant-074",
+    "tinland-republique-citoyenne-252",
+    "tinland-republique-citoyenne-291",
+    "villepin-la-france-humaniste-097"
+   ]
+  },
+  {
+   "slug": "posture-strategique",
+   "question": "Quelle doctrine stratégique générale pour la France (alignement, non-alignement, indépendance, défense du territoire) ?",
+   "description": "Orientation d'ensemble de la politique de défense et de la place de la France face aux grandes puissances.",
+   "mesures": [
+    "melenchon-lfi-067",
+    "melenchon-lfi-069",
+    "roussel-pcf-015",
+    "roussel-pcf-017",
+    "roussel-pcf-042",
+    "dupont-aignan-debout-la-france-129",
+    "asselineau-upr-203",
+    "branco-les-ruches-736",
+    "branco-les-ruches-737",
+    "polony-nous-sommes-la-france-012",
+    "polony-nous-sommes-la-france-014",
+    "rohou-mei-062",
+    "tinland-republique-citoyenne-032"
+   ]
+  },
+  {
+   "slug": "livre-blanc-lpm",
+   "question": "Quel cadre de planification de la défense (Livre blanc, loi de programmation militaire, revue des programmes) ?",
+   "description": "Documents stratégiques, nouvelle LPM, revue ou pilotage des programmes d'armement.",
+   "mesures": [
+    "roussel-pcf-437",
+    "tondelier-les-ecologistes-824",
+    "attal-renaissance-059",
+    "attal-renaissance-121",
+    "philippe-horizons-074",
+    "le-pen-rn-018",
+    "asselineau-upr-203",
+    "villepin-la-france-humaniste-052"
+   ]
+  },
+  {
+   "slug": "defense-europeenne",
+   "question": "Quelle place pour une défense européenne commune (armée, commandement, clause d'assistance, financement) ?",
+   "description": "Intégration, refus ou suspension de l'Europe de la défense, fonds européens, solidarité entre États membres, bouclier antimissile européen.",
+   "mesures": [
+    "melenchon-lfi-916",
+    "melenchon-lfi-934",
+    "melenchon-lfi-940",
+    "cazeneuve-la-convention-106",
+    "cazeneuve-la-convention-108",
+    "cazeneuve-la-convention-117",
+    "glucksmann-place-publique-ps-005",
+    "roussel-pcf-045",
+    "tondelier-les-ecologistes-824",
+    "tondelier-les-ecologistes-838",
+    "tondelier-les-ecologistes-839",
+    "attal-renaissance-090",
+    "becht-sans-etiquette-338",
+    "becht-sans-etiquette-339",
+    "becht-sans-etiquette-344",
+    "becht-sans-etiquette-346",
+    "becht-sans-etiquette-364",
+    "le-pen-rn-016",
+    "philippot-les-patriotes-112",
+    "rohou-mei-058",
+    "villepin-la-france-humaniste-096",
+    "villepin-la-france-humaniste-097"
+   ]
+  },
+  {
+   "slug": "dissuasion-maintien",
+   "question": "Quelle doctrine, quels moyens et quel contrôle pour la dissuasion nucléaire française ?",
+   "description": "Maintien, modernisation, financement, indépendance de décision et débat sur la doctrine de la dissuasion.",
+   "mesures": [
+    "roussel-pcf-442",
+    "roussel-pcf-443",
+    "roussel-pcf-444",
+    "roussel-pcf-446",
+    "tondelier-les-ecologistes-833",
+    "attal-renaissance-016",
+    "becht-sans-etiquette-222",
+    "becht-sans-etiquette-345",
+    "philippe-horizons-077",
+    "dupont-aignan-debout-la-france-161",
+    "dupont-aignan-debout-la-france-164",
+    "le-pen-rn-015",
+    "philippot-les-patriotes-113",
+    "collovati-le-peuple-francais-057"
+   ]
+  },
+  {
+   "slug": "dissuasion-europe",
+   "question": "La dissuasion nucléaire française doit-elle être étendue ou partagée avec des partenaires européens ?",
+   "description": "Dissuasion avancée, garantie nucléaire aux autres pays européens, double clé, ou refus de toute européanisation.",
+   "mesures": [
+    "cazeneuve-la-convention-107",
+    "glucksmann-place-publique-ps-006",
+    "roussel-pcf-045",
+    "roussel-pcf-444",
+    "roussel-pcf-445",
+    "tondelier-les-ecologistes-832",
+    "tondelier-les-ecologistes-833",
+    "attal-renaissance-016",
+    "attal-renaissance-199",
+    "becht-sans-etiquette-346",
+    "philippot-les-patriotes-113"
+   ]
+  },
+  {
+   "slug": "desarmement-nucleaire",
+   "question": "Quelle politique de désarmement et de non-prolifération (TIAN, TNP, armes conventionnelles) ?",
+   "description": "Adhésion ou observation du TIAN, relance du TNP, zones sans armes nucléaires, conventions sur les armes classiques et sécurité des sites nucléaires.",
+   "mesures": [
+    "melenchon-lfi-947",
+    "melenchon-lfi-951",
+    "roussel-pcf-047",
+    "roussel-pcf-059",
+    "roussel-pcf-386",
+    "roussel-pcf-387",
+    "roussel-pcf-395",
+    "roussel-pcf-447",
+    "tondelier-les-ecologistes-830",
+    "tondelier-les-ecologistes-831",
+    "tondelier-les-ecologistes-859",
+    "tondelier-les-ecologistes-878"
+   ]
+  },
+  {
+   "slug": "essais-nucleaires-polynesie",
+   "question": "Quelle réparation pour les victimes des essais nucléaires français ?",
+   "description": "Indemnisation, prise en charge et dépollution en Polynésie.",
+   "mesures": [
+    "melenchon-lfi-482",
+    "tondelier-les-ecologistes-644"
+   ]
+  },
+  {
+   "slug": "service-national",
+   "question": "Faut-il instaurer, rétablir ou supprimer un service national (militaire, civil, SNU) ?",
+   "description": "Forme, durée, caractère obligatoire ou volontaire du service national, du service civique et des dispositifs pour la jeunesse.",
+   "mesures": [
+    "kazib-revolution-permanente-030",
+    "melenchon-lfi-379",
+    "melenchon-lfi-592",
+    "melenchon-lfi-594",
+    "glucksmann-place-publique-ps-288",
+    "roussel-pcf-064",
+    "roussel-pcf-419",
+    "becht-sans-etiquette-234",
+    "philippe-horizons-071",
+    "philippe-horizons-072",
+    "dupont-aignan-debout-la-france-062",
+    "dupont-aignan-debout-la-france-391",
+    "retailleau-les-republicains-015",
+    "le-pen-rn-059",
+    "branco-les-ruches-039",
+    "branco-les-ruches-431",
+    "lassalle-resistons-001",
+    "rohou-mei-006",
+    "tinland-republique-citoyenne-254",
+    "villepin-la-france-humaniste-054"
+   ]
+  },
+  {
+   "slug": "reserve-garde-nationale",
+   "question": "Quel rôle et quel format pour la réserve et une garde nationale ?",
+   "description": "Effectifs, statut, mobilisation des réservistes et création d'une garde nationale.",
+   "mesures": [
+    "melenchon-lfi-593",
+    "melenchon-lfi-595",
+    "cazeneuve-la-convention-109",
+    "glucksmann-place-publique-ps-004",
+    "roussel-pcf-421",
+    "roussel-pcf-422",
+    "roussel-pcf-423",
+    "roussel-pcf-424",
+    "becht-sans-etiquette-223",
+    "philippe-horizons-073",
+    "dupont-aignan-debout-la-france-176",
+    "branco-les-ruches-039",
+    "lassalle-resistons-150",
+    "villepin-la-france-humaniste-054",
+    "villepin-la-france-humaniste-167",
+    "villepin-la-france-humaniste-189"
+   ]
+  },
+  {
+   "slug": "condition-militaire",
+   "question": "Quelles mesures pour la condition des militaires, des blessés et des anciens combattants ?",
+   "description": "Soldes, logement, fidélisation, santé, droits, égalité femmes-hommes et lutte contre les violences dans les armées, reconnaissance des anciens combattants.",
+   "mesures": [
+    "melenchon-lfi-954",
+    "melenchon-lfi-956",
+    "roussel-pcf-425",
+    "tondelier-les-ecologistes-836",
+    "tondelier-les-ecologistes-900",
+    "tondelier-les-ecologistes-901",
+    "becht-sans-etiquette-286",
+    "dupont-aignan-debout-la-france-061",
+    "dupont-aignan-debout-la-france-173",
+    "dupont-aignan-debout-la-france-174",
+    "dupont-aignan-debout-la-france-175",
+    "asselineau-upr-205",
+    "asselineau-upr-206",
+    "asselineau-upr-207",
+    "collovati-le-peuple-francais-060",
+    "egger-solution-democratique-025"
+   ]
+  },
+  {
+   "slug": "propriete-publique-industrie-defense",
+   "question": "Quel rôle pour l'État dans le capital et la gouvernance de l'industrie de défense (nationalisation, pôle public) ?",
+   "description": "Pôle public de l'armement, prises de participation, nationalisations, contrôle de la gouvernance et des profits des industriels.",
+   "mesures": [
+    "arthaud-lutte-ouvriere-009",
+    "arthaud-lutte-ouvriere-010",
+    "melenchon-lfi-723",
+    "melenchon-lfi-946",
+    "roussel-pcf-043",
+    "roussel-pcf-426",
+    "roussel-pcf-430",
+    "roussel-pcf-434",
+    "roussel-pcf-438",
+    "ruffin-debout-306",
+    "ruffin-debout-308",
+    "dupont-aignan-debout-la-france-181",
+    "branco-les-ruches-232",
+    "branco-les-ruches-233",
+    "branco-les-ruches-234",
+    "lassalle-resistons-064"
+   ]
+  },
+  {
+   "slug": "production-armement-souverain",
+   "question": "Comment renforcer la production et l'autonomie industrielle de défense (munitions, relocalisation, souveraineté) ?",
+   "description": "Lignes de production, stocks de munitions, relocalisation, dépendances, contrôle des investissements étrangers, financement et commande publique des entreprises de défense.",
+   "mesures": [
+    "melenchon-lfi-943",
+    "cazeneuve-la-convention-104",
+    "glucksmann-place-publique-ps-001",
+    "mikolajczak-equinoxe-157",
+    "mikolajczak-equinoxe-170",
+    "roussel-pcf-431",
+    "roussel-pcf-433",
+    "roussel-pcf-435",
+    "roussel-pcf-439",
+    "roussel-pcf-440",
+    "ruffin-debout-290",
+    "attal-renaissance-076",
+    "attal-renaissance-108",
+    "becht-sans-etiquette-002",
+    "becht-sans-etiquette-008",
+    "becht-sans-etiquette-226",
+    "becht-sans-etiquette-227",
+    "philippe-horizons-075",
+    "dupont-aignan-debout-la-france-177",
+    "dupont-aignan-debout-la-france-178",
+    "dupont-aignan-debout-la-france-181",
+    "retailleau-les-republicains-389",
+    "le-pen-rn-128",
+    "le-pen-rn-130",
+    "asselineau-upr-208",
+    "branco-les-ruches-232",
+    "branco-les-ruches-249",
+    "lassalle-resistons-148",
+    "legendre-a-nous-maintenant-048",
+    "villepin-la-france-humaniste-053",
+    "villepin-la-france-humaniste-098"
+   ]
+  },
+  {
+   "slug": "preference-europeenne-achats",
+   "question": "Faut-il une préférence européenne ou nationale dans les achats militaires ?",
+   "description": "Règles de préférence pour la commande publique de défense et conditions des financements communs.",
+   "mesures": [
+    "cazeneuve-la-convention-105",
+    "mikolajczak-equinoxe-157",
+    "attal-renaissance-156",
+    "philippe-horizons-078",
+    "dupont-aignan-debout-la-france-182",
+    "retailleau-les-republicains-266",
+    "retailleau-les-republicains-394",
+    "le-pen-rn-017"
+   ]
+  },
+  {
+   "slug": "cooperations-programmes-europeens",
+   "question": "Quelles coopérations industrielles européennes d'armement maintenir, lancer ou abandonner (SCAF, MGCS, drone MALE, corvette) ?",
+   "description": "Participation aux programmes d'armement communs et organisation industrielle européenne.",
+   "mesures": [
+    "cazeneuve-la-convention-105",
+    "roussel-pcf-441",
+    "tondelier-les-ecologistes-839",
+    "tondelier-les-ecologistes-840",
+    "attal-renaissance-088",
+    "attal-renaissance-089",
+    "dupont-aignan-debout-la-france-179",
+    "dupont-aignan-debout-la-france-180",
+    "branco-les-ruches-240",
+    "branco-les-ruches-247"
+   ]
+  },
+  {
+   "slug": "exportations-armes",
+   "question": "Comment encadrer ou limiter les exportations d'armes ?",
+   "description": "Contrôle parlementaire, application du traité sur le commerce des armes, interdictions ou arrêts d'exportations, pilotage politique des ventes.",
+   "mesures": [
+    "melenchon-lfi-949",
+    "melenchon-lfi-950",
+    "glucksmann-place-publique-ps-007",
+    "roussel-pcf-388",
+    "roussel-pcf-426",
+    "tondelier-les-ecologistes-834",
+    "tondelier-les-ecologistes-835",
+    "tondelier-les-ecologistes-861",
+    "lassalle-resistons-147",
+    "villepin-la-france-humaniste-108"
+   ]
+  },
+  {
+   "slug": "embargo-armes-israel",
+   "question": "Faut-il décider un embargo sur les armes à destination d'Israël ?",
+   "description": "Embargo, sanctions et rupture des relations commerciales avec Israël.",
+   "mesures": [
+    "melenchon-lfi-969",
+    "roussel-pcf-049",
+    "roussel-pcf-378",
+    "tondelier-les-ecologistes-874"
+   ]
+  },
+  {
+   "slug": "format-armees-equipements",
+   "question": "Quels objectifs de format et d'équipements pour les armées de terre, de l'air et de mer ?",
+   "description": "Effectifs, chars, avions, frégates, sous-marins, missiles, maintien en condition opérationnelle et préparation à la haute intensité.",
+   "mesures": [
+    "cazeneuve-la-convention-103",
+    "roussel-pcf-418",
+    "roussel-pcf-427",
+    "roussel-pcf-428",
+    "roussel-pcf-429",
+    "tondelier-les-ecologistes-825",
+    "tondelier-les-ecologistes-826",
+    "tondelier-les-ecologistes-829",
+    "attal-renaissance-200",
+    "becht-sans-etiquette-217",
+    "becht-sans-etiquette-218",
+    "becht-sans-etiquette-219",
+    "becht-sans-etiquette-220",
+    "becht-sans-etiquette-222",
+    "dupont-aignan-debout-la-france-064",
+    "dupont-aignan-debout-la-france-163",
+    "dupont-aignan-debout-la-france-165",
+    "dupont-aignan-debout-la-france-166",
+    "dupont-aignan-debout-la-france-167",
+    "dupont-aignan-debout-la-france-169",
+    "le-pen-rn-015",
+    "asselineau-upr-208",
+    "branco-les-ruches-235",
+    "branco-les-ruches-236",
+    "branco-les-ruches-238",
+    "branco-les-ruches-239",
+    "branco-les-ruches-240",
+    "branco-les-ruches-242",
+    "branco-les-ruches-243",
+    "branco-les-ruches-244",
+    "branco-les-ruches-245",
+    "branco-les-ruches-246",
+    "branco-les-ruches-247",
+    "branco-les-ruches-248",
+    "branco-les-ruches-250",
+    "branco-les-ruches-251",
+    "branco-les-ruches-252",
+    "branco-les-ruches-253",
+    "tinland-republique-citoyenne-257"
+   ]
+  },
+  {
+   "slug": "porte-avions",
+   "question": "Faut-il construire un nouveau porte-avions ?",
+   "description": "Second porte-avions, alternative en frégates, sort du Charles de Gaulle.",
+   "mesures": [
+    "roussel-pcf-016",
+    "roussel-pcf-427",
+    "becht-sans-etiquette-219",
+    "becht-sans-etiquette-221",
+    "dupont-aignan-debout-la-france-060",
+    "dupont-aignan-debout-la-france-064",
+    "branco-les-ruches-237"
+   ]
+  },
+  {
+   "slug": "drones-robotique-ia-militaire",
+   "question": "Quelle place pour les drones, la robotique et l'intelligence artificielle dans les armées ?",
+   "description": "Production et achats de drones, IA de défense, technologies de rupture.",
+   "mesures": [
+    "melenchon-lfi-944",
+    "glucksmann-place-publique-ps-002",
+    "attal-renaissance-089",
+    "attal-renaissance-200",
+    "becht-sans-etiquette-223",
+    "becht-sans-etiquette-224",
+    "becht-sans-etiquette-225",
+    "philippe-horizons-076",
+    "retailleau-les-republicains-394",
+    "retailleau-les-republicains-395",
+    "retailleau-les-republicains-711",
+    "branco-les-ruches-241",
+    "collovati-le-peuple-francais-059",
+    "legendre-a-nous-maintenant-075",
+    "villepin-la-france-humaniste-053",
+    "villepin-la-france-humaniste-098"
+   ]
+  },
+  {
+   "slug": "armes-autonomes-regulation",
+   "question": "Faut-il réguler ou interdire les systèmes d'armes autonomes et l'IA militaire ?",
+   "description": "Responsabilité humaine, encadrement international des systèmes d'armes létaux autonomes, ou refus de renoncer unilatéralement.",
+   "mesures": [
+    "melenchon-lfi-952",
+    "tondelier-les-ecologistes-828",
+    "retailleau-les-republicains-396",
+    "villepin-la-france-humaniste-108"
+   ]
+  },
+  {
+   "slug": "cyberdefense",
+   "question": "Quels moyens pour la cyberdéfense et la sécurité numérique de l'État ?",
+   "description": "ANSSI, recrutement, capacités cyber offensives et défensives, protection des opérateurs vitaux.",
+   "mesures": [
+    "melenchon-lfi-747",
+    "melenchon-lfi-945",
+    "glucksmann-place-publique-ps-003",
+    "mikolajczak-equinoxe-114",
+    "dupont-aignan-debout-la-france-170",
+    "dupont-aignan-debout-la-france-171",
+    "dupont-aignan-debout-la-france-172",
+    "retailleau-les-republicains-267",
+    "retailleau-les-republicains-397",
+    "retailleau-les-republicains-398",
+    "retailleau-les-republicains-399",
+    "retailleau-les-republicains-401",
+    "retailleau-les-republicains-402",
+    "retailleau-les-republicains-403",
+    "retailleau-les-republicains-404",
+    "retailleau-les-republicains-407",
+    "retailleau-les-republicains-712",
+    "lassalle-resistons-149"
+   ]
+  },
+  {
+   "slug": "cloud-souverain-donnees",
+   "question": "Comment garantir la souveraineté des données et du cloud sensibles ?",
+   "description": "Hébergement souverain ou européen des données stratégiques et régaliennes.",
+   "mesures": [
+    "roussel-pcf-429",
+    "ruffin-debout-294",
+    "tondelier-les-ecologistes-256",
+    "retailleau-les-republicains-348",
+    "retailleau-les-republicains-397",
+    "philippot-les-patriotes-069",
+    "villepin-la-france-humaniste-053"
+   ]
+  },
+  {
+   "slug": "guerre-informationnelle-hybride",
+   "question": "Comment faire face aux ingérences, à la désinformation et à la guerre hybride ?",
+   "description": "VIGINUM, riposte informationnelle, résilience face au sabotage, fermeture ou limitation des dispositifs d'influence.",
+   "mesures": [
+    "tondelier-les-ecologistes-837",
+    "retailleau-les-republicains-405",
+    "retailleau-les-republicains-644",
+    "branco-les-ruches-257"
+   ]
+  },
+  {
+   "slug": "renseignement",
+   "question": "Quels moyens, missions et contrôle pour le renseignement et le contre-espionnage ?",
+   "description": "Budgets, effectifs, organisation des services, capacités techniques, contre-ingérence et secret-défense.",
+   "mesures": [
+    "tondelier-les-ecologistes-785",
+    "dupont-aignan-debout-la-france-063",
+    "dupont-aignan-debout-la-france-162",
+    "dupont-aignan-debout-la-france-183",
+    "dupont-aignan-debout-la-france-184",
+    "dupont-aignan-debout-la-france-186",
+    "branco-les-ruches-066",
+    "branco-les-ruches-093",
+    "branco-les-ruches-202",
+    "lassalle-resistons-129"
+   ]
+  },
+  {
+   "slug": "espace-souverainete",
+   "question": "Quelles capacités spatiales pour la défense et la souveraineté (satellites, lanceurs, constellation) ?",
+   "description": "Moyens spatiaux militaires, lanceurs, alternatives à Starlink, Galileo, protection des satellites.",
+   "mesures": [
+    "melenchon-lfi-064",
+    "melenchon-lfi-721",
+    "melenchon-lfi-723",
+    "melenchon-lfi-724",
+    "melenchon-lfi-725",
+    "melenchon-lfi-726",
+    "melenchon-lfi-731",
+    "melenchon-lfi-945",
+    "glucksmann-place-publique-ps-002",
+    "roussel-pcf-432",
+    "dupont-aignan-debout-la-france-162",
+    "dupont-aignan-debout-la-france-168",
+    "branco-les-ruches-400",
+    "tinland-republique-citoyenne-258"
+   ]
+  },
+  {
+   "slug": "demilitarisation-espace",
+   "question": "Faut-il chercher à démilitariser l'espace et à encadrer son exploitation ?",
+   "description": "Traités internationaux, accords Artemis, lutte contre la course à l'armement spatial.",
+   "mesures": [
+    "melenchon-lfi-721",
+    "melenchon-lfi-733",
+    "melenchon-lfi-734",
+    "melenchon-lfi-952",
+    "tondelier-les-ecologistes-865",
+    "villepin-la-france-humaniste-105"
+   ]
+  },
+  {
+   "slug": "interventions-exterieures",
+   "question": "Quelle politique pour les interventions et déploiements militaires à l'étranger ?",
+   "description": "Retrait des troupes, cadre onusien ou parlementaire, projection de forces, opérations extérieures.",
+   "mesures": [
+    "kazib-revolution-permanente-029",
+    "kazib-revolution-permanente-032",
+    "kazib-revolution-permanente-102",
+    "melenchon-lfi-949",
+    "melenchon-lfi-953",
+    "roussel-pcf-017",
+    "roussel-pcf-044",
+    "asselineau-upr-204",
+    "lalanne-france-libre-004",
+    "lassalle-resistons-144",
+    "lassalle-resistons-145",
+    "rohou-mei-057",
+    "rohou-mei-062",
+    "tinland-republique-citoyenne-032",
+    "tinland-republique-citoyenne-033",
+    "tinland-republique-citoyenne-253",
+    "tinland-republique-citoyenne-255"
+   ]
+  },
+  {
+   "slug": "afrique-bases-accords",
+   "question": "Quel avenir pour la présence militaire et les accords de défense en Afrique ?",
+   "description": "Fermeture ou redéploiement des bases, révision des accords de défense.",
+   "mesures": [
+    "kazib-revolution-permanente-102",
+    "melenchon-lfi-1022",
+    "roussel-pcf-053",
+    "roussel-pcf-054",
+    "tondelier-les-ecologistes-884",
+    "branco-les-ruches-230",
+    "lassalle-resistons-145",
+    "lassalle-resistons-146",
+    "tinland-republique-citoyenne-255"
+   ]
+  },
+  {
+   "slug": "resilience-nationale",
+   "question": "Comment préparer le territoire et la population aux crises et conflits (résilience, protection des sites) ?",
+   "description": "Stocks, exercices, autonomie, protection des sites sensibles et des infrastructures, appui des armées à la sécurité civile.",
+   "mesures": [
+    "glucksmann-place-publique-ps-033",
+    "becht-sans-etiquette-228",
+    "becht-sans-etiquette-229",
+    "becht-sans-etiquette-230",
+    "becht-sans-etiquette-231",
+    "branco-les-ruches-254",
+    "collovati-le-peuple-francais-058",
+    "rohou-mei-059",
+    "tinland-republique-citoyenne-256"
+   ]
+  },
+  {
+   "slug": "armee-securite-interieure",
+   "question": "Quel rôle pour l'armée dans la sécurité intérieure et aux frontières ?",
+   "description": "Déploiement aux frontières, opérations intérieures comme Sentinelle ou Vigipirate, lutte antiterroriste.",
+   "mesures": [
+    "glucksmann-place-publique-ps-231",
+    "tondelier-les-ecologistes-827",
+    "becht-sans-etiquette-198",
+    "dupont-aignan-debout-la-france-185",
+    "dupont-aignan-debout-la-france-187",
+    "dupont-aignan-debout-la-france-267",
+    "retailleau-les-republicains-648",
+    "branco-les-ruches-190",
+    "collovati-le-peuple-francais-015"
+   ]
+  },
+  {
+   "slug": "marine-espaces-maritimes",
+   "question": "Quels moyens pour protéger les espaces maritimes et l'outre-mer ?",
+   "description": "Surveillance maritime, garde-côtes, présence navale ultramarine, fonds marins, droit de la mer et plan mer.",
+   "mesures": [
+    "melenchon-lfi-709",
+    "melenchon-lfi-710",
+    "melenchon-lfi-711",
+    "melenchon-lfi-712",
+    "melenchon-lfi-948",
+    "tondelier-les-ecologistes-060",
+    "tondelier-les-ecologistes-826",
+    "tondelier-les-ecologistes-852",
+    "becht-sans-etiquette-198",
+    "philippe-horizons-210",
+    "dupont-aignan-debout-la-france-165",
+    "dupont-aignan-debout-la-france-166",
+    "philippot-les-patriotes-145",
+    "branco-les-ruches-252",
+    "branco-les-ruches-616"
+   ]
+  },
+  {
+   "slug": "indo-pacifique-asie",
+   "question": "Quelle politique de défense et de sécurité en Asie et Indo-Pacifique ?",
+   "description": "Présence française, Chine, Taïwan, Corée, militarisation de l'Asie.",
+   "mesures": [
+    "roussel-pcf-393",
+    "roussel-pcf-395",
+    "tondelier-les-ecologistes-826",
+    "tondelier-les-ecologistes-863",
+    "becht-sans-etiquette-219",
+    "becht-sans-etiquette-220",
+    "dupont-aignan-debout-la-france-142",
+    "dupont-aignan-debout-la-france-143"
+   ]
+  },
+  {
+   "slug": "ukraine",
+   "question": "Quelle position sur la guerre en Ukraine (aide militaire, négociation, garanties de sécurité, OTAN) ?",
+   "description": "Soutien ou arrêt de l'aide, cadre de paix, garanties de sécurité et statut de l'Ukraine.",
+   "mesures": [
+    "melenchon-lfi-974",
+    "glucksmann-place-publique-ps-008",
+    "roussel-pcf-367",
+    "tondelier-les-ecologistes-842",
+    "tondelier-les-ecologistes-844",
+    "tondelier-les-ecologistes-845",
+    "tondelier-les-ecologistes-850",
+    "attal-renaissance-015",
+    "attal-renaissance-232",
+    "philippe-horizons-079",
+    "philippe-horizons-080",
+    "dupont-aignan-debout-la-france-035",
+    "dupont-aignan-debout-la-france-131",
+    "philippot-les-patriotes-091",
+    "branco-les-ruches-256",
+    "villepin-la-france-humaniste-107"
+   ]
+  },
+  {
+   "slug": "securite-europeenne-paneuropeenne",
+   "question": "Quelle architecture de sécurité collective en Europe ?",
+   "description": "OSCE, accords d'Helsinki, conférence paneuropéenne, garanties de sécurité aux pays d'Europe centrale et orientale.",
+   "mesures": [
+    "melenchon-lfi-975",
+    "cazeneuve-la-convention-108",
+    "roussel-pcf-390",
+    "roussel-pcf-391",
+    "roussel-pcf-447",
+    "villepin-la-france-humaniste-096",
+    "villepin-la-france-humaniste-107"
+   ]
+  },
+  {
+   "slug": "conflits-regionaux",
+   "question": "Quelle position sur les autres conflits (Liban, Chypre, Soudan, Moyen-Orient, paix mondiale) ?",
+   "description": "FINUL, Soudan, Méditerranée orientale, initiatives de paix hors Ukraine.",
+   "mesures": [
+    "melenchon-lfi-976",
+    "roussel-pcf-371",
+    "roussel-pcf-383",
+    "roussel-pcf-384",
+    "tondelier-les-ecologistes-861",
+    "tondelier-les-ecologistes-877",
+    "dupont-aignan-debout-la-france-134",
+    "philippot-les-patriotes-110"
+   ]
+  },
+  {
+   "slug": "controle-democratique-defense",
+   "question": "Quel contrôle du Parlement et des citoyens sur les décisions de défense ?",
+   "description": "Contrôle parlementaire, référendum, transparence des décisions d'intervention et de défense.",
+   "mesures": [
+    "melenchon-lfi-950",
+    "roussel-pcf-042",
+    "tondelier-les-ecologistes-833",
+    "tondelier-les-ecologistes-834",
+    "branco-les-ruches-003",
+    "branco-les-ruches-202",
+    "egger-solution-democratique-024",
+    "egger-solution-democratique-025",
+    "egger-solution-democratique-027",
+    "egger-solution-democratique-028",
+    "lassalle-resistons-144",
+    "lassalle-resistons-147"
+   ]
+  },
+  {
+   "slug": "defense-ecologie",
+   "question": "Comment concilier défense et enjeux écologiques ?",
+   "description": "Adaptation du matériel au climat, conditions environnementales aux aides à l'industrie de défense.",
+   "mesures": [
+    "melenchon-lfi-955",
+    "tondelier-les-ecologistes-841"
+   ]
+  },
+  {
+   "slug": "organisation-etat-securite",
+   "question": "Quelle réorganisation des institutions de sécurité de l'État ?",
+   "description": "Rattachement de la DGSE, gendarmerie, sécurité de la présidence et lieux du pouvoir.",
+   "mesures": [
+    "branco-les-ruches-066",
+    "branco-les-ruches-080",
+    "branco-les-ruches-094",
+    "branco-les-ruches-191"
+   ]
+  },
+  {
+   "slug": "flotte-bombardiers-eau",
+   "question": "Faut-il constituer ou produire une flotte de bombardiers d'eau (Canadair) ?",
+   "description": "Acquisition ou construction d'avions de lutte contre les incendies.",
+   "mesures": [
+    "ruffin-debout-497",
+    "ruffin-debout-525",
+    "philippe-horizons-233",
+    "branco-les-ruches-254",
+    "collovati-le-peuple-francais-046"
+   ]
+  }
+ ]
+}

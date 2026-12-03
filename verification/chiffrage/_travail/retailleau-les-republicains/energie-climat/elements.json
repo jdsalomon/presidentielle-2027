@@ -1,0 +1,53 @@
+{
+ "unite": "retailleau-les-republicains/energie-climat",
+ "a_chiffrer": [
+  {
+   "ref": "retailleau-les-republicains-135",
+   "texte": "[retailleau-les-republicains-135] Reporter les projets solaires et éoliens déjà autorisés lorsque la situation de surcapacité l'exigera — Afin de préserver l'équilibre économique du mix électrique. | incidence estimée : economie | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-02-produire-plus-pour-vivre-mieux.md, p. 22 (https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-238",
+   "texte": "[retailleau-les-republicains-238] Si l'avancement des six premiers EPR2 est satisfaisant, confirmer la commande de huit EPR2 supplémentaires dès les deux premières années du mandat | chiffres donnés : 8 EPR2 supplémentaires (cible) ; 8 EPR2 supplémentaires (cible) | échéance : dès les deux premières années du mandat | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-05-electricite.md, p. 14 (https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf) ; corpus/4-droite/retailleau-les-republicains/mesures/construire-les-epr2-dans-les-couts-et-delais-prevus.md (https://www.avecretailleau.fr/projet/mesure/construire-les-epr2-dans-les-couts-et-delais-prevus)"
+  },
+  {
+   "ref": "retailleau-les-republicains-245",
+   "texte": "[retailleau-les-republicains-245] Déclarer infructueux les appels d'offres non encore attribués en matière de photovoltaïque et d'éolien en mer, et ne plus en lancer tant que la demande n'augmentera pas nettement — Fin des subventions et non moratoire : les projets disposant d'un équilibre économique propre pourront être instruits et autorisés, jamais financés par la collectivité. | incidence estimée : economie | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-05-electricite.md, p. 3 (https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf) ; corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-05-electricite.md, p. 21 (https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-246",
+   "texte": "[retailleau-les-republicains-246] Supprimer, pour toute nouvelle installation photovoltaïque mise en service après la loi de programmation, l'ensemble des avantages fiscaux et tarifaires : retour à la TVA à 20 %, fin des exonérations de taxes pour l'autoconsommation avec revente de surplus, fin des crédits d'impôt et aides à l'investissement — L'autoconsommation sans revente de surplus reste libre de se développer selon les seuls signaux du marché. | chiffres donnés : 20 % TVA (taux) | incidence estimée : hausse-recettes | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-05-electricite.md, p. 21 (https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf) ; corpus/4-droite/retailleau-les-republicains/mesures/cesser-de-subventionner-ce-qui-fait-monter-la-facture-les.md (https://www.avecretailleau.fr/projet/mesure/cesser-de-subventionner-ce-qui-fait-monter-la-facture-les)"
+  },
+  {
+   "ref": "retailleau-les-republicains-259",
+   "texte": "[retailleau-les-republicains-259] Relancer immédiatement les programmes de recherche expérimentale sur un démonstrateur de réacteur à neutrons rapides (4e génération), avec pour objectif la mise en service d'un premier réacteur de puissance en 2045, ainsi que ses usines de fabrication et de retraitement des combustibles — Accélération du calendrier du Conseil de politique nucléaire du 12 mars 2026 (études de quatre ans puis lancement de la construction à l'horizon 2030) ; reprise des travaux interrompus en 2019 (programme ASTRID), adossée à un plan massif de simplification. | chiffres donnés : 2045 année (date) ; 2045 année (date) | échéance : mise en service en 2045 | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-05-electricite.md, p. 9 (https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf) ; corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-05-electricite.md, p. 31 (https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-265",
+   "texte": "[retailleau-les-republicains-265] Porter les stocks stratégiques d'uranium naturel de la France à cinq ans de consommation — L'État demeure pleinement en soutien d'Orano dans l'atteinte de cet objectif ; EDF dispose aujourd'hui d'un stock d'environ deux ans. | chiffres donnés : 5 ans de consommation (cible) ; environ 2 ans de production (reference) ; cinq ans de consommation (cible) ; deux ans de production (reference) | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-05-electricite.md, p. 36 (https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf) ; corpus/4-droite/retailleau-les-republicains/mesures/securiser-l-uranium-les-batteries-et-le-reseau-electrique.md (https://www.avecretailleau.fr/projet/mesure/securiser-l-uranium-les-batteries-et-le-reseau-electrique)"
+  },
+  {
+   "ref": "retailleau-les-republicains-267",
+   "texte": "[retailleau-les-republicains-267] Auditer et neutraliser les risques immédiats liés aux onduleurs photovoltaïques d'origine chinoise : audit prioritaire des installations les plus critiques raccordées au réseau de transport, déconnexion des fonctions de télégestion à risque, calendrier de démantèlement progressif et contraint des équipements sensibles — Précédents cités dont la France s'inspirera : décisions sur la 5G à partir de 2019, interdiction lituanienne en mai 2025 de tout accès à distance par des fabricants de pays à risque aux installations dépassant 100 kW. | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-05-electricite.md, p. 38 (https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf) ; corpus/4-droite/retailleau-les-republicains/mesures/securiser-l-uranium-les-batteries-et-le-reseau-electrique.md (https://www.avecretailleau.fr/projet/mesure/securiser-l-uranium-les-batteries-et-le-reseau-electrique)"
+  },
+  {
+   "ref": "retailleau-les-republicains-269",
+   "texte": "[retailleau-les-republicains-269] Lancer la reconstitution d'une filière industrielle française des onduleurs, en conditionnant dès aujourd'hui l'ensemble des appels d'offres publics à des exigences strictes : audits indépendants, protocoles ouverts, données hébergées en France ou en Europe, mises à jour validées par l'exploitant | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-05-electricite.md, p. 38 (https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-653",
+   "texte": "[retailleau-les-republicains-653] Mettre fin aux soutiens publics aux nouvelles capacités solaires et éoliennes, reporter les projets déjà autorisés lorsque la surcapacité l'exige et mettre fin aux investissements de réseau non prioritaires, en particulier le raccordement de capacités intermittentes | incidence estimée : economie | où : corpus/4-droite/retailleau-les-republicains/mesures/stabiliser-et-reduire-le-prix-de-l-electricite-pour-l.md (https://www.avecretailleau.fr/projet/mesure/stabiliser-et-reduire-le-prix-de-l-electricite-pour-l) ; corpus/4-droite/retailleau-les-republicains/mesures/stabiliser-le-prix-de-l-electricite.md (https://www.avecretailleau.fr/projet/mesure/stabiliser-le-prix-de-l-electricite)"
+  },
+  {
+   "ref": "retailleau-les-republicains-680",
+   "texte": "[retailleau-les-republicains-680] Préparer les réacteurs nucléaires de quatrième génération — La France dispose de plusieurs centaines de milliers de tonnes d'uranium appauvri et de plutonium, équivalentes à plusieurs millénaires de consommation électrique. | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/themes-avecretailleau/electricite.md (https://www.avecretailleau.fr/projet/theme/electricite)"
+  },
+  {
+   "ref": "retailleau-les-republicains-239",
+   "texte": "[retailleau-les-republicains-239] Soutenir la modernisation des installations hydroélectriques existantes (26 GW, âgées en moyenne d'une soixantaine d'années) et le développement de nouvelles capacités — EDF estime pouvoir ajouter 4 GW sur son parc actuel (+ 20 %), dont 2 GW dès 2035. | chiffres donnés : 26 GW capacité hydroélectrique existante (reference) ; 4 GW GW (cible) ; 2 GW GW (cible) ; 26 GW GW (reference) ; 500 millions d'euros € (cout) | échéance : dont 2 GW dès 2035 | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-05-electricite.md, p. 9 (https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf) ; corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-05-electricite.md, p. 15 (https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf) | CHIFFRAGE PARTIEL du candidat : 500 M€ pour l'augmentation de puissance de la STEP de Montézic (de 920 à plus de 1 300 MW). — À CHIFFRER ICI, SEULEMENT CETTE PARTIE : La modernisation du parc hydroélectrique existant (26 GW) et les nouvelles capacités (les 4 GW qu'EDF dit pouvoir ajouter, dont 2 GW dès 2035). Seul Montézic est chiffré."
+  },
+  {
+   "ref": "retailleau-les-republicains-676",
+   "texte": "[retailleau-les-republicains-676] Produire et stocker plus d'électricité grâce aux barrages : moderniser les installations existantes, développer de nouvelles capacités, remettre à l'étude la STEP de Redenat en Corrèze et accélérer les Micro-STEP — EDF estime pouvoir ajouter 4 GW à son parc, dont 2 GW réalisables dès 2035. Micro-STEP fabriquées intégralement en France. | chiffres donnés : 4 GW (cible) ; 2 GW (cible) | échéance : dès 2035 pour 2 GW | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/themes-avecretailleau/electricite.md (https://www.avecretailleau.fr/projet/theme/electricite) | CHIFFRAGE PARTIEL du candidat : 1 Md€ pour la seule STEP de Redenat (1 100 MW). — À CHIFFRER ICI, SEULEMENT CETTE PARTIE : La modernisation des installations existantes, les nouvelles capacités (4 GW, dont 2 GW dès 2035), l'accélération des Micro-STEP fabriquées en France, et la STEP de Montézic, chiffrée à part (500 M€) mais non rattachée à cette mesure."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+TERMINÉ 170 mesures
+
+Le validateur donne 0 erreur et 0 avertissement. Les mesures sont dans `p1/01.jsonl` à `p1/05.jsonl` (ids 001 à 170). Le document n'a pas de numéros officiels, donc aucun numéro ne peut manquer.
+
+- **Tableau de la page 9 :** j'ai lu l'image du PDF, parce que le texte extrait était illisible. La ligne « Baisse du coût lié à l'immigration » affiche « 3540 Md€ / an » en dépenses annuelles, ce qui paraît être une erreur du document. Je n'ai retenu que les 10 Md€/an d'économies visées. Pour les doublons de la fonction publique territoriale, j'ai gardé 30 Md€ visés et 60 Md€ en référence.
+- **Citations tronquées :** quelques citations s'arrêtent avant un guillemet « » ou un saut de colonne, parce que le texte extrait mélange les colonnes à ces endroits (par exemple « Bannir les insectes et les larves de »).
+- **Mesures fusionnées :** l'arrêt du financement de la guerre en Ukraine (pages 8 et 10), la sortie de l'euro et de la loi monétaire, le nucléaire et l'hydroélectricité, et l'abattage massif des élevages (pages 4 et 6).
+- **Éléments non extraits :** les slogans, les diagnostics, la réaffectation du siège de Strasbourg (formulée au conditionnel) et les comparaisons avec le RN.
+- **Remarque sur le fond :** beaucoup de mesures du document sont des conséquences annoncées du Frexit plutôt que des actions distinctes. Je les ai extraites quand elles formulent une action (par exemple « Baisser l'âge de départ à la retraite »), et j'ai classé en `intention` celles qui restent des orientations.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/5-extreme-droite/philippot-les-patriotes/p1: 170 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : finances-publiques-fiscalite 21, securite-justice 17, ecole 14, sante 13, immigration 13, europe-international 10, outre-mer 10, numerique-ia 9, energie-climat 7, agriculture-alimentation 7, culture-medias-sport 7, institutions-democratie 6, famille-enfance 6, entreprises-industrie 5, etat-services-publics 5, protection-sociale 5, environnement-biodiversite 5, transports 3, egalite-droits-libertes 3, defense 2, retraites 1, travail-salaires 1

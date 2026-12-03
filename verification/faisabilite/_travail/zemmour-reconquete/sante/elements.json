@@ -1,0 +1,37 @@
+{
+ "unite": "zemmour-reconquete/sante",
+ "a_examiner": [
+  {
+   "ref": "sante/deserts-medicaux",
+   "position": "Veut agir contre la désertification médicale en recrutant 1 000 médecins salariés par l'État dans les déserts médicaux."
+  },
+  {
+   "ref": "sante/hopital-capacites",
+   "position": "Rouvre des services hospitaliers de proximité : maternités, urgences, soins palliatifs."
+  },
+  {
+   "ref": "sante/personnels-soignants",
+   "position": "Recrute 40 000 nouveaux personnels hospitaliers et rend le métier attractif en limitant l'administratif."
+  },
+  {
+   "ref": "sante/financement-hopital",
+   "position": "Modifie la tarification à l'activité pour privilégier les soins sur la rentabilité et limite l'administratif."
+  },
+  {
+   "ref": "sante/souverainete-medicaments",
+   "position": "Relocalise la production des médicaments essentiels, par exemple le paracétamol."
+  },
+  {
+   "ref": "sante/acces-delais-urgences",
+   "position": "Rouvre des services hospitaliers de proximité : maternités, urgences, soins palliatifs."
+  },
+  {
+   "ref": "sante/agences-administration",
+   "position": "Supprime les ARS (1 Md€ par an)."
+  },
+  {
+   "ref": "sante/aide-medicale-etat",
+   "position": "Met fin à l'AME (1,3 Md€ par an)."
+  }
+ ]
+}

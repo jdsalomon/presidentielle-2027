@@ -1,0 +1,16 @@
+Je n'ai écrit aucun fichier d'incohérences (f02) : je n'ai trouvé aucune incohérence ni omission que je puisse prouver. Le validateur final passe sans erreur.
+
+**a186** (« la crise du logement s'est aggravée… des jeunes actifs n'obtiennent plus de crédit ») : verdict **trompeur**. La source citée est absente.
+- **Production 2025 :** selon la publication ACPR-Banque de France n° 183, la production de crédits à l'habitat atteint 171,3 Md€ en 2025 (+29,3 %).
+- **Conditions d'octroi :** la même publication parle d'une « légère détente des conditions d'octroi ».
+- **Primo-accédants :** leur part monte à 43,7 % (+3,1 point sur un an).
+- **Sur la durée :** un durcissement après 2022 est plausible, car le rebond de 2025 reste sous le pic de 2022. Mais « s'est aggravée » ne colle pas avec l'amélioration la plus récente.
+- **« N'obtiennent plus de crédit » :** la formule est absolue. Je n'ai trouvé aucune donnée par âge ni sur les refus qui la confirme ou l'infirme.
+
+**Pourquoi pas d'incohérence :** l'élément a071 (150 Md€ d'économies, aucune hausse d'impôt) ne concerne pas le logement et je ne l'ai pas vérifié, comme demandé. La page sur la loi de programmation logement ne donne aucun chiffrage. Je n'ai donc pas pu la comparer à ce total ni constater une omission.
+
+Fichier écrit : `verification/faits/_travail/attal-renaissance/logement/f01.jsonl`.
+
+TERMINÉ 1 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/logement: 1/1 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

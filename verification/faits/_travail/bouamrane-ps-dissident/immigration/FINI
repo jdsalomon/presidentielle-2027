@@ -1,0 +1,16 @@
+L'élément `bouamrane-ps-dissident-a008` est jugé `exact`. La phrase « La France est de longue date une terre d'asile et elle doit le rester » ne cite aucune source.
+
+- **Ce qui se vérifie :** l'asile est inscrit dans la Constitution de 1793 (article 120), mais ce texte n'a jamais été appliqué. Il est entré dans le droit positif avec le préambule de 1946, puis la Convention de Genève de 1951.
+- **Situation actuelle :** selon le Sénat, plus de 145 000 demandes ont été introduites devant l'OFPRA en 2025, contre environ 154 000 en 2024. Le taux synthétique de protection est de 52,1 %.
+- **Ce qui ne se vérifie pas :** « elle doit le rester » est un souhait, pas un fait. « Terre d'asile » n'a pas d'indicateur unique, donc le verdict repose sur la lecture juridique et historique.
+- **Sources :** le rapport n° 874 du Sénat (2025-2026) et la page « Histoire de l'asile » de Traces de France. Je n'ai pas relu l'intégralité du rapport du Sénat : la page est très longue et je n'en ai lu que les 100 000 premiers caractères.
+- **Incohérences et omissions :** je n'en ai trouvé aucune, parce qu'il n'y avait qu'un seul élément à vérifier. Je n'ai donc ajouté aucun fichier d'incohérences.
+- **Validation :** le fichier est `f01.jsonl`. Les deux commandes du validateur, avec et sans `--partiel`, donnent 0 erreur.
+
+TERMINÉ 1 éléments vérifiés, 0 incohérences
+
+Sources :
+- [Les coûts de l'asile en France (Sénat)](https://www.senat.fr/rap/r25-874/r25-874_mono.html)
+- [Histoire de l'asile (Traces de France)](https://tracesdefrance.fr/histoire-de-lasile-ofpra/)
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/bouamrane-ps-dissident/immigration: 1/1 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

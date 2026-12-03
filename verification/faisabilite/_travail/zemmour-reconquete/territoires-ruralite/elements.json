@@ -1,0 +1,21 @@
+{
+ "unite": "zemmour-reconquete/territoires-ruralite",
+ "a_examiner": [
+  {
+   "ref": "territoires-ruralite/soins",
+   "position": "Rouvrir maternités, urgences et soins palliatifs de proximité."
+  },
+  {
+   "ref": "territoires-ruralite/asso",
+   "position": "Supprimer les subventions aux associations politisées (1 à 2 Md€ par an)."
+  },
+  {
+   "ref": "territoires-ruralite/ville",
+   "position": "Fin de la politique de la Ville (8 Md€ par an)."
+  },
+  {
+   "ref": "territoires-ruralite/medecins",
+   "position": "Agir contre les déserts médicaux et recruter 1000 médecins salariés par l'État dans les déserts."
+  }
+ ]
+}

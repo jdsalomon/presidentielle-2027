@@ -1,0 +1,11 @@
+Les trois éléments sont vérifiés et écrits dans `f01.jsonl`. La validation finale passe à zéro erreur.
+
+- **a002 (50 000 contributions, 87 % modifiées, 68 ajoutées)** : `invérifiable`. Seuls les documents du parti donnent ces chiffres. Les deux pages du parti (« Projet 2027 » et le PDF du programme) ont renvoyé une erreur 403, donc je n'ai pas pu en copier d'extrait. La ligne n'a donc aucune source de vérification.
+- **a003 (« seule organisation politique »)** : `approximatif`. La France insoumise a elle aussi ouvert son programme aux contributions citoyennes, du 20 mai au 20 juin 2026. Je n'ai pas retenu `trompeur` ou `faux`, parce que ces verdicts exigent une source officielle ou un institut, et je n'avais que la page de LFI.
+- **a078 (proportionnelle adoptée par « l'ensemble des autres pays européens »)** : `approximatif`. La France est seule dans l'UE à avoir un scrutin législatif majoritaire à deux tours. Le Royaume-Uni, hors UE, est majoritaire, et quatre États membres ont un scrutin mixte (Allemagne, Hongrie, Italie, Lituanie). Là aussi, ma seule source est un site d'information (Toute l'Europe), ce qui exclut un verdict plus sévère.
+
+Je n'ai trouvé aucune incohérence ni omission entre ces trois éléments, donc je n'ai pas créé de fichier pour les incohérences.
+
+TERMINÉ 3 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/tondelier-les-ecologistes/institutions-democratie: 3/3 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

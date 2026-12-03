@@ -1,0 +1,13 @@
+TERMINÉ 302 affirmations, 47 chiffrages
+
+Le validateur donne 0 erreur sur les trois cahiers : 05 (a001 à a077, b01), 06 (a078 à a198, b02) et 07 (a199 à a302, b03).
+
+- **Aucune affirmation `budget-global` :** les cahiers ne donnent pas de chiffrage d'ensemble du programme. Les coûts du programme n'apparaissent que mesure par mesure, dans les champs `chiffres` des mesures. Seuls les financements et les sources ont été relevés dans les fichiers b.
+- **Doublons entre cahiers :** quand une même affirmation revient dans plusieurs cahiers, elle n'a qu'une ligne avec toutes ses sources. Ces ajouts de sources sont faits pour les affirmations a001, a030, a044, a045 et a046. Quelques autres affirmations proches existent en double, par exemple la réparation (a044, a045, a046) et les CEE, ou les rénovations d'ampleur (a011, a177), avec des chiffres qui diffèrent d'un cahier à l'autre.
+- **Contradictions internes relevées sans trancher :** le cahier 05 cite 21 filières REP, puis « 8 agents pour 19 filières REP » (a048, a051). Le cahier 06 donne des prix à l'achat qui ont triplé en 25 ans (a083), puis +150 % entre 2000 et 2022 (a093).
+- **Sources du candidat :** `source_citee` reprend les notes de bas de page et les mentions dans le texte. Quand une note est rattachée à un chiffre sans que le lien soit univoque, je l'ai attribuée à l'affirmation qui la précède. La source de a203 (déficit hors énergie), celle du bonus électrique (b03) et celle des évaluations des baisses de prélèvements (a213) sont dans ce cas.
+- **Citations raccourcies :** certaines citations sont volontairement courtes ou coupées avant une apostrophe typographique différente (« ‘ » dans le texte), pour être retrouvées à l'identique par le validateur. Les sauts de ligne ont été remplacés par des espaces.
+- **Passages non relevés :** les témoignages (Hervé Souprayen, Nicolas, Angélique, Jean, Christophe, Spinali en partie) sont traités comme des anecdotes, sauf le chiffrage de Spinali sur le verre consigné (a060 et b01). Les phrases d'opinion et les slogans ne sont pas repris. Le texte OCR des pages d'illustration (1, 12-13 et 18-19 selon les cahiers) était trop fragmentaire pour être exploité.
+- **Fiabilité de la lecture :** je n'ai pas ouvert les PDF d'origine. L'extraction texte des trois cahiers était lisible sur les passages utilisés.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/2-gauche/ruffin-debout/p2: 302 affirmations, 47 chiffrages, 0 erreur(s)

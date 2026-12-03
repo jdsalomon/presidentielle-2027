@@ -1,0 +1,10 @@
+Les 4 éléments sont vérifiés et le validateur final ne signale aucune erreur. Les lignes sont dans `f01.jsonl`. Je n'ai ajouté aucun fichier d'incohérences, car les quatre éléments ne se contredisent pas entre eux.
+
+- **a067 (travail domestique et autonomie économique) : approximatif.** Les femmes assument encore la plus grande part des tâches domestiques et parentales. L'Insee donne 73 % des femmes en emploi avec un enfant mineur qui font plus de 7 h de ménage par semaine, contre 31 % des hommes (2016). Leur revenu salarial est inférieur de 22 % en moyenne (2019). Le lien causal avec l'autonomie économique ne se mesure pas directement, et l'écart se réduit depuis les années 1980.
+- **a073 (une femme sur trois, violences sexuelles sur la vie) : invérifiable.** Je n'ai pas pu lire de source primaire donnant la part sur la vie entière. Les pages de l'Ined (enquête Virage) ont renvoyé une erreur 503. Les pages ouvertes ne donnent que des chiffres annuels, par exemple 277 000 femmes en 2023. J'ai laissé la liste de sources vide, faute d'extrait vérifié.
+- **a075 (376 000 femmes victimes de violences conjugales) : exact.** C'est l'estimation du SSMSI pour 2023, femmes de 18 ans et plus, qui la présente comme une estimation minimale. Seules 19 % de ces femmes ont porté plainte.
+- **a076 (trois tentatives par jour, 170 femmes tuées en 2025) : faux.** Le ministère de l'Intérieur compte 111 femmes tuées en 2025 et 435 tentatives d'homicide conjugal, soit environ 1,2 par jour. Pour 2024, il compte 270 tentatives de féminicide. Le chiffre de 1 283 victimes en 2024 inclut des cas indirects comme les suicides. Un décompte associatif à périmètre plus large donne 171 femmes tuées, mais je l'ai lu seulement dans la presse, sans le vérifier.
+
+TERMINÉ 4 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/tondelier-les-ecologistes/egalite-droits-libertes: 4/4 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

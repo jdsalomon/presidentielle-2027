@@ -1,0 +1,89 @@
+{
+ "unite": "lisnard-nouvelle-energie/immigration",
+ "a_examiner": [
+  {
+   "ref": "immigration/eloignement",
+   "position": "Règle le retour des déboutés par de meilleures procédures et des accords avec les pays d'origine, avec le concours de Frontex."
+  },
+  {
+   "ref": "immigration/volume-flux",
+   "position": "Veut diviser par huit la délivrance de titres de séjour."
+  },
+  {
+   "ref": "immigration/asile-criteres",
+   "position": "Réserve le droit d'asile aux situations le justifiant et règle le retour des déboutés par de meilleures procédures et des accords avec les pays d'origine."
+  },
+  {
+   "ref": "immigration/integration",
+   "position": "Déploie une politique d'assimilation par l'éducation, le respect de la loi, l'emploi et le logement pour les immigrés installés régulièrement."
+  },
+  {
+   "ref": "immigration/schengen-ue",
+   "position": "Renforce le contrôle national des frontières avec les nouveaux moyens de Frontex."
+  },
+  {
+   "ref": "immigration/regularisation",
+   "position": "Supprime toute possibilité d'être régularisé après être entré clandestinement."
+  },
+  {
+   "ref": "immigration/immigration-travail",
+   "position": "Fixe des quotas de main-d'œuvre qualifiée selon les stricts besoins des secteurs « sous tension »."
+  },
+  {
+   "ref": "immigration/regroupement-familial",
+   "position": "Conditionne le regroupement à des critères de ressources et tests d'intégration et limite strictement les titres « vie privée et familiale »."
+  },
+  {
+   "ref": "immigration/controle-frontieres",
+   "position": "Renforce les dispositifs nationaux de contrôle avec les nouveaux moyens de Frontex."
+  },
+  {
+   "ref": "immigration/droit-sol",
+   "position": "Met fin à l'automaticité du droit du sol."
+  },
+  {
+   "ref": "immigration/asile-lieu-procedure",
+   "position": "Traite les demandes d'asile dans les consulats à l'étranger."
+  },
+  {
+   "ref": "immigration/retention",
+   "position": "Construit plus de centres de rétention et allonge la durée de rétention à 24 mois."
+  },
+  {
+   "ref": "immigration/etrangers-delinquants",
+   "position": "Expulse systématiquement les étrangers condamnés pour délits graves et les fichés S étrangers, ainsi que les prêcheurs radicaux."
+  },
+  {
+   "ref": "immigration/pays-origine-pression",
+   "position": "Exerce pressions diplomatiques et rétorsions (visas, transferts d'argent, aide au développement) contre les pays non coopératifs, et passe des accords avec les pays d'origine."
+  },
+  {
+   "ref": "immigration/titres-sejour",
+   "position": "Divise par huit les titres délivrés et limite strictement les titres « vie privée et familiale »."
+  },
+  {
+   "ref": "immigration/prestations-sociales",
+   "position": "Conditionne les prestations non contributives à cinq ans de résidence régulière."
+  },
+  {
+   "ref": "immigration/ame-sante",
+   "position": "Supprime l'AME et la remplace par une aide d'urgence limitée aux soins vitaux, maladies transmissibles et grossesse (700 M€ d'économies)."
+  },
+  {
+   "ref": "immigration/cadre-juridique",
+   "position": "Inscrit la primauté du droit national dans la Constitution pour rendre inapplicables les décisions CJUE et CEDH contraires, entame un bras de fer avec la CEDH et en sort en dernier recours."
+  },
+  {
+   "ref": "immigration/contentieux-admin",
+   "position": "Fait travailler ensemble les administrations traitant des étrangers et rend plus systématique le contrôle de la régularité du séjour."
+  },
+  {
+   "ref": "immigration/delit-sejour",
+   "position": "Rétablit le délit de séjour irrégulier."
+  },
+  {
+   "ref": "immigration/algerie",
+   "position": "Revient sur l'accord franco-algérien de 1968."
+  }
+ ]
+}

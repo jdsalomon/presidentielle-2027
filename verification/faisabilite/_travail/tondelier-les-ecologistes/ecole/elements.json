@@ -1,0 +1,141 @@
+{
+ "unite": "tondelier-les-ecologistes/ecole",
+ "a_examiner": [
+  {
+   "ref": "ecole/enseignements-nouveaux",
+   "position": "Écologie de la maternelle au lycée, enseignements pratiques et artistiques, éducation scientifique et numérique, histoire coloniale et du racisme."
+  },
+  {
+   "ref": "ecole/numerique",
+   "position": "Recommander l'interdiction des écrans avant trois ans, les interdire à l'école avant six ans, encadrer l'usage pédagogique, éducation scientifique et aux médias."
+  },
+  {
+   "ref": "ecole/salaires",
+   "position": "Indexer le point d'indice sur l'inflation et accorder +15 % aux enseignants dans le quinquennat (+10 % pour les catégories B et C) ; améliorer effectifs et salaires des personnels éducatifs, AED et AESH."
+  },
+  {
+   "ref": "ecole/voie-pro",
+   "position": "Rétablir le bac pro en 4 ans, abroger la réforme de la voie professionnelle et valoriser l'enseignement agricole public vers l'agroécologie."
+  },
+  {
+   "ref": "ecole/sante",
+   "position": "Pourvoir 800 postes de médecins et 1 000 de psychologues, recruter 7 500 infirmiers scolaires, +500 € de salaire dès le début de carrière, centres de santé universitaires."
+  },
+  {
+   "ref": "ecole/arts-sport",
+   "position": "4 h d'EPS au collège et 3 h au lycée avec natation garantie, pratique artistique intégrée aux apprentissages, résidences d'artistes dans les établissements, écoles ouvertes soirs et week-ends."
+  },
+  {
+   "ref": "ecole/formation-ens",
+   "position": "Tuteur pendant les 3 premières années, au moins 3 jours de formation par an, corps de formateurs, réforme des INSPE avec observation en première année, formation au repérage des violences."
+  },
+  {
+   "ref": "ecole/pilotage",
+   "position": "Assurer l'indépendance scientifique du Conseil des programmes."
+  },
+  {
+   "ref": "ecole/orientation",
+   "position": "Créer un service public de l'orientation dans les lycées, avec heures d'orientation en effectifs réduits."
+  },
+  {
+   "ref": "ecole/pedagogie-notes",
+   "position": "Budget pédagogique par établissement et liberté pédagogique collective pour organiser le temps d'enseignement."
+  },
+  {
+   "ref": "ecole/handicap",
+   "position": "Service public d'accompagnement formant et titularisant les 144 000 AESH, droit inconditionnel à la scolarité, une salle accessible par école, parcours pour élèves sourds, dotations modulées selon l'inclusion."
+  },
+  {
+   "ref": "ecole/civique-laicite",
+   "position": "Vote à 16 ans et transformation de l'EMC en enseignement civique, professionnel et politique ; audit sur le départ des écoliers juifs de l'école publique."
+  },
+  {
+   "ref": "ecole/recrutement",
+   "position": "Instaurer un droit à la VAE pour des professeurs non diplômés et des bonus financiers liés à des quotas inclusifs."
+  },
+  {
+   "ref": "ecole/prive",
+   "position": "Diminuer et conditionner les subventions, réviser la loi Debré pour ramener la part publique à 50 % avec obligations de mixité, inspection tous les 5 ans."
+  },
+  {
+   "ref": "ecole/carte-mixite",
+   "position": "Moduler dotations et forfaits communaux selon mixité sociale et inclusion, programmes de préparation et sections attractives dans les quartiers populaires, classes de 12 élèves en éducation prioritaire."
+  },
+  {
+   "ref": "ecole/college-brevet",
+   "position": "Défendre un collège unique et inclusif avec deuxième langue renforcée et abroger les groupes de niveau en sixième et cinquième."
+  },
+  {
+   "ref": "ecole/lycee-bac",
+   "position": "Maintenir la diversité des lycées, concerter les syndicats pour corriger profondément la réforme Blanquer et multiplier les places dans les filières des transitions."
+  },
+  {
+   "ref": "ecole/autonomie-gouvernance",
+   "position": "Créer un budget pédagogique dans chaque établissement et une liberté pédagogique collective pour organiser le temps d'enseignement."
+  },
+  {
+   "ref": "ecole/batiments",
+   "position": "Accélérer la rénovation et la végétalisation des écoles en soutenant les collectivités avec le Fonds Vert."
+  },
+  {
+   "ref": "ecole/protection-enfance",
+   "position": "Formation au plan pHARe et postes spécialisés par académie, fonds d'indemnisation des victimes, référents contre les violences LGBTphobes, taux d'encadrement accru, prévention du trafic."
+  },
+  {
+   "ref": "ecole/cantine",
+   "position": "100 % de bio d'ici 2040, au moins un menu végétarien par semaine en visant deux, interdiction des ultra-transformés."
+  },
+  {
+   "ref": "ecole/taille-classes",
+   "position": "Réduire les classes de primaire à 19 élèves en 2032 et à 12 en REP et REP+."
+  },
+  {
+   "ref": "ecole/rythmes",
+   "position": "Inciter les collectivités à revenir à la semaine de cinq jours en primaire et commencer les cours au collège à 9 heures."
+  },
+  {
+   "ref": "ecole/soutien-periscolaire",
+   "position": "Soutien en difficulté l'après-midi en rétablissant les RASED, écoles ouvertes soirs et week-ends pour activités sportives et culturelles."
+  },
+  {
+   "ref": "ecole/metier-conditions",
+   "position": "Former tous les ATSEM sur deux mandats et augmenter le temps de décharge des directeurs d'école."
+  },
+  {
+   "ref": "ecole/ecoles-proximite",
+   "position": "Réimplanter des écoles publiques partout, soutenir l'installation de familles dans les villages isolés, transports collectifs pour moins de 30 minutes de trajet."
+  },
+  {
+   "ref": "ecole/egalite-genre",
+   "position": "Application de l'EVAR/EVARS avec budget de formation, lutte contre les stéréotypes de genre, contre les violences LGBTphobes, module EMC sur le travail domestique."
+  },
+  {
+   "ref": "ecole/gratuite",
+   "position": "Prise en charge des goûters et petits-déjeuners dans les quartiers politique de la ville, soutien aux familles monoparentales (Pass'Sport, soutien scolaire gratuit)."
+  },
+  {
+   "ref": "ecole/democratie-scolaire",
+   "position": "Améliorer l'implication des parents et enfants, renforcer la communication de l'institution et soutenir les Conseils de Vie Lycéenne."
+  },
+  {
+   "ref": "ecole/decrochage",
+   "position": "Soutenir mieux les Écoles de la deuxième chance et les EPIDE."
+  },
+  {
+   "ref": "ecole/langues-outremer",
+   "position": "Plan quinquennal d'investissement dans les écoles d'Outre-mer, programmes adaptés (langues régionales, histoire, héritage colonial), protection des langues régionales, scolarisation de tous les enfants à Mayotte."
+  },
+  {
+   "ref": "ecole/personnels-ve",
+   "position": "Améliorer effectifs et salaires des personnels administratifs et éducatifs, AED et AESH ; former tous les ATSEM sur deux mandats et accroître la décharge des directeurs."
+  },
+  {
+   "ref": "ecole/influence-privee",
+   "position": "Refuser la marchandisation de l'école, notamment en interdisant les partenariats avec des associations para-patronales."
+  },
+  {
+   "ref": "ecole/illettrisme-fle",
+   "position": "Droit effectif à la formation et au FLE jusqu'au niveau A2, OFII mieux doté, retour au présentiel."
+  }
+ ]
+}

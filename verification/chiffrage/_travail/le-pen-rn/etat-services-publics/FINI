@@ -1,0 +1,20 @@
+Les trois mesures sont chiffrées dans `e01.jsonl`, et le validateur ne signale aucune erreur. J'ai surtout travaillé avec des extraits pris dans des pages web ou des articles de presse, parce que plusieurs PDF officiels n'étaient pas lisibles. La source officielle de la mesure 009 ne couvre qu'un périmètre voisin (voir plus bas).
+
+| Mesure | Sens | Fourchette (Md€/an) | Méthode | Confiance |
+|---|---|---|---|---|
+| le-pen-rn-009 (protection fonctionnelle) | coût | 0,01 – 0,04 | calcul | faible |
+| le-pen-rn-113 (réduire les agences) | économie | 0,54 – 3,0 | estimation officielle | moyenne |
+| le-pen-rn-117 (postes administratifs vers postes « métiers ») | économie | 0,5 – 1,1 | calcul | faible |
+
+- **009 :** la dépense actuelle dépasse 20 M€ en 2025, d'après la DGAFP citée par Acteurs Publics. J'ai supposé un renforcement de +50 % à +200 %, car le programme ne précise pas l'ampleur.
+  - La source officielle est l'avis du Sénat sur le PLF 2025, qui donne 73,5 M€ pour le contentieux et la protection fonctionnelle de l'Intérieur. Ce périmètre est plus large que la protection fonctionnelle seule.
+  - L'extrait du bilan 2025 de l'Éducation nationale n'a pas pu être récupéré, la page renvoyant une erreur 403.
+- **113 :** le bas de la fourchette est l'estimation du Sénat (rapport n° 807, juillet 2025). Elle chiffre à environ 540 M€ les économies de fonctions support. Le haut est l'annonce du gouvernement, 2 à 3 Md€, que les sénateurs jugent surestimée.
+  - Les deux extraits viennent de l'article de Public Sénat, pas du rapport lui-même, dont le PDF n'était pas lisible.
+  - Je n'ai pas recompté les 7,7 Md€ que le candidat chiffre déjà pour la baisse de 20 % des subventions aux agences. Un chevauchement partiel reste possible, et je l'ai signalé dans les hypothèses.
+- **117 :** j'ai estimé la dépense de personnel administratif à 2,745 Md€ pour l'Éducation nationale (Sénat, rapport n° 621). Pour la santé, j'ai appliqué 11 % de personnel administratif à 1,39 million de salariés hospitaliers (DREES), avec un coût moyen par agent supposé égal à celui de l'Éducation nationale. J'ai ensuite retenu une réduction de 5 à 10 %, qui est une hypothèse de ma part.
+  - L'économie est brute : le candidat veut la réaffecter aux rémunérations des métiers, donc l'effet net peut être proche de zéro.
+
+TERMINÉ 3 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/le-pen-rn/etat-services-publics: 3/3 mesures chiffrées, 0 erreur(s)

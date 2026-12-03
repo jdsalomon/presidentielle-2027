@@ -1,0 +1,29 @@
+{
+ "unite": "philippe-horizons/enseignement-superieur-recherche",
+ "a_examiner": [
+  {
+   "ref": "enseignement-superieur-recherche/selection-parcoursup",
+   "position": "Assumer la sélection à l'université et laisser les universités décider de leur mode de sélection."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/droits-inscription",
+   "position": "Appliquer réellement la hausse des droits d'inscription prévue pour les étudiants venus hors d'Europe."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/organisation-cursus",
+   "position": "Fermer les formations aux faibles taux de diplomation et d'insertion."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/ingenieurs-filieres",
+   "position": "Passer de 40 000 à 100 000 ingénieurs formés par an en cinq ans et revaloriser les filières scientifiques."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/immigration-etudiante",
+   "position": "Vérifier que les étudiants étrangers peuvent financer leurs études et expulser ceux qui ne vont pas en cours."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/orientation",
+   "position": "Créer un service public de l'orientation avec tutorat personnalisé (étudiants, professeurs, intervenants) dès le collège."
+  }
+ ]
+}

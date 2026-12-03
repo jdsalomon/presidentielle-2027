@@ -1,0 +1,40 @@
+{
+ "examinees": [
+  "mikolajczak-equinoxe-083",
+  "mikolajczak-equinoxe-084",
+  "mikolajczak-equinoxe-085",
+  "mikolajczak-equinoxe-086",
+  "mikolajczak-equinoxe-087",
+  "mikolajczak-equinoxe-088",
+  "mikolajczak-equinoxe-089",
+  "mikolajczak-equinoxe-090",
+  "mikolajczak-equinoxe-091",
+  "mikolajczak-equinoxe-092",
+  "mikolajczak-equinoxe-094",
+  "mikolajczak-equinoxe-099",
+  "mikolajczak-equinoxe-116",
+  "mikolajczak-equinoxe-117",
+  "mikolajczak-equinoxe-121",
+  "mikolajczak-equinoxe-122"
+ ],
+ "partiels": [
+  {
+   "ref": "mikolajczak-equinoxe-089",
+   "couverture": "partielle",
+   "couvert": "Première tranche 2027 : 2 Md€ (brasseurs d'air 0,75, stores et protections 0,75, végétalisation 0,25, fontaines 0,25).",
+   "non_couvert": "Les deux tranches suivantes du programme de trois, dont le coût n'est pas chiffré."
+  },
+  {
+   "ref": "mikolajczak-equinoxe-090",
+   "couverture": "partielle",
+   "couvert": "Première tranche 2027 : 1 Md€ pour environ 5 000 cours d'école.",
+   "non_couvert": "Le reste du programme de 3,4 Md€ (environ 2,4 Md€) et les cours d'école restantes après 2027."
+  },
+  {
+   "ref": "mikolajczak-equinoxe-094",
+   "couverture": "partielle",
+   "couvert": "Première tranche 2027 : 2 Md€ (Ehpad 0,6, collèges et lycées 0,5, hôpital 0,4, maternelles 0,25, handicap et résidences autonomie 0,15, crèches 0,1).",
+   "non_couvert": "Les tranches suivantes du plan pluriannuel. Dans les Ehpad, seul un quart des places est équipé (150 000 chambres)."
+  }
+ ]
+}

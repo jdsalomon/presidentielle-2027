@@ -1,0 +1,69 @@
+{
+ "unite": "melenchon-lfi/numerique-ia",
+ "a_chiffrer": [
+  {
+   "ref": "melenchon-lfi-062",
+   "texte": "[melenchon-lfi-062] Développer une IA non marchande, tournée vers la recherche scientifique et la santé, qui aide métier par métier à soulager la peine du travail | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/00-introduction.md (https://melenchon2027.fr/programme/livre/introduction)"
+  },
+  {
+   "ref": "melenchon-lfi-456",
+   "texte": "[melenchon-lfi-456] Créer un organisme indépendant dédié à la lutte contre les complotismes et contre les haines antisémites et islamophobes en ligne, placé sous l’égide de l’Arcom, notamment pour accompagner les victimes dans leurs démarches | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/3-mettre-en-securite-sociale-chapitre4.md (https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4)"
+  },
+  {
+   "ref": "melenchon-lfi-737",
+   "texte": "[melenchon-lfi-737] Garantir le droit à un accès minimal gratuit à Internet | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre7.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7) ; corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/ruralite.md (https://melenchon2027.fr/programme/plans-thematiques/ruralite/)"
+  },
+  {
+   "ref": "melenchon-lfi-738",
+   "texte": "[melenchon-lfi-738] Achever la couverture numérique en fibre de tout le pays | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre7.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7) ; corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/ruralite.md (https://melenchon2027.fr/programme/plans-thematiques/ruralite/)"
+  },
+  {
+   "ref": "melenchon-lfi-743",
+   "texte": "[melenchon-lfi-743] Mettre en place une autorité de contrôle dédiée à l’accessibilité numérique, dotée de moyens pour sanctionner les organismes ne respectant pas les obligations légales | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre7.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7)"
+  },
+  {
+   "ref": "melenchon-lfi-744",
+   "texte": "[melenchon-lfi-744] Faire de la lutte contre les fuites de données une priorité nationale : former les personnes traitant des données sensibles, encadrer strictement leur transmission à des tiers, réduire le recours excessif à la sous-traitance et renforcer les moyens de la CNIL pour garantir l’application effective du RGPD | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre7.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7)"
+  },
+  {
+   "ref": "melenchon-lfi-747",
+   "texte": "[melenchon-lfi-747] Lancer un programme national d’urgence de cryptographie post-quantique | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre7.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7)"
+  },
+  {
+   "ref": "melenchon-lfi-749",
+   "texte": "[melenchon-lfi-749] Passer sous contrôle public et relocaliser les infrastructures du numérique et des télécommunications | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre7.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7)"
+  },
+  {
+   "ref": "melenchon-lfi-751",
+   "texte": "[melenchon-lfi-751] Construire un cloud véritablement public, composé de data centers publics interconnectés | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre7.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7)"
+  },
+  {
+   "ref": "melenchon-lfi-752",
+   "texte": "[melenchon-lfi-752] Créer une agence publique des logiciels libres chargée de planifier leur développement stratégique, domaine par domaine, en identifiant les manques et en finançant les projets-clés | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre7.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7)"
+  },
+  {
+   "ref": "melenchon-lfi-755",
+   "texte": "[melenchon-lfi-755] Développer progressivement une offre publique pour les services numériques essentiels : moteur de recherche, paiements en ligne, etc. | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre7.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7)"
+  },
+  {
+   "ref": "melenchon-lfi-757",
+   "texte": "[melenchon-lfi-757] Garantir l’hébergement des données des services publics français et des entreprises essentielles sur des serveurs publics situés en France | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre7.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7)"
+  },
+  {
+   "ref": "melenchon-lfi-763",
+   "texte": "[melenchon-lfi-763] Développer des petits modèles d’IA spécialisés, plus sobres écologiquement, notamment dans des domaines comme la planification écologique, la santé, le droit ou la culture | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre7.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7)"
+  },
+  {
+   "ref": "melenchon-lfi-767",
+   "texte": "[melenchon-lfi-767] Créer une autorité nationale de l’intelligence artificielle délivrant aux systèmes d’IA à haut risque une autorisation de mise sur le marché, afin de s’assurer qu’ils respectent la législation et ne mettent pas la société en danger | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/4-le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite-chapitre7.md (https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7)"
+  },
+  {
+   "ref": "melenchon-lfi-827",
+   "texte": "[melenchon-lfi-827] Renforcer les moyens humains de la plateforme PHAROS contre les appels en ligne à la violence, au racisme et aux discriminations | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/livre-avenir-en-commun/5-fonder-la-6e-republique-chapitre2.md (https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2)"
+  },
+  {
+   "ref": "melenchon-lfi-1080",
+   "texte": "[melenchon-lfi-1080] Créer un nouvel EPIC dédié à l'intelligence artificielle | incidence estimée : depense | où : corpus/1-extreme-gauche/melenchon-lfi/plans-thematiques/esr.md (https://melenchon2027.fr/programme/plans-thematiques/esr/)"
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "unite": "glucksmann-place-publique-ps/environnement-biodiversite",
+ "a_examiner": [
+  {
+   "ref": "environnement-biodiversite/agriculture-modele",
+   "position": "Instaurer un revenu de transition écologique pour agriculteurs et pêcheurs passant au bio ou au durable, protéger le pastoralisme et soutenir stockage de carbone et agroécologie."
+  },
+  {
+   "ref": "environnement-biodiversite/biodiversite-protection",
+   "position": "Réhabiliter les milieux naturels dégradés et renforcer la résilience aux catastrophes naturelles (restauration des sols, mise aux normes des infrastructures)."
+  },
+  {
+   "ref": "environnement-biodiversite/pesticides",
+   "position": "Interdire glyphosate, néonicotinoïdes et objets du quotidien avec PFAS, réduire massivement les intrants chimiques et créer des zones sans pesticides autour des captages, écoles et établissements sensibles."
+  },
+  {
+   "ref": "environnement-biodiversite/zan",
+   "position": "Défendre résolument le ZAN en évaluant mieux les impacts en amont, avec une approche démocratique et des solutions travaillées avec les territoires."
+  },
+  {
+   "ref": "environnement-biodiversite/constitution-principes",
+   "position": "Déclarer l'état d'urgence écologique et l'inscrire dans la Constitution : la France sera une République écologique, l'habitabilité devenant une valeur juridique cardinale."
+  },
+  {
+   "ref": "environnement-biodiversite/eau-prelevements-stockage",
+   "position": "Refuser les méga-bassines au profit de solutions locales réfléchies avec les agriculteurs."
+  },
+  {
+   "ref": "environnement-biodiversite/eau-gouvernance",
+   "position": "Transformer les comités de bassin en « Parlements de l'eau » et rééquilibrer les usages par une planification des prélèvements."
+  },
+  {
+   "ref": "environnement-biodiversite/condition-elevage",
+   "position": "Porter au niveau européen la disparition par étapes de l'élevage en cage et l'interdiction de l'élevage pour la fourrure."
+  },
+  {
+   "ref": "environnement-biodiversite/nature-en-ville",
+   "position": "Repenser l'aménagement pour mettre la nature au cœur des villes et villages, avec reconversion de centaines de milliers d'hectares de friches."
+  },
+  {
+   "ref": "environnement-biodiversite/commerce-international",
+   "position": "Bannir les produits issus du travail forcé ou de la déforestation, devoir de vigilance et mesures miroirs."
+  },
+  {
+   "ref": "environnement-biodiversite/friches-urbanisme",
+   "position": "Reconvertir des centaines de milliers d'hectares de friches, mettre la nature au cœur des villes et interdire les nouvelles méga-surfaces commerciales."
+  },
+  {
+   "ref": "environnement-biodiversite/forets",
+   "position": "Mettre fin progressivement aux coupes rases au profit de forêts mélangées, réformer la gestion des forêts privées et lancer un plan national de résilience (régénération naturelle, essences adaptées, lutte contre les incendies)."
+  },
+  {
+   "ref": "environnement-biodiversite/ocean-protection",
+   "position": "Protéger réellement les aires marines du chalutage, Pacte Bleu pour les océans et moratoire sur l'exploitation des grands fonds et interdiction d'extraction en zones polaires."
+  },
+  {
+   "ref": "environnement-biodiversite/eau-reseaux-qualite",
+   "position": "Plan « Eau » adapté aux besoins locaux (modernisation des réseaux, gouvernance, accès) et règlements européens sur la qualité de l'air et de l'eau."
+  },
+  {
+   "ref": "environnement-biodiversite/plastique-consigne",
+   "position": "Mettre fin aux plastiques à usage unique d'ici 2030."
+  },
+  {
+   "ref": "environnement-biodiversite/reemploi-reparation",
+   "position": "Faire de la France le leader de l'économie circulaire, instaurer un droit à la réparabilité et investir dans l'innovation frugale."
+  },
+  {
+   "ref": "environnement-biodiversite/mines",
+   "position": "Ouvrir de nouvelles mines et raffineries de métaux critiques sous normes strictes, en parallèle de la sobriété et du recyclage, et moratoire sur les grands fonds et zones polaires."
+  },
+  {
+   "ref": "environnement-biodiversite/peche",
+   "position": "Exclure les méga-chalutiers des eaux côtières, protéger réellement les aires marines du chalutage, Pacte Bleu pour les océans et revenu de transition pour les pêcheurs."
+  },
+  {
+   "ref": "environnement-biodiversite/pfas-chimiques",
+   "position": "Interdire les objets du quotidien contenant des PFAS (avec les pesticides les plus néfastes), en soutenant les alternatives non polluantes."
+  },
+  {
+   "ref": "environnement-biodiversite/rep-ecoconception",
+   "position": "Loi contre la fast-fashion et score carbone obligatoire sur les produits."
+  },
+  {
+   "ref": "environnement-biodiversite/animaux-compagnie",
+   "position": "Plan avec traçabilité renforcée, commerce strictement encadré, stérilisation et accueil par les collectivités pendant les vacances."
+  },
+  {
+   "ref": "environnement-biodiversite/chasse",
+   "position": "Moratoire sur la chasse des espèces de la liste rouge UICN, avec plans de restauration en collaboration avec les fédérations."
+  },
+  {
+   "ref": "environnement-biodiversite/eau-tarif-acces",
+   "position": "Tarification sociale via les collectivités avec aides automatiques pour les foyers dont la facture dépasse 3 % des revenus."
+  },
+  {
+   "ref": "environnement-biodiversite/fiscalite-finance",
+   "position": "Renforcer la fiscalité écologique en supprimant les niches polluantes et exemptions injustifiables."
+  },
+  {
+   "ref": "environnement-biodiversite/experimentation-animale",
+   "position": "Travailler à réduire et encadrer l'utilisation d'animaux dans la recherche."
+  },
+  {
+   "ref": "environnement-biodiversite/captivite-faune-sauvage",
+   "position": "Renforcer la lutte contre le trafic d'espèces protégées et améliorer les conditions de vie dans les parcs zoologiques."
+  },
+  {
+   "ref": "environnement-biodiversite/planification-climat",
+   "position": "Créer un répertoire national accessible à tous des solutions écologiques, avec aides, alternatives et produits écoresponsables à prix plafonnés."
+  },
+  {
+   "ref": "environnement-biodiversite/bruit-lumiere",
+   "position": "Éteindre les publicités lumineuses la nuit."
+  },
+  {
+   "ref": "environnement-biodiversite/publicite",
+   "position": "Éteindre les publicités lumineuses la nuit."
+  },
+  {
+   "ref": "environnement-biodiversite/abattage",
+   "position": "Moderniser les abattoirs, soutenir les abattoirs mobiles et pousser la reconnaissance de la compatibilité de l'abattage rituel avec un étourdissement non irréversible."
+  },
+  {
+   "ref": "environnement-biodiversite/numerique-datacenters",
+   "position": "Maîtriser les installations de data centers (impact environnemental, partage local de la valeur) et imposer la récupération de la chaleur fatale."
+  },
+  {
+   "ref": "environnement-biodiversite/grands-projets",
+   "position": "Moratoire sur les grands projets autoroutiers et routiers d'État pour les réexaminer."
+  },
+  {
+   "ref": "environnement-biodiversite/transport-animaux-vivants",
+   "position": "Porter au niveau européen le renforcement des règles sur le transport des animaux."
+  }
+ ]
+}

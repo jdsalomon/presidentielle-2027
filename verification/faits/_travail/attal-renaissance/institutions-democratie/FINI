@@ -1,0 +1,16 @@
+Les 6 éléments ont chacun leur ligne de vérification, et le validateur passe à zéro erreur.
+
+- **f01 et f02 (reprise)** : déjà valides. Ils couvrent a130, a144 et c013, et f02 contient l'incohérence a071/c013.
+- **a130 (référendum, plus de vingt ans)** : `exact`. Le dernier référendum national date du 29 mai 2005. Il existe aussi un fichier `r01.jsonl` qui corrige le pourcentage de « non » (54,67 % et non 54,68 %). Je ne l'ai pas modifié ni intégré à f01.
+- **a144 (blocages, simplification, Notre-Dame)** : `invérifiable`. Aucune donnée officielle ne mesure la durée des recours ni ne classe les « échecs économiques ».
+- **a204 (577 députés, 348 sénateurs)** : `exact`. Les effectifs sont ceux du Sénat et de l'Assemblée.
+- **a205 (économie de plusieurs centaines de millions)** : `approximatif`. Les budgets 2026 sont de 644,01 M€ pour l'Assemblée et de 382,3 M€ pour le Sénat. Une baisse proportionnelle de tous les coûts donnerait au plus environ 416 M€ par an. C'est un plafond, car une partie des coûts est fixe. Je n'ai trouvé aucune évaluation indépendante de la mesure.
+- **222 (350 députés et 200 sénateurs)** : `approximatif`, pour la même raison. Les points de départ sont exacts. La mesure suppose aussi une révision constitutionnelle, que le candidat ne chiffre pas.
+- **c013 (échelon de collectivité, part des 150 Md€)** : `invérifiable`. Le candidat ne donne aucun montant propre à cette réforme.
+- **Incohérence (a071/c013)** : les « 150 Md€ ligne par ligne » ne se reconstituent pas, car la réforme territoriale n'a pas de montant propre.
+
+Je n'ai pas ajouté de dernier fichier d'incohérences. Je n'ai pas trouvé d'autre incohérence ni d'omission à signaler, et celle de f02 suffit au validateur.
+
+TERMINÉ 6 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/institutions-democratie: 6/6 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

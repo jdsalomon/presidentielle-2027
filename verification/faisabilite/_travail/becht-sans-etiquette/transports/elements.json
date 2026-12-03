@@ -1,0 +1,33 @@
+{
+ "unite": "becht-sans-etiquette/transports",
+ "a_examiner": [
+  {
+   "ref": "transports/reseau-ferroviaire",
+   "position": "Plan ferroviaire de 10 milliards d'euros pour entretenir le réseau et renouveler les matériels, avec 95 % des trains à l'heure d'ici 7 ans."
+  },
+  {
+   "ref": "transports/industrie-auto",
+   "position": "Privilégier l'« économie de la Vie » : véhicules propres, acier et aluminium verts produits en France, face aux importations chinoises et américaines."
+  },
+  {
+   "ref": "transports/amenagement",
+   "position": "Plan d'aménagement de 10 Md€ sur 5 ans, soit 100 M€ par département, pour routes, voies ferrées, santé, culture et sport."
+  },
+  {
+   "ref": "transports/maritime-ports",
+   "position": "Projet France Bleu Océan : concevoir en 10 ans des navires rapides et sans pollution, construits en outre-mer."
+  },
+  {
+   "ref": "transports/outre-mer",
+   "position": "Projet France Bleu Océan : navires rapides et sans pollution conçus en 10 ans et construits en outre-mer."
+  },
+  {
+   "ref": "transports/accessibilite",
+   "position": "Rendre bus, trains et métros pleinement accessibles en 7 ans."
+  },
+  {
+   "ref": "transports/securite-transports",
+   "position": "Permettre aux agglomérations et métropoles de créer une police intercommunale des transports, cofinancée par l'État, avec présence armée dans bus, trams et métros, sur le modèle de la sûreté ferroviaire de la SNCF."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "unite": "dupont-aignan-debout-la-france/territoires-ruralite",
+ "a_chiffrer": [
+  {
+   "ref": "dupont-aignan-debout-la-france-104",
+   "texte": "[dupont-aignan-debout-la-france-104] Renforcer l’autorité et améliorer le statut des maires et des élus municipaux (indemnités, renforcement des pouvoirs de police, protection fonctionnelle en cas de menaces et d’agressions) | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2024-equilibre-du-territoire.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2025/01/Equilibre-du-territoire-2024_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-108",
+   "texte": "[dupont-aignan-debout-la-france-108] Permettre, sur la seule base du volontariat, la fusion des communes et la fusion des départements grâce à une augmentation significative des dotations de l’État | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2024-equilibre-du-territoire.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2025/01/Equilibre-du-territoire-2024_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-114",
+   "texte": "[dupont-aignan-debout-la-france-114] Revaloriser les dotations de fonctionnement pour les communes de moins de 5 000 habitants, en concentrant l’effort sur celles de moins de 1 000 — Les crédits proviendront d’une partie de la suppression des frais de fonctionnement des conseils régionaux. | chiffres donnés : 5 000 habitants seuil de population (autre) ; 1 000 habitants seuil de population (autre) | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2024-equilibre-du-territoire.md, p. 5 (https://www.debout-la-france.fr/wp-content/uploads/2025/01/Equilibre-du-territoire-2024_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-470",
+   "texte": "[dupont-aignan-debout-la-france-470] Instaurer un mécanisme « Maison à 1 euro » pour les biens abandonnés et dégradés dans les zones en fort recul démographique, avec un fonds national d’aide à la réhabilitation du million de logements inoccupés dans les zones rurales — Maisons attribuées sur dossier par le maire à deux conditions : ne pas être propriétaire et s’engager à remettre le bien en état sur 10 ans et y habiter. | chiffres donnés : 1 euro prix de la maison (montant) ; un million logements inoccupés en zone rurale (reference) ; 10 ans engagement de remise en état (duree) | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2026-09-logement.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2026/09/Logement-2026_09-30_brochure.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-471",
+   "texte": "[dupont-aignan-debout-la-france-471] Remettre en place les primes à l’aménagement du territoire pour l’implantation d’entreprises dans les zones économiques fragiles | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2026-09-logement.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2026/09/Logement-2026_09-30_brochure.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-078",
+   "texte": "[dupont-aignan-debout-la-france-078] Créer un fonds d’intervention pour les territoires oubliés avec notamment des incitations fiscales à l’installation pour les entreprises — Le cahier rouge y associe l’égalité des territoires (4 milliards d’euros d’investissements supplémentaires) ; avec le fonds de relocalisation, plus de 7 milliards par an iraient à la ruralité. | chiffres donnés : 4 milliards d’euros investissements supplémentaires (cout) ; plus de 7 milliards par an euros (montant) | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/2026-11-cahier-rouge-financement.md, p. 10 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/2026-11-cahier-rouge-financement.md, p. 12 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf) | CHIFFRAGE PARTIEL du candidat : Le chiffrage rattaché porte sur l'égalité des territoires (4 milliards d'euros d'investissements supplémentaires), et sur le fonds de relocalisation (4 milliards par an, c017), qui donnent ensemble « plus de 7 milliards par an » pour la ruralité. — À CHIFFRER ICI, SEULEMENT CETTE PARTIE : Le fonds d'intervention pour les territoires oubliés n'a pas de ligne propre. Les incitations fiscales à l'installation des entreprises ne sont pas chiffrées séparément. Le montant de plus de 7 milliards par an est un agrégat avec le fonds de relocalisation, dont les lignes détaillées (c014, c017, c038) ne désignent pas ce fonds d'intervention."
+  }
+ ]
+}

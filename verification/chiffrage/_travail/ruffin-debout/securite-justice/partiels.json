@@ -1,0 +1,21 @@
+{
+ "examinees": [
+  "ruffin-debout-497",
+  "ruffin-debout-515",
+  "ruffin-debout-516",
+  "ruffin-debout-517",
+  "ruffin-debout-524",
+  "ruffin-debout-525",
+  "ruffin-debout-526",
+  "ruffin-debout-527",
+  "ruffin-debout-529"
+ ],
+ "partiels": [
+  {
+   "ref": "ruffin-debout-524",
+   "couverture": "partielle",
+   "couvert": "Seule l'enveloppe d'environ 3,5 Md€ (c156) s'y rattache. Elle détaille les moyens aériens, les camions-citernes et la protection des pompiers, ce qui peut recouvrir une partie des drones.",
+   "non_couvert": "La modernisation des outils de gestion de crise et les équipements de détection des incendies autres que les drones ne figurent pas dans les lignes détaillées de l'enveloppe. Ils restent à chiffrer."
+  }
+ ]
+}

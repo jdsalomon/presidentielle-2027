@@ -1,0 +1,133 @@
+{
+ "unite": "tondelier-les-ecologistes/energie-climat",
+ "a_examiner": [
+  {
+   "ref": "energie-climat/eolien-solaire",
+   "position": "Renouvelables à 44 % de l'électricité en 2030, filières soutenues par un prêt à taux zéro (60 % des devis), 10 000 communautés énergétiques ; éolien et solaire interdits dans les parcs nationaux et réserves."
+  },
+  {
+   "ref": "energie-climat/mix-sortie-fossiles",
+   "position": "Renouvelables à 44 % de l'électricité en 2030, conversion de Saint-Avold, démantèlement du réseau de gaz fossile, arrêt des importations russes de gaz et d'uranium, sortie des fossiles comme priorité diplomatique."
+  },
+  {
+   "ref": "energie-climat/nucleaire-nouveau",
+   "position": "Mettre fin aux programmes EPR-2 et SMR dans le cadre d'une sortie planifiée du nucléaire."
+  },
+  {
+   "ref": "energie-climat/prix-electricite-gaz",
+   "position": "Unifier l'accise gaz-électricité, baisser la TVA sur l'abonnement, supprimer progressivement les niches fossiles, refondre le tarif bleu et développer des contrats pour différence, dont un CPD pour l'industrie exposée."
+  },
+  {
+   "ref": "energie-climat/renovation-logements",
+   "position": "500 000 rénovations performantes par an via MaPrimeRénov', réforme des CEE, rénovation du parc social, des écoles et des équipements sportifs."
+  },
+  {
+   "ref": "energie-climat/hydro-geo-autres-enr",
+   "position": "Réseau robuste et stockage (batteries, STEP), soutien aux renouvelables thermiques (méthanisation, géothermie, solaire thermique, bois-énergie) et extension des réseaux de chaleur et de froid via le fonds chaleur."
+  },
+  {
+   "ref": "energie-climat/financement-transition",
+   "position": "Pacte fiscal vert 2027-2032, fonds France Verte 2040, ISF climatique, prêts à taux zéro (renouvelables, PME), pôle bancaire public orienté transition, conditionnalité des aides, plans de transition des banques (-50 % d'actifs fossiles en 2030), Pacte de stabilité révisé et emprunt européen."
+  },
+  {
+   "ref": "energie-climat/vehicules-electriques",
+   "position": "Leasing social d'un million de véhicules sur le quinquennat, favorisant les véhicules européens ; objectif de 100 % de véhicules zéro émission en 2035 maintenu, malus de poids accéléré."
+  },
+  {
+   "ref": "energie-climat/fiscalite-carbone-fossiles",
+   "position": "Supprimer progressivement les niches fiscales fossiles, taxe exceptionnelle sur les superprofits pétrogaziers et du commerce maritime, refuser l'extension de l'ETS2 aux ménages."
+  },
+  {
+   "ref": "energie-climat/planification-trajectoire",
+   "position": "Loi de programmation « énergie-climat » planifiant les investissements pour la neutralité en 2050, SNBC-4 sur la trajectoire de l'accord de Paris, moyens aux opérateurs."
+  },
+  {
+   "ref": "energie-climat/chaleur-batiments-villes",
+   "position": "Réseaux de froid et de chaleur dotés d'un fonds chaleur suffisant, rénovation et végétalisation des écoles, adaptation des lieux de détention."
+  },
+  {
+   "ref": "energie-climat/nucleaire-existant",
+   "position": "Arrêter progressivement le parc existant sur une vingtaine d'années, avec études de prolongation de certaines centrales sous condition de sûreté."
+  },
+  {
+   "ref": "energie-climat/precarite-energetique",
+   "position": "Remplacer les coupures pour impayés par une réduction de puissance, remplacer les chèques énergie par un crédit d'impôt automatique et sortir un million de personnes par an de la précarité via 500 000 rénovations performantes."
+  },
+  {
+   "ref": "energie-climat/fret-rail-mobilites",
+   "position": "Limiter les véhicules thermiques à 110 km/h sur autoroute et verdir le transport maritime de passagers (électrification, voile, contrats de ferries)."
+  },
+  {
+   "ref": "energie-climat/industrie-relocalisation",
+   "position": "Prêt à taux zéro pour PME et ETI, « buy green and european act » (50 à 80 % de produits européens), aides à l'électrification conditionnées par des contrats de transition, hydrogène par électrolyse et contrat pour différence sur l'électricité."
+  },
+  {
+   "ref": "energie-climat/commerce-carbone-frontieres",
+   "position": "Étendre et accélérer le MACF, clauses de sauvegarde face aux flux chinois, non-ratification de plusieurs accords (CETA, Mercosur…), clauses miroirs et sortie du traité sur la charte de l'énergie."
+  },
+  {
+   "ref": "energie-climat/assurance-indemnisation",
+   "position": "Caisse Nationale de Sécurité Climatique remplaçant la garantie Cat-Nat par une cotisation climatique obligatoire pour les résidences principales."
+  },
+  {
+   "ref": "energie-climat/reseau-stockage",
+   "position": "Réseau interconnecté et pilotable, stockage, batteries, STEP, incitation aux heures creuses et renouvelables thermiques."
+  },
+  {
+   "ref": "energie-climat/datacenters",
+   "position": "Supprimer le statut de projet d'intérêt national majeur, rétablir la CNDP, planifier la consommation électrique, seuils maximums conditionnant les permis ; règlement européen sur la sobriété numérique."
+  },
+  {
+   "ref": "energie-climat/incendies-securite-civile",
+   "position": "Adapter les missions de la sécurité civile et doubler les moyens matériels (flotte aérienne, unités interrégionales, stocks stratégiques)."
+  },
+  {
+   "ref": "energie-climat/nucleaire-surete-dechets",
+   "position": "Revenir sur la fusion IRSN-ASN, moratoire sur Cigéo, mettre fin à la sous-traitance et créer une convention collective unique avec droit à la reconversion."
+  },
+  {
+   "ref": "energie-climat/electrification-chauffage",
+   "position": "Amplifier l'électrification des bâtiments, transports et industrie, fin des chauffages au fioul en 2032 (300 000 ménages par an) et remplacement des chaudières gaz de 25 % des ménages."
+  },
+  {
+   "ref": "energie-climat/aerien",
+   "position": "Suspendre les extensions aéroportuaires, interdire les vols intra-européens avec alternative en train de moins de 4h30, interdire l'atterrissage des jets privés, hausse de la taxe sur les billets et de la TVA."
+  },
+  {
+   "ref": "energie-climat/adaptation-gouvernance",
+   "position": "Doter le Plan national d'adaptation de 7 Md€ par an d'ici 2032 et accompagner la transformation des territoires montagnards."
+  },
+  {
+   "ref": "energie-climat/agriculture-biomasse-carbone",
+   "position": "Loi d'Orientation Agricole réduisant la dépendance aux intrants (engrais, pesticides, eau, énergie), encadrant la production d'énergie sur les terres agricoles et sortant progressivement des fossiles pour les engins."
+  },
+  {
+   "ref": "energie-climat/diplomatie-climat",
+   "position": "Faire de la sortie des fossiles un objectif diplomatique prioritaire, soutenir le traité de non-prolifération, abonder le fonds pertes et dommages par une contribution des fossiliers de l'OCDE, cadre pour les déplacés climatiques, coalition verte avec des pays tiers."
+  },
+  {
+   "ref": "energie-climat/outre-mer",
+   "position": "Plan énergétique visant l'autonomie fondée sur les renouvelables, rénovation des bâtiments et adaptation au réchauffement."
+  },
+  {
+   "ref": "energie-climat/hydrogene-captage",
+   "position": "Soutenir l'électrification industrielle et mutualiser les investissements bas carbone avec garanties publiques, notamment l'hydrogène décarboné par électrolyse."
+  },
+  {
+   "ref": "energie-climat/mines-matieres",
+   "position": "Moderniser le droit minier pour relocaliser les chaînes d'approvisionnement, supprimer les dérogations aux fossiles (gaz de mines) et créer une labellisation des projets miniers durables."
+  },
+  {
+   "ref": "energie-climat/chaleur-travail",
+   "position": "Créer un congé climatique de 5 jours par an, financé à parité par employeurs et Sécurité sociale, avec adaptation obligatoire des conditions de travail."
+  },
+  {
+   "ref": "energie-climat/forets-ecosystemes",
+   "position": "Prioriser bois d'œuvre, réemploi puis bois énergie, interdire les coupes rases dans les vieilles forêts (un hectare maximum dans les plantations), étendre parcs nationaux et réserves en y interdisant éolien et solaire."
+  },
+  {
+   "ref": "energie-climat/inondations-littoral",
+   "position": "Réviser les PPR sur la trajectoire d'adaptation (+4 °C en 2100) et interdire la construction neuve dans les territoires les plus exposés ; contenir l'érosion littorale (PLU, dunes, zones humides, loi Littoral)."
+  }
+ ]
+}

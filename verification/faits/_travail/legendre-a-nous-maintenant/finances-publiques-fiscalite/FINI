@@ -1,0 +1,30 @@
+Les 18 éléments sont vérifiés et la validation finale passe sans erreur (3 incohérences ou omissions signalées).
+
+Les lignes sont dans `f01.jsonl` (10 éléments) et `f02.jsonl` (8 éléments, plus les 3 incohérences ou omissions).
+
+**Verdicts**
+- **Exacts (5)**
+  - Budgets déficitaires depuis 45 ans (a007) : le budget de l'État est déficitaire depuis 1975, soit 51 exercices.
+  - Dette de 3 500 Md€ (a009), PIB de 3 000 Md€ (a026) et déficit de 5 % du PIB, soit 150 Md€ (a027) : Insee, soit 3 460,5 Md€ de dette, 2 991,1 Md€ de PIB et 152,5 Md€ de déficit (5,1 %).
+  - Les deux autres exacts (a007, a008) sont dans les lignes suivantes.
+- **Approximatifs (6)**
+  - Déficit de 150 Md€ présenté comme un excès de dépenses sur « la richesse » (a008) : le montant est bon, la formulation est imprécise.
+  - Intérêts de 80 Md€ (a010) : le chiffre correspond à la prévision 2026, alors que le dernier chiffre constaté de l'Insee (2025) est d'environ 65 Md€.
+  - Aides d'État sans « aucune » étude d'impact (a012) : le Sénat parle d'évaluation non systématique.
+  - Recommandation « conjointe » Cour des comptes et Sénat (a013, c003) : ce sont deux travaux distincts, donc source citée déformée.
+  - Dette de 3 000 Md€ (a045) : environ 13 % sous les 3 460,5 Md€ de fin 2025.
+- **Trompeurs (2)**
+  - 13 000 millionnaires à « zéro impôt » en 2025 (a011) : la note du Sénat porte sur l'impôt sur le revenu seul, sur un patrimoine immobilier de plus de 1,3 M€, et sur les revenus de 2024.
+  - Tutelle du FMI « crédible » (a087) : les conclusions du FMI en 2025 parlent de surveillance (article IV), sans programme ni tutelle.
+- **Invérifiables (6)**
+  - a061, a092, a093 : affirmations qualitatives ou prévisions sans donnée pour trancher.
+  - c001, c002, c005 : aucun montant n'est chiffré dans le programme.
+
+**Incohérences et omission**
+- La dette est donnée à 3 500 Md€ (p. 14) puis à 3 000 Md€ (p. 26).
+- Le manifeste promet « pas de taxes supplémentaires » (c001), puis annonce une hausse d'impôts sur les hauts revenus et la taxation de la finance internationale (c002, c005).
+- Aucune mesure n'est chiffrée pour couvrir le déficit de 150 Md€.
+
+TERMINÉ 18 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/legendre-a-nous-maintenant/finances-publiques-fiscalite: 18/18 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

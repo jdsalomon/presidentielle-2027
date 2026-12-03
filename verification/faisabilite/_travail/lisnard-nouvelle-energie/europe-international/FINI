@@ -1,0 +1,26 @@
+J'ai examiné les 13 positions et le contrôle final passe avec 0 erreur. Les résultats sont dans `p01.jsonl` (4 positions), `p02.jsonl` (8) et `p03.jsonl` (1).
+
+| Verdict juridique | Positions |
+|---|---|
+| Bloqué en l'état | protection commerciale (sauvegarde unilatérale), asile, primauté et surtransposition (volet primauté), référendum d'arbitrage |
+| Possible sous conditions | institutions de l'UE, libre-échange, PAC, budget et cohésion, consortium pharmaceutique, harmonisation sociale et fiscale |
+| Incertain | pays d'origine et accord de 1968 |
+| Possible | narcotrafic |
+| Sans objet | environnement international |
+
+Quand une position réunit plusieurs mesures, le verdict suit la plus contrainte. L'explication de chaque ligne distingue ce qui reste faisable.
+
+**À vérifier avant publication**, car le validateur contrôle le format et le type de source, pas l'exactitude des extraits :
+
+- **Extraits non recopiés d'une page ouverte :** certains viennent d'un résultat de recherche (plusieurs portent la mention « relevé via résultat de recherche ») ou sont des restitutions et des résumés, parfois sans mention.
+- **Sources reprises :** une partie vient des fiches déjà faites pour ce candidat (immigration, institutions, entreprises) ou pour un autre candidat. Je n'ai pas rouvert toutes ces pages.
+- **Presse et sources secondaires :** plusieurs positions d'acteurs reposent sur la presse. Le précédent suisse de 2014 s'appuie sur Wikipédia.
+- **Points non établis :**
+  - l'adoption finale du règlement sur les médicaments critiques ;
+  - la position détaillée du Conseil sur la PAC, dont les pages officielles ont refusé l'accès ;
+  - la portée juridique d'une validation parlementaire obligatoire des surtranspositions.
+- **Précédents faibles ou partiels :** l'évaluation britannique sur la surtransposition est une autoévaluation du gouvernement. Je n'ai pas trouvé de précédent évalué pour les contrats d'objectifs dans la PAC.
+
+TERMINÉ 13 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/lisnard-nouvelle-energie/europe-international: 13/13 positions examinées, 0 erreur(s)

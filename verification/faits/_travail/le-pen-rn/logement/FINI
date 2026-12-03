@@ -1,0 +1,19 @@
+J'ai vérifié les deux éléments et le validateur final ne signale aucune erreur. Il enregistre aussi trois incohérences ou omissions. Les fichiers sont `f01.jsonl` (les deux éléments) et `f02.jsonl` (les incohérences), dans `verification/faits/_travail/le-pen-rn/logement/`.
+
+**Verdicts**
+- **a056 (accès au logement social) : trompeur.** L'Insee mesure 13 % de personnes de référence nées en France en logement social, contre 31 % des ménages dont la personne de référence est née à l'étranger. L'Insee explique cet écart par les ressources et la composition des ménages, pas par la nationalité. Je n'ai trouvé aucune donnée montrant que les critères désavantagent les ménages français. La tension sur l'offre est réelle, mais elle touche tous les demandeurs.
+- **143 (« 100%Renov » : 3,4 Md€ d'économie) : approximatif.** Le montant est du même ordre que le budget de MaPrimeRénov' (3,5 à 3,6 Md€ selon des sources spécialisées). Le document ne chiffre pas le coût du prêt à taux zéro qui remplacerait l'aide. L'échéance 2026 est dépassée : MaPrimeRénov' a été maintenue, avec un gel de crédits.
+
+**Incohérences et omissions**
+- **a041 et a066 :** le livret annonce un partage des économies en trois tiers, alors que le contre-budget consacre 20 Md€ de baisses d'impôts sur 50 Md€ d'économies, soit 40 %.
+- **a070 et a069 :** les montants de la page 3 et ceux du tableau annexe ne se recoupent pas exactement. Il reste un écart d'environ 0,1 Md€, et l'ordre des colonnes issu de l'OCR laisse un doute sur l'attribution des montants.
+- **Omission :** le coût du prêt « 100% Rénov' » et celui de la priorité nationale dans l'attribution des HLM ne figurent dans aucun chiffrage.
+
+**Limites**
+- Plusieurs chiffres (82,5 % de locataires français, taux d'attribution de l'USH, montants de MaPrimeRénov', gains annoncés par le RN) viennent d'articles de presse et de sites spécialisés. Je n'ai pas pu les confirmer dans les documents officiels. Je l'ai signalé dans les lignes concernées.
+- La date « 2018-10 » de l'Insee Première n° 1715 est une estimation de ma part : la page ne la donnait pas.
+- Le rattachement des 3,4 Md€ à la mesure 143 est déduit de l'ordre des lignes du tableau OCR.
+
+TERMINÉ 2 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/le-pen-rn/logement: 2/2 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

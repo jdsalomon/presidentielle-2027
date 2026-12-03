@@ -1,0 +1,28 @@
+Les 9 éléments sont vérifiés et le validateur ne signale aucune erreur. Les lignes sont dans `f01.jsonl`, et les 5 incohérences ou omissions sont dans `f02.jsonl`.
+
+| Élément | Verdict | Point principal |
+|---|---|---|
+| a004 (niveau de vie) | trompeur | La France est bien sous la moyenne UE, mais de 2 points seulement (98). L'Espagne (92) et la Pologne (81) restent derrière elle, et en consommation effective par habitant la France est à 106 %. |
+| a005 (pauvreté à 14 %) | approximatif | Le taux Insee 2024 est de 15,4 %. |
+| c001 (livres du candidat) | invérifiable | Le contenu des deux livres n'est pas consultable en ligne. |
+| c002 et 036 (20 Md€ de fraude sociale) | surestime | Le Haut Conseil du financement de la protection sociale (HCFiPS, janvier 2026) estime toute la fraude sociale à 14 Md€ par an. |
+| c003 (25 Md€) | surestime | L'addition 20 + 5 est juste, mais elle repose sur les 20 Md€, et les 5 Md€ restants ne sont pas détaillés. |
+| c023 (CRDS) | approximatif | 4 Md€ tiennent dans le produit de la CRDS (environ 9 Md€), mais cette contribution sert à rembourser la dette de la CADES. |
+| 088 (handicap, 3 Md€) | approximatif | La somme des lignes est juste. Le coût de +100 € d'AAH est probablement un peu supérieur à 1 Md€, mais je n'ai pas trouvé le nombre exact de bénéficiaires. |
+| 095 (dépendance, 4 Md€) | approximatif | Le rapport Libault évalue le besoin à 6 à 9 Md€ par an à l'horizon 2030. |
+
+- **Sources du HCFiPS :** je n'ai pas pu lire le PDF de sa note. L'extrait « 14 Md€ » vient de franceinfo, et la source officielle jointe (France Stratégie) n'a fourni qu'une phrase générale.
+- **Rapport Libault (095) :** les chiffres viennent de résultats de recherche, pas d'une page ouverte.
+- **AAH (088) :** le chiffre de 13,7 Md€ vient aussi d'un résultat de recherche.
+- **Taux de pauvreté 2022 (a005) :** le 14,4 % ne vient que d'un résultat de recherche, sans page ouverte.
+
+Les 5 incohérences ou omissions :
+- L'« excédent croissant » du Cahier rouge baisse la dernière année (51,80 puis 50,05 Md€).
+- Ce tableau n'est pas un excédent budgétaire : un déficit de 67 Md€ subsiste en 2032.
+- La condition des 5 ans diffère entre « résidence » et « travail légal ».
+- L'estimation de 20 Md€ de fraude est présentée comme basse, alors qu'elle dépasse l'estimation officielle de 14 Md€.
+- L'amortissement de la dette sociale détourné par le redéploiement de la CRDS n'apparaît pas dans la trajectoire de dette.
+
+TERMINÉ 9 éléments vérifiés, 5 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/dupont-aignan-debout-la-france/protection-sociale: 9/9 éléments vérifiés, 5 incohérence(s), 0 erreur(s)

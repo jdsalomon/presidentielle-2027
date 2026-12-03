@@ -1,0 +1,15 @@
+Les trois éléments sont vérifiés, et le validateur final ne signale aucune erreur.
+
+- **a004 (faux)** : la France n'est pas dans les cinq premiers de l'indice de performance environnementale de Yale (EPI). Elle est 7ᵉ sur 177 en 2026 (page ouverte). Pour 2024, je n'ai pas pu ouvrir la page de Yale (404). Le rang de 12ᵉ ou 13ᵉ vient des seuls résultats de recherche. J'ai retenu l'EPI comme seul indicateur, faute d'indicateur unique de « dégradation de l'environnement ».
+- **a030 (approximatif)** : l'Insee (13 octobre 2026) donne 52 % de l'empreinte carbone 2025 due aux importations, ce qui est proche de « la moitié ». Le chiffre porte sur l'empreinte carbone, pas sur les émissions du territoire, et la formulation du livret mélange les deux.
+- **a144 (approximatif)** : 0,46 Md€ représente environ 70 % des 650 M€ d'autorisations d'engagement du fonds vert dans le PLF initial. Le montant final de 837 M€ vient de résultats de recherche que je n'ai pas pu ouvrir. Aucune estimation indépendante de ce chiffrage n'a été trouvée.
+
+J'ai ajouté 3 incohérences et 1 omission dans `f02.jsonl` :
+- les 45 Md€ et les 20 Md€ de baisses d'impôts du contre-budget ne se concilient que par un calcul non indiqué ;
+- les libellés « collectivités » et « besoin de financement » semblent permutés entre la page 3 et l'annexe ;
+- la règle du « tiers pour le déficit » du livret entreprise ne correspond pas au contre-budget ;
+- aucun chiffrage de l'effet climatique des suppressions de mesures environnementales.
+
+TERMINÉ 3 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/le-pen-rn/environnement-biodiversite: 3/3 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

@@ -1,0 +1,105 @@
+{
+ "unite": "branco-les-ruches/environnement-biodiversite",
+ "a_examiner": [
+  {
+   "ref": "environnement-biodiversite/agriculture-modele",
+   "position": "Unifier les aides sur le modèle suisse (sept critères, plafonnement, priorité biodiversité), supprimer HVE et Demeter, contrôler le label AB, diagnostiquer les sols et lancer un plan quinquennal de spécialisation agro-industrielle et d'agroforesterie."
+  },
+  {
+   "ref": "environnement-biodiversite/biodiversite-protection",
+   "position": "Supprimer le principe de compensation agricole ou environnementale au profit d'un contrôle discrétionnaire, avec commissions citoyennes et commissaires du gouvernement."
+  },
+  {
+   "ref": "environnement-biodiversite/pesticides",
+   "position": "Interdire à horizon quinquennal les pesticides CMR de catégorie 1 et les perturbateurs endocriniens identifiés, réduire les CMR de catégorie 2 et indemniser les victimes, à commencer par le chlordécone."
+  },
+  {
+   "ref": "environnement-biodiversite/zan",
+   "position": "Plan d'arrêt et de reconversion des sols artificialisés durcissant le ZAN, taxe renforcée sur les terrains nus devenus constructibles, prise en compte des changements d'affectation dans la péréquation et interdiction du rezonage des espaces incendiés."
+  },
+  {
+   "ref": "environnement-biodiversite/constitution-principes",
+   "position": "Créer une charte constitutionnelle du droit du vivant."
+  },
+  {
+   "ref": "environnement-biodiversite/eau-gouvernance",
+   "position": "Renationaliser les entreprises de distribution de l'eau."
+  },
+  {
+   "ref": "environnement-biodiversite/condition-elevage",
+   "position": "Interdire progressivement les élevages en cage et l'élevage laitier intensif."
+  },
+  {
+   "ref": "environnement-biodiversite/commerce-international",
+   "position": "Reprendre le contrôle de la politique douanière sur des critères écologiques, sanitaires et sociaux, avec droits de douane sur les produits informatiques et réindustrialisation."
+  },
+  {
+   "ref": "environnement-biodiversite/friches-urbanisme",
+   "position": "Politique urbanistique nationale mettant fin aux ZAC et ZAI sous critères écologiques et esthétiques, plan d'arrêt et de reconversion des sols artificialisés et réorientation massive des friches."
+  },
+  {
+   "ref": "environnement-biodiversite/forets",
+   "position": "Plan forêt réduisant les coupes rases, rétablissant l'ONF et menant une politique industrielle intégrée de la filière bois sous direction de l'État ; interdiction du rezonage des espaces incendiés."
+  },
+  {
+   "ref": "environnement-biodiversite/ocean-protection",
+   "position": "Plan mer faisant des espaces marins des havres écologiques et réserve protégée autour de l'île d'Aves en dénonçant l'accord avec le Venezuela."
+  },
+  {
+   "ref": "environnement-biodiversite/plastique-consigne",
+   "position": "Interdire les contenants en plastique pour la consommation et créer des consignes pour les contenants liquides."
+  },
+  {
+   "ref": "environnement-biodiversite/mines",
+   "position": "Politique d'extraction minière et droits de douane sur les produits informatiques corrélés au respect des standards sociaux et environnementaux français."
+  },
+  {
+   "ref": "environnement-biodiversite/justice-ecocide",
+   "position": "Lancer enquêtes et poursuites sur les scandales sanitaires non élucidés (chlordécone, perturbateurs endocriniens, PFAS, eaux en bouteille)."
+  },
+  {
+   "ref": "environnement-biodiversite/simplification-normes",
+   "position": "Créer un guichet unique pour les sites industriels : six mois maximum d'étude et trois mois maximum pour traiter tout recours."
+  },
+  {
+   "ref": "environnement-biodiversite/ogm-semences",
+   "position": "Encadrer radicalement les NGT, lutter contre l'extension de la propriété intellectuelle aux semences et développer une graineterie coopérative nationale."
+  },
+  {
+   "ref": "environnement-biodiversite/peche",
+   "position": "Loi sur la pêche renforçant les unités locales, mettant fin au chalutage en eaux profondes, renégociant les quotas et reconstituant les ressources pélagiques."
+  },
+  {
+   "ref": "environnement-biodiversite/zfe-air",
+   "position": "Abolir les zones à faibles émissions."
+  },
+  {
+   "ref": "environnement-biodiversite/dechets-traitement",
+   "position": "Créer un service public du ramassage et du traitement des ordures."
+  },
+  {
+   "ref": "environnement-biodiversite/fiscalite-finance",
+   "position": "Bad banks industrielles pour les industries les plus polluantes, notation écologique avec cote/décote du refinancement par la Banque centrale et taux d'intérêt primaires différenciés."
+  },
+  {
+   "ref": "environnement-biodiversite/risques-industriels-icpe",
+   "position": "Augmenter le nombre d'inspecteurs ICPE et relever le plafond des amendes à 500 000 € (contre 15 000 €)."
+  },
+  {
+   "ref": "environnement-biodiversite/depollution-victimes",
+   "position": "Décontaminer les sols pollués par la chlordécone, indemniser les victimes des pesticides, poursuivre les scandales sanitaires et créer des bad banks industrielles pour les industries polluantes."
+  },
+  {
+   "ref": "environnement-biodiversite/publicite",
+   "position": "Restreindre le marché publicitaire dans l'espace public."
+  },
+  {
+   "ref": "environnement-biodiversite/dechets-nucleaires",
+   "position": "Développer le stockage des déchets nucléaires en subsurface."
+  },
+  {
+   "ref": "environnement-biodiversite/gaspillage-alimentaire",
+   "position": "Créer une plateforme numérique de redistribution des invendus entre producteurs, distributeurs et associations caritatives."
+  }
+ ]
+}

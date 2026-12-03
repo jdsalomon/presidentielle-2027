@@ -1,0 +1,21 @@
+Les trois éléments sont vérifiés et le validateur final indique 0 erreur. Je n'ai ajouté aucune ligne d'incohérence ni d'omission, faute d'en avoir trouvé.
+
+- **a105 (inactivité physique, dix fois plus que la route) : approximatif.**
+  - Routes : 3 263 morts en métropole en 2025 (ONISR).
+  - Inactivité : environ 38 000 décès par an selon France Stratégie (2022), soit un rapport de 11,6. Santé publique France (BEH 2024) reprend une estimation du Global Burden of Disease d'environ 15 000 décès, soit un rapport de 4,6.
+  - Le facteur dix tient donc avec la première estimation seulement.
+  - Les PDF de Santé publique France et de France Stratégie étaient illisibles par WebFetch. L'extrait du BEH vient d'un résultat de recherche qui le cite, et la ligne le signale.
+- **a122 (près de deux Français sur trois sans confiance) : approximatif.**
+  - Le baromètre La Croix-Verian de janvier 2026 donne 61 % de défiance envers les médias « en général », contre deux sur trois dans l'affirmation.
+  - Ce chiffre ne porte pas sur le « traitement des informations ». La confiance dans chaque média pris isolément est majoritaire (58 à 65 %).
+- **a123 (paysage médiatique aux mains d'une poignée de milliardaires) : approximatif.**
+  - Julia Cagé, citée par Oxfam France (2022), parle de 9 milliardaires possédant plus de 80 % des médias.
+  - Le chiffre dépend de la mesure retenue (tirage, audience, capital).
+  - Je n'ai pas retrouvé de part globale dans une source officielle.
+  - Les parts par type de presse (81 % des quotidiens nationaux, 12 % des régionaux) viennent d'un résultat de recherche, sans vérification sur la page d'origine.
+
+Pour le chiffrage d'ensemble (a009 et a010), les chiffres sont cohérents entre eux. 106,4 − 81,7 = 24,7, et les formulations « un peu plus de 100 » et « un peu plus de 80 » correspondent. Je n'ai pas relu le corpus pour chercher des mesures de culture, médias ou sport absentes du chiffrage.
+
+TERMINÉ 3 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/melenchon-lfi/culture-medias-sport: 3/3 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

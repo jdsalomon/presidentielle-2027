@@ -1,0 +1,89 @@
+{
+ "unite": "tinland-republique-citoyenne/finances-publiques-fiscalite",
+ "a_chiffrer": [
+  {
+   "ref": "tinland-republique-citoyenne-002",
+   "texte": "[tinland-republique-citoyenne-002] Annuler totalement les emprunts toxiques et leurs intérêts contractés par les communes — Effacement des emprunts toxiques des collectivités locales pour qu'elles puissent mener une politique sociale juste et humaine. | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/a-destination-des-maires-de-france.md (https://www.sergetinland2027.fr/a-destination-des-maires-de-france/) ; corpus/6-divers/tinland-republique-citoyenne/pages/grands-plans-nationaux.md (https://www.sergetinland2027.fr/grands-plans-nationaux/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-047",
+   "texte": "[tinland-republique-citoyenne-047] Interdire toute forme de taxe d'habitation ou de séjour | incidence estimée : baisse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/constitution-1ere-republique-citoyenne.md (https://www.sergetinland2027.fr/constitution-1ere-republique-citoyenne/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-051",
+   "texte": "[tinland-republique-citoyenne-051] Instaurer une taxe annuelle sur les machines et l'intelligence artificielle (TAMIA), payée par les entreprises propriétaires de matériel informatique et robotique — Taxe sur la propriété des machines, proportionnelle à leurs performances (un ordinateur portable moins taxé qu'un robot doté d'IA). Elle contribue au financement du revenu universel et de l'assurance maladie. | incidence estimée : hausse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/constitution-1ere-republique-citoyenne.md (https://www.sergetinland2027.fr/constitution-1ere-republique-citoyenne/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-052",
+   "texte": "[tinland-republique-citoyenne-052] Instaurer une taxe de 1 % sur toutes les transactions financières, quelle que soit leur nature | chiffres donnés : 1 % des transactions financières (taux) | incidence estimée : hausse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/constitution-1ere-republique-citoyenne.md (https://www.sergetinland2027.fr/constitution-1ere-republique-citoyenne/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-053",
+   "texte": "[tinland-republique-citoyenne-053] Taxe foncière annuelle proportionnelle à la superficie du bien, dont le montant revient entièrement à la commune où se trouve le bien — Payée par tous les propriétaires de terrains ou de biens immobiliers. | incidence estimée : hausse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/constitution-1ere-republique-citoyenne.md (https://www.sergetinland2027.fr/constitution-1ere-republique-citoyenne/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-082",
+   "texte": "[tinland-republique-citoyenne-082] Annuler immédiatement les intérêts de la dette publique | échéance : immédiatement | incidence estimée : economie | où : corpus/6-divers/tinland-republique-citoyenne/pages/economie.md (https://www.sergetinland2027.fr/economie/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-083",
+   "texte": "[tinland-republique-citoyenne-083] Annuler immédiatement la dette publique « infâme » qui n'appartient qu'aux banques privées et non au peuple de France — Dette présentée comme une « dette odieuse ». Dette publique citée : 3 013,14 Md€ au 31 mars 2023, 112,5 % du PIB. | chiffres donnés : 3 013,14 milliards d’euros (reference) ; 112,5 % du PIB (reference) | échéance : immédiatement | incidence estimée : economie | où : corpus/6-divers/tinland-republique-citoyenne/pages/economie.md (https://www.sergetinland2027.fr/economie/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-085",
+   "texte": "[tinland-republique-citoyenne-085] Nationaliser certaines banques de crédit et entreprises privées | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/economie.md (https://www.sergetinland2027.fr/economie/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-086",
+   "texte": "[tinland-republique-citoyenne-086] Mettre fin aux cadeaux fiscaux : exonérations fiscales et exonérations de cotisations sociales | incidence estimée : hausse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/economie.md (https://www.sergetinland2027.fr/economie/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-087",
+   "texte": "[tinland-republique-citoyenne-087] Taxer le capital des plus riches via une taxe des millionnaires et mieux taxer les revenus du capital | incidence estimée : hausse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/economie.md (https://www.sergetinland2027.fr/economie/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-088",
+   "texte": "[tinland-republique-citoyenne-088] Taxer les plus-values financières des personnes physiques uniquement, et non des sociétés | incidence estimée : hausse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/economie.md (https://www.sergetinland2027.fr/economie/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-089",
+   "texte": "[tinland-republique-citoyenne-089] Rétablir immédiatement l'IFS, avec des recettes affectées uniquement à des dépenses sociales (santé, pensions, allocations, logement pour les plus démunis…) | échéance : immédiatement | incidence estimée : hausse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/economie.md (https://www.sergetinland2027.fr/economie/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-090",
+   "texte": "[tinland-republique-citoyenne-090] Chasse et lutte systématiques contre la fraude fiscale | incidence estimée : hausse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/economie.md (https://www.sergetinland2027.fr/economie/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-099",
+   "texte": "[tinland-republique-citoyenne-099] Taxer très fortement les dividendes et les marchés spéculatifs | incidence estimée : hausse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/economie.md (https://www.sergetinland2027.fr/economie/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-108",
+   "texte": "[tinland-republique-citoyenne-108] Taxer le secteur de l'aviation commerciale — Présenté comme un secteur parmi les plus polluants de la planète. | incidence estimée : hausse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/economie.md (https://www.sergetinland2027.fr/economie/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-109",
+   "texte": "[tinland-republique-citoyenne-109] Taxer le secteur maritime (marine marchande et touristique) — Présenté comme un secteur parmi les plus polluants de la planète. | incidence estimée : hausse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/economie.md (https://www.sergetinland2027.fr/economie/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-347",
+   "texte": "[tinland-republique-citoyenne-347] Taxer l'énergie à 5,5 % de TVA au maximum et non 20 % — L'énergie est un bien indispensable, à soumettre comme tous les biens de première nécessité à une TVA maximum de 5,5 %. | chiffres donnés : 5,5 % (taux) ; 20 % (reference) | échéance : le plus vite possible | incidence estimée : baisse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/social.md (https://www.sergetinland2027.fr/social/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-348",
+   "texte": "[tinland-republique-citoyenne-348] Ne plus appliquer de TVA sur les taxes | échéance : le plus vite possible | incidence estimée : baisse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/social.md (https://www.sergetinland2027.fr/social/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-363",
+   "texte": "[tinland-republique-citoyenne-363] Contribution équilibrée et équitable des plus riches à l'impôt | incidence estimée : hausse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/social.md (https://www.sergetinland2027.fr/social/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-364",
+   "texte": "[tinland-republique-citoyenne-364] Taxation fiscale des grands groupes internationaux sur le territoire : Google, Macdonald, Facebook… | incidence estimée : hausse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/social.md (https://www.sergetinland2027.fr/social/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-371",
+   "texte": "[tinland-republique-citoyenne-371] Baisse significative de l'impôt sur le revenu, financée par l'annulation des intérêts de la dette actuelle et de la « pseudo dette publique » | incidence estimée : baisse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/social.md (https://www.sergetinland2027.fr/social/)"
+  }
+ ]
+}

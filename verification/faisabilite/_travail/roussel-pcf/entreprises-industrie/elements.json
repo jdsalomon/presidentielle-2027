@@ -1,0 +1,101 @@
+{
+ "unite": "roussel-pcf/entreprises-industrie",
+ "a_examiner": [
+  {
+   "ref": "entreprises-industrie/reindustrialisation",
+   "position": "Planification démocratique et nouveau pacte industriel sous contrôle public, reconquête de la chimie, métallurgie et sidérurgie, relocalisation des productions nécessaires et souveraineté sur trois niveaux."
+  },
+  {
+   "ref": "entreprises-industrie/tpe-pme-commerce",
+   "position": "Crédit bancaire bonifié à taux 0 pour les TPE-PME et loi d'expérimentation « entreprise de territoire »."
+  },
+  {
+   "ref": "entreprises-industrie/etat-strategue",
+   "position": "Planification démocratique pour réindustrialiser, filières stratégiques définies par l'État et souveraineté industrielle sur trois niveaux."
+  },
+  {
+   "ref": "entreprises-industrie/protectionnisme-douanes",
+   "position": "Interdit à l'import toute production agricole ou industrielle interdite sur le territoire français ou européen."
+  },
+  {
+   "ref": "entreprises-industrie/financement-epargne",
+   "position": "Étend le pôle public bancaire, fonds d'avenir de 500 Md€, crédit bonifié à taux 0 pour les entreprises créant de l'emploi, fonds territoriaux et épargne salariale vers les Scop."
+  },
+  {
+   "ref": "entreprises-industrie/aides-publiques",
+   "position": "Conditionne et contrôle l'argent public via des commissions de travailleurs et d'élus, supprime les exonérations fiscales des grandes entreprises, supprime progressivement les exonérations patronales (80 Md€) et conditionne les crédits de R&D."
+  },
+  {
+   "ref": "entreprises-industrie/fiscalite-societes",
+   "position": "Taxe les profits et combat l'optimisation fiscale des groupes de défense."
+  },
+  {
+   "ref": "entreprises-industrie/cir-recherche",
+   "position": "Conditionne strictement les crédits publics de R&D à des investissements réels en local, avec critères environnementaux et sociétaux."
+  },
+  {
+   "ref": "entreprises-industrie/nationalisations-pole-public",
+   "position": "Nationalise banques et industries stratégiques comme Total et les autoroutes, crée un pôle public de l'énergie et un pôle public de défense."
+  },
+  {
+   "ref": "entreprises-industrie/investissements-etrangers",
+   "position": "Crée un outil financier permettant à la Nation de racheter ou d'empêcher le rachat par des fonds étrangers des PME et start-up critiques."
+  },
+  {
+   "ref": "entreprises-industrie/souverainete-numerique",
+   "position": "Investit pour un cloud souverain indépendant des GAFAM, entre autres lacunes capacitaires de défense."
+  },
+  {
+   "ref": "entreprises-industrie/industrie-defense",
+   "position": "Base industrielle de défense sous contrôle de la nation autour d'un pôle public, relocalisation des productions, intervention des travailleurs, application du TCA, lutte contre l'optimisation fiscale et coopérations européennes."
+  },
+  {
+   "ref": "entreprises-industrie/libre-echange",
+   "position": "Conclut des traités de maîtrise du commerce et du partage des technologies avec protections sociales et écologiques, et active les instruments contre l'extraterritorialité américaine."
+  },
+  {
+   "ref": "entreprises-industrie/formation-industrie",
+   "position": "Effort national de formation d'ingénieurs, techniciens, ouvriers et soudeurs, et formations gratuites de reconversion vers la construction durable."
+  },
+  {
+   "ref": "entreprises-industrie/cout-travail",
+   "position": "Supprime progressivement les exonérations de cotisations patronales (80 Md€) et conditionne les aides à la création d'emplois et au développement des territoires."
+  },
+  {
+   "ref": "entreprises-industrie/gouvernance-salaries",
+   "position": "Donne de nouveaux pouvoirs aux salariés sur la gestion, avec des critères d'efficacité sociale et écologique opposés à la rentabilité financière, y compris dans la défense."
+  },
+  {
+   "ref": "entreprises-industrie/prix-energie-industrie",
+   "position": "Baisse de 30 % les tarifs de l'électricité et du gaz pour ménages et entreprises et sort du marché européen de l'électricité avec un pôle public de l'énergie."
+  },
+  {
+   "ref": "entreprises-industrie/medicament",
+   "position": "Industrie pharmaceutique et biomédicale sous contrôle public et pôle public du médicament (78 % des médicaments produits à l'étranger)."
+  },
+  {
+   "ref": "entreprises-industrie/decarbonation-rse",
+   "position": "Nouveau pacte national d'industrialisation sous contrôle public et démocratique pour décarboner l'industrie sans casse sociale, à l'abri du court-termisme des marchés."
+  },
+  {
+   "ref": "entreprises-industrie/filiere-automobile",
+   "position": "Produit une petite voiture électrique abordable avec aide à l'achat et augmente la production de la filière, y compris des modèles thermiques aux plus hauts standards environnementaux."
+  },
+  {
+   "ref": "entreprises-industrie/reprise-salaries-ess",
+   "position": "Instaure un droit de préemption des salariés et collectivités sur les entreprises menacées, mobilise l'épargne salariale pour les reprises en Scop/Scic, soutient l'ESS et les CAE et repense le rôle des banques."
+  },
+  {
+   "ref": "entreprises-industrie/transparence-controle",
+   "position": "Conditionner et contrôler l'argent public versé aux entreprises via des commissions de travailleurs, élus et parlementaires, avec assemblées locales de suivi et comités d'usagers."
+  },
+  {
+   "ref": "entreprises-industrie/licenciements-sous-traitance",
+   "position": "Décrète dans l'immédiat un moratoire sur les licenciements et les fermetures de sites."
+  },
+  {
+   "ref": "entreprises-industrie/justice-commerciale",
+   "position": "Réformer profondément les tribunaux des affaires économiques pour mettre fin à la suprématie patronale et y intégrer une juste représentation des salariés et des territoires."
+  }
+ ]
+}

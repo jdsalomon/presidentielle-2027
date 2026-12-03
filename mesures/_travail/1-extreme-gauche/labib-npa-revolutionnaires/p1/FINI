@@ -1,0 +1,12 @@
+TERMINÉ 12 mesures
+
+Le validateur donne 0 erreur et 0 avertissement. Il n'a signalé aucun numéro officiel manquant, et les documents n'en comportent pas.
+
+- **Communiqué de candidature (juin 2026)** : aucune mesure extraite. Il présente la candidature et la biographie de Selma Labib et de Gaël Quirante, puis des constats généraux. Il ne contient aucune proposition identifiable, donc aucun fichier n'a été créé pour lui. Tout est dans `01.jsonl`, qui vient du tract.
+- **Tract 4 pages (septembre 2026)** : 12 mesures. Le tract est surtout un texte de revendications générales et de slogans.
+- **Mesures au statut d'intention (4)** : trois lignes sont formulées au conditionnel (« au pouvoir, les travailleurs… ») ou comme un slogan : faire payer les actionnaires, planifier à l'échelle mondiale, et « pas un euro pour les guerres impérialistes ». La quatrième est « s'en prendre aux profits des multinationales ». Je les ai gardées en `intention`, plutôt que de risquer d'en oublier.
+- **Mesures non extraites** : le tract reproche à Macron les « formes rénovées de service militaire » et oppose les Rafale aux Canadair. Il ne formule pas d'engagement précis sur ces sujets, donc je n'en ai pas fait des mesures.
+- **Interdiction des licenciements, arrêt des suppressions d'emplois, baisse du temps de travail** : la phrase du tract est unique. J'en ai tiré trois lignes (005, 006, 007) qui partagent la même citation, car ce sont des actions qui peuvent être adoptées séparément.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/1-extreme-gauche/labib-npa-revolutionnaires/p1: 12 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : travail-salaires 6, entreprises-industrie 3, finances-publiques-fiscalite 2, defense 1

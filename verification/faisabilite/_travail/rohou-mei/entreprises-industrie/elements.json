@@ -1,0 +1,17 @@
+{
+ "unite": "rohou-mei/entreprises-industrie",
+ "a_examiner": [
+  {
+   "ref": "entreprises-industrie/reindustrialisation",
+   "position": "Relocalise l'économie : retour des productions de biens de base comme objectif de politique économique."
+  },
+  {
+   "ref": "entreprises-industrie/tpe-pme-commerce",
+   "position": "Renforce les aides au développement des TPE et PME et met fin aux centres commerciaux périphériques."
+  },
+  {
+   "ref": "entreprises-industrie/economie-circulaire",
+   "position": "Développe une économie de la réparation et de la durée : allonger la vie des produits, réparer, réutiliser, recycler."
+  }
+ ]
+}

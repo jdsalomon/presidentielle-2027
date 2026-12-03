@@ -1,0 +1,23 @@
+Les 7 éléments sont vérifiés et le validateur donne zéro erreur. Les fichiers sont `f01.jsonl` (les 7 vérifications) et `f02.jsonl` (les 4 incohérences ou omissions).
+
+**Verdicts**
+- **a050 (regroupement et transports) : approximatif.** Le Sénat relie bien fermetures de classes et trajets plus longs. Aucun indicateur officiel ne soutient « mécanique », « démesurée » ni « dangereuse ».
+- **a073 (bourses à l'étranger) : approximatif.** Le chiffre de 125 M€ est celui de 2015, alors que 2014 est à 118,8 M€. L'exécution 2023 est bien de 114,8 M€. Le nombre de boursiers 2023-2024 est d'environ 21 500, contre « près de 24 000 » annoncés. Je n'ai pas pu confirmer les 4 750 € par enfant.
+- **a074 (Parcoursup) : approximatif.** Un écart de réponses positives existait en 2021 : 48 % contre 89 %. Le ministère donne ensuite 82 % pour les candidats sans scolarité française, proche de la moyenne.
+- **a075 (mécénat) : approximatif.** Les taux de 60 % et 0,5 % sont exacts. Le texte omet le plancher de 20 000 € et le taux de 40 % au-delà de 2 M€. Il s'agit aussi d'une réduction d'impôt, pas d'une déduction.
+- **a080 et c029 (financement par l'AFD) : surestime.** Selon la réponse ministérielle au Sénat, les prêts de l'AFD à la Chine sont aux conditions du marché, sans crédits budgétaires. Ils ne rapportent donc pas d'économie directe. Tripler le budget coûterait environ 230 M€ de plus par an.
+- **094 (salaires des professeurs) : approximatif.** Mon calcul donne environ 8,3 Md€ pour 20 % de hausse, ce qui correspond à la seule première tranche. Il repose sur une part de 70 % des enseignants dans la masse salariale, estimée d'après les effectifs et non d'après la paie. La seconde tranche de 20 % doublerait ce coût.
+
+**Incohérences et omission**
+- Dans a080 et c029, le texte parle tantôt de tripler le « nombre » de bourses, tantôt de tripler le « budget ».
+- Dans a028, la dette est donnée à 124 % puis 129 % du PIB, ou à 119 % puis 130 %, selon la présentation.
+- Entre a026 et a028, le déficit « inférieur à 100 milliards » ne se recoupe pas avec les 67 Md€ de 2032.
+- Omission : le coût de la seconde tranche de 20 % des salaires n'apparaît pas séparément dans le plan de financement.
+
+**Limites**
+- Plusieurs extraits viennent de résumés de recherche ou de réponses de WebFetch, pas de la page elle-même. Le validateur les a acceptés, mais ils ne sont pas tous recopiés mot pour mot depuis la page. Les chiffres 2014 et 2015 (118,8 et 125,5 M€) et le détail des boursiers par rythme viennent de résumés de recherche. Le PDF de l'Assemblée des Français de l'étranger n'était pas lisible.
+- Le pourcentage de réponses positives sur Parcoursup (48 % contre 89 %) vient d'un résumé de recherche. La page ouverte du Sénat (question de 2024) ne donne que le chiffre de 12 000 élèves et celui de 450 bacheliers.
+
+TERMINÉ 7 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/dupont-aignan-debout-la-france/ecole: 7/7 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

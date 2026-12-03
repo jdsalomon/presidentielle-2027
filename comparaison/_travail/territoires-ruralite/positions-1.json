@@ -1,0 +1,4939 @@
+{
+ "positions": [
+  {
+   "sujet": "echelons",
+   "candidat": "melenchon-lfi",
+   "valeur": "Trois échelons : communes, départements, éco-régions",
+   "position": "Affirme trois échelons (communes, départements, éco-régions calées sur les bassins-versants), met fin aux métropoles et intercommunalités géantes, supprime les eurorégions et réserve la collectivité unique aux îles et Outre-mer. Les communes sont la base de la planification et le département organise le maillage des services publics.",
+   "mesures": [
+    "melenchon-lfi-056",
+    "melenchon-lfi-781",
+    "melenchon-lfi-869",
+    "melenchon-lfi-870",
+    "melenchon-lfi-871",
+    "melenchon-lfi-878"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "batho-generation-ecologie",
+   "valeur": "Recentrer l'État, confier l'adaptation au local",
+   "position": "L'État se concentre sur la défense, la sécurité, les grands services publics et infrastructures ; les collectivités reçoivent les clés de l'adaptation climatique avec des ressources autonomes.",
+   "mesures": [
+    "batho-generation-ecologie-018"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Nouvelle loi de décentralisation",
+   "position": "Refonder la territorialité de la République : clarifier qui fait quoi et confier aux territoires une part significative des décisions qui les concernent.",
+   "mesures": [
+    "cazeneuve-la-convention-051"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Nouvelle loi de décentralisation",
+   "position": "Porter une nouvelle loi de décentralisation et de clarification des compétences, après concertation avec élus et habitants.",
+   "mesures": [
+    "glucksmann-place-publique-ps-172"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "350 pays remplaçant départements et intercommunalités",
+   "position": "Crée environ 350 pays dirigés par une assemblée élue, en remplacement des départements et intercommunalités, dessinés lors d'une Assise des territoires sur trois ans. Répartition des rôles commune/pays et une compétence = un seul échelon responsable.",
+   "mesures": [
+    "mikolajczak-equinoxe-131",
+    "mikolajczak-equinoxe-132",
+    "mikolajczak-equinoxe-133",
+    "mikolajczak-equinoxe-135"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Fédéralisme différencié",
+   "position": "République fortement décentralisée fondée sur le fédéralisme différencié, avec pouvoir réglementaire et leviers fiscaux autonomes, reconnaissance des régions historiques (Alsace, Corse après référendum local) et dissolution de la métropole du Grand Paris au profit de la Région.",
+   "mesures": [
+    "tondelier-les-ecologistes-263",
+    "tondelier-les-ecologistes-265",
+    "tondelier-les-ecologistes-668"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "attal-renaissance",
+   "valeur": "Supprimer un échelon de collectivité",
+   "position": "Supprime un échelon territorial et les doublons, chaque compétence relevant d'un seul échelon, et fait du maire l'élu le plus puissant de France.",
+   "mesures": [
+    "attal-renaissance-061",
+    "attal-renaissance-063"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Provinces volontaires remplaçant une strate",
+   "position": "Permet, sur la base du volontariat, à des départements de fusionner en Province reprenant les compétences des Régions avec des pouvoirs d'État fédéré ; la suppression d'une strate économiserait 15 milliards d'euros.",
+   "mesures": [
+    "becht-sans-etiquette-236"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Supprimer les régions, commune et département",
+   "position": "Supprime l'échelon régional, les conseillers régionaux, les intercommunalités inutiles et le CESE (10 Md€ d'économies par an après 3 ans), consacre la commune et rend la clause de compétence générale au département ; fusions de communes et départements sur volontariat.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-040",
+    "dupont-aignan-debout-la-france-101",
+    "dupont-aignan-debout-la-france-102",
+    "dupont-aignan-debout-la-france-108"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Provinces remplaçant départements et régions",
+   "position": "Schéma à trois niveaux (État, Province, bloc communal) avec 40 à 50 provinces remplaçant départements et régions, validé par référendum constitutionnel ; structuration du bloc communal selon aires urbaines et services de proximité.",
+   "mesures": [
+    "lisnard-nouvelle-energie-124",
+    "lisnard-nouvelle-energie-125"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Réorganisation au libre choix des collectivités",
+   "position": "Plus de libertés aux collectivités, déréglementation et réorganisation territoriale fondée sur leur libre choix.",
+   "mesures": [
+    "retailleau-les-republicains-064"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "le-pen-rn",
+   "valeur": "Simplifier le millefeuille territorial",
+   "position": "Simplifier drastiquement le millefeuille territorial pour réduire la dépense et rendre du pouvoir aux élus de proximité ; supprimer les CESER (0,04 Md€, 2026).",
+   "mesures": [
+    "le-pen-rn-052",
+    "le-pen-rn-157"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "asselineau-upr",
+   "valeur": "Supprimer les conseils régionaux",
+   "position": "Remplace les conseils régionaux par des établissements publics légers (5 Md€ d'économies, 1758 postes), réduit de 50 % les conseillers départementaux (75 M€) et soumet les fusions de communes à référendum.",
+   "mesures": [
+    "asselineau-upr-017",
+    "asselineau-upr-020",
+    "asselineau-upr-043"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "branco-les-ruches",
+   "valeur": "Supprimer les régions, commune et département",
+   "position": "Fédération française mettant fin à la décentralisation : régions et intercommunalités supprimées, duopole commune/département rétabli, préfets fusionnés avec les conseils départementaux en Commissaires de la République contrôlés par des maisons du peuple ; tutelle de trois ans sur Paris.",
+   "mesures": [
+    "branco-les-ruches-025",
+    "branco-les-ruches-029",
+    "branco-les-ruches-030",
+    "branco-les-ruches-031",
+    "branco-les-ruches-076",
+    "branco-les-ruches-083"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Concertation des maires sur les réformes",
+   "position": "Réunir dès la première année les maires de France pour élaborer avec eux les réformes territoriales, avec attention aux zones rurales et périphériques.",
+   "mesures": [
+    "egger-solution-democratique-029"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "lassalle-resistons",
+   "valeur": "Simplifier, communes renforcées, régions vers provinces",
+   "position": "Simplifier et articuler les collectivités, restaurer compétences et autonomie financière des communes, et repenser les régions vers des provinces cohérentes historiquement et culturellement.",
+   "mesures": [
+    "lassalle-resistons-002",
+    "lassalle-resistons-076",
+    "lassalle-resistons-078"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Provinces remplaçant départements et régions",
+   "position": "Divise le territoire en communes et provinces remplaçant départements et régions, avec parlement provincial élu ; larges autonomies régionales, abrogation de la loi NOTRe et arrêt de la disparition des départements.",
+   "mesures": [
+    "tinland-republique-citoyenne-001",
+    "tinland-republique-citoyenne-029",
+    "tinland-republique-citoyenne-043",
+    "tinland-republique-citoyenne-196"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Régions pour l'aménagement, départements pour l'intégration",
+   "position": "Confier l'aménagement du territoire et les permis d'installation d'activités aux régions, appuyées par une DATAR régionale, et décentraliser la politique d'intégration au niveau des départements.",
+   "mesures": [
+    "villepin-la-france-humaniste-089",
+    "villepin-la-france-humaniste-061"
+   ]
+  },
+  {
+   "sujet": "intercom",
+   "candidat": "melenchon-lfi",
+   "valeur": "Supprimer les métropoles, libre association des communes",
+   "position": "Supprime les métropoles technocratiques en abrogeant les lois de concentration des pouvoirs et rend aux communes leur libre choix d'association ; réforme la désignation des conseils communautaires pour la parité.",
+   "mesures": [
+    "melenchon-lfi-861",
+    "melenchon-lfi-867"
+   ]
+  },
+  {
+   "sujet": "intercom",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Élection directe des conseils communautaires",
+   "position": "Élire les conseils communautaires au suffrage universel direct par scrutin de liste paritaire.",
+   "mesures": [
+    "glucksmann-place-publique-ps-171"
+   ]
+  },
+  {
+   "sujet": "intercom",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Intercommunalité volontaire par convention",
+   "position": "L'intercommunalité n'est plus imposée : les communes s'associent par convention de durée fixe autour d'un projet ; une chambre des élus par pays réunit toutes les communes.",
+   "mesures": [
+    "mikolajczak-equinoxe-137",
+    "mikolajczak-equinoxe-138"
+   ]
+  },
+  {
+   "sujet": "intercom",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Intercommunalités élues et renforcées",
+   "position": "Dissout la métropole du Grand Paris, élit directement les dirigeants des grandes intercommunalités transformées en collectivités, et impose la parité aux communautés de communes et syndicats.",
+   "mesures": [
+    "tondelier-les-ecologistes-265",
+    "tondelier-les-ecologistes-682",
+    "tondelier-les-ecologistes-683"
+   ]
+  },
+  {
+   "sujet": "intercom",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Intercommunalités au libre choix des communes",
+   "position": "Supprime les intercommunalités inutiles, rétablit la liberté d'adhésion (abrogation de la loi NOTRe, fin du transfert obligatoire de l'eau), interdit les fusions forcées et garantit un seuil de représentation aux petites communes.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-040",
+    "dupont-aignan-debout-la-france-105",
+    "dupont-aignan-debout-la-france-106",
+    "dupont-aignan-debout-la-france-107"
+   ]
+  },
+  {
+   "sujet": "intercom",
+   "candidat": "branco-les-ruches",
+   "valeur": "Supprimer les intercommunalités",
+   "position": "Supprime régions et intercommunalités, remplacées par des assemblées d'un tiers d'élus et deux tiers de citoyens tirés au sort.",
+   "mesures": [
+    "branco-les-ruches-030"
+   ]
+  },
+  {
+   "sujet": "intercom",
+   "candidat": "lassalle-resistons",
+   "valeur": "Intercommunalités au libre choix des communes",
+   "position": "Abroge les lois NOTRe et Maptam : la commune choisit d'intégrer ou non une intercommunalité à taille humaine, sans fiscalité directe.",
+   "mesures": [
+    "lassalle-resistons-074"
+   ]
+  },
+  {
+   "sujet": "maires",
+   "candidat": "melenchon-lfi",
+   "valeur": "Renforcer le statut de l'élu local",
+   "position": "Aller plus loin que la loi de décembre 2025 (droits sociaux, retraite, formation, protection), rééquilibrer les indemnités selon le temps de travail et valoriser les secrétaires de mairie.",
+   "mesures": [
+    "melenchon-lfi-1117",
+    "melenchon-lfi-864",
+    "melenchon-lfi-865"
+   ]
+  },
+  {
+   "sujet": "maires",
+   "candidat": "bouamrane-ps-dissident",
+   "valeur": "Faire confiance aux maires",
+   "position": "Faire confiance aux maires, acteurs économiques et sociaux, associations et bénévoles.",
+   "mesures": [
+    "bouamrane-ps-dissident-022"
+   ]
+  },
+  {
+   "sujet": "maires",
+   "candidat": "ruffin-debout",
+   "valeur": "Pouvoir d'urbanisme des maires face aux data centers",
+   "position": "Fin du cumul ministre/exécutif local ; fin du statut de projet d'intérêt national majeur pour les data centers, avis conforme ou veto suspensif de la commune et amendement de la proposition de loi Ros.",
+   "mesures": [
+    "ruffin-debout-033",
+    "ruffin-debout-416",
+    "ruffin-debout-443",
+    "ruffin-debout-448"
+   ]
+  },
+  {
+   "sujet": "maires",
+   "candidat": "attal-renaissance",
+   "valeur": "Maire élu le plus puissant",
+   "position": "Faire du maire l'élu le plus puissant de France par une nouvelle organisation territoriale, pour déparisianiser le pays.",
+   "mesures": [
+    "attal-renaissance-063"
+   ]
+  },
+  {
+   "sujet": "maires",
+   "candidat": "philippe-horizons",
+   "valeur": "Élargir les pouvoirs des maires (sanction, logement)",
+   "position": "Pouvoir de sanction contre les incivilités (amendes, TIG, suspension d'aides) et maires maîtres du logement : encadrement des loyers au choix, attribution des logements sociaux, aides à la rénovation et à la pierre.",
+   "mesures": [
+    "philippe-horizons-001",
+    "philippe-horizons-173",
+    "philippe-horizons-174",
+    "philippe-horizons-175"
+   ]
+  },
+  {
+   "sujet": "maires",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Renforcer l'autorité et le statut des maires",
+   "position": "Améliore indemnités, pouvoirs de police et protection fonctionnelle des maires et élus municipaux, et allège les normes.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-104",
+    "dupont-aignan-debout-la-france-111"
+   ]
+  },
+  {
+   "sujet": "maires",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Outiller les maires (logement, mariage)",
+   "position": "Avis favorable du maire pour tout logement social, outils contre les abus du parc privé (permis de diviser, substitution du préfet) et mariage subordonné à la régularité du séjour.",
+   "mesures": [
+    "retailleau-les-republicains-334",
+    "retailleau-les-republicains-523",
+    "retailleau-les-republicains-631"
+   ]
+  },
+  {
+   "sujet": "maires",
+   "candidat": "branco-les-ruches",
+   "valeur": "Fonctions juridictionnelles aux maires, cumul limité",
+   "position": "Délègue des fonctions juridictionnelles aux maires et interdit le cumul emploi-indemnité d'élu exécutif pour les collectivités de plus de 25 000 habitants.",
+   "mesures": [
+    "branco-les-ruches-116",
+    "branco-les-ruches-723"
+   ]
+  },
+  {
+   "sujet": "maires",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Concertation des maires sur les réformes",
+   "position": "Réunir dès la première année les maires de France pour élaborer des réformes territoriales avec eux.",
+   "mesures": [
+    "egger-solution-democratique-029"
+   ]
+  },
+  {
+   "sujet": "maires",
+   "candidat": "lassalle-resistons",
+   "valeur": "Rétablir le cumul député-maire et sénateur-maire",
+   "position": "Rétablir les mandats de député-maire et sénateur-maire pour renouer le lien entre territoires et représentation nationale.",
+   "mesures": [
+    "lassalle-resistons-080"
+   ]
+  },
+  {
+   "sujet": "maires",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Droit d'opposition des maires aux implantations",
+   "position": "Référendum local pour antennes relais ou éoliennes à moins de 5 km des habitations et possibilité pour les maires de s'y opposer.",
+   "mesures": [
+    "markovic-parti-animaliste-495"
+   ]
+  },
+  {
+   "sujet": "maires",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Plus d'autonomie et de moyens pour les maires",
+   "position": "Moins de contraintes, plus de financement et d'autonomie aux maires.",
+   "mesures": [
+    "tinland-republique-citoyenne-193"
+   ]
+  },
+  {
+   "sujet": "maires",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Concertation des maires sur les réformes",
+   "position": "Créer un Conseil des communes mensuel avec l'Élysée et une Assemblée générale annuelle des Maires consultée sur les enjeux législatifs et budgétaires. Passer d'un contrôle ex ante à une responsabilité ex post pour l'action des maires, ouvrir le corps préfectoral aux élus locaux et rendre obligatoire un Contrat local de sécurité sous la responsabilité conjointe du maire et du préfet.",
+   "mesures": [
+    "villepin-la-france-humaniste-088",
+    "villepin-la-france-humaniste-087",
+    "villepin-la-france-humaniste-078"
+   ]
+  },
+  {
+   "sujet": "normes",
+   "candidat": "batho-generation-ecologie",
+   "valeur": "Recentrer l'État, adaptation au local",
+   "position": "L'État se recentre sur ses fonctions régaliennes et grands services ; le local reçoit les clés de l'adaptation climatique avec des ressources autonomes.",
+   "mesures": [
+    "batho-generation-ecologie-018"
+   ]
+  },
+  {
+   "sujet": "normes",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Clarification des compétences, pacte girondin",
+   "position": "Nouveau contrat de souveraineté clarifiant les compétences entre échelons européen, national, régional et local, et nouvelle loi de décentralisation après concertation.",
+   "mesures": [
+    "glucksmann-place-publique-ps-012",
+    "glucksmann-place-publique-ps-172"
+   ]
+  },
+  {
+   "sujet": "normes",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Une compétence, un échelon responsable",
+   "position": "Projet de loi donnant à chaque compétence un seul échelon responsable, et guide en ligne gratuit de l'action publique locale.",
+   "mesures": [
+    "mikolajczak-equinoxe-135",
+    "mikolajczak-equinoxe-136"
+   ]
+  },
+  {
+   "sujet": "normes",
+   "candidat": "ruffin-debout",
+   "valeur": "État moins jacobin, co-construction",
+   "position": "Bâtir un État moins jacobin qui co-construit les politiques publiques avec élus locaux et forces vives.",
+   "mesures": [
+    "ruffin-debout-072"
+   ]
+  },
+  {
+   "sujet": "normes",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Autonomie normative et expérimentation",
+   "position": "Fédéralisme différencié avec pouvoir réglementaire et leviers fiscaux autonomes, droit d'expérimentation évalué, nouveau pacte État-collectivités clarifiant et élargissant les compétences.",
+   "mesures": [
+    "tondelier-les-ecologistes-274",
+    "tondelier-les-ecologistes-276",
+    "tondelier-les-ecologistes-668"
+   ]
+  },
+  {
+   "sujet": "normes",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Réduire de moitié les normes",
+   "position": "Réduire de moitié les normes pour redonner vie à la ruralité et alléger celles qui pèsent sur les maires.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-109",
+    "dupont-aignan-debout-la-france-111"
+   ]
+  },
+  {
+   "sujet": "normes",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Pouvoir normatif aux collectivités",
+   "position": "Transfère aux collectivités les compétences non régaliennes et un pouvoir normatif, consacre la subsidiarité ascendante, décentralise le pouvoir réglementaire, crée un rescrit de cohérence, permet des dérogations locales et assouplit l'avis des ABF.",
+   "mesures": [
+    "lisnard-nouvelle-energie-073",
+    "lisnard-nouvelle-energie-126",
+    "lisnard-nouvelle-energie-220",
+    "lisnard-nouvelle-energie-245",
+    "lisnard-nouvelle-energie-281",
+    "lisnard-nouvelle-energie-283"
+   ]
+  },
+  {
+   "sujet": "normes",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Déréglementation et adaptations locales",
+   "position": "Désherbage des normes dans chaque département, adaptations locales sous l'autorité de l'État, loi recentrée sur les principes, contrôle a posteriori, PLU allégé et loi d'urgence pour construire deux fois plus vite.",
+   "mesures": [
+    "retailleau-les-republicains-064",
+    "retailleau-les-republicains-101",
+    "retailleau-les-republicains-113",
+    "retailleau-les-republicains-292",
+    "retailleau-les-republicains-293",
+    "retailleau-les-republicains-587",
+    "retailleau-les-republicains-713"
+   ]
+  },
+  {
+   "sujet": "normes",
+   "candidat": "branco-les-ruches",
+   "valeur": "Abroger les normes excessives",
+   "position": "Abroger les dispositifs normatifs créant une contrainte excessive sur collectivités et PME (ex. formations obligatoires pour changer des ampoules).",
+   "mesures": [
+    "branco-les-ruches-341"
+   ]
+  },
+  {
+   "sujet": "normes",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Moins de contraintes pour les maires",
+   "position": "Moins de contraintes, plus de financement et d'autonomie aux maires.",
+   "mesures": [
+    "tinland-republique-citoyenne-193"
+   ]
+  },
+  {
+   "sujet": "finances",
+   "candidat": "melenchon-lfi",
+   "valeur": "Augmenter les dotations et moyens des communes",
+   "position": "Rééquilibre et indexe la DGF sur l'inflation, crée un fonds de soutien aux communes rurales, augmente la dotation d'équipement rurale, rétablit l'ingénierie publique gratuite et module les dotations selon les inégalités ; nouvel impôt sur les entreprises pour les éco-régions.",
+   "mesures": [
+    "melenchon-lfi-1115",
+    "melenchon-lfi-1116",
+    "melenchon-lfi-247",
+    "melenchon-lfi-862",
+    "melenchon-lfi-863",
+    "melenchon-lfi-876",
+    "melenchon-lfi-882"
+   ]
+  },
+  {
+   "sujet": "finances",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Loi pluriannuelle et moyens renforcés",
+   "position": "Loi pluriannuelle des finances locales, moyens d'ingénierie, fléchage de l'octroi de mer et livret de souveraineté rémunéré à 2,5 % pour prêter aux collectivités à taux bas.",
+   "mesures": [
+    "glucksmann-place-publique-ps-169",
+    "glucksmann-place-publique-ps-250",
+    "glucksmann-place-publique-ps-355",
+    "glucksmann-place-publique-ps-379"
+   ]
+  },
+  {
+   "sujet": "finances",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Gel exceptionnel des dotations, péréquation accrue",
+   "position": "Gel exceptionnel des dotations de fonctionnement hors social (5,6 Md€ d'économies), nouvelle péréquation faisant contribuer les territoires riches et dotation unique libre d'emploi.",
+   "mesures": [
+    "mikolajczak-equinoxe-008",
+    "mikolajczak-equinoxe-139",
+    "mikolajczak-equinoxe-140"
+   ]
+  },
+  {
+   "sujet": "finances",
+   "candidat": "roussel-pcf",
+   "valeur": "Augmenter les dotations et moyens des collectivités",
+   "position": "Doter les collectivités de 50 milliards d'euros pour les services publics de proximité et prêts à taux zéro de 5 Md€ par an sur cinq ans (25 Md€) aux régions et départements pour les collèges et lycées.",
+   "mesures": [
+    "roussel-pcf-014",
+    "roussel-pcf-139"
+   ]
+  },
+  {
+   "sujet": "finances",
+   "candidat": "ruffin-debout",
+   "valeur": "Dotations écologiques et ingénierie",
+   "position": "Dotation « reconstruction écologique » (1,5 Md€ par an) et dotation transition écologique remplaçant les appels à projets, offres d'ingénierie pour territoires ruraux et fonds de péréquation GEMAPI.",
+   "mesures": [
+    "ruffin-debout-172",
+    "ruffin-debout-268",
+    "ruffin-debout-269",
+    "ruffin-debout-538"
+   ]
+  },
+  {
+   "sujet": "finances",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Sécuriser les ressources des collectivités",
+   "position": "Loi organique garantissant compensation intégrale des transferts et répartition transparente de la DGF, suppression du DILICO, nouvelles ressources pour départements et régions, fin des appels à projets et nouveau pacte avec péréquation renforcée.",
+   "mesures": [
+    "tondelier-les-ecologistes-200",
+    "tondelier-les-ecologistes-201",
+    "tondelier-les-ecologistes-202",
+    "tondelier-les-ecologistes-266",
+    "tondelier-les-ecologistes-274",
+    "tondelier-les-ecologistes-821"
+   ]
+  },
+  {
+   "sujet": "finances",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Augmenter les dotations et moyens des communes",
+   "position": "Plus de 4 Md€ de dotations (sécurité et vie locale, 10 € par habitant chacune), dotation d'investissement de 30 € par habitant et plan d'aménagement de 10 Md€ sur 5 ans (100 M€ par département).",
+   "mesures": [
+    "becht-sans-etiquette-237",
+    "becht-sans-etiquette-238",
+    "becht-sans-etiquette-239"
+   ]
+  },
+  {
+   "sujet": "finances",
+   "candidat": "philippe-horizons",
+   "valeur": "Part de TVA sur le neuf aux maires",
+   "position": "Attribuer aux maires une partie de la TVA sur les logements neufs pour inciter à construire.",
+   "mesures": [
+    "philippe-horizons-176"
+   ]
+  },
+  {
+   "sujet": "finances",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Augmenter les dotations des petites communes",
+   "position": "Revaloriser les dotations de fonctionnement des communes de moins de 5 000 habitants, surtout moins de 1 000, financées par la suppression des frais des conseils régionaux.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-114"
+   ]
+  },
+  {
+   "sujet": "finances",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Partage de recettes fiscales nationales",
+   "position": "Étudier un partage de recettes fiscales nationales pour financer les compétences transférées, afin que les ressources propres redeviennent déterminantes.",
+   "mesures": [
+    "lisnard-nouvelle-energie-127"
+   ]
+  },
+  {
+   "sujet": "finances",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Maîtrise des dépenses locales",
+   "position": "Maîtrise des dépenses de fonctionnement hors personnel des 2 232 collectivités de plus de 10 M€ (10 Md€ d'économies), suppression des doublons État-collectivités (4 Md€), certification des comptes et TVA forfaitaire de 9 000 € par logement neuf.",
+   "mesures": [
+    "retailleau-les-republicains-007",
+    "retailleau-les-republicains-016",
+    "retailleau-les-republicains-063",
+    "retailleau-les-republicains-065",
+    "retailleau-les-republicains-299"
+   ]
+  },
+  {
+   "sujet": "finances",
+   "candidat": "le-pen-rn",
+   "valeur": "Baisser la DGF des régions et EPCI",
+   "position": "Baisser la DGF des régions et des EPCI de 5 Md€ en 2026.",
+   "mesures": [
+    "le-pen-rn-159"
+   ]
+  },
+  {
+   "sujet": "finances",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Supprimer les doublons dans la fonction publique territoriale",
+   "position": "Supprimer les doublons territoriaux : économies visées de 30 Md€ par an sur 60 Md€ de dépenses potentielles.",
+   "mesures": [
+    "philippot-les-patriotes-099"
+   ]
+  },
+  {
+   "sujet": "finances",
+   "candidat": "asselineau-upr",
+   "valeur": "Augmenter les dotations des petites communes",
+   "position": "Rehausser la DGF des communes de moins de 5 000 habitants à son niveau de 2014.",
+   "mesures": [
+    "asselineau-upr-044"
+   ]
+  },
+  {
+   "sujet": "finances",
+   "candidat": "branco-les-ruches",
+   "valeur": "Péréquation tenant compte du foncier",
+   "position": "Prendre en compte dans la péréquation les changements d'affectation des sols pour réduire les effets d'opportunité sur la base fiscale.",
+   "mesures": [
+    "branco-les-ruches-597"
+   ]
+  },
+  {
+   "sujet": "finances",
+   "candidat": "lassalle-resistons",
+   "valeur": "Autonomie financière des communes, 3 Md€ aux campagnes",
+   "position": "Restaurer compétences et autonomie financière et fiscale des communes et affecter 3 milliards d'euros aux campagnes.",
+   "mesures": [
+    "lassalle-resistons-076",
+    "lassalle-resistons-083"
+   ]
+  },
+  {
+   "sujet": "finances",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Augmenter les aides de l'État aux communes",
+   "position": "Redonner aux communes au moins 4 Md€ par an d'aides de l'État et annuler les emprunts toxiques et leurs intérêts.",
+   "mesures": [
+    "tinland-republique-citoyenne-002",
+    "tinland-republique-citoyenne-003"
+   ]
+  },
+  {
+   "sujet": "fiscalite",
+   "candidat": "melenchon-lfi",
+   "valeur": "Taxe d'habitation progressive rétablie",
+   "position": "Rétablit une taxe d'habitation progressive selon revenus et valeur du logement (80 % des ménages exonérés) et remplace la CVAE par un impôt progressif sur les entreprises pour les éco-régions.",
+   "mesures": [
+    "melenchon-lfi-868",
+    "melenchon-lfi-247"
+   ]
+  },
+  {
+   "sujet": "fiscalite",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Renforcer le pouvoir d'imposition locale",
+   "position": "Renforcer le pouvoir d'imposition des collectivités.",
+   "mesures": [
+    "glucksmann-place-publique-ps-170"
+   ]
+  },
+  {
+   "sujet": "fiscalite",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Taxe Territoire unique et progressive",
+   "position": "Rétablit en 2027 la taxe d'habitation pour les 20 % de ménages les plus aisés (9,3 Md€) et crée une taxe Territoire progressive remplaçant taxe d'habitation et taxe foncière.",
+   "mesures": [
+    "mikolajczak-equinoxe-039",
+    "mikolajczak-equinoxe-141"
+   ]
+  },
+  {
+   "sujet": "fiscalite",
+   "candidat": "ruffin-debout",
+   "valeur": "Taxe d'habitation progressive rétablie",
+   "position": "Rendre la taxe d'habitation sur les résidences secondaires progressive selon les revenus.",
+   "mesures": [
+    "ruffin-debout-245"
+   ]
+  },
+  {
+   "sujet": "fiscalite",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Rétablir la CVAE et élargir les ressources locales",
+   "position": "Rétablit la CVAE, augmente le pouvoir de taux de la TASCOM, finance les régions par fraction de TVA et d'IS, transfère une part de la contribution climat-énergie et majore la THRS jusqu'à +25 %.",
+   "mesures": [
+    "tondelier-les-ecologistes-093",
+    "tondelier-les-ecologistes-202",
+    "tondelier-les-ecologistes-203",
+    "tondelier-les-ecologistes-275"
+   ]
+  },
+  {
+   "sujet": "fiscalite",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Refonder la fiscalité locale, TASCOM accrue",
+   "position": "Revoir la fiscalité locale pour restaurer autonomie et responsabilité autour de la commune et du département, et augmenter la TASCOM au profit d'un fonds pour les commerces ruraux.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-115",
+    "dupont-aignan-debout-la-france-116"
+   ]
+  },
+  {
+   "sujet": "fiscalite",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Part locale d'impôts nationaux",
+   "position": "Concilier compétitivité fiscale et autonomie du bloc communal, par exemple par une part nationale et locale de l'IS.",
+   "mesures": [
+    "lisnard-nouvelle-energie-139"
+   ]
+  },
+  {
+   "sujet": "fiscalite",
+   "candidat": "branco-les-ruches",
+   "valeur": "Réévaluer le cadastre tous les trois ans",
+   "position": "Actualiser tous les trois ans l'évaluation cadastrale des taxes foncières sur les valeurs de marché.",
+   "mesures": [
+    "branco-les-ruches-284"
+   ]
+  },
+  {
+   "sujet": "fiscalite",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Taxe foncière proportionnelle à la superficie, fin de la taxe d'habitation",
+   "position": "Interdit toute taxe d'habitation ou de séjour et crée une taxe foncière proportionnelle à la superficie, entièrement reversée à la commune.",
+   "mesures": [
+    "tinland-republique-citoyenne-047",
+    "tinland-republique-citoyenne-053"
+   ]
+  },
+  {
+   "sujet": "fiscalite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Taxe sur le foncier nu affectée aux collectivités",
+   "position": "Réformer la taxe foncière en taxe sur le foncier nu, entièrement affectée aux collectivités avec capacité de modulation des taux, et avec une péréquation forte entre communes.",
+   "mesures": [
+    "villepin-la-france-humaniste-085",
+    "villepin-la-france-humaniste-120"
+   ]
+  },
+  {
+   "sujet": "etat",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "DATAR du climat auprès du Premier ministre",
+   "position": "Créer une DATAR du climat rattachée au Premier ministre, chargée de cartographier les vulnérabilités de chaque région et d'ordonner dans la durée l'effort public, coordonné avec l'investissement privé.",
+   "mesures": [
+    "cazeneuve-la-convention-082"
+   ]
+  },
+  {
+   "sujet": "etat",
+   "candidat": "ruffin-debout",
+   "valeur": "État moins jacobin, co-construction",
+   "position": "Bâtir un État moderne, moins jacobin, co-construisant avec les élus locaux et les forces vives.",
+   "mesures": [
+    "ruffin-debout-072"
+   ]
+  },
+  {
+   "sujet": "etat",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Services déconcentrés refondés, préfets sous le Premier ministre",
+   "position": "Refonde les services déconcentrés en soutien aux collectivités, réinvestit les sous-préfectures, rattache les préfets au Premier ministre et crée une autorité d'aménagement du territoire.",
+   "mesures": [
+    "tondelier-les-ecologistes-272",
+    "tondelier-les-ecologistes-273"
+   ]
+  },
+  {
+   "sujet": "etat",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Supprimer les ARS au profit des préfets",
+   "position": "Supprime les ARS (missions aux préfets), impose 5 ans de terrain aux hauts fonctionnaires et interdit aux services de l'État de décider contre une collectivité ou entreprise sans visite préalable.",
+   "mesures": [
+    "becht-sans-etiquette-106",
+    "becht-sans-etiquette-264",
+    "becht-sans-etiquette-266"
+   ]
+  },
+  {
+   "sujet": "etat",
+   "candidat": "philippe-horizons",
+   "valeur": "Renforcer les préfets",
+   "position": "Recréer le corps préfectoral avec un statut garantissant l'autorité du préfet, chef de toutes les administrations dans les territoires.",
+   "mesures": [
+    "philippe-horizons-099"
+   ]
+  },
+  {
+   "sujet": "etat",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Rattacher les agences aux préfectures, délocaliser",
+   "position": "Dissout l'OFB en rattachant ses fonctionnaires aux préfectures et délocalise vers les villes préfectures et sous-préfectures les administrations non nécessaires en métropole.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-112",
+    "dupont-aignan-debout-la-france-113"
+   ]
+  },
+  {
+   "sujet": "etat",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Supprimer les agences au profit des préfets",
+   "position": "Supprime ARS, DREAL, MRAe, DREETS et agences-écrans par ordonnances ; le préfet devient interlocuteur unique contrôlant a posteriori, avec pouvoir réglementaire décentralisé.",
+   "mesures": [
+    "lisnard-nouvelle-energie-019",
+    "lisnard-nouvelle-energie-073",
+    "lisnard-nouvelle-energie-216",
+    "lisnard-nouvelle-energie-218"
+   ]
+  },
+  {
+   "sujet": "etat",
+   "candidat": "branco-les-ruches",
+   "valeur": "Fusionner préfets et départements, supprimer les ARS",
+   "position": "Fusionne préfets et conseils départementaux en Commissaires de la République, supprime les ARS, fusionne corps territoriaux et d'État et renforce la mobilité des agents.",
+   "mesures": [
+    "branco-les-ruches-029",
+    "branco-les-ruches-098",
+    "branco-les-ruches-482",
+    "branco-les-ruches-717"
+   ]
+  },
+  {
+   "sujet": "etat",
+   "candidat": "cheve-la-france-adulte",
+   "valeur": "Pouvoir appliquant local",
+   "position": "Créer un pouvoir appliquant local, près des communes et préfectures, veillant à l'application du droit, coordonnant la force publique et percevant les impôts.",
+   "mesures": [
+    "cheve-la-france-adulte-013"
+   ]
+  },
+  {
+   "sujet": "etat",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Abolir les préfets",
+   "position": "Abolir les préfets : les provinces, administrées par des élus, n'ont pas à être dirigées par des fonctionnaires centraux.",
+   "mesures": [
+    "tinland-republique-citoyenne-045"
+   ]
+  },
+  {
+   "sujet": "etat",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Sous-préfectures et DDE renforcées, DATAR régionales",
+   "position": "Doter chaque commune d'un « sous-préfet aux champs », recréer les DDE, valoriser les sous-préfectures avec budgets pluriannuels et délégués territoriaux, et créer des DATAR régionales. Ouvrir le corps préfectoral aux élus locaux et nommer des préfets de massifs dans le cadre d'un Plan Montagne 2050.",
+   "mesures": [
+    "villepin-la-france-humaniste-086",
+    "villepin-la-france-humaniste-087",
+    "villepin-la-france-humaniste-318",
+    "villepin-la-france-humaniste-323",
+    "villepin-la-france-humaniste-327"
+   ]
+  },
+  {
+   "sujet": "democratie",
+   "candidat": "melenchon-lfi",
+   "valeur": "Implication citoyenne et parité",
+   "position": "Plus d'implication citoyenne, assemblées citoyennes régionales, données ouvertes, parité dans exécutifs municipaux et communautaires et réforme de la désignation des conseils communautaires.",
+   "mesures": [
+    "melenchon-lfi-1118",
+    "melenchon-lfi-740",
+    "melenchon-lfi-866",
+    "melenchon-lfi-867",
+    "melenchon-lfi-873"
+   ]
+  },
+  {
+   "sujet": "democratie",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Conventions citoyennes et élection directe des intercommunalités",
+   "position": "Conventions citoyennes régionales et assemblées locales pour le climat, et élection des conseils communautaires au suffrage direct par liste paritaire.",
+   "mesures": [
+    "glucksmann-place-publique-ps-063",
+    "glucksmann-place-publique-ps-171"
+   ]
+  },
+  {
+   "sujet": "democratie",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Tirage au sort et proportionnelle",
+   "position": "Sénat composé d'élus locaux tirés au sort, assemblée de pays élue à la proportionnelle sans prime majoritaire, sur liste paritaire, avec citoyens tirés au sort.",
+   "mesures": [
+    "mikolajczak-equinoxe-129",
+    "mikolajczak-equinoxe-142"
+   ]
+  },
+  {
+   "sujet": "democratie",
+   "candidat": "roussel-pcf",
+   "valeur": "Consultation obligatoire des habitants",
+   "position": "Rendre obligatoire la consultation des habitants pour toute rénovation urbaine et les associer à toutes les étapes.",
+   "mesures": [
+    "roussel-pcf-224"
+   ]
+  },
+  {
+   "sujet": "democratie",
+   "candidat": "ruffin-debout",
+   "valeur": "Citoyens tirés au sort et consultation locale",
+   "position": "Étendre les commissions locales de l'eau avec collèges de citoyens tirés au sort et encadrer les data centers : dossier public, contre-expertise, consultation des habitants et veto suspensif.",
+   "mesures": [
+    "ruffin-debout-152",
+    "ruffin-debout-445",
+    "ruffin-debout-447"
+   ]
+  },
+  {
+   "sujet": "democratie",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Proportionnelle et budgets participatifs",
+   "position": "Proportionnelle au scrutin départemental, prime majoritaire municipale abaissée à 25 %, budgets participatifs, élection directe des exécutifs d'agglomération, droits des oppositions et Sénat régional.",
+   "mesures": [
+    "tondelier-les-ecologistes-671",
+    "tondelier-les-ecologistes-679",
+    "tondelier-les-ecologistes-681",
+    "tondelier-les-ecologistes-682",
+    "tondelier-les-ecologistes-683",
+    "tondelier-les-ecologistes-684"
+   ]
+  },
+  {
+   "sujet": "democratie",
+   "candidat": "attal-renaissance",
+   "valeur": "Référendum local facilité",
+   "position": "Alléger les seuils et procédures du référendum local pour en faire un outil courant.",
+   "mesures": [
+    "attal-renaissance-120"
+   ]
+  },
+  {
+   "sujet": "democratie",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Consultations locales numériques",
+   "position": "Consultations locales par voie numérique pour écouter les citoyens en continu.",
+   "mesures": [
+    "becht-sans-etiquette-271"
+   ]
+  },
+  {
+   "sujet": "democratie",
+   "candidat": "branco-les-ruches",
+   "valeur": "Tirage au sort dans les assemblées locales",
+   "position": "Assemblées d'un tiers d'élus et deux tiers de citoyens tirés au sort remplaçant régions et intercommunalités ; communes de moins de 1000 habitants : tirage au sort si une seule liste, panachage, fin de la parité.",
+   "mesures": [
+    "branco-les-ruches-030",
+    "branco-les-ruches-032"
+   ]
+  },
+  {
+   "sujet": "democratie",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Référendums et décisions plus locales",
+   "position": "Réunir la société civile pour préparer référendum obligatoire sur les budgets, référendum veto sur lois et traités, accès aux élus et décisions plus locales.",
+   "mesures": [
+    "egger-solution-democratique-012"
+   ]
+  },
+  {
+   "sujet": "democratie",
+   "candidat": "lassalle-resistons",
+   "valeur": "Recréer les conseils de quartier",
+   "position": "Recréer les conseils de quartier.",
+   "mesures": [
+    "lassalle-resistons-125"
+   ]
+  },
+  {
+   "sujet": "democratie",
+   "candidat": "mlekuz-trajectoire",
+   "valeur": "États généraux de la démocratie dans les communes",
+   "position": "États généraux de la démocratie depuis les 35 000 communes, décentralisés et confiés à de multiples acteurs de terrain.",
+   "mesures": [
+    "mlekuz-trajectoire-035"
+   ]
+  },
+  {
+   "sujet": "democratie",
+   "candidat": "rohou-mei",
+   "valeur": "Exécutifs élus au scrutin direct, habitants associés",
+   "position": "Élection directe majoritaire à deux tours des exécutifs (maire, présidents de département et région, Président) et association des habitants aux décisions locales.",
+   "mesures": [
+    "rohou-mei-065",
+    "rohou-mei-097"
+   ]
+  },
+  {
+   "sujet": "democratie",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Évaluation directe des élus locaux",
+   "position": "Soumettre les élus locaux à l'évaluation directe des citoyens, comme les parlementaires.",
+   "mesures": [
+    "tinland-republique-citoyenne-044"
+   ]
+  },
+  {
+   "sujet": "sp",
+   "candidat": "melenchon-lfi",
+   "valeur": "Maillage dense, moratoire sur les fermetures",
+   "position": "Moratoire sur les fermetures de services de proximité, accueils physiques rouverts, services itinérants, présence postale et bancaire partout et services essentiels à 15 à 30 minutes.",
+   "mesures": [
+    "melenchon-lfi-1109",
+    "melenchon-lfi-142",
+    "melenchon-lfi-877",
+    "melenchon-lfi-878",
+    "melenchon-lfi-880",
+    "melenchon-lfi-881",
+    "melenchon-lfi-883",
+    "melenchon-lfi-884"
+   ]
+  },
+  {
+   "sujet": "sp",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Garantie d'accès de proximité",
+   "position": "Garantir à chaque citoyen l'accès aux services publics essentiels à proximité de chez lui.",
+   "mesures": [
+    "glucksmann-place-publique-ps-178"
+   ]
+  },
+  {
+   "sujet": "sp",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Plan de développement des pays d'ici 2040",
+   "position": "D'ici 2040, chaque pays dispose d'un réseau hospitalier et d'urgence, d'une gare connectée et d'un pôle universitaire.",
+   "mesures": [
+    "mikolajczak-equinoxe-134"
+   ]
+  },
+  {
+   "sujet": "sp",
+   "candidat": "roussel-pcf",
+   "valeur": "Moyens aux collectivités, redéploiement de l'État",
+   "position": "50 Md€ pour les services publics de proximité, planification territoriale et redéploiement des services de l'État avec accessibilité physique et numérique.",
+   "mesures": [
+    "roussel-pcf-014",
+    "roussel-pcf-120"
+   ]
+  },
+  {
+   "sujet": "sp",
+   "candidat": "ruffin-debout",
+   "valeur": "Lieu de référence pour l'accès aux droits des jeunes",
+   "position": "Garantir aux jeunes un lieu de référence pour l'accès aux droits à moins de 20 km, ouvert jusqu'à 20 heures.",
+   "mesures": [
+    "ruffin-debout-487"
+   ]
+  },
+  {
+   "sujet": "sp",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Accueil physique à 15 minutes, France Services renforcées",
+   "position": "Accueil physique des services publics à 15 minutes partout, agents assermentés dans les Maisons France Services, 500 nouvelles MFS, unités mobiles et aller-vers.",
+   "mesures": [
+    "tondelier-les-ecologistes-479",
+    "tondelier-les-ecologistes-614",
+    "tondelier-les-ecologistes-615"
+   ]
+  },
+  {
+   "sujet": "sp",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Garantie de 15 services de proximité",
+   "position": "Garantie des 15 services de proximité avec seuils de temps de trajet (école 20 min, soins 30 min, maternité 50 min, tribunal 1h30) et reconquête achevée d'ici 2032.",
+   "mesures": [
+    "becht-sans-etiquette-235",
+    "becht-sans-etiquette-240"
+   ]
+  },
+  {
+   "sujet": "sp",
+   "candidat": "philippe-horizons",
+   "valeur": "Service public à domicile",
+   "position": "Aller plus loin que France Services, en s'appuyant sur postiers et travailleurs sociaux pour les démarches à domicile des personnes isolées.",
+   "mesures": [
+    "philippe-horizons-101"
+   ]
+  },
+  {
+   "sujet": "sp",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Maison France Services dans chaque préfecture",
+   "position": "Améliorer le réseau France Services, avec une maison dans chaque préfecture et sous-préfecture.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-122"
+   ]
+  },
+  {
+   "sujet": "sp",
+   "candidat": "asselineau-upr",
+   "valeur": "Obligations de service public rurales",
+   "position": "Rétablir des obligations de service public exigeantes en zone rurale.",
+   "mesures": [
+    "asselineau-upr-042"
+   ]
+  },
+  {
+   "sujet": "sp",
+   "candidat": "branco-les-ruches",
+   "valeur": "4 000 maisons de services publics, relocalisation en centre-ville",
+   "position": "Ouvre 4 000 maisons de services publics absorbant France Services (communes de plus de 3000 habitants, 4 jours par semaine, itinérance) et relocalise les pôles administratifs au cœur des chefs-lieux.",
+   "mesures": [
+    "branco-les-ruches-084",
+    "branco-les-ruches-714"
+   ]
+  },
+  {
+   "sujet": "sp",
+   "candidat": "lassalle-resistons",
+   "valeur": "Désenclaver les campagnes",
+   "position": "Maintenir ou créer écoles, transports, santé, téléphonie, fibre et 4G partout, et ouvrir 2 000 bureaux de police et gendarmerie.",
+   "mesures": [
+    "lassalle-resistons-090",
+    "lassalle-resistons-124"
+   ]
+  },
+  {
+   "sujet": "sp",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Recréer un tissu économique et social rural",
+   "position": "Recréer un tissu économique et social dans les campagnes, à l'inverse des fermetures de commerces, écoles, Poste et maternités.",
+   "mesures": [
+    "legendre-a-nous-maintenant-024"
+   ]
+  },
+  {
+   "sujet": "sp",
+   "candidat": "rohou-mei",
+   "valeur": "Évaluer le coût des fermetures",
+   "position": "Évaluer le coût de la fermeture des services publics au regard de ses coûts climatiques et environnementaux.",
+   "mesures": [
+    "rohou-mei-033"
+   ]
+  },
+  {
+   "sujet": "sp",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Maisons du lien et sous-préfecture de proximité",
+   "position": "Mettre un délégué déconcentré (« sous-préfet aux champs ») au service de chaque commune et valoriser la sous-préfecture comme bouquet de services. Créer des Maisons du lien, des arts, des sciences et du sport par bassin de vie, pour des services publics et citoyens essentiels dans un rayon de vingt minutes.",
+   "mesures": [
+    "villepin-la-france-humaniste-086",
+    "villepin-la-france-humaniste-190",
+    "villepin-la-france-humaniste-271",
+    "villepin-la-france-humaniste-323",
+    "villepin-la-france-humaniste-324"
+   ]
+  },
+  {
+   "sujet": "medecins",
+   "candidat": "melenchon-lfi",
+   "valeur": "Réguler l'installation et créer des centres de santé",
+   "position": "Régulation de l'installation, médecins publics, centres de santé salariés, permanence des soins obligatoire, plus de places en faculté, 10 000 contrats CESP et assises dans chaque écorégion.",
+   "mesures": [
+    "melenchon-lfi-1134",
+    "melenchon-lfi-1176",
+    "melenchon-lfi-1177",
+    "melenchon-lfi-1180",
+    "melenchon-lfi-1195",
+    "melenchon-lfi-668",
+    "melenchon-lfi-669",
+    "melenchon-lfi-670"
+   ]
+  },
+  {
+   "sujet": "medecins",
+   "candidat": "batho-generation-ecologie",
+   "valeur": "Réguler l'installation et créer des centres de santé",
+   "position": "Réguler l'installation des médecins et créer des centres de santé, via une proposition de loi prête.",
+   "mesures": [
+    "batho-generation-ecologie-015"
+   ]
+  },
+  {
+   "sujet": "medecins",
+   "candidat": "bouamrane-ps-dissident",
+   "valeur": "Lutter contre les déserts médicaux",
+   "position": "Lutter contre les déserts médicaux pour un accès aux soins égal quel que soit le lieu de résidence.",
+   "mesures": [
+    "bouamrane-ps-dissident-003"
+   ]
+  },
+  {
+   "sujet": "medecins",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Installation conditionnée aux besoins, CESP par défaut",
+   "position": "Installation des libéraux conditionnée aux besoins locaux, nouveau zonage par bassin de vie, CESP par défaut, nouvelles facultés et antennes en zones sous-dotées et stages facilités.",
+   "mesures": [
+    "mikolajczak-equinoxe-229",
+    "mikolajczak-equinoxe-230",
+    "mikolajczak-equinoxe-231",
+    "mikolajczak-equinoxe-240",
+    "mikolajczak-equinoxe-241",
+    "mikolajczak-equinoxe-242"
+   ]
+  },
+  {
+   "sujet": "medecins",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Réguler l'installation et créer des centres de santé",
+   "position": "Autorisation d'installation délivrée par l'ARS, de droit en zone sous-dotée et liée à une cessation ailleurs ; formation en nombre suffisant et rééquilibrée vers les régions les moins dotées.",
+   "mesures": [
+    "tondelier-les-ecologistes-423",
+    "tondelier-les-ecologistes-617"
+   ]
+  },
+  {
+   "sujet": "medecins",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Facultés de médecine dans les départements",
+   "position": "Ouvrir une faculté de médecine dans presque chaque département, adossée à un hôpital.",
+   "mesures": [
+    "becht-sans-etiquette-122"
+   ]
+  },
+  {
+   "sujet": "medecins",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Incitations à l'installation (bourse, cotisations)",
+   "position": "Bourse d'études contre installation de 5 ans en zone sous-dotée, forte baisse des cotisations des médecins installés en désert, consultation revalorisée et maisons et camions de santé.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-084",
+    "dupont-aignan-debout-la-france-085",
+    "dupont-aignan-debout-la-france-121"
+   ]
+  },
+  {
+   "sujet": "medecins",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Liberté d'installation et incitations",
+   "position": "Liberté d'installation avec conventionnement différencié selon les besoins locaux, exonération de CFE, baisse des prélèvements sociaux pendant cinq ans et centres de formation ruraux.",
+   "mesures": [
+    "lisnard-nouvelle-energie-001",
+    "lisnard-nouvelle-energie-009",
+    "lisnard-nouvelle-energie-010"
+   ]
+  },
+  {
+   "sujet": "medecins",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Médecins salariés par l'État",
+   "position": "Agir contre les déserts médicaux et recruter 1000 médecins salariés par l'État dans les déserts.",
+   "mesures": [
+    "zemmour-reconquete-028",
+    "zemmour-reconquete-046"
+   ]
+  },
+  {
+   "sujet": "medecins",
+   "candidat": "asselineau-upr",
+   "valeur": "Incitations à l'installation (majoration des actes)",
+   "position": "Cartographier les déserts médicaux où les médecins bénéficient d'une majoration de 20 % de leurs actes.",
+   "mesures": [
+    "asselineau-upr-083"
+   ]
+  },
+  {
+   "sujet": "medecins",
+   "candidat": "branco-les-ruches",
+   "valeur": "Réguler l'installation et médecins d'État",
+   "position": "Plan d'urgence : centres de santé départementaux, obligations d'exercice en zones sous-dotées, régulation de l'installation et corps de médecins d'État.",
+   "mesures": [
+    "branco-les-ruches-466"
+   ]
+  },
+  {
+   "sujet": "medecins",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Études financées contre engagement territorial",
+   "position": "Établir pour les médecins diplômés un classement permettant de choisir son lieu d'exercice selon les places disponibles, notamment dans les déserts médicaux, sous peine de rembourser la totalité de la scolarité.",
+   "mesures": [
+    "collovati-le-peuple-francais-139"
+   ]
+  },
+  {
+   "sujet": "medecins",
+   "candidat": "lassalle-resistons",
+   "valeur": "Études financées contre engagement territorial",
+   "position": "Financer les études de ceux qui s'engagent six ans dans les territoires déficitaires.",
+   "mesures": [
+    "lassalle-resistons-027"
+   ]
+  },
+  {
+   "sujet": "medecins",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Maillage de structures de soins et numérique",
+   "position": "Garantir un accès rapide à un professionnel de santé par un maillage renforcé de structures (maisons de santé pluriprofessionnelles, équipes mobiles) et le recours accru à la téléconsultation, la téléexpertise et l'IA.",
+   "mesures": [
+    "villepin-la-france-humaniste-136"
+   ]
+  },
+  {
+   "sujet": "soins",
+   "candidat": "melenchon-lfi",
+   "valeur": "Maillage public de santé de proximité",
+   "position": "Rouvrir urgences, maternités et EHPAD publics à moins de 30 minutes, mailler centres de santé publics, maisons pluriprofessionnelles, pharmacies communautaires, IVG, PMA, psychiatrie et CMP.",
+   "mesures": [
+    "melenchon-lfi-1134",
+    "melenchon-lfi-1137",
+    "melenchon-lfi-1138",
+    "melenchon-lfi-1139",
+    "melenchon-lfi-1175",
+    "melenchon-lfi-1178",
+    "melenchon-lfi-1211",
+    "melenchon-lfi-1212",
+    "melenchon-lfi-663",
+    "melenchon-lfi-666",
+    "melenchon-lfi-672",
+    "melenchon-lfi-676"
+   ]
+  },
+  {
+   "sujet": "soins",
+   "candidat": "batho-generation-ecologie",
+   "valeur": "Maillage public de santé de proximité",
+   "position": "Créer des centres de santé en plus de la régulation de l'installation.",
+   "mesures": [
+    "batho-generation-ecologie-015"
+   ]
+  },
+  {
+   "sujet": "soins",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Santé coopérative pilotée localement",
+   "position": "Projet territorial de santé co-construit, et solutions locales : maisons et centres de santé, dispensaires, permanences mobiles, centres de petites urgences, sages-femmes.",
+   "mesures": [
+    "glucksmann-place-publique-ps-183",
+    "glucksmann-place-publique-ps-185"
+   ]
+  },
+  {
+   "sujet": "soins",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Structures mobiles et consultations flexibles",
+   "position": "Multiplier les lieux de consultation flexibles, tripler les structures mobiles et mobiliser des espaces d'hôpitaux de proximité et d'Ehpad pour la médecine générale.",
+   "mesures": [
+    "mikolajczak-equinoxe-232",
+    "mikolajczak-equinoxe-233",
+    "mikolajczak-equinoxe-234"
+   ]
+  },
+  {
+   "sujet": "soins",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Maillage public de santé de proximité",
+   "position": "2 000 nouveaux centres de santé d'ici 2030, développement des maisons de santé en zones sous-dotées et service public territorial de santé mentale.",
+   "mesures": [
+    "tondelier-les-ecologistes-422",
+    "tondelier-les-ecologistes-433",
+    "tondelier-les-ecologistes-616"
+   ]
+  },
+  {
+   "sujet": "soins",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Garanties d'accès et hôpitaux de proximité",
+   "position": "Médecin traitant à 30 min sous 48 h, spécialiste à 1 h, hôpitaux de proximité maintenus, téléconsultation, infirmiers en pratique avancée, pharmacien traitant et drones.",
+   "mesures": [
+    "becht-sans-etiquette-116",
+    "becht-sans-etiquette-117",
+    "becht-sans-etiquette-118",
+    "becht-sans-etiquette-119",
+    "becht-sans-etiquette-128",
+    "becht-sans-etiquette-129",
+    "becht-sans-etiquette-130",
+    "becht-sans-etiquette-135",
+    "becht-sans-etiquette-136",
+    "becht-sans-etiquette-137"
+   ]
+  },
+  {
+   "sujet": "soins",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Arrêt des fermetures, hôpital à 45 minutes",
+   "position": "Arrêt immédiat des fermetures de maternités, réouverture de lits, hôpital avec urgences, scanner et IRM à moins de 45 minutes, maisons et camions de santé.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-085",
+    "dupont-aignan-debout-la-france-118",
+    "dupont-aignan-debout-la-france-119"
+   ]
+  },
+  {
+   "sujet": "soins",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Communautés soignantes et maisons de santé",
+   "position": "Communautés soignantes locales par canton, maisons de santé pluridisciplinaires dans chaque canton, soins de premier recours gradués et maires présidents des conseils d'hôpitaux.",
+   "mesures": [
+    "lisnard-nouvelle-energie-020",
+    "lisnard-nouvelle-energie-021",
+    "lisnard-nouvelle-energie-041",
+    "lisnard-nouvelle-energie-050"
+   ]
+  },
+  {
+   "sujet": "soins",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Maillage public de santé de proximité",
+   "position": "Investir massivement dans des centres de santé locaux équipés pour les soins courants et urgences non vitales.",
+   "mesures": [
+    "philippot-les-patriotes-048"
+   ]
+  },
+  {
+   "sujet": "soins",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Rouvrir les services hospitaliers de proximité",
+   "position": "Rouvrir maternités, urgences et soins palliatifs de proximité.",
+   "mesures": [
+    "zemmour-reconquete-047"
+   ]
+  },
+  {
+   "sujet": "soins",
+   "candidat": "asselineau-upr",
+   "valeur": "Moratoire sur les fermetures d'hôpitaux",
+   "position": "Moratoire dès l'arrivée aux responsabilités sur les fermetures d'hôpitaux publics et de maternités.",
+   "mesures": [
+    "asselineau-upr-084"
+   ]
+  },
+  {
+   "sujet": "soins",
+   "candidat": "branco-les-ruches",
+   "valeur": "Maillage public de santé de proximité",
+   "position": "Centres de santé départementaux dotés d'antennes et fonds de reprise des officines.",
+   "mesures": [
+    "branco-les-ruches-466",
+    "branco-les-ruches-500"
+   ]
+  },
+  {
+   "sujet": "soins",
+   "candidat": "lassalle-resistons",
+   "valeur": "Hôpital à moins de 40 minutes",
+   "position": "Un hôpital à moins de 40 minutes de route partout.",
+   "mesures": [
+    "lassalle-resistons-024"
+   ]
+  },
+  {
+   "sujet": "soins",
+   "candidat": "rohou-mei",
+   "valeur": "Accessibilité de la santé partout",
+   "position": "Garantir l'accessibilité de la santé sur tout le territoire avec une utilisation responsable des ressources.",
+   "mesures": [
+    "rohou-mei-092"
+   ]
+  },
+  {
+   "sujet": "soins",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Nouveaux hôpitaux publics et meilleure garde",
+   "position": "Construire de nouveaux hôpitaux publics, améliorer la garde et la répartition de l'offre, et coordonner hôpital et médico-social.",
+   "mesures": [
+    "tinland-republique-citoyenne-313",
+    "tinland-republique-citoyenne-315",
+    "tinland-republique-citoyenne-316"
+   ]
+  },
+  {
+   "sujet": "soins",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Maisons de santé, numérique et hôpital territorial",
+   "position": "Renforcer le maillage de maisons de santé pluriprofessionnelles et d'équipes mobiles avec les nouvelles technologies, déconcentrer au niveau régional les financements hospitaliers et redonner à l'hôpital public son rôle de bouclier sanitaire territorial.",
+   "mesures": [
+    "villepin-la-france-humaniste-136",
+    "villepin-la-france-humaniste-146",
+    "villepin-la-france-humaniste-228"
+   ]
+  },
+  {
+   "sujet": "ecoles",
+   "candidat": "melenchon-lfi",
+   "valeur": "Maintenir les écoles de proximité",
+   "position": "Maintient les classes uniques, abroge les conventions ruralité, moratoire sur les fermetures et garantit une école publique à moins de 15 minutes.",
+   "mesures": [
+    "melenchon-lfi-1130",
+    "melenchon-lfi-1131",
+    "melenchon-lfi-537",
+    "melenchon-lfi-883"
+   ]
+  },
+  {
+   "sujet": "ecoles",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Rénovation écologique des écoles",
+   "position": "Plan École-Climat-Solidarité sur dix ans pour des établissements rénovés, écologiques et modernes, avec cours désimperméabilisées et plantées, érigé en grands travaux de la prochaine majorité.",
+   "mesures": [
+    "cazeneuve-la-convention-079",
+    "cazeneuve-la-convention-081"
+   ]
+  },
+  {
+   "sujet": "ecoles",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Freiner les fermetures d'écoles rurales",
+   "position": "Freiner les fermetures d'écoles rurales et réévaluer les regroupements pour en mesurer l'impact.",
+   "mesures": [
+    "glucksmann-place-publique-ps-263"
+   ]
+  },
+  {
+   "sujet": "ecoles",
+   "candidat": "ruffin-debout",
+   "valeur": "Aucune fermeture sans concertation",
+   "position": "Ne fermer aucune école sans concertation avec parents et élus locaux.",
+   "mesures": [
+    "ruffin-debout-326"
+   ]
+  },
+  {
+   "sujet": "ecoles",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Réimplanter des écoles, transport sous 30 minutes",
+   "position": "Réimplanter des écoles publiques (ruralité, Outre-mer), empêcher les fermetures de classes via accès au foncier et logement, et transport collectif sous 30 minutes.",
+   "mesures": [
+    "tondelier-les-ecologistes-293",
+    "tondelier-les-ecologistes-618",
+    "tondelier-les-ecologistes-619"
+   ]
+  },
+  {
+   "sujet": "ecoles",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Fin du regroupement pédagogique excessif",
+   "position": "Mettre un terme au regroupement pédagogique excessif qui ferme mécaniquement des classes.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-126"
+   ]
+  },
+  {
+   "sujet": "ecoles",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Consultation du conseil municipal, carte pluriannuelle",
+   "position": "Aucune fermeture de classe rurale sans consultation du conseil municipal, carte du primaire pluriannuelle contractualisée et « école du socle » autour du collège.",
+   "mesures": [
+    "retailleau-les-republicains-431",
+    "retailleau-les-republicains-457",
+    "retailleau-les-republicains-458",
+    "retailleau-les-republicains-579"
+   ]
+  },
+  {
+   "sujet": "ecoles",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Artistes résidents et reconversion rurale",
+   "position": "S'appuyer sur 5 000 artistes résidents dans des établissements scolaires, prioritairement en zones rurales et quartiers prioritaires, et créer dans les établissements des aires métropolitaines des filières de préparation à la reconversion dans le monde rural et agricole.",
+   "mesures": [
+    "villepin-la-france-humaniste-269",
+    "villepin-la-france-humaniste-301"
+   ]
+  },
+  {
+   "sujet": "carte-scolaire",
+   "candidat": "melenchon-lfi",
+   "valeur": "Nouvelle carte scolaire contre la ségrégation",
+   "position": "Nouvelle carte scolaire anti-ségrégation, refonte de l'éducation prioritaire, égal accès aux options et diversité des lycées ruraux.",
+   "mesures": [
+    "melenchon-lfi-1132",
+    "melenchon-lfi-528",
+    "melenchon-lfi-535",
+    "melenchon-lfi-536"
+   ]
+  },
+  {
+   "sujet": "carte-scolaire",
+   "candidat": "ruffin-debout",
+   "valeur": "Mixité scolaire par plans territoriaux",
+   "position": "Diagnostic mixité obligatoire à chaque révision de carte scolaire et objectif national de mixité (IPS) décliné en plans pluriannuels territoriaux.",
+   "mesures": [
+    "ruffin-debout-380",
+    "ruffin-debout-381"
+   ]
+  },
+  {
+   "sujet": "carte-scolaire",
+   "candidat": "attal-renaissance",
+   "valeur": "Fermer les 100 collèges les plus en difficulté",
+   "position": "Fermer les 100 collèges concentrant le plus de difficultés scolaires et sociales, leurs élèves étant accueillis ailleurs pour la mixité sociale et la réussite scolaire.",
+   "mesures": [
+    "attal-renaissance-206"
+   ]
+  },
+  {
+   "sujet": "carte-scolaire",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Supprimer la carte scolaire",
+   "position": "Assouplir puis supprimer la carte scolaire, les familles choisissant sur indicateurs transparents.",
+   "mesures": [
+    "lisnard-nouvelle-energie-110"
+   ]
+  },
+  {
+   "sujet": "carte-scolaire",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Carte négociée, éducation prioritaire étendue au rural",
+   "position": "Cités éducatives, carte du primaire pluriannuelle contractualisée, éducation prioritaire refondée et étendue aux territoires ruraux avec meilleurs professeurs par contrats de mission.",
+   "mesures": [
+    "retailleau-les-republicains-456",
+    "retailleau-les-republicains-457",
+    "retailleau-les-republicains-470"
+   ]
+  },
+  {
+   "sujet": "carte-scolaire",
+   "candidat": "branco-les-ruches",
+   "valeur": "Refondre la carte scolaire, absorber le privé",
+   "position": "Refondre la carte scolaire et absorber le parc privé ; affecter les enseignants en zones sensibles après trois ans d'expérience.",
+   "mesures": [
+    "branco-les-ruches-447",
+    "branco-les-ruches-455"
+   ]
+  },
+  {
+   "sujet": "carte-scolaire",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Moyens selon l'indice de position sociale",
+   "position": "Personnaliser les moyens de l'enseignement prioritaire selon les Indices de Position Sociale des élèves plutôt que des zonages rigides, avec des classes plus petites là où la priorité sociale est la plus forte.",
+   "mesures": [
+    "villepin-la-france-humaniste-263"
+   ]
+  },
+  {
+   "sujet": "gouv-educ",
+   "candidat": "melenchon-lfi",
+   "valeur": "Orientation de proximité et lycées agricoles publics",
+   "position": "Forums métiers itinérants pour jeunes ruraux et moyens renforcés pour les lycées agricoles publics des déserts d'enseignement.",
+   "mesures": [
+    "melenchon-lfi-1133",
+    "melenchon-lfi-567"
+   ]
+  },
+  {
+   "sujet": "gouv-educ",
+   "candidat": "ruffin-debout",
+   "valeur": "Régions pour la formation, concertation avec les collectivités",
+   "position": "Comités régionaux pour l'emploi gérant le budget de formation professionnelle, carte des lycées professionnels remaniée et concertation obligatoire avec les collectivités.",
+   "mesures": [
+    "ruffin-debout-137",
+    "ruffin-debout-340",
+    "ruffin-debout-391"
+   ]
+  },
+  {
+   "sujet": "gouv-educ",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Gestion des enseignants décentralisée",
+   "position": "Décentraliser au niveau des territoires la gestion des enseignants.",
+   "mesures": [
+    "becht-sans-etiquette-045"
+   ]
+  },
+  {
+   "sujet": "gouv-educ",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Éveil aux communes, Éducation nationale recentrée",
+   "position": "Recentrer l'Éducation nationale sur le tronc commun 6-16 ans et confier l'éveil (1-6 ans) aux communes.",
+   "mesures": [
+    "lisnard-nouvelle-energie-120"
+   ]
+  },
+  {
+   "sujet": "gouv-educ",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Voie professionnelle et orientation aux régions",
+   "position": "Lycées professionnels (650 000 élèves) et orientation aux régions, rapprochés des CFA, santé scolaire aux départements, autorité académique régionale co-décidée, concours régionalisés et 1 000 établissements innovants autonomes.",
+   "mesures": [
+    "retailleau-les-republicains-155",
+    "retailleau-les-republicains-156",
+    "retailleau-les-republicains-203",
+    "retailleau-les-republicains-204",
+    "retailleau-les-republicains-418",
+    "retailleau-les-republicains-438",
+    "retailleau-les-republicains-447",
+    "retailleau-les-republicains-449",
+    "retailleau-les-republicains-454",
+    "retailleau-les-republicains-455",
+    "retailleau-les-republicains-468",
+    "retailleau-les-republicains-566",
+    "retailleau-les-republicains-598",
+    "retailleau-les-republicains-628"
+   ]
+  },
+  {
+   "sujet": "gouv-educ",
+   "candidat": "branco-les-ruches",
+   "valeur": "Communaliser le primaire, lycées d'État",
+   "position": "Communaliser l'école primaire, créer lycées d'État et internats départementaux, et expérimenter l'autonomie de gestion des écoles.",
+   "mesures": [
+    "branco-les-ruches-433",
+    "branco-les-ruches-459",
+    "branco-les-ruches-463"
+   ]
+  },
+  {
+   "sujet": "gouv-educ",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Éducation dans la consultation des élus locaux",
+   "position": "Faire de l'éducation un thème prioritaire de la consultation des élus locaux pour répartir les responsabilités.",
+   "mesures": [
+    "egger-solution-democratique-045"
+   ]
+  },
+  {
+   "sujet": "gouv-educ",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Collèges aux départements, égalité des moyens",
+   "position": "Maintenir les collèges sous la responsabilité des départements et assurer l'égalité de moyens sur le territoire.",
+   "mesures": [
+    "tinland-republique-citoyenne-123",
+    "tinland-republique-citoyenne-125"
+   ]
+  },
+  {
+   "sujet": "sup",
+   "candidat": "melenchon-lfi",
+   "valeur": "Carte des formations supérieures dans les villes moyennes",
+   "position": "Reconstruire une carte cohérente incluant villes moyennes et Outre-mer, avec transports et antennes universitaires.",
+   "mesures": [
+    "melenchon-lfi-1075"
+   ]
+  },
+  {
+   "sujet": "sup",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Territoires productifs avec écoles de métiers",
+   "position": "Développer des territoires productifs : écoles de métiers, centres de recherche appliquée et zones d'activité décarbonées et connectées, dans les villes moyennes, régions ouvrières sinistrées et campagnes.",
+   "mesures": [
+    "cazeneuve-la-convention-068"
+   ]
+  },
+  {
+   "sujet": "sup",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Aide à l'éloignement et formations délocalisées",
+   "position": "Aide nationale compensant les frais d'éloignement et formations délocalisées.",
+   "mesures": [
+    "glucksmann-place-publique-ps-059"
+   ]
+  },
+  {
+   "sujet": "sup",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Facultés de médecine et antennes en zones sous-dotées",
+   "position": "Créer de nouvelles facultés de médecine et antennes universitaires en zones sous-dotées.",
+   "mesures": [
+    "mikolajczak-equinoxe-241"
+   ]
+  },
+  {
+   "sujet": "sup",
+   "candidat": "ruffin-debout",
+   "valeur": "Formations de proximité dans les villes moyennes",
+   "position": "Plus de BTS dans les villes petites et moyennes et rééquilibrage territorial des formations supérieures et emplois publics (400 000 logements libérés).",
+   "mesures": [
+    "ruffin-debout-260",
+    "ruffin-debout-317"
+   ]
+  },
+  {
+   "sujet": "sup",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Universités dans les villes moyennes et ruralités",
+   "position": "Financement durable pour universités en villes moyennes, décentralisation d'universités en Outre-mer et ruralités et 15 clusters régionaux.",
+   "mesures": [
+    "tondelier-les-ecologistes-309",
+    "tondelier-les-ecologistes-315",
+    "tondelier-les-ecologistes-333"
+   ]
+  },
+  {
+   "sujet": "sup",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Facultés de médecine dans les départements",
+   "position": "Ouvrir une faculté de médecine dans presque chaque département.",
+   "mesures": [
+    "becht-sans-etiquette-122"
+   ]
+  },
+  {
+   "sujet": "rail",
+   "candidat": "melenchon-lfi",
+   "valeur": "Maintenir et rouvrir les lignes du quotidien",
+   "position": "Stopper les suppressions de lignes, en rouvrir, augmenter fréquences et guichets, et mailler le pays de transports interconnectés.",
+   "mesures": [
+    "melenchon-lfi-141",
+    "melenchon-lfi-142"
+   ]
+  },
+  {
+   "sujet": "rail",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Plan Rail national",
+   "position": "Plan Rail avec les régions : modernisation, trains légers ruraux, relance des TET et nouvelles liaisons.",
+   "mesures": [
+    "glucksmann-place-publique-ps-076"
+   ]
+  },
+  {
+   "sujet": "rail",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Régénérer le réseau et relancer les TET",
+   "position": "Accélère la régénération (0,4 Md€), investit dans nœuds et RER métropolitains (0,25 Md€) et relance les TET avec « Nouveau Corail » (0,15 Md€).",
+   "mesures": [
+    "mikolajczak-equinoxe-069",
+    "mikolajczak-equinoxe-070",
+    "mikolajczak-equinoxe-071"
+   ]
+  },
+  {
+   "sujet": "rail",
+   "candidat": "roussel-pcf",
+   "valeur": "Relancer TER, Intercités et grande vitesse, stopper la concurrence",
+   "position": "Relance TER, Intercités et trains de nuit, grande vitesse, SERM, défense des petites lignes, financement type Grand Paris Express et arrêt de l'ouverture à la concurrence.",
+   "mesures": [
+    "roussel-pcf-277",
+    "roussel-pcf-281",
+    "roussel-pcf-288",
+    "roussel-pcf-289",
+    "roussel-pcf-290",
+    "roussel-pcf-292"
+   ]
+  },
+  {
+   "sujet": "rail",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Loi de programmation ferroviaire, petites lignes",
+   "position": "Loi de programmation à 10 ans pour que 90 % de la population soit à moins de 30 minutes d'une gare fortement desservie ; régénération des petites lignes et personnel en gare.",
+   "mesures": [
+    "tondelier-les-ecologistes-039",
+    "tondelier-les-ecologistes-621"
+   ]
+  },
+  {
+   "sujet": "rail",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Plan ferroviaire de 10 Md€",
+   "position": "Plan de 10 Md€ pour entretenir le réseau et renouveler les matériels, avec 95 % de trains à l'heure d'ici 7 ans.",
+   "mesures": [
+    "becht-sans-etiquette-241"
+   ]
+  },
+  {
+   "sujet": "rail",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Maintenir le réseau, supprimer la concurrence",
+   "position": "Maintenir et rénover le réseau traditionnel et supprimer l'ouverture à la concurrence.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-124",
+    "dupont-aignan-debout-la-france-125"
+   ]
+  },
+  {
+   "sujet": "rail",
+   "candidat": "asselineau-upr",
+   "valeur": "Interdire la fermeture des petites lignes",
+   "position": "Interdire toute fermeture de petite ligne et réexaminer celles fermées depuis quinze ans.",
+   "mesures": [
+    "asselineau-upr-107"
+   ]
+  },
+  {
+   "sujet": "rail",
+   "candidat": "branco-les-ruches",
+   "valeur": "Fin de la concurrence, plan lignes secondaires",
+   "position": "Mettre fin à la concurrence et investir dans les lignes secondaires (4000 km menacés) et l'électrification.",
+   "mesures": [
+    "branco-les-ruches-694"
+   ]
+  },
+  {
+   "sujet": "rail",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Desserte universelle à prix unique",
+   "position": "Encadrer une obligation de desserte quotidienne régulière à prix unique par kilomètre entre préfectures et sous-préfectures, capitales régionales et préfectures, et Paris et métropoles, avec une liaison par heure. Déployer une stratégie « Grands réseaux » avec l'Union européenne pour moderniser les principales infrastructures.",
+   "mesures": [
+    "villepin-la-france-humaniste-125",
+    "villepin-la-france-humaniste-319"
+   ]
+  },
+  {
+   "sujet": "mobilite",
+   "candidat": "melenchon-lfi",
+   "valeur": "Pôle public et maillage de transports collectifs",
+   "position": "Pôle public des transports, transports à la demande, covoiturage et autopartage, mobilité réduite, transports scolaires ouverts, mobilités douces et garages solidaires.",
+   "mesures": [
+    "melenchon-lfi-1140",
+    "melenchon-lfi-1141",
+    "melenchon-lfi-1142",
+    "melenchon-lfi-1155",
+    "melenchon-lfi-140",
+    "melenchon-lfi-141",
+    "melenchon-lfi-146",
+    "melenchon-lfi-152",
+    "melenchon-lfi-877"
+   ]
+  },
+  {
+   "sujet": "mobilite",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Transports collectifs dans les territoires dépourvus",
+   "position": "Développer les transports collectifs dans les territoires qui en manquent.",
+   "mesures": [
+    "cazeneuve-la-convention-076"
+   ]
+  },
+  {
+   "sujet": "mobilite",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Service public de transport rural et covoiturage",
+   "position": "Service public de transport rural, tramways et bus, tarification solidaire, soutien à l'autopartage et 5 000 lignes de covoiturage d'ici 2035.",
+   "mesures": [
+    "glucksmann-place-publique-ps-075",
+    "glucksmann-place-publique-ps-079",
+    "glucksmann-place-publique-ps-080",
+    "glucksmann-place-publique-ps-360"
+   ]
+  },
+  {
+   "sujet": "mobilite",
+   "candidat": "roussel-pcf",
+   "valeur": "Gratuité progressive des transports, régie publique",
+   "position": "Tendre vers la gratuité des TER et transports en commun, autocar rural, régie publique sans concurrence, financement inspiré du Grand Paris Express et clarification du transport scolaire.",
+   "mesures": [
+    "roussel-pcf-008",
+    "roussel-pcf-277",
+    "roussel-pcf-281",
+    "roussel-pcf-283",
+    "roussel-pcf-286",
+    "roussel-pcf-287"
+   ]
+  },
+  {
+   "sujet": "mobilite",
+   "candidat": "ruffin-debout",
+   "valeur": "Alternatives à la voiture en rural, abonnement jeunes",
+   "position": "Cars, transport à la demande, covoiturage, autopartage électrique, fonds d'aide au permis, bus ruraux étendus et abonnement régional unique à tarif réduit pour les moins de 26 ans.",
+   "mesures": [
+    "ruffin-debout-183",
+    "ruffin-debout-184",
+    "ruffin-debout-478",
+    "ruffin-debout-479",
+    "ruffin-debout-480"
+   ]
+  },
+  {
+   "sujet": "mobilite",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Alternatives à la voiture, vélo et autopartage",
+   "position": "Parc social de voitures bas carbone, 120 000 km de voies cyclables en 2032, désenclavement des quartiers, transport scolaire sous 30 minutes et alternatives en zone rurale.",
+   "mesures": [
+    "tondelier-les-ecologistes-029",
+    "tondelier-les-ecologistes-031",
+    "tondelier-les-ecologistes-613",
+    "tondelier-les-ecologistes-619",
+    "tondelier-les-ecologistes-622"
+   ]
+  },
+  {
+   "sujet": "mobilite",
+   "candidat": "attal-renaissance",
+   "valeur": "Aide aux professionnels dépendants du véhicule",
+   "position": "Aide financière directe, temporaire et ciblée aux professionnels dépendants de leur véhicule, d'abord en zone rurale.",
+   "mesures": [
+    "attal-renaissance-037"
+   ]
+  },
+  {
+   "sujet": "mobilite",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Autoroutes gratuites autour de l'Île-de-France",
+   "position": "Rendre gratuites les autoroutes autour de l'Île-de-France pour limiter le trafic des poids lourds.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-328"
+   ]
+  },
+  {
+   "sujet": "mobilite",
+   "candidat": "rohou-mei",
+   "valeur": "Tramways, vélo et marche en ville",
+   "position": "Place beaucoup plus importante aux tramways, transports publics locaux, vélo et marche dans les villes.",
+   "mesures": [
+    "rohou-mei-086"
+   ]
+  },
+  {
+   "sujet": "mobilite",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Gratuité des bus et tramways",
+   "position": "Gratuité des bus et tramways, plus de lignes et de tramways, parkings périphériques et accès des voitures au centre-ville limité.",
+   "mesures": [
+    "tinland-republique-citoyenne-394",
+    "tinland-republique-citoyenne-395",
+    "tinland-republique-citoyenne-397"
+   ]
+  },
+  {
+   "sujet": "mobilite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Cartes-mobilité et voitures communales rurales",
+   "position": "Distribuer par les maires des communes de moins de 3 500 habitants des cartes-mobilité de 100 euros sur critères de ressources, lancer des appels à projets de voitures communales électriques et de taxis collectifs en ruralité, et instaurer une desserte universelle à prix unique avec une liaison par heure. Imposer un volet « mouvement » dans les SCoT et PLU.",
+   "mesures": [
+    "villepin-la-france-humaniste-124",
+    "villepin-la-france-humaniste-127",
+    "villepin-la-france-humaniste-125",
+    "villepin-la-france-humaniste-321"
+   ]
+  },
+  {
+   "sujet": "zfe",
+   "candidat": "melenchon-lfi",
+   "valeur": "Moratoire sur les ZFE",
+   "position": "Moratoire sur les ZFE dans leur conception actuelle, jugée socialement inégalitaire.",
+   "mesures": [
+    "melenchon-lfi-151"
+   ]
+  },
+  {
+   "sujet": "zfe",
+   "candidat": "ruffin-debout",
+   "valeur": "ZFE décidées par des assises citoyennes",
+   "position": "Assises de la qualité de l'air dans toutes les métropoles ; les mesures comme les ZFE viendront des citoyens.",
+   "mesures": [
+    "ruffin-debout-153"
+   ]
+  },
+  {
+   "sujet": "zfe",
+   "candidat": "le-pen-rn",
+   "valeur": "Supprimer les ZFE",
+   "position": "Supprimer les zones à faibles émissions.",
+   "mesures": [
+    "le-pen-rn-040"
+   ]
+  },
+  {
+   "sujet": "zfe",
+   "candidat": "branco-les-ruches",
+   "valeur": "Supprimer les ZFE",
+   "position": "Abolir les zones à faibles émissions.",
+   "mesures": [
+    "branco-les-ruches-708"
+   ]
+  },
+  {
+   "sujet": "zan",
+   "candidat": "melenchon-lfi",
+   "valeur": "Maintenir et appliquer le ZAN",
+   "position": "Plan de protection du foncier agricole, forestier et naturel pour mettre en œuvre le ZAN, GMS soumises au ZAN.",
+   "mesures": [
+    "melenchon-lfi-1145",
+    "melenchon-lfi-204"
+   ]
+  },
+  {
+   "sujet": "zan",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Maintenir et appliquer le ZAN",
+   "position": "Défendre le ZAN en évaluant mieux les impacts, avec une approche démocratique, hors logique purement comptable.",
+   "mesures": [
+    "glucksmann-place-publique-ps-067"
+   ]
+  },
+  {
+   "sujet": "zan",
+   "candidat": "ruffin-debout",
+   "valeur": "Sobriété foncière, urbanisme circulaire",
+   "position": "Réduire en priorité les opérations très peu denses et promouvoir un urbanisme circulaire (bâti existant, friches, densification douce).",
+   "mesures": [
+    "ruffin-debout-267"
+   ]
+  },
+  {
+   "sujet": "zan",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Renforcer le ZAN",
+   "position": "Objectif maximal d'artificialisation pour 2031-2041 avec sanctions, taxes pour préserver terres agricoles (THRS jusqu'à +25 %) et plus-values sur terrains devenus constructibles.",
+   "mesures": [
+    "tondelier-les-ecologistes-089",
+    "tondelier-les-ecologistes-093"
+   ]
+  },
+  {
+   "sujet": "zan",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Dérogations au ZAN pour l'activité",
+   "position": "Déroger au ZAN là où installer de nouvelles activités et libérer des terrains non agricoles pour des usines.",
+   "mesures": [
+    "becht-sans-etiquette-021",
+    "becht-sans-etiquette-026"
+   ]
+  },
+  {
+   "sujet": "zan",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Moratoire sur le ZAN",
+   "position": "Plus de liberté aux communes pour les zones constructibles des PLU, par un moratoire sur les dispositions ZAN.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-110"
+   ]
+  },
+  {
+   "sujet": "zan",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Décentraliser le ZAN",
+   "position": "Décentraliser l'objectif ZAN aux EPCI, mobiliser 55 000 ha de zones commerciales, supprimer la double peine ZAN/SRU et clarifier l'« extension de l'urbanisation ».",
+   "mesures": [
+    "lisnard-nouvelle-energie-246",
+    "lisnard-nouvelle-energie-248"
+   ]
+  },
+  {
+   "sujet": "zan",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Supprimer le ZAN",
+   "position": "Supprimer le ZAN dès le début du quinquennat ; bâtiments agricoles exclus des règles d'artificialisation.",
+   "mesures": [
+    "retailleau-les-republicains-179"
+   ]
+  },
+  {
+   "sujet": "zan",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Peu de constructions, réhabilitation",
+   "position": "Pas ou peu de nouvelles constructions, plus de modification du PLU pour étendre les zones constructibles ; favoriser réhabilitation et rénovation.",
+   "mesures": [
+    "collovati-le-peuple-francais-094"
+   ]
+  },
+  {
+   "sujet": "zan",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Lutter contre l'artificialisation",
+   "position": "Lutter contre l'étalement urbain et l'artificialisation des sols.",
+   "mesures": [
+    "markovic-parti-animaliste-494"
+   ]
+  },
+  {
+   "sujet": "zan",
+   "candidat": "rohou-mei",
+   "valeur": "Maintenir et appliquer le ZAN",
+   "position": "Mettre en œuvre le ZAN, intangibilité des terres agricoles dans les documents d'urbanisme, préservation du sol vivant et construction vers les secteurs déjà urbanisés.",
+   "mesures": [
+    "rohou-mei-012",
+    "rohou-mei-052",
+    "rohou-mei-077",
+    "rohou-mei-087"
+   ]
+  },
+  {
+   "sujet": "zan",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Faire respecter la loi littoral",
+   "position": "Faire respecter la loi littoral dans sa totalité.",
+   "mesures": [
+    "tinland-republique-citoyenne-159"
+   ]
+  },
+  {
+   "sujet": "zan",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Marché intercommunal des droits à artificialiser",
+   "position": "Mettre en œuvre le ZAN en créant un marché intercommunal des droits à artificialiser, avec transfert de droits dans une commune contre renaturalisation dans une autre.",
+   "mesures": [
+    "villepin-la-france-humaniste-292"
+   ]
+  },
+  {
+   "sujet": "sru",
+   "candidat": "melenchon-lfi",
+   "valeur": "Relever le quota SRU à 30 %",
+   "position": "Seuil de 30 % de logements sociaux, calculé par arrondissement dans les grandes métropoles, avec sanctions aggravées.",
+   "mesures": [
+    "melenchon-lfi-889"
+   ]
+  },
+  {
+   "sujet": "sru",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Contrats territoriaux pour accélérer le logement social",
+   "position": "Rehausser les objectifs nationaux annuels via des contrats territoriaux adaptés aux besoins et à la mixité.",
+   "mesures": [
+    "glucksmann-place-publique-ps-240"
+   ]
+  },
+  {
+   "sujet": "sru",
+   "candidat": "roussel-pcf",
+   "valeur": "Relever le quota SRU à 30 %",
+   "position": "SRU acte 2 à 30 % de logements sociaux, sanctions durcies jusqu'à l'inéligibilité et reprise en main par la préfecture.",
+   "mesures": [
+    "roussel-pcf-182",
+    "roussel-pcf-183"
+   ]
+  },
+  {
+   "sujet": "sru",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Relever le quota SRU à 30 %",
+   "position": "Sanctions financières et préfectorales renforcées et objectif de 30 % d'ici 2035 dans les marchés les plus tendus.",
+   "mesures": [
+    "tondelier-les-ecologistes-017"
+   ]
+  },
+  {
+   "sujet": "sru",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Petites unités dispersées, critères assouplis",
+   "position": "Préférer les petites unités de logement social dispersées aux grands ensembles, quitte à réviser les critères de la loi.",
+   "mesures": [
+    "becht-sans-etiquette-080"
+   ]
+  },
+  {
+   "sujet": "sru",
+   "candidat": "philippe-horizons",
+   "valeur": "Mixité au-delà de 40 % de logement social",
+   "position": "Inciter les communes de plus de 40 % de logements sociaux à construire du logement privé.",
+   "mesures": [
+    "philippe-horizons-182"
+   ]
+  },
+  {
+   "sujet": "sru",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Adapter la SRU (accession sociale)",
+   "position": "Inclure l'accession sociale dans le quota et limiter les nouveaux logements sociaux à la location-accession quand plus de 50 % des résidences principales sont sociales.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-464",
+    "dupont-aignan-debout-la-france-465"
+   ]
+  },
+  {
+   "sujet": "sru",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Supprimer les quotas SRU",
+   "position": "Supprimer l'article 55, éventuellement remplacé de façon transitoire par un objectif de flux ; sinon quotas négociés par contrat EPCI-État et fin de la reprise préfectorale du droit de préemption.",
+   "mesures": [
+    "lisnard-nouvelle-energie-149",
+    "lisnard-nouvelle-energie-247"
+   ]
+  },
+  {
+   "sujet": "sru",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Supprimer les quotas SRU",
+   "position": "Supprime les quotas de 20 et 25 %, objectifs en volume par contrats avec le préfet en zone tendue, rien en zone non tendue, plafond de 30 % et avis du maire sur les attributions.",
+   "mesures": [
+    "retailleau-les-republicains-330",
+    "retailleau-les-republicains-331",
+    "retailleau-les-republicains-332",
+    "retailleau-les-republicains-333",
+    "retailleau-les-republicains-334",
+    "retailleau-les-republicains-339"
+   ]
+  },
+  {
+   "sujet": "sru",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Supprimer les quotas SRU",
+   "position": "Supprimer la loi SRU qui impose des contraintes budgétaires et sécuritaires aux communes.",
+   "mesures": [
+    "collovati-le-peuple-francais-098"
+   ]
+  },
+  {
+   "sujet": "sru",
+   "candidat": "lassalle-resistons",
+   "valeur": "Faire respecter la loi SRU",
+   "position": "Faire respecter la loi SRU pour les communes de plus de 3 500 habitants (20 à 25 %).",
+   "mesures": [
+    "lassalle-resistons-117"
+   ]
+  },
+  {
+   "sujet": "sru",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Aider les maires à construire 30 % de logements sociaux",
+   "position": "Aider les maires à construire des logements sociaux à hauteur de 30 % des permis, notamment très sociaux.",
+   "mesures": [
+    "tinland-republique-citoyenne-233"
+   ]
+  },
+  {
+   "sujet": "sru",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "100 000 logements sociaux par an",
+   "position": "Planifier avec régions et communes, sur le quinquennat, 500 000 logements par an dont 100 000 logements sociaux, en favorisant la densification en zones tendues et en réorientant les aides à la pierre.",
+   "mesures": [
+    "villepin-la-france-humaniste-118"
+   ]
+  },
+  {
+   "sujet": "logement",
+   "candidat": "melenchon-lfi",
+   "valeur": "Logements des saisonniers et des hospitaliers",
+   "position": "Accès digne au logement pour les saisonniers et logements à loyers accessibles pour le personnel hospitalier avec les mairies.",
+   "mesures": [
+    "melenchon-lfi-1154",
+    "melenchon-lfi-1163"
+   ]
+  },
+  {
+   "sujet": "logement",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Fonds foncier, densification et lutte contre la vacance",
+   "position": "Fonds national pour l'acquisition de foncier par les collectivités, densification périurbaine et lutte contre la vacance par accompagnement et préemption élargie.",
+   "mesures": [
+    "glucksmann-place-publique-ps-238",
+    "glucksmann-place-publique-ps-239",
+    "glucksmann-place-publique-ps-243"
+   ]
+  },
+  {
+   "sujet": "logement",
+   "candidat": "roussel-pcf",
+   "valeur": "Logement public, foncier et fiscalité de la vacance",
+   "position": "Dotation de 1 500 € par logement social, réserves foncières dans les PLUI, 30 % de logements publics en zone tendue, droit de réquisition des maires, fiscalité dissuasive sur la vacance (1 million de logements) et logements saisonniers.",
+   "mesures": [
+    "roussel-pcf-184",
+    "roussel-pcf-201",
+    "roussel-pcf-203",
+    "roussel-pcf-204",
+    "roussel-pcf-211",
+    "roussel-pcf-212",
+    "roussel-pcf-214",
+    "roussel-pcf-232",
+    "roussel-pcf-269"
+   ]
+  },
+  {
+   "sujet": "logement",
+   "candidat": "ruffin-debout",
+   "valeur": "Réhabiliter le vacant, foncier public et polices du logement",
+   "position": "60 000 puis 80 000 réhabilitations de logements vacants par an, EPF renforcés, police intercommunale du logement, travaux d'office, rachat et expropriation facilités et sobriété foncière.",
+   "mesures": [
+    "ruffin-debout-163",
+    "ruffin-debout-240",
+    "ruffin-debout-246",
+    "ruffin-debout-249",
+    "ruffin-debout-260",
+    "ruffin-debout-267",
+    "ruffin-debout-273",
+    "ruffin-debout-274",
+    "ruffin-debout-275"
+   ]
+  },
+  {
+   "sujet": "logement",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Revitalisation et habitat léger",
+   "position": "Revitalisation de villages et quartiers (réhabilitation, densification douce) et reconnaissance de l'habitat léger permanent comme logement.",
+   "mesures": [
+    "tondelier-les-ecologistes-022",
+    "tondelier-les-ecologistes-027"
+   ]
+  },
+  {
+   "sujet": "logement",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Mobiliser les logements vides des communes rurales",
+   "position": "Réseaux de solidarité avec les communes ayant des logements vides, orientation des demandeurs vers les communes en excédent et petites unités de logement social.",
+   "mesures": [
+    "becht-sans-etiquette-075",
+    "becht-sans-etiquette-079",
+    "becht-sans-etiquette-080"
+   ]
+  },
+  {
+   "sujet": "logement",
+   "candidat": "philippe-horizons",
+   "valeur": "Zones d'accélération et maires bâtisseurs",
+   "position": "Une vingtaine de zones d'accélération du logement aux normes simplifiées, et maires attribuant logements sociaux et aides avec une part de TVA sur le neuf.",
+   "mesures": [
+    "philippe-horizons-167",
+    "philippe-horizons-174",
+    "philippe-horizons-175",
+    "philippe-horizons-176"
+   ]
+  },
+  {
+   "sujet": "logement",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Conversion de bureaux, maison à 1 euro",
+   "position": "Conversion de bureaux, communes constructrices de logement social, maire présidant les attributions et « maison à 1 euro » pour les biens abandonnés avec fonds pour le million de logements vacants ruraux.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-459",
+    "dupont-aignan-debout-la-france-466",
+    "dupont-aignan-debout-la-france-468",
+    "dupont-aignan-debout-la-france-470"
+   ]
+  },
+  {
+   "sujet": "logement",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "1 million de logements par libéralisation de la construction",
+   "position": "1 million de logements en cinq ans (450 000 par an), PLU allégé, changement de destination déclaratif, densification pavillonnaire, bail réel solidaire, contrats avec le préfet et loi d'urgence pour des délais divisés par deux.",
+   "mesures": [
+    "retailleau-les-republicains-290",
+    "retailleau-les-republicains-292",
+    "retailleau-les-republicains-299",
+    "retailleau-les-republicains-303",
+    "retailleau-les-republicains-304",
+    "retailleau-les-republicains-307",
+    "retailleau-les-republicains-309",
+    "retailleau-les-republicains-322",
+    "retailleau-les-republicains-324",
+    "retailleau-les-republicains-523",
+    "retailleau-les-republicains-713"
+   ]
+  },
+  {
+   "sujet": "logement",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Peu de constructions, réhabilitation",
+   "position": "Pas ou peu de nouvelles constructions, réhabilitation privilégiée et procédure simplifiée pour les maisons abandonnées (mise en demeure sous 3 mois puis acquisition communale).",
+   "mesures": [
+    "collovati-le-peuple-francais-094",
+    "collovati-le-peuple-francais-097"
+   ]
+  },
+  {
+   "sujet": "logement",
+   "candidat": "lassalle-resistons",
+   "valeur": "Reconvertir le bâti rural, priorité aux locaux",
+   "position": "Faciliter le changement d'usage agricole en habitation, transformer granges et fermes abandonnées et priorité aux primo-accédants et locaux.",
+   "mesures": [
+    "lassalle-resistons-091",
+    "lassalle-resistons-093",
+    "lassalle-resistons-121"
+   ]
+  },
+  {
+   "sujet": "logement",
+   "candidat": "rohou-mei",
+   "valeur": "Construire dans l'urbanisé, rénover l'existant",
+   "position": "Orienter la construction vers les secteurs déjà urbanisés et privilégier rénovation et transformation du bâti existant.",
+   "mesures": [
+    "rohou-mei-087"
+   ]
+  },
+  {
+   "sujet": "logement",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "500 000 logements par an, densification",
+   "position": "Produire 500 000 logements par an dont 100 000 sociaux sur le quinquennat, avec densification du bâti. Réformer la taxe foncière en taxe sur le foncier nu, et imposer des espaces communs ouverts et gratuits dans le renouvellement urbain et le logement aidé.",
+   "mesures": [
+    "villepin-la-france-humaniste-118",
+    "villepin-la-france-humaniste-120",
+    "villepin-la-france-humaniste-322"
+   ]
+  },
+  {
+   "sujet": "meubles",
+   "candidat": "melenchon-lfi",
+   "valeur": "Plafonner les meublés touristiques à 60 jours",
+   "position": "Limiter les locations type Airbnb à 60 jours par an, quota en zones tendues, interdiction dans l'hypercentre des grandes métropoles et fin de la niche fiscale.",
+   "mesures": [
+    "melenchon-lfi-894"
+   ]
+  },
+  {
+   "sujet": "meubles",
+   "candidat": "roussel-pcf",
+   "valeur": "Fiscalité dissuasive et pouvoirs locaux",
+   "position": "Contrôle des loyers confié aux communes, fiscalité dissuasive sur résidences secondaires et vacance avec liberté de taux et fiscalité accrue des meublés touristiques avec taux local supplémentaire.",
+   "mesures": [
+    "roussel-pcf-230",
+    "roussel-pcf-232",
+    "roussel-pcf-235"
+   ]
+  },
+  {
+   "sujet": "meubles",
+   "candidat": "ruffin-debout",
+   "valeur": "Régulation locale par les intercommunalités",
+   "position": "Observatoires locaux des loyers, quotas locaux de résidences secondaires, taxe d'habitation progressive sur celles-ci, police intercommunale du logement et registre des destinations.",
+   "mesures": [
+    "ruffin-debout-234",
+    "ruffin-debout-241",
+    "ruffin-debout-245",
+    "ruffin-debout-246",
+    "ruffin-debout-248"
+   ]
+  },
+  {
+   "sujet": "meubles",
+   "candidat": "philippe-horizons",
+   "valeur": "Encadrement des loyers au choix des maires",
+   "position": "Laisser aux maires le choix d'encadrer ou non les loyers.",
+   "mesures": [
+    "philippe-horizons-173"
+   ]
+  },
+  {
+   "sujet": "meubles",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Pouvoirs accrus des maires sur les meublés",
+   "position": "Harmoniser l'abattement fiscal des locations touristiques avec les locations standards et donner plus de pouvoirs aux maires pour encadrer les locations saisonnières.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-455"
+   ]
+  },
+  {
+   "sujet": "meubles",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Outils de la loi Le Meur aux maires",
+   "position": "Encourager les maires à utiliser les outils de la loi Le Meur (enregistrement, limite de 90 ou 120 jours, changement d'usage).",
+   "mesures": [
+    "retailleau-les-republicains-321"
+   ]
+  },
+  {
+   "sujet": "meubles",
+   "candidat": "lassalle-resistons",
+   "valeur": "Priorité aux primo-accédants et locaux",
+   "position": "Favoriser l'accès au logement des primo-accédants et locaux avant logements touristiques et résidences secondaires.",
+   "mesures": [
+    "lassalle-resistons-121"
+   ]
+  },
+  {
+   "sujet": "anru",
+   "candidat": "melenchon-lfi",
+   "valeur": "Remplacer l'ANRU, rénover plutôt que démolir",
+   "position": "Remplace l'ANRU par un office national du logement et de l'amélioration du cadre de vie, avec droit de rester dans son quartier et priorité à la rénovation.",
+   "mesures": [
+    "melenchon-lfi-899"
+   ]
+  },
+  {
+   "sujet": "anru",
+   "candidat": "roussel-pcf",
+   "valeur": "Moratoire sur les démolitions, ANRU réformée",
+   "position": "Moratoire immédiat sur les démolitions, priorité à la rénovation, ANRU démocratisée et plus financée par l'État, plan climat des quartiers d'ici 2035, copropriétés dégradées et consultation des habitants.",
+   "mesures": [
+    "roussel-pcf-221",
+    "roussel-pcf-222",
+    "roussel-pcf-223",
+    "roussel-pcf-224",
+    "roussel-pcf-225",
+    "roussel-pcf-248"
+   ]
+  },
+  {
+   "sujet": "anru",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Renouveler l'ANRU, rénover plutôt que démolir",
+   "position": "Renouveler l'ANRU (ANRU3), soutenir les copropriétés dégradées, refuser la démolition systématique et accélérer la rénovation du parc social.",
+   "mesures": [
+    "tondelier-les-ecologistes-609",
+    "tondelier-les-ecologistes-610"
+   ]
+  },
+  {
+   "sujet": "anru",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Pas d'ANRU 3 après 2030",
+   "position": "Ne pas renouveler le programme de rénovation urbaine après le NPNRU en 2030 ; 100 à 150 M€ d'économies par an et 850 M€ réorientés par Action Logement.",
+   "mesures": [
+    "retailleau-les-republicains-344"
+   ]
+  },
+  {
+   "sujet": "anru",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Détruire les HLM et barres anciennes",
+   "position": "Détruire les HLM et barres d'immeuble les plus anciens pour réhabiliter les quartiers défavorisés.",
+   "mesures": [
+    "tinland-republique-citoyenne-216"
+   ]
+  },
+  {
+   "sujet": "anru",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Espaces communs dans le renouvellement urbain",
+   "position": "Imposer que les opérations de renouvellement urbain et les programmes de logement aidé prévoient des espaces communs ouverts, accessibles et gratuits (salle partagée, jardin, local associatif), avec un cadre simplifié pour l'habitat partagé.",
+   "mesures": [
+    "villepin-la-france-humaniste-322"
+   ]
+  },
+  {
+   "sujet": "ville",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Loisirs, bourses et emplois pour les jeunes des quartiers",
+   "position": "Centres de loisirs, bourses d'études et CDI par réduction du temps de travail, avec un plan de logements publics.",
+   "mesures": [
+    "kazib-revolution-permanente-079"
+   ]
+  },
+  {
+   "sujet": "ville",
+   "candidat": "melenchon-lfi",
+   "valeur": "États généraux des quartiers populaires",
+   "position": "États généraux des quartiers populaires et des espaces ruraux pour une égalité territoriale, notamment en services publics.",
+   "mesures": [
+    "melenchon-lfi-879"
+   ]
+  },
+  {
+   "sujet": "ville",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Prévention de proximité et médiation",
+   "position": "Programme d'intervention rapide avec équipes mobiles et médiation sociale dans les quartiers prioritaires.",
+   "mesures": [
+    "glucksmann-place-publique-ps-221"
+   ]
+  },
+  {
+   "sujet": "ville",
+   "candidat": "roussel-pcf",
+   "valeur": "Réinvestir dans les services de proximité et associations",
+   "position": "Réinvestir dans services publics de proximité et associations de quartier, en critiquant la baisse des financements depuis 2017.",
+   "mesures": [
+    "roussel-pcf-226"
+   ]
+  },
+  {
+   "sujet": "ville",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Plan d'ensemble pour les quartiers populaires",
+   "position": "Emplois jeunes, goûters et petits-déjeuners, classes de 12 élèves en éducation prioritaire, prépas, activités économiques, désenclavement, police de proximité et soutien aux quartiers touchés par le trafic.",
+   "mesures": [
+    "tondelier-les-ecologistes-495",
+    "tondelier-les-ecologistes-607",
+    "tondelier-les-ecologistes-608",
+    "tondelier-les-ecologistes-611",
+    "tondelier-les-ecologistes-612",
+    "tondelier-les-ecologistes-613",
+    "tondelier-les-ecologistes-795"
+   ]
+  },
+  {
+   "sujet": "ville",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Prépa-Talents, mentors et opérations de force",
+   "position": "Classes Prépa-Talents, Maisons des Mentors, Incubateurs des Cités et unités spécialisées blindées contre les mafias.",
+   "mesures": [
+    "becht-sans-etiquette-051",
+    "becht-sans-etiquette-071",
+    "becht-sans-etiquette-181",
+    "becht-sans-etiquette-278"
+   ]
+  },
+  {
+   "sujet": "ville",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Reconquérir les territoires perdus",
+   "position": "Plan global de reprise en main de la souveraineté intérieure : opérations de terrain, judiciaires, financières et administratives.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-280"
+   ]
+  },
+  {
+   "sujet": "ville",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Supprimer la politique de la ville",
+   "position": "Supprimer les dispositifs sans résultat démontré, dont la politique de la ville.",
+   "mesures": [
+    "retailleau-les-republicains-016"
+   ]
+  },
+  {
+   "sujet": "ville",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Supprimer la politique de la ville",
+   "position": "Fin de la politique de la Ville (8 Md€ par an).",
+   "mesures": [
+    "zemmour-reconquete-007"
+   ]
+  },
+  {
+   "sujet": "ville",
+   "candidat": "asselineau-upr",
+   "valeur": "Police de proximité et fonctionnaires d'État",
+   "position": "Police de proximité dans les quartiers et politique de quartiers appliquée par des fonctionnaires d'État contre le clientélisme.",
+   "mesures": [
+    "asselineau-upr-175",
+    "asselineau-upr-176"
+   ]
+  },
+  {
+   "sujet": "ville",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Supprimer la politique de la ville",
+   "position": "Supprimer la politique de la ville (8 Md€).",
+   "mesures": [
+    "collovati-le-peuple-francais-121"
+   ]
+  },
+  {
+   "sujet": "ville",
+   "candidat": "lassalle-resistons",
+   "valeur": "États généraux pour la banlieue",
+   "position": "Ouvrir des états généraux pour la banlieue et coconstruire la politique de la ville avec citoyens, élus et acteurs associatifs.",
+   "mesures": [
+    "lassalle-resistons-115"
+   ]
+  },
+  {
+   "sujet": "ville",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Emplois et structures de jeunesse dans les quartiers",
+   "position": "Reprise des emplois dans les quartiers et maintien et développement des missions locales, MJC et centres sociaux.",
+   "mesures": [
+    "tinland-republique-citoyenne-212",
+    "tinland-republique-citoyenne-382"
+   ]
+  },
+  {
+   "sujet": "ville",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Doubler les médiateurs sociaux",
+   "position": "Donner aux communes les crédits pour doubler le nombre de médiateurs sociaux dans les quartiers prioritaires, avec recrutement et formation continue renforcée des éducateurs spécialisés.",
+   "mesures": [
+    "villepin-la-france-humaniste-081"
+   ]
+  },
+  {
+   "sujet": "securite",
+   "candidat": "melenchon-lfi",
+   "valeur": "Police de proximité républicaine, polices municipales intégrées",
+   "position": "Intègre progressivement les polices municipales dans une police de proximité sans armes létales et relance les brigades de gendarmerie rurales.",
+   "mesures": [
+    "melenchon-lfi-1135",
+    "melenchon-lfi-839"
+   ]
+  },
+  {
+   "sujet": "securite",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Police de proximité",
+   "position": "Mettre en place une police de proximité dotée d'effectifs dédiés et formés.",
+   "mesures": [
+    "cazeneuve-la-convention-019"
+   ]
+  },
+  {
+   "sujet": "securite",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Police municipale de proximité et prévention",
+   "position": "Police municipale centrée sur proximité et prévention, et équipes mobiles de prévention avec médiation dans les quartiers.",
+   "mesures": [
+    "glucksmann-place-publique-ps-221",
+    "glucksmann-place-publique-ps-225"
+   ]
+  },
+  {
+   "sujet": "securite",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Police nationale de proximité",
+   "position": "Créer une police nationale de proximité et des commissariats de proximité en zones sensibles, avec contrôle non discriminatoire.",
+   "mesures": [
+    "tondelier-les-ecologistes-611",
+    "tondelier-les-ecologistes-692"
+   ]
+  },
+  {
+   "sujet": "securite",
+   "candidat": "attal-renaissance",
+   "valeur": "Casseurs payeurs",
+   "position": "Faire payer directement aux casseurs ce qu'ils ont détruit.",
+   "mesures": [
+    "attal-renaissance-180"
+   ]
+  },
+  {
+   "sujet": "securite",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Polices municipales renforcées",
+   "position": "Coordonner police, gendarmerie et polices municipales aux pouvoirs renforcés, dotation pour 10 000 policiers municipaux, police intercommunale des transports, sanctions renforcées et unités spécialisées contre la drogue.",
+   "mesures": [
+    "becht-sans-etiquette-147",
+    "becht-sans-etiquette-150",
+    "becht-sans-etiquette-151",
+    "becht-sans-etiquette-175",
+    "becht-sans-etiquette-177",
+    "becht-sans-etiquette-181",
+    "becht-sans-etiquette-231"
+   ]
+  },
+  {
+   "sujet": "securite",
+   "candidat": "philippe-horizons",
+   "valeur": "Polices municipales renforcées",
+   "position": "Plus de pouvoirs aux polices municipales (drones, vidéoprotection), sanctions des maires contre les incivilités et réserves communales de citoyens.",
+   "mesures": [
+    "philippe-horizons-001",
+    "philippe-horizons-004",
+    "philippe-horizons-234"
+   ]
+  },
+  {
+   "sujet": "securite",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Polices municipales renforcées",
+   "position": "Élargir le champ d'action des polices municipales, interopérables avec la police nationale, et état d'urgence ciblé contre le narcotrafic.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-272",
+    "dupont-aignan-debout-la-france-280",
+    "dupont-aignan-debout-la-france-281"
+   ]
+  },
+  {
+   "sujet": "securite",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Police territoriale décentralisée",
+   "position": "Armement facultatif des polices municipales, Secrétariat d'État à la Sécurité Intérieure, corps de police territoriale OPJ/APJ décentralisée et officiers du ministère public territoriaux.",
+   "mesures": [
+    "lisnard-nouvelle-energie-161",
+    "lisnard-nouvelle-energie-183",
+    "lisnard-nouvelle-energie-184",
+    "lisnard-nouvelle-energie-185"
+   ]
+  },
+  {
+   "sujet": "securite",
+   "candidat": "le-pen-rn",
+   "valeur": "Police municipale obligatoire",
+   "position": "Rendre obligatoire la police municipale dans les communes de plus de 10 000 habitants.",
+   "mesures": [
+    "le-pen-rn-025"
+   ]
+  },
+  {
+   "sujet": "securite",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Police de proximité",
+   "position": "Police de proximité visible et permanente en commissariats de proximité, forces spécialisées en appui et coordination avec justice, éducation et collectivités.",
+   "mesures": [
+    "philippot-les-patriotes-127",
+    "philippot-les-patriotes-133"
+   ]
+  },
+  {
+   "sujet": "securite",
+   "candidat": "asselineau-upr",
+   "valeur": "Police de proximité",
+   "position": "Remettre en place une police de proximité dans les quartiers.",
+   "mesures": [
+    "asselineau-upr-175"
+   ]
+  },
+  {
+   "sujet": "securite",
+   "candidat": "branco-les-ruches",
+   "valeur": "Municipaliser la police nationale",
+   "position": "Municipaliser la police nationale (hors PJ et maintien de l'ordre), un garde champêtre par commune, présence sur points fixes et formation allongée avec écoles départementales.",
+   "mesures": [
+    "branco-les-ruches-184",
+    "branco-les-ruches-187",
+    "branco-les-ruches-188",
+    "branco-les-ruches-189"
+   ]
+  },
+  {
+   "sujet": "securite",
+   "candidat": "lassalle-resistons",
+   "valeur": "Bureaux de police et réserve communale",
+   "position": "2 000 bureaux de police et gendarmerie ouverts sur de larges horaires et Unité de Réserve Communale de Sûreté.",
+   "mesures": [
+    "lassalle-resistons-124",
+    "lassalle-resistons-130"
+   ]
+  },
+  {
+   "sujet": "securite",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Commissariats là où nécessaire",
+   "position": "Ouvrir des commissariats dans les villes ou villages qui en auront besoin.",
+   "mesures": [
+    "legendre-a-nous-maintenant-059"
+   ]
+  },
+  {
+   "sujet": "securite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Polices municipales renforcées par contrats locaux",
+   "position": "Renforcer les polices municipales par des contrats locaux pluriannuels État-collectivités, avec de nouvelles compétences de police judiciaire si les maires le souhaitent, et rendre obligatoire un Contrat local de sécurité. Créer environ 75 brigades spécialisées (1 000 fonctionnaires) contre le narcotrafic.",
+   "mesures": [
+    "villepin-la-france-humaniste-040",
+    "villepin-la-france-humaniste-078",
+    "villepin-la-france-humaniste-071"
+   ]
+  },
+  {
+   "sujet": "justice",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Rapprocher la justice des citoyens",
+   "position": "Rapprocher la justice des citoyens, confrontés à des délais inacceptables et à un accès difficile.",
+   "mesures": [
+    "cazeneuve-la-convention-046"
+   ]
+  },
+  {
+   "sujet": "justice",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Justice de proximité et maisons du droit doublées",
+   "position": "Traiter localement délits mineurs (médiation, TIG, sanctions pédagogiques) et doubler les Maisons du droit et de la justice.",
+   "mesures": [
+    "glucksmann-place-publique-ps-233",
+    "glucksmann-place-publique-ps-234"
+   ]
+  },
+  {
+   "sujet": "justice",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Accès au droit simplifié, points en zones isolées",
+   "position": "Regrouper centres départementaux et Maisons du droit et créer de nouveaux points d'accès en zones isolées.",
+   "mesures": [
+    "tondelier-les-ecologistes-719"
+   ]
+  },
+  {
+   "sujet": "justice",
+   "candidat": "attal-renaissance",
+   "valeur": "Prisons par loi d'exception, incitations aux communes",
+   "position": "Construire de nouvelles places de prison par une loi d'exception avec opération d'intérêt national, et accorder des incitations renforcées aux communes qui accueillent une prison.",
+   "mesures": [
+    "attal-renaissance-217",
+    "attal-renaissance-218"
+   ]
+  },
+  {
+   "sujet": "justice",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Audiences délocalisées",
+   "position": "Multiplier les audiences délocalisées plutôt que fermer les petits tribunaux.",
+   "mesures": [
+    "becht-sans-etiquette-169"
+   ]
+  },
+  {
+   "sujet": "justice",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Simplification et partenariats avec les collectivités",
+   "position": "Simplifier procédures, publier les statistiques par tribunal et partenariats avec collectivités pour les petites peines.",
+   "mesures": [
+    "lisnard-nouvelle-energie-188"
+   ]
+  },
+  {
+   "sujet": "justice",
+   "candidat": "branco-les-ruches",
+   "valeur": "Justice de proximité type Kobān, maires juges",
+   "position": "Justice de proximité sur le modèle des Kobān avec nouvelle carte judiciaire et fonctions juridictionnelles déléguées aux maires.",
+   "mesures": [
+    "branco-les-ruches-116",
+    "branco-les-ruches-141"
+   ]
+  },
+  {
+   "sujet": "justice",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Rénover les antennes de justice",
+   "position": "Plan de rénovation des antennes de justice avec budget conséquent.",
+   "mesures": [
+    "tinland-republique-citoyenne-223"
+   ]
+  },
+  {
+   "sujet": "justice",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Audiences délocalisées contre le narcotrafic",
+   "position": "Créer des dispositifs policiers et judiciaires spéciaux pour les territoires touchés par le narcotrafic : environ 75 brigades (1 000 fonctionnaires) et audiences délocalisées de comparution immédiate.",
+   "mesures": [
+    "villepin-la-france-humaniste-071"
+   ]
+  },
+  {
+   "sujet": "commerce",
+   "candidat": "melenchon-lfi",
+   "valeur": "Aides aux commerces de village, GMS encadrées",
+   "position": "Aides à l'installation et subventions, prérogatives CDAC renforcées, commerces ambulants et multiservices, GMS soumises au ZAN et soutien à l'ESS.",
+   "mesures": [
+    "melenchon-lfi-1143",
+    "melenchon-lfi-1144",
+    "melenchon-lfi-1145",
+    "melenchon-lfi-1148"
+   ]
+  },
+  {
+   "sujet": "commerce",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Interdire les nouvelles méga-surfaces",
+   "position": "Interdire les nouvelles méga-surfaces, multiplier épiceries coopératives et soutenir le commerce de proximité rural.",
+   "mesures": [
+    "glucksmann-place-publique-ps-066",
+    "glucksmann-place-publique-ps-136",
+    "glucksmann-place-publique-ps-141"
+   ]
+  },
+  {
+   "sujet": "commerce",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Foncier commercial public et soutien aux multiservices",
+   "position": "Acquisition publique du foncier commercial, préservation des cafés via extension de la Tascom, états généraux des espaces ruraux et commerces multiservices.",
+   "mesures": [
+    "tondelier-les-ecologistes-097",
+    "tondelier-les-ecologistes-473",
+    "tondelier-les-ecologistes-620"
+   ]
+  },
+  {
+   "sujet": "commerce",
+   "candidat": "philippe-horizons",
+   "valeur": "Centres-villes et centres-bourgs accessibles",
+   "position": "Rendre accessibles les centres-villes et centres-bourgs avec le soutien des collectivités, chaque bassin de vie décidant d'un plan d'action (cheminements, transports, commerces, santé, services publics, logement).",
+   "mesures": [
+    "philippe-horizons-262"
+   ]
+  },
+  {
+   "sujet": "commerce",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Autorisation des grandes surfaces, TASCOM accrue",
+   "position": "Augmenter la TASCOM au profit d'un fonds pour commerces ruraux et rétablir l'autorisation au-dessus de 1 000 m².",
+   "mesures": [
+    "dupont-aignan-debout-la-france-116",
+    "dupont-aignan-debout-la-france-117"
+   ]
+  },
+  {
+   "sujet": "commerce",
+   "candidat": "asselineau-upr",
+   "valeur": "Moratoire sur les zones commerciales périphériques",
+   "position": "Moratoire de 5 ans sur les zones commerciales en périphérie des villes de moins de 30 000 habitants.",
+   "mesures": [
+    "asselineau-upr-110"
+   ]
+  },
+  {
+   "sujet": "commerce",
+   "candidat": "branco-les-ruches",
+   "valeur": "Interdire les ZAC, numerus clausus sur les franchises",
+   "position": "Interdire les ZAC, surtaxer la distribution à bas coût, numerus clausus sur les franchises et assouplir les licences de débit dans les petites communes.",
+   "mesures": [
+    "branco-les-ruches-345",
+    "branco-les-ruches-350"
+   ]
+  },
+  {
+   "sujet": "commerce",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Petites surfaces alimentaires et AMAP",
+   "position": "Favoriser les petites surfaces d'alimentation et AMAP en circuits courts.",
+   "mesures": [
+    "markovic-parti-animaliste-035"
+   ]
+  },
+  {
+   "sujet": "commerce",
+   "candidat": "rohou-mei",
+   "valeur": "Stopper les centres commerciaux périphériques",
+   "position": "Mettre un terme au développement des centres commerciaux périphériques.",
+   "mesures": [
+    "rohou-mei-032"
+   ]
+  },
+  {
+   "sujet": "commerce",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Plan 10 000 cafés des territoires",
+   "position": "Politique des cafés ruraux : dotations communales multiservices dans les communes de moins de 3 500 habitants, plan 10 000 cafés des territoires et plus de 1 000 nouveaux cafés sur cinq ans, avec la foncière publique.",
+   "mesures": [
+    "villepin-la-france-humaniste-209"
+   ]
+  },
+  {
+   "sujet": "industrie",
+   "candidat": "melenchon-lfi",
+   "valeur": "Plan de reconstruction industrielle",
+   "position": "Plan de reconstruction industrielle contre la dépendance dans les secteurs stratégiques (semi-conducteurs, médicaments).",
+   "mesures": [
+    "melenchon-lfi-096"
+   ]
+  },
+  {
+   "sujet": "industrie",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Territoires productifs et financements innovants",
+   "position": "Développer des territoires productifs (écoles de métiers, recherche appliquée, zones d'activité décarbonées) et créer des financements innovants associant les collectivités pour la reconquête industrielle.",
+   "mesures": [
+    "cazeneuve-la-convention-068",
+    "cazeneuve-la-convention-069"
+   ]
+  },
+  {
+   "sujet": "industrie",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Reconversion des friches et relocalisation",
+   "position": "Relocaliser l'activité avec reconversion de centaines de milliers d'hectares de friches et soutien aux communes rurales.",
+   "mesures": [
+    "glucksmann-place-publique-ps-065"
+   ]
+  },
+  {
+   "sujet": "industrie",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Sites clés en main sur friches",
+   "position": "Finance des sites industriels clés en main (0,6 Md€, jusqu'à 1 500 ha) en priorité sur friches et installe les industries en coordination avec les élus.",
+   "mesures": [
+    "mikolajczak-equinoxe-107",
+    "mikolajczak-equinoxe-160"
+   ]
+  },
+  {
+   "sujet": "industrie",
+   "candidat": "roussel-pcf",
+   "valeur": "Pacte national de nouvelle industrialisation",
+   "position": "Pacte national pour une industrialisation sous contrôle public et démocratique, décarbonée sans casse sociale.",
+   "mesures": [
+    "roussel-pcf-096"
+   ]
+  },
+  {
+   "sujet": "industrie",
+   "candidat": "ruffin-debout",
+   "valeur": "État finançant les surcoûts de friches",
+   "position": "État prenant en charge 100 % des surcoûts de remobilisation des friches (environ 1 Md€ par an) et encadrement des gros data centers.",
+   "mesures": [
+    "ruffin-debout-305",
+    "ruffin-debout-416",
+    "ruffin-debout-442"
+   ]
+  },
+  {
+   "sujet": "industrie",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Planification industrielle écologique, friches",
+   "position": "Diagnostic des ressources avant implantation, plan de remise en état des friches, Grenelle de l'industrie avec loi de programmation et plan de désintoxication des bassins industriels.",
+   "mesures": [
+    "tondelier-les-ecologistes-094",
+    "tondelier-les-ecologistes-234",
+    "tondelier-les-ecologistes-395"
+   ]
+  },
+  {
+   "sujet": "industrie",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Libérer du foncier pour les usines",
+   "position": "Libérer des terrains non agricoles pour de nouvelles usines, avec l'esprit de dérogation de Notre-Dame.",
+   "mesures": [
+    "becht-sans-etiquette-026"
+   ]
+  },
+  {
+   "sujet": "industrie",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Maillage d'industries de transformation",
+   "position": "Maillage territorial d'industries de première et deuxième transformation (meuneries, conserveries, laiteries, scieries).",
+   "mesures": [
+    "lisnard-nouvelle-energie-067"
+   ]
+  },
+  {
+   "sujet": "industrie",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Foncier industriel, friches et fonds régional",
+   "position": "Fonds France Production de 600 M€ par an piloté par les régions, extensions de sites facilitées, registre national des friches sous les préfets, sociétés foncières publiques et 1 000 ha disponibles.",
+   "mesures": [
+    "retailleau-les-republicains-144",
+    "retailleau-les-republicains-146",
+    "retailleau-les-republicains-147",
+    "retailleau-les-republicains-371",
+    "retailleau-les-republicains-538",
+    "retailleau-les-republicains-613",
+    "retailleau-les-republicains-705"
+   ]
+  },
+  {
+   "sujet": "industrie",
+   "candidat": "branco-les-ruches",
+   "valeur": "Silicon Valley française par la commande publique",
+   "position": "Créer une Silicon Valley française à Toulouse et en Lorraine par la commande publique.",
+   "mesures": [
+    "branco-les-ruches-404"
+   ]
+  },
+  {
+   "sujet": "industrie",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "État des lieux économique par territoire",
+   "position": "Dresser l'état des lieux des secteurs économiques et industriels de chaque territoire pour les favoriser.",
+   "mesures": [
+    "collovati-le-peuple-francais-073"
+   ]
+  },
+  {
+   "sujet": "industrie",
+   "candidat": "lassalle-resistons",
+   "valeur": "Transformation au plus près des territoires",
+   "position": "Doter les filières d'outils de première et deuxième transformation près des territoires de production.",
+   "mesures": [
+    "lassalle-resistons-085"
+   ]
+  },
+  {
+   "sujet": "industrie",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Redonner vie aux sites industriels éloignés",
+   "position": "Redonner vie à des sites industriels éloignés des villes avec les pouvoirs publics.",
+   "mesures": [
+    "legendre-a-nous-maintenant-025"
+   ]
+  },
+  {
+   "sujet": "industrie",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Foncières publiques régionales et Fonds France",
+   "position": "Créer des foncières publiques régionales de 10 milliards d'euros pour acheter des terrains industriels pré-autorisés en bail emphytéotique, orienter le Fonds France vers la réindustrialisation et créer des contrats territoriaux par les compétences dans 100 territoires pilotes.",
+   "mesures": [
+    "villepin-la-france-humaniste-303",
+    "villepin-la-france-humaniste-304",
+    "villepin-la-france-humaniste-305"
+   ]
+  },
+  {
+   "sujet": "entreprises",
+   "candidat": "melenchon-lfi",
+   "valeur": "Critères de localisation et aides locales",
+   "position": "Critères de localisation pour commande publique et aides, marchés publics réservés aux productions locales, aides à l'installation, structures publiques, espaces partagés et filières écologiques.",
+   "mesures": [
+    "melenchon-lfi-1146",
+    "melenchon-lfi-1147",
+    "melenchon-lfi-1152",
+    "melenchon-lfi-121",
+    "melenchon-lfi-284",
+    "melenchon-lfi-291"
+   ]
+  },
+  {
+   "sujet": "entreprises",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Territoires productifs et financements innovants",
+   "position": "Développer des territoires productifs (écoles de métiers, recherche appliquée, zones d'activité décarbonées) et créer des financements innovants associant les collectivités pour la reconquête industrielle.",
+   "mesures": [
+    "cazeneuve-la-convention-068",
+    "cazeneuve-la-convention-069"
+   ]
+  },
+  {
+   "sujet": "entreprises",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Fonds régionaux et emploi territorial",
+   "position": "Fonds régionaux pour entrer au capital d'entreprises clés, généralisation de Territoires zéro chômeur et comités locaux pour l'emploi.",
+   "mesures": [
+    "glucksmann-place-publique-ps-016",
+    "glucksmann-place-publique-ps-143",
+    "glucksmann-place-publique-ps-145"
+   ]
+  },
+  {
+   "sujet": "entreprises",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Accès des PME locales à la commande publique",
+   "position": "Faciliter l'accès des PME locales à la commande publique : simplification, garanties Bpifrance et légumeries centrales.",
+   "mesures": [
+    "mikolajczak-equinoxe-158"
+   ]
+  },
+  {
+   "sujet": "entreprises",
+   "candidat": "roussel-pcf",
+   "valeur": "Préemption, fonds territoriaux et crédit à taux 0",
+   "position": "Droit de préemption des salariés et collectivités, crédit bonifié à taux 0, fonds territoriaux, entreprise de territoire et solutions coopératives.",
+   "mesures": [
+    "roussel-pcf-098",
+    "roussel-pcf-351",
+    "roussel-pcf-356",
+    "roussel-pcf-357",
+    "roussel-pcf-362"
+   ]
+  },
+  {
+   "sujet": "entreprises",
+   "candidat": "ruffin-debout",
+   "valeur": "Aides conditionnées à l'emploi territorial",
+   "position": "Aides publiques centrées sur PME et ETI industrielles, conditionnées à l'impact mesurable sur l'emploi national et territorial.",
+   "mesures": [
+    "ruffin-debout-302"
+   ]
+  },
+  {
+   "sujet": "entreprises",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Réinvestissement bancaire local et préemption",
+   "position": "Community Reinvestment Act français puis européen et droit de préemption sur machines-outils en cas de fermeture d'usine.",
+   "mesures": [
+    "tondelier-les-ecologistes-208",
+    "tondelier-les-ecologistes-236"
+   ]
+  },
+  {
+   "sujet": "entreprises",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Fonds de relocalisation et incitations fiscales",
+   "position": "Fonds de relocalisation de 4 Md€ par an via la CDC, fonds pour territoires oubliés avec incitations fiscales (plus de 7 Md€ par an pour la ruralité) et primes d'aménagement du territoire.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-008",
+    "dupont-aignan-debout-la-france-078",
+    "dupont-aignan-debout-la-france-471"
+   ]
+  },
+  {
+   "sujet": "entreprises",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Commande publique valorisant qualité et approvisionnement",
+   "position": "Acheteurs publics incités à valoriser fraîcheur, saisonnalité et traçabilité sans clause d'origine illégale, et délit de favoritisme limité aux fraudes intentionnelles.",
+   "mesures": [
+    "retailleau-les-republicains-214",
+    "retailleau-les-republicains-215",
+    "retailleau-les-republicains-601"
+   ]
+  },
+  {
+   "sujet": "entreprises",
+   "candidat": "le-pen-rn",
+   "valeur": "Priorité nationale dans la commande publique",
+   "position": "Intégrer la priorité nationale aux marchés publics (localisation de l'activité) et supprimer la C3S (4,8 Md€) dans les zones de revitalisation.",
+   "mesures": [
+    "le-pen-rn-093",
+    "le-pen-rn-123"
+   ]
+  },
+  {
+   "sujet": "entreprises",
+   "candidat": "branco-les-ruches",
+   "valeur": "75 % des appels d'offres aux entreprises nationales",
+   "position": "Réserver au moins 75 % des appels d'offres de l'État et collectivités aux entreprises nationales et créer des Maisons de l'Artisanat et du Commerce.",
+   "mesures": [
+    "branco-les-ruches-355",
+    "branco-les-ruches-375"
+   ]
+  },
+  {
+   "sujet": "entreprises",
+   "candidat": "lassalle-resistons",
+   "valeur": "Zones franches rurales, priorité aux PME",
+   "position": "Zones franches (exonération de taxe foncière et d'IS) dans les communes de moins de 15 000 habitants et priorité aux PME dans les appels d'offres locaux.",
+   "mesures": [
+    "lassalle-resistons-065",
+    "lassalle-resistons-067"
+   ]
+  },
+  {
+   "sujet": "entreprises",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "CCI en première ligne",
+   "position": "Chambres de commerce régionales en première ligne pour conseiller les entreprises en difficulté.",
+   "mesures": [
+    "legendre-a-nous-maintenant-038"
+   ]
+  },
+  {
+   "sujet": "entreprises",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Contrats de partenariat avec les agriculteurs",
+   "position": "Contrats entre collectivités, État et agriculteurs végétaux garantissant des débouchés en commande publique à un prix plancher.",
+   "mesures": [
+    "markovic-parti-animaliste-537"
+   ]
+  },
+  {
+   "sujet": "entreprises",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Fonds France, foncières régionales et contrats territoriaux",
+   "position": "Créer des foncières publiques régionales (10 milliards d'euros), orienter le Fonds France vers la réindustrialisation avec des antennes régionales, et créer des contrats territoriaux dans 100 territoires pilotes. Créer des dotations pour les acteurs de la transition et promouvoir la responsabilité territoriale des entreprises.",
+   "mesures": [
+    "villepin-la-france-humaniste-303",
+    "villepin-la-france-humaniste-304",
+    "villepin-la-france-humaniste-305",
+    "villepin-la-france-humaniste-300",
+    "villepin-la-france-humaniste-311"
+   ]
+  },
+  {
+   "sujet": "agri",
+   "candidat": "melenchon-lfi",
+   "valeur": "Réforme agraire et circuits courts",
+   "position": "Réforme agraire avec préemption pour l'installation, circuits courts et transformation de proximité, marchés ruraux et forêts sanctuarisées.",
+   "mesures": [
+    "melenchon-lfi-1120",
+    "melenchon-lfi-1149",
+    "melenchon-lfi-1150",
+    "melenchon-lfi-1151",
+    "melenchon-lfi-203"
+   ]
+  },
+  {
+   "sujet": "agri",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Accès au foncier et transmission",
+   "position": "Faciliter l'accès au foncier, soutenir la transmission des exploitations et créer des Projets Bois Territoriaux.",
+   "mesures": [
+    "glucksmann-place-publique-ps-106",
+    "glucksmann-place-publique-ps-107",
+    "glucksmann-place-publique-ps-120"
+   ]
+  },
+  {
+   "sujet": "agri",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Soutien aux politiques alimentaires locales",
+   "position": "Maintien conditionnel du FEADER des régions (0,1 Md€), sécurité sociale de l'alimentation expérimentale et soutien aux collectivités (foncier, fermes, transformation).",
+   "mesures": [
+    "mikolajczak-equinoxe-080",
+    "mikolajczak-equinoxe-211",
+    "mikolajczak-equinoxe-212"
+   ]
+  },
+  {
+   "sujet": "agri",
+   "candidat": "roussel-pcf",
+   "valeur": "Planification alimentaire territoriale",
+   "position": "Planification alimentaire fondée sur les circuits courts, de la collecte à la distribution, incluant les consommateurs.",
+   "mesures": [
+    "roussel-pcf-112"
+   ]
+  },
+  {
+   "sujet": "agri",
+   "candidat": "ruffin-debout",
+   "valeur": "Installer plus de paysans, cantines durables",
+   "position": "Installer plus de paysans qu'il n'en part, accès à la terre aux exploitants plutôt qu'à l'agrandissement et 80 % de produits durables en cantines.",
+   "mesures": [
+    "ruffin-debout-118",
+    "ruffin-debout-119",
+    "ruffin-debout-291"
+   ]
+  },
+  {
+   "sujet": "agri",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Démocratie alimentaire et pastoralisme",
+   "position": "Projets alimentaires territoriaux avec fonds d'innovation alimentaire et soutien aux systèmes pastoraux extensifs.",
+   "mesures": [
+    "tondelier-les-ecologistes-105",
+    "tondelier-les-ecologistes-118"
+   ]
+  },
+  {
+   "sujet": "agri",
+   "candidat": "philippe-horizons",
+   "valeur": "100 territoires de souveraineté alimentaire",
+   "position": "Créer 100 territoires de souveraineté alimentaire.",
+   "mesures": [
+    "philippe-horizons-157"
+   ]
+  },
+  {
+   "sujet": "agri",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Rémunérer les services des agriculteurs en zones difficiles",
+   "position": "Rémunérer les services rendus par les agriculteurs des zones à handicap naturel (haies, pratiques traditionnelles).",
+   "mesures": [
+    "dupont-aignan-debout-la-france-316"
+   ]
+  },
+  {
+   "sujet": "agri",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Transformation locale et filières bois-biomasse",
+   "position": "Circuits courts et transformation locale, filières biomasse, bois et fibres, avec industries de 1re et 2e transformation partout.",
+   "mesures": [
+    "lisnard-nouvelle-energie-067",
+    "lisnard-nouvelle-energie-084"
+   ]
+  },
+  {
+   "sujet": "agri",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Dissociation foncier-outil, collectivités co-investisseurs",
+   "position": "Dissociation foncier/outil de production via SAFER et bail rural, collectivités co-investisseurs sans gestion, revenus complémentaires et commande publique valorisant qualité et traçabilité.",
+   "mesures": [
+    "retailleau-les-republicains-195",
+    "retailleau-les-republicains-196",
+    "retailleau-les-republicains-214",
+    "retailleau-les-republicains-233",
+    "retailleau-les-republicains-601"
+   ]
+  },
+  {
+   "sujet": "agri",
+   "candidat": "branco-les-ruches",
+   "valeur": "Contrôle étatique du foncier agricole",
+   "position": "PAC sortie du cadre communautaire, fin de la gestion régionale du 2e pilier, suppression des SAFER et GAEC, contrôle étatique des transactions foncières agricoles.",
+   "mesures": [
+    "branco-les-ruches-569",
+    "branco-les-ruches-585",
+    "branco-les-ruches-594"
+   ]
+  },
+  {
+   "sujet": "agri",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Souveraineté alimentaire",
+   "position": "Pas d'importation de denrées produites sur le territoire.",
+   "mesures": [
+    "collovati-le-peuple-francais-090"
+   ]
+  },
+  {
+   "sujet": "agri",
+   "candidat": "lassalle-resistons",
+   "valeur": "Préemption SAFER et filières locales",
+   "position": "Transformation près des territoires, prérogatives de préemption de la SAFER renforcées et projets alimentaires territoriaux pour cantines.",
+   "mesures": [
+    "lassalle-resistons-085",
+    "lassalle-resistons-092",
+    "lassalle-resistons-094"
+   ]
+  },
+  {
+   "sujet": "agri",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Circuits courts végétaux et contrats de débouchés",
+   "position": "Petites surfaces et AMAP en circuits courts, chaînes d'approvisionnement courtes, plan des parcelles à risque et contrats garantissant débouchés à prix plancher.",
+   "mesures": [
+    "markovic-parti-animaliste-035",
+    "markovic-parti-animaliste-236",
+    "markovic-parti-animaliste-506",
+    "markovic-parti-animaliste-537"
+   ]
+  },
+  {
+   "sujet": "agri",
+   "candidat": "rohou-mei",
+   "valeur": "Agriculture de proximité et terres protégées",
+   "position": "Intangibilité des terres agricoles dans les documents d'urbanisme, maraîchage périurbain et circuits courts.",
+   "mesures": [
+    "rohou-mei-012",
+    "rohou-mei-015",
+    "rohou-mei-083"
+   ]
+  },
+  {
+   "sujet": "agri",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Protéger les terres agricoles, développer les AMAP",
+   "position": "Fin des expropriations de terres agricoles pour projets incohérents, développement des AMAP et sensibilisation des collectivités.",
+   "mesures": [
+    "tinland-republique-citoyenne-005",
+    "tinland-republique-citoyenne-012",
+    "tinland-republique-citoyenne-013"
+   ]
+  },
+  {
+   "sujet": "agri",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Statut d'exploitations familiales",
+   "position": "Créer un statut d'exploitations familiales pour maintenir 400 000 exploitations à la fin du quinquennat, avec services environnementaux rémunérés, foncière publique, avantages successoraux, circuit court en commande publique et revenu minimum annuel. Créer des filières de reconversion vers le monde rural et agricole dans les établissements métropolitains.",
+   "mesures": [
+    "villepin-la-france-humaniste-294",
+    "villepin-la-france-humaniste-301"
+   ]
+  },
+  {
+   "sujet": "eau",
+   "candidat": "melenchon-lfi",
+   "valeur": "Régies publiques et rénovation des réseaux",
+   "position": "Rénover tous les réseaux d'eau et d'assainissement, gestion 100 % publique par régies avec voix aux habitants et salariés, fin des coupures et fontaines publiques.",
+   "mesures": [
+    "melenchon-lfi-125",
+    "melenchon-lfi-492",
+    "melenchon-lfi-494"
+   ]
+  },
+  {
+   "sujet": "eau",
+   "candidat": "batho-generation-ecologie",
+   "valeur": "Plan d'urgence et conseils citoyens de l'eau",
+   "position": "Plan d'urgence pour retenir l'eau et agir à la source des pollutions, avec conseils citoyens de l'eau.",
+   "mesures": [
+    "batho-generation-ecologie-011"
+   ]
+  },
+  {
+   "sujet": "eau",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Tarification sociale de l'eau",
+   "position": "Tarification sociale via les collectivités, aides automatiques si la facture dépasse 3 % des revenus.",
+   "mesures": [
+    "glucksmann-place-publique-ps-126"
+   ]
+  },
+  {
+   "sujet": "eau",
+   "candidat": "ruffin-debout",
+   "valeur": "Parlements de l'eau et péréquation amont-aval",
+   "position": "Respecter et étendre les commissions locales de l'eau avec citoyens tirés au sort, et fonds de péréquation amont-aval sur la GEMAPI.",
+   "mesures": [
+    "ruffin-debout-152",
+    "ruffin-debout-538"
+   ]
+  },
+  {
+   "sujet": "eau",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Régies publiques et droit à l'eau",
+   "position": "Régies publiques imposées, gratuité des premiers mètres cubes, tarification progressive, protection des captages, rénovation des canalisations et préservation de la ressource.",
+   "mesures": [
+    "tondelier-les-ecologistes-081",
+    "tondelier-les-ecologistes-085",
+    "tondelier-les-ecologistes-086",
+    "tondelier-les-ecologistes-087",
+    "tondelier-les-ecologistes-463"
+   ]
+  },
+  {
+   "sujet": "eau",
+   "candidat": "attal-renaissance",
+   "valeur": "Plan de réparation des fuites",
+   "position": "Plan massif de réparation des fuites, en commençant par les 500 réseaux les plus vétustes, pour économiser 1 000 milliards de litres par an d'ici 2035.",
+   "mesures": [
+    "attal-renaissance-170"
+   ]
+  },
+  {
+   "sujet": "eau",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Annuler le transfert de l'eau aux intercommunalités",
+   "position": "Revoir la loi NOTRe et annuler le transfert obligatoire de la compétence eau aux intercommunalités.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-105"
+   ]
+  },
+  {
+   "sujet": "eau",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Planification de l'eau par bassin, gouvernance rééquilibrée",
+   "position": "Remplacer les PTGE par une planification opposable par bassin intégrant l'agriculture et rééquilibrer la gouvernance des agences de l'eau.",
+   "mesures": [
+    "retailleau-les-republicains-184",
+    "retailleau-les-republicains-185"
+   ]
+  },
+  {
+   "sujet": "eau",
+   "candidat": "le-pen-rn",
+   "valeur": "Rénovation du réseau de distribution",
+   "position": "Plan de rénovation du réseau de distribution pour réduire les pertes et améliorer la qualité.",
+   "mesures": [
+    "le-pen-rn-042"
+   ]
+  },
+  {
+   "sujet": "enr",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Plan massif d'EnR avec les régions",
+   "position": "Plan d'investissement pluriannuel dans toutes les EnR, contrat avec les régions pour au moins doubler les capacités d'ici 2035, centrales villageoises et autoconsommation.",
+   "mesures": [
+    "glucksmann-place-publique-ps-039",
+    "glucksmann-place-publique-ps-136",
+    "glucksmann-place-publique-ps-350",
+    "glucksmann-place-publique-ps-351"
+   ]
+  },
+  {
+   "sujet": "enr",
+   "candidat": "ruffin-debout",
+   "valeur": "EnR locales et éolien avec rôle accru des collectivités",
+   "position": "Projets locaux d'EnR portés par collectivités et régies avec EDF et poursuite de l'éolien avec gouvernance et retombées accrues.",
+   "mesures": [
+    "ruffin-debout-192",
+    "ruffin-debout-202"
+   ]
+  },
+  {
+   "sujet": "enr",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Communautés énergétiques et réseaux de chaleur",
+   "position": "10 000 communautés énergétiques renouvelables et extension des réseaux de chaleur et de froid avec le fonds chaleur.",
+   "mesures": [
+    "tondelier-les-ecologistes-011",
+    "tondelier-les-ecologistes-012"
+   ]
+  },
+  {
+   "sujet": "enr",
+   "candidat": "philippe-horizons",
+   "valeur": "Géothermie, biométhane et réseaux de froid",
+   "position": "Plan des énergies de la Terre (géothermie, biométhane) avec collectivités et agriculteurs et investissement dans les réseaux de froid.",
+   "mesures": [
+    "philippe-horizons-226",
+    "philippe-horizons-240"
+   ]
+  },
+  {
+   "sujet": "enr",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Stopper l'éolien",
+   "position": "Stopper les projets éoliens (9 Md€ en 2025) et réutiliser la chaleur des centres de données pour le chauffage urbain.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-127",
+    "dupont-aignan-debout-la-france-204"
+   ]
+  },
+  {
+   "sujet": "enr",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Filières biomasse, bois, fibres, énergie",
+   "position": "Développer les filières biomasse, bois, fibres et énergie.",
+   "mesures": [
+    "lisnard-nouvelle-energie-084"
+   ]
+  },
+  {
+   "sujet": "enr",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Hydroélectricité modernisée",
+   "position": "Moderniser l'hydroélectricité existante (26 GW, +4 GW possibles) et remettre à l'étude la STEP de Redenat (1 100 MW).",
+   "mesures": [
+    "retailleau-les-republicains-239",
+    "retailleau-les-republicains-240"
+   ]
+  },
+  {
+   "sujet": "enr",
+   "candidat": "lassalle-resistons",
+   "valeur": "Stopper l'éolien sauf accord des maires",
+   "position": "Interdire les projets éoliens non validés par les maires après consultation des habitants.",
+   "mesures": [
+    "lassalle-resistons-018"
+   ]
+  },
+  {
+   "sujet": "enr",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Référendum local sur éoliennes et antennes",
+   "position": "Référendum local pour éoliennes ou antennes à 5 km des habitations, avec possibilité d'opposition des maires.",
+   "mesures": [
+    "markovic-parti-animaliste-495"
+   ]
+  },
+  {
+   "sujet": "enr",
+   "candidat": "rohou-mei",
+   "valeur": "Encadrer strictement l'éolien industriel",
+   "position": "Éolien industriel encadré (pas en milieux naturels, mâts de 60 m, distance de 10 fois la hauteur) et autonomisation énergétique des petites communautés.",
+   "mesures": [
+    "rohou-mei-035",
+    "rohou-mei-037"
+   ]
+  },
+  {
+   "sujet": "enr",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Versement territorial aux riverains des grands équipements",
+   "position": "Créer un versement territorial rémunérant les résidents des communes d'accueil des grands équipements (énergie, calcul) par une baisse de facture ou des services gratuits.",
+   "mesures": [
+    "villepin-la-france-humaniste-325"
+   ]
+  },
+  {
+   "sujet": "climat",
+   "candidat": "melenchon-lfi",
+   "valeur": "Désimperméabiliser et créer des îlots de fraîcheur",
+   "position": "Adapter zones habitées et cultivées : désimperméabilisation, îlots et corridors de fraîcheur.",
+   "mesures": [
+    "melenchon-lfi-875"
+   ]
+  },
+  {
+   "sujet": "climat",
+   "candidat": "batho-generation-ecologie",
+   "valeur": "Adaptation et embellissement",
+   "position": "Concevoir les travaux de mise en sécurité climatique comme un plan d'embellissement avec solutions low-tech et bio-sourcées.",
+   "mesures": [
+    "batho-generation-ecologie-001"
+   ]
+  },
+  {
+   "sujet": "climat",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Désimperméabiliser et créer des îlots de fraîcheur",
+   "position": "Plan École-Climat-Solidarité sur dix ans (cours désimperméabilisées en îlots de fraîcheur ouverts au quartier), grands travaux de la majorité, et DATAR du climat auprès du Premier ministre cartographiant les vulnérabilités de chaque région.",
+   "mesures": [
+    "cazeneuve-la-convention-079",
+    "cazeneuve-la-convention-081",
+    "cazeneuve-la-convention-082"
+   ]
+  },
+  {
+   "sujet": "climat",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Plan national d'accès à la fraîcheur",
+   "position": "Plan avec les collectivités garantissant la fraîcheur en été (ombrage, refuges, toitures fraîches, piscines gratuites), dès les cent premiers jours.",
+   "mesures": [
+    "glucksmann-place-publique-ps-373"
+   ]
+  },
+  {
+   "sujet": "climat",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Adapter écoles et mairies aux canicules",
+   "position": "Programme de 2 Md€ en 2027 pour bâtiments scolaires et mairies (brasseurs d'air, protections solaires, végétalisation, fontaines) et ombrières (0,29 Md€) dans 61 agglomérations.",
+   "mesures": [
+    "mikolajczak-equinoxe-089",
+    "mikolajczak-equinoxe-091"
+   ]
+  },
+  {
+   "sujet": "climat",
+   "candidat": "ruffin-debout",
+   "valeur": "Dotation écologique, sanctuaires de fraîcheur, prévention des risques",
+   "position": "Dotation « reconstruction écologique » de 1,5 Md€ par an, sanctuaires de fraîcheur, chantiers participatifs de végétalisation et prévention des risques par l'aménagement.",
+   "mesures": [
+    "ruffin-debout-172",
+    "ruffin-debout-224",
+    "ruffin-debout-228",
+    "ruffin-debout-229"
+   ]
+  },
+  {
+   "sujet": "climat",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Révision des PPR, végétalisation des écoles",
+   "position": "Réviser les PPR sur trajectoire +4°C avec interdiction de construire en zones exposées, accompagner les territoires montagnards et végétaliser les écoles avec le Fonds Vert.",
+   "mesures": [
+    "tondelier-les-ecologistes-042",
+    "tondelier-les-ecologistes-045",
+    "tondelier-les-ecologistes-294"
+   ]
+  },
+  {
+   "sujet": "climat",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Plan national de 30 Md€",
+   "position": "Plan de 30 Md€ : digues, bassins, aqueducs, rafraîchissement urbain, climatisation des hôpitaux, EHPAD et écoles et moyens contre les feux de forêt.",
+   "mesures": [
+    "becht-sans-etiquette-257"
+   ]
+  },
+  {
+   "sujet": "climat",
+   "candidat": "philippe-horizons",
+   "valeur": "Lever les règles freinant l'adaptation, planter des arbres",
+   "position": "Lever les règles d'urbanisme freinant l'adaptation et multiplier les plantations d'arbres pour l'ombre.",
+   "mesures": [
+    "philippe-horizons-239",
+    "philippe-horizons-241"
+   ]
+  },
+  {
+   "sujet": "climat",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Réformer les PPRI",
+   "position": "Évaluation contradictoire des études hydrologiques des PPRI, distinction risque fort/modéré et révision tous les dix ans.",
+   "mesures": [
+    "lisnard-nouvelle-energie-249"
+   ]
+  },
+  {
+   "sujet": "climat",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Végétaliser et solutions architecturales",
+   "position": "Plus d'arbres, moins de bitume et béton, et recours aux architectes (géothermie, toits blancs à la chaux).",
+   "mesures": [
+    "collovati-le-peuple-francais-095",
+    "collovati-le-peuple-francais-096"
+   ]
+  },
+  {
+   "sujet": "climat",
+   "candidat": "rohou-mei",
+   "valeur": "Nature en ville et pratiques urbaines douces",
+   "position": "Plus de place à la nature en ville et pratiques urbaines nouvelles (tramway, vélo, arbres, parcs, interdiction des tours).",
+   "mesures": [
+    "rohou-mei-049",
+    "rohou-mei-088"
+   ]
+  },
+  {
+   "sujet": "climat",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Sanctuaires de fraîcheur et contrats d'adaptation",
+   "position": "Plan de sanctuaires de fraîcheur et de calme à moins de 20 minutes dans un Contrat d'adaptation territoriale, contrats État-grandes villes de résilience (végétalisation, réseaux de froid), dotations aux acteurs de la transition, intégration des associations aux plans communaux de sauvegarde et concertation d'un Plan Littoral 2050.",
+   "mesures": [
+    "villepin-la-france-humaniste-288",
+    "villepin-la-france-humaniste-320",
+    "villepin-la-france-humaniste-300",
+    "villepin-la-france-humaniste-201",
+    "villepin-la-france-humaniste-326"
+   ]
+  },
+  {
+   "sujet": "amenagement",
+   "candidat": "melenchon-lfi",
+   "valeur": "Stopper l'étalement, égalité territoriale",
+   "position": "Stopper l'étalement urbain, rapprocher bassins de vie et d'emploi, préemption communale sur zones stratégiques et états généraux des espaces ruraux et quartiers populaires.",
+   "mesures": [
+    "melenchon-lfi-1119",
+    "melenchon-lfi-874",
+    "melenchon-lfi-879"
+   ]
+  },
+  {
+   "sujet": "amenagement",
+   "candidat": "batho-generation-ecologie",
+   "valeur": "Droit au beau partout",
+   "position": "Affirmer le droit au beau partout et embellir villes et quartiers.",
+   "mesures": [
+    "batho-generation-ecologie-002"
+   ]
+  },
+  {
+   "sujet": "amenagement",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "DATAR du climat et réaménagement écologique",
+   "position": "Faire du plan École-Climat-Solidarité la composante centrale d'un vaste plan de réaménagement écologique des territoires et créer une DATAR du climat auprès du Premier ministre.",
+   "mesures": [
+    "cazeneuve-la-convention-081",
+    "cazeneuve-la-convention-082"
+   ]
+  },
+  {
+   "sujet": "amenagement",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Nature au cœur des villes, relocalisation, densification périurbaine",
+   "position": "Mettre la nature au cœur des villes et villages, relocaliser l'activité sur les friches et inciter à la densification périurbaine.",
+   "mesures": [
+    "glucksmann-place-publique-ps-065",
+    "glucksmann-place-publique-ps-239"
+   ]
+  },
+  {
+   "sujet": "amenagement",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Plan de développement des pays d'ici 2040",
+   "position": "Chaque pays aura d'ici 2040 un réseau hospitalier et d'urgence, une gare connectée et un pôle universitaire ; espaces publics pour l'urbanisme relationnel.",
+   "mesures": [
+    "mikolajczak-equinoxe-134",
+    "mikolajczak-equinoxe-222"
+   ]
+  },
+  {
+   "sujet": "amenagement",
+   "candidat": "roussel-pcf",
+   "valeur": "Planification territoriale et redéploiement de l'État",
+   "position": "Planifier territorialement, renforcer les collectivités et redéployer l'État contre l'isolement.",
+   "mesures": [
+    "roussel-pcf-120"
+   ]
+  },
+  {
+   "sujet": "amenagement",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Soutenir villes moyennes et revitalisation rurale",
+   "position": "Revitalisation de villages et quartiers, soutien aux villes moyennes au détriment des métropoles et états généraux des espaces ruraux.",
+   "mesures": [
+    "tondelier-les-ecologistes-022",
+    "tondelier-les-ecologistes-264",
+    "tondelier-les-ecologistes-620"
+   ]
+  },
+  {
+   "sujet": "amenagement",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Plan d'aménagement de 10 Md€",
+   "position": "Plan de 10 Md€ sur 5 ans (100 M€ par département) pour routes, voies ferrées, santé, culture et sport.",
+   "mesures": [
+    "becht-sans-etiquette-239"
+   ]
+  },
+  {
+   "sujet": "amenagement",
+   "candidat": "philippe-horizons",
+   "valeur": "Centres-villes et centres-bourgs accessibles",
+   "position": "Rendre accessibles les centres-villes et centres-bourgs avec le soutien des collectivités, chaque bassin de vie décidant d'un plan d'action (cheminements, transports, commerces, santé, services publics, logement).",
+   "mesures": [
+    "philippe-horizons-262"
+   ]
+  },
+  {
+   "sujet": "amenagement",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Fonds d'intervention pour territoires oubliés",
+   "position": "Fonds pour les territoires oubliés avec incitations fiscales (4 Md€ d'investissements supplémentaires, plus de 7 Md€ par an avec le fonds de relocalisation).",
+   "mesures": [
+    "dupont-aignan-debout-la-france-078"
+   ]
+  },
+  {
+   "sujet": "amenagement",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Désenclavement par infrastructures",
+   "position": "Zones rurales à moins de 20 minutes d'une ville moyenne, ville moyenne à moins de 1h30 d'une métropole, et plan routier, ferroviaire et FTTH/satellite.",
+   "mesures": [
+    "lisnard-nouvelle-energie-125",
+    "lisnard-nouvelle-energie-148"
+   ]
+  },
+  {
+   "sujet": "amenagement",
+   "candidat": "le-pen-rn",
+   "valeur": "Démétropoliser par les infrastructures",
+   "position": "Investissement public majeur dans infrastructures numériques et de transport pour désenclaver, par exemple de nouvelles sorties autoroutières.",
+   "mesures": [
+    "le-pen-rn-124"
+   ]
+  },
+  {
+   "sujet": "amenagement",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Le Beau comme critère d'aménagement",
+   "position": "Faire du Beau un critère de l'aménagement, des bâtiments publics, de l'urbanisme et des transports.",
+   "mesures": [
+    "philippot-les-patriotes-157"
+   ]
+  },
+  {
+   "sujet": "amenagement",
+   "candidat": "asselineau-upr",
+   "valeur": "Obligations de service public rurales",
+   "position": "Rétablir des obligations de service public exigeantes dans les zones rurales.",
+   "mesures": [
+    "asselineau-upr-042"
+   ]
+  },
+  {
+   "sujet": "amenagement",
+   "candidat": "branco-les-ruches",
+   "valeur": "Politique urbanistique nationale contre ZAC et ZAI",
+   "position": "Politique nationale mettant à bas ZAC et ZAI, avec critères écologiques et esthétiques.",
+   "mesures": [
+    "branco-les-ruches-684"
+   ]
+  },
+  {
+   "sujet": "amenagement",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Recensement communal",
+   "position": "Recensement des citoyens dans chaque commune sur 2 mois pour mettre à plat le référentiel habitants et logements.",
+   "mesures": [
+    "collovati-le-peuple-francais-026"
+   ]
+  },
+  {
+   "sujet": "amenagement",
+   "candidat": "lassalle-resistons",
+   "valeur": "Résorber les écarts, 3 Md€ aux campagnes",
+   "position": "Résorber les écarts entre territoires, 3 Md€ aux campagnes et désenclavement (écoles, transports, santé, fibre, 4G).",
+   "mesures": [
+    "lassalle-resistons-003",
+    "lassalle-resistons-083",
+    "lassalle-resistons-090"
+   ]
+  },
+  {
+   "sujet": "amenagement",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Exode urbain vers les campagnes",
+   "position": "Ministère de la Relocalisation Verte, encouragement de l'exode citadin pour repeupler villages et recréation d'un tissu économique rural.",
+   "mesures": [
+    "legendre-a-nous-maintenant-022",
+    "legendre-a-nous-maintenant-023",
+    "legendre-a-nous-maintenant-024"
+   ]
+  },
+  {
+   "sujet": "amenagement",
+   "candidat": "rohou-mei",
+   "valeur": "Freiner l'étalement et le mitage",
+   "position": "Combattre le mitage, freiner l'étalement, grouper l'habitat dans les bourgs et près des gares, réduire les mobilités imposées et abroger les dispositions affaiblissant les documents d'urbanisme.",
+   "mesures": [
+    "rohou-mei-014",
+    "rohou-mei-029",
+    "rohou-mei-041",
+    "rohou-mei-043",
+    "rohou-mei-047",
+    "rohou-mei-050",
+    "rohou-mei-051",
+    "rohou-mei-089"
+   ]
+  },
+  {
+   "sujet": "amenagement",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Régions et DATAR régionales, projets de territoire 2040",
+   "position": "Confier l'aménagement aux régions avec DATAR régionales et DDE, et projets de territoire à l'horizon 2040. Créer des jumelages urbain-rural, une stratégie « Grands réseaux » avec l'UE, un versement territorial pour les grands équipements et un plan montagne 2050 avec préfets de massifs.",
+   "mesures": [
+    "villepin-la-france-humaniste-089",
+    "villepin-la-france-humaniste-318",
+    "villepin-la-france-humaniste-090",
+    "villepin-la-france-humaniste-319",
+    "villepin-la-france-humaniste-321",
+    "villepin-la-france-humaniste-325",
+    "villepin-la-france-humaniste-327"
+   ]
+  },
+  {
+   "sujet": "asso",
+   "candidat": "melenchon-lfi",
+   "valeur": "Soutenir associations et lieux de lien social",
+   "position": "Soutien aux associations locales, lieux intergénérationnels, espaces jeunesse, fêtes populaires, conventions pluriannuelles plutôt qu'appels à projets et espaces de gratuité.",
+   "mesures": [
+    "melenchon-lfi-1123",
+    "melenchon-lfi-1124",
+    "melenchon-lfi-1129",
+    "melenchon-lfi-229",
+    "melenchon-lfi-421"
+   ]
+  },
+  {
+   "sujet": "asso",
+   "candidat": "batho-generation-ecologie",
+   "valeur": "Cadre de soutien stable à la vie associative",
+   "position": "Doter la vie associative d'un cadre de soutien solide et stable.",
+   "mesures": [
+    "batho-generation-ecologie-027"
+   ]
+  },
+  {
+   "sujet": "asso",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Confiance aux associations de la vie locale",
+   "position": "Refonder la territorialité de la République en faisant confiance aux territoires, aux citoyens et aux associations qui font la vie locale.",
+   "mesures": [
+    "cazeneuve-la-convention-051"
+   ]
+  },
+  {
+   "sujet": "asso",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Fonds national pour l'éducation populaire",
+   "position": "Fonds national pérenne et pluriannuel pour l'éducation populaire et la vie associative, MJC, centres sociaux et tiers-lieux renforcés.",
+   "mesures": [
+    "glucksmann-place-publique-ps-289"
+   ]
+  },
+  {
+   "sujet": "asso",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Milliard pour le lien social et les associations",
+   "position": "1 Md€ en 2027 pour visites à domicile, associations et lieux de lien social, 40 000 subventions de plus aux petites associations, bâtiments publics en communs et valorisation du bénévolat.",
+   "mesures": [
+    "mikolajczak-equinoxe-061",
+    "mikolajczak-equinoxe-063",
+    "mikolajczak-equinoxe-220",
+    "mikolajczak-equinoxe-221",
+    "mikolajczak-equinoxe-222",
+    "mikolajczak-equinoxe-224"
+   ]
+  },
+  {
+   "sujet": "asso",
+   "candidat": "roussel-pcf",
+   "valeur": "Maintenir les financements des associations",
+   "position": "Réinvestir dans les associations de quartier, combattre toute baisse de ressources et refuser les appels d'offres les mettant en concurrence avec le privé.",
+   "mesures": [
+    "roussel-pcf-226",
+    "roussel-pcf-361"
+   ]
+  },
+  {
+   "sujet": "asso",
+   "candidat": "ruffin-debout",
+   "valeur": "Plan Salles des fêtes et maisons du peuple, moyens aux associations",
+   "position": "Plan d'un milliard d'euros par an pendant cinq ans, moyens matériels et humains aux associations, animateurs itinérants et ateliers de réparation.",
+   "mesures": [
+    "ruffin-debout-075",
+    "ruffin-debout-079",
+    "ruffin-debout-090",
+    "ruffin-debout-102"
+   ]
+  },
+  {
+   "sujet": "asso",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Soutenir espaces collectifs et accès aux locaux",
+   "position": "Préserver cafés et bistrots, ouvrir les écoles hors temps scolaire, soutenir tiers-lieux et MJC et médias associatifs, et garantir l'accès aux locaux municipaux.",
+   "mesures": [
+    "tondelier-les-ecologistes-473",
+    "tondelier-les-ecologistes-474",
+    "tondelier-les-ecologistes-475",
+    "tondelier-les-ecologistes-476",
+    "tondelier-les-ecologistes-656"
+   ]
+  },
+  {
+   "sujet": "asso",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Maisons de Vie bénévoles",
+   "position": "Créer partout des Maisons de Vie animées par les collectivités sur la base du bénévolat, à moyens constants.",
+   "mesures": [
+    "becht-sans-etiquette-069"
+   ]
+  },
+  {
+   "sujet": "asso",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Supprimer les subventions aux associations politisées",
+   "position": "Supprimer les subventions aux associations politisées (1 à 2 Md€ par an).",
+   "mesures": [
+    "zemmour-reconquete-022"
+   ]
+  },
+  {
+   "sujet": "asso",
+   "candidat": "branco-les-ruches",
+   "valeur": "Municipaliser les aides, ouvrir les écoles",
+   "position": "Municipaliser VACAF, ALSH et aides BAFA et ouvrir les établissements scolaires hors temps scolaire.",
+   "mesures": [
+    "branco-les-ruches-315",
+    "branco-les-ruches-456"
+   ]
+  },
+  {
+   "sujet": "asso",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Crédit d'impôt bénévolat",
+   "position": "Créer un crédit d'impôt pour les heures de bénévolat dans une association d'intérêt général.",
+   "mesures": [
+    "markovic-parti-animaliste-414"
+   ]
+  },
+  {
+   "sujet": "asso",
+   "candidat": "rohou-mei",
+   "valeur": "Conditions matérielles d'accès aux activités",
+   "position": "Équipements sportifs, jardins familiaux, soutien aux associations et maisons de la nature pour l'accès aux activités sportives, culturelles et de nature.",
+   "mesures": [
+    "rohou-mei-010"
+   ]
+  },
+  {
+   "sujet": "asso",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Missions locales, MJC et centres sociaux",
+   "position": "Maintenir et développer missions locales, MJC et centres sociaux sur tout le territoire.",
+   "mesures": [
+    "tinland-republique-citoyenne-382"
+   ]
+  },
+  {
+   "sujet": "asso",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Maisons du lien dans chaque bassin de vie",
+   "position": "Créer des Maisons du lien par bassin de vie (aide à la parentalité, Réserve citoyenne, associations de solidarité), des Maisons des arts, sciences et sport, un plan 10 000 cafés des territoires, l'entraide de quartier et l'articulation des associations dans les plans de résilience.",
+   "mesures": [
+    "villepin-la-france-humaniste-190",
+    "villepin-la-france-humaniste-171",
+    "villepin-la-france-humaniste-271",
+    "villepin-la-france-humaniste-209",
+    "villepin-la-france-humaniste-221",
+    "villepin-la-france-humaniste-201"
+   ]
+  },
+  {
+   "sujet": "culture",
+   "candidat": "melenchon-lfi",
+   "valeur": "Rééquilibrer l'offre culturelle et soutenir le petit patrimoine",
+   "position": "Grands travaux culturels, lieux physiques (librairies, cinémas, salles), implantation et itinérance des artistes et fonds pour le petit patrimoine rural.",
+   "mesures": [
+    "melenchon-lfi-1126",
+    "melenchon-lfi-1127",
+    "melenchon-lfi-1128",
+    "melenchon-lfi-598"
+   ]
+  },
+  {
+   "sujet": "culture",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Pacte d'aménagement culturel du territoire",
+   "position": "PACT co-construit avec collectivités et acteurs culturels pour une présence culturelle de proximité, avec déconcentration du ministère.",
+   "mesures": [
+    "glucksmann-place-publique-ps-273"
+   ]
+  },
+  {
+   "sujet": "culture",
+   "candidat": "ruffin-debout",
+   "valeur": "Itinérance culturelle et pratiques",
+   "position": "25 % du budget de programmation itinérante des institutions nationales en régions, prêt gratuit de matériel en médiathèques et maisons des pratiques culturelles.",
+   "mesures": [
+    "ruffin-debout-097",
+    "ruffin-debout-101",
+    "ruffin-debout-104"
+   ]
+  },
+  {
+   "sujet": "culture",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Compétence culturelle partagée, rééquilibrage budgétaire",
+   "position": "Compétence culturelle partagée État-collectivités, DRAC renforcées, rééquilibrage du budget hors Paris, maillage des médiathèques, tiers-lieux et fonds du petit patrimoine.",
+   "mesures": [
+    "tondelier-les-ecologistes-347",
+    "tondelier-les-ecologistes-348",
+    "tondelier-les-ecologistes-349",
+    "tondelier-les-ecologistes-357",
+    "tondelier-les-ecologistes-358"
+   ]
+  },
+  {
+   "sujet": "culture",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Délocaliser la culture",
+   "position": "Centres socioculturels renforcés, Louvre et Orsay itinérants, langues régionales maintenues et ville nouvelle en 10 ans.",
+   "mesures": [
+    "becht-sans-etiquette-295",
+    "becht-sans-etiquette-297",
+    "becht-sans-etiquette-318",
+    "becht-sans-etiquette-330"
+   ]
+  },
+  {
+   "sujet": "culture",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Fonds de sauvegarde du patrimoine",
+   "position": "Fonds de sauvegarde avec déductions fiscales (66 %, plafond 7 500 €) pour les dons aux communes de moins de 1 000 habitants.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-079"
+   ]
+  },
+  {
+   "sujet": "culture",
+   "candidat": "asselineau-upr",
+   "valeur": "Déconcentrer les œuvres, musées thématiques",
+   "position": "Déconcentrer la présentation d'œuvres d'art et créer au moins 3 musées nationaux thématiques, dont un musée Léonard de Vinci à Chambord.",
+   "mesures": [
+    "asselineau-upr-064",
+    "asselineau-upr-065"
+   ]
+  },
+  {
+   "sujet": "culture",
+   "candidat": "branco-les-ruches",
+   "valeur": "Retirer la culture aux régions et départements",
+   "position": "Retirer les compétences culturelles aux régions et départements, avec résidences d'État déconcentrées et Maisons des Arts départementales.",
+   "mesures": [
+    "branco-les-ruches-649",
+    "branco-les-ruches-650",
+    "branco-les-ruches-652"
+   ]
+  },
+  {
+   "sujet": "culture",
+   "candidat": "lassalle-resistons",
+   "valeur": "Fonds pour lieux culturels accessibles",
+   "position": "Fonds dédié aux lieux culturels facilitant l'accès des plus défavorisés.",
+   "mesures": [
+    "lassalle-resistons-077"
+   ]
+  },
+  {
+   "sujet": "culture",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Maisons des Arts et artistes résidents",
+   "position": "Créer des Maisons des Arts dans chaque bassin de vie pour la diffusion artistique et l'accès à la culture, et s'appuyer sur 5 000 artistes résidents dans les établissements scolaires, prioritairement ruraux et en quartiers prioritaires.",
+   "mesures": [
+    "villepin-la-france-humaniste-316",
+    "villepin-la-france-humaniste-271",
+    "villepin-la-france-humaniste-269"
+   ]
+  },
+  {
+   "sujet": "numerique",
+   "candidat": "melenchon-lfi",
+   "valeur": "Fibre partout et accès minimal gratuit",
+   "position": "Achever la couverture en fibre et garantir un accès minimal gratuit à Internet.",
+   "mesures": [
+    "melenchon-lfi-737",
+    "melenchon-lfi-738"
+   ]
+  },
+  {
+   "sujet": "numerique",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Couverture mobile et très haut débit sans exception",
+   "position": "Supprimer les zones blanches et garantir le très haut débit partout, avec lourdes pénalités pour les opérateurs défaillants.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-123"
+   ]
+  },
+  {
+   "sujet": "numerique",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Plan d'infrastructures contre l'enclavement",
+   "position": "Plan routier et ferroviaire et déploiement de la FTTH ou internet par satellite.",
+   "mesures": [
+    "lisnard-nouvelle-energie-148"
+   ]
+  },
+  {
+   "sujet": "numerique",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Accompagner les territoires vers l'IA",
+   "position": "Accompagner territoires et collectivités dans l'adoption de l'IA avec le Starter Pack IA, 73 % des communes de moins de 3 500 habitants n'ayant aucun projet.",
+   "mesures": [
+    "retailleau-les-republicains-386"
+   ]
+  },
+  {
+   "sujet": "numerique",
+   "candidat": "le-pen-rn",
+   "valeur": "Investir dans le numérique pour démétropoliser",
+   "position": "Investissement public majeur dans les infrastructures numériques et de transport.",
+   "mesures": [
+    "le-pen-rn-124"
+   ]
+  },
+  {
+   "sujet": "numerique",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Très haut débit gratuit partout",
+   "position": "Déployer l'internet très haut débit sur tout le territoire avec accès gratuit à l'information directe.",
+   "mesures": [
+    "tinland-republique-citoyenne-264"
+   ]
+  },
+  {
+   "sujet": "statuts",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Droit à l'autodétermination",
+   "position": "Soutenir le droit des peuples colonisés par la France à décider de leur avenir, y compris autodétermination et séparation (Outre-mer, Pays basque, Bretagne, Corse).",
+   "mesures": [
+    "kazib-revolution-permanente-101"
+   ]
+  },
+  {
+   "sujet": "statuts",
+   "candidat": "melenchon-lfi",
+   "valeur": "Autonomie dans une structure fédérative",
+   "position": "Structure fédérative donnant l'autonomie aux territoires insulaires et éloignés, statut de la Corse dans la Constitution et collectivité unique pour îles et Outre-mer.",
+   "mesures": [
+    "melenchon-lfi-072",
+    "melenchon-lfi-783",
+    "melenchon-lfi-871"
+   ]
+  },
+  {
+   "sujet": "statuts",
+   "candidat": "roussel-pcf",
+   "valeur": "Opposition à l'autonomie de la Corse",
+   "position": "S'oppose au projet constitutionnel d'autonomie de la Corse, atteinte à la conception de la nation et fédéralisme source d'inégalités.",
+   "mesures": [
+    "roussel-pcf-070"
+   ]
+  },
+  {
+   "sujet": "statuts",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Fédéralisme différencié et statuts régionaux",
+   "position": "Fédéralisme différencié reconnaissant les régions historiques et faisant évoluer le statut de l'Alsace ou de la Corse après référendum local.",
+   "mesures": [
+    "tondelier-les-ecologistes-263"
+   ]
+  },
+  {
+   "sujet": "statuts",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Stopper les collectivités à statut particulier",
+   "position": "Mettre un terme à la création de collectivités à statut particulier, qui mine le caractère unitaire du pays.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-103"
+   ]
+  },
+  {
+   "sujet": "statuts",
+   "candidat": "branco-les-ruches",
+   "valeur": "Loi d'autonomie pour les DOM",
+   "position": "Loi d'autonomie décentralisant les services publics régaliens dans les départements d'outre-mer.",
+   "mesures": [
+    "branco-les-ruches-715"
+   ]
+  },
+  {
+   "sujet": "statuts",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Autonomie régionale, statut spécifique pour la Corse",
+   "position": "Larges autonomies régionales, co-officialité du corse, collectivité unique, statut de résident corse, reconnaissance de prisonniers politiques et rapprochement carcéral, programme étendu aux Bretons et Basques.",
+   "mesures": [
+    "tinland-republique-citoyenne-029",
+    "tinland-republique-citoyenne-271",
+    "tinland-republique-citoyenne-272",
+    "tinland-republique-citoyenne-273",
+    "tinland-republique-citoyenne-274",
+    "tinland-republique-citoyenne-275",
+    "tinland-republique-citoyenne-276",
+    "tinland-republique-citoyenne-277"
+   ]
+  },
+  {
+   "sujet": "projets",
+   "candidat": "melenchon-lfi",
+   "valeur": "Moratoire sur les grands projets inutiles",
+   "position": "Moratoire sur les grands projets inutiles, imposés et écocidaires, réévalués au regard de la règle verte.",
+   "mesures": [
+    "melenchon-lfi-074"
+   ]
+  },
+  {
+   "sujet": "projets",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Moratoire sur les grands projets inutiles",
+   "position": "Moratoire sur les grands projets (canal Seine-Nord, A69, Lyon-Turin, extensions d'aéroport) et sur les nouvelles capacités routières.",
+   "mesures": [
+    "tondelier-les-ecologistes-032"
+   ]
+  },
+  {
+   "sujet": "projets",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Fin des dérogations de destruction pour grands projets",
+   "position": "Interdire les dérogations de destruction d'animaux et d'habitats protégés pour favoriser des grands projets.",
+   "mesures": [
+    "markovic-parti-animaliste-185"
+   ]
+  },
+  {
+   "sujet": "projets",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Fermer immédiatement les travaux inutiles",
+   "position": "Fermer immédiatement les travaux inutiles, par exemple le projet Fonsante dans le Var.",
+   "mesures": [
+    "tinland-republique-citoyenne-139"
+   ]
+  },
+  {
+   "sujet": "social",
+   "candidat": "melenchon-lfi",
+   "valeur": "Départements maintenus dans l'accompagnement social",
+   "position": "Maintenir la mission d'accompagnement social des départements, non obligatoire, pour les bénéficiaires de la garantie d'autonomie.",
+   "mesures": [
+    "melenchon-lfi-1098"
+   ]
+  },
+  {
+   "sujet": "social",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Copilotage État-départements, contrôle des défaillants",
+   "position": "Copilotage renforcé État-départements avec objectifs territorialisés et contrôle indépendant des départements défaillants, avec aides ou sanctions.",
+   "mesures": [
+    "glucksmann-place-publique-ps-207",
+    "glucksmann-place-publique-ps-214"
+   ]
+  },
+  {
+   "sujet": "social",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Un milliard de plus pour la protection de l'enfance",
+   "position": "1 Md€ supplémentaire pour les départements (places d'accueil, éducateurs, jeunes majeurs), immédiatement en 2027.",
+   "mesures": [
+    "mikolajczak-equinoxe-059"
+   ]
+  },
+  {
+   "sujet": "social",
+   "candidat": "roussel-pcf",
+   "valeur": "Financement étatique de l'autonomie et de l'action sociale",
+   "position": "Dotation de compensation aux départements indexée sur leur dépense réelle, remboursement de la dette APA/PCH et gestion locale des fonds d'action sociale des CAF.",
+   "mesures": [
+    "roussel-pcf-336",
+    "roussel-pcf-345"
+   ]
+  },
+  {
+   "sujet": "social",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Nationaliser le RSA, péréquation pour l'enfance",
+   "position": "Moduler les DMTO, dotation action sociale, RSA nationalisé avec accompagnement social aux départements et fonds de péréquation pour la protection de l'enfance.",
+   "mesures": [
+    "tondelier-les-ecologistes-201"
+   ]
+  },
+  {
+   "sujet": "social",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Retirer l'ASE aux départements",
+   "position": "Refonder l'aide sociale à l'enfance autour de l'intérêt de l'enfant, compétence reprise par l'État avec contrôles renforcés.",
+   "mesures": [
+    "philippot-les-patriotes-041"
+   ]
+  },
+  {
+   "sujet": "social",
+   "candidat": "branco-les-ruches",
+   "valeur": "Recentraliser handicap et enfance",
+   "position": "Recentraliser le handicap avec unités territoriales d'État, mettre fin à la départementalisation de l'enfance et créer un préfet délégué à la protection de l'enfance.",
+   "mesures": [
+    "branco-les-ruches-524",
+    "branco-les-ruches-541",
+    "branco-les-ruches-551"
+   ]
+  },
+  {
+   "sujet": "social",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Équipes territoriales contre la pauvreté",
+   "position": "Créer des équipes territoriales de mission pour la lutte contre la pauvreté, dans le cadre de l'action communale et départementale, autour d'un pilotage unique.",
+   "mesures": [
+    "villepin-la-france-humaniste-151"
+   ]
+  },
+  {
+   "sujet": "autonomie",
+   "candidat": "melenchon-lfi",
+   "valeur": "Services publics de la dépendance, petite enfance et lutte contre l'isolement",
+   "position": "Plan contre l'isolement rural des personnes âgées, service public de la dépendance et de la petite enfance, prescription sociale, PMI maillées et écoute des agriculteurs.",
+   "mesures": [
+    "melenchon-lfi-1121",
+    "melenchon-lfi-1122",
+    "melenchon-lfi-380",
+    "melenchon-lfi-422",
+    "melenchon-lfi-442",
+    "melenchon-lfi-445"
+   ]
+  },
+  {
+   "sujet": "autonomie",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Un milliard pour le lien social",
+   "position": "1 Md€ en 2027 pour visites à domicile, associations et lieux de lien social.",
+   "mesures": [
+    "mikolajczak-equinoxe-061"
+   ]
+  },
+  {
+   "sujet": "autonomie",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Aller-vers, répit des aidants, habitats solidaires",
+   "position": "Démarches d'aller-vers, structures de répit pour les aidants et habitats alternatifs intergénérationnels.",
+   "mesures": [
+    "tondelier-les-ecologistes-479",
+    "tondelier-les-ecologistes-511",
+    "tondelier-les-ecologistes-512"
+   ]
+  },
+  {
+   "sujet": "autonomie",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Maillage de crèches et maintien à domicile",
+   "position": "Maillage de crèches, relais et périscolaires avec les collectivités, maintien à domicile par une filière de la dépendance et pacte intergénérationnel.",
+   "mesures": [
+    "becht-sans-etiquette-067",
+    "becht-sans-etiquette-097",
+    "becht-sans-etiquette-101"
+   ]
+  },
+  {
+   "sujet": "autonomie",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Plan crèches et Maisons de la Famille",
+   "position": "100 000 places de crèches en 5 ans et multiplication des Maisons de la Famille.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-343",
+    "dupont-aignan-debout-la-france-348"
+   ]
+  },
+  {
+   "sujet": "autonomie",
+   "candidat": "asselineau-upr",
+   "valeur": "Plan crèches",
+   "position": "150 000 places de crèches en 5 ans (30 000 par an), financées pour moitié par l'État et les collectivités.",
+   "mesures": [
+    "asselineau-upr-131"
+   ]
+  },
+  {
+   "sujet": "autonomie",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Budget accru pour les personnes âgées",
+   "position": "Augmenter le budget départemental et national destiné aux personnes âgées.",
+   "mesures": [
+    "tinland-republique-citoyenne-381"
+   ]
+  },
+  {
+   "sujet": "autonomie",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Service public territorial de la petite enfance et entraide",
+   "position": "Formaliser un service public territorial de la petite enfance avec planification des places et revalorisation des assistantes maternelles, aide à la parentalité dans chaque Maison du Lien, entraide de quartier contre la solitude et intégration des associations aux plans de résilience.",
+   "mesures": [
+    "villepin-la-france-humaniste-162",
+    "villepin-la-france-humaniste-171",
+    "villepin-la-france-humaniste-201",
+    "villepin-la-france-humaniste-221"
+   ]
+  },
+  {
+   "sujet": "sport",
+   "candidat": "melenchon-lfi",
+   "valeur": "Plan national d'urgence pour les équipements",
+   "position": "Plan d'urgence de construction et rénovation des équipements sportifs, notamment de proximité en pratique libre.",
+   "mesures": [
+    "melenchon-lfi-618"
+   ]
+  },
+  {
+   "sujet": "sport",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Plan national d'urgence pour les équipements",
+   "position": "Plan d'urgence de création et rénovation thermique des équipements sportifs dans tous les territoires, avec conditions environnementales.",
+   "mesures": [
+    "tondelier-les-ecologistes-373"
+   ]
+  },
+  {
+   "sujet": "sport",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Dotations aux clubs et à la rénovation",
+   "position": "200 M€ par an aux 170 000 clubs via les Régions, conditionnés à la laïcité, et 500 M€ par an sur 5 ans pour la rénovation des équipements.",
+   "mesures": [
+    "becht-sans-etiquette-322",
+    "becht-sans-etiquette-323"
+   ]
+  },
+  {
+   "sujet": "sport",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Plan piscine à 1 euro",
+   "position": "Déployer un plan piscine à 1 €.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-083"
+   ]
+  },
+  {
+   "sujet": "sport",
+   "candidat": "branco-les-ruches",
+   "valeur": "Démocratiser les installations sportives",
+   "position": "Politique de démocratisation accrue des installations sportives.",
+   "mesures": [
+    "branco-les-ruches-523"
+   ]
+  },
+  {
+   "sujet": "sport",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Maisons des sports par bassin de vie",
+   "position": "Créer des Maisons des sports dans chaque bassin de vie, fédérant les clubs, mutualisant équipements et ressources, avec un directeur des sports et une articulation avec les établissements scolaires.",
+   "mesures": [
+    "villepin-la-france-humaniste-207",
+    "villepin-la-france-humaniste-271"
+   ]
+  },
+  {
+   "sujet": "tourisme",
+   "candidat": "melenchon-lfi",
+   "valeur": "Offre touristique maîtrisée, saisonniers logés",
+   "position": "Offices de tourisme mutualisés, logement et droits des saisonniers, mobilités douces et gestion de la surfréquentation.",
+   "mesures": [
+    "melenchon-lfi-1153",
+    "melenchon-lfi-1154",
+    "melenchon-lfi-1155",
+    "melenchon-lfi-1156"
+   ]
+  },
+  {
+   "sujet": "tourisme",
+   "candidat": "roussel-pcf",
+   "valeur": "Logements saisonniers",
+   "position": "Plan de construction de logements saisonniers avec exigence renforcée, via collectivités, associations et employeurs.",
+   "mesures": [
+    "roussel-pcf-269"
+   ]
+  },
+  {
+   "sujet": "tourisme",
+   "candidat": "ruffin-debout",
+   "valeur": "Tourisme social et métiers d'art",
+   "position": "Plan pluriannuel de rénovation du tourisme social (auberges, campings municipaux, villages de vacances, gîtes) et route des métiers d'art.",
+   "mesures": [
+    "ruffin-debout-094",
+    "ruffin-debout-096"
+   ]
+  },
+  {
+   "sujet": "tourisme",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Tourisme durable, lutte contre le surtourisme",
+   "position": "Accompagner la transformation des territoires montagnards et inciter au tourisme durable en s'appuyant sur les pouvoirs des maires pour réguler le logement touristique.",
+   "mesures": [
+    "tondelier-les-ecologistes-045",
+    "tondelier-les-ecologistes-048"
+   ]
+  },
+  {
+   "sujet": "tourisme",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Plans Littoral 2050 et Montagne 2050",
+   "position": "Lancer la concertation d'un Plan Littoral 2050 (trait de côte, assurances, infrastructures touristiques) et un plan d'aménagement économique des territoires montagnards (Plan Montagne 2050) avec préfets de massifs.",
+   "mesures": [
+    "villepin-la-france-humaniste-326",
+    "villepin-la-france-humaniste-327"
+   ]
+  },
+  {
+   "sujet": "illegal",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Plan contre l'antitsiganisme",
+   "position": "Plan national contre l'antitsiganisme, amendes accrues en cas de non-respect de la loi Besson et plan sanitaire contre les pollutions.",
+   "mesures": [
+    "tondelier-les-ecologistes-602"
+   ]
+  },
+  {
+   "sujet": "illegal",
+   "candidat": "attal-renaissance",
+   "valeur": "Sanctions et expulsion rapide des occupations illégales",
+   "position": "Multiplier les amendes forfaitaires délictuelles, créer un délit de maintien illicite avec expulsion ordonnée par le préfet, imposer au juge de statuer sous 48 heures et facturer toute occupation au minimum au tarif des campings environnants. Exiger un dossier administratif, un responsable par convoi et un registre national des groupes de plus de 20 caravanes.",
+   "mesures": [
+    "attal-renaissance-042",
+    "attal-renaissance-043",
+    "attal-renaissance-044",
+    "attal-renaissance-085",
+    "attal-renaissance-086",
+    "attal-renaissance-091",
+    "attal-renaissance-105",
+    "attal-renaissance-220"
+   ]
+  },
+  {
+   "sujet": "illegal",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Sanctionner les collectivités cédant aux demandes communautaires",
+   "position": "Sanctionner les collectivités cédant à des demandes communautaires et leur permettre de contrôler la propriété des lieux de culte et de mettre des locaux à disposition.",
+   "mesures": [
+    "becht-sans-etiquette-208",
+    "becht-sans-etiquette-212"
+   ]
+  },
+  {
+   "sujet": "illegal",
+   "candidat": "asselineau-upr",
+   "valeur": "Collectivités ne cédant jamais aux pressions communautaristes",
+   "position": "Les collectivités ne doivent jamais céder aux pressions communautaristes sur l'organisation du service public.",
+   "mesures": [
+    "asselineau-upr-126"
+   ]
+  },
+  {
+   "sujet": "faune",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Plan de restauration de la nature d'un milliard",
+   "position": "1 Md€ en 2027 pour zones humides, haies, tourbières, forêts, OFB et renaturation des villes.",
+   "mesures": [
+    "mikolajczak-equinoxe-077"
+   ]
+  },
+  {
+   "sujet": "faune",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Plan national de protection de la faune et de la flore",
+   "position": "Sanctuariser les espaces naturels, replanter les haies, renforcer les réserves et interdire les pratiques destructrices, piloté au plus près des territoires.",
+   "mesures": [
+    "philippot-les-patriotes-065"
+   ]
+  },
+  {
+   "sujet": "faune",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Animaux et biodiversité intégrés à l'aménagement local",
+   "position": "Aménagements pour animaux liminaires dans l'urbanisme, écoducs, gestion non létale des errants avec stérilisation par les communes, conseils aux résidents animaux, centres de soins, lutte contre la pollution lumineuse et interdiction des dérogations de destruction pour grands projets.",
+   "mesures": [
+    "markovic-parti-animaliste-105",
+    "markovic-parti-animaliste-148",
+    "markovic-parti-animaliste-151",
+    "markovic-parti-animaliste-153",
+    "markovic-parti-animaliste-162",
+    "markovic-parti-animaliste-163",
+    "markovic-parti-animaliste-164",
+    "markovic-parti-animaliste-165",
+    "markovic-parti-animaliste-169",
+    "markovic-parti-animaliste-183",
+    "markovic-parti-animaliste-185",
+    "markovic-parti-animaliste-245",
+    "markovic-parti-animaliste-247",
+    "markovic-parti-animaliste-355",
+    "markovic-parti-animaliste-357",
+    "markovic-parti-animaliste-420",
+    "markovic-parti-animaliste-453",
+    "markovic-parti-animaliste-502",
+    "markovic-parti-animaliste-515",
+    "markovic-parti-animaliste-516",
+    "markovic-parti-animaliste-517"
+   ]
+  },
+  {
+   "sujet": "accessibilite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Accessibilité des bâtiments publics d'ici 2035",
+   "position": "Garantir l'accessibilité des services publics essentiels d'ici 2029 et de tous les bâtiments publics d'ici 2035, intégrer la mobilité des personnes handicapées dans l'aménagement, les transports et la commande publique, et rendre tous les équipements publics accessibles d'ici 2032 (plan sportif).",
+   "mesures": [
+    "villepin-la-france-humaniste-159",
+    "villepin-la-france-humaniste-205"
+   ]
+  },
+  {
+   "sujet": "integration",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Intégration décentralisée aux départements et communes",
+   "position": "Décentraliser la politique d'intégration au niveau des départements, en renforçant l'apprentissage du français et en s'appuyant sur les Maisons du lien, et construire l'intégration dans les communes.",
+   "mesures": [
+    "villepin-la-france-humaniste-061",
+    "villepin-la-france-humaniste-224"
+   ]
+  }
+ ]
+}

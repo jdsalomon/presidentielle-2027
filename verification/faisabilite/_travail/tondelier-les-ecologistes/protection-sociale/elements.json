@@ -1,0 +1,153 @@
+{
+ "unite": "tondelier-les-ecologistes/protection-sociale",
+ "a_examiner": [
+  {
+   "ref": "protection-sociale/remboursement-soins",
+   "position": "Remboursement à 100 % des soins essentiels sans franchises, mutuelles limitées aux soins optionnels, dépassements limités à 50 % du tarif (interdits pour la moitié des ménages les moins aisés), protections menstruelles prises en charge."
+  },
+  {
+   "ref": "protection-sociale/assurance-chomage",
+   "position": "Abroger les réformes régressives des deux derniers quinquennats (calcul de l'ARE), indexer les allocations sur l'inflation, créer une assurance-chômage européenne et une assurance pour les artistes-auteurs (+5 % de cotisation des diffuseurs)."
+  },
+  {
+   "ref": "protection-sociale/garantie-emploi",
+   "position": "Garantie d'emploi pour les chômeurs à 55 ans via Territoires Zéro Chômeur, et sécurité sociale professionnelle garantissant un salaire équivalent pendant deux ans dans les secteurs exposés."
+  },
+  {
+   "ref": "protection-sociale/handicap-droits",
+   "position": "Transcrire la Convention de l'ONU, échéancier de désinstitutionnalisation, délai de 3 mois pour l'AAH, représentation décisionnaire, sanction des refus de soins, réforme des tutelles, droit à la vie affective."
+  },
+  {
+   "ref": "protection-sociale/acces-droits",
+   "position": "Solidarité à la source avec versement automatique protégé contre les indus, droit opposable à l'accueil social, permanences physiques et mobiles, aller-vers, simplification des allocations familiales et des recours."
+  },
+  {
+   "ref": "protection-sociale/financement-secu",
+   "position": "CSG rendue progressive et augmentée d'un point pour équilibrer la CNAM, rationalisation des exonérations (suppression au-dessus de 1,6 smic), renégociation du prix des médicaments, droits de succession pour la branche autonomie."
+  },
+  {
+   "ref": "protection-sociale/politique-familiale",
+   "position": "Même montant d'allocations dès le premier enfant et simplification des allocations."
+  },
+  {
+   "ref": "protection-sociale/logement-aides",
+   "position": "APL +10 % sans répercussion sur les loyers, ouvertes aux résidents mobiles ; saisine de la commission de surendettement avant toute expulsion."
+  },
+  {
+   "ref": "protection-sociale/hebergement-urgence",
+   "position": "Accélérer le Logement d'abord, créer des places en accueil inconditionnel (200 000 places), fin de la politique du thermomètre, animaux admis."
+  },
+  {
+   "ref": "protection-sociale/scolarite-handicap",
+   "position": "Former et titulariser les 144 000 AESH en service public d'accompagnement, droit inconditionnel à la scolarité, une salle accessible par école, parcours adaptés pour élèves sourds."
+  },
+  {
+   "ref": "protection-sociale/minima-sociaux",
+   "position": "Garantie d'autonomie remplaçant le RSA, à 50 % du Smic net indexé, dès 18 ans ; nationaliser le versement du RSA ; allocation universelle à terme pour l'alimentation ; minima sociaux européens."
+  },
+  {
+   "ref": "protection-sociale/etrangers",
+   "position": "Étendre l'AME à Mayotte, aligner RSA et SMIC, augmenter et indexer l'allocation pour demandeurs d'asile."
+  },
+  {
+   "ref": "protection-sociale/energie-eau",
+   "position": "Gratuité des premiers mètres cubes d'eau et tarification progressive, abolition des coupures d'électricité (réduction de puissance), chèques énergie remplacés par un crédit d'impôt ciblé automatique."
+  },
+  {
+   "ref": "protection-sociale/hebergement-aines",
+   "position": "Établissements publics ou ESS à tarification encadrée, cahier des charges strict et meilleur encadrement en Ehpad, habitats alternatifs, amélioration des conditions de travail, animaux de compagnie admis."
+  },
+  {
+   "ref": "protection-sociale/indexation",
+   "position": "Indexer sur l'inflation le montant des allocations chômage."
+  },
+  {
+   "ref": "protection-sociale/jeunes-revenu",
+   "position": "Garantie d'autonomie de 50 % du Smic net dès 18 ans pour les jeunes indépendants fiscalement, refonte des bourses, permis pris en charge, services civiques revalorisés, moyens des Crous."
+  },
+  {
+   "ref": "protection-sociale/alimentation",
+   "position": "Soutenir les caisses locales, envisager une allocation universelle pour l'alimentation, tarification sociale en restauration publique et cantines à 1 euro."
+  },
+  {
+   "ref": "protection-sociale/maintien-domicile",
+   "position": "Revaloriser l'APA à domicile, simplifier MaPrimeAdapt', développer SSIAD et SAAD."
+  },
+  {
+   "ref": "protection-sociale/aidants",
+   "position": "Statut reconnu pour les aidants avec couverture sociale, congé de proche aidant rémunéré et revalorisé, structures de répit sur tout le territoire."
+  },
+  {
+   "ref": "protection-sociale/aah",
+   "position": "Augmenter l'AAH de 250 €, l'intégrer à la branche autonomie, délai maximal de 3 mois pour la reconnaissance."
+  },
+  {
+   "ref": "protection-sociale/accessibilite",
+   "position": "Logements et espaces publics accessibles avec sanctions dissuasives, abrogation de l'article 64 de la loi Elan, équipements sportifs accessibles."
+  },
+  {
+   "ref": "protection-sociale/statuts-protection",
+   "position": "Assurance-chômage des artistes-auteurs (+5 % de cotisation des diffuseurs), préservation du régime des intermittents, sécurité sociale professionnelle, protection du monde agricole et rapprochement MSA/régime général."
+  },
+  {
+   "ref": "protection-sociale/contreparties-activite",
+   "position": "Supprimer les 15 heures d'activité hebdomadaires et ne sanctionner que les fraudes avérées."
+  },
+  {
+   "ref": "protection-sociale/minimum-vieillesse",
+   "position": "Augmenter progressivement le minimum contributif et l'ASPA jusqu'au seuil de pauvreté, rendez-vous retraite à 55 ans, réformer la retraite agricole."
+  },
+  {
+   "ref": "protection-sociale/dependance-organisation",
+   "position": "Construire un service public de la dépendance avec établissements publics ou ESS à tarification encadrée et progressive."
+  },
+  {
+   "ref": "protection-sociale/emploi-handicap",
+   "position": "Soutenir l'aménagement des postes, augmenter les sanctions de l'obligation d'emploi de 6 %, droits à la formation, contraindre les ESAT à respecter le droit du travail."
+  },
+  {
+   "ref": "protection-sociale/climat",
+   "position": "Caisse nationale de sécurité climatique remplaçant la garantie Cat-Nat par une cotisation obligatoire, et congé climatique de 5 jours par an."
+  },
+  {
+   "ref": "protection-sociale/modele-social",
+   "position": "Clause européenne d'appauvrissement zéro : aucune mesure ne doit aggraver les conditions de vie des déciles les plus bas."
+  },
+  {
+   "ref": "protection-sociale/isolement",
+   "position": "Prescription sociale, aller-vers, pair-aidance, délégation interministérielle contre la solitude, bilan social à la retraite, Pass activités pour les aînés."
+  },
+  {
+   "ref": "protection-sociale/protection-enfance",
+   "position": "Zéro hôtel pour les enfants placés, prise en charge obligatoire jusqu'à 25 ans, pécule des allocations de rentrée garanti, abolition de l'obligation alimentaire en cas de défaillance parentale."
+  },
+  {
+   "ref": "protection-sociale/services-essentiels",
+   "position": "Ticket climat mensuel à tarif unique avec gratuité ciblée pour jeunes et ménages précaires (25 % de part modale d'ici 2030), accès gratuit ou abordable à internet pour les plus précaires."
+  },
+  {
+   "ref": "protection-sociale/banque-dette",
+   "position": "Droit universel au compte bancaire, plafonnement des frais, gratuité des services essentiels, surendettement saisi avant toute expulsion."
+  },
+  {
+   "ref": "protection-sociale/fin-de-vie",
+   "position": "Adopter les deux lois sur la fin de vie (soins palliatifs universels et aide active à mourir), service public laïc des obsèques, coopératives funéraires, accompagnement du deuil."
+  },
+  {
+   "ref": "protection-sociale/victimes",
+   "position": "Renforcer l'accompagnement psychologique et social des victimes (dont du narcotrafic) et de leurs familles, soutenir les associations, bureaux d'aide dans les juridictions, prise en charge des frais de procédure."
+  },
+  {
+   "ref": "protection-sociale/participation",
+   "position": "Mieux associer les personnes en pauvreté à la conception et à l'évaluation des politiques, renforcer le CNLE et les associations."
+  },
+  {
+   "ref": "protection-sociale/aide-juridictionnelle",
+   "position": "L'ouvrir aux phases de pré-contentieux et augmenter ses moyens."
+  },
+  {
+   "ref": "protection-sociale/mayotte",
+   "position": "Étendre l'AME à Mayotte et aligner les niveaux du RSA et du SMIC sur le reste du pays."
+  }
+ ]
+}

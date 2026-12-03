@@ -1,0 +1,16 @@
+Les trois éléments sont vérifiés et le validateur donne zéro erreur. Les lignes sont dans `f01.jsonl`, et l'incohérence dans `f02.jsonl`.
+
+- **a031, approximatif.** Le sentiment d'insécurité augmente quand le niveau de vie baisse : 11 % des ménages modestes se sentent en insécurité chez eux, contre 6 % des ménages aisés (Insee, 2017-2019). Pour la victimation (2016-2018), les ménages modestes sont plus touchés par les vols sans effraction et les atteintes aux véhicules, mais les plus aisés par les cambriolages. Les données sont antérieures à 2020. Je n'ai pas vérifié les autres constats de la phrase (incivilités, jeunesse des délinquants, narcotrafic).
+- **a032, invérifiable.** Le rapport d'information de l'Assemblée nationale (n° 1965) signale des créations de postes au niveau zonal et un risque de bureaucratisation. Je n'ai trouvé aucun chiffrage du coût de l'échelon zonal ni évaluation de son utilité.
+- **a033, approximatif.** La comparaison européenne va dans le sens d'une sous-dotation (données CEPEJ de 2022). La France consacre 77,2 € par habitant à la justice, contre une médiane de 85,4 €, et compte 11,3 juges pour 100 000 habitants, contre 17,6 en médiane. Les délais de traitement dépassent la moyenne européenne. Le budget progresse pourtant, avec 13,1 Md€ en crédits de paiement dans le PLF 2026, soit +1,6 %. Le mot « épuisée » ne correspond à aucun indicateur mesuré.
+
+**Limites de la vérification :**
+- Les rapports PDF du ministère de l'Intérieur et de l'Assemblée n'étaient pas lisibles par l'outil.
+- Les extraits viennent de pages HTML.
+- Les chiffres CEPEJ cités dans a033 (budget par habitant, médiane européenne, nombre de juges) viennent du rapport du Sénat et d'articles de presse juridique.
+
+**Incohérence relevée (a045 et a054) :** le projet de 2025 ne chiffre aucun total de financement. Le livret de 2026 affirme que « chacun » des engagements sera financé. Rien ne permet de vérifier que les mesures de sécurité et de justice sont couvertes.
+
+TERMINÉ 3 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/glucksmann-place-publique-ps/securite-justice: 3/3 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

@@ -1,0 +1,10 @@
+J'ai vérifié l'élément a003 (désindustrialisation) et j'ai relevé une omission. Le validateur final passe sans erreur.
+
+- **a003 : verdict « trompeur ».** Le candidat ne cite aucune source. Le rapport du Sénat de 2022 chiffre la destruction à environ 2,5 millions d'emplois industriels entre 1974 et 2020. Il attribue aussi une part de la baisse à l'externalisation (environ 17 % entre 1974 et 2017) et au progrès technique. Les analyses consultées ne présentent pas l'absence de conditionnement des aides publiques comme une cause établie. La formule « le résultat de » donne donc une cause qu'elles ne tranchent pas. Le verdict reste prudent : je n'ai ouvert que ce rapport du Sénat et un résumé de recherche.
+- **Omission (a045 et a054).** Le projet de 2025 ne chiffre aucun total. Le livret de 2026 annonce 200 milliards d'euros d'investissement public. Rien dans les deux éléments fournis ne relie ce montant à un chiffrage d'ensemble. Je n'ai pas vérifié ces deux éléments, et cette ligne se limite à ce qu'ils disent.
+
+Les fichiers sont `f01.jsonl` et `f02.jsonl`, dans `verification/faits/_travail/glucksmann-place-publique-ps/entreprises-industrie/`.
+
+TERMINÉ 1 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/glucksmann-place-publique-ps/entreprises-industrie: 1/1 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

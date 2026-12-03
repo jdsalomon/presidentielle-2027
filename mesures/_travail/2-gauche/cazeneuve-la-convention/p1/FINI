@@ -1,0 +1,15 @@
+TERMINÉ 131 mesures
+
+Les quatre fichiers `01.jsonl` à `04.jsonl` sont écrits dans `mesures/_travail/2-gauche/cazeneuve-la-convention/p1/`. Le validateur donne 0 erreur et 0 avertissement, et il ne signale plus aucun numéro officiel manquant (N°1 à N°30 tous couverts).
+
+- **Doublons :** la synthèse reprend les 30 propositions de la lettre. Chaque mesure n'a donc qu'une ligne, avec ses sources dans la lettre (propositions et passages du corps du texte) et dans la synthèse.
+- **Seniors :** N°10 et N°24 portent sur l'emploi des seniors. Je les ai fusionnés en une seule mesure, `cazeneuve-la-convention-031`, avec `numero_officiel` « N°10, N°24 ».
+- **Mesures hors numérotation :** j'en ai ajouté quatre, tirées du corps de la lettre. Ce sont 001 (refus de toute permissivité envers la haine), 002 (sécurité pour Israël et État pour les Palestiniens), 092 (laïcité comme civilité à l'école) et 129 (l'État garantit dans les services publics ce que l'Union européenne remet à demain sur l'IA). Elles ont `numero_officiel` à `null`.
+- **Doutes :**
+  - Les mesures N°27 (Europe) n'ont pas de calendrier ni de mécanisme précis dans le texte.
+  - Plusieurs mesures sont de simples orientations (`precision` = `intention`), car le texte reste très général. Ce sont par exemple celles sur le grand âge, l'outre-mer ou le pouvoir d'achat.
+  - Le pointage des pages dans `sources` pour les passages du corps de la lettre est approximatif sur quelques mesures. Les pages des propositions finales et de la synthèse sont exactes.
+- **Passages illisibles :** aucun. L'OCR n'a posé de problème sur aucune des propositions.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/cazeneuve-la-convention/p1: 131 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : securite-justice 13, europe-international 11, travail-salaires 9, finances-publiques-fiscalite 9, energie-climat 9, ecole 9, defense 8, entreprises-industrie 7, famille-enfance 6, protection-sociale 6, institutions-democratie 6, numerique-ia 6, retraites 5, agriculture-alimentation 5, etat-services-publics 4, egalite-droits-libertes 3, sante 3, enseignement-superieur-recherche 3, immigration 3, logement 2, outre-mer 1, culture-medias-sport 1, territoires-ruralite 1, transports 1

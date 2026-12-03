@@ -1,0 +1,53 @@
+{
+ "unite": "retailleau-les-republicains/institutions-democratie",
+ "a_examiner": [
+  {
+   "ref": "institutions-democratie/ric",
+   "position": "Abaisse le seuil du référendum d'initiative partagée, aujourd'hui près de 5 millions de signatures ; exemple de 2,5 millions de signatures."
+  },
+  {
+   "ref": "institutions-democratie/referendum-usage",
+   "position": "Ouvre le référendum à toute la matière législative (hors révision constitutionnelle) : révision constitutionnelle à l'automne 2027, référendums législatifs sur la politique pénale (printemps 2028) et l'immigration (été 2028), règle d'or, précaution."
+  },
+  {
+   "ref": "institutions-democratie/constitution-droits",
+   "position": "Inscrit laïcité et racines judéo-chrétiennes, droit à la sécurité (peines minimales, majorité pénale à quinze ans, rétention de sûreté, contrôles aux frontières sans limite de temps), intérêts fondamentaux de la Nation ; supprime le principe de précaution par référendum."
+  },
+  {
+   "ref": "institutions-democratie/pouvoirs-parlement",
+   "position": "Lois-cadres sur au moins trois ans fixant plafond de dépenses et mesures nouvelles en recettes (pas de loi-cadre, pas de budget) et débat parlementaire annuel « Compétences et compétitivité »."
+  },
+  {
+   "ref": "institutions-democratie/competences-locales",
+   "position": "Autorité académique dans chaque région (« qui paie co-décide »), enseignement professionnel et orientation aux régions, santé scolaire aux départements."
+  },
+  {
+   "ref": "institutions-democratie/immigration-constitution",
+   "position": "Révision constitutionnelle puis référendum législatif à l'été 2028 sur expulsions, quotas de visas, prestations (cinq ans de séjour et travail), droit du sol ; asile examiné hors des frontières ; quotas fixés par la loi."
+  },
+  {
+   "ref": "institutions-democratie/medias-sondages",
+   "position": "Triple les effectifs et le budget de VIGINUM et s'appuie sur le DSA pour le retrait accéléré des campagnes de manipulation coordonnées."
+  },
+  {
+   "ref": "institutions-democratie/conseil-constitutionnel",
+   "position": "Donne le dernier mot au peuple quand une loi est censurée (Congrès, trois cinquièmes) et charge le Conseil de vérifier que les institutions européennes respectent leurs limites."
+  },
+  {
+   "ref": "institutions-democratie/droit-europeen",
+   "position": "Écarte le droit européen lorsqu'il excède ses compétences, protège les lois d'interprétations non acceptées, interdit la surtransposition par loi organique et utilise les recours européens ; le Conseil constitutionnel vérifie les limites fixées aux institutions européennes."
+  },
+  {
+   "ref": "institutions-democratie/regle-or",
+   "position": "Soumet par l'article 89 au référendum, dans les cent jours, le projet de loi de 2011 sur l'équilibre des finances publiques ; lois-cadres sur au moins trois ans avec plafond de dépenses (pas de loi-cadre, pas de budget)."
+  },
+  {
+   "ref": "institutions-democratie/redevabilite",
+   "position": "Démissionne si le peuple désavoue par référendum la révision constitutionnelle."
+  },
+  {
+   "ref": "institutions-democratie/simplification",
+   "position": "Recentre la loi sur les principes essentiels (le reste au règlement), loi annuelle de simplification ciblée et autorité indépendante de contrôle préalable dotée d'un pouvoir de veto."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+Les 104 éléments sont vérifiés et le validateur final passe sans erreur (104/104, 12 incohérences ou omissions, 0 erreur).
+
+Plusieurs sources n'ont pas pu être relues directement, ce qui limite certaines lignes :
+- **PDF illisibles :** l'avis du HCFP, le rapport de la Cour des comptes et le Sénat n'ont pas pu être lus en PDF. Les extraits viennent de Légifrance et de sites secondaires.
+- **Fiabilité de certaines lignes :** plusieurs lignes s'appuient sur la presse spécialisée, Compta-Online, Legifiscal ou Batirama. Quand l'extrait recopié est un titre de page, c'est l'élément le plus faible de la ligne.
+- **Notes techniques :** celles du candidat n'existent pas dans le corpus, donc je les ai classées « invérifiable ».
+- **Le « 65 Md€ en 2025 » de a004 :** il n'a pas été relu dans l'avis du HCFP.
+
+Résultats principaux :
+- **Chiffres exacts :** la dette (3 595,5 Md€, 119,0 %), le déficit 2025, les avis du HCFP, les programmes d'émission de l'AFT et la dépense publique de 2025 concordent avec les sources.
+- **Faux :**
+  - a054 : le déficit de « 175 Md€ » ne correspond pas à l'Insee (152,5 Md€ en 2025, 169,1 Md€ en 2024).
+  - a390 : la « quinzaine de milliards » de fraude à la TVA n'est pas dans la Cour des comptes. La DGFiP estime 6 à 10 Md€.
+- **Trompeur :**
+  - a008 : les « records de l'OCDE » ne tiennent pas, la France étant au 2e rang pour la dépense derrière la Finlande.
+  - a042 : l'affirmation compare les intérêts de toutes les administrations publiques à des budgets de l'État seul.
+  - a044 : les « abus des associations » reprennent un scénario d'économies de l'IGF-IGÉSR qui ne porte pas sur des abus.
+  - a370 : l'actionnariat salarié est présenté comme « pas une dépense nouvelle », alors que le candidat le chiffre lui-même à environ 0,5 Md€ (1,6 Md€ avec le PFU et les BSPCE).
+  - a563 : le « 3 % du déficit » est contredit par les ordres de grandeur (44 Md€ sur 169 Md€).
+- **Chiffrages écartés des estimations indépendantes :**
+  - c126, c242, 342 : l'exonération d'IS des HLM est à 350 M€ chez le candidat, contre environ 1 Md€ pour la Cour des comptes en 2017.
+  - c004, 006 : la base zéro est à 11,5 Md€, contre près de 10 Md€ pour toutes les revues de dépenses de l'IGF réunies.
+  - c133 : le total de 1 Md€ du livret Logement compte des montants redistribués ou déjà votés.
+- **Incohérences et omissions :** elles couvrent les 125 000 contre 150 000 postes supprimés par l'IA, les doubles comptes possibles, le ciblage IA à 1 Md€ contre 1,6 Md€, et « aucune coupe dans les aides aux entreprises » face aux lignes de « Faire moins ». Elles couvrent aussi la CVAE déjà programmée à 2030 et les mesures non chiffrées absentes du total de 197 Md€.
+
+Les fichiers sont dans `verification/faits/_travail/retailleau-les-republicains/finances-publiques-fiscalite/` (f01.jsonl à f12.jsonl).
+
+Une commande Bash non prévue par les consignes (un `grep`) est passée par erreur à un moment. Elle n'a rien modifié.
+
+TERMINÉ 104 éléments vérifiés, 12 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/retailleau-les-republicains/finances-publiques-fiscalite: 104/104 éléments vérifiés, 12 incohérence(s), 0 erreur(s)

@@ -1,0 +1,22 @@
+Les 7 éléments sont vérifiés, et le validateur donne zéro erreur. Les deux incohérences qui restent sont des omissions du document.
+
+| Réf. | Verdict | Point principal |
+|---|---|---|
+| a055 | exact | Dell'Oro prévoit plus de 1 000 Md$ de capex mondial en data centers pour 2026. La partie « hors de portée de tout budget public » est un jugement que les données ne tranchent pas. |
+| a056 | approximatif | L'excédent d'épargne et l'exposition aux actifs américains sont réels. L'Institut Montaigne ne voit pas de sorties nettes massives de capitaux et attribue la hausse de la position nette surtout à la performance des marchés américains. |
+| a057 | approximatif | Les faits sont réels (directive du Commerce du 12 juin 2026, accès rétabli le 1er juillet). La directive visait les ressortissants étrangers, et c'est l'entreprise qui a coupé l'accès à tous ses clients. |
+| a058 | approximatif | L'usage d'algorithmes pour les prestations et le ciblage des contrôles est documenté. L'effet plus lourd sur les plus modestes est étayé pour le scoring de la Cnaf. Le tri de candidatures n'a pas été vérifié. |
+| a059 | approximatif | L'absence de statut propre et de pouvoir contraignant est confirmée. Pour les moyens, aucun document officiel ne dit qu'il n'y en a pas : la feuille de route de février 2026 prévoit seulement un travail pour doter l'institut de moyens techniques. |
+| a060 | exact | L'omnibus IA reporte les règles sur les systèmes à haut risque au 2 décembre 2027 (annexe III) et au 2 août 2028 (annexe I). |
+| c003 | invérifiable | La mesure n'est pas chiffrée. Je n'ai trouvé aucune estimation indépendante du retour de l'épargne européenne vers la puissance de calcul. |
+
+Quelques limites sur les sources :
+- La page de Moody's n'a pas pu être ouverte (erreur 403), donc je n'ai pas cité son chiffre dans une source recopiée.
+- Le PDF du Défenseur des droits (avril 2026) n'était pas lisible par l'outil. Je me suis appuyé sur son rapport de novembre 2024, relayé par la Banque des Territoires.
+- Pour c003, je n'ai pas ouvert de page officielle sur les 109 Md€ d'investissements annoncés en 2025 : la ligne le mentionne comme contexte, sans extrait de source.
+
+Les deux omissions sont dans `f02.jsonl`. Le besoin de « centaines de milliards par an » n'est relié à aucun montant pour la mesure de financement, et aucune dotation n'est chiffrée pour l'INESIA.
+
+TERMINÉ 7 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/cazeneuve-la-convention/numerique-ia: 7/7 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

@@ -1,0 +1,65 @@
+{
+ "unite": "philippe-horizons/logement",
+ "a_chiffrer": [
+  {
+   "ref": "philippe-horizons-158",
+   "texte": "[philippe-horizons-158] Construire 4 millions de logements en dix ans — Passer à 400 000 logements par an, dans les bassins d'emploi et près des projets industriels, de transport et d'énergie. | chiffres donnés : 4 millions logements (cible) ; 400 000 logements par an (cible) ; 274 000 mises en chantier (reference) | échéance : en dix ans | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 7 ; corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 29"
+  },
+  {
+   "ref": "philippe-horizons-159",
+   "texte": "[philippe-horizons-159] Supprimer les « frais de notaire » pour le premier achat des moins de 35 ans — Exonérer de droits de mutation l'achat de la première résidence principale ; pour un appartement de 100 000 €, le gain est de 7 000 €. | chiffres donnés : 35 ans âge (cible) ; 7 000 € euros (autre) | incidence estimée : baisse-recettes | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 29"
+  },
+  {
+   "ref": "philippe-horizons-160",
+   "texte": "[philippe-horizons-160] Créer le prêt à taux zéro « familles » : un droit à un nouveau prêt à taux zéro à la naissance de chaque enfant | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 29 ; corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 31"
+  },
+  {
+   "ref": "philippe-horizons-161",
+   "texte": "[philippe-horizons-161] Pérenniser la défiscalisation des donations aux enfants et petits-enfants pour un premier achat | incidence estimée : baisse-recettes | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 29"
+  },
+  {
+   "ref": "philippe-horizons-163",
+   "texte": "[philippe-horizons-163] Appliquer la « flat tax » aux revenus locatifs — Faire en sorte qu'il soit toujours plus intéressant de loger des familles que des touristes. | incidence estimée : baisse-recettes | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 29"
+  },
+  {
+   "ref": "philippe-horizons-164",
+   "texte": "[philippe-horizons-164] Supprimer l'impôt sur la fortune immobilière pour les logements loués en longue durée | incidence estimée : baisse-recettes | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 29"
+  },
+  {
+   "ref": "philippe-horizons-167",
+   "texte": "[philippe-horizons-167] Créer une vingtaine de zones d'accélération du logement — Y appliquer des normes simplifiées (pas de ZAN, délais réduits, contentieux simplifié) et une fiscalité allégée, près des grands sites industriels comme les EPR, près des futurs RER métropolitains et là où le tourisme exige de loger de nombreux saisonniers. | chiffres donnés : une vingtaine zones (cible) | incidence estimée : baisse-recettes | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 29"
+  },
+  {
+   "ref": "philippe-horizons-171",
+   "texte": "[philippe-horizons-171] Défiscaliser pendant trois ans la transformation des bureaux vacants en logements — Choc de transformation des 11 millions de mètres carrés de bureaux vacants. | chiffres donnés : trois ans durée (duree) ; 11 millions mètres carrés (cible) | incidence estimée : baisse-recettes | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 30"
+  },
+  {
+   "ref": "philippe-horizons-172",
+   "texte": "[philippe-horizons-172] Taxer plus fortement les bureaux qui restent vacants après la période de défiscalisation | incidence estimée : hausse-recettes | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 30"
+  },
+  {
+   "ref": "philippe-horizons-176",
+   "texte": "[philippe-horizons-176] Attribuer aux maires une partie de la TVA sur les logements neufs pour les inciter à construire | incidence estimée : baisse-recettes | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 30"
+  },
+  {
+   "ref": "philippe-horizons-178",
+   "texte": "[philippe-horizons-178] Supprimer la réduction de loyer de solidarité en contrepartie d'objectifs de production élevés | incidence estimée : economie | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 30"
+  },
+  {
+   "ref": "philippe-horizons-180",
+   "texte": "[philippe-horizons-180] Appliquer des surloyers aux locataires qui dépassent les plafonds du logement social | incidence estimée : hausse-recettes | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 30"
+  },
+  {
+   "ref": "philippe-horizons-182",
+   "texte": "[philippe-horizons-182] Inciter les communes qui comptent plus de 40 % de logements sociaux à construire du logement privé — Au-delà de 40 % de logement social dans une ville, il n'y a plus de mixité sociale ; il faut aider ces communes à construire du logement privé. | chiffres donnés : 40 % de logements sociaux (cible) | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 30"
+  },
+  {
+   "ref": "philippe-horizons-264",
+   "texte": "[philippe-horizons-264] Pérenniser le prêt à taux zéro — Présenté en complément du prêt à taux zéro « famille ». | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/themes/logement.md (https://www.edouardphilippe.fr/programme/logement)"
+  },
+  {
+   "ref": "philippe-horizons-265",
+   "texte": "[philippe-horizons-265] Permettre, pour la location longue durée dans le neuf comme dans l'ancien, la déduction des charges et un amortissement accéléré par rapport au « Jeanbrun » — Déductions appliquées avant le prélèvement forfaitaire unique sur les revenus de la location longue durée. | incidence estimée : baisse-recettes | où : corpus/3-centre/philippe-horizons/themes/logement.md (https://www.edouardphilippe.fr/programme/logement)"
+  }
+ ]
+}

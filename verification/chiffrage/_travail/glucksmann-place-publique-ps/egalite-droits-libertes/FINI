@@ -1,0 +1,23 @@
+J'ai écrit les 8 lignes dans `e01.jsonl`. La validation finale passe sans aucune erreur.
+
+Quatre mesures sont chiffrées et quatre sont `inestimable`. Les montants sont en Md€ par an, en régime de croisière :
+
+| Mesure | Fourchette | Méthode | Confiance |
+|---|---|---|---|
+| 286 – laïcité école et MIVILUDES | 0,002 à 0,01 | calcul | faible |
+| 296 – plan violences sexistes et sexuelles | 0,2 à 1,0 | estimation indépendante | moyenne |
+| 311 – Défenseur des droits | 0,006 à 0,016 | calcul | faible |
+| 320 – sécurité des lieux de culte juifs et musulmans | 0 à 0,05 | calcul | faible |
+| 302, 307, 313, 315 | aucun montant | inestimable | faible |
+
+- **286 :** seul le renforcement de la MIVILUDES est compté. L'abolition progressive des régimes dérogatoires, qui pourrait donner une économie (traitement des ministres des cultes en Alsace-Moselle, de l'ordre de 40 à 58 M€ par an), ne l'est pas. Je n'ai pas vérifié ce chiffre dans une source officielle.
+- **296 :** le candidat annonce un milliard d'euros sans durée. J'ai retenu 0,2 si l'enveloppe s'étale sur 5 ans, comme le pacte d'État espagnol, et 1,0 si elle est annuelle. La Fondation des femmes estime le besoin à 2,6 à 5,4 Md€ par an, contre 184,4 M€ dépensés par l'État en 2023.
+- **311 :** je suis parti des 31,2 M€ de crédits demandés pour 2026 et j'ai supposé un renforcement de 20 à 50 %. Ce pourcentage est une hypothèse de ma part.
+- **320 :** le maintien du dispositif existant ne coûte rien de plus. Pour le renforcement, j'ai supposé 15 % du coût de Sentinelle, soit environ 340 M€ en 2020. Cette part de 15 % est arbitraire, car la part de Sentinelle consacrée aux lieux de culte n'est pas publiée.
+- **Mesures inestimables :** 302, 307, 313 et 315 sont trop vagues. Il manque les dispositifs, les effectifs concernés ou les montants unitaires.
+
+Certains extraits viennent des résumés de recherche, pas du texte des pages. Les PDF de la Cour des comptes et de la DREES étaient illisibles à l'ouverture. Les extraits de la Cour des comptes (pour 320) et du Sénat sur la MIVILUDES (pour 286) sont donc à contrôler à la main.
+
+TERMINÉ 4 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/glucksmann-place-publique-ps/egalite-droits-libertes: 8/8 mesures chiffrées, 0 erreur(s)

@@ -1,0 +1,1126 @@
+{
+ "doublons": [
+  {
+   "ids": [
+    "melenchon-lfi-015",
+    "melenchon-lfi-1052"
+   ],
+   "raison": "Abolir Parcoursup et MonMaster"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-016",
+    "melenchon-lfi-1053"
+   ],
+   "raison": "Créer 250 000 places à l'université"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-004",
+    "melenchon-lfi-1141"
+   ],
+   "raison": "Revaloriser les APL de 10 %"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-008",
+    "melenchon-lfi-1138"
+   ],
+   "raison": "SMIC à 1 700 € net"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-002",
+    "melenchon-lfi-1076"
+   ],
+   "raison": "+10 % point d'indice fonctionnaires, dégel dans la loi"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-011",
+    "melenchon-lfi-1143"
+   ],
+   "raison": "Prix des carburants à 1,70 €/litre"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-300",
+    "melenchon-lfi-1144"
+   ],
+   "raison": "Première tranche gratuite d'électricité, chaleur, eau, gaz"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-241",
+    "melenchon-lfi-1145"
+   ],
+   "raison": "Stocks tampons de matières premières alimentaires"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-298",
+    "melenchon-lfi-1146"
+   ],
+   "raison": "Garantie d'autonomie au seuil de pauvreté"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-148",
+    "melenchon-lfi-1160"
+   ],
+   "raison": "Réduire le prix des billets de train, fin de la gestion algorithmique"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-350",
+    "melenchon-lfi-1161"
+   ],
+   "raison": "Sécurité sociale de l'alimentation, expérimentation"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-168",
+    "melenchon-lfi-1158"
+   ],
+   "raison": "Tarifs réglementés de l'énergie"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-145",
+    "melenchon-lfi-1224"
+   ],
+   "raison": "Pôle public des transports et maillage de transports publics"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-155",
+    "melenchon-lfi-1231"
+   ],
+   "raison": "Commande publique et leasing social, voitures électriques légères"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-157",
+    "melenchon-lfi-1232"
+   ],
+   "raison": "Garages solidaires et aide à la réparation"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-151",
+    "melenchon-lfi-1229"
+   ],
+   "raison": "Transports publics à la demande hors zones denses"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-744",
+    "melenchon-lfi-1234"
+   ],
+   "raison": "Achever la couverture fibre (la version 1234 ajoute le mobile mais reprend la mesure)"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-747",
+    "melenchon-lfi-1236"
+   ],
+   "raison": "Maintien des guichets physiques et formulaires papier"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-063",
+    "melenchon-lfi-1278"
+   ],
+   "raison": "100 % Sécu, intégration des complémentaires"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-346",
+    "melenchon-lfi-1257"
+   ],
+   "raison": "Supprimer franchises médicales et participations forfaitaires"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-061",
+    "melenchon-lfi-1281"
+   ],
+   "raison": "Élections et conseils d'administration de la Sécurité sociale"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-665",
+    "melenchon-lfi-1279"
+   ],
+   "raison": "Remplacer/supprimer l'ONDAM"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-666",
+    "melenchon-lfi-1299"
+   ],
+   "raison": "Sortir de la T2A"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-668",
+    "melenchon-lfi-1211"
+   ],
+   "raison": "Rouvrir urgences, maternités, EHPAD à moins de 30 minutes"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-671",
+    "melenchon-lfi-1282",
+    "melenchon-lfi-1283"
+   ],
+   "raison": "Maillage de centres de santé publics salariés"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-673",
+    "melenchon-lfi-1285"
+   ],
+   "raison": "Réguler l'installation des médecins, guichets uniques"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-675",
+    "melenchon-lfi-1310"
+   ],
+   "raison": "Places en faculté de médecine et écoles normales de la santé et du social"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-676",
+    "melenchon-lfi-1312"
+   ],
+   "raison": "Contrats d'études dans les formations médicales/paramédicales"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-669",
+    "melenchon-lfi-1213"
+   ],
+   "raison": "Plan pluriannuel de recrutement des professionnels du soin et médico-social"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-679",
+    "melenchon-lfi-1289"
+   ],
+   "raison": "Bouclier contre la financiarisation de la santé"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-683",
+    "melenchon-lfi-383"
+   ],
+   "raison": "Remboursement des séances de psychothérapie (portée proche mais 683 plus large; voir ci-dessous)"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1216",
+    "melenchon-lfi-492"
+   ],
+   "raison": "Zone tampon pesticides autour des habitations, crèches, écoles, hôpitaux"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-482",
+    "melenchon-lfi-1277"
+   ],
+   "raison": "Fonds d'aide aux victimes des pollutions et lanceurs d'alerte"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-642",
+    "melenchon-lfi-1327"
+   ],
+   "raison": "Fonds d'indemnisation des victimes du chlordécone"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-634",
+    "melenchon-lfi-1319"
+   ],
+   "raison": "Santé environnementale dans toutes les politiques, évaluation santé-environnement"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-636",
+    "melenchon-lfi-1321"
+   ],
+   "raison": "Plan perturbateurs endocriniens zéro exposition"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-637",
+    "melenchon-lfi-1322"
+   ],
+   "raison": "Principe de précaution sanitaire, liste d'interdiction"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-638",
+    "melenchon-lfi-1323"
+   ],
+   "raison": "Doubler le budget du programme de recherche environnement-santé-travail"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-639",
+    "melenchon-lfi-1324"
+   ],
+   "raison": "Moyens de l'INCa et registre national des cancers"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-640",
+    "melenchon-lfi-1325"
+   ],
+   "raison": "Former les professionnels de santé aux maladies écologiques"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-641",
+    "melenchon-lfi-1326"
+   ],
+   "raison": "Interrogatoire allergique en médecine scolaire et du travail"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-643",
+    "melenchon-lfi-1380"
+   ],
+   "raison": "Épidémies et pandémies = catastrophes naturelles"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-644",
+    "melenchon-lfi-1381"
+   ],
+   "raison": "Plan d'adaptation aux pandémies et zoonoses"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-645",
+    "melenchon-lfi-1382"
+   ],
+   "raison": "Réquisition des entreprises de matériel sanitaire en pandémie"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-646",
+    "melenchon-lfi-1383"
+   ],
+   "raison": "Interdire les brevets sur médicaments d'urgence"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-647",
+    "melenchon-lfi-1364"
+   ],
+   "raison": "Éradiquer le VIH, plan national"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-648",
+    "melenchon-lfi-1367"
+   ],
+   "raison": "Pôle public du médicament"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-649",
+    "melenchon-lfi-1369"
+   ],
+   "raison": "Réserve stratégique de médicaments essentiels"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-652",
+    "melenchon-lfi-1371"
+   ],
+   "raison": "Contrôle des prix des produits de santé"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-653",
+    "melenchon-lfi-1374"
+   ],
+   "raison": "Produire massivement vaccins sous licence d'office"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-654",
+    "melenchon-lfi-1375"
+   ],
+   "raison": "R&D publique sur antibiotiques et antibiorésistance"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-655",
+    "melenchon-lfi-1376"
+   ],
+   "raison": "Production publique de biomédicaments"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-657",
+    "melenchon-lfi-1275"
+   ],
+   "raison": "Interdire les additifs dangereux, liste bio"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-658",
+    "melenchon-lfi-1328"
+   ],
+   "raison": "Taux maximaux de sel, sucre, acides gras saturés"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-659",
+    "melenchon-lfi-1329"
+   ],
+   "raison": "Nutri-Score obligatoire"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-660",
+    "melenchon-lfi-1330"
+   ],
+   "raison": "Interdire la publicité alimentaire ciblant enfants"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-661",
+    "melenchon-lfi-1331"
+   ],
+   "raison": "Heure hebdomadaire d'éducation à la nutrition"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-662",
+    "melenchon-lfi-1332"
+   ],
+   "raison": "Cinq fruits et légumes de saison à prix bloqués"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-663",
+    "melenchon-lfi-1333"
+   ],
+   "raison": "Restauration collective 100 % bio et locale"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-687",
+    "melenchon-lfi-1360"
+   ],
+   "raison": "Légalisation du cannabis par monopole d'État"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-688",
+    "melenchon-lfi-1361"
+   ],
+   "raison": "Affecter recettes taxes cannabis à la lutte contre les addictions"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1356",
+    "melenchon-lfi-441"
+   ],
+   "raison": "Accès à l'IVG (portée voisine; non retenu si doute)"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1354",
+    "melenchon-lfi-018"
+   ],
+   "raison": "3 milliards contre les violences faites aux femmes"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1353",
+    "melenchon-lfi-434"
+   ],
+   "raison": "Violences obstétricales et gynécologiques"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1336",
+    "melenchon-lfi-322"
+   ],
+   "raison": "Médecine du travail élargie aux chômeurs"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1217",
+    "melenchon-lfi-439"
+   ],
+   "raison": "Permanences/dispositifs itinérants pour femmes victimes de violences en zones rurales"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1186",
+    "melenchon-lfi-021"
+   ],
+   "raison": "700 000 rénovations/isolations de logements par an"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-172",
+    "melenchon-lfi-1187"
+   ],
+   "raison": "Service public de la rénovation énergétique"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-175",
+    "melenchon-lfi-1188"
+   ],
+   "raison": "Remplacer chauffages fioul et gaz par systèmes sans GES"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-177",
+    "melenchon-lfi-1189"
+   ],
+   "raison": "Guichet unique public et formations métiers de la rénovation"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-209",
+    "melenchon-lfi-1183"
+   ],
+   "raison": "Plan de protection du foncier et ZAN"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-426",
+    "melenchon-lfi-1190"
+   ],
+   "raison": "Espaces de gratuité au service des liens sociaux"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-234",
+    "melenchon-lfi-1194"
+   ],
+   "raison": "Conventions pluriannuelles pour associations, fin des appels à projets"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-623",
+    "melenchon-lfi-1198"
+   ],
+   "raison": "Plan d'urgence équipements sportifs"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-447",
+    "melenchon-lfi-1202"
+   ],
+   "raison": "Service public de la petite enfance"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1206",
+    "melenchon-lfi-530"
+   ],
+   "raison": "Gratuité transports scolaires (530 est plus large; voir doute)"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-564",
+    "melenchon-lfi-1208"
+   ],
+   "raison": "Plus de lycées professionnels et centres polytechniques"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-573",
+    "melenchon-lfi-1210"
+   ],
+   "raison": "Places d'internat gratuites pour apprentis et élèves de la voie pro"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-574",
+    "melenchon-lfi-1059"
+   ],
+   "raison": "Service public national de l'orientation"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-567",
+    "melenchon-lfi-1116"
+   ],
+   "raison": "Encadrement public de la création des CFA"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-565",
+    "melenchon-lfi-1120"
+   ],
+   "raison": "Centres polytechniques professionnels"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1225",
+    "melenchon-lfi-147"
+   ],
+   "raison": "Rouvrir lignes ferroviaires du quotidien (147/1226/1227)"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-147",
+    "melenchon-lfi-1226",
+    "melenchon-lfi-1227"
+   ],
+   "raison": "Lignes du quotidien, plus de trains, tarifs accessibles, guichets physiques"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1233",
+    "melenchon-lfi-158"
+   ],
+   "raison": "Fret ferroviaire, fluvial et maritime / report modal"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1241",
+    "melenchon-lfi-307"
+   ],
+   "raison": "Garantie d'emploi pour chômeurs de longue durée"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1139",
+    "melenchon-lfi-002"
+   ],
+   "raison": "Compensation intégrale pour collectivités de la hausse du point d'indice"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1140",
+    "melenchon-lfi-396"
+   ],
+   "raison": "AAH au niveau du SMIC"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1142",
+    "melenchon-lfi-238"
+   ],
+   "raison": "Interdire la réduflation"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1155",
+    "melenchon-lfi-302"
+   ],
+   "raison": "Plafonner frais d'incidents bancaires"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1156",
+    "melenchon-lfi-497"
+   ],
+   "raison": "Gestion publique de l'eau en régies locales"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1159",
+    "melenchon-lfi-498"
+   ],
+   "raison": "Tarification progressive et différenciée de l'eau"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1162",
+    "melenchon-lfi-303"
+   ],
+   "raison": "Automatisation des prestations sociales"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1171",
+    "melenchon-lfi-889"
+   ],
+   "raison": "Rouvrir des guichets physiques dans les services publics"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-896",
+    "melenchon-lfi-895"
+   ],
+   "raison": "voisins, non retenu"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-299",
+    "melenchon-lfi-895"
+   ],
+   "raison": "Objectif zéro sans-abri"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-905",
+    "melenchon-lfi-006"
+   ],
+   "raison": "Réquisition des logements vacants (006 plus large; voisin)"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-907",
+    "melenchon-lfi-1254"
+   ],
+   "raison": "Régulation des meublés touristiques (quota) — 907 plus précis"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-073",
+    "melenchon-lfi-796"
+   ],
+   "raison": "Convoquer une Constituante pour la 6e République"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-778",
+    "melenchon-lfi-074"
+   ],
+   "raison": "Référendum d'initiative citoyenne / référendums citoyens (voisin)"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-059",
+    "melenchon-lfi-877"
+   ],
+   "raison": "Éco-régions"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-024",
+    "melenchon-lfi-136"
+   ],
+   "raison": "voisins, non retenu"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-025",
+    "melenchon-lfi-892"
+   ],
+   "raison": "Renforcer moyens sécurité civile/SDIS"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-109",
+    "melenchon-lfi-023"
+   ],
+   "raison": "voisins, non retenu"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-030",
+    "melenchon-lfi-003"
+   ],
+   "raison": "voisins, non retenu"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-039",
+    "melenchon-lfi-036"
+   ],
+   "raison": "voisins, non retenu"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-033",
+    "melenchon-lfi-034"
+   ],
+   "raison": "voisins, non retenu"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1177",
+    "melenchon-lfi-869"
+   ],
+   "raison": "voisins, non retenu"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-043",
+    "melenchon-lfi-937"
+   ],
+   "raison": "voisins, non retenu"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1031",
+    "melenchon-lfi-1031"
+   ],
+   "raison": "placeholder"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1015",
+    "melenchon-lfi-375"
+   ],
+   "raison": "voisins, non retenu"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1018",
+    "melenchon-lfi-349"
+   ],
+   "raison": "AME (portée différente)"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1095",
+    "melenchon-lfi-582"
+   ],
+   "raison": "Supprimer le crédit d'impôt recherche au profit de dotations récurrentes"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1105",
+    "melenchon-lfi-581"
+   ],
+   "raison": "Supprimer l'ANR"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1092",
+    "melenchon-lfi-591"
+   ],
+   "raison": "Supprimer le HCÉRES"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1099",
+    "melenchon-lfi-592"
+   ],
+   "raison": "Abroger LRU et Fioraso, cadre national des diplômes"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1101",
+    "melenchon-lfi-594"
+   ],
+   "raison": "Interdire le caractère lucratif des écoles privées du supérieur"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1108",
+    "melenchon-lfi-570"
+   ],
+   "raison": "Protéger les cursus courts, BTS/BUT en licences"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1123",
+    "melenchon-lfi-584"
+   ],
+   "raison": "Service public de la publication scientifique"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1130",
+    "melenchon-lfi-583"
+   ],
+   "raison": "Fin des partenariats universitaires avec entreprises impliquées dans crimes de guerre"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1085",
+    "melenchon-lfi-595"
+   ],
+   "raison": "Grand plan immobilier universitaire"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1055",
+    "melenchon-lfi-586"
+   ],
+   "raison": "Gratuité de l'enseignement supérieur"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1056",
+    "melenchon-lfi-379"
+   ],
+   "raison": "Repas à un euro au Crous"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1058",
+    "melenchon-lfi-380"
+   ],
+   "raison": "Logements étudiants et jeunes travailleurs (1058 chiffre 30 000/an; voisin)"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1054",
+    "melenchon-lfi-007"
+   ],
+   "raison": "Garantie d'autonomie jeunes sous seuil de pauvreté"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1073",
+    "melenchon-lfi-589"
+   ],
+   "raison": "Titularisation des contractuels de l'ESR"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1096",
+    "melenchon-lfi-577"
+   ],
+   "raison": "voisins, non retenu"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1113",
+    "melenchon-lfi-578"
+   ],
+   "raison": "Plans généraux de thèmes de recherche sur secteurs d'avenir"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1115",
+    "melenchon-lfi-1115"
+   ],
+   "raison": "placeholder"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1264",
+    "melenchon-lfi-1076"
+   ],
+   "raison": "voisins, non retenu"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1132",
+    "melenchon-lfi-238"
+   ],
+   "raison": "Blocage des prix de première nécessité"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1133",
+    "melenchon-lfi-009"
+   ],
+   "raison": "voisins, non retenu"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1134",
+    "melenchon-lfi-063"
+   ],
+   "raison": "100 % Sécu zéro reste à charge"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1135",
+    "melenchon-lfi-899"
+   ],
+   "raison": "voisins, non retenu"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1228",
+    "melenchon-lfi-1228"
+   ],
+   "raison": "placeholder"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1243",
+    "melenchon-lfi-099"
+   ],
+   "raison": "voisins, non retenu"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1244",
+    "melenchon-lfi-296"
+   ],
+   "raison": "voisins, non retenu"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1245",
+    "melenchon-lfi-125"
+   ],
+   "raison": "voisins, non retenu"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1247",
+    "melenchon-lfi-233"
+   ],
+   "raison": "voisins, non retenu"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1214",
+    "melenchon-lfi-385"
+   ],
+   "raison": "Service public de la dépendance"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1235",
+    "melenchon-lfi-743"
+   ],
+   "raison": "voisins, non retenu"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1184",
+    "melenchon-lfi-497"
+   ],
+   "raison": "voisins, non retenu"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1203",
+    "melenchon-lfi-542"
+   ],
+   "raison": "voisins, non retenu"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1223",
+    "melenchon-lfi-1223"
+   ],
+   "raison": "placeholder"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1259",
+    "melenchon-lfi-348"
+   ],
+   "raison": "Indemnisation protectrice des arrêts de travail"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1262",
+    "melenchon-lfi-671"
+   ],
+   "raison": "Service public de soins primaires / centres de santé salariés"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1269",
+    "melenchon-lfi-1297"
+   ],
+   "raison": "voisins, non retenu"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1285",
+    "melenchon-lfi-673"
+   ],
+   "raison": "Réguler l'installation des médecins"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1309",
+    "melenchon-lfi-669"
+   ],
+   "raison": "voisins, non retenu"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1300",
+    "melenchon-lfi-347"
+   ],
+   "raison": "Fin des dépassements d'honoraires"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1302",
+    "melenchon-lfi-1303"
+   ],
+   "raison": "voisins, non retenu"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1273",
+    "melenchon-lfi-685"
+   ],
+   "raison": "Abolition de la contention et de l'isolement"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1215",
+    "melenchon-lfi-681"
+   ],
+   "raison": "Maillage et moyens des CMP"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1360",
+    "melenchon-lfi-687"
+   ],
+   "raison": "Cannabis (déjà listé)"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1313",
+    "melenchon-lfi-1313"
+   ],
+   "raison": "placeholder"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1148",
+    "melenchon-lfi-321"
+   ],
+   "raison": "Abroger la loi plein emploi / France Travail et obligation d'activité"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1153",
+    "melenchon-lfi-014"
+   ],
+   "raison": "voisins, non retenu"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1157",
+    "melenchon-lfi-218"
+   ],
+   "raison": "voisins, non retenu"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1182",
+    "melenchon-lfi-1182"
+   ],
+   "raison": "placeholder"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1204",
+    "melenchon-lfi-1204"
+   ],
+   "raison": "placeholder"
+  },
+  {
+   "ids": [
+    "melenchon-lfi-1000",
+    "melenchon-lfi-1000"
+   ],
+   "raison": "placeholder"
+  }
+ ]
+}

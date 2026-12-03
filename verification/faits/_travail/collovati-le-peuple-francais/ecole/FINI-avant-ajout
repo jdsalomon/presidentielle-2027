@@ -1,0 +1,12 @@
+La validation finale passe sans erreur. J'ai vérifié l'élément `a011` et relevé 3 incohérences ou omissions.
+
+- **`a011` (invérifiable) :** c'est une prévision sans source ni indicateur, et aucune évaluation de cette réforme n'existe. Je n'ai pu donner que le point de départ : à PISA 2022, la compréhension de l'écrit des élèves français est passée de 493 à 474 points depuis 2018. Cet extrait vient de la page de l'ih2ef, qui ne donne pas le score de la France en mathématiques.
+- **Incohérence 1 (`a019`, `a020`) :** les recettes chiffrées ne totalisent que 152 Mds (impôts sur les revenus 90 + impôts sur les sociétés 62), les autres recettes n'étant pas chiffrées. Les dépenses par administrations totalisent 570 Mds (150 + 120 + 300). Le document ne présente ni total ni solde.
+- **Incohérence 2 (`a019`, `a020`) :** les économies listées par le candidat font environ 343 Mds, jusqu'à 373 Mds avec la fourchette haute sur les non-remplacements de fonctionnaires. Ce total dépasse les 300 Mds attribués à l'État.
+- **Omission (`a011`) :** le coût de la réforme de l'Éducation nationale n'apparaît dans aucune ligne du budget.
+
+Les fichiers sont `f01.jsonl` et `f02.jsonl`, dans `verification/faits/_travail/collovati-le-peuple-francais/ecole/`.
+
+TERMINÉ 1 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/collovati-le-peuple-francais/ecole: 1/1 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

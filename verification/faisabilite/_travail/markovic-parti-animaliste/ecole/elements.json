@@ -1,0 +1,33 @@
+{
+ "unite": "markovic-parti-animaliste/ecole",
+ "a_examiner": [
+  {
+   "ref": "ecole/enseignements-nouveaux",
+   "position": "Enseignement de la sensibilité animale et du respect des animaux, éthologie, empathie, interdiction des dissections, cuisine végétale dès le CP."
+  },
+  {
+   "ref": "ecole/voie-pro",
+   "position": "Socle d'éthologie dans les filières en contact avec les animaux et cours de cuisine végétale en hôtellerie-restauration."
+  },
+  {
+   "ref": "ecole/formation-ens",
+   "position": "Former les enseignants du primaire et du secondaire au lien entre violences et au repérage des mauvais traitements."
+  },
+  {
+   "ref": "ecole/civique-laicite",
+   "position": "Éducation à la citoyenneté dès la 6e avec épreuve à fort coefficient, sanction des établissements ne respectant pas la neutralité."
+  },
+  {
+   "ref": "ecole/protection-enfance",
+   "position": "Former les enseignants au repérage des mauvais traitements et prendre au sérieux la parole de l'enfant."
+  },
+  {
+   "ref": "ecole/cantine",
+   "position": "Alternatives végétales dans le programme européen « Lait à l'école » et développement du programme « Fruits et légumes à l'école »."
+  },
+  {
+   "ref": "ecole/influence-privee",
+   "position": "Préserver le milieu scolaire de l'intrusion de représentants d'intérêts privés et sanctionner les établissements ne respectant pas la neutralité."
+  }
+ ]
+}

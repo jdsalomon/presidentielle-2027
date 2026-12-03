@@ -1,0 +1,25 @@
+Les 8 éléments sont vérifiés et la validation finale passe sans erreur (8 éléments, 2 incohérences ou omissions, 0 erreur). Les lignes sont dans `f01.jsonl` (éléments) et `f02.jsonl` (incohérences).
+
+Verdicts :
+- **a181 (Cannes, grec, latin, philosophie)** : invérifiable. Les ateliers périscolaires d'étymologie existent depuis 2015, mais je n'ai trouvé aucune évaluation du « succès ». Les chiffres sont ceux de la mairie.
+- **a182 (carte scolaire)** : approximatif. L'évitement par les familles favorisées est documenté par la Cour des comptes. « Contre leur gré » et « monopole » sont des formulations absolues que les données ne mesurent pas.
+- **a208 (sans diplôme, classements)** : approximatif. Les sorties précoces sont à 7,6 % en 2023. La France est dans la moyenne OCDE en mathématiques à PISA 2022, mais sous les moyennes européennes à PIRLS et TIMSS.
+- **a209 (niveau en baisse, programmes)** : trompeur. La baisse est visible à PISA, mais TIMSS et PIRLS sont stables en CM1. Le lien avec les programmes est une corrélation sans donnée.
+- **a210 (écoles différenciées par le public)** : approximatif. La différenciation sociale entre établissements est documentée, pas la comparaison avec les pédagogies.
+- **a211 (effets du chèque-éducation)** : invérifiable. L'OCDE donne des résultats partagés et aucune évaluation française n'existe.
+- **a212 (internats d'excellence)** : approximatif. Les 307 établissements et les 30 000 places datent de 2021-2022, donc « aujourd'hui » n'est pas confirmé. Je n'ai pas retrouvé la date de 2008 ni la critique sous Hollande.
+- **c014 (chèque-éducation « neutre »)** : approximatif. La neutralité ne vaut que pour les élèves déjà dans le public. Un crédit au coût complet augmenterait la dépense pour le privé sous contrat, financé à environ 73 % par des fonds publics.
+
+Incohérences et omissions :
+- **Omission** : la hausse de 20 % des rémunérations des enseignants en cinq ans n'apparaît dans aucun chiffrage. Le budget d'ensemble annonce 200 milliards d'euros d'économies sans détail.
+- **Incohérence** : le « droit réel au libre choix » s'accorde mal avec la liberté donnée aux chefs d'établissement de refuser des élèves. La neutralité financière ne tient pas non plus pour les élèves du privé et du hors contrat.
+
+Limites à connaître :
+- **Extraits non lus dans les pages** : plusieurs extraits viennent des résumés de recherche, faute de page lisible. C'est le cas du rapport de la Cour des comptes de mars 2026 (PDF illisible), de la page OCDE (403) et du Café pédagogique.
+- **Chiffre de 73 %** : je n'ai pas pu recopier de phrase de la Cour des comptes sur ce chiffre. Il figure dans `realite` et `explication` de c014, mais la source citée est l'article du Café pédagogique, avec son titre comme extrait.
+- **Date de la page Cannes** : la page ne donne pas de date. J'ai mis « 2025 » en estimation.
+- **Chiffres PIRLS et TIMSS** : ils viennent de résumés de recherche et de la page IH2EF. Les notes DEPP en PDF n'ont pas pu être lues.
+
+TERMINÉ 8 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/lisnard-nouvelle-energie/ecole: 8/8 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

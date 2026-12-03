@@ -1,0 +1,14 @@
+J'ai chiffré la mesure 050 (traquer le travail dissimulé) dans `e01.jsonl`. Elle est classée en recette, avec une fourchette de 0,5 à 1,6 Md€ par an et une confiance faible. Le validateur ne signale aucune erreur, en mode partiel comme en mode final.
+
+- **Méthode :** c'est un calcul à partir des redressements Urssaf de 2024, soit près de 1,6 Md€ (communiqué du ministère de l'Économie du 6 mars 2025). Je n'ai pas trouvé d'estimation officielle ou indépendante de cette mesure.
+- **Borne basse :** une hausse de 30 % des redressements, proche du rythme 2023-2024, soit 0,5 Md€.
+- **Borne haute :** un doublement des redressements, soit 1,6 Md€. Elle reste très en dessous du socle de fraude au travail dissimulé estimé par le HCFiPS à 6 à 7,8 Md€ de cotisations en 2024. Je n'ai pu citer cette estimation que d'après un article de Boursorama, le PDF du rapport étant illisible.
+- **Classement :** la liste indiquait une dépense, mais l'effet principal est un gain de cotisations et de sanctions. Je l'ai donc classée en recette.
+- **Coût des contrôles :** il n'est pas déduit, faute de source sur les effectifs, ce qui surestime le net.
+- **Redressement et encaissement :** les montants sont des redressements notifiés, pas des sommes encaissées. IFRAP avance un taux d'encaissement d'environ 7,6 %, sans source officielle. La recette réelle serait donc plus basse.
+- **Chevauchement possible :** la mesure 115 du candidat chiffre déjà 2 Md€ sur la fraude sociale. Un recouvrement de cotisations peut en recouper une partie, et je ne l'ai pas retranché.
+- **Non valorisé :** les sanctions contre les salariés et la dissolution d'entreprises.
+
+TERMINÉ 1 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/collovati-le-peuple-francais/travail-salaires: 1/1 mesures chiffrées, 0 erreur(s)

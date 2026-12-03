@@ -1,0 +1,18 @@
+Les 5 lignes sont écrites dans `e01.jsonl` et la validation passe sans erreur. Seules 2 mesures sur 5 ont un montant, et leurs sources sont fragiles.
+
+| Mesure | Résultat | Confiance |
+|---|---|---|
+| 128 (salaire net par baisse de la dépense sociale) | Inestimable : la part des économies reversée n'est pas donnée. | faible |
+| 130 (exonération au-delà de 35 h) | 0,5 à 1,5 Md€ par an, en plus du droit actuel. | faible |
+| 131 (cotisations patronales supprimées au-delà de la 37e heure) | 1,5 à 4 Md€ par an. | faible |
+| 132 (prépas apprentissage, métiers de production) | Inestimable : aucune source officielle ouverte pour le coût des prépas. | faible |
+| 133 (droit à la reconversion face à l'IA) | Inestimable : ni périmètre, ni contenu du droit, ni financeur. | faible |
+
+- **Mesure 130 :** les heures supplémentaires sont déjà exonérées aujourd'hui, pour environ 4 Md€ au total. J'ai donc compté seulement le surcoût, c'est-à-dire la levée du plafond de 7 500 € (environ 1 Md€ selon la ministre des comptes publics, rapporté par NosParlementaires) avec une marge d'incertitude. Les cotisations salariales (2,38 Md€ en 2026, extrait de l'amendement Sénat n° 941) sont déjà dans ce régime. Les 1,7 Md€ d'impôt (Cour des comptes, 2023) viennent d'un résumé de recherche : je n'ai pas pu lire le PDF.
+- **Mesure 131 :** c'est un calcul à hypothèses fortes. Je suis parti de la rémunération des heures supplémentaires déduite des 2,38 Md€ (environ 21 Md€). J'ai supposé 40 à 60 % de ces heures au-delà de la 37e, et un taux patronal effectif de 20 à 35 %. Je n'ai pu ouvrir aucune donnée DARES ou ACOSS pour confirmer ces parts.
+- **Mesure 132 :** les prépas représenteraient environ 0,05 à 0,1 Md€ par an (260 M€ sur quatre ans, d'après Centre Inffo). Je n'ai pas retenu ce chiffre, car la page de Centre Inffo n'a pas pu être ouverte.
+- **Autres sources :** plusieurs PDF de la Cour des comptes, du HCFiPS et du PLF 2025 ne se sont pas ouverts, et certains chiffres ne reposent que sur des résumés de recherche.
+
+TERMINÉ 5 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/philippe-horizons/travail-salaires: 5/5 mesures chiffrées, 0 erreur(s)

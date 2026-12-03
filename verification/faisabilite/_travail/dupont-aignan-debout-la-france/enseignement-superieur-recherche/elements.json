@@ -1,0 +1,73 @@
+{
+ "unite": "dupont-aignan-debout-la-france/enseignement-superieur-recherche",
+ "a_examiner": [
+  {
+   "ref": "enseignement-superieur-recherche/selection-parcoursup",
+   "position": "Simplifier l'accès au supérieur pour les enfants français hors réseau AEFE, faciliter la reconnaissance des diplômes étrangers avec une admission parallèle, et supprimer les procédures d'exception aux concours des grandes écoles qui violent l'égalité républicaine."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/budget-esr",
+   "position": "Porter l'effort de recherche au-dessus de 3 % du PIB dès 2029 (2,2 % aujourd'hui), avec 3 Md€ pour la recherche."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/bourses-revenu",
+   "position": "Augmenter le nombre de boursiers français, 1 Md€ par an pour les jeunes et crédit d'études pour ceux ayant quitté tôt l'école."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/droits-inscription",
+   "position": "Stopper la hausse des frais annexes de scolarité et réaffirmer l'accès gratuit à l'enseignement supérieur et aux concours."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/formation-sante",
+   "position": "Bourse pour les étudiants en médecine en échange d'une installation en zone sous-dotée pendant leurs 5 premières années."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/valorisation",
+   "position": "Accompagner l'innovation au service des entreprises avec 3 Md€ pour la recherche scientifique afin de convertir les inventions en innovations industrielles."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/pilotage-recherche",
+   "position": "Valoriser et protéger CEA, INRIA et CNRS contre le vol de savoir et les intérêts étrangers, y compris intra-européens."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/energie-nucleaire",
+   "position": "Programme de R&D sur les réacteurs à neutrons rapides et relance d'Astrid avec des moyens."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/recherche-thematique",
+   "position": "Commissariat au Plan pour créer de nouvelles filières (robotique, quantique, IA) et poursuite de l'effort de recherche pour la dissuasion nucléaire."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/ia-numerique",
+   "position": "Centres de calcul, cloud souverain et puces quantiques, pôle universitaire IA de référence et soutien aux initiatives académiques et entrepreneuriales pour une IA souveraine."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/accueil-talents",
+   "position": "Visa spécial « IA et Tech » pour attirer les talents étrangers avec retour économique pour la France."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/logement-etudiant",
+   "position": "Développer une offre abordable en valorisant le foncier des établissements publics et des collectivités."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/immigration-etudiante",
+   "position": "Quotas par filière et par pays, avec retour des étudiants dans leur pays à la fin des études."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/international-francophonie",
+   "position": "Part prépondérante du français dans les formations diplômantes, pas de subvention aux colloques excluant le français, maintien des crédits à la langue française, partenariats avec les universités africaines et coopération francophone."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/enseignement-agricole",
+   "position": "Investir massivement dans la formation agricole et renforcer les liens public/privé entre école et exploitation."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/science-ouverte-societe",
+   "position": "Revoir la culture de l'open source et de l'open data des laboratoires et de l'État, jugée perte de propriété valorisable au profit d'acteurs étrangers."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/libertes-laicite",
+   "position": "Bannir tous les signes religieux visibles dans les universités et le service public, sans accommodement; filière de formation des imams français à Strasbourg."
+  }
+ ]
+}

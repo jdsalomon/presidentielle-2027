@@ -1,0 +1,49 @@
+{
+ "unite": "roussel-pcf/sante",
+ "a_examiner": [
+  {
+   "ref": "sante/couverture-remboursement",
+   "position": "Prise en charge à 100 % des soins prescrits par la Sécurité sociale, y compris la perte d'autonomie et la santé mentale, abandon des complémentaires onéreuses, tiers payant généralisé et reprise d'une partie du personnel des mutuelles."
+  },
+  {
+   "ref": "sante/sante-scolaire-jeunes",
+   "position": "Une équipe de santé dans chaque lycée, avec un médecin scolaire pour 3 000 élèves du secondaire (contre 13 000 aujourd'hui) d'ici 2031."
+  },
+  {
+   "ref": "sante/sante-mentale",
+   "position": "Intègre pleinement la santé mentale à la Sécurité sociale avec prévention et accompagnement tout au long de la vie."
+  },
+  {
+   "ref": "sante/personnels-soignants",
+   "position": "Droit à un logement près du lieu de travail pour les agents hospitaliers et statut des personnels d'Ehpad avec formation et revalorisation salariale."
+  },
+  {
+   "ref": "sante/financement-hopital",
+   "position": "Met fin à la limitation a priori des financements de l'assurance maladie par l'ONDAM voté chaque année."
+  },
+  {
+   "ref": "sante/souverainete-medicaments",
+   "position": "Crée un pôle public du médicament et développe une industrie pharmaceutique sous contrôle public (78 % des médicaments produits à l'étranger)."
+  },
+  {
+   "ref": "sante/dependance-ehpad",
+   "position": "Plan de construction d'Ehpad publics, normes d'accueil, statut et revalorisation des personnels, perte d'autonomie dans la branche maladie à 100 % pour les soins et fin de la privatisation des Ehpad."
+  },
+  {
+   "ref": "sante/pilotage-strategie",
+   "position": "Garantit tout au long de la vie les droits à la santé, à l'éducation, à l'emploi, au logement et autres comme droits fondamentaux."
+  },
+  {
+   "ref": "sante/sante-travail",
+   "position": "Santé au travail priorité nationale, recensement centralisé des maladies professionnelles, meilleure reconnaissance, nouveaux tableaux et sanctions alourdies pour les employeurs."
+  },
+  {
+   "ref": "sante/handicap",
+   "position": "Intègre le secteur médico-social à l'Éducation nationale pour la scolarité des enfants handicapés."
+  },
+  {
+   "ref": "sante/sante-mondiale",
+   "position": "Oriente l'aide publique au développement vers les secteurs sociaux (éducation, santé) et l'environnement."
+  }
+ ]
+}

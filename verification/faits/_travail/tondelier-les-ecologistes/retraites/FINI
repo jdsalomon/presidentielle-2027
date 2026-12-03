@@ -1,0 +1,19 @@
+Les deux éléments sont vérifiés et le validateur final ne signale aucune erreur. Les fichiers sont `f01.jsonl`, `f02.jsonl` et `f03.jsonl`, dans `verification/faits/_travail/tondelier-les-ecologistes/retraites/`.
+
+- **a063 (ratio de 4,3 en 1965 et de 1,39 en 2023) : approximatif.**
+  - Le programme reprend mot pour mot une phrase du rapport d'évaluation des politiques de sécurité sociale (Direction de la Sécurité sociale, REPSS) sans la citer. Le chiffre de 1965 y figure bien : 4,3 pour le régime général.
+  - Le périmètre n'est pas précisé : pour l'ensemble des régimes de base, le ratio est de 1,78 en 2024.
+  - Pour 2023, la page REPSS que j'ai ouverte donne 1,41. Le 1,39 vient d'une édition antérieure, que je n'ai vue que dans un résultat de recherche (PDF non rouvert). L'explication du fichier le dit.
+- **c020 (financement par les cotisations) : approximatif.**
+  - Le programme ne chiffre ni les ressources ni le coût des mesures.
+  - Mon calcul : +0,2 point par an pendant cinq ans donne +1 point, soit au plus environ 7 Md€ par an. C'est d'après la valeur d'un point de cotisation déplafonnée en 2024 (7,1 Md€, Commission des comptes de la Sécurité sociale).
+  - La seconde mesure, +1 point sur les salaires au-dessus du plafond, rapporte moins que ce montant.
+  - Fipeco estime que la réforme de 2023 réduit le déficit de 0,4 % du PIB en 2030, soit de l'ordre de 13 Md€ d'après mon calcul. Les ressources et les coûts sont donc du même ordre de grandeur, sans que l'équilibre soit démontré.
+  - Les chiffres de cotisation viennent d'une reprise par l'IFRAP de données de la Commission des comptes de la Sécurité sociale. Je n'ai pas pu ouvrir la source officielle directement, ni les PDF de la Cour des comptes et du COR.
+- **Incohérences : une omission et une incohérence.**
+  - Omission : les coûts de la plupart des mesures (retraite à 60 ans pour les carrières longues, pénibilité, minimum contributif et ASPA) et le rendement des ressources ne sont pas chiffrés.
+  - Incohérence : la mesure 2 vise l'équilibre du régime général en 2050, alors que la mesure 5 présente les hausses de ressources comme l'équilibre du régime sur le quinquennat.
+
+TERMINÉ 2 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/tondelier-les-ecologistes/retraites: 2/2 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

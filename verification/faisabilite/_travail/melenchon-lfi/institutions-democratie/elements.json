@@ -1,0 +1,157 @@
+{
+ "unite": "melenchon-lfi/institutions-democratie",
+ "a_examiner": [
+  {
+   "ref": "institutions-democratie/ric",
+   "position": "Référendums citoyens sur signatures permettant de révoquer des élus, proposer ou abroger une loi et modifier la Constitution."
+  },
+  {
+   "ref": "institutions-democratie/referendum-usage",
+   "position": "Soumet à référendum les fusions d'établissements universitaires déjà réalisées ou amorcées, après audit public."
+  },
+  {
+   "ref": "institutions-democratie/participation",
+   "position": "Présente systématiquement au bureau de l'Assemblée les propositions des conventions citoyennes, crée des assemblées citoyennes régionales pour la planification écologique, organise des états généraux et assises et co-construit les politiques avec les personnes concernées."
+  },
+  {
+   "ref": "institutions-democratie/constitution-droits",
+   "position": "Inscrit la règle verte, la liste des biens communs, l'eau comme commun, la non-régression écologique et sociale, le droit de mourir dans la dignité, la Convention des droits de l'enfant, le droit au chiffrement et le droit à la défense."
+  },
+  {
+   "ref": "institutions-democratie/pouvoirs-parlement",
+   "position": "Débat annuel avec vote sur la stratégie industrielle de l'État et sur l'orientation de la politique pénale ; volet santé dans les études d'impact ; contrôle parlementaire face aux pandémies."
+  },
+  {
+   "ref": "institutions-democratie/probite",
+   "position": "Fait appliquer la loi rendant inéligible toute personne condamnée pour corruption et lance un plan national de lutte contre la corruption."
+  },
+  {
+   "ref": "institutions-democratie/reforme-ue",
+   "position": "Propose de nouveaux traités fondés sur la souveraineté budgétaire des parlements nationaux et une autorité éthique indépendante contre les conflits d'intérêts."
+  },
+  {
+   "ref": "institutions-democratie/transparence",
+   "position": "Publie systématiquement en données ouvertes les informations publiques des collectivités."
+  },
+  {
+   "ref": "institutions-democratie/echelons",
+   "position": "Trois échelons : communes, départements, éco-régions calées sur les bassins-versants ; fin des métropoles et intercommunalités géantes, suppression des eurorégions, collectivité unique réservée aux territoires insulaires et Outre-mer."
+  },
+  {
+   "ref": "institutions-democratie/constituante",
+   "position": "Convoque une Assemblée constituante pour fonder la 6e République : référendum (article 11) pour lancer le processus et fixer la composition de l'assemblée, puis référendum sur le projet de Constitution."
+  },
+  {
+   "ref": "institutions-democratie/statut-elus",
+   "position": "Protection sociale, retraite, formation continue et protection contre les violences pour les élus locaux ; droit à la formation en sortie de mandat ; indemnités fondées sur le temps de travail réel et les responsabilités."
+  },
+  {
+   "ref": "institutions-democratie/justice-independance",
+   "position": "Interdit les remontées d'information individuelles de la justice vers l'exécutif, sauf intervention directe en matière d'ordre public (ex. terrorisme)."
+  },
+  {
+   "ref": "institutions-democratie/social-entreprise",
+   "position": "Fait revenir les caisses de la Sécurité sociale sous la responsabilité des cotisants, avec élection des administrateurs par les assurés et pouvoir de lever les cotisations."
+  },
+  {
+   "ref": "institutions-democratie/scrutin-legislatives",
+   "position": "Élit l'Assemblée nationale à la proportionnelle, dans le cadre de la 6e République."
+  },
+  {
+   "ref": "institutions-democratie/vote-blanc",
+   "position": "Reconnaît le vote blanc."
+  },
+  {
+   "ref": "institutions-democratie/lobbying",
+   "position": "Transparence des agendas du gouvernement et des bureaux des chambres, interdiction d'entrée des lobbyistes au Parlement et des cadeaux."
+  },
+  {
+   "ref": "institutions-democratie/communes-epci",
+   "position": "Supprime les métropoles technocratiques, rend aux communes leur libre choix d'association et réforme la désignation des conseils communautaires pour la parité."
+  },
+  {
+   "ref": "institutions-democratie/outre-mer-corse",
+   "position": "Structure fédérative donnant l'autonomie aux territoires insulaires et éloignés, statut de la Corse dans la Constitution, indépendance de la Kanaky-Nouvelle-Calédonie au 1er janvier 2028, conférence sur l'avenir institutionnel, abrogation du concordat d'Alsace-Moselle et des statuts spécifiques outre-mer."
+  },
+  {
+   "ref": "institutions-democratie/medias-sondages",
+   "position": "Élit au Parlement les présidents de France Télévisions et Radio France, interdit les sondages politiques avant que les candidats soient connus et les derniers jours avant l'élection, publication des colonnes de redressement."
+  },
+  {
+   "ref": "institutions-democratie/executif-parlement",
+   "position": "Abolit les votes forcés comme le 49.3 et oblige le gouvernement à rendre des comptes au Parlement, dans le cadre de la Constituante."
+  },
+  {
+   "ref": "institutions-democratie/financement-politique",
+   "position": "Réforme le financement de la vie politique et abaisse le plafond des dons individuels aux partis."
+  },
+  {
+   "ref": "institutions-democratie/cumul-mandats",
+   "position": "Rend effectif le non-cumul des mandats et des indemnités, y compris dans le temps."
+  },
+  {
+   "ref": "institutions-democratie/droit-europeen",
+   "position": "Non-régression écologique et sociale inscrite dans la Constitution, droit d'objection souveraine (suspension de règles de l'UE par le Parlement), négociation et désobéissance aux règles bloquantes, tout accord soumis à référendum."
+  },
+  {
+   "ref": "institutions-democratie/vote-etrangers",
+   "position": "Institue le droit de vote des étrangers aux élections locales."
+  },
+  {
+   "ref": "institutions-democratie/pantouflage",
+   "position": "Un haut fonctionnaire qui part dans le privé démissionne et rembourse sa formation s'il a servi moins de dix ans ; interdiction de dix ans d'exercer dans le privé dans le même secteur."
+  },
+  {
+   "ref": "institutions-democratie/ecole-universite",
+   "position": "Mandat unique des présidents d'université désignés par les élus, plus d'élus étudiants, instances des CROUS rénovées, fin du Hcéres, référendum sur les fusions, participation des élèves dès le primaire et droit d'association des lycéens."
+  },
+  {
+   "ref": "institutions-democratie/defenseurs",
+   "position": "Crée un Défenseur des biens communs, chargé d'un rapport annuel public sur leur état."
+  },
+  {
+   "ref": "institutions-democratie/referendum-revision",
+   "position": "Rend obligatoire le référendum pour toute modification de la Constitution ou nouveau traité européen ; tout accord de changement des traités sera soumis à référendum."
+  },
+  {
+   "ref": "institutions-democratie/gouvernance-ecologique",
+   "position": "Lois-cadres de planification écologique et démocratique, conseil à la planification écologique, communes échelon de base et éco-régions chargées de l'eau, l'air, la terre ; revient sur l'affaiblissement des mécanismes de participation publique."
+  },
+  {
+   "ref": "institutions-democratie/revocation",
+   "position": "Référendum sur signatures permettant de révoquer un élu, du conseiller municipal au président."
+  },
+  {
+   "ref": "institutions-democratie/vote-16-ans",
+   "position": "Donne le droit de vote à 16 ans."
+  },
+  {
+   "ref": "institutions-democratie/defense-parlement",
+   "position": "Instaure un contrôle parlementaire effectif des exportations d'armes pour garantir le respect du droit international humanitaire."
+  },
+  {
+   "ref": "institutions-democratie/parite",
+   "position": "Impose la parité dans les institutions politiques et économiques, administrations, syndicats et associations, dans les exécutifs municipaux et communautaires (binôme maire-premier adjoint) et réforme la désignation des conseils communautaires."
+  },
+  {
+   "ref": "institutions-democratie/petition",
+   "position": "Oblige l'Assemblée nationale à débattre des pétitions ayant recueilli plus de 500 000 signatures."
+  },
+  {
+   "ref": "institutions-democratie/inscription-listes",
+   "position": "Moratoire sur les radiations des listes électorales et inscription automatique."
+  },
+  {
+   "ref": "institutions-democratie/jures-juges",
+   "position": "Rétablit pleinement les jurés populaires, supprime les cours criminelles sans jurés et expérimente des jurés en correctionnelle."
+  },
+  {
+   "ref": "institutions-democratie/vote-obligatoire",
+   "position": "Met en place le vote obligatoire et un seuil de votes exprimés pour valider une élection."
+  },
+  {
+   "ref": "institutions-democratie/parrainages-campagne",
+   "position": "Remplace les 500 parrainages d'élus par des parrainages citoyens et interdit la sous-traitance de la propagande électorale à des entreprises privées."
+  }
+ ]
+}

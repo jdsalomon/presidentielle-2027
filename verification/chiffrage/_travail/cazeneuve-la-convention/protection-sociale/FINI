@@ -1,0 +1,18 @@
+Les quatre mesures sont écrites dans `e01.jsonl`, et le validateur ne signale aucune erreur, en mode partiel comme en mode complet. Plusieurs extraits de sources viennent de résumés de recherche, pas de la page ouverte. `WebFetch` a renvoyé des pages vides pour plusieurs sites.
+
+| Mesure | Estimation | Méthode | Confiance |
+|---|---|---|---|
+| 017, grand âge, dépendance et aidants | 6,1 à 9,2 Md€ par an | Officielle : rapport Libault de 2019, chiffres de 2030, non réactualisés | Moyenne |
+| 018, soutenabilité financière pour les familles modestes | Inestimable | Comptée dans la 017 (`doublon_de`) | Faible |
+| 033, loi Veil rétablie, rétroactive depuis 2019 | 5,5 à 9,1 Md€ par an | Officielle : Cour des comptes, via la question écrite n° 19353 | Moyenne |
+| 095, avance jeunesse de 3 000 € | 0,1 à 0,25 Md€ par an | Calcul | Faible |
+
+- **017 :** le bas de la fourchette est le coût des 175 propositions du rapport, le haut est la dépense publique supplémentaire annuelle. Le chiffre de 9,2 Md€ vient de la page de la Banque des Territoires, que j'ai ouverte. Le chiffre de 6,1 Md€ vient d'un résumé de recherche sur la page de Vie-publique, que je n'ai pas pu ouvrir.
+- **033 :** le bas est la sous-compensation de 5,5 Md€ en 2024. Le haut y ajoute le rattrapage rétroactif de 18 Md€ environ, lissé sur 5 ans (3,6 Md€ par an). Le rattrapage est un transfert de l'État vers la Sécurité sociale, ce qui peut changer le solde consolidé des administrations publiques. Les deux extraits viennent de la question écrite, que j'ai ouverte.
+- **095 :** le calcul part de 5,5 millions de 18-24 ans, soit 9,5 millions de 18-29 ans multipliés par 7/12. J'applique ensuite 7,6 % de sortants précoces (haut) ou 43 % d'entre eux en NEET (bas), puis 3 000 € par jeune. La dépense, de 0,5 à 1,25 Md€ en une fois, est lissée sur 5 ans. Le calcul retient tous les éligibles, sans effet des conditions de ressources, et le montant est brut, sans remboursement de l'avance.
+  - **Extrait INSEE de 9,5 millions :** il vient d'un résumé de recherche, pas de la page ouverte.
+  - **Extrait INSEE de 43 %:** il vient d'une page INSEE (cohorte entrée en 6e en 2007) que j'ai ouverte.
+
+TERMINÉ 3 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/cazeneuve-la-convention/protection-sociale: 4/4 mesures chiffrées, 0 erreur(s)

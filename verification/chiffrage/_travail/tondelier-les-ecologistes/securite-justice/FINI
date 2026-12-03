@@ -1,0 +1,20 @@
+Les 51 mesures sont chiffrées dans les fichiers `e01.jsonl` à `e06.jsonl`, et le validateur passe à 51/51 avec zéro erreur. Voici ce qu'il faut savoir avant de reprendre ces chiffres.
+
+- **Fragilité des chiffres.** 49 lignes sur 51 sont en confiance « faible » ou « moyenne », et une seule en « haute » (la suppression de la Cour de justice de la République, 0,984 M€ de dotation). Presque tous les effectifs et les coûts unitaires sont des hypothèses écrites dans chaque ligne.
+- **Coût de base d'un agent.** La plupart des fourchettes reposent sur le coût d'un gendarme (104 215 € par an) ou sur le coût de 0,189 M€ par emploi de justice tiré de la loi de programmation de la justice. Ce sont des repères, pas des coûts propres à chaque métier.
+- **Mesures les plus lourdes.**
+  - 706 : 26 000 postes de justice, soit 3,9 à 4,9 Md€ par an en régime de croisière.
+  - 692 : police de proximité, 0,3 à 1,0 Md€ par an.
+  - 721 : suppression de la CJIP, perte de recettes de 0,2 à 0,75 Md€ par an.
+- **Une mesure inestimable.** La 714 (amendes indexées sur le revenu) n'a ni barème ni donnée budgétaire exploitable.
+- **Sources moins solides.**
+  - Pour 701 (amendes forfaitaires délictuelles), la page de la Cour des comptes n'a pas pu être ouverte. L'extrait vient d'une recherche et le chiffre de 137,5 M€ encaissés vient de L'Essor.
+  - Le coût du musée-mémorial (784) vient d'articles de presse, non confirmé.
+  - Le coût des unités de vie familiale (734), de l'adaptation climatique des prisons (729) et des scanners (789) n'a pas de source chiffrée.
+- **Pas d'addition sans précaution.** Les mesures de justice, de police de proximité et de prison se recoupent en partie. Chaque ligne le signale dans `hypotheses`, mais `doublon_de` reste à `null` partout.
+
+Les sources de la plupart des lignes viennent de rapports du Sénat, de la Cour des comptes et de l'Assemblée nationale déjà utilisés pour d'autres candidats. Je n'ai pas rouvert ces pages.
+
+TERMINÉ 51 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/tondelier-les-ecologistes/securite-justice: 51/51 mesures chiffrées, 0 erreur(s)

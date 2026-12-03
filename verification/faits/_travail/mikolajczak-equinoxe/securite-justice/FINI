@@ -1,0 +1,25 @@
+Les 13 éléments sont vérifiés et la validation finale passe sans erreur. Les fichiers f01 à f03 sont dans `verification/faits/_travail/mikolajczak-equinoxe/securite-justice/`.
+
+**Verdicts**
+- **Exacts :** a052 (184 M€ en 2023, besoin de 2,6 à 5,4 Md€ : conforme au rapport de la Fondation des femmes), a056 (Justice 10,54 → 10,96 Md€ et 1 301 emplois : conforme à la fiche du PLF 2027) et a118 (parquet et siège : conforme à la décision du Conseil constitutionnel de 2017).
+- **a119, trompeur :** le chiffre de 69 % est juste, mais il vient d'une enquête de 2024 (Infostat Justice n° 204, octobre 2025). Il n'est pas de 2017.
+- **a063 et 098, approximatifs :** le seuil de 600 heures et la date de 2023 sont conformes au rapport des inspections générales (décembre 2023). Ce rapport ne chiffre pas de postes. Les 5 000 postes se retrouvent par calcul (7,97 millions d'heures divisées par 1 607 heures, soit environ 4 960), mais c'est le calcul de l'auteur du programme, pas celui des inspections.
+- **c076, c077, 065 et 066, approximatifs :** la base de départ est conforme au PLF. Les 0,6 Md€ ajoutés par le candidat n'ont pas de source ni de détail, et je n'ai trouvé aucune estimation indépendante.
+- **c090, c091 et 097, approximatifs :**
+  - Le calcul 630 − 219 = 411 M€ est juste.
+  - La hausse de 219 M€ du PLF porte sur l'ensemble des moyens de sécurité civile, pas sur le seul matériel.
+  - La note de l'IAG d'octobre 2026 et le document DGSCGC 2025 sont introuvables en ligne. Pour c090 et 097, j'ai classé la source en « introuvable ».
+  - Pour c091, un seul des trois documents cités est vérifié et ne soutient qu'en partie le chiffrage.
+
+**Incohérences relevées (2)**
+- Les deux mesures Justice (065 et 066) sont chacune chiffrées à 0,6 Md€, alors que le candidat pose 0,6 Md€ en tout pour la mission. Le total des deux lignes vaut le double.
+- Pour la sécurité civile, le programme annonce 1,0 Md€ avec un multiplicateur de 0,84, ce qui donne 0,84 Md€. Il affiche pourtant un net de 0,6 Md€. Les pompiers sont aussi chiffrés à 160 M€ (p. 47) et à 0,2 Md€ (p. 38). Les 5 000 postes sont attribués aux inspections à la p. 38, alors que la p. 47 les présente comme un calcul du programme.
+
+**Limites**
+- La fiche Justice du PLF est lue sur une copie hébergée par patrickbayeux.com. Je n'ai pas retrouvé le fichier officiel du budget.
+- Pour la décision du Conseil constitutionnel, l'extrait est en anglais, car la page française n'a pas été ouverte.
+- Pour c090 et 097, la hausse de 219 M€ vient d'un site privé (jechange.fr) qui reprend l'annonce du Gouvernement. Ces verdicts reposent sur un calcul interne au programme.
+
+TERMINÉ 13 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/mikolajczak-equinoxe/securite-justice: 13/13 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

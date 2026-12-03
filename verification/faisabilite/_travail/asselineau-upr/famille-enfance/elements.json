@@ -1,0 +1,41 @@
+{
+ "unite": "asselineau-upr/famille-enfance",
+ "a_examiner": [
+  {
+   "ref": "famille-enfance/ecole-scolarite",
+   "position": "Pérennise les repas à 1 € (mesure antérieure)."
+  },
+  {
+   "ref": "famille-enfance/petite-enfance",
+   "position": "Lance un « plan crèches » de 150 000 places en 5 ans, financé pour moitié par l'État et pour moitié par les collectivités (30 000 places par an)."
+  },
+  {
+   "ref": "famille-enfance/autonomie-financiere-jeunes",
+   "position": "Réévalue les bourses de 25 % sur le quinquennat pour lutter contre la précarité étudiante."
+  },
+  {
+   "ref": "famille-enfance/allocations-familiales",
+   "position": "Donne accès aux allocations familiales dès le premier enfant à charge. Revalorise de 10 % les allocations du deuxième enfant et de 15 % celles du troisième."
+  },
+  {
+   "ref": "famille-enfance/immigration-familles-mna",
+   "position": "Soumet à référendum la politique de regroupement familial (mesure antérieure à la campagne)."
+  },
+  {
+   "ref": "famille-enfance/loisirs-vacances-sport-culture",
+   "position": "Met à disposition des cours de sport pour enfants et adolescents dans les installations des établissements scolaires hors temps d'enseignement (mesure antérieure)."
+  },
+  {
+   "ref": "famille-enfance/prevention-violences-enfants",
+   "position": "Renforce le suivi des signalements de violences et exige une enquête après tout signalement de violence physique ou sexuelle sur un enfant."
+  },
+  {
+   "ref": "famille-enfance/transmission-patrimoine",
+   "position": "Diminue de 5 points l'ensemble des droits de succession en dessous de 300 000 € par héritier (mesure antérieure)."
+  },
+  {
+   "ref": "famille-enfance/conge-parental",
+   "position": "Fait rémunérer par la CAF le congé parental d'éducation pour les trois premiers enfants, à hauteur d'une année par enfant."
+  }
+ ]
+}

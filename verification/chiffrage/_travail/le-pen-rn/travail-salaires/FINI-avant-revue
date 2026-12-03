@@ -1,0 +1,19 @@
+Les trois mesures sont chiffrées et le validateur ne signale aucune erreur. Les extraits de sources sont fragiles, voir plus bas.
+
+| Mesure | Estimation | Méthode | Confiance |
+|---|---|---|---|
+| **079** (chèque apprentissage/alternance) | coût brut de 5,7 à 8,1 Md€ par an | calcul : environ 1 million d'apprentis × 5 700 à 8 000 € | faible |
+| **080** (recentrer les aides par filière) | économie d'environ 0,745 Md€ | scénario proche de la Cour des comptes, pas un chiffrage de cette mesure | faible |
+| **100** (complément de revenu pour les étudiants salariés) | coût de 0,4 à 1,3 Md€ par an | calcul : étudiants français salariés × aide mensuelle × mois | faible |
+
+- **079 :** le chèque remplace probablement les aides actuelles, qui coûtent 16,5 Md€ (Cour des comptes, 2023). Le coût net est donc sans doute inférieur au coût brut, voire négatif. Les 1,6 Md€ d'économie que le candidat chiffre déjà (le-pen-rn-145) ne sont pas déduits.
+- **080 :** le scénario de la Cour des comptes cible les niveaux de diplôme, pas les filières. Cette économie peut déjà être comprise dans les 1,6 Md€ de le-pen-rn-145, auquel cas elle ne s'y ajoute pas.
+- **100 :** le salaire mensuel moyen des étudiants, le taux de validation des semestres et la part de boursiers sont des hypothèses de ma part. Elles sont écrites dans le fichier.
+
+**Fragilité des sources :** plusieurs PDF (Cour des comptes, SIES) et la page Lefebvre Dalloz n'ont pas pu être lus en entier. Certains extraits viennent donc des résumés de recherche, pas d'une lecture directe des pages. À revérifier avant publication.
+
+Le fichier est `verification/chiffrage/_travail/le-pen-rn/travail-salaires/e01.jsonl`.
+
+TERMINÉ 3 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/le-pen-rn/travail-salaires: 3/3 mesures chiffrées, 0 erreur(s)

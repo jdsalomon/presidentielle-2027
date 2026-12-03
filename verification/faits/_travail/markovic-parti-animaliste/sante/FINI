@@ -1,0 +1,21 @@
+Les 22 éléments sont vérifiés et le validateur ne signale aucune erreur. Beaucoup de pages de référence étaient bloquées (ANSES, PubMed, Nature, UNEP, InVS), donc plusieurs verdicts reposent sur des sources de seconde main.
+
+**Verdicts**
+- **Exacts (6) :** a030 (CIRC), a061 et c022 (observatoire ANSES), a083 et a084 (IPBES), a092 (INRAE), a094 (OMS). Cela fait 7 refs au total.
+- **Approximatifs (8) :**
+  - a021, a045, a057, a058, a059, a089, a093 et c013.
+  - Pour a057 et a058, les données datent de 2010-2011 et sont présentées comme récentes.
+  - Pour a093, « massivement » décrit mal la baisse récente de l'usage d'antibiotiques en France (environ -49 % depuis 2011 selon la presse, non vérifié sur le site de l'ANSES).
+  - Pour c013, le programme européen visé est déjà adopté depuis 2021.
+- **Approximatif aussi, mais source déformée :** a091 et c024. L'IPBES ne cite des taxes sur la viande et le bétail que comme une option « en modifiant d'anciens appels ». Pour la faune sauvage, il propose de retirer les espèces à haut risque du commerce, pas de les taxer. Je l'ai gardé à « approximatif » parce que l'IPBES n'est pas reconnu comme source officielle par le validateur pour un verdict « trompeur ».
+- **Invérifiables (5) :** a060 (le chiffre de 94 % n'apparaît dans aucune source ouverte), a079 (la liste ONU des 7 facteurs n'a pas pu être ouverte), a088 (le triplement des épizooties selon l'OIE n'est pas retrouvé), a090 (l'étude de Jones et al. de 2008 n'a pu être lue qu'en résumé) et a095 (la tribune n'est pas identifiable).
+
+**Incohérence :** le même programme donne 70 % (IPBES, a083) puis 60 % (a090, sans source) pour la part des maladies émergentes d'origine animale.
+
+Pas d'omission relevée : aucune mesure coûteuse du thème n'est absente d'un chiffrage.
+
+Faiblesses : la source de a057 est une reprise de presse spécialisée, pas l'étude InVS. L'extrait de a089 est un fragment de phrase de l'ILRI. La date de la page INRAE (a092) est estimée à 2020, car elle n'est pas indiquée sur la page.
+
+TERMINÉ 22 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/markovic-parti-animaliste/sante: 22/22 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

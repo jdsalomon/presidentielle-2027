@@ -1,0 +1,21 @@
+Les 11 éléments sont vérifiés et le validateur passe à zéro erreur.
+
+- **Exacts (3) :** a052, a053 et c006 correspondent à l'étude Drees sur l'enquête 2021. Le candidat date l'enquête de 2023, qui est l'année de publication, et écrit « Dress » au lieu de Drees.
+- **Approximatifs (4) :**
+  - a069 : le bilan le plus récent trouvé est de 5 277 refus pour tous les secteurs, contre 6 000 annoncés pour les seules crèches et foyers de l'aide sociale à l'enfance (ASE).
+  - a078 : la part de mères est confirmée, mais le nombre « près de deux millions » vaut pour les familles avec enfant mineur.
+  - a095 : le principe fiscal est exact, mais l'Insee donne plus de neuf cas sur dix, pas huit.
+  - a140 : la mission a bien été lancée, mais elle a abouti à un rapport en septembre 2024, remis par le seul sénateur.
+- **Invérifiables (4) :**
+  - a054 et c005 : la page de la Cour des comptes n'a pas pu être ouverte (connexion refusée), donc je n'ai pas pu confirmer le rapprochement avec ses 3 Md€.
+  - a096 : je n'ai pas trouvé de source officielle ouverte sur le revenu fiscal de référence.
+  - a110 : aucune donnée n'existe sur le lien entre un imprévu et la perte d'emploi.
+- **Incohérences et omissions (2) :** la défiscalisation des pensions alimentaires et le livret d'épargne garde d'enfant n'apparaissent pas dans le chiffrage d'ensemble de 150 Md€. Cela se limite aux éléments qui m'ont été transmis.
+
+Les extraits viennent de sites de presse spécialisés qui reprennent l'étude Drees, pas du PDF officiel, qui était illisible. L'article d'Ouest-France n'a pas pu être ouvert (403).
+
+Fichiers dans `verification/faits/_travail/attal-renaissance/famille-enfance/` : `f01.jsonl`, `f02.jsonl`, `f03.jsonl`.
+
+TERMINÉ 11 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/famille-enfance: 11/11 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

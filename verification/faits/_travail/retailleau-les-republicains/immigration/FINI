@@ -1,0 +1,21 @@
+Les 53 éléments sont vérifiés et le validateur final passe sans erreur. Ils sont répartis dans `f01.jsonl` à `f06.jsonl`, avec 6 incohérences ou omissions à la fin de `f06`.
+
+Plusieurs limites sont à connaître :
+- **Pages inaccessibles :** les pages du ministère de l'Intérieur (403) et le texte de la décision 2024 du Conseil constitutionnel (404) n'ont pas pu être ouvertes. Les PDF de la Cour des comptes sont revenus illisibles.
+- **Extraits :** certains extraits viennent donc de résultats de recherche ou de titres de pages, pas du texte intégral.
+- **Sources officielles :** les 350 € de première délivrance et les 255 € de naturalisation reposent sur des sites d'avocats, faute de page officielle retrouvée.
+- **Dates du règlement retour :** les dates du règlement retour (publication au Journal officiel le 15 octobre 2026, application au 17 octobre 2027) viennent d'une source unique, un cabinet d'avocats.
+- **Verdict sur la censure de 2024 (a468) :** le verdict « trompeur » s'appuie sur le fait que la censure est principalement procédurale (cavaliers législatifs). Le motif exact pour l'article sur les prestations n'a pas pu être relu dans la décision.
+- **Éléments invérifiables :** 11 éléments sont `invérifiable`, faute de donnée retrouvée : a036, a355, a463, a580, a592, a628, a648, c032, c034, c261 et 042. Pour 051 et 591, le chiffre de 0,9 Md€ n'a pas pu être confronté à une source.
+
+Les incohérences relevées :
+- **Hébergement d'urgence :** 0,5 Md€ annoncé contre 0,19 et 0,3 Md€ dans les lignes détaillées.
+- **Économies « cinq fois supérieures » :** les lignes détaillées totalisent environ 10 Md€, soit environ 2,5 fois la dépense de 4 Md€.
+- **Droits sur les titres et la naturalisation :** comptés comme économies, mais aussi affectés aux moyens d'instruction et d'éloignement.
+- **0,9 Md€ :** attribué à deux paquets de mesures d'asile différents.
+- **Trajectoire de la fiche (a687) :** 56 + 32 + 8 = 96 Md€, pas 146 Md€.
+- **Omission :** la hausse de 2,4 Md€ des moyens n'apparaît pas en dépense dans le chiffrage d'ensemble examiné, à vérifier dans la fiche complète.
+
+TERMINÉ 53 éléments vérifiés, 6 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/retailleau-les-republicains/immigration: 53/53 éléments vérifiés, 6 incohérence(s), 0 erreur(s)

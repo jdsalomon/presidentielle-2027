@@ -1,0 +1,24 @@
+Les 20 éléments sont vérifiés et le validateur final donne zéro erreur. Il compte 20 éléments vérifiés et 4 incohérences ou omissions, écrites dans `f03.jsonl`.
+
+Quelques limites de la vérification :
+- **Sources illisibles :** plusieurs PDF (INDEC, DREES, rapport du Conseil des prélèvements obligatoires) n'ont pas pu être lus. Pour le chiffre de pauvreté de début 2024 (environ 52,9 %), j'ai calculé à partir de la baisse de 21,3 points annoncée par Chequeado.
+- **Sources secondaires :** la réforme de TVA danoise et allemande s'appuie sur Wikipédia, qui cite un rapport du Sénat. Le chiffre de 18 à 9 ministères en Argentine vient de la presse. Je les ai notés comme tels dans les fiches.
+- **Éléments invérifiables :** a097 (seuil de 3,91 €), a142 (l'anecdote de la taxe foncière), a150 (SDF, construction, 87 % de désert médical) et a165 (près de 2 Md€ de conseil sur 2017-2022). Aucune source trouvée ne donne ces chiffres ou ces totaux.
+
+| Verdict | Éléments |
+|---|---|
+| exact | a096, a171, a192, a195 |
+| approximatif | a154, a170, a193, a194, a196, a207, a223, c007, c016 |
+| trompeur | a225, c017 |
+| faux | a224 |
+| invérifiable | a097, a142, a150, a165 |
+
+Les incohérences relevées :
+- **a224 / c016 :** 11,5 + 10 = 21,5 Md€, soit environ 0,7 point de PIB, alors que le texte annonce une baisse de 1 point (environ 30 Md€). La C3S (5,3 Md€) et la CVAE (3,7 Md€) ne rapportent que 9,0 Md€ en 2025.
+- **a193 :** 3417 Md€ et 120 % du PIB ne correspondent pas. L'Insee donne 3 595,5 Md€ et 119,0 % à la fin du deuxième trimestre 2026.
+- **a252 / a196 :** les 200 Md€ d'économies ne sont pas détaillés. Les 8 points de PIB sur 10 ans représentent environ 240 Md€, sans lien précisé entre les deux.
+- **Omission (a252 / a224) :** le coût de la réforme de TVA pour baisser les charges sur les salaires ne figure dans aucun chiffrage.
+
+TERMINÉ 20 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/lisnard-nouvelle-energie/finances-publiques-fiscalite: 20/20 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

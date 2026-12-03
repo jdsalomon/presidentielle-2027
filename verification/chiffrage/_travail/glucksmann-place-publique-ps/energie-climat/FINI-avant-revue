@@ -1,0 +1,28 @@
+Les 13 mesures sont écrites dans `e01.jsonl` (10 lignes) et `e02.jsonl` (3 lignes). Le validateur final donne zéro erreur.
+
+Deux mesures sont `inestimable` : 031 et 363, parce que le coût du nucléaire existant et de l'EPR2 est porté par EDF, hors administrations publiques. Le programme ne dit pas quelle part passerait par l'État (prêt, garantie ou dotation). 363 est marquée comme doublon de 031.
+
+| Mesure | Estimation | Méthode |
+|---|---|---|
+| 030 efficacité énergétique | 2 à 6 Md€ par an | calcul, confiance faible |
+| 032 recherche sur les déchets | 0,06 à 0,2 Md€ par an | calcul, faible |
+| 033 réseau et stockage | 0,7 à 6,7 Md€ par an | calcul, faible |
+| 036 annuler la hausse de la taxe sur l'électricité de 2024 | perte de recette de 4 à 5,5 Md€ par an | calcul, moyenne |
+| 039 renouvelables | 1,4 à 4 Md€ par an | calcul, faible |
+| 348 les 200 Md€ du quinquennat | 40 Md€ par an | objectif d'ensemble, non additionné |
+| 357 chèque énergie de 500 € à 6 M de familles | 3 Md€, versés une seule fois | calcul, moyenne |
+| 358 chèque énergie de 200 € à 10 M de familles | 2 Md€, versés une seule fois | calcul, moyenne |
+| 366 moratoire sur les hausses de taxe | 0,05 à 0,3 Md€ par an | calcul, faible |
+| 373 accès à la fraîcheur | 0,3 à 2 Md€ par an | calcul, faible |
+| 376 fonds d'indemnisation des sinistrés | 0,04 à 1 Md€ par an | calcul, faible |
+
+Plusieurs bornes reposent sur mes propres hypothèses, écrites dans le champ `hypotheses` de chaque ligne :
+- **033 :** la borne basse (10 % du plan de RTE) est arbitraire. RTE et Enedis financent leurs investissements par les tarifs de réseau, pas par le budget de l'État.
+- **036 :** j'ai supposé un retour à 1 €/MWh. Le produit de l'accise est de 5,5 Md€ au PLF 2026.
+- **373 :** l'extrapolation du plan de Paris (400 M€ sur la mandature) à la France n'est pas appuyée par une statistique officielle.
+- **376 :** la borne haute de 1 Md€ correspond à l'appel de garantie que la Cour des comptes juge déjà plausible, donc pas forcément additionnel. Cette borne vient de la reprise du rapport par la Banque des Territoires. Le PDF de la Cour n'était pas lisible, et la page de la Cour ne donne que le chiffre de 50 Md€ de sinistres indemnisés.
+- **030, 039 et 033 :** elles recouvrent en partie les 200 Md€ de la mesure 348, ce qui est noté dans les lignes. Ne pas les additionner avec 348.
+
+TERMINÉ 13 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/glucksmann-place-publique-ps/energie-climat: 13/13 mesures chiffrées, 0 erreur(s)

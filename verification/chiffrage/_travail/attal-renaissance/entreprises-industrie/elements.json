@@ -1,0 +1,33 @@
+{
+ "unite": "attal-renaissance/entreprises-industrie",
+ "a_chiffrer": [
+  {
+   "ref": "attal-renaissance-007",
+   "texte": "[attal-renaissance-007] Développer une industrie décarbonée qui crée les emplois de demain sur notre territoire | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/chantiers/dette-ecologique.md (https://attalpresident.fr/programme/dette-ecologique)"
+  },
+  {
+   "ref": "attal-renaissance-020",
+   "texte": "[attal-renaissance-020] Réduire la dépendance aux approvisionnements chinois dans les domaines critiques, en relocalisant une partie de la production et en diversifiant les fournisseurs à l’échelle européenne — Matières premières rares, composants électroniques, médicaments. | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/chantiers/frontieres.md (https://attalpresident.fr/programme/frontieres)"
+  },
+  {
+   "ref": "attal-renaissance-138",
+   "texte": "[attal-renaissance-138] Créer un crédit d’impôt productivité pour aider les PME et les ETI à adopter l’IA | incidence estimée : baisse-recettes | où : corpus/3-centre/attal-renaissance/mesures/plan-france-2040.md (https://attalpresident.fr/programme/mesures/plan-france-2040) ; corpus/3-centre/attal-renaissance/mesures/vingt-millions-salaries-ia.md (https://attalpresident.fr/programme/mesures/vingt-millions-salaries-ia)"
+  },
+  {
+   "ref": "attal-renaissance-176",
+   "texte": "[attal-renaissance-176] Créer un statut Auto-TPE pour faciliter l’embauche du premier salarié — Destiné aux plus petites structures, sans service des ressources humaines ni juriste. | incidence estimée : baisse-recettes | où : corpus/3-centre/attal-renaissance/mesures/statut-auto-tpe.md (https://attalpresident.fr/programme/mesures/statut-auto-tpe) ; corpus/3-centre/attal-renaissance/mes-chantiers-capitaux.md (https://attalpresident.fr/programme)"
+  },
+  {
+   "ref": "attal-renaissance-197",
+   "texte": "[attal-renaissance-197] Créer une filière européenne de recyclage des métaux critiques et de raffinage des terres rares — La dépendance vient souvent du lieu où la matière est transformée, pas seulement de celui où elle est extraite. | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/premiere-economie-circulaire.md (https://attalpresident.fr/programme/mesures/premiere-economie-circulaire)"
+  },
+  {
+   "ref": "attal-renaissance-198",
+   "texte": "[attal-renaissance-198] Innover pour substituer les matières critiques et lutter contre les gaspillages — Aluminium à la place du cuivre dans certains réseaux, allongement de la durée de vie des équipements, ciment et acier plus verts, matériaux alternatifs aux plastiques. | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/premiere-economie-circulaire.md (https://attalpresident.fr/programme/mesures/premiere-economie-circulaire)"
+  },
+  {
+   "ref": "attal-renaissance-221",
+   "texte": "[attal-renaissance-221] Faciliter l'orientation de l'assurance-vie vers les PME françaises, pour répondre au défi de la transmission des entreprises — 500 000 PME changeront de mains dans les dix prochaines années. | chiffres donnés : 500 000 PME (reference) | incidence estimée : baisse-recettes | où : corpus/3-centre/attal-renaissance/mesures/assurance-vie-pme.md (https://attalpresident.fr/programme/mesures/assurance-vie-pme) ; corpus/3-centre/attal-renaissance/mes-chantiers-capitaux.md (https://attalpresident.fr/programme)"
+  }
+ ]
+}

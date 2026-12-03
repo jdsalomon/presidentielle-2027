@@ -1,0 +1,25 @@
+{
+ "unite": "kazib-revolution-permanente/energie-climat",
+ "a_examiner": [
+  {
+   "ref": "energie-climat/mix-sortie-fossiles",
+   "position": "Exproprier toutes les entreprises du secteur de l'énergie pour les orienter vers des ressources durables."
+  },
+  {
+   "ref": "energie-climat/controle-public-energie",
+   "position": "Exproprier les secteurs stratégiques dont l'énergie, renationaliser les secteurs privatisés sous contrôle des travailleurs et usagers."
+  },
+  {
+   "ref": "energie-climat/nucleaire-existant",
+   "position": "Sortir du nucléaire par une transition menée par les travailleurs de l'énergie."
+  },
+  {
+   "ref": "energie-climat/precarite-energetique",
+   "position": "Gel ou remise des loyers et des factures d'eau, gaz et électricité pour les plus précaires."
+  },
+  {
+   "ref": "energie-climat/fret-rail-mobilites",
+   "position": "Développement sans précédent des transports collectifs, par l'expropriation des grandes entreprises automobiles et métallurgiques."
+  }
+ ]
+}

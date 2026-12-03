@@ -1,0 +1,16 @@
+Les trois éléments sont vérifiés et le validateur final donne zéro erreur. Les fichiers sont f01.jsonl (les trois éléments) et f02.jsonl (les cinq incohérences ou omissions), dans `verification/faits/_travail/le-pen-rn/protection-sociale/`.
+
+- **a002, fraude de « 10 à 20, voire 25 Md€ » : faux.** Je n'ai trouvé cette fourchette dans aucun des deux rapports de la Cour des comptes que j'ai lus, ceux de 2020 et de 2023. En 2020, seule la branche famille estime ses fraudes (2,3 Md€ en 2018). En 2023, la Cour donne 2,5 à 3,2 Md€ pour la famille et 1,1 à 1,3 Md€ pour la maladie, ce dernier calculé sur 29 % des dépenses. Une piste issue d'une recherche secondaire rattacherait le 20-25 Md€ à la fraude aux cotisations (2012), mais je ne l'ai pas confirmée à la source primaire. Je l'ai signalé comme tel dans la ligne.
+- **a003, 1 Md€ détecté en 2019 : approximatif.** Le chiffre figure bien dans le rapport de 2020, mais il recouvre des « préjudices subis ou évités », pas seulement des fraudes constatées. Pour 2022, la Cour donne près de 850 M€.
+- **116, cinq ans d'activité à temps plein et 6,1 Md€ : surestimé.** La mesure la plus proche chiffrée par l'Institut Montaigne (réservée aux étrangers extra-européens) rapporte 0,6 à 2,6 Md€ par an. Le rattachement du 6,1 Md€ à cette mesure repose sur la mise en page du tableau du contre-budget, et le périmètre n'est pas le même. La comparaison reste donc indicative.
+
+Les cinq incohérences ou omissions relevées :
+- La fraude estimée à 10-25 Md€ contraste avec les 3,5 Md€ de recettes « fraude » du contre-budget.
+- Les lignes détaillées du tableau annexe donnent environ 0,15 Md€ de plus que son total de 88,274 Md€.
+- Les lignes détaillées donnent environ 0,13 Md€ de plus que son total de 52,674 Md€.
+- La baisse des prélèvements de 46 à 40 % du PIB n'est pas reliée aux 36 Md€ nets du contre-budget.
+- La mesure 116 est chiffrée sans détail de calcul. Je l'ai classée en omission.
+
+TERMINÉ 3 éléments vérifiés, 5 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/le-pen-rn/protection-sociale: 3/3 éléments vérifiés, 5 incohérence(s), 0 erreur(s)

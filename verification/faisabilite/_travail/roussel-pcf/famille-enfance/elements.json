@@ -1,0 +1,65 @@
+{
+ "unite": "roussel-pcf/famille-enfance",
+ "a_examiner": [
+  {
+   "ref": "famille-enfance/ecole-scolarite",
+   "position": "Rend l'école obligatoire jusqu'à 18 ans."
+  },
+  {
+   "ref": "famille-enfance/service-national",
+   "position": "Refuse la militarisation de la jeunesse et défend une économie de paix."
+  },
+  {
+   "ref": "famille-enfance/petite-enfance",
+   "position": "Crée un service public gratuit de la petite enfance et met fin aux dérives des crèches privées."
+  },
+  {
+   "ref": "famille-enfance/autonomie-financiere-jeunes",
+   "position": "Garantit à chaque jeune un emploi, un vrai salaire et une allocation d'autonomie pendant les études, et aide au logement, à la formation et à la sécurisation du revenu."
+  },
+  {
+   "ref": "famille-enfance/allocations-familiales",
+   "position": "Défend une politique familiale universelle, avec une allocation familiale dès le premier enfant et des allocations augmentées pour le deuxième. Veut aussi rendre aux organisations syndicales et aux élus la gestion locale des fonds d'action sociale des CAF."
+  },
+  {
+   "ref": "famille-enfance/immigration-familles-mna",
+   "position": "Applique la directive internationale des droits de l'Homme sur la mise à l'abri des mineurs migrants non accompagnés."
+  },
+  {
+   "ref": "famille-enfance/emploi-formation-jeunes",
+   "position": "Garantit un emploi, un vrai salaire et une allocation d'autonomie pendant les études à chaque jeune."
+  },
+  {
+   "ref": "famille-enfance/loisirs-vacances-sport-culture",
+   "position": "Défend le droit aux vacances pour tous, avec billet de train bon marché et colonie de vacances pour les enfants."
+  },
+  {
+   "ref": "famille-enfance/gouvernance-protection-enfance",
+   "position": "Inscrit la protection de l'enfance dans la Constitution et crée un service public unifié, 100 % public et gratuit, avec des moyens massifs."
+  },
+  {
+   "ref": "famille-enfance/prevention-violences-enfants",
+   "position": "Exige l'adoption d'une loi intégrale pour protéger les enfants et lutter contre les violences sexuelles et sexistes faites aux femmes."
+  },
+  {
+   "ref": "famille-enfance/pma-gpa-filiation",
+   "position": "S'oppose à la gestation pour autrui."
+  },
+  {
+   "ref": "famille-enfance/sortie-ase",
+   "position": "Garantit aux jeunes de l'ASE un logement social et des parcours d'insertion, avec un droit au logement opposable garanti par l'État dès la majorité."
+  },
+  {
+   "ref": "famille-enfance/logement-jeunes",
+   "position": "Crée un plan de foyers de jeunes travailleurs cofinancé par l'État et Action Logement. Porte le parc Crous à au moins 700 000 places et aide prioritairement au logement les plus modestes."
+  },
+  {
+   "ref": "famille-enfance/mobilite-jeunes",
+   "position": "Rend le permis gratuit pour les moins de 25 ans (environ 1 Md€ financé par une taxe sur les concessionnaires d'autoroute) et généralise l'apprentissage du vélo à l'école."
+  },
+  {
+   "ref": "famille-enfance/violences-femmes",
+   "position": "Exige le vote d'une loi intégrale protégeant les enfants et luttant contre les violences sexuelles et sexistes faites aux femmes."
+  }
+ ]
+}

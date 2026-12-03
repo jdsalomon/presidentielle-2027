@@ -1,0 +1,312 @@
+{
+ "positions": [
+  {
+   "sujet": "fin-culture",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Fonds de la création financé par prélèvements sur plateformes et IA",
+   "position": "Propose un fonds européen de la création alimenté par des prélèvements sur les profits des plateformes, maisons de ventes et moteurs d'IA, une taxation à l'acte des contenus culturels générés par IA, et une taxe sur les billets des grandes salles pour financer les petites salles.",
+   "mesures": [
+    "villepin-la-france-humaniste-113",
+    "villepin-la-france-humaniste-314",
+    "villepin-la-france-humaniste-317"
+   ]
+  },
+  {
+   "sujet": "territoires-culture",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Maisons des Arts et artistes résidents dans les bassins de vie",
+   "position": "Crée des Maisons des Arts, du Lien, des Sciences et du Sport dans chaque bassin de vie (services essentiels dans un rayon de vingt minutes) et s'appuie sur 5 000 artistes résidents dans les établissements scolaires, en priorité ruraux et quartiers prioritaires.",
+   "mesures": [
+    "villepin-la-france-humaniste-269",
+    "villepin-la-france-humaniste-271",
+    "villepin-la-france-humaniste-316",
+    "villepin-la-france-humaniste-324"
+   ]
+  },
+  {
+   "sujet": "edu-artistique",
+   "candidat": "attal-renaissance",
+   "valeur": "Culture et sport l'après-midi après 15 heures",
+   "position": "Ouvre une concertation sur une révolution du temps scolaire : fondamentaux le matin et début d'après-midi, sport et culture (arts plastiques, musique) à partir de 15 heures.",
+   "mesures": [
+    "attal-renaissance-211"
+   ]
+  },
+  {
+   "sujet": "edu-artistique",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Pratique artistique intégrée au temps scolaire et périscolaire",
+   "position": "Prévoit 100 heures de pratique artistique annuelle à l'école, articulées aux savoirs fondamentaux, et 5 000 artistes résidents dans les établissements scolaires, surtout en zones rurales et quartiers prioritaires.",
+   "mesures": [
+    "villepin-la-france-humaniste-268",
+    "villepin-la-france-humaniste-269"
+   ]
+  },
+  {
+   "sujet": "statut-artistes",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Statut des artistes avec revenu garanti",
+   "position": "Crée un statut des artistes avec revenu garanti de 1 000 euros par mois, géré via des chambres des artistes élues, et porte un statut européen de l'artiste avec portabilité des droits sociaux et temps de création reconnu comme temps de travail.",
+   "mesures": [
+    "villepin-la-france-humaniste-101",
+    "villepin-la-france-humaniste-315"
+   ]
+  },
+  {
+   "sujet": "ia-droit-auteur",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Rémunération des créateurs et encadrement de l'IA",
+   "position": "Label de transparence sur les œuvres assistées par IA, rémunération des auteurs dont les œuvres ont servi à l'entraînement, taxation à l'acte des contenus culturels générés par IA et fonds européen de la création alimenté par les moteurs d'IA.",
+   "mesures": [
+    "villepin-la-france-humaniste-113",
+    "villepin-la-france-humaniste-313",
+    "villepin-la-france-humaniste-314"
+   ]
+  },
+  {
+   "sujet": "fiscalite-culture",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Pacte culturel de redistribution des profits",
+   "position": "Propose une taxe sur les billets des grandes salles, y compris les festivals lucratifs, pour financer les projets des petites salles du spectacle vivant.",
+   "mesures": [
+    "villepin-la-france-humaniste-317"
+   ]
+  },
+  {
+   "sujet": "diplo-culturelle",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Diplomatie du dialogue et mobilité culturelle",
+   "position": "Transforme les 98 Instituts français en laboratoires de co-création pilotés par une agence artistique internationale, et lance un Erasmus mondial de la culture avec 10 000 mobilités par an d'ici 2030.",
+   "mesures": [
+    "villepin-la-france-humaniste-111",
+    "villepin-la-france-humaniste-112"
+   ]
+  },
+  {
+   "sujet": "europe-culture",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Europe de la culture avec statut de l'artiste et fonds",
+   "position": "Propose une Europe de la culture autour d'un statut européen de l'artiste avec portabilité des droits sociaux, et un fonds européen de la création alimenté par des prélèvements sur plateformes, maisons de ventes et moteurs d'IA.",
+   "mesures": [
+    "villepin-la-france-humaniste-101",
+    "villepin-la-france-humaniste-113"
+   ]
+  },
+  {
+   "sujet": "francophonie",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Francophonie premier espace de coopération",
+   "position": "Fait de la francophonie le premier espace international de coopération : Alliance francophone de l'IA et des langues, mobilité et engagement des jeunes, Francophonie sportive, coopérations scientifiques en français.",
+   "mesures": [
+    "villepin-la-france-humaniste-114"
+   ]
+  },
+  {
+   "sujet": "audiovisuel-financement",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "4 % de l'impôt sur le revenu",
+   "position": "Alloue une fraction constante de 4 % de l'impôt sur le revenu à l'audiovisuel public pour des budgets stabilisés, durables et suffisants.",
+   "mesures": [
+    "villepin-la-france-humaniste-035"
+   ]
+  },
+  {
+   "sujet": "audiovisuel-gouvernance",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Commission citoyenne d'audit éditorial",
+   "position": "Crée une commission citoyenne permanente, représentative de la population, pour auditer les politiques éditoriales de Radio France, France Télévisions et de l'audiovisuel extérieur.",
+   "mesures": [
+    "villepin-la-france-humaniste-036"
+   ]
+  },
+  {
+   "sujet": "concentration-medias",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Loi anti-concentration",
+   "position": "Fixer par la loi des limites à la concentration capitalistique des médias.",
+   "mesures": [
+    "cazeneuve-la-convention-048"
+   ]
+  },
+  {
+   "sujet": "concentration-medias",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Loi anti-concentration",
+   "position": "Contrôler les entreprises multimédia en refondant les seuils de concentration sectoriels.",
+   "mesures": [
+    "villepin-la-france-humaniste-034"
+   ]
+  },
+  {
+   "sujet": "aides-presse",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Refonte des aides",
+   "position": "Crée une commission citoyenne chargée de réformer les aides à la presse et de les flécher vers des publications à statut d'organe d'information, et non plus seulement d'opinion.",
+   "mesures": [
+    "villepin-la-france-humaniste-033"
+   ]
+  },
+  {
+   "sujet": "arcom",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Renforcement des pouvoirs",
+   "position": "Étend les compétences de l'ARCOM jusqu'à la suspension de diffusion de contenus de plateformes, et consacre la responsabilité d'éditeur des réseaux sociaux pour les contenus publics, sur le modèle des chaînes numériques.",
+   "mesures": [
+    "villepin-la-france-humaniste-031"
+   ]
+  },
+  {
+   "sujet": "journalistes",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Cadre de relations avec les journalistes de l'Élysée",
+   "position": "Contractualiser dès le début du mandat avec les journalistes accrédités à l'Élysée un cadre de relations sereines, pluralistes et transparentes.",
+   "mesures": [
+    "villepin-la-france-humaniste-032"
+   ]
+  },
+  {
+   "sujet": "desinformation",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Régulation des plateformes",
+   "position": "Étend les compétences de l'ARCOM jusqu'à la suspension de diffusion de contenus de plateformes et consacre la responsabilité d'éditeur des réseaux sociaux pour les contenus publics.",
+   "mesures": [
+    "villepin-la-france-humaniste-031"
+   ]
+  },
+  {
+   "sujet": "sport-acces",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Loi de programmation pour le droit à la pratique sportive",
+   "position": "Loi d'orientation et de programmation 2028-2032 : « savoir-bouger » garanti à chaque enfant à la fin du CM2, plan « adolescentes en mouvement », politique contre la sédentarité, extension des Maisons Sport-Santé.",
+   "mesures": [
+    "villepin-la-france-humaniste-204"
+   ]
+  },
+  {
+   "sujet": "equipements-sportifs",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Accessibilité et Maisons des sports",
+   "position": "Plan d'accessibilité de tous les équipements publics d'ici 2032, et Maisons des sports dans chaque bassin de vie mutualisant la gestion des équipements, avec un directeur des sports.",
+   "mesures": [
+    "villepin-la-france-humaniste-205",
+    "villepin-la-france-humaniste-207"
+   ]
+  },
+  {
+   "sujet": "sport-ecole",
+   "candidat": "attal-renaissance",
+   "valeur": "Après-midis de sport en clubs scolaires",
+   "position": "Ouvre une concertation sur un temps scolaire où le sport et la culture occupent les après-midis à partir de 15 heures, les fondamentaux étant le matin et début d'après-midi.",
+   "mesures": [
+    "attal-renaissance-211"
+   ]
+  },
+  {
+   "sujet": "sport-ecole",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Sport quotidien du primaire au lycée",
+   "position": "Rend effectives les 30 minutes quotidiennes d'activité physique à l'école et prévoit un « savoir-bouger » garanti à la fin du CM2 via une loi de programmation 2028-2032.",
+   "mesures": [
+    "villepin-la-france-humaniste-204",
+    "villepin-la-france-humaniste-268"
+   ]
+  },
+  {
+   "sujet": "sport-sante",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Prescriptions sportives et sociales",
+   "position": "Rembourse l'activité physique adaptée prescrite aux malades ou personnes en perte d'autonomie, inclut le sport dans la prescription sociale, étend les Maisons Sport-Santé et formalise un parcours de prévention pour bien vieillir.",
+   "mesures": [
+    "villepin-la-france-humaniste-172",
+    "villepin-la-france-humaniste-204",
+    "villepin-la-france-humaniste-206"
+   ]
+  },
+  {
+   "sujet": "financement-sport-amateur",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Maisons des sports mutualisées",
+   "position": "Crée des Maisons des sports dans chaque bassin de vie, fédérant les clubs et mutualisant équipements, services, ressources et formations, avec un directeur des sports.",
+   "mesures": [
+    "villepin-la-france-humaniste-207"
+   ]
+  },
+  {
+   "sujet": "sport-pro",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "États généraux du sport et protection du jeune sportif",
+   "position": "États généraux du sport du futur dès fin 2027 (bilan post-Paris 2024, préparation JOP Alpes 2030, réforme de la gouvernance et du modèle économique), et consignation à la Caisse des dépôts d'une part des revenus des jeunes sportifs jusqu'à 18 ans.",
+   "mesures": [
+    "villepin-la-france-humaniste-203",
+    "villepin-la-france-humaniste-208"
+   ]
+  },
+  {
+   "sujet": "sport-egalite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Plan d'accessibilité des équipements",
+   "position": "Met en œuvre un plan d'accessibilité de tous les équipements publics d'ici 2032, prévu par la loi d'orientation et de programmation pour le droit à la pratique sportive.",
+   "mesures": [
+    "villepin-la-france-humaniste-205"
+   ]
+  },
+  {
+   "sujet": "sport-grands-evenements",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "États généraux du sport du futur",
+   "position": "Organise dès la fin 2027 des États généraux du sport avec bilan public de l'après-Paris 2024 et état des lieux de la préparation des JOP Alpes 2030, pour faire du sport un enjeu stratégique et rapprocher son budget de celui de la culture.",
+   "mesures": [
+    "villepin-la-france-humaniste-203"
+   ]
+  },
+  {
+   "sujet": "lieux-proximite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Maisons de bassin de vie et cafés ruraux",
+   "position": "Crée des Maisons des Arts, du Lien, des Sciences et des sports dans chaque bassin de vie (services dans un rayon de vingt minutes) et un plan 10 000 cafés des territoires, avec plus de 1 000 nouveaux cafés en cinq ans dans les communes de moins de 3 500 habitants.",
+   "mesures": [
+    "villepin-la-france-humaniste-207",
+    "villepin-la-france-humaniste-209",
+    "villepin-la-france-humaniste-271",
+    "villepin-la-france-humaniste-316",
+    "villepin-la-france-humaniste-324"
+   ]
+  },
+  {
+   "sujet": "savoirs-recherche",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Équilibre savoirs théoriques et pratiques",
+   "position": "Équilibre savoirs théoriques et pratiques : 100 heures de pratique artistique annuelle, projets scientifiques et 30 minutes quotidiennes d'activité physique à l'école.",
+   "mesures": [
+    "villepin-la-france-humaniste-268"
+   ]
+  },
+  {
+   "sujet": "orientation-culturelle",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Culture dans le domaine réservé du Président",
+   "position": "Étend le domaine réservé du Président de la République à l'Outre-mer, à la culture et à l'IA, domaines de long terme décisifs pour l'identité française.",
+   "mesures": [
+    "villepin-la-france-humaniste-014"
+   ]
+  },
+  {
+   "sujet": "architecture-paysage",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Volet « mouvement » dans l'urbanisme",
+   "position": "Oblige SCoT et PLU à comporter un volet « mouvement » : continuités piétonnes et cyclables, espaces de pratique sportive libre gratuits, équipements sportifs rénovés ; le label « Ville active et sportive » est réorienté.",
+   "mesures": [
+    "villepin-la-france-humaniste-321"
+   ]
+  },
+  {
+   "sujet": "media-democratie",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Commission citoyenne d'audit éditorial",
+   "position": "Crée une commission citoyenne permanente, représentative de la population, pour auditer les politiques éditoriales de Radio France, France Télévisions et de l'audiovisuel extérieur.",
+   "mesures": [
+    "villepin-la-france-humaniste-036"
+   ]
+  }
+ ]
+}

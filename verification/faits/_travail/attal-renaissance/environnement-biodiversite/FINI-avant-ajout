@@ -1,0 +1,21 @@
+Les 14 éléments sont vérifiés et le validateur final ne signale aucune erreur. Les lignes sont dans `f01.jsonl` et `f02.jsonl`, les trois incohérences et omissions dans `f03.jsonl`.
+
+**Limites de la vérification**
+- Plusieurs PDF officiels (SISPEA 2022 à 2024, bilan Plan eau du ministère) n'ont pas pu être lus. J'ai donc cité des relais (Actu-Environnement, Que Choisir, 30 Millions d'Amis, Sénat).
+- Le chiffre de 1 000 millions de m³ de fuites par an vient d'un relais de presse. Pour cette raison, j'ai ramené a160 de « surestime » à « approximatif », car le validateur exige une source officielle pour ce verdict.
+- Les extraits des deux sources Banque des Territoires (c023, c031) sont le titre de la page : je n'ai ouvert que les résultats de recherche, pas les pages.
+- La date de la question écrite sur le fichier des interdits (a116) n'apparaît pas sur la page consultée. J'ai mis la date de consultation.
+
+**Verdicts**
+- **Exact (2)** : a098 (PFAS) et a159 (un litre d'eau sur cinq perdu).
+- **Approximatif (8)** : a063, a064, a073, a116, a145, a160, c022, c023 et c031.
+- **Invérifiable (3)** : a112 (ventes en ligne), a138 (jusqu'à 70 % de pertes) et c014 (bouclier tarifaire non chiffré).
+
+**Incohérences et omissions (3)**
+- **a160, a138, a159 :** l'objectif de 1 000 milliards de litres économisés par an équivaut à toutes les fuites du pays, alors que le plan vise d'abord 500 réseaux.
+- **a073, a145, c023 :** le prix de l'eau « risque d'exploser », mais le plan se dit sans effet sur la facture. Pourtant, les prêts de la Banque des Territoires sont remboursés par les services d'eau.
+- **Omission (c014, c022, a071) :** le bouclier tarifaire n'a pas de coût chiffré, ni dans les 600 millions d'euros redéployés, ni dans les 150 milliards d'euros d'économies.
+
+TERMINÉ 14 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/environnement-biodiversite: 14/14 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

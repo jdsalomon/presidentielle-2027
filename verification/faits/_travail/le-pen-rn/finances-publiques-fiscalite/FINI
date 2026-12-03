@@ -1,0 +1,28 @@
+Les 43 éléments sont vérifiés et la validation finale passe sans erreur. J'ai écrit `f01.jsonl` à `f06.jsonl` dans `verification/faits/_travail/le-pen-rn/finances-publiques-fiscalite/` : cinq fichiers de vérifications et un dernier pour les incohérences. Le dernier fichier contient 7 incohérences et 1 omission.
+
+**Résultats par verdict**
+- **Exact (2)** : le coût de la dette à 74 Md€ (a065) et le coût de la suppression de la CFE à 8,8 Md€ (074).
+- **Approximatif (22)** : le reste des constats et des chiffrages dont l'ordre de grandeur tient, avec des réserves.
+- **Trompeur (2)** : les prélèvements obligatoires à 46 % en 2022 (a018) et le déficit 2026 à -4,7 % comparé à la zone euro 2025 (a062).
+- **Surestime (6)** : le taux de prélèvements obligatoires de +19 Md€ attribué au budget Lecornu (a074), la C3S à 4,8 Md€ (123), la taxe sur les transactions intra-journalières (163), la taxe sur les rachats d'actions (165), le timbre sur les visas (167) et la taxe petit colis (174). Ces écarts viennent de comparaisons avec le HCFP, l'OFCE ou des sources secondaires, et la liste compte aussi la réforme des bons du Trésor à taux fixe (160), soit 7 éléments au total.
+- **Sous-estime (1)** : la suppression de la TVA sur 100 produits à 3,5 Md€ (176), contre 4,7 à 8,8 Md€ selon l'Institut Montaigne.
+- **Invérifiable (8)** : par exemple les « textes prêts », la taxe sur les superdividendes, les retours de TVA ou la niche sur les frais de scolarité.
+
+**Incohérences et omission principales**
+- Le « -1 Md€ » de prélèvements obligatoires ne se retrouve pas dans les totaux du contre-budget, qui donnent -14 Md€.
+- Les économies sur le besoin d'emprunt sont chiffrées à 1,51 Md€ en page 3 et à 1,454 Md€ en annexe.
+- La C3S est supprimée « dans des zones » selon le livret, mais chiffrée à environ 90 % de son produit national.
+- La suppression de la CFE n'est pas compensée pour les collectivités, qui subissent aussi une baisse de dotation de 5 Md€.
+- La répartition « en tiers » des économies diffère de celle du contre-budget, et le point de départ « 46 % » mélange les concepts Eurostat et Insee.
+- Le contre-budget part du PLF initial (déficit 4,7 %), déjà dépassé par la loi de finances (5,0 %) puis par la prévision de novembre 2026 (5,4 %).
+- Omission : le plan 46 → 40 % du PIB (environ 180 Md€) n'est détaillé dans aucun chiffrage.
+
+**Limites à connaître**
+- Plusieurs extraits proviennent de résultats de recherche et non de pages ouvertes. C'est le cas du `.pdf` du Sénat, de l'IFRAP, de Public Sénat ou de LCP, qui n'étaient pas lisibles, et j'ai parfois cité un titre de page faute de mieux.
+- Dans ces cas, le chiffre est signalé comme « source secondaire » dans l'explication.
+- Je n'ai pas pu ouvrir le texte du livret « La lutte contre la fraude », dont les pages sont des images.
+- La moyenne zone euro de -2,7 % n'a été retrouvée dans aucune publication Eurostat, qui donne 2,9 à 3,0 %.
+
+TERMINÉ 43 éléments vérifiés, 8 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/le-pen-rn/finances-publiques-fiscalite: 43/43 éléments vérifiés, 8 incohérence(s), 0 erreur(s)

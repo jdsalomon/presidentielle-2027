@@ -1,0 +1,438 @@
+{
+ "nouveaux_sujets": [],
+ "affectations": [
+  {
+   "id": "cazeneuve-la-convention-006",
+   "sujets": [
+    "protection-enfance"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-007",
+   "sujets": [
+    "protection-enfance"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-008",
+   "sujets": [
+    "magistrats-formation",
+    "justice-moyens"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-009",
+   "sujets": [
+    "pol-judiciaire"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-010",
+   "sujets": [
+    "violences-femmes"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-019",
+   "sujets": [
+    "pol-proximite"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-020",
+   "sujets": [
+    "narco-prevention"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-021",
+   "sujets": [
+    "narco-enquetes"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-022",
+   "sujets": [
+    "narco-enquetes"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-023",
+   "sujets": [
+    "narco-enquetes"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-043",
+   "sujets": [
+    "justice-moyens"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-044",
+   "sujets": [
+    "independance-justice"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-045",
+   "sujets": [
+    "independance-justice"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-046",
+   "sujets": [
+    "acces-justice"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-047",
+   "sujets": [
+    "peines-severite",
+    "alternatives-peines"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-122",
+   "sujets": [
+    "etrangers-delinquants",
+    "passeurs"
+   ]
+  },
+  {
+   "id": "attal-renaissance-187",
+   "sujets": [
+    "pol-effectifs",
+    "justice-moyens"
+   ]
+  },
+  {
+   "id": "attal-renaissance-212",
+   "sujets": [
+    "pol-effectifs"
+   ]
+  },
+  {
+   "id": "attal-renaissance-213",
+   "sujets": [
+    "justice-moyens"
+   ]
+  },
+  {
+   "id": "attal-renaissance-214",
+   "sujets": [
+    "procedure-penale"
+   ]
+  },
+  {
+   "id": "attal-renaissance-215",
+   "sujets": [
+    "justice-mineurs"
+   ]
+  },
+  {
+   "id": "attal-renaissance-216",
+   "sujets": [
+    "amenagements-peines"
+   ]
+  },
+  {
+   "id": "attal-renaissance-217",
+   "sujets": [
+    "places-prison"
+   ]
+  },
+  {
+   "id": "attal-renaissance-218",
+   "sujets": [
+    "places-prison"
+   ]
+  },
+  {
+   "id": "attal-renaissance-219",
+   "sujets": [
+    "parents-responsabilite",
+    "constitution-securite"
+   ]
+  },
+  {
+   "id": "attal-renaissance-220",
+   "sujets": [
+    "squat-expulsions"
+   ]
+  },
+  {
+   "id": "philippe-horizons-255",
+   "sujets": [
+    "narco-enquetes",
+    "narco-exception"
+   ]
+  },
+  {
+   "id": "collovati-le-peuple-francais-136",
+   "sujets": [
+    "protection-enfance"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-015",
+   "sujets": []
+  },
+  {
+   "id": "villepin-la-france-humaniste-019",
+   "sujets": [
+    "justice-moyens",
+    "magistrats-formation"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-020",
+   "sujets": [
+    "acces-justice"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-021",
+   "sujets": [
+    "procedure-penale"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-022",
+   "sujets": [
+    "acces-justice"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-023",
+   "sujets": [
+    "jures-citoyens",
+    "violences-femmes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-024",
+   "sujets": [
+    "justice-economique"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-025",
+   "sujets": [
+    "justice-environnement"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-026",
+   "sujets": [
+    "independance-justice"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-027",
+   "sujets": [
+    "independance-justice"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-028",
+   "sujets": [
+    "pol-judiciaire"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-029",
+   "sujets": [
+    "alternatives-peines"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-030",
+   "sujets": [
+    "peines-severite",
+    "alternatives-peines"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-040",
+   "sujets": [
+    "pol-municipales"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-043",
+   "sujets": []
+  },
+  {
+   "id": "villepin-la-france-humaniste-056",
+   "sujets": [
+    "etrangers-delinquants"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-070",
+   "sujets": [
+    "probite-elus"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-071",
+   "sujets": [
+    "narco-exception",
+    "narco-enquetes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-072",
+   "sujets": [
+    "narco-enquetes",
+    "renseignement"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-073",
+   "sujets": [
+    "violences-femmes",
+    "protection-enfance"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-074",
+   "sujets": [
+    "violences-femmes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-075",
+   "sujets": [
+    "violences-femmes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-076",
+   "sujets": [
+    "violences-femmes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-077",
+   "sujets": [
+    "violences-femmes",
+    "protection-enfance",
+    "aide-victimes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-078",
+   "sujets": [
+    "pol-proximite",
+    "pol-municipales"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-079",
+   "sujets": [
+    "narco-prevention"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-080",
+   "sujets": [
+    "justice-mineurs"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-081",
+   "sujets": [
+    "narco-prevention"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-093",
+   "sujets": [
+    "frontieres"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-102",
+   "sujets": []
+  },
+  {
+   "id": "villepin-la-france-humaniste-157",
+   "sujets": [
+    "protection-enfance"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-163",
+   "sujets": [
+    "protection-enfance"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-165",
+   "sujets": [
+    "protection-enfance"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-168",
+   "sujets": [
+    "securite-civile-resilience"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-189",
+   "sujets": [
+    "securite-civile-resilience"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-201",
+   "sujets": [
+    "securite-civile-resilience"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-217",
+   "sujets": [
+    "violences-femmes",
+    "protection-enfance"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-218",
+   "sujets": [
+    "violences-femmes",
+    "protection-enfance"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-233",
+   "sujets": [
+    "squat-expulsions"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-273",
+   "sujets": [
+    "protection-enfance",
+    "ecole-securite"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-298",
+   "sujets": [
+    "cyber",
+    "securite-civile-resilience"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-308",
+   "sujets": [
+    "ingerence-etrangere"
+   ]
+  }
+ ]
+}

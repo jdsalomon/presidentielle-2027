@@ -1,0 +1,32 @@
+Le validateur ne signale plus d'erreur sur les 16 lignes, mais 7 d'entre elles restent « inestimable » (aucun montant). Deux sources chiffrées ne sont pas des extraits vérifiés :
+
+- **Punaises de lit (897)** : la page de l'ANSES n'a pas pu être ouverte (page de vérification anti-robot). L'extrait cité est donc un résumé de recherche, pas une phrase recopiée, et je l'ai écrit dans la ligne.
+- **Inspection du travail (890)** : le chiffre de 2 347 agents de contrôle vient d'un résumé de recherche d'un rapport du Sénat de 2020, non ouvert. La ligne reste inestimable.
+
+| Mesure | Résultat | Méthode |
+|---|---|---|
+| 582, APL étudiants étrangers | 0,1 à 0,2 Md€ par an | Estimation officielle (Sénat, loi de finances 2026) |
+| 885, garantie universelle des loyers | 1,8 à 2,7 Md€ par an | Institut Montaigne (chiffrage du programme 2022 du candidat) |
+| 886, 200 000 logements publics par an | 1,9 à 2,3 Md€ par an (coût net pour les administrations publiques) | Institut Montaigne (programme 2022) |
+| 891, plan de rénovation et passoires thermiques | 4 à 5 Md€ par an | I4CE |
+| 172, formations et guichet unique | 0,3 à 0,5 Md€ par an | I4CE (programme 2022) |
+| 892, aides publiques aux HLM | 1,2 à 1,5 Md€ par an | Calcul à partir de la réduction de loyer de solidarité (Banque des Territoires) et du fonds d'aides à la pierre (Sénat) |
+| 893, taxe sur les logements vacants | 0,2 à 0,4 Md€ par an de recettes en plus | Calcul à partir des recettes 2023 (Cour des comptes) |
+| 897, punaises de lit | 0,1 à 0,3 Md€ par an | Calcul (voir réserve ci-dessus) |
+
+- **Doublons avec une autre mesure de la liste :**
+  - 167 renvoie à 891.
+  - 375 et 1163 renvoient à 886.
+- **Chevauchement avec le chiffrage du candidat :** 891 et 886 peuvent en partie être déjà couverts par ses 10 Md€ de planification écologique et ses 37,5 Md€ de relance par les revenus. Je l'ai noté dans les hypothèses ; la part exacte n'est pas connue.
+- **Autres mesures inestimables :**
+  - 294 (zéro sans-abri) : le candidat budgète déjà 3 Md€, et le nombre de places supplémentaires n'est pas donné.
+  - 389 (logements intergénérationnels) : aucun nombre de logements ni loyer cible.
+  - 890 (Inspection du logement) : pas d'effectif cible ni de coût moyen par agent.
+  - 894 (meublés touristiques de type Airbnb) : aucun chiffre sur le coût de la niche fiscale trouvé.
+  - 899 (office national remplaçant l'ANRU) : l'enveloppe nouvelle n'est pas définie.
+
+Les fichiers sont dans `verification/chiffrage/_travail/melenchon-lfi/logement/` (`e01.jsonl` et `e02.jsonl`).
+
+TERMINÉ 16 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/melenchon-lfi/logement: 16/16 mesures chiffrées, 0 erreur(s)

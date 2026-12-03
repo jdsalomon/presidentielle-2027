@@ -1,0 +1,18 @@
+Les trois mesures sont chiffrées dans `e01.jsonl`, et la validation finale donne zéro erreur. Aucune des trois n'a d'estimation officielle ni indépendante. Ce sont donc des calculs d'ordre de grandeur, tous en confiance faible, parce que le programme ne précise ni mesure ni montant.
+
+| Mesure | Fourchette (Md€ par an) | Base du calcul |
+|---|---|---|
+| 014 – Reconnaissance et sens des métiers du soin | 2 à 8 | Le Ségur de la santé a coûté environ 8,2 Md€ en 2021. Je prends de un quart d'un Ségur à un Ségur complet. |
+| 015 – Santé mentale en grande cause nationale | 1,4 à 2,8 | 5 à 10 % de 27,8 Md€, les dépenses de santé liées à la santé mentale en 2023. Recoupement avec l'objectif de dépenses de psychiatrie (ONDAM), 12,14 Md€ en 2023. |
+| 016 – Formation des personnels de santé et d'éducation | 0,1 à 0,4 | Environ 2 millions de personnes à former une fois, pour 250 à 1 000 € chacune. Le total de 0,5 à 2 Md€ est lissé sur 5 ans. |
+
+Trois points fragiles dans les sources et les hypothèses :
+- **Ségur (014) :** le chiffre vient du Quotidien du médecin, qui reprend les montants du gouvernement. Je n'ai pas pu ouvrir la source officielle (le PDF de la question au gouvernement est illisible).
+- **Santé mentale (015) :** le chiffre de 27,8 Md€ est cité par LCP à partir du rapport de la commission d'enquête de l'Assemblée. Je n'ai pas pu ouvrir le rapport lui-même. La source officielle recopiée est la réponse ministérielle sur l'ONDAM psychiatrie.
+- **Formation (016) :** le tarif de 100 à 250 € est un ordre de grandeur de marché, que je n'ai pas pu vérifier. Les pages de l'Éducation nationale étaient inaccessibles (403), donc l'effectif d'environ 0,9 million d'enseignants n'est pas appuyé par un extrait. Le fichier le signale.
+
+Pour 015 et 016, le programme ne dit pas l'ampleur de l'effort. Mes 5 à 10 % et l'hypothèse « tout le personnel formé une fois » sont donc des choix de ma part, écrits dans `hypotheses`.
+
+TERMINÉ 3 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/cazeneuve-la-convention/sante: 3/3 mesures chiffrées, 0 erreur(s)

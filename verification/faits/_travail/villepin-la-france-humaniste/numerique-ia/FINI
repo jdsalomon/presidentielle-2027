@@ -1,0 +1,24 @@
+J'ai vérifié les 7 éléments de Dominique de Villepin sur le thème numérique-IA. Le validateur ne signale aucune erreur. Les lignes sont dans `f01.jsonl`, et l'omission est dans `f02.jsonl`.
+
+| Élément | Verdict |
+|---|---|
+| a034 (nul ne peut dire ce qui subsistera dans cinq ans) | exact |
+| a035 (400 Md€ au bout de cinq ans) | approximatif |
+| a036 (écosystème quantique parmi les plus avancés d'Europe) | approximatif |
+| a101 (kWh, euro et token convertibles) | approximatif |
+| a132 (part croissante de contenus produits par l'IA) | approximatif |
+| c008 (financement du consortium européen) | approximatif |
+| c019 (CSG sur les tokens d'IA des entreprises) | invérifiable |
+
+- **a035 et c008 :** aucun chiffrage indépendant du consortium n'existe. Le point de comparaison est InvestAI de la Commission européenne, qui vise 200 Md€ mobilisés dont un fonds de 20 Md€. Le programme ne précise ni le nombre de membres ni la part de chaque source de financement.
+- **a036 :** je n'ai trouvé aucun classement européen. Les sources officielles montrent un milliard d'euros supplémentaire pour 2026-2030 et cinq entreprises françaises retenues dans le programme PROQCIMA.
+- **a132 :** les mesures trouvées portent sur des textes et des sites, avec des périmètres différents. Je n'en ai trouvé aucune pour les images ni les sons.
+- **c019 :** le programme ne donne ni taux ni rendement, et je n'ai trouvé aucune donnée officielle sur les dépenses de tokens des entreprises. Je n'ai donc pas pu calculer d'ordre de grandeur.
+
+Pour a132, le chiffre de Graphite (octobre 2025) vient de la presse et je ne l'ai pas vérifié sur le rapport original. J'ai donc seulement cité le relais de Next.
+
+J'ai ajouté une omission, sur c019 et c008. Ces deux mesures n'ont ni répartition du financement ni coût net pour le budget français. Je ne les ai pas rapprochées d'un chiffrage d'ensemble, puisqu'aucun n'était fourni dans cette unité.
+
+TERMINÉ 7 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste/numerique-ia: 7/7 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

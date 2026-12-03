@@ -1,0 +1,13 @@
+Je viens de finir : les trois éléments sont vérifiés et le validateur passe sans erreur (f01.jsonl et f02.jsonl).
+
+- **a062 (forces de l'ordre) : approximatif.** L'addition 250 000 + 25 000 + 20 000 est juste. Mais les gendarmes mobiles sont déjà dans la gendarmerie, donc probablement comptés deux fois. Les CRS relèvent de la police nationale, et les policiers municipaux dépendent des maires. Le plafond d'emplois 2024 est d'environ 254 600 ETPT pour la police et la gendarmerie nationales (Sénat). L'effectif de 20 000 gendarmes mobiles n'a pas pu être confirmé en ligne.
+- **a063 (criminalité en hausse depuis 2008) : trompeur.** Les violences et escroqueries enregistrées augmentent, mais les vols diminuent et les homicides sont stables (Insee, ministère de l'Intérieur). « Sous toutes ses formes » ne tient donc pas. Je n'ai pas pu ouvrir de série complète depuis 2008, car le PDF du SSMSI était illisible et la page du ministère renvoyait une erreur 403.
+- **a064 (trafic de drogue) : approximatif.** En 2024, les violences liées au narcotrafic ont fait 110 morts pour 980 homicides, soit environ 11 %. La part dans l'ensemble des délits et violences n'est mesurée nulle part. Mon extrait vient d'un article d'ICI (France Bleu) qui relaie le bilan du ministère, pas du ministère lui-même. L'estimation de l'OCLCO (80 à 90 % des règlements de comptes) vient d'un résultat de recherche, sans page ouverte.
+
+Le chiffre des 28 846 policiers municipaux vient d'un résultat de recherche, car La Gazette des communes renvoyait une erreur 403. Je l'ai signalé comme non vérifié dans la fiche.
+
+J'ai ajouté une incohérence : le double compte des gendarmes mobiles et l'autorité du ministre de l'Intérieur attribuée à tort aux policiers municipaux.
+
+TERMINÉ 3 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/legendre-a-nous-maintenant/securite-justice: 3/3 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

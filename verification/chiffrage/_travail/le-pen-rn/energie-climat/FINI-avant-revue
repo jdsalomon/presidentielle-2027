@@ -1,0 +1,26 @@
+Les 10 mesures sont chiffrées et le validateur ne signale plus aucune erreur (`e01.jsonl`). Quelques chiffres restent fragiles. Les voici avec les réserves qui comptent.
+
+| Réf. | Mesure | Estimation | Confiance |
+|---|---|---|---|
+| 043 | Sortie du charbon par la biomasse | 0,15 à 1,0 Md€/an | faible |
+| 062 | Prix de l'électricité −30 % | 12,5 à 25 Md€/an de baisse de recettes | faible |
+| 063 | Plan Marie Curie | inestimable (doublon de 064) | faible |
+| 064 | 20 EPR2 d'ici 2045 | 3,5 à 5,0 Md€/an de bonification du prêt d'État | faible |
+| 065 | SMR et réacteurs de 4e génération | 0,1 à 0,5 Md€/an | faible |
+| 067 | Abandon de l'éolien | 0,3 à 1,0 Md€/an d'économie | faible |
+| 068 | Démantèlement de parcs éoliens | 0,03 à 0,1 Md€, en une fois | faible |
+| 070 | Industrie à 20 % du PIB | inestimable (doublon de 064) | faible |
+| 071 | Hydroélectricité et STEP | 0,3 à 0,7 Md€/an d'investissement | faible |
+| 073 | Hydrogène vert | 1,0 à 2,5 Md€/an de surcoût | faible |
+
+- **Prix de l'électricité (062) :** la baisse pèserait sur EDF et les fournisseurs, pas directement sur le budget de l'État. Elle recoupe en partie les 10,96 Md€ que le candidat chiffre déjà pour la baisse de TVA sur les énergies. Le bas de la fourchette suppose que la baisse ne porte que sur la moitié de la facture. C'est une hypothèse de ma part, sans source.
+- **Charbon (043) :** le soutien au fonctionnement de la biomasse domine le coût. Je l'ai calculé à partir du tarif de rachat de Gardanne (260 €/MWh, contre 190 pour les autres opérateurs, d'après le Sénat). Les heures de fonctionnement et le prix de marché de 70 €/MWh sont aussi des hypothèses de ma part. Les projets réels ont été réorientés : gaz à Saint-Avold, abandon du projet biomasse de Cordemais.
+- **EPR2 (064) :** l'estimation extrapole l'illustration de la Cour des comptes (1,5 Md€/an pour 6 réacteurs, 50 Md€ d'encours à 3 %) à 14 et 20 réacteurs. L'investissement total, environ 280 Md€ de 2025, est porté par EDF, hors administrations publiques.
+- **Hydrogène (073) :** les coûts au kilo (3,6 à 5,1 €/kg pour l'électrolyse, 2,4 €/kg pour le vaporeformage) viennent de la Cour des comptes via un résumé de recherche. Je n'ai pas pu relire le PDF, donc ils sont à revérifier. Le seul extrait recopié de la page est celui de RTE, qui reste qualitatif.
+- **Éolien (067) :** la fourchette est une hypothèse de ma part. Elle suppose que l'abandon évite 30 à 100 % d'une hausse d'environ 1 Md€/an des charges de soutien. Les tarifs déjà en vigueur sont exclus, car le candidat les chiffre déjà (7,2 Md€, `le-pen-rn-141`).
+- **Démantèlement (068) :** le nombre d'éoliennes concernées est inventé, faute de précision du candidat. Les indemnisations des exploitants ne sont pas comptées.
+- **Sources :** pour 043, le validateur a refusé les sources de presse seules. J'ai ajouté l'extrait du Sénat, qui est officiel.
+
+TERMINÉ 10 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/le-pen-rn/energie-climat: 10/10 mesures chiffrées, 0 erreur(s)

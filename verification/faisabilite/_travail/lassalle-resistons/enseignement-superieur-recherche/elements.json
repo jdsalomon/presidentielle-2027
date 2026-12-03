@@ -1,0 +1,49 @@
+{
+ "unite": "lassalle-resistons/enseignement-superieur-recherche",
+ "a_examiner": [
+  {
+   "ref": "enseignement-superieur-recherche/selection-parcoursup",
+   "position": "Réserver un quart des places en IUT et universités aux élèves de bacs professionnels."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/bourses-revenu",
+   "position": "Prêt de 20 000 € à taux zéro garanti par l'État et première dotation permettant de cotiser pour les étudiants."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/formation-sante",
+   "position": "Plus de places en médecine, harmonieusement réparties sur le territoire, et critères de sélection au concours plus adaptés au métier de soignant."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/recherche-sante",
+   "position": "Appels d'offres pour la recherche pharmaceutique sur les maladies orphelines et le cancer, résultats appartenant aux pouvoirs publics."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/cir",
+   "position": "Lancer des appels d'offres pour la recherche pharmaceutique sur les maladies orphelines au lieu des crédits d'impôts actuels."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/energie-nucleaire",
+   "position": "Investir dans la fusion (ITER, Cadarache) et développer la recherche fondamentale sur le photovoltaïque."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/recherche-thematique",
+   "position": "Développer la recherche en psychologie, sociologie et organisation du travail, avec chercheurs pouvant changer de discipline."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/voie-pro-cursus-courts",
+   "position": "Passerelles entre formations générales et professionnalisantes et un quart des places en IUT et universités réservé aux bacs pro."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/espace-mer",
+   "position": "Développer la recherche sur le milieu océanique et la biodiversité marine, et la recherche spatiale souveraine."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/enseignement-agricole",
+   "position": "Favoriser l'accès au foncier, la formation et la reconversion pour faciliter la reprise des exploitations."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/science-ouverte-societe",
+   "position": "Garantir le libre accès en ligne au savoir issu de la recherche publique."
+  }
+ ]
+}

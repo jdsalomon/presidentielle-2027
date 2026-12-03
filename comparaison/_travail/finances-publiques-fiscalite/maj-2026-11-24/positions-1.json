@@ -1,0 +1,661 @@
+{
+ "positions": [
+  {
+   "sujet": "trajectoire",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Retour à un endettement maîtrisé",
+   "position": "Constate une dette de 117,5 % du PIB au premier trimestre 2026, soit 19 points de plus qu'en 2017, contre environ 86 % en zone euro, et veut assurer la vérité budgétaire et la maîtrise de la dette. Propose d'apprécier l'équilibre social sur un cycle de cinq ans, avec retour sous dix ans au plus en cas de crise majeure.",
+   "mesures": [
+    "cazeneuve-la-convention-034",
+    "cazeneuve-la-convention-057"
+   ]
+  },
+  {
+   "sujet": "trajectoire",
+   "candidat": "attal-renaissance",
+   "valeur": "Déficit sous 3 % avant 2032, zéro déficit en 2037",
+   "position": "Ramener le déficit sous 3 % du PIB avant 2032 (5,4 % attendu en 2026), équilibrer la Sécurité sociale en 2032 et atteindre le zéro déficit en 10 ans maximum (2037). Prévoit 150 Md€ d'économies sur le mandat, dont deux tiers sur le modèle social, avec un frein d'urgence de 20 Md€ dès 2027 et une loi de finances rectificative dans les premières semaines.",
+   "mesures": [
+    "attal-renaissance-001",
+    "attal-renaissance-055",
+    "attal-renaissance-081",
+    "attal-renaissance-082",
+    "attal-renaissance-103",
+    "attal-renaissance-188",
+    "attal-renaissance-189"
+   ]
+  },
+  {
+   "sujet": "trajectoire",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Déficit sous 3 % en 2031",
+   "position": "Trajectoire réaliste pour passer sous 3 % de déficit en 2031 (2,9 %), niveau auquel la dette serait stabilisée, avec une hypothèse de croissance de 0,8 % les premières années. Cette trajectoire sur cinq ans serait fixée par loi organique et opposable à chaque budget annuel.",
+   "mesures": [
+    "villepin-la-france-humaniste-001",
+    "villepin-la-france-humaniste-002"
+   ]
+  },
+  {
+   "sujet": "cadre",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Règle d'or sociale et avis indépendant",
+   "position": "Instaure une règle d'or sociale : loi Veil rétablie avec compensation à l'euro près des exonérations, équilibre apprécié sur cinq ans (retour sous dix ans au plus en cas de crise majeure), périmètre limité aux branches assurantielles, rapport au Parlement et avis du Haut Conseil des finances publiques, loi annuelle d'approbation des comptes sociaux. Veut définir la politique avant son financement, avec plus de cent cinquante experts.",
+   "mesures": [
+    "cazeneuve-la-convention-033",
+    "cazeneuve-la-convention-034",
+    "cazeneuve-la-convention-035",
+    "cazeneuve-la-convention-036",
+    "cazeneuve-la-convention-037",
+    "cazeneuve-la-convention-058"
+   ]
+  },
+  {
+   "sujet": "cadre",
+   "candidat": "attal-renaissance",
+   "valeur": "Règle d'or constitutionnelle par référendum",
+   "position": "Inscrire dans la Constitution, par référendum, une règle d'or d'équilibre budgétaire (déficit sous 3 % avant 2032, Sécu équilibrée en 2032, zéro déficit en 2037), avec démission automatique du gouvernement si la trajectoire dérive trois ans de suite. Aucun impôt augmenté pendant le quinquennat, retour sur des taxes post-dissolution, loi de programmation de dix ans dès 2027 et sanction des responsables dépassant leur enveloppe.",
+   "mesures": [
+    "attal-renaissance-050",
+    "attal-renaissance-051",
+    "attal-renaissance-122",
+    "attal-renaissance-185",
+    "attal-renaissance-188",
+    "attal-renaissance-190",
+    "attal-renaissance-191"
+   ]
+  },
+  {
+   "sujet": "cadre",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Loi organique pluriannuelle et big bang fiscal",
+   "position": "Fixer par loi organique une règle pluriannuelle de déficit sur cinq ans, sous contrôle du Conseil constitutionnel, dérogeable aux 3/5e. Créer une commission d'enquête sur les comptes, une inspection générale indépendante, une transparence sociale décile par décile et une trajectoire carbone publiée. Passer de plus de 400 taxes à neuf impôts, toute création d'impôt ou de niche exigeant les trois cinquièmes.",
+   "mesures": [
+    "villepin-la-france-humaniste-001",
+    "villepin-la-france-humaniste-003",
+    "villepin-la-france-humaniste-008",
+    "villepin-la-france-humaniste-012",
+    "villepin-la-france-humaniste-050",
+    "villepin-la-france-humaniste-066",
+    "villepin-la-france-humaniste-232"
+   ]
+  },
+  {
+   "sujet": "effectifs",
+   "candidat": "attal-renaissance",
+   "valeur": "Suppression de 100 000 postes et d'une strate territoriale",
+   "position": "Supprimer 100 000 postes dans l'État et les collectivités sans licenciement (départs volontaires, non-remplacement partiel), en épargnant Éducation, Armées, Justice et Intérieur. Supprimer un échelon de collectivité et les doublons, et réduire les parlementaires à 350 députés et 200 sénateurs (plusieurs centaines de millions d'euros d'économie par an).",
+   "mesures": [
+    "attal-renaissance-061",
+    "attal-renaissance-070",
+    "attal-renaissance-187",
+    "attal-renaissance-222"
+   ]
+  },
+  {
+   "sujet": "effectifs",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Effectifs stabilisés et point d'indice réindexé",
+   "position": "Stabiliser strictement le nombre de fonctionnaires des trois fonctions publiques et réindexer le point d'indice sur l'inflation. Les volumes d'activité dégagés par l'IA et la simplification sont redirigés vers des recrutements de première ligne.",
+   "mesures": [
+    "villepin-la-france-humaniste-067"
+   ]
+  },
+  {
+   "sujet": "prestations",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Bourses d'autonomie jeunesse de 400 €",
+   "position": "Propose des bourses d'autonomie-jeunesse pluriannuelles de 400 euros par mois pour les 18-25 ans, sur projet personnel, remboursables à taux zéro et sous condition de revenus via l'impôt ultérieur.",
+   "mesures": [
+    "villepin-la-france-humaniste-169"
+   ]
+  },
+  {
+   "sujet": "subventions",
+   "candidat": "attal-renaissance",
+   "valeur": "Commande publique plutôt que subventions",
+   "position": "Remplacer la tradition de subvention par une commande publique, notamment pour les 200 Md€ du plan France 2040 et pour la défense, avec des règles simplifiées pour les TPE et PME.",
+   "mesures": [
+    "attal-renaissance-201"
+   ]
+  },
+  {
+   "sujet": "subventions",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Soutenir associations, audiovisuel public et création",
+   "position": "Alloue 4 % de l'impôt sur le revenu à l'audiovisuel public, propose une loi de programmation 2028-2032 pour la vie associative (2,5 % du budget de l'État), un chèque fiscal associatif de 30 €, une loterie solidaire et 150 000 emplois associatifs. Finance la création par un fonds européen et des taxes sur plateformes, IA et grandes salles.",
+   "mesures": [
+    "villepin-la-france-humaniste-035",
+    "villepin-la-france-humaniste-113",
+    "villepin-la-france-humaniste-194",
+    "villepin-la-france-humaniste-195",
+    "villepin-la-france-humaniste-198",
+    "villepin-la-france-humaniste-200",
+    "villepin-la-france-humaniste-314",
+    "villepin-la-france-humaniste-317"
+   ]
+  },
+  {
+   "sujet": "aides-ent",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Supprimer les subventions aux entreprises",
+   "position": "Supprimer les subventions aux entreprises, notamment du CAC40 (200 Md€), et celles aux éoliennes (10 Md€), et réserver les commandes publiques aux produits français voire européens.",
+   "mesures": [
+    "collovati-le-peuple-francais-125",
+    "collovati-le-peuple-francais-130",
+    "collovati-le-peuple-francais-141"
+   ]
+  },
+  {
+   "sujet": "cir",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Incitations fiscales ciblées sur la recherche",
+   "position": "Met en place des incitations fiscales ciblées sur la recherche et les investissements productifs.",
+   "mesures": [
+    "cazeneuve-la-convention-062"
+   ]
+  },
+  {
+   "sujet": "cir",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Recentrer le CIR sur la deeptech et la France",
+   "position": "Cibler le CIR sur la deeptech et l'innovation de rupture, avec le choix entre un taux plus élevé très contrôlé ou un abattement plus faible semi-automatique, et le réserver à la France. Porte la R&D à 3 % du PIB en fin de quinquennat (5 Md€ de crédits annuels).",
+   "mesures": [
+    "villepin-la-france-humaniste-239",
+    "villepin-la-france-humaniste-240",
+    "villepin-la-france-humaniste-284"
+   ]
+  },
+  {
+   "sujet": "impots-production",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Baisser fortement les impôts de production",
+   "position": "Baisser les impôts de production au bénéfice de toute la chaîne productive (ETI, PME, TPE), financé par une réduction des aides fiscales.",
+   "mesures": [
+    "cazeneuve-la-convention-056"
+   ]
+  },
+  {
+   "sujet": "impots-production",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Supprimer les impôts de production",
+   "position": "Abolition des impôts de production.",
+   "mesures": [
+    "villepin-la-france-humaniste-231"
+   ]
+  },
+  {
+   "sujet": "is",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Taxer les géants du numérique et de l'IA",
+   "position": "Crée un fonds européen de la création alimenté par des prélèvements sur plateformes, maisons de ventes et moteurs d'IA, assujettit les tokens d'IA des entreprises à la CSG et taxe à l'acte les contenus culturels générés par IA.",
+   "mesures": [
+    "villepin-la-france-humaniste-113",
+    "villepin-la-france-humaniste-183",
+    "villepin-la-france-humaniste-314"
+   ]
+  },
+  {
+   "sujet": "fortune",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Taxer les grandes fortunes",
+   "position": "Met en place une fiscalité atteignant réellement les très grandes fortunes, les plus hauts revenus du capital et les rentes.",
+   "mesures": [
+    "cazeneuve-la-convention-053"
+   ]
+  },
+  {
+   "sujet": "fortune",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Ne pas rétablir l'ISF",
+   "position": "Ne pas rétablir l'ISF.",
+   "mesures": [
+    "collovati-le-peuple-francais-143"
+   ]
+  },
+  {
+   "sujet": "fortune",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Rétablir l'ISF",
+   "position": "Rétablir l'impôt sur la fortune, avec un barème proche de celui de 2016, dans un impôt unique sur le patrimoine visant les 1 % les plus riches (dès 2,2 M€), avec exonération des biens professionnels.",
+   "mesures": [
+    "villepin-la-france-humaniste-011"
+   ]
+  },
+  {
+   "sujet": "successions",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Alourdir les plus hauts héritages, exonérer les petits",
+   "position": "Exonérer jusqu'à un million d'euros les successions en ligne directe, puis taux de 50 à 60 % au-delà d'un million puis de cinq millions (33 Md€ par an visés), affecté à des comptes bloqués à la naissance. Exonère aussi 100 000 € de legs hors famille et la transmission d'entreprise sans revente.",
+   "mesures": [
+    "villepin-la-france-humaniste-010",
+    "villepin-la-france-humaniste-202",
+    "villepin-la-france-humaniste-229",
+    "villepin-la-france-humaniste-235"
+   ]
+  },
+  {
+   "sujet": "ir",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Rééquilibrer la fiscalité travail-capital",
+   "position": "Rééquilibrer la taxation entre travail et capital : le travail ne doit pas être davantage taxé que le capital, présenté comme un long chantier.",
+   "mesures": [
+    "cazeneuve-la-convention-054"
+   ]
+  },
+  {
+   "sujet": "ir",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Carte du citoyen engagé et abattement retraités",
+   "position": "Crée une carte nationale du citoyen engagé pour les bénévoles réguliers, qui donne accès à l'abattement de 10 % de l'impôt sur le revenu pour les retraités.",
+   "mesures": [
+    "villepin-la-france-humaniste-191"
+   ]
+  },
+  {
+   "sujet": "capital",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Taxer davantage le capital",
+   "position": "Veut une fiscalité atteignant réellement les plus hauts revenus du capital et les rentes, et un rééquilibrage où le travail n'est pas plus taxé que le capital.",
+   "mesures": [
+    "cazeneuve-la-convention-053",
+    "cazeneuve-la-convention-054"
+   ]
+  },
+  {
+   "sujet": "capital",
+   "candidat": "attal-renaissance",
+   "valeur": "Orienter l'assurance-vie vers les PME",
+   "position": "Ne pas augmenter la fiscalité de l'assurance-vie ni les droits de succession, et faciliter l'orientation de l'assurance-vie vers les PME françaises (500 000 PME changeront de mains en dix ans).",
+   "mesures": [
+    "attal-renaissance-053",
+    "attal-renaissance-221"
+   ]
+  },
+  {
+   "sujet": "energie",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Supprimer les subventions à l'éolien",
+   "position": "Supprimer les subventions aux éoliennes (10 Md€) et ne pas instaurer de taxes supplémentaires sur les carburants.",
+   "mesures": [
+    "collovati-le-peuple-francais-130",
+    "collovati-le-peuple-francais-142"
+   ]
+  },
+  {
+   "sujet": "energie",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Encadrer les prix des carburants et du gaz",
+   "position": "Encadre le prix des carburants entre 1,75 et 2,50 €/litre par l'accise, le prix du gaz entre une fois et deux fois celui de l'électricité, et supprime les CEE sur l'électricité et la part abonnement de la CTA.",
+   "mesures": [
+    "villepin-la-france-humaniste-004",
+    "villepin-la-france-humaniste-005",
+    "villepin-la-france-humaniste-129"
+   ]
+  },
+  {
+   "sujet": "ecotaxe",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Prix du carbone encadré et dividende climatique",
+   "position": "Fixe un prix du carbone par l'encadrement fiscal des carburants (1,75 à 2,50 €/litre), instaure un dividende climatique, un budget de décarbonation (+4,5 Md€ par an) et une comptabilité carbone adossée à la loi de finances.",
+   "mesures": [
+    "villepin-la-france-humaniste-004",
+    "villepin-la-france-humaniste-008",
+    "villepin-la-france-humaniste-009",
+    "villepin-la-france-humaniste-244"
+   ]
+  },
+  {
+   "sujet": "immo",
+   "candidat": "philippe-horizons",
+   "valeur": "Alléger la fiscalité immobilière des familles et primo-accédants",
+   "position": "Supprimer les frais de notaire pour le premier achat des moins de 35 ans, appliquer la flat tax aux revenus locatifs, déduction des charges et amortissement accéléré en location longue durée. Défiscaliser trois ans la transformation de bureaux vacants en logements, puis les taxer plus fortement.",
+   "mesures": [
+    "philippe-horizons-159",
+    "philippe-horizons-163",
+    "philippe-horizons-171",
+    "philippe-horizons-172",
+    "philippe-horizons-265"
+   ]
+  },
+  {
+   "sujet": "immo",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Taxe sur le foncier nu et statut du bailleur privé",
+   "position": "Remplacer la taxe foncière par une taxe sur le foncier nu avec forte péréquation pour encourager la densification, et créer un statut unique du bailleur privé avec amortissement fiscal des travaux.",
+   "mesures": [
+    "villepin-la-france-humaniste-120",
+    "villepin-la-france-humaniste-121"
+   ]
+  },
+  {
+   "sujet": "cotis",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Règle d'or sociale compensant les exonérations",
+   "position": "Rétablir la loi Veil : toute exonération compensée à l'euro près et indexée sur les salaires, rétroactivement depuis 2019, avec un périmètre limité aux branches maladie, vieillesse et autonomie.",
+   "mesures": [
+    "cazeneuve-la-convention-033",
+    "cazeneuve-la-convention-035"
+   ]
+  },
+  {
+   "sujet": "cotis",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Bascule des cotisations vers la CSG et capitalisation publique",
+   "position": "Basculer plus de 200 Md€ de cotisations non contributives vers la CSG sur dix ans (+200 € nets par mois en moyenne), élargir la CSG aux tokens d'IA, créer une retraite par capitalisation publique de 15 Md€ par an, conditionner les exonérations à la qualité au travail et redéployer des exonérations en 150 000 emplois associatifs.",
+   "mesures": [
+    "villepin-la-france-humaniste-117",
+    "villepin-la-france-humaniste-183",
+    "villepin-la-france-humaniste-188",
+    "villepin-la-france-humaniste-200",
+    "villepin-la-france-humaniste-216"
+   ]
+  },
+  {
+   "sujet": "local",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Financements innovants avec les collectivités",
+   "position": "Créer des financements innovants associant les collectivités pour la reconquête industrielle des territoires.",
+   "mesures": [
+    "cazeneuve-la-convention-069"
+   ]
+  },
+  {
+   "sujet": "local",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Autonomie fiscale via la taxe sur le foncier nu",
+   "position": "Affecter entièrement aux collectivités la nouvelle taxe sur le foncier nu, avec capacité de modulation des taux, et péréquation forte entre communes.",
+   "mesures": [
+    "villepin-la-france-humaniste-085",
+    "villepin-la-france-humaniste-120"
+   ]
+  },
+  {
+   "sujet": "ue",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Réformer les règles budgétaires européennes",
+   "position": "Réformer les règles budgétaires européennes, jugées ordolibérales et produisant un édifice qui se contracte quand il devrait s'affirmer.",
+   "mesures": [
+    "cazeneuve-la-convention-113"
+   ]
+  },
+  {
+   "sujet": "ue",
+   "candidat": "attal-renaissance",
+   "valeur": "Dette commune et intégration entre pays volontaires",
+   "position": "Politique IA commune financée par le budget européen et un endettement commun, dette commune pour l'adaptation climatique, union bancaire et des marchés de capitaux, rapprochement des impôts entre pays volontaires et saisie des avoirs russes gelés (210 Md€).",
+   "mesures": [
+    "attal-renaissance-153",
+    "attal-renaissance-224",
+    "attal-renaissance-225",
+    "attal-renaissance-227",
+    "attal-renaissance-232"
+   ]
+  },
+  {
+   "sujet": "ue",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Soutien durable à l'Ukraine et adhésion graduelle",
+   "position": "Pérenniser le soutien financier et de défense à l'Ukraine et ouvrir un cadre de rapprochement avec l'UE menant à une adhésion à droits graduels.",
+   "mesures": [
+    "villepin-la-france-humaniste-107"
+   ]
+  },
+  {
+   "sujet": "sud",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "0,7 % du revenu national",
+   "position": "Renouer avec l'aide au développement, avec des moyens durablement à hauteur de 0,7 % du PIB, et pérenniser le soutien financier à l'Ukraine.",
+   "mesures": [
+    "villepin-la-france-humaniste-110",
+    "villepin-la-france-humaniste-107"
+   ]
+  },
+  {
+   "sujet": "banques",
+   "candidat": "attal-renaissance",
+   "valeur": "Épargne européenne et livret garde d'enfant",
+   "position": "Créer un livret d'épargne garde d'enfant sur le modèle du livret A pour financer des places en crèche (3 Md€), et construire une union bancaire, des marchés de capitaux et un produit d'épargne européens.",
+   "mesures": [
+    "attal-renaissance-025",
+    "attal-renaissance-225"
+   ]
+  },
+  {
+   "sujet": "banques",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Banque publique du logement",
+   "position": "Créer une Banque publique du logement proposant prêts viagers hypothécaires et prêts sur la nue-propriété pour primo-accédants.",
+   "mesures": [
+    "villepin-la-france-humaniste-122"
+   ]
+  },
+  {
+   "sujet": "invest",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Plan École-Climat-Solidarité et relance",
+   "position": "Faire du plan École-Climat-Solidarité les grands travaux de la prochaine majorité, base d'une vaste relance, avec financements innovants associant les collectivités et retour de l'épargne européenne vers la puissance de calcul IA sans financement de l'État.",
+   "mesures": [
+    "cazeneuve-la-convention-069",
+    "cazeneuve-la-convention-081",
+    "cazeneuve-la-convention-123",
+    "cazeneuve-la-convention-131"
+   ]
+  },
+  {
+   "sujet": "invest",
+   "candidat": "attal-renaissance",
+   "valeur": "Plan IA de 200 Md€ et financements à euro constant",
+   "position": "Porter l'effort IA à 200 Md€ à parité public-privé d'ici dix ans, via commandes publiques, financé côté public par des économies sur arrêts maladie et prestations. Plan Eau à euro constant (600 M€ redéployés) et dette commune européenne pour l'adaptation climatique.",
+   "mesures": [
+    "attal-renaissance-133",
+    "attal-renaissance-137",
+    "attal-renaissance-139",
+    "attal-renaissance-227"
+   ]
+  },
+  {
+   "sujet": "invest",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Fonds France et décarbonation",
+   "position": "Créer le Fonds France (1 200 à 1 500 Md€ d'actifs publics) pour investir dans la réindustrialisation, avec foncières publiques régionales (10 Md€). Budget de décarbonation (+4,5 Md€ par an) et R&D à 3 % du PIB.",
+   "mesures": [
+    "villepin-la-france-humaniste-009",
+    "villepin-la-france-humaniste-234",
+    "villepin-la-france-humaniste-239",
+    "villepin-la-france-humaniste-303",
+    "villepin-la-france-humaniste-304"
+   ]
+  },
+  {
+   "sujet": "sectoriel",
+   "candidat": "attal-renaissance",
+   "valeur": "Priorité à l'éducation, l'écologie et la défense",
+   "position": "Fixer trois priorités : éducation, écologie, défense. Revaloriser les professeurs de 200 à 500 € nets par mois dès la rentrée 2027, loi de programmation pour l'École et sanctuarisation des budgets du régalien et de l'éducation.",
+   "mesures": [
+    "attal-renaissance-003",
+    "attal-renaissance-173",
+    "attal-renaissance-185",
+    "attal-renaissance-187"
+   ]
+  },
+  {
+   "sujet": "sectoriel",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Hausses ciblées de budgets",
+   "position": "Sanctuariser le budget de l'éducation en termes réels (+20 % de dépense par élève à dix ans), loi de programmation de 3 Md€ par an jusqu'en 2032 contre les violences faites aux femmes et aux enfants, rétablissement de l'insertion par l'activité économique dès 2028, frais universitaires relevables avec paiement différé.",
+   "mesures": [
+    "villepin-la-france-humaniste-073",
+    "villepin-la-france-humaniste-154",
+    "villepin-la-france-humaniste-254",
+    "villepin-la-france-humaniste-276"
+   ]
+  },
+  {
+   "sujet": "defense",
+   "candidat": "attal-renaissance",
+   "valeur": "Revue des programmes d'armement et budgets sanctuarisés",
+   "position": "Lancer dès les premiers mois une revue exhaustive de tous les programmes d'armement, et sanctuariser les budgets et effectifs des Armées avec Éducation, Justice et Intérieur.",
+   "mesures": [
+    "attal-renaissance-059",
+    "attal-renaissance-187"
+   ]
+  },
+  {
+   "sujet": "defense",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Défense à 3,5 % du PIB",
+   "position": "Pérenniser l'effort de la LPM et préparer la LPM 2031-2036 visant 3,5 % du PIB, sous condition de croissance et de sincérité des comptes publics.",
+   "mesures": [
+    "villepin-la-france-humaniste-052"
+   ]
+  },
+  {
+   "sujet": "famille",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Bourses d'autonomie jeunesse de 400 €",
+   "position": "Propose des bourses d'autonomie-jeunesse de 400 euros par mois pour les 18-25 ans, remboursables à taux zéro et sous condition de revenus via l'impôt ultérieur.",
+   "mesures": [
+    "villepin-la-france-humaniste-169"
+   ]
+  },
+  {
+   "sujet": "sante",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Soutenabilité financière du grand âge",
+   "position": "Garantir la soutenabilité financière de la prise en charge du grand âge aux familles les plus modestes.",
+   "mesures": [
+    "cazeneuve-la-convention-018"
+   ]
+  },
+  {
+   "sujet": "sante",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Prévention renforcée et ONDAM pluriannuel",
+   "position": "Accroître de 50 % les dépenses de prévention au cours du quinquennat, avec des rendez-vous de prévention, et pluriannualiser l'ONDAM.",
+   "mesures": [
+    "villepin-la-france-humaniste-139",
+    "villepin-la-france-humaniste-145"
+   ]
+  },
+  {
+   "sujet": "pme",
+   "candidat": "attal-renaissance",
+   "valeur": "Orienter l'assurance-vie vers les PME",
+   "position": "Faciliter l'orientation de l'assurance-vie vers les PME françaises, face à la transmission de 500 000 PME en dix ans.",
+   "mesures": [
+    "attal-renaissance-221"
+   ]
+  },
+  {
+   "sujet": "pme",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Transmission d'entreprise sans droits",
+   "position": "Transmission d'entreprise de son vivant sans droits de succession (0 €) tant qu'il n'y a pas de revente, dans un cadre de sécurité juridique et fiscale.",
+   "mesures": [
+    "villepin-la-france-humaniste-229"
+   ]
+  },
+  {
+   "sujet": "agri",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Transformation de l'agriculture et soutien financier",
+   "position": "Stratégie nationale de transformation dotée de 1,5 Md€ supplémentaires par an, fonds de transition agricole pour atteindre 20 % d'exploitations en bio, prêts de consolidation BPI ouverts à toutes les fermes avec report d'un an des annuités.",
+   "mesures": [
+    "villepin-la-france-humaniste-293",
+    "villepin-la-france-humaniste-296",
+    "villepin-la-france-humaniste-297"
+   ]
+  },
+  {
+   "sujet": "outremer",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Loi programme outre-mer de 15 ans",
+   "position": "Co-construire une loi programme de développement de 15 ans pour les outre-mer, avec large autonomie, leviers fiscaux et sociaux et modulation des taux de défiscalisation selon collectivité et secteur.",
+   "mesures": [
+    "villepin-la-france-humaniste-091"
+   ]
+  },
+  {
+   "sujet": "autoroutes",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Gestion inchangée jusqu'en 2031",
+   "position": "Laisser la gestion des autoroutes en l'état jusqu'à la renégociation des concessions à partir de 2031, le rachat étant coûteux et sans plus-value.",
+   "mesures": [
+    "collovati-le-peuple-francais-140"
+   ]
+  },
+  {
+   "sujet": "autoroutes",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Régie publique à l'échéance des concessions",
+   "position": "Retour des autoroutes en régie publique à l'échéance des concessions (2031 et 2036), et dividendes reversés aux Français via les livrets du Fonds France.",
+   "mesures": [
+    "villepin-la-france-humaniste-236",
+    "villepin-la-france-humaniste-302"
+   ]
+  },
+  {
+   "sujet": "logement",
+   "candidat": "philippe-horizons",
+   "valeur": "PTZ pérennisé et incitations aux maires",
+   "position": "Pérenniser le prêt à taux zéro, attribuer aux maires une partie de la TVA sur les logements neufs, et supprimer la réduction de loyer de solidarité en contrepartie d'objectifs de production élevés.",
+   "mesures": [
+    "philippe-horizons-176",
+    "philippe-horizons-178",
+    "philippe-horizons-264"
+   ]
+  },
+  {
+   "sujet": "logement",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Banque publique du logement",
+   "position": "Créer une Banque publique du logement proposant prêts viagers hypothécaires et prêts sur la nue-propriété pour primo-accédants.",
+   "mesures": [
+    "villepin-la-france-humaniste-122"
+   ]
+  },
+  {
+   "sujet": "niches",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Réduction des niches fiscales",
+   "position": "Simplifier l'impôt avec moins de dérogations et de niches, et réduire les aides fiscales pour financer la baisse des impôts de production.",
+   "mesures": [
+    "cazeneuve-la-convention-055",
+    "cazeneuve-la-convention-056"
+   ]
+  },
+  {
+   "sujet": "niches",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Suppression générale des niches",
+   "position": "Éteindre toutes les niches fiscales et sociales par paliers sur cinq ans (environ 35 Md€ par an), via une loi d'extinction, et simplifier la fiscalité de plus de 400 taxes à neuf impôts.",
+   "mesures": [
+    "villepin-la-france-humaniste-049",
+    "villepin-la-france-humaniste-050"
+   ]
+  },
+  {
+   "sujet": "dette",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Vérité budgétaire et maîtrise de la dette",
+   "position": "Assurer la vérité budgétaire et la maîtrise de la dette, citant 117,5 % du PIB au premier trimestre 2026, 19 points de plus qu'en 2017, contre environ 86 % en zone euro.",
+   "mesures": [
+    "cazeneuve-la-convention-057"
+   ]
+  },
+  {
+   "sujet": "fonds-public",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Fonds France et capitalisation publique",
+   "position": "Créer le Fonds France, caisse inaliénable de 1 200 à 1 500 Md€ d'actifs publics dont chaque Français est actionnaire, avec retraite par capitalisation publique (15 Md€ par an), livret universel à la naissance, dividendes des autoroutes, foncières régionales (10 Md€) et investissements en réindustrialisation.",
+   "mesures": [
+    "villepin-la-france-humaniste-188",
+    "villepin-la-france-humaniste-234",
+    "villepin-la-france-humaniste-235",
+    "villepin-la-france-humaniste-302",
+    "villepin-la-france-humaniste-303",
+    "villepin-la-france-humaniste-304"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "unite": "glucksmann-place-publique-ps/travail-salaires",
+ "a_examiner": [
+  {
+   "ref": "travail-salaires/emplois",
+   "position": "Garantie à l'emploi en généralisant Territoires Zéro Chômeur de longue durée, CDI d'insertion, comités locaux pour l'emploi, guichet unique territorial, agence de financement de l'ESS, plan pour accroître le nombre de cotisants."
+  },
+  {
+   "ref": "travail-salaires/apprentissage-jeunes",
+   "position": "Guichets uniques jeunesse dans chaque territoire avec accompagnement gratuit et coordonné (emploi, logement, santé, droits)."
+  },
+  {
+   "ref": "travail-salaires/fp-salaires",
+   "position": "Indexer le point d'indice sur l'inflation ; revaloriser enseignants sur 5 ans, soignants, travailleurs sociaux, chercheurs, policiers, personnels judiciaires et pénitentiaires."
+  },
+  {
+   "ref": "travail-salaires/formation",
+   "position": "Capital formation universel, allocation activable à tout moment de la vie ; former des milliers de techniciens de la réparation, faciliter les reconversions vers la santé, temps de formation continue pour les personnels d'éducation."
+  },
+  {
+   "ref": "travail-salaires/cotisations",
+   "position": "Grand chantier fiscal rééquilibrant la taxation entre travail, capital, héritage et retraites."
+  },
+  {
+   "ref": "travail-salaires/hausse-salaires",
+   "position": "Organiser immédiatement des conférences salariales dans tout le pays, d'abord pour les métiers utiles précaires et pénibles, et renégocier avec les branches grilles et hausses."
+  },
+  {
+   "ref": "travail-salaires/precarite",
+   "position": "Créer un CDI d'insertion harmonisé ; renforcer le statut des artistes-auteurs ; frein au dumping social et à l'externalisation dans la culture."
+  },
+  {
+   "ref": "travail-salaires/smic",
+   "position": "Augmenter le SMIC à 1 600 € net dans les deux ans suivant l'accession au pouvoir."
+  },
+  {
+   "ref": "travail-salaires/conges",
+   "position": "Réformer le congé parental pour plus d'égalité, instaurer un congé menstruel avec télétravail possible, travailler à une indemnité d'aidant familial."
+  },
+  {
+   "ref": "travail-salaires/code-travail",
+   "position": "Redonner la priorité aux accords de branches professionnelles par rapport aux accords d'entreprise."
+  },
+  {
+   "ref": "travail-salaires/chomage",
+   "position": "Abroger la réforme Macron de l'assurance chômage, jugée injuste et inefficace."
+  },
+  {
+   "ref": "travail-salaires/democratie-entreprise",
+   "position": "Plus de représentants des salariés dans les conseils d'administration dès 100 salariés, « chèque syndical », pouvoir des salariés pour la transition écologique."
+  },
+  {
+   "ref": "travail-salaires/sante-securite",
+   "position": "Grande stratégie « Zéro mort au travail » ; ouvrir dès les cent premiers jours les discussions avec les partenaires sociaux sur les chaleurs extrêmes."
+  },
+  {
+   "ref": "travail-salaires/immigration",
+   "position": "Faciliter la régularisation des travailleurs sans papiers, droit au travail dès l'enregistrement de la demande d'asile, voies légales d'immigration de travail avec accords bilatéraux, plan pour accroître le nombre de cotisants."
+  },
+  {
+   "ref": "travail-salaires/prix",
+   "position": "Faire baisser et garantir que le prix de l'électricité n'augmente pas plus vite que l'inflation, chèques énergie (500 € pour six millions de familles, 200 € pour dix millions), plafonnement des prix de première nécessité en Outre-mer."
+  },
+  {
+   "ref": "travail-salaires/egalite-fh",
+   "position": "Transparence des écarts de rémunération, sanctions renforcées contre les employeurs discriminants, revalorisation des métiers féminisés."
+  },
+  {
+   "ref": "travail-salaires/indexation",
+   "position": "Indexer le point d'indice sur l'inflation et corriger les écarts de rémunération entre ministères."
+  },
+  {
+   "ref": "travail-salaires/reprise-coop",
+   "position": "Soutenir la reprise d'entreprises par les salariés en Scop ; agence de financement de l'ESS pour convertir des entreprises classiques."
+  },
+  {
+   "ref": "travail-salaires/ecart-max",
+   "position": "Travailler à limiter les écarts de salaires dans une même entreprise, comme le propose la Confédération européenne des syndicats."
+  },
+  {
+   "ref": "travail-salaires/handicap",
+   "position": "Renforcer l'inclusion des travailleurs handicapés."
+  }
+ ]
+}

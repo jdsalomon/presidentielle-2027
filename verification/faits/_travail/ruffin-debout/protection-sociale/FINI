@@ -1,0 +1,27 @@
+Les 17 éléments du thème « protection-sociale » sont vérifiés et le validateur ne signale aucune erreur. Les fichiers sont `f01.jsonl` et `f02.jsonl` (éléments) et `f03.jsonl` (incohérences et omission), dans `verification/faits/_travail/ruffin-debout/protection-sociale/`.
+
+**Limites de la vérification**
+- Plusieurs PDF officiels (DREES, COR, Cop1, Conseil de l'UE) n'étaient pas lisibles par l'outil. Quelques extraits viennent donc de sources secondaires ou des résumés de recherche.
+- Le Monde (2022), le baromètre Cop1 et la source finlandaise n'ont pas pu être confrontés directement. Pour ces éléments, le verdict est « invérifiable » ou « approximatif ».
+
+**Verdicts**
+- **Exact (1)** : a578. Les taux 2024 de 18,6 % (18-29 ans) et 10,6 % (65-74 ans) sont ceux de l'Insee.
+- **Faux (1)** : a611. Les personnes âgées étaient encore plus pauvres que la moyenne dans les années 1970 (environ 35 % en 1970) ; le passage sous la moyenne date du milieu des années 1980.
+- **Trompeur (2)** :
+  - a568 : le rapport de « trois fois » n'apparaît qu'au seuil de pauvreté de 50 % et pour les 65-74 ans. Au seuil de 60 %, il est d'environ 1,8.
+  - a628 : la part des jeunes sans emploi ni formation (13,1 % au premier trimestre 2026) est en hausse, mais elle a été plus haute en 2020 et en 2015-2016. Cette comparaison avec les années antérieures vient de séries Insee relevées par recherche, sans page ouverte.
+- **Approximatif (9)** : a117, a291, a292, a579, a601, a615, c109, c139, c178 et 510. Les points saillants :
+  - a601 : l'Observatoire des inégalités donne 45 % de pauvres de moins de 30 ans, pas la moitié.
+  - c139 : le 15-20 Md€ de fraude n'est donné ni par la Cour des comptes ni par l'Acoss ; c'est une moyenne retenue par le candidat.
+  - c178 et 510 : le rendement de 1 Md€ par an est plausible, mais sans évaluation indépendante.
+  - a579 : le 55 % des jeunes décohabitants sans emploi vient d'une enquête de 2014.
+- **Invérifiable (3)** : a241 (aides fiscales et tarifs des Ehpad), a478 (enfants refusés en structures médico-sociales) et a603 (baromètre Cop1).
+
+**Incohérences et omission (3)**
+- Le total annoncé de 48 à 62 Md€ ne correspond pas à la somme des lignes : 22 + (26 à 44,5) donne 48 à 66,5 Md€. La borne haute est inférieure de 4,5 Md€.
+- La fourchette de 15 à 20 Md€ de fraude est attribuée à la Cour des comptes et à l'Acoss. La note du plan indique pourtant 8 à 25 Md€ et un choix de 15 Md€ « minimum » par le candidat.
+- Omission : la garantie jeunes universelle (un revenu de solidarité active pour les jeunes sans emploi ni formation) n'est chiffrée ni dans l'annexe 2 ni dans le total du plan.
+
+TERMINÉ 17 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/ruffin-debout/protection-sociale: 17/17 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

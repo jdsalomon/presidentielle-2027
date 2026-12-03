@@ -1,0 +1,17 @@
+{
+ "unite": "lisnard-nouvelle-energie/transports",
+ "a_examiner": [
+  {
+   "ref": "transports/reseau-ferroviaire",
+   "position": "Plan d'investissement dans les infrastructures routières et ferroviaires, avec le déploiement de la fibre ou de l'internet par satellite, contre l'enclavement."
+  },
+  {
+   "ref": "transports/amenagement",
+   "position": "Structurer le bloc communal (zone rurale à moins de 20 minutes d'une ville moyenne, ville moyenne à moins d'1h30 d'une métropole) et investir dans les infrastructures routières, ferroviaires et numériques contre l'enclavement."
+  },
+  {
+   "ref": "transports/routes-projets",
+   "position": "Plan d'investissement dans les infrastructures routières et ferroviaires contre l'enclavement."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+TERMINÉ 11 mesures
+
+J'ai écrit `mesures/_travail/6-divers/mathieu-sans-etiquette/p1/01.jsonl`, et le validateur donne 0 erreur et 0 avertissement.
+
+- Le programme ne propose aucun contenu de réforme. Il fixe une méthode : une convention de 500 citoyens, un référendum, la continuité de l'État et le financement. J'ai donc extrait les mesures de processus (dix en institutions, une en finances).
+- Le programme ne numérote pas ses mesures, donc `numero_officiel` vaut `null` partout.
+- Le document est une page web : `page` vaut `null` dans les sources.
+- La mesure 11 (budget et rapports publiés) porte les fourchettes de coût du programme : 17 à 33 M€ pour la convention, 150 à 220 M€ pour le référendum, 167 à 253 M€ au total.
+- Je n'ai pas fait figurer les passages sur le diagnostic, le slogan et le résumé en tableau des étapes. Le tableau ne contient aucune proposition nouvelle.
+
+Mon premier appel Bash (écriture par script) a été refusé. J'ai écrit le fichier directement avec l'outil d'écriture, puis le validateur a pu tourner.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/mathieu-sans-etiquette/p1: 11 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : institutions-democratie 10, finances-publiques-fiscalite 1

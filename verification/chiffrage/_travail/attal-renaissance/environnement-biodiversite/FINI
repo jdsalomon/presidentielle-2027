@@ -1,0 +1,18 @@
+Les six lignes sont dans `e01.jsonl`, et le validateur passe à zéro erreur, en mode partiel comme en mode final. Trois mesures sont chiffrées et trois sont marquées `inestimable`.
+
+| Réf. | Résultat | Méthode | Confiance |
+|---|---|---|---|
+| 064, bouclier tarifaire | inestimable | Le programme ne donne ni prix garanti, ni volume couvert, ni financeur. | faible |
+| 087, dépistage des PFAS | 0,001 à 0,015 Md€ par an | Calcul : environ 33 000 à 37 600 captages, 1 à 4 analyses par an, 40 à 100 € l'analyse (FNCCR). Le rapport du HCSP donne une fourchette voisine, 0,4 à 8 M€ (source non recopiée). | moyenne |
+| 126, ministère de l'Eau | inestimable | Pas de source officielle sur les effectifs ni sur le périmètre. Le coût net d'un ministère qui regroupe des services existants serait très faible. | faible |
+| 133, financement à euro constant | 0 à 0,6 Md€ par an | Le redéploiement de 600 M€ est neutre s'il est réellement compensé ailleurs, et compte pour 0,6 Md€ s'il ne l'est pas. Marqué `doublon_de` 170. | faible |
+| 134, réutilisation des eaux usées | inestimable | Pas d'objectif chiffré ni de coût par projet. Le Plan eau de 2023 prévoit 1 000 projets d'ici 2027, sans financement précisé. | faible |
+| 170, réparation des fuites | 1,8 à 3,2 Md€ par an | Reprise du déficit d'investissement annuel : 1,8 Md€ (rapport du Sénat, 2022) à 3,2 Md€ (sous-financement cité par le Sénat d'après l'Union des industries et entreprises de l'eau). Le plan Eau en place apporte déjà 180 M€ par an contre les fuites, non retranchés. | moyenne |
+
+- **Objectif de la 170 :** 1 000 milliards de litres économisés par an, c'est à peu près l'ensemble des fuites actuelles. C'est ce qui justifie de retenir toute la fourchette.
+- **Qui paie :** les montants de la 170 pèsent surtout sur les services d'eau, donc sur la facture. Les prêts de la Banque des Territoires sont des opérations financières, non comptées dans le déficit.
+- **Sources faibles :** les extraits de l'Union des industries et entreprises de l'eau passent par le Sénat. Plusieurs pages (PDF du bilan Plan eau, HCSP, eaufrance) n'étaient pas lisibles, donc leurs chiffres ne sont pas recopiés. La ligne 087 cite France 24 (presse) pour le prix des analyses, avec le SDES comme source officielle.
+
+TERMINÉ 6 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/attal-renaissance/environnement-biodiversite: 6/6 mesures chiffrées, 0 erreur(s)

@@ -1,0 +1,14 @@
+Les deux fichiers passent la validation sans erreur. Deux des trois éléments reposent sur des sources incomplètes, parce que plusieurs pages du ministère de l'Intérieur ont renvoyé une erreur 403.
+
+- **a002 (insécurité grandissante) : `invérifiable`.** Je n'ai pas pu ouvrir les pages du service statistique du ministère de l'Intérieur (bilan 2025), donc aucun extrait n'a été recopié. Les résumés de recherche indiquent des violences en hausse et des homicides stables, ce qui ne permet pas de conclure sur « tout le territoire ».
+- **a003 (explosion du trafic de drogue) : `approximatif`.** La hausse du nombre de mis en cause pour trafic et usage depuis 2016 est confirmée, mais seulement par une dépêche de presse (AEF info). Les hausses annuelles trouvées sont de 6 à 10 %, loin d'une « explosion ». Le chiffre de 56 600 mis en cause pour trafic en 2025 vient d'un résumé de recherche et n'a pas pu être contrôlé sur la page d'origine.
+- **a017 (état d'urgence par décret) : `exact`, source conforme.** Légifrance (article 2) confirme que l'état d'urgence est déclaré par décret en Conseil des ministres. Au-delà de douze jours, il faut une loi pour le proroger.
+
+J'ai ajouté trois lignes dans f02 :
+- **Budget (a019/a020) :** il annonce 570 Mds de dépenses (État 300, collectivités 150, sécurité sociale 120) face à seulement 152 Mds de recettes chiffrées, sans solde.
+- **État d'urgence (a017) :** le programme propose six mois de couvre-feu par simple décret. La loi de 1955 impose pourtant une loi après douze jours.
+- **Omission :** les mesures de sécurité (contrôle des frontières, lieux de détention hors prisons, sites sensibles) ne sont pas chiffrées.
+
+TERMINÉ 3 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/collovati-le-peuple-francais/securite-justice: 3/3 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

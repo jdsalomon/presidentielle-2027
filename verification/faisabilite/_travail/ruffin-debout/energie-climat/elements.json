@@ -1,0 +1,141 @@
+{
+ "unite": "ruffin-debout/energie-climat",
+ "a_examiner": [
+  {
+   "ref": "energie-climat/eolien-solaire",
+   "position": "Poursuivre l'éolien et les autres renouvelables avec un rôle accru des collectivités et des retombées locales, relocaliser la fabrication d'éoliennes et conditionner les soutiens à la fabrication locale."
+  },
+  {
+   "ref": "energie-climat/nucleaire-nouveau",
+   "position": "Poursuivre la construction des six EPR2, et décider de construire ou non huit EPR2 supplémentaires selon le devis d'EDF, en étudiant d'autres solutions si le devis est trop élevé."
+  },
+  {
+   "ref": "energie-climat/prix-electricite-gaz",
+   "position": "Service public de vente d'électricité à prix basés sur les coûts réels, contrats de long terme via un acheteur unique public (70 % puis 85 % de la production), tarifs réseau bas et aides à l'industrie (jusqu'à l'équivalent de 50 €/MWh), baisse de la fiscalité financée par les CEE."
+  },
+  {
+   "ref": "energie-climat/renovation-logements",
+   "position": "Multiplier par 4 le budget de rénovation (15 Md€ par an), 800 000 rénovations d'ampleur par an (600 000 en moyenne), jusqu'à un million de rénovations par an, fin des passoires d'ici 2032, aide unique via l'Anah."
+  },
+  {
+   "ref": "energie-climat/hydro-geo-autres-enr",
+   "position": "Investir dans les barrages pour accroître leur capacité de pointe et de stockage."
+  },
+  {
+   "ref": "energie-climat/financement-transition",
+   "position": "Loi de programmation de la reconstruction écologique, référendum sur une taxe de 4 % sur les dividendes, dividende climatique, 100 % des aides conditionnées à des empreintes écologiques minimales."
+  },
+  {
+   "ref": "energie-climat/controle-public-energie",
+   "position": "Supprimer la concurrence sur la vente d'électricité, revenir progressivement à un modèle 100 % public avec EDF pour toutes les nouvelles grandes centrales, et permettre aux régies locales de développer des projets renouvelables."
+  },
+  {
+   "ref": "energie-climat/vehicules-electriques",
+   "position": "Leasing social de petites voitures électriques produites en France pour 3 millions d'automobilistes, bonus conditionnés au recyclage et au raffinage européens des matériaux critiques."
+  },
+  {
+   "ref": "energie-climat/fiscalite-carbone-fossiles",
+   "position": "Contribution exceptionnelle sur les surprofits pétroliers et du raffinage (environ 2 Md€) et taxe flottante sur les carburants (environ 2 €/litre en 2027, 2,2 en 2032)."
+  },
+  {
+   "ref": "energie-climat/planification-trajectoire",
+   "position": "Loi de programmation de la reconstruction écologique, fusion du SGPE et du Haut-commissariat au plan en un Commissariat général, négociations triennales des branches."
+  },
+  {
+   "ref": "energie-climat/chaleur-batiments-villes",
+   "position": "Climatisation des écoles, hôpitaux et Ehpad (environ 3 Md€, subvention de 40 %), protections solaires gratuites chez les plus vulnérables, dotation « reconstruction écologique », sanctuaires de fraîcheur, végétalisation, réseaux de chaleur et de froid."
+  },
+  {
+   "ref": "energie-climat/marche-europeen-energie",
+   "position": "Pouvoir suspendre les projets d'interconnexion et limiter les exportations d'électricité à bas coût pour peser sur la Commission, tout en restant partenaire fiable en cas de risque de black-out."
+  },
+  {
+   "ref": "energie-climat/nucleaire-existant",
+   "position": "Prolonger les centrales tant que l'ASNR valide leur sûreté, les adapter au climat et à la montée des eaux, et augmenter leur capacité de 5 à 7 %."
+  },
+  {
+   "ref": "energie-climat/precarite-energetique",
+   "position": "Intégrer la chaleur excessive dans la définition de la précarité énergétique et fournir des indicateurs de surchauffe pour le tertiaire existant."
+  },
+  {
+   "ref": "energie-climat/fret-rail-mobilites",
+   "position": "Tripler la part du fret ferroviaire, développer les trains du quotidien, de nuit et les liaisons européennes pour réduire de moitié le trafic aérien (70 000 emplois)."
+  },
+  {
+   "ref": "energie-climat/industrie-relocalisation",
+   "position": "Plan « 100 produits » à relocaliser, relocaliser les éoliennes, électrifier les fours verriers et exploiter les aides d'État (CISAF) pour les technologies vertes et l'électricité des gros consommateurs."
+  },
+  {
+   "ref": "energie-climat/commerce-carbone-frontieres",
+   "position": "Renforcer les contrôles aux importations pour que le MACF ne soit pas contourné."
+  },
+  {
+   "ref": "energie-climat/assurance-indemnisation",
+   "position": "Élargir la mutualisation des risques, renforcer CatNat avec révision tous les 3-5 ans, incendies extrêmes en CatNat, ISN dès 30 % de pertes pour toutes les filières, assureurs présents sans surprimes insoutenables, bases d'une Sécurité climatique."
+  },
+  {
+   "ref": "energie-climat/reseau-stockage",
+   "position": "Investir dans les barrages pour le stockage et les pointes, pouvoir suspendre les interconnexions et limiter les exportations, et prioriser l'accès au réseau très haute tension à l'industrie plutôt qu'aux data centers non stratégiques."
+  },
+  {
+   "ref": "energie-climat/datacenters",
+   "position": "Moratoire de cinq ans sur les projets non souverains, plafond de consommation fixé démocratiquement, chaleur valorisée obligatoirement, effacement aux heures de pointe, fin du statut de projet d'intérêt national majeur, fin de la niche fiscale."
+  },
+  {
+   "ref": "energie-climat/incendies-securite-civile",
+   "position": "Flotte d'une trentaine de Canadair (900 M€), formation et équipements des pompiers, détection par drones, gestion publique des forêts privées délaissées, pâturage et débroussaillage, incendies extrêmes couverts par CatNat."
+  },
+  {
+   "ref": "energie-climat/eau-agriculture",
+   "position": "Renforcer la démocratie de l'eau, aide directe de 5 000 € par paysan touché par la sécheresse, ISN dès 30 % de pertes, avance des aides PAC, programme de renaturation et réhydratation."
+  },
+  {
+   "ref": "energie-climat/nucleaire-surete-dechets",
+   "position": "Annuler la fusion ASN-IRSN, limiter la sous-traitance pour la maintenance récurrente et renforcer la radioprotection."
+  },
+  {
+   "ref": "energie-climat/location-passoires-dpe",
+   "position": "Mettre fin aux passoires d'ici 2032 par un plan d'investissement, appliquer aux meublés touristiques les mêmes obligations qu'aux locations ordinaires et renforcer les travaux d'office."
+  },
+  {
+   "ref": "energie-climat/aerien",
+   "position": "Soumettre à référendum l'interdiction des vols intérieurs avec alternative en train de moins de 4 heures, et réduire de moitié le trafic aérien grâce aux trains de nuit."
+  },
+  {
+   "ref": "energie-climat/adaptation-gouvernance",
+   "position": "Dotation « reconstruction écologique » (1,5 Md€ par an) pour l'ingénierie des collectivités, politiques préventives d'aménagement, adaptation des infrastructures publiques et recherche-action."
+  },
+  {
+   "ref": "energie-climat/agriculture-biomasse-carbone",
+   "position": "Généraliser les paiements pour services environnementaux (100 à 150 €/ha), soutenir un modèle résilient (haies, fermes à taille humaine), limiter la biomasse à 250-300 TWh par an et renforcer les PSE pour l'élevage semi-extensif."
+  },
+  {
+   "ref": "energie-climat/sobriete-efficacite",
+   "position": "Réduire les besoins de 1 550 à 1 050 TWh d'ici 2050 via rénovation, voiture électrique, covoiturage, moitié moins de trafic aérien, économie circulaire et encadrement des data centers."
+  },
+  {
+   "ref": "energie-climat/mines-matieres",
+   "position": "Conditionner les bonus électriques au recyclage avec raffinage européen ou national des matériaux critiques et instaurer ce recyclage pour les batteries."
+  },
+  {
+   "ref": "energie-climat/chaleur-travail",
+   "position": "Loi dédiée avant l'été 2027, canicule reconnue comme motif de chômage technique pour davantage de métiers, seuils d'arrêt de travail obligatoire pour les métiers exposés."
+  },
+  {
+   "ref": "energie-climat/forets-ecosystemes",
+   "position": "Gestion publique d'environ 3 millions d'hectares supplémentaires (ONF, 200 M€ par an), acquisition des forêts privées délaissées, régénération des cours d'eau et zones humides, gestion du combustible."
+  },
+  {
+   "ref": "energie-climat/democratie-referendum",
+   "position": "Soumettre à référendum l'interdiction de la publicité polluante, une taxe de 4 % sur les dividendes et l'interdiction des vols intérieurs avec alternative en train de moins de 4 heures."
+  },
+  {
+   "ref": "energie-climat/consommation-publicite",
+   "position": "Soumettre à référendum l'interdiction de la publicité pour les produits les plus polluants (voitures thermiques, billets d'avion)."
+  },
+  {
+   "ref": "energie-climat/inondations-littoral",
+   "position": "Politiques préventives d'aménagement, Fonds Barnier de 300 M€ à 1 Md€ en 2027, généraliser MIRAPI, péréquation GEMAPI, renaturation des cours d'eau, protection des centrales littorales."
+  }
+ ]
+}

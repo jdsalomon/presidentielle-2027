@@ -1,0 +1,13 @@
+Les 10 mesures ont chacune une ligne, et le validateur complet donne zéro erreur.
+
+- **e01.jsonl (9 mesures) :** j'y ai ajouté le champ `operation_financiere: false`, que le validateur réclamait.
+- **e02.jsonl (mesure 068) :** je l'ai refaite en lissant la dépense ponctuelle sur 5 ans, comme l'exige la relecture.
+  - Calcul : environ 9 600 éoliennes terrestres, 24,1 GW selon le SDES, divisés par 2,5 MW par machine. J'en retiens 2 à 10 % comme parcs visés.
+  - Coût unitaire : 30 000 à 120 000 € par éolienne, d'après une réponse ministérielle au Sénat.
+  - Résultat : 0,005 à 0,12 Md€ au total, soit 0,001 à 0,024 Md€ par an. La confiance est faible.
+  - Limite : la part de parcs visés et les 2,5 MW par machine sont des hypothèses de ma part. Les éventuelles indemnités aux exploitants ne sont pas chiffrées.
+- **Inestimables :** 063 (plan Marie Curie) et 070 (industrie à 20 % du PIB) sont marquées inestimables. Elles sont déjà couvertes par les mesures détaillées (064, 065, 071, 073). Elles n'ont pas de source, et 070 est un objectif global.
+
+TERMINÉ 10 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/le-pen-rn/energie-climat: 10/10 mesures chiffrées, 0 erreur(s)

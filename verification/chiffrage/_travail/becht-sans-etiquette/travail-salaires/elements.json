@@ -1,0 +1,25 @@
+{
+ "unite": "becht-sans-etiquette/travail-salaires",
+ "a_chiffrer": [
+  {
+   "ref": "becht-sans-etiquette-033",
+   "texte": "[becht-sans-etiquette-033] Faire des salariés des actionnaires de leur entreprise : renforcer l'intéressement et la participation jusqu'à l'actionnariat salarié, sans droit de vote en assemblée mais avec une voix au conseil d'administration — L'absence de droit de vote en assemblée vise à sécuriser les PME. | incidence estimée : baisse-recettes | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-04-economique.md, p. 10 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-4-d23eb5f5d21db80b.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-035",
+   "texte": "[becht-sans-etiquette-035] Fusionner les primes de partage de la valeur et relever leur avantage fiscal et social, en faveur surtout des petits salaires — Pour les entreprises qui ne peuvent pas ouvrir leur capital ; l'avantage irait jusqu'à plusieurs milliers d'euros par an. | chiffres donnés : plusieurs milliers d’euros € par an (cible) | incidence estimée : baisse-recettes | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-04-economique.md, p. 10 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-4-d23eb5f5d21db80b.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-037",
+   "texte": "[becht-sans-etiquette-037] Instaurer un « bouclier travail » : toute augmentation de revenu bénéficiera en net pour 60 % au salarié, contre 40 % aujourd'hui — Pour que travailler plus signifie visiblement gagner plus. | chiffres donnés : 60 % part nette de l'augmentation (cible) ; 40 % part nette de l'augmentation (reference) | incidence estimée : baisse-recettes | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-04-economique.md, p. 10 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-4-d23eb5f5d21db80b.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-058",
+   "texte": "[becht-sans-etiquette-058] Lancer un plan Techniciens pour former par l'apprentissage, au sein des entreprises, plus de 1,5 million de personnes dans les métiers dont elles ont besoin — Les salariés les plus âgés ou en difficulté de santé y joueraient un rôle de transmission. | chiffres donnés : plus de 1,5 million personnes (cible) | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-04-economique.md, p. 13 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-4-d23eb5f5d21db80b.pdf)"
+  },
+  {
+   "ref": "becht-sans-etiquette-095",
+   "texte": "[becht-sans-etiquette-095] Permettre de prendre 12 mois sabbatiques rémunérés tout au long de la vie, en une fois ou de manière fractionnée, en compensation de l'allongement de la vie active — Pour se « pauser », réaliser un rêve de voyage, prolonger un congé pour accueillir un enfant ou veiller sur un proche malade. | chiffres donnés : 12 mois (duree) | incidence estimée : depense | où : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-05-social.md, p. 10 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-5-fcaa35990f220f19.pdf) ; corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-06-sante.md, p. 4 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf)"
+  }
+ ]
+}

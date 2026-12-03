@@ -1,0 +1,23 @@
+Les 20 éléments sont vérifiés et le validateur final ne signale aucune erreur. J'ai trouvé 5 points relevant des incohérences ou omissions, dont une omission.
+
+Plusieurs pages officielles (education.gouv.fr, OCDE) ont renvoyé une erreur 403 ou un PDF illisible. Certains extraits viennent donc de relais fiables (Café pédagogique, Public Sénat, Sénat, franceinfo, Toute l'Europe), et non des pages officielles. Quand je n'ai pas pu relire la source, le verdict est « invérifiable » (a031, a081, a088, c034).
+
+- **Verdicts :** 1 faux, 2 exacts, 13 approximatifs, 4 invérifiables.
+- **Faux (a135) :** la France n'est pas « passée sous la moyenne de l'OCDE » à PISA 2022. Elle a 474 points contre 472. Les chiffres de 21 points de baisse et de 575 points pour Singapour sont justes. La France passe sous la moyenne avec PISA 2025 (458 contre 463), que le candidat ne cite pas.
+- **Rangs du 7e au 20e (a029, a074) :** introuvables. La France était 11e sur 41 en 2000 et 26e en 2022 selon Telos. Le groupe « pays occidentaux » n'est pas défini.
+- **Brevet (a074) :** 85,5 % de réussite en 2025, ce qui est loin des « près de neuf sur dix ».
+- **Attal sur le redoublement et la méthode de Singapour (a163, a137) :** il les a annoncés en décembre 2023, mais le décret sur le redoublement et les programmes de cycle 3 sont postérieurs à son départ. Le redoublement n'avait pas été supprimé. Il en a changé les règles de décision.
+- **Huit ministres (a168) :** le total de huit n'est atteint qu'en comptant Blanquer, en poste début 2022, et Geffray. Attal en fait partie.
+- **Chiffrages (c003, c030, c032) :** la revalorisation coûte de l'ordre de 2 à 5 Md€ par an en net (calcul avec 850 000 enseignants), ce qui est compatible avec les économies annoncées. Les mêmes marges démographiques servent à trois usages qui s'excluent, et aucun n'est chiffré.
+- **Incohérences et omissions (fichier f03) :**
+  - La revalorisation est financée de deux façons différentes (c003 et c032).
+  - Les mêmes marges démographiques sont affectées à plusieurs usages (c003, c030, a031).
+  - Deux textes du programme décrivent la position de la France à PISA différemment (a135 et a029).
+  - Le total de 150 Md€ n'indique pas si l'école est exclue de la baisse des effectifs de la fonction publique.
+  - Aucun coût n'apparaît pour les mesures de l'école (omission).
+
+Fichiers dans `verification/faits/_travail/attal-renaissance/ecole/` : `f01.jsonl`, `f02.jsonl`, `f03.jsonl`.
+
+TERMINÉ 20 éléments vérifiés, 5 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/ecole: 20/20 éléments vérifiés, 5 incohérence(s), 0 erreur(s)

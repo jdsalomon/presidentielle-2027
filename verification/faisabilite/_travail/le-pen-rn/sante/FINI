@@ -1,0 +1,19 @@
+Les 19 positions sont écrites dans `p01.jsonl`, `p02.jsonl` et `p03.jsonl`, et la validation finale passe sans erreur. Beaucoup de sources restent faibles, car plusieurs pages importantes n'ont pas pu être ouvertes.
+
+**Pages non ouvertes.** Les sites de la Cour des comptes et de Légifrance ont refusé la connexion ou donné une erreur, et quelques PDF étaient illisibles. Plusieurs affirmations viennent donc seulement de résultats de recherche. Je les ai signalées « page non ouverte » dans les explications et je n'ai pas copié d'extrait pour elles. Les principales :
+- **Médicaments à l'unité :** le rapport de la Cour des comptes de novembre 2025 et la loi AGEC.
+- **Carte Vitale biométrique :** l'avis détaillé de la CNIL et le rapport de l'IGAS.
+- **Visites scolaires :** l'article L541-1 du code de l'éducation et l'historique 2007-2013.
+- **AME :** la décision 2023-863 DC n'a pas été ouverte, et je ne l'ai citée qu'à travers un article des Surligneurs.
+
+**Peu de précédents évalués.** Seuls l'Espagne (AME, étude BMJ Open) et la France (amende forfaitaire pour usage de stupéfiants, médicaments à l'unité) en ont un. Dans ces deux cas français la preuve est faible : la notice de l'OFDT relaie l'évaluation, ou la source est une page non ouverte. Les résultats sont donc écrits « pas d'évaluation trouvée » suivi des chiffres vus. Pour les autres positions, la liste est vide.
+
+**Vapotage.** D'après un site privé du secteur, la loi de finances 2026 ne contient aucune taxe sur le vapotage, ce qui n'a pas été confirmé sur Légifrance. J'ai donc noté qu'il n'y aurait rien à supprimer dans le droit en vigueur.
+
+**Calendrier dépassé.** La protection sociale complémentaire des agents hospitaliers « dès 2026 » est déjà repoussée au 1er janvier 2027 par la LFSS 2026, et le PLFSS 2027 propose 2028. Sur les indemnités ALD, le PLF 2027 proposerait de n'exonérer que la moitié (source non ouverte).
+
+**Positions sans objet.** Le soutien aux aidants et la conférence sociale sur les accidents du travail sont classés `sans-objet`, car trop vagues.
+
+TERMINÉ 19 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/le-pen-rn/sante: 19/19 positions examinées, 0 erreur(s)

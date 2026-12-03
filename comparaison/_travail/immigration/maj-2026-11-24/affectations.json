@@ -1,0 +1,104 @@
+{
+ "nouveaux_sujets": [
+  {
+   "slug": "information-statistiques",
+   "question": "Quelle organisation de l'information, des statistiques et de l'expertise publiques sur les migrations ?",
+   "description": "Production et indépendance des données migratoires, autorités ou instances d'évaluation (INSEE, DARES), débat public et expertise préalable à la décision."
+  }
+ ],
+ "affectations": [
+  {
+   "id": "cazeneuve-la-convention-118",
+   "sujets": [
+    "schengen-ue"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-120",
+   "sujets": [
+    "asile-criteres",
+    "asile-accueil-droits"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-121",
+   "sujets": [
+    "integration"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-122",
+   "sujets": [
+    "eloignement",
+    "passeurs"
+   ]
+  },
+  {
+   "id": "attal-renaissance-196",
+   "sujets": []
+  },
+  {
+   "id": "villepin-la-france-humaniste-055",
+   "sujets": [
+    "pays-origine-pression",
+    "eloignement"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-056",
+   "sujets": [
+    "retention",
+    "etrangers-delinquants"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-057",
+   "sujets": [
+    "regularisation"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-058",
+   "sujets": [
+    "volume-flux"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-059",
+   "sujets": [
+    "information-statistiques"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-060",
+   "sujets": [
+    "integration"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-061",
+   "sujets": [
+    "integration"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-093",
+   "sujets": [
+    "outre-mer",
+    "controle-frontieres"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-224",
+   "sujets": [
+    "integration"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-225",
+   "sujets": [
+    "integration"
+   ]
+  }
+ ]
+}

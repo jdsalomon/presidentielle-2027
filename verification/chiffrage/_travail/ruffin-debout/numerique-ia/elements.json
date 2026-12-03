@@ -1,0 +1,45 @@
+{
+ "unite": "ruffin-debout/numerique-ia",
+ "a_chiffrer": [
+  {
+   "ref": "ruffin-debout-292",
+   "texte": "[ruffin-debout-292] Développer un écosystème fondé sur le logiciel libre et les communs numériques, avec une Fabrique des Communs Numériques et la commande publique informatique de l'administration comme moteur — La Fabrique identifie les briques logicielles prioritaires et pilote leur développement en fédérant acteurs publics, privés et communautés. | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/07-industrie-100-produits-strategiques.md, p. 39 (https://nouspresident.fr/wp-content/uploads/2026/10/Debout-Livret-Campagne-7-Industrie-Vweb.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-310",
+   "texte": "[ruffin-debout-310] S'inscrire dans le Chips Act 2 de l'UE pour les puces d'électronique de puissance, en combinant la garantie de commandes aux industriels et des participations publiques ciblées — Les subventions sans contrepartie ayant échoué (ex. ST Micro). | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/07-industrie-100-produits-strategiques.md, p. 49 (https://nouspresident.fr/wp-content/uploads/2026/10/Debout-Livret-Campagne-7-Industrie-Vweb.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-412",
+   "texte": "[ruffin-debout-412] Soumettre l'IA et les data centers au filtre de la démocratie par des conventions citoyennes sur l'IA et sur les data centers, des débats et des lois à l'Assemblée — Dans les entreprises, la technologie ne doit pas s'imposer sans les salariés, sans dialogue avec leurs représentants ni discussion sur les conditions et contreparties. | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/10-souverainetes-numeriques.md, p. 3 (https://nouspresident.fr/wp-content/uploads/2026/11/Debout-Livret-Campagne-10-IA-Vdef.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-413",
+   "texte": "[ruffin-debout-413] Confier les décisions technologiques structurantes à des assemblées citoyennes tirées au sort, dotées d'un budget propre, d'un accès aux experts et d'un temps de délibération suffisant — Leurs conclusions seront soumises, sans filtre, au Parlement ou au référendum. Exemples de sujets : usage de l'IA à l'école, technologies de surveillance (reconnaissance faciale), rôle de l'IA dans la santé, maintien de l'ordre. | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/10-souverainetes-numeriques.md, p. 26 (https://nouspresident.fr/wp-content/uploads/2026/11/Debout-Livret-Campagne-10-IA-Vdef.pdf) ; corpus/2-gauche/ruffin-debout/cahiers-de-campagne/10-souverainetes-numeriques.md, p. 20 (https://nouspresident.fr/wp-content/uploads/2026/11/Debout-Livret-Campagne-10-IA-Vdef.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-419",
+   "texte": "[ruffin-debout-419] Substituer à la start-up nation une véritable politique industrielle du numérique, bâtie sur une approche « open source » et la mise en commun de ressources — Principe général : privilégier la coopération plutôt que la concurrence. | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/10-souverainetes-numeriques.md, p. 21 (https://nouspresident.fr/wp-content/uploads/2026/11/Debout-Livret-Campagne-10-IA-Vdef.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-420",
+   "texte": "[ruffin-debout-420] Créer une Forge des communs numériques, travaillant avec la Direction interministérielle du numérique, pour recenser, produire et faire produire, déployer les briques logicielles des services publics — Recenser les briques existantes et les dépendances critiques avec l'Observatoire de la souveraineté numérique ; définir exigences, standards et gouvernance de communs entre acteurs publics et privés ; déployer les briques dans toutes les collectivités et services publics (34 875 communes). L'argent public cessera de payer des licences étrangères. | chiffres donnés : 1,5 milliard d'euros par an dépenses de l'État et des collectivités (reference) ; 34 875 communes (reference) | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/10-souverainetes-numeriques.md, p. 33 (https://nouspresident.fr/wp-content/uploads/2026/11/Debout-Livret-Campagne-10-IA-Vdef.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-422",
+   "texte": "[ruffin-debout-422] Poursuivre le développement et l'adoption de LaSuite, la suite bureautique développée par l'État, y compris dans les entreprises — Elle permet de remplacer des outils utilisés quotidiennement par des millions de salariés français. | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/10-souverainetes-numeriques.md, p. 35 (https://nouspresident.fr/wp-content/uploads/2026/11/Debout-Livret-Campagne-10-IA-Vdef.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-428",
+   "texte": "[ruffin-debout-428] Financer le cycle de vie des projets numériques et non leur seul développement initial, en remplaçant les appels à projets courts par des financements pluriannuels — Le maintien en conditions opérationnelles et les évolutions doivent être anticipés dès la conception ; financements adaptés aux besoins des mainteneurs. | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/10-souverainetes-numeriques.md, p. 37 (https://nouspresident.fr/wp-content/uploads/2026/11/Debout-Livret-Campagne-10-IA-Vdef.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-430",
+   "texte": "[ruffin-debout-430] Proposer de financer des projets du Sovereign Tech Fund européen à hauteur de 150 millions d'euros par an, soit un dixième des dépenses françaises en logiciel — Dans le cadre de l'EDIC Digital Commons (France, Allemagne, Pays-Bas, Italie). Cet argent financerait le travail de plusieurs milliers de développeuses et développeurs. | chiffres donnés : 150 millions d'euros par an (montant) ; 50 millions par an euros (reference) ; 260 milliards d'euros par an (reference) | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/10-souverainetes-numeriques.md, p. 38 (https://nouspresident.fr/wp-content/uploads/2026/11/Debout-Livret-Campagne-10-IA-Vdef.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-481",
+   "texte": "[ruffin-debout-481] Donner aux lycéens un ordinateur portable à leur entrée au lycée, si possible reconditionné par des ateliers de réparation créés dans chaque quartier et chaque canton — Pour que la frontière numérique n'accentue pas les inégalités de formation, d'émancipation et d'accès aux droits. | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/11-jeunesse.md, p. 50 (https://nouspresident.fr/wp-content/uploads/2026/11/Debout-Livret-Campagne-11-Jeunesses-vWeb.pdf)"
+  }
+ ]
+}

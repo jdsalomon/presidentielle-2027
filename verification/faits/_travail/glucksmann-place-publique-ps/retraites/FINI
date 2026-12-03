@@ -1,0 +1,17 @@
+Les deux éléments sont vérifiés et le validateur ne signale aucune erreur. J'ai écrit `f01.jsonl` (les deux vérifications) et `f02.jsonl` (une omission, une incohérence).
+
+- **a017, réforme de 2023 imposée contre les partenaires sociaux et l'écrasante majorité des citoyens : approximatif.**
+  - **Syndicats :** l'ensemble des syndicats s'est opposé au projet, ce qui a formé la première intersyndicale depuis 2010.
+  - **Citoyens :** 64 % des Français s'y opposaient dans le sondage Ipsos/Sopra Steria du 2 février 2023, soit environ deux sur trois. « L'écrasante majorité » dépasse ce chiffre.
+  - **Employeurs :** je n'ai pas vérifié la position des organisations d'employeurs, qui font aussi partie des partenaires sociaux.
+- **a018, système fragilisé, ne rien changer le mettrait en péril : approximatif.** Le COR (juin 2025) donne un déficit de 1,7 Md€ en 2024 (-0,1 % du PIB). Il projette -0,2 point de PIB en 2030 et -1,4 point en 2070, à législation inchangée. Le constat de fragilité tient, mais le déficit reste modéré à court terme et « en péril » est une appréciation qualitative.
+
+J'ai relevé deux points dans `f02.jsonl` :
+- **Omission :** le projet propose d'abroger la réforme de 2023, mais le plan de financement (p. 85) n'en chiffre pas le coût. Le COR estime que cette réforme fait baisser les dépenses de 0,2 point de PIB en 2030.
+- **Incohérence :** le projet de 2025 ne chiffre aucun total de financement. Le livret de 2026 affirme pourtant que chaque engagement sera financé, avec 200 Md€ d'investissement et 50 Md€ sur les hauts patrimoines.
+
+Les extraits du COR viennent de franceinfo et de l'UNSA, qui reprennent son rapport, car les PDF du COR et de la Cour des comptes n'étaient pas lisibles par l'outil. L'extrait Wikipédia a été reformulé en segments de moins de 125 caractères par l'outil de lecture.
+
+TERMINÉ 2 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/glucksmann-place-publique-ps/retraites: 2/2 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

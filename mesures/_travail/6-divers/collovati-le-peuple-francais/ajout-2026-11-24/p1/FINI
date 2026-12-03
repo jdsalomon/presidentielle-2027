@@ -1,0 +1,22 @@
+TERMINÉ 10 mesures
+
+Les 10 mesures sont écrites dans `01.jsonl` et le validateur donne 0 erreur. Le document ne comporte pas de numéros officiels, donc il n'y avait aucun numéro manquant à vérifier. Je n'ai pas extrait les mesures déjà présentes dans la liste, même reformulées.
+
+Mesures nouvelles retenues :
+- la capitalisation en complément de la répartition ;
+- la lutte contre la pédocriminalité et les viols par la réforme du code pénal ;
+- la fin des uniformes à l'école ;
+- l'amélioration de Parcoursup ;
+- le classement des médecins diplômés pour le choix du lieu d'exercice, avec remboursement de la scolarité sinon ;
+- le maintien des autoroutes en l'état jusqu'à la renégociation des concessions en 2031 ;
+- la réservation des commandes publiques aux produits français voire européens ;
+- l'absence de taxes supplémentaires sur les carburants ;
+- le non-rétablissement de l'ISF ;
+- la fin des néonicotinoïdes, avec contrôle des produits importés.
+
+Doutes :
+- Je n'ai pas extrait les étapes de calendrier sans proposition de fond : la réunion avec le Secrétaire Général de l'Élysée, les nominations du Chef d'État-Major particulier et de l'Aide de Camp, la réunion avec les préfets.
+- Je n'ai pas non plus extrait les lignes budgétaires chiffrées qui reprennent des mesures déjà listées, par exemple le non-remplacement des départs à la retraite (10 à 40 Mds) ou la baisse du nombre de parlementaires (500 Ms).
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/collovati-le-peuple-francais/ajout-2026-11-24/p1: 10 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : finances-publiques-fiscalite 2, retraites 1, securite-justice 1, ecole 1, enseignement-superieur-recherche 1, sante 1, transports 1, entreprises-industrie 1, agriculture-alimentation 1

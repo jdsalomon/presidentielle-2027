@@ -1,0 +1,27 @@
+Les 15 mesures ont leur ligne dans `e01.jsonl` et `e02.jsonl`, et la validation complète passe avec 0 erreur. Huit ont une fourchette et sept sont classées « inestimable ».
+
+| Mesure | Sens | Md€ par an | Confiance |
+|---|---|---|---|
+| 098, contrat dans les fonctions non régaliennes | économie | 0,7 à 2,9 (horizon 2033) | faible |
+| 102, cité gouvernementale | coût | 0 à 0,6 | faible |
+| 216, suppression des agences « écran » | économie | 0,54 à 3, doublon de 217 | faible |
+| 217, moitié des agences et opérateurs | économie | 0,54 à 3 | moyenne |
+| 218, ARS, DREAL, MRAe, DREETS | économie | 0,01 à 0,2, doublon de 217 | faible |
+| 232, suppression de l'INSP | économie | 0 à 0,03 | faible |
+| 277, coffre-fort numérique | coût | 0,03 à 0,15 | faible |
+| 280, signalement unique | coût | inestimable, doublon de 277 | faible |
+
+Les autres mesures inestimables sont 094, 101, 231 (marquée objectif global), 235, 286, 289 et 295. La ligne dit à chaque fois quelle précision manque.
+
+Points à vérifier avant de reprendre ces chiffres :
+- **102 :** le repère officiel est le loyer de Balard. Le multiple de 2 à 5 projets et la part compensée par les immeubles libérés sont mes hypothèses, sans source.
+- **218 :** je n'ai pas trouvé les effectifs des DREAL ni des MRAe. La borne haute est majorée par hypothèse pour les couvrir.
+- **232 :** le budget de l'INSP (51 M€, dont 16,7 M€ pour les élèves) vient d'un article d'Acteurs publics. La source officielle citée ne donne que le déficit de l'établissement.
+- **277 :** j'ai lu l'extrait sur une copie du chapitre diffusée par la CFDT. La ligne renvoie au rapport complet sur le site de la Cour des comptes, que je n'ai pas ouvert.
+- **217 :** le haut de la fourchette reprend une annonce ministérielle de 2025, dont le Sénat note que la méthode de calcul n'a pas été précisée.
+
+Pour un total, ne pas additionner 216 et 218 à 217.
+
+TERMINÉ 15 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/lisnard-nouvelle-energie/etat-services-publics: 15/15 mesures chiffrées, 0 erreur(s)

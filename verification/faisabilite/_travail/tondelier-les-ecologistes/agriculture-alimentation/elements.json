@@ -1,0 +1,137 @@
+{
+ "unite": "tondelier-les-ecologistes/agriculture-alimentation",
+ "a_examiner": [
+  {
+   "ref": "agriculture-alimentation/commerce-international",
+   "position": "Non-ratification du CETA, du Mercosur et d'autres accords, clauses miroirs dans les futurs traités, application du règlement contre la déforestation importée et interdiction des importations de pêche non conformes."
+  },
+  {
+   "ref": "agriculture-alimentation/souverainete-alimentaire",
+   "position": "Loi d'Orientation Agricole fixant une trajectoire de planification pour la souveraineté alimentaire en diminuant la dépendance aux intrants."
+  },
+  {
+   "ref": "agriculture-alimentation/pac",
+   "position": "Fonder les aides sur le nombre d'actifs plutôt qu'à l'hectare, plafonner plus strictement, appliquer des conditionnalités écologiques et sociales, et redéployer 15 % des aides sans conditionnalité vers des paiements pour services environnementaux ; aides POSEI découplées de la production en Outre-mer."
+  },
+  {
+   "ref": "agriculture-alimentation/bio-agroecologie",
+   "position": "21 % de bio en 2030, 25 % en 2032 et 100 % à la fin du siècle, plan de 60 000 km de haies d'ici 2030, PSE financés par 15 % des aides et conversion agroécologique européenne d'ici 2050."
+  },
+  {
+   "ref": "agriculture-alimentation/installation-foncier",
+   "position": "Grande loi foncière, régulation des SAFER, interdiction de l'accaparement spéculatif, Dotation Nouvel Agriculteur sans critère d'âge et contrats de transmission."
+  },
+  {
+   "ref": "agriculture-alimentation/prix-planchers",
+   "position": "Prix planchers, affichage obligatoire de la répartition des marges et blocage des prix en cas d'inflation anormale."
+  },
+  {
+   "ref": "agriculture-alimentation/etiquetage-information",
+   "position": "Généraliser le Nutriscore, créer un scoring environnemental et un logo pour additifs, et rendre transparents nom, technique et zone de pêche des produits de la mer."
+  },
+  {
+   "ref": "agriculture-alimentation/circuits-courts-transformation",
+   "position": "Renforcer la démocratie alimentaire dans les Projets Alimentaires Territoriaux et créer un Fonds d'innovation alimentaire (légumeries, conserveries, plateformes logistiques)."
+  },
+  {
+   "ref": "agriculture-alimentation/pesticides",
+   "position": "Sortie progressive des pesticides de synthèse à l'horizon 2050, interdiction immédiate des CMR, abrogation de la loi Duplomb, refus des néonicotinoïdes, plans de sortie pour l'eau et interdiction du Fipronil à La Réunion."
+  },
+  {
+   "ref": "agriculture-alimentation/grande-distribution",
+   "position": "Affichage obligatoire de la répartition des marges, blocage des prix en cas d'inflation anormale, encadrement strict des centrales d'achat européennes et déclaration annuelle des flux financiers."
+  },
+  {
+   "ref": "agriculture-alimentation/fiscalite-dette",
+   "position": "Plan de transition de l'élevage avec réduction planifiée des cheptels bovins et aide à la reconversion (rachat de dettes, prêts à taux zéro)."
+  },
+  {
+   "ref": "agriculture-alimentation/elevage-conditions",
+   "position": "Interdire fermes usines, mégafermes, élevage en cage et mutilations, transport limité à huit heures, fin des exportations hors UE, abattoirs de proximité et plan de réduction de 30 % des antibiotiques critiques."
+  },
+  {
+   "ref": "agriculture-alimentation/formation-recherche",
+   "position": "Valoriser l'enseignement agricole public vers l'agroécologie et la condition animale, et féminiser les métiers."
+  },
+  {
+   "ref": "agriculture-alimentation/eau-agricole",
+   "position": "Moratoire sur tous les projets de mégabassines, conditionnés à une trajectoire de réduction de consommation ou un projet agroécologique ; soutien à l'infiltration dans les sols."
+  },
+  {
+   "ref": "agriculture-alimentation/restauration-collective",
+   "position": "100 % de bio d'ici 2040, un puis deux menus végétariens par semaine, 50 % de produits bio, locaux et végétaux en restauration commerciale en 2032, tarification sociale et fin des ultra-transformés en cantine."
+  },
+  {
+   "ref": "agriculture-alimentation/nutrition-sante",
+   "position": "Interdire la publicité pour boissons D et E et celle ciblant les enfants, les ultra-transformés en cantine, nitrites et hexane, cadmium des engrais abaissé à 20 mg/kg en 2030 et application de la loi Lurel."
+  },
+  {
+   "ref": "agriculture-alimentation/foret-gestion",
+   "position": "Diversifier le couvert, interdire les coupes rases dans les vieilles forêts et les limiter à un hectare en plantation, supprimer les avantages fiscaux aux monocultures de résineux."
+  },
+  {
+   "ref": "agriculture-alimentation/artificialisation",
+   "position": "Renforcer la trajectoire ZAN avec un objectif maximal d'artificialisation pour 2031-2041 et des sanctions."
+  },
+  {
+   "ref": "agriculture-alimentation/intrants-energie",
+   "position": "Loi d'Orientation Agricole réduisant la dépendance aux intrants (engrais, pesticides, eau, énergie, alimentation animale), sortie progressive des énergies fossiles pour les engins agricoles et encadrement de l'énergie sur les terres agricoles."
+  },
+  {
+   "ref": "agriculture-alimentation/ogm-semences",
+   "position": "Interdire les NGT, refuser le brevetage du vivant, libérer les semences, autoriser la vente de semences anciennes et créer une sélection variétale publique européenne."
+  },
+  {
+   "ref": "agriculture-alimentation/gouvernance-agricole",
+   "position": "Scrutin proportionnel dans les Chambres d'agriculture, contrôle accru des grandes coopératives et contributions volontaires obligatoires rendues facultatives."
+  },
+  {
+   "ref": "agriculture-alimentation/reduction-conso-animale",
+   "position": "Réduction de 50 % de la consommation de protéines animales en 2050, plan de transition de l'élevage, soutien aux légumineuses et aux systèmes pastoraux, 100 % bio en restauration collective d'ici 2040."
+  },
+  {
+   "ref": "agriculture-alimentation/protection-sociale-agri",
+   "position": "Congés par remplacement facilité, lutte contre le mal-être, limitation de l'exposition aux pesticides, moyens accrus pour la MSA avec fusion possible au régime général et pair-aidance."
+  },
+  {
+   "ref": "agriculture-alimentation/outre-mer",
+   "position": "Aides POSEI découplées de la production, agriculture familiale, redistribution des terres, agroécologie vivrière aux Antilles, indemnisation du chlordécone et interdiction du Fipronil à La Réunion."
+  },
+  {
+   "ref": "agriculture-alimentation/prix-alimentation-consommateurs",
+   "position": "Blocage des prix en cas d'inflation anormale et encadrement des prix d'un panier de biens essentiels dont l'alimentation de qualité, pour empêcher la spéculation."
+  },
+  {
+   "ref": "agriculture-alimentation/peche",
+   "position": "10 % de zones marines strictement protégées et 30 % en aires protégées d'ici 2030, plan de transition hors chalutage, navires de plus de 25 m exclus des 12 milles, soutien à la pêche artisanale et reconnaissance de la pénibilité."
+  },
+  {
+   "ref": "agriculture-alimentation/filiere-bois",
+   "position": "Prioriser bois d'œuvre puis réemploi puis énergie, interdire l'export de chêne brut hors UE et développer la filière sylvicole française avec labels et commande publique."
+  },
+  {
+   "ref": "agriculture-alimentation/biodiversite-chasse",
+   "position": "Soutenir les systèmes pastoraux extensifs et la cohabitation avec le loup par un accompagnement humain et financier des éleveurs."
+  },
+  {
+   "ref": "agriculture-alimentation/pollution-eau-sols",
+   "position": "Très bon état des cours d'eau par des plans de sortie des pesticides et dépollution, redevance pour pollution diffuse +20 %, cadmium des engrais à 20 mg/kg en 2030 et meilleure indemnisation du chlordécone."
+  },
+  {
+   "ref": "agriculture-alimentation/aquaculture",
+   "position": "Règles de bien-être animal, moratoire sur les fermes de saumons en circuit fermé, seuls projets d'algoculture et de coquillages autorisés sur le littoral."
+  },
+  {
+   "ref": "agriculture-alimentation/foret-propriete-onf",
+   "position": "Rétablir les postes de l'ONF, statut de commun forestier, interdiction de la détention spéculative et transfert de 400 000 hectares aux peuples autochtones en Guyane."
+  },
+  {
+   "ref": "agriculture-alimentation/securite-sociale-alimentation",
+   "position": "Développer et soutenir les expérimentations de caisses locales de Sécurité sociale de l'alimentation."
+  },
+  {
+   "ref": "agriculture-alimentation/droit-alimentation",
+   "position": "Inscrire dans la Constitution le droit à une alimentation saine, durable et choisie, envisager une allocation universelle et lutter contre les déserts alimentaires."
+  }
+ ]
+}

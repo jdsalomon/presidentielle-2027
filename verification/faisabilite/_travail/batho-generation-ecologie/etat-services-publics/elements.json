@@ -1,0 +1,25 @@
+{
+ "unite": "batho-generation-ecologie/etat-services-publics",
+ "a_examiner": [
+  {
+   "ref": "etat-services-publics/organisation-gouvernement",
+   "position": "Créer un ministère régalien dédié à la sécurité civile."
+  },
+  {
+   "ref": "etat-services-publics/simplification-normes",
+   "position": "Règle d'or de la constance pour que les normes ne changent pas en permanence."
+  },
+  {
+   "ref": "etat-services-publics/investissement-services",
+   "position": "Assurer par l'adaptation climatique la robustesse des infrastructures et des services publics, d'abord écoles et hôpitaux."
+  },
+  {
+   "ref": "etat-services-publics/deontologie",
+   "position": "Loi de séparation des lobbies et de l'État, avec une frontière étanche entre intérêt général et intérêts privés."
+  },
+  {
+   "ref": "etat-services-publics/confiance-erreur",
+   "position": "Concentrer l'administration sur le contrôle a posteriori."
+  }
+ ]
+}

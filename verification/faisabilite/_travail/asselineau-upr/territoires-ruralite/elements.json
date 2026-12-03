@@ -1,0 +1,57 @@
+{
+ "unite": "asselineau-upr/territoires-ruralite",
+ "a_examiner": [
+  {
+   "ref": "territoires-ruralite/echelons",
+   "position": "Remplace les conseils régionaux par des établissements publics légers (5 Md€ d'économies, 1758 postes), réduit de 50 % les conseillers départementaux (75 M€) et soumet les fusions de communes à référendum."
+  },
+  {
+   "ref": "territoires-ruralite/finances",
+   "position": "Rehausser la DGF des communes de moins de 5 000 habitants à son niveau de 2014."
+  },
+  {
+   "ref": "territoires-ruralite/amenagement",
+   "position": "Rétablir des obligations de service public exigeantes dans les zones rurales."
+  },
+  {
+   "ref": "territoires-ruralite/soins",
+   "position": "Moratoire dès l'arrivée aux responsabilités sur les fermetures d'hôpitaux publics et de maternités."
+  },
+  {
+   "ref": "territoires-ruralite/sp",
+   "position": "Rétablir des obligations de service public exigeantes en zone rurale."
+  },
+  {
+   "ref": "territoires-ruralite/securite",
+   "position": "Remettre en place une police de proximité dans les quartiers."
+  },
+  {
+   "ref": "territoires-ruralite/ville",
+   "position": "Police de proximité dans les quartiers et politique de quartiers appliquée par des fonctionnaires d'État contre le clientélisme."
+  },
+  {
+   "ref": "territoires-ruralite/medecins",
+   "position": "Cartographier les déserts médicaux où les médecins bénéficient d'une majoration de 20 % de leurs actes."
+  },
+  {
+   "ref": "territoires-ruralite/rail",
+   "position": "Interdire toute fermeture de petite ligne et réexaminer celles fermées depuis quinze ans."
+  },
+  {
+   "ref": "territoires-ruralite/culture",
+   "position": "Déconcentrer la présentation d'œuvres d'art et créer au moins 3 musées nationaux thématiques, dont un musée Léonard de Vinci à Chambord."
+  },
+  {
+   "ref": "territoires-ruralite/commerce",
+   "position": "Moratoire de 5 ans sur les zones commerciales en périphérie des villes de moins de 30 000 habitants."
+  },
+  {
+   "ref": "territoires-ruralite/autonomie",
+   "position": "150 000 places de crèches en 5 ans (30 000 par an), financées pour moitié par l'État et les collectivités."
+  },
+  {
+   "ref": "territoires-ruralite/illegal",
+   "position": "Les collectivités ne doivent jamais céder aux pressions communautaristes sur l'organisation du service public."
+  }
+ ]
+}

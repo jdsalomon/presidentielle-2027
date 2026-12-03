@@ -1,0 +1,37 @@
+{
+ "unite": "kazib-revolution-permanente/sante",
+ "a_examiner": [
+  {
+   "ref": "sante/couverture-remboursement",
+   "position": "Sécu universelle gratuite couvrant tous les soins, financée par les cotisations patronales, nationalisation des mutuelles, levée des brevets et gratuité des soins et médicaments (documents antérieurs)."
+  },
+  {
+   "ref": "sante/sante-travail",
+   "position": "Ouvre des droits à tous les salariés des secteurs reconnus dangereux, comme pour l'amiante (document antérieur)."
+  },
+  {
+   "ref": "sante/pandemies-crises",
+   "position": "Levée immédiate des brevets sur vaccins et traitements Covid-19 et abrogation du passe sanitaire et des mesures sanctionnant les travailleurs (documents antérieurs)."
+  },
+  {
+   "ref": "sante/regulation-pharma",
+   "position": "Levée des brevets sur vaccins et traitements Covid-19 et sur les traitements en général, avec gratuité des soins (documents antérieurs)."
+  },
+  {
+   "ref": "sante/sante-femmes-reproductive",
+   "position": "Avortement et PMA libres et gratuits."
+  },
+  {
+   "ref": "sante/drogues",
+   "position": "Légalise sous contrôle de l'État l'ensemble des substances, à commencer par le cannabis, avec prévention renforcée (document antérieur)."
+  },
+  {
+   "ref": "sante/secteur-prive-financiarisation",
+   "position": "Expropriation des secteurs stratégiques, dont la santé, sous contrôle des travailleurs."
+  },
+  {
+   "ref": "sante/sante-trans-intersexes",
+   "position": "Transitions libres et gratuites ; dépsychiatrisation et gratuité des soins de transition (document antérieur)."
+  }
+ ]
+}

@@ -1,0 +1,3421 @@
+{
+ "positions": [
+  {
+   "sujet": "acces-internet",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Gratuité de l'accès",
+   "position": "Défend la gratuité de l'accès au téléphone et à internet.",
+   "mesures": [
+    "kazib-revolution-permanente-043"
+   ]
+  },
+  {
+   "sujet": "acces-internet",
+   "candidat": "melenchon-lfi",
+   "valeur": "Gratuité de l'accès",
+   "position": "Garantit un accès minimal gratuit à Internet, interdit les coupures d'internet et de téléphonie pour impayés et veut achever la couverture en fibre de tout le pays.",
+   "mesures": [
+    "melenchon-lfi-1101",
+    "melenchon-lfi-737",
+    "melenchon-lfi-738"
+   ]
+  },
+  {
+   "sujet": "acces-internet",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Égalité tarifaire avec l'Hexagone",
+   "position": "Veut assurer une égalité des tarifs de télécommunication (et des livres) avec l'Hexagone.",
+   "mesures": [
+    "glucksmann-place-publique-ps-252"
+   ]
+  },
+  {
+   "sujet": "acces-internet",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Aide à l'accès pour les précaires",
+   "position": "Fournit aux personnes en grande précarité un accès gratuit ou très abordable à Internet et du matériel reconditionné, avec formations et feuilles de route locales pour les 16 millions de personnes éloignées du numérique ; propose aussi un internet contrôlé en détention.",
+   "mesures": [
+    "tondelier-les-ecologistes-469",
+    "tondelier-les-ecologistes-731"
+   ]
+  },
+  {
+   "sujet": "acces-internet",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Couverture numérique de tout le territoire",
+   "position": "Garantit téléphonie mobile (fin des zones blanches) et très haut débit partout sans exception, avec de lourdes pénalités financières pour les opérateurs défaillants.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-123"
+   ]
+  },
+  {
+   "sujet": "acces-internet",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Couverture numérique de tout le territoire",
+   "position": "Lance un plan d'investissement dans les infrastructures routières, ferroviaires et le déploiement du FTTH ou de l'internet par satellite contre l'enclavement.",
+   "mesures": [
+    "lisnard-nouvelle-energie-148"
+   ]
+  },
+  {
+   "sujet": "acces-internet",
+   "candidat": "le-pen-rn",
+   "valeur": "Couverture numérique de tout le territoire",
+   "position": "Investit dans les infrastructures numériques et de transport pour « démétropoliser » et désenclaver les territoires.",
+   "mesures": [
+    "le-pen-rn-124"
+   ]
+  },
+  {
+   "sujet": "acces-internet",
+   "candidat": "lassalle-resistons",
+   "valeur": "Couverture numérique de tout le territoire",
+   "position": "Désenclave les campagnes en maintenant ou créant services publics, téléphonie, fibre optique et 4G partout.",
+   "mesures": [
+    "lassalle-resistons-090"
+   ]
+  },
+  {
+   "sujet": "acces-internet",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Couverture numérique de tout le territoire",
+   "position": "Déploie l'internet très haut débit sur l'ensemble du territoire pour un accès gratuit et direct à l'information, notamment au site de vote participatif.",
+   "mesures": [
+    "tinland-republique-citoyenne-264"
+   ]
+  },
+  {
+   "sujet": "souverainete-cloud",
+   "candidat": "melenchon-lfi",
+   "valeur": "Cloud public",
+   "position": "Construit un cloud public de data centers publics interconnectés, héberge les données des services publics et entreprises essentielles sur des serveurs publics en France et crée un domaine public des données stockées par des solutions 100 % publiques.",
+   "mesures": [
+    "melenchon-lfi-751",
+    "melenchon-lfi-754",
+    "melenchon-lfi-757",
+    "melenchon-lfi-766"
+   ]
+  },
+  {
+   "sujet": "souverainete-cloud",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Cloud public",
+   "position": "Nationalise les données sensibles en les hébergeant sur des serveurs publics ou contrôlés par l'ANSSI, sous application systématique de la loi française.",
+   "mesures": [
+    "philippot-les-patriotes-069"
+   ]
+  },
+  {
+   "sujet": "souverainete-cloud",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Cloud souverain national",
+   "position": "Finance des infrastructures françaises de calcul et de cloud de confiance (santé, justice, éducation, défense) : 0,25 Md€ en 2027.",
+   "mesures": [
+    "mikolajczak-equinoxe-112"
+   ]
+  },
+  {
+   "sujet": "souverainete-cloud",
+   "candidat": "roussel-pcf",
+   "valeur": "Cloud souverain national",
+   "position": "Investit pour combler les lacunes capacitaires, dont un cloud souverain indépendant des GAFAM.",
+   "mesures": [
+    "roussel-pcf-429"
+   ]
+  },
+  {
+   "sujet": "souverainete-cloud",
+   "candidat": "ruffin-debout",
+   "valeur": "Cloud souverain sous juridiction européenne",
+   "position": "Réforme SecNumCloud pour exclure les consortiums mixtes États-Unis/France et le réserver aux acteurs de droit européen, puis l'impose aux administrations et aux secteurs stratégiques.",
+   "mesures": [
+    "ruffin-debout-293",
+    "ruffin-debout-294",
+    "ruffin-debout-436"
+   ]
+  },
+  {
+   "sujet": "souverainete-cloud",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Cloud souverain sous juridiction européenne",
+   "position": "Héberge les données sensibles sur des data centers en France détenus et gérés par des acteurs européens, avec clouds industriels sécurisés et contrôle démocratique d'EuroHPC.",
+   "mesures": [
+    "tondelier-les-ecologistes-256"
+   ]
+  },
+  {
+   "sujet": "souverainete-cloud",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Cloud souverain national",
+   "position": "Déploie un cloud souverain indépendant de Google, AWS et Azure, encadre les transferts de données hors de France et impose des clauses de réversibilité.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-189",
+    "dupont-aignan-debout-la-france-192",
+    "dupont-aignan-debout-la-france-196"
+   ]
+  },
+  {
+   "sujet": "souverainete-cloud",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Cloud souverain national",
+   "position": "Protège les données de santé par un cadre souverain d'hébergement, de cybersécurité et de gouvernance.",
+   "mesures": [
+    "lisnard-nouvelle-energie-047"
+   ]
+  },
+  {
+   "sujet": "souverainete-cloud",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Cloud souverain sous juridiction européenne",
+   "position": "Sanctuarise l'hébergement sensible sur SecNumCloud sous juridiction européenne, en trois cercles de souveraineté, avec espaces de données EuroDatas (0,8 Md€), co-investissement BPI/CDC (1 Md€) et plan Vauban numérique (2,3 Md€ sur le quinquennat).",
+   "mesures": [
+    "retailleau-les-republicains-348",
+    "retailleau-les-republicains-349",
+    "retailleau-les-republicains-372",
+    "retailleau-les-republicains-397",
+    "retailleau-les-republicains-535",
+    "retailleau-les-republicains-609",
+    "retailleau-les-republicains-707"
+   ]
+  },
+  {
+   "sujet": "souverainete-cloud",
+   "candidat": "branco-les-ruches",
+   "valeur": "Cloud souverain national",
+   "position": "Développe des solutions de stockage souveraines sur le modèle d'OVH et lance des enquêtes sur les atteintes à la souveraineté (Health Data Hub, Palantir, Microsoft).",
+   "mesures": [
+    "branco-les-ruches-054",
+    "branco-les-ruches-396"
+   ]
+  },
+  {
+   "sujet": "logiciels-libres",
+   "candidat": "melenchon-lfi",
+   "valeur": "Libre et open source dans l'administration",
+   "position": "Crée une agence publique des logiciels libres, généralise le libre dans l'administration et l'Éducation nationale, garantit l'interopérabilité et sort l'université des GAFAM.",
+   "mesures": [
+    "melenchon-lfi-1068",
+    "melenchon-lfi-752",
+    "melenchon-lfi-753"
+   ]
+  },
+  {
+   "sujet": "logiciels-libres",
+   "candidat": "roussel-pcf",
+   "valeur": "Libre et open source dans l'administration",
+   "position": "Constitue un pôle public du numérique fondé sur le logiciel libre et l'appropriation sociale des modèles.",
+   "mesures": [
+    "roussel-pcf-130"
+   ]
+  },
+  {
+   "sujet": "logiciels-libres",
+   "candidat": "ruffin-debout",
+   "valeur": "Libre et open source dans l'administration",
+   "position": "Bâtit un écosystème de communs numériques (Fabrique et Forge des communs, LaSuite, standards ouverts, interopérabilité), avec 150 M€/an au Sovereign Tech Fund européen et le principe « argent public, code public ».",
+   "mesures": [
+    "ruffin-debout-292",
+    "ruffin-debout-419",
+    "ruffin-debout-420",
+    "ruffin-debout-422",
+    "ruffin-debout-423",
+    "ruffin-debout-424",
+    "ruffin-debout-425",
+    "ruffin-debout-427",
+    "ruffin-debout-428",
+    "ruffin-debout-430"
+   ]
+  },
+  {
+   "sujet": "logiciels-libres",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Libre et open source dans l'administration",
+   "position": "Généralise le libre en « open source first » dans les appels d'offres et priorise open source et IA souveraines dans les services publics.",
+   "mesures": [
+    "tondelier-les-ecologistes-253",
+    "tondelier-les-ecologistes-271"
+   ]
+  },
+  {
+   "sujet": "logiciels-libres",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Logiciels français ou libres",
+   "position": "Recrée un écosystème de logiciels gratuits sous maîtrise d'œuvre étatique française pour les administrations, et veut revoir la culture de l'open source/open data de l'État et des laboratoires.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-190",
+    "dupont-aignan-debout-la-france-191"
+   ]
+  },
+  {
+   "sujet": "logiciels-libres",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Standards ouverts",
+   "position": "Soutient des standards ouverts et la maîtrise des données par les agriculteurs pour éviter la dépendance aux plateformes fermées.",
+   "mesures": [
+    "retailleau-les-republicains-192"
+   ]
+  },
+  {
+   "sujet": "logiciels-libres",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Libre et open source dans l'administration",
+   "position": "Rend libre et auditable le code source des outils publics.",
+   "mesures": [
+    "philippot-les-patriotes-072"
+   ]
+  },
+  {
+   "sujet": "logiciels-libres",
+   "candidat": "asselineau-upr",
+   "valeur": "Logiciels français ou libres",
+   "position": "Accompagne administrations et entreprises publiques vers des solutions informatiques françaises ou libres.",
+   "mesures": [
+    "asselineau-upr-197"
+   ]
+  },
+  {
+   "sujet": "logiciels-libres",
+   "candidat": "branco-les-ruches",
+   "valeur": "Libre et open source dans l'administration",
+   "position": "Impose logiciels libres et source ouverte à l'administration, crée un corps d'État du logiciel et des alternatives nationales aux GAFAM après imposition de l'interopérabilité à trois ans.",
+   "mesures": [
+    "branco-les-ruches-384",
+    "branco-les-ruches-387",
+    "branco-les-ruches-398"
+   ]
+  },
+  {
+   "sujet": "dependance-gafam",
+   "candidat": "melenchon-lfi",
+   "valeur": "Sortie programmée des GAFAM",
+   "position": "Impose un plan de sortie des dépendances numériques aux administrations, collectivités et entreprises publiques, développe une offre publique de services essentiels et coopère entre États.",
+   "mesures": [
+    "melenchon-lfi-1068",
+    "melenchon-lfi-108",
+    "melenchon-lfi-755",
+    "melenchon-lfi-758"
+   ]
+  },
+  {
+   "sujet": "dependance-gafam",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Sortie programmée des GAFAM",
+   "position": "Sort de la dépendance aux GAFAM en 5 ans via un fonds souverain européen pour des alternatives libres et européennes, avec régulation renforcée et sanctions.",
+   "mesures": [
+    "glucksmann-place-publique-ps-049"
+   ]
+  },
+  {
+   "sujet": "dependance-gafam",
+   "candidat": "roussel-pcf",
+   "valeur": "Alternatives nationales ou européennes",
+   "position": "Engage la « décolonisation numérique » par une souveraineté française et européenne, avec un pôle public fondé sur le logiciel libre.",
+   "mesures": [
+    "roussel-pcf-095",
+    "roussel-pcf-130"
+   ]
+  },
+  {
+   "sujet": "dependance-gafam",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Patriotisme économique dans l'investissement",
+   "position": "Audite et contrôle France 2030 et la French Tech pour qu'ils ne financent pas des champions consommateurs de services numériques étrangers.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-197"
+   ]
+  },
+  {
+   "sujet": "dependance-gafam",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Sortie programmée des GAFAM",
+   "position": "Publie dès le début du mandat la liste des solutions critiques extra-européennes à remplacer en priorité dans le régalien, avec calendrier de substitution.",
+   "mesures": [
+    "retailleau-les-republicains-389"
+   ]
+  },
+  {
+   "sujet": "dependance-gafam",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Sortie programmée des GAFAM",
+   "position": "Organise une sortie programmée des GAFAM en 3 ans, avec une doctrine numérique patriote, une filière complète et une loi plus un Commissariat à la souveraineté numérique.",
+   "mesures": [
+    "philippot-les-patriotes-070",
+    "philippot-les-patriotes-071",
+    "philippot-les-patriotes-074"
+   ]
+  },
+  {
+   "sujet": "dependance-gafam",
+   "candidat": "asselineau-upr",
+   "valeur": "Alternatives nationales ou européennes",
+   "position": "Investit dans l'éclosion d'acteurs numériques capables de casser le monopole des GAFAM.",
+   "mesures": [
+    "asselineau-upr-072"
+   ]
+  },
+  {
+   "sujet": "dependance-gafam",
+   "candidat": "branco-les-ruches",
+   "valeur": "Alternatives nationales ou européennes",
+   "position": "Interdit les plateformes commerciales étrangères monopolistiques, crée des alternatives françaises, double les organes normatifs américains et mène une politique d'acquisition dans le numérique.",
+   "mesures": [
+    "branco-les-ruches-349",
+    "branco-les-ruches-374",
+    "branco-les-ruches-388",
+    "branco-les-ruches-398"
+   ]
+  },
+  {
+   "sujet": "industrie-numerique",
+   "candidat": "melenchon-lfi",
+   "valeur": "Politique industrielle publique du numérique",
+   "position": "Plans d'investissement public pour la souveraineté, reconstruction industrielle (semi-conducteurs), fonderie de microprocesseurs en France, filières robotique et quantique avec garanties de souveraineté.",
+   "mesures": [
+    "melenchon-lfi-048",
+    "melenchon-lfi-096",
+    "melenchon-lfi-110",
+    "melenchon-lfi-745",
+    "melenchon-lfi-746",
+    "melenchon-lfi-756"
+   ]
+  },
+  {
+   "sujet": "industrie-numerique",
+   "candidat": "bouamrane-ps-dissident",
+   "valeur": "Politique industrielle publique du numérique",
+   "position": "Rendre la France souveraine, en maîtrisant ce qu'elle calcule sans dépendance numérique ou industrielle.",
+   "mesures": [
+    "bouamrane-ps-dissident-029"
+   ]
+  },
+  {
+   "sujet": "industrie-numerique",
+   "candidat": "ruffin-debout",
+   "valeur": "Politique industrielle publique du numérique",
+   "position": "S'inscrit dans le Chips Act 2 européen (garantie de commandes et participations publiques ciblées) et substitue à la start-up nation une politique industrielle open source.",
+   "mesures": [
+    "ruffin-debout-310",
+    "ruffin-debout-419"
+   ]
+  },
+  {
+   "sujet": "industrie-numerique",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Chips Act européen",
+   "position": "Soutient un CHIPS Act 2 pour les semi-conducteurs en Europe avec une puce IA européenne.",
+   "mesures": [
+    "tondelier-les-ecologistes-259"
+   ]
+  },
+  {
+   "sujet": "industrie-numerique",
+   "candidat": "attal-renaissance",
+   "valeur": "Soutien aux champions et aux pépites",
+   "position": "Soutient massivement Mistral et les jeunes entreprises de puces Sipearl et Arago.",
+   "mesures": [
+    "attal-renaissance-154"
+   ]
+  },
+  {
+   "sujet": "industrie-numerique",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Soutien aux champions et aux pépites",
+   "position": "Fait de la France un leader de l'ordinateur quantique et de l'IA, avec des « Airbus du numérique », et une politique technologique et spatiale au niveau de la Confédération.",
+   "mesures": [
+    "becht-sans-etiquette-028",
+    "becht-sans-etiquette-353"
+   ]
+  },
+  {
+   "sujet": "industrie-numerique",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Politique industrielle publique du numérique",
+   "position": "Rebâtit un État stratège (commissariat au Plan) pour de nouvelles filières, crée des centres de calcul et aide la relocalisation des semi-conducteurs via le fonds « Produire en France ».",
+   "mesures": [
+    "dupont-aignan-debout-la-france-047",
+    "dupont-aignan-debout-la-france-199",
+    "dupont-aignan-debout-la-france-201"
+   ]
+  },
+  {
+   "sujet": "industrie-numerique",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Soutien aux champions et aux pépites",
+   "position": "Met en place des clusters et filières d'avenir autour des pépites françaises (robotique, cybersécurité, IA, data sciences).",
+   "mesures": [
+    "lisnard-nouvelle-energie-147"
+   ]
+  },
+  {
+   "sujet": "industrie-numerique",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Soutien aux champions et aux pépites",
+   "position": "Concentre les financements publics sur sept secteurs stratégiques (dont IA, microélectronique, quantique), relance une filière d'onduleurs et demande des exceptions européennes au droit de la concurrence.",
+   "mesures": [
+    "retailleau-les-republicains-163",
+    "retailleau-les-republicains-269",
+    "retailleau-les-republicains-367"
+   ]
+  },
+  {
+   "sujet": "industrie-numerique",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Politique industrielle publique du numérique",
+   "position": "Reconstruit une filière complète, du logiciel au matériel, dans une doctrine numérique patriote.",
+   "mesures": [
+    "philippot-les-patriotes-071"
+   ]
+  },
+  {
+   "sujet": "industrie-numerique",
+   "candidat": "asselineau-upr",
+   "valeur": "Politique industrielle publique du numérique",
+   "position": "Investit dans la production de composants électroniques de haut niveau en France.",
+   "mesures": [
+    "asselineau-upr-071"
+   ]
+  },
+  {
+   "sujet": "industrie-numerique",
+   "candidat": "branco-les-ruches",
+   "valeur": "Politique industrielle publique du numérique",
+   "position": "Plan d'indépendance sur 20 ans avec relocalisation matérielle, plan calcul avec co-nationalisation de STMicro et fonderies nationales (RISC-V), filières robotique, politique douanière envers TSMC et filière EUV.",
+   "mesures": [
+    "branco-les-ruches-389",
+    "branco-les-ruches-390",
+    "branco-les-ruches-392",
+    "branco-les-ruches-393",
+    "branco-les-ruches-394",
+    "branco-les-ruches-395",
+    "branco-les-ruches-397",
+    "branco-les-ruches-401",
+    "branco-les-ruches-404",
+    "branco-les-ruches-527"
+   ]
+  },
+  {
+   "sujet": "taxation-numerique",
+   "candidat": "melenchon-lfi",
+   "valeur": "Taxer les géants du numérique",
+   "position": "Renforce la taxe GAFAM (3,9 Md€) et augmente la taxation des crypto-actifs (1 Md€).",
+   "mesures": [
+    "melenchon-lfi-041",
+    "melenchon-lfi-045"
+   ]
+  },
+  {
+   "sujet": "taxation-numerique",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Taxer les géants du numérique",
+   "position": "Hausse ciblée de la taxe GAFAM pour financer une agence du numérique et de l'IA et la presse, et travail sur une « taxe Amazon » pour le commerce de proximité.",
+   "mesures": [
+    "glucksmann-place-publique-ps-040",
+    "glucksmann-place-publique-ps-142",
+    "glucksmann-place-publique-ps-173"
+   ]
+  },
+  {
+   "sujet": "taxation-numerique",
+   "candidat": "ruffin-debout",
+   "valeur": "Taxer l'usage de l'IA",
+   "position": "Prélève une contribution sur l'usage des algorithmes (abonnements, API) si l'IA remplace massivement le travail, et supprime la niche fiscale électrique des data centers non souverains.",
+   "mesures": [
+    "ruffin-debout-450",
+    "ruffin-debout-435"
+   ]
+  },
+  {
+   "sujet": "taxation-numerique",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Taxer les géants du numérique",
+   "position": "Relève la taxe sur les services numériques de 3 à 5 % avec un seuil abaissé à 5 Md€ de chiffre d'affaires, et taxe les grandes entreprises technologiques au niveau européen.",
+   "mesures": [
+    "tondelier-les-ecologistes-171",
+    "tondelier-les-ecologistes-818"
+   ]
+  },
+  {
+   "sujet": "taxation-numerique",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Taxer les données",
+   "position": "Crée une taxe data sur tout acteur étranger utilisant une donnée européenne pour financer la Confédération et harmonise l'impôt de production pour taxer les géants du numérique.",
+   "mesures": [
+    "becht-sans-etiquette-343",
+    "becht-sans-etiquette-350"
+   ]
+  },
+  {
+   "sujet": "taxation-numerique",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Taxer les données",
+   "position": "Crée une taxe sur l'exploitation des données personnelles (5 Md€/an au terme de 5 ans) et impose la domiciliation fiscale en France des agences des géants du numérique.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-044",
+    "dupont-aignan-debout-la-france-203"
+   ]
+  },
+  {
+   "sujet": "taxation-numerique",
+   "candidat": "le-pen-rn",
+   "valeur": "Taxer les géants du numérique",
+   "position": "Taxe l'utilisation du réseau par les géants du numérique (0,55 Md€ en 2026).",
+   "mesures": [
+    "le-pen-rn-170"
+   ]
+  },
+  {
+   "sujet": "taxation-numerique",
+   "candidat": "asselineau-upr",
+   "valeur": "Taxer les géants du numérique",
+   "position": "Taxe les GAFAM sur leurs profits réalisés sur le marché français, sous peine d'exclusion.",
+   "mesures": [
+    "asselineau-upr-198"
+   ]
+  },
+  {
+   "sujet": "taxation-numerique",
+   "candidat": "branco-les-ruches",
+   "valeur": "Compensation du pillage des données",
+   "position": "Mène une offensive juridique et commerciale pour obtenir 30 Md€ de compensation pour le pillage des données françaises par les LLM, et finance les médias par une taxe sur les fournisseurs d'accès.",
+   "mesures": [
+    "branco-les-ruches-399",
+    "branco-les-ruches-627"
+   ]
+  },
+  {
+   "sujet": "taxation-numerique",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Pas de taxe sur l'IA",
+   "position": "Refuse toute taxe ou contribution sur l'usage de l'IA, l'abonnement étant déjà payé pour l'usage professionnel.",
+   "mesures": [
+    "collovati-le-peuple-francais-111"
+   ]
+  },
+  {
+   "sujet": "taxation-numerique",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Taxer l'usage de l'IA",
+   "position": "Instaure une taxe annuelle sur les machines et l'IA (TAMIA) payée par les propriétaires de matériel, taxe les grands groupes internationaux et ne taxe pas les sites d'échanges entre particuliers.",
+   "mesures": [
+    "tinland-republique-citoyenne-051",
+    "tinland-republique-citoyenne-106",
+    "tinland-republique-citoyenne-364"
+   ]
+  },
+  {
+   "sujet": "taxation-numerique",
+   "candidat": "villepin-la-france-humaniste-NON-DECLARE",
+   "valeur": "Taxer l'usage de l'IA",
+   "position": "Assujettit les dépenses d'IA des entreprises à la CSG.",
+   "mesures": [
+    "villepin-la-france-humaniste-NON-DECLARE-013"
+   ]
+  },
+  {
+   "sujet": "ia-strategie",
+   "candidat": "melenchon-lfi",
+   "valeur": "IA publique",
+   "position": "Développe une IA non marchande, crée un EPIC dédié et une mission nationale de maîtrise de l'IA, et privilégie de petits modèles spécialisés et sobres.",
+   "mesures": [
+    "melenchon-lfi-062",
+    "melenchon-lfi-1080",
+    "melenchon-lfi-762",
+    "melenchon-lfi-763"
+   ]
+  },
+  {
+   "sujet": "ia-strategie",
+   "candidat": "bouamrane-ps-dissident",
+   "valeur": "Soutien aux champions et à la souveraineté IA",
+   "position": "Garde la maîtrise de l'IA pour la souveraineté et en fait une solution pour la santé, la formation, la protection et l'entrepreneuriat.",
+   "mesures": [
+    "bouamrane-ps-dissident-026",
+    "bouamrane-ps-dissident-027"
+   ]
+  },
+  {
+   "sujet": "ia-strategie",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "IA publique",
+   "position": "Crée une Agence industrielle du numérique et de l'IA financée par France 2030, la BPI et la taxe GAFAM, et un accélérateur pour les innovations de rupture.",
+   "mesures": [
+    "glucksmann-place-publique-ps-040",
+    "glucksmann-place-publique-ps-041"
+   ]
+  },
+  {
+   "sujet": "ia-strategie",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Soutien aux champions et à la souveraineté IA",
+   "position": "Finance les infrastructures françaises de calcul (0,25 Md€) et la recherche en IA (0,2 Md€) en 2027.",
+   "mesures": [
+    "mikolajczak-equinoxe-112",
+    "mikolajczak-equinoxe-113"
+   ]
+  },
+  {
+   "sujet": "ia-strategie",
+   "candidat": "ruffin-debout",
+   "valeur": "IA publique",
+   "position": "Crée un laboratoire public d'IA doté d'1 Md€/an et de 500 personnes, dont un tiers du budget en commande publique, et pèse sur la gouvernance des gigafactories européennes tout en finançant des data centers européens.",
+   "mesures": [
+    "ruffin-debout-437",
+    "ruffin-debout-438",
+    "ruffin-debout-440",
+    "ruffin-debout-441"
+   ]
+  },
+  {
+   "sujet": "ia-strategie",
+   "candidat": "attal-renaissance",
+   "valeur": "Soutien aux champions et à la souveraineté IA",
+   "position": "Porte l'effort IA à 200 Md€ à parts égales public/privé sur dix ans, avec crédit d'impôt productivité, politique IA commune européenne (calcul de 3 à 20 %), et soutien à Mistral.",
+   "mesures": [
+    "attal-renaissance-021",
+    "attal-renaissance-033",
+    "attal-renaissance-137",
+    "attal-renaissance-138",
+    "attal-renaissance-139",
+    "attal-renaissance-153",
+    "attal-renaissance-154"
+   ]
+  },
+  {
+   "sujet": "ia-strategie",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Soutien aux champions et à la souveraineté IA",
+   "position": "Fait de la France un leader du quantique et de l'IA de nouvelle génération avec des « Airbus du numérique ».",
+   "mesures": [
+    "becht-sans-etiquette-028"
+   ]
+  },
+  {
+   "sujet": "ia-strategie",
+   "candidat": "philippe-horizons",
+   "valeur": "Soutien aux champions et à la souveraineté IA",
+   "position": "Fait de la France le leader européen du calcul et des data centers, avec zones d'accélération IA, plan Horizon 2050 (un euro public pour un euro privé), épargne mobilisée et soutien à Mistral.",
+   "mesures": [
+    "philippe-horizons-192",
+    "philippe-horizons-193",
+    "philippe-horizons-194",
+    "philippe-horizons-195",
+    "philippe-horizons-204"
+   ]
+  },
+  {
+   "sujet": "ia-strategie",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Soutien aux champions et à la souveraineté IA",
+   "position": "Crée un Fonds Souverain IA de plusieurs milliards, un label « IA Made in France », soutient les startups, les centres de calcul, les modèles en français et les coopérations francophones.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-047",
+    "dupont-aignan-debout-la-france-188",
+    "dupont-aignan-debout-la-france-193",
+    "dupont-aignan-debout-la-france-198",
+    "dupont-aignan-debout-la-france-199",
+    "dupont-aignan-debout-la-france-214",
+    "dupont-aignan-debout-la-france-215",
+    "dupont-aignan-debout-la-france-216"
+   ]
+  },
+  {
+   "sujet": "ia-strategie",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Soutien aux champions et à la souveraineté IA",
+   "position": "Crée un ministère de l'IA, dédie un compartiment BPI à l'IA (~1 Md€), vise 1 GW de data centers souverains en 2030 puis 4 GW, un Starter Pack IA et le sur-amortissement de 100 %.",
+   "mesures": [
+    "retailleau-les-republicains-163",
+    "retailleau-les-republicains-348",
+    "retailleau-les-republicains-356",
+    "retailleau-les-republicains-368",
+    "retailleau-les-republicains-369",
+    "retailleau-les-republicains-372",
+    "retailleau-les-republicains-374",
+    "retailleau-les-republicains-375",
+    "retailleau-les-republicains-383",
+    "retailleau-les-republicains-411",
+    "retailleau-les-republicains-710"
+   ]
+  },
+  {
+   "sujet": "ia-strategie",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Soutien aux champions et à la souveraineté IA",
+   "position": "Fait de la France une grande puissance de l'IA : recherche, entreprises, formation et capacités de calcul en France.",
+   "mesures": [
+    "philippot-les-patriotes-075"
+   ]
+  },
+  {
+   "sujet": "ia-strategie",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "IA propriétaire privée",
+   "position": "Utilise une IA propriétaire développée par les sociétés privées et les ministères selon leurs spécificités.",
+   "mesures": [
+    "collovati-le-peuple-francais-110"
+   ]
+  },
+  {
+   "sujet": "ia-strategie",
+   "candidat": "villepin-la-france-humaniste-NON-DECLARE",
+   "valeur": "Soutien aux champions et à la souveraineté IA",
+   "position": "Plan sous l'autorité du Président : nouveau nucléaire et IA souveraine, sûre et sobre.",
+   "mesures": [
+    "villepin-la-france-humaniste-NON-DECLARE-074"
+   ]
+  },
+  {
+   "sujet": "ia-regulation",
+   "candidat": "melenchon-lfi",
+   "valeur": "Régulation renforcée",
+   "position": "Crée une autorité nationale de l'IA (AMM pour les systèmes à haut risque), interdit certains usages (biométrie, police prédictive, IA affective), impose lutte contre les biais et signalement, et porte un traité à l'ONU.",
+   "mesures": [
+    "melenchon-lfi-457",
+    "melenchon-lfi-767",
+    "melenchon-lfi-768",
+    "melenchon-lfi-769",
+    "melenchon-lfi-770",
+    "melenchon-lfi-771",
+    "melenchon-lfi-952",
+    "melenchon-lfi-986"
+   ]
+  },
+  {
+   "sujet": "ia-regulation",
+   "candidat": "batho-generation-ecologie",
+   "valeur": "Régulation renforcée",
+   "position": "Applique sans attendre toute la réglementation européenne pour stopper le pillage des œuvres par l'IA et protéger l'intégrité psychique.",
+   "mesures": [
+    "batho-generation-ecologie-006"
+   ]
+  },
+  {
+   "sujet": "ia-regulation",
+   "candidat": "bouamrane-ps-dissident",
+   "valeur": "Régulation renforcée",
+   "position": "Garde la maîtrise de l'IA, en fixe les règles et l'oriente vers le bien humain et planétaire.",
+   "mesures": [
+    "bouamrane-ps-dissident-026"
+   ]
+  },
+  {
+   "sujet": "ia-regulation",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Régulation renforcée",
+   "position": "Impulse un traité international de l'IA pour réguler les usages à très haut risque.",
+   "mesures": [
+    "glucksmann-place-publique-ps-044"
+   ]
+  },
+  {
+   "sujet": "ia-regulation",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Régulation renforcée",
+   "position": "Soumet à autorisation parentale les compagnons IA pour les moins de 16 ans.",
+   "mesures": [
+    "mikolajczak-equinoxe-228"
+   ]
+  },
+  {
+   "sujet": "ia-regulation",
+   "candidat": "ruffin-debout",
+   "valeur": "Régulation renforcée",
+   "position": "Soumet l'IA et les data centers à la démocratie : conventions citoyennes, assemblées tirées au sort pour les décisions technologiques structurantes, soumises au Parlement ou au référendum.",
+   "mesures": [
+    "ruffin-debout-412",
+    "ruffin-debout-413"
+   ]
+  },
+  {
+   "sujet": "ia-regulation",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Régulation renforcée",
+   "position": "Marquage obligatoire des contenus IA, comités d'éthique, IA Act II avec droit au retrait, traçabilité des données d'entraînement, règlement sur la sobriété et responsabilité humaine dans le militaire.",
+   "mesures": [
+    "tondelier-les-ecologistes-249",
+    "tondelier-les-ecologistes-252",
+    "tondelier-les-ecologistes-258",
+    "tondelier-les-ecologistes-260",
+    "tondelier-les-ecologistes-261",
+    "tondelier-les-ecologistes-828"
+   ]
+  },
+  {
+   "sujet": "ia-regulation",
+   "candidat": "attal-renaissance",
+   "valeur": "Allègement de la régulation",
+   "position": "Demande une révision en profondeur de l'AI Act, jugé déséquilibré au détriment de la liberté d'entreprendre.",
+   "mesures": [
+    "attal-renaissance-155"
+   ]
+  },
+  {
+   "sujet": "ia-regulation",
+   "candidat": "philippe-horizons",
+   "valeur": "Allègement de la régulation",
+   "position": "Simplifie le cadre juridique européen de l'IA sans renoncer à une régulation éthique, défend la protection des enfants et réfléchit à la modération a priori des contenus illicites générés.",
+   "mesures": [
+    "philippe-horizons-203",
+    "philippe-horizons-205",
+    "philippe-horizons-206"
+   ]
+  },
+  {
+   "sujet": "ia-regulation",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Régulation renforcée",
+   "position": "Crée une Agence nationale de l'éthique et de la sécurité des IA, impose traçabilité des données et audits des biais, encadre l'IA comme « Personne Numérique » et refuse les biais « dogmatiques ».",
+   "mesures": [
+    "dupont-aignan-debout-la-france-209",
+    "dupont-aignan-debout-la-france-210",
+    "dupont-aignan-debout-la-france-211",
+    "dupont-aignan-debout-la-france-212",
+    "dupont-aignan-debout-la-france-213"
+   ]
+  },
+  {
+   "sujet": "ia-regulation",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Allègement de la régulation",
+   "position": "Met en place un cadre réglementaire souple pour les innovations médicales (IA, robotique), avec procédures accélérées et évaluation a posteriori.",
+   "mesures": [
+    "lisnard-nouvelle-energie-024"
+   ]
+  },
+  {
+   "sujet": "ia-regulation",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Allègement de la régulation",
+   "position": "Aucune règle nationale au-delà des textes européens, dérogation expérimentale de trois ans au RGPD et à l'AI Act et loi d'exécution IA autorisant des dérogations ciblées ; refuse de s'interdire les armes autonomes létales.",
+   "mesures": [
+    "retailleau-les-republicains-364",
+    "retailleau-les-republicains-366",
+    "retailleau-les-republicains-396",
+    "retailleau-les-republicains-410"
+   ]
+  },
+  {
+   "sujet": "ia-regulation",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Appliquer l'AI Act avec aménagements",
+   "position": "Applique l'AI Act avec aménagements français, dont la reconnaissance faciale en temps réel près des sites protégés et en manifestation ; juge les compagnons IA inutiles pour les mineurs.",
+   "mesures": [
+    "collovati-le-peuple-francais-112",
+    "collovati-le-peuple-francais-113"
+   ]
+  },
+  {
+   "sujet": "ia-regulation",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Régulation renforcée",
+   "position": "Soumet l'IA à un encadrement législatif (addiction affective, déshumanisation, perte d'esprit critique).",
+   "mesures": [
+    "legendre-a-nous-maintenant-086"
+   ]
+  },
+  {
+   "sujet": "ia-droit-auteur",
+   "candidat": "melenchon-lfi",
+   "valeur": "Protection et rémunération des créateurs",
+   "position": "Encadre les IA génératives culturelles en distinguant usages commerciaux et non commerciaux, avec accords de rémunération équitables.",
+   "mesures": [
+    "melenchon-lfi-610"
+   ]
+  },
+  {
+   "sujet": "ia-droit-auteur",
+   "candidat": "batho-generation-ecologie",
+   "valeur": "Protection et rémunération des créateurs",
+   "position": "Applique sans attendre la réglementation européenne pour stopper le pillage des œuvres par l'IA.",
+   "mesures": [
+    "batho-generation-ecologie-006"
+   ]
+  },
+  {
+   "sujet": "ia-droit-auteur",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Protection et rémunération des créateurs",
+   "position": "Renforce la protection du droit d'auteur face aux plateformes d'IA générative.",
+   "mesures": [
+    "glucksmann-place-publique-ps-281"
+   ]
+  },
+  {
+   "sujet": "ia-droit-auteur",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Protection et rémunération des créateurs",
+   "position": "Rémunère les œuvres utilisées pour entraîner les IA, accorde aux artistes un droit d'opposition et crée une licence permettant au chercheur de fixer l'usage de ses recherches.",
+   "mesures": [
+    "tondelier-les-ecologistes-369",
+    "tondelier-les-ecologistes-328"
+   ]
+  },
+  {
+   "sujet": "ia-droit-auteur",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Protection et rémunération des créateurs",
+   "position": "Oblige les plateformes à rémunérer les contenus en renforçant le droit d'auteur, y compris face à l'IA.",
+   "mesures": [
+    "becht-sans-etiquette-304"
+   ]
+  },
+  {
+   "sujet": "ia-droit-auteur",
+   "candidat": "branco-les-ruches",
+   "valeur": "Compensation du pillage des données",
+   "position": "Mène une offensive juridique et commerciale pour un dédommagement de 30 Md€ pour le pillage des données françaises par les LLM.",
+   "mesures": [
+    "branco-les-ruches-399"
+   ]
+  },
+  {
+   "sujet": "ia-travail",
+   "candidat": "melenchon-lfi",
+   "valeur": "Négociation et droits des salariés face à l'IA",
+   "position": "Organise la baisse du temps de travail avec les gains de l'IA, impose l'humain aux commandes face au management algorithmique avec droit de veto des travailleurs, et une conférence nationale et des concertations pour une IA d'assistance.",
+   "mesures": [
+    "melenchon-lfi-063",
+    "melenchon-lfi-311",
+    "melenchon-lfi-335",
+    "melenchon-lfi-764"
+   ]
+  },
+  {
+   "sujet": "ia-travail",
+   "candidat": "ruffin-debout",
+   "valeur": "Négociation et droits des salariés face à l'IA",
+   "position": "Impose une négociation préalable avec codécision pour tout nouvel outil numérique, intègre la pénibilité aux algorithmes, sanctuarise des métiers (dont professeur) et taxe l'usage des algorithmes.",
+   "mesures": [
+    "ruffin-debout-415",
+    "ruffin-debout-450",
+    "ruffin-debout-451",
+    "ruffin-debout-452",
+    "ruffin-debout-453"
+   ]
+  },
+  {
+   "sujet": "ia-travail",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Négociation et droits des salariés face à l'IA",
+   "position": "Instaure un droit social numérique (déconnexion, transparence algorithmique, non-surveillance), présomption de salariat des plateformes et avis conforme du CSE avant tout déploiement d'IA.",
+   "mesures": [
+    "tondelier-les-ecologistes-142",
+    "tondelier-les-ecologistes-143"
+   ]
+  },
+  {
+   "sujet": "ia-travail",
+   "candidat": "philippe-horizons",
+   "valeur": "Reconversion et formation",
+   "position": "Instaure un droit à la reconversion pour les salariés dont le métier est menacé par l'IA.",
+   "mesures": [
+    "philippe-horizons-133"
+   ]
+  },
+  {
+   "sujet": "ia-travail",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Reconversion et formation",
+   "position": "Triple l'effort de formation des actifs en transition sur le quinquennat (~1 Md€ nouveau) et crée un Observatoire de l'emploi face à l'IA.",
+   "mesures": [
+    "retailleau-les-republicains-357",
+    "retailleau-les-republicains-359"
+   ]
+  },
+  {
+   "sujet": "ia-travail",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Réflexion stratégique",
+   "position": "Mène une réflexion stratégique pour concilier le développement de l'IA avec l'emploi.",
+   "mesures": [
+    "philippot-les-patriotes-076"
+   ]
+  },
+  {
+   "sujet": "ia-travail",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Taxe sur les machines et l'IA",
+   "position": "Instaure la TAMIA, taxe annuelle sur les machines et l'IA proportionnelle à leur performance, finançant revenu universel et assurance maladie.",
+   "mesures": [
+    "tinland-republique-citoyenne-051"
+   ]
+  },
+  {
+   "sujet": "ia-travail",
+   "candidat": "villepin-la-france-humaniste-NON-DECLARE",
+   "valeur": "Négociation et droits des salariés face à l'IA",
+   "position": "Crée un rendez-vous technologique dans les conseils sociaux, négocie transformations, reconversions et partage des gains de productivité, et assujettit les dépenses d'IA à la CSG.",
+   "mesures": [
+    "villepin-la-france-humaniste-NON-DECLARE-012",
+    "villepin-la-france-humaniste-NON-DECLARE-013",
+    "villepin-la-france-humaniste-NON-DECLARE-014"
+   ]
+  },
+  {
+   "sujet": "ia-formation",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Former plus d'ingénieurs et attirer les talents",
+   "position": "Ouvre un campus international de l'IA pour former codeurs, juristes et scientifiques.",
+   "mesures": [
+    "glucksmann-place-publique-ps-042"
+   ]
+  },
+  {
+   "sujet": "ia-formation",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Formation de masse à l'IA",
+   "position": "Constitue un socle commun de compétences incluant l'utilisation éclairée de l'IA, dans un France 2050.",
+   "mesures": [
+    "mikolajczak-equinoxe-193"
+   ]
+  },
+  {
+   "sujet": "ia-formation",
+   "candidat": "ruffin-debout",
+   "valeur": "Former plus d'ingénieurs et attirer les talents",
+   "position": "Accentue la formation aux métiers du numérique (déficit de 60 000 ingénieurs et techniciens, vocations féminines) et crée un Volontariat national de l'IA de 5 000 jeunes ingénieurs.",
+   "mesures": [
+    "ruffin-debout-429",
+    "ruffin-debout-454"
+   ]
+  },
+  {
+   "sujet": "ia-formation",
+   "candidat": "attal-renaissance",
+   "valeur": "Formation de masse à l'IA",
+   "position": "Forme tous les Français à l'IA, tous les enseignants, 20 millions de salariés d'ici 2030, et attire les meilleurs chercheurs.",
+   "mesures": [
+    "attal-renaissance-032",
+    "attal-renaissance-034",
+    "attal-renaissance-109",
+    "attal-renaissance-186"
+   ]
+  },
+  {
+   "sujet": "ia-formation",
+   "candidat": "philippe-horizons",
+   "valeur": "Former plus d'ingénieurs et attirer les talents",
+   "position": "Passe de 40 000 à 100 000 ingénieurs formés par an en cinq ans et adapte enseignement, recrutement et formation continue à l'IA.",
+   "mesures": [
+    "philippe-horizons-134",
+    "philippe-horizons-202"
+   ]
+  },
+  {
+   "sujet": "ia-formation",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Former plus d'ingénieurs et attirer les talents",
+   "position": "Crée un visa « IA et Tech », un pôle universitaire IA, forme obligatoirement les enseignants et intègre un cursus IA dès le collège, avec un plan national d'éducation au numérique.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-205",
+    "dupont-aignan-debout-la-france-206",
+    "dupont-aignan-debout-la-france-207",
+    "dupont-aignan-debout-la-france-352"
+   ]
+  },
+  {
+   "sujet": "ia-formation",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Formation de masse à l'IA",
+   "position": "Forme plusieurs millions d'actifs en deux ans (socle de 20 heures, ~1,5 Md€), double le nombre d'ingénieurs, intègre l'IA aux cursus du supérieur, visa Talents Tech et programme « Retour au pays ».",
+   "mesures": [
+    "retailleau-les-republicains-350",
+    "retailleau-les-republicains-351",
+    "retailleau-les-republicains-352",
+    "retailleau-les-republicains-353",
+    "retailleau-les-republicains-354",
+    "retailleau-les-republicains-355",
+    "retailleau-les-republicains-357",
+    "retailleau-les-republicains-360",
+    "retailleau-les-republicains-361",
+    "retailleau-les-republicains-570",
+    "retailleau-les-republicains-572",
+    "retailleau-les-republicains-708",
+    "retailleau-les-republicains-709"
+   ]
+  },
+  {
+   "sujet": "ia-formation",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Former plus d'ingénieurs et attirer les talents",
+   "position": "Investit massivement dans la formation d'ingénieurs, développeurs et administrateurs systèmes (« citoyens-codeurs ») dès le lycée.",
+   "mesures": [
+    "philippot-les-patriotes-073"
+   ]
+  },
+  {
+   "sujet": "ia-services-publics",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "IA pour améliorer le service",
+   "position": "Investit massivement dans l'IA à fort impact social (santé, éducation, transition écologique).",
+   "mesures": [
+    "glucksmann-place-publique-ps-043"
+   ]
+  },
+  {
+   "sujet": "ia-services-publics",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "IA pour améliorer le service",
+   "position": "Déploie l'IA dans les services publics au service des agents et usagers (0,05 Md€ en 2027).",
+   "mesures": [
+    "mikolajczak-equinoxe-115"
+   ]
+  },
+  {
+   "sujet": "ia-services-publics",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "IA sous conditions",
+   "position": "Priorise open source et IA souveraines, en vérifiant qu'elles améliorent le service et les conditions de travail, avec dialogue social technologique.",
+   "mesures": [
+    "tondelier-les-ecologistes-271"
+   ]
+  },
+  {
+   "sujet": "ia-services-publics",
+   "candidat": "attal-renaissance",
+   "valeur": "IA pour économies et effectifs",
+   "position": "Recourt massivement à l'IA dans les administrations pour compenser la baisse des effectifs.",
+   "mesures": [
+    "attal-renaissance-071"
+   ]
+  },
+  {
+   "sujet": "ia-services-publics",
+   "candidat": "philippe-horizons",
+   "valeur": "IA pour améliorer le service",
+   "position": "Déploie l'IA pour accélérer l'instruction des dossiers, avec réponse automatique en moins d'une minute et recours humain toujours possible.",
+   "mesures": [
+    "philippe-horizons-031",
+    "philippe-horizons-100"
+   ]
+  },
+  {
+   "sujet": "ia-services-publics",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "IA pour améliorer le service",
+   "position": "Utilise l'IA pour gérer la complexité normative et crée un guichet de secours IA triant les dossiers urgents.",
+   "mesures": [
+    "lisnard-nouvelle-energie-223",
+    "lisnard-nouvelle-energie-287"
+   ]
+  },
+  {
+   "sujet": "ia-services-publics",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "IA pour économies et effectifs",
+   "position": "Gagne l'équivalent de 250 000 emplois publics d'ici 2032 (125 000 redéployés, 125 000 départs non remplacés) et ~15 Md€/an d'économies, avec assistants IA pour agents, assistant « Marianne » et IA anti-fraude.",
+   "mesures": [
+    "retailleau-les-republicains-018",
+    "retailleau-les-republicains-062",
+    "retailleau-les-republicains-377",
+    "retailleau-les-republicains-379",
+    "retailleau-les-republicains-380",
+    "retailleau-les-republicains-381",
+    "retailleau-les-republicains-382",
+    "retailleau-les-republicains-386",
+    "retailleau-les-republicains-387",
+    "retailleau-les-republicains-548",
+    "retailleau-les-republicains-652"
+   ]
+  },
+  {
+   "sujet": "ia-services-publics",
+   "candidat": "zemmour-reconquete",
+   "valeur": "IA pour économies et effectifs",
+   "position": "Escompte des gains de productivité de l'IA dans les fonctions administratives, estimés à 5 Md€ par an.",
+   "mesures": [
+    "zemmour-reconquete-002"
+   ]
+  },
+  {
+   "sujet": "ia-services-publics",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "IA pour améliorer le service",
+   "position": "Développe un assistant IA pour les démarches publiques, avec accès et données sécurisés.",
+   "mesures": [
+    "collovati-le-peuple-francais-108"
+   ]
+  },
+  {
+   "sujet": "ia-services-publics",
+   "candidat": "mlekuz-trajectoire",
+   "valeur": "IA pour améliorer le service",
+   "position": "S'appuie sur l'IA pour analyser les millions de contributions populaires, avec traçabilité jusqu'à la synthèse.",
+   "mesures": [
+    "mlekuz-trajectoire-045"
+   ]
+  },
+  {
+   "sujet": "ia-education",
+   "candidat": "melenchon-lfi",
+   "valeur": "Usage encadré et critique",
+   "position": "Fixe un cadre à l'IA générative à l'université et dans la recherche, refuse qu'elle soit imposée et la cantonne à un outil d'assistance.",
+   "mesures": [
+    "melenchon-lfi-1069"
+   ]
+  },
+  {
+   "sujet": "ia-education",
+   "candidat": "ruffin-debout",
+   "valeur": "Usage encadré et critique",
+   "position": "Enseigne l'usage critique de l'IA par des recherches documentaires en histoire-géographie.",
+   "mesures": [
+    "ruffin-debout-331"
+   ]
+  },
+  {
+   "sujet": "ia-education",
+   "candidat": "attal-renaissance",
+   "valeur": "IA intégrée à l'école",
+   "position": "Fait de la maîtrise de l'IA un savoir fondamental, forme tous les enseignants et donne à chaque élève un tuteur d'IA sécurisé et souverain.",
+   "mesures": [
+    "attal-renaissance-109",
+    "attal-renaissance-112",
+    "attal-renaissance-183"
+   ]
+  },
+  {
+   "sujet": "ia-education",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "IA intégrée à l'école",
+   "position": "Fait de l'IA un outil quotidien de l'élève et du professeur, qui doit aussi en maîtriser les dangers.",
+   "mesures": [
+    "becht-sans-etiquette-042"
+   ]
+  },
+  {
+   "sujet": "ia-education",
+   "candidat": "philippe-horizons",
+   "valeur": "IA encadrée par paliers d'âge",
+   "position": "Aucune IA avant le collège, sensibilisation au collège, intégration progressive au lycée.",
+   "mesures": [
+    "philippe-horizons-112"
+   ]
+  },
+  {
+   "sujet": "ia-education",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "IA intégrée à l'école",
+   "position": "Forme obligatoirement les enseignants à l'IA et intègre un cursus IA structuré dès le collège.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-206"
+   ]
+  },
+  {
+   "sujet": "ia-education",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "IA encadrée par paliers d'âge",
+   "position": "Pas d'IA avant le lycée, formation des professeurs et IA au service des enseignants pour leur rendre jusqu'à treize heures par semaine.",
+   "mesures": [
+    "retailleau-les-republicains-412",
+    "retailleau-les-republicains-442",
+    "retailleau-les-republicains-445"
+   ]
+  },
+  {
+   "sujet": "ia-education",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "École sans IA",
+   "position": "Fait de l'École un sanctuaire sans IA pour protéger les capacités cognitives des enfants.",
+   "mesures": [
+    "philippot-les-patriotes-077"
+   ]
+  },
+  {
+   "sujet": "ecrans-mineurs",
+   "candidat": "melenchon-lfi",
+   "valeur": "Écrans et téléphone limités à l'école",
+   "position": "Sort du tout numérique à l'école pour un usage raisonné et consacre un droit à la déconnexion des élèves et personnels.",
+   "mesures": [
+    "melenchon-lfi-534"
+   ]
+  },
+  {
+   "sujet": "ecrans-mineurs",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Réseaux sociaux interdits avant 15 ans",
+   "position": "Interdit les réseaux sociaux aux moins de 15 ans, bannit TikTok, crée une autorité indépendante de protection des mineurs en ligne et combat les algorithmes toxiques.",
+   "mesures": [
+    "glucksmann-place-publique-ps-045",
+    "glucksmann-place-publique-ps-046",
+    "glucksmann-place-publique-ps-047",
+    "glucksmann-place-publique-ps-048"
+   ]
+  },
+  {
+   "sujet": "ecrans-mineurs",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Autorisation parentale pour les compagnons IA",
+   "position": "Soumet à autorisation parentale l'usage des compagnons IA par les moins de 16 ans.",
+   "mesures": [
+    "mikolajczak-equinoxe-228"
+   ]
+  },
+  {
+   "sujet": "ecrans-mineurs",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Écrans et téléphone limités à l'école",
+   "position": "Recommande l'interdiction des écrans avant trois ans, les interdit à l'école avant six ans, interdit la publicité aux enfants et les loot boxes.",
+   "mesures": [
+    "tondelier-les-ecologistes-254",
+    "tondelier-les-ecologistes-255",
+    "tondelier-les-ecologistes-368"
+   ]
+  },
+  {
+   "sujet": "ecrans-mineurs",
+   "candidat": "attal-renaissance",
+   "valeur": "Réseaux sociaux interdits avant 15 ans",
+   "position": "Interdit les réseaux sociaux aux moins de 15 ans.",
+   "mesures": [
+    "attal-renaissance-009"
+   ]
+  },
+  {
+   "sujet": "ecrans-mineurs",
+   "candidat": "philippe-horizons",
+   "valeur": "Réseaux sociaux interdits avant 15 ans",
+   "position": "Réécrit la loi d'interdiction des réseaux sociaux aux moins de 15 ans, interdit strictement le portable de l'école au lycée et défend une régulation européenne de l'IA protégeant les enfants.",
+   "mesures": [
+    "philippe-horizons-045",
+    "philippe-horizons-113",
+    "philippe-horizons-206"
+   ]
+  },
+  {
+   "sujet": "ecrans-mineurs",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Écrans et téléphone limités à l'école",
+   "position": "Zéro écran à l'école primaire et interdiction du téléphone dans les établissements jusqu'à la fin du lycée.",
+   "mesures": [
+    "retailleau-les-republicains-486",
+    "retailleau-les-republicains-487"
+   ]
+  },
+  {
+   "sujet": "ecrans-mineurs",
+   "candidat": "asselineau-upr",
+   "valeur": "Écrans et téléphone limités à l'école",
+   "position": "Réduit très fortement le rôle des écrans à l'école et au collège, limités aux cours où ils sont strictement nécessaires.",
+   "mesures": [
+    "asselineau-upr-054"
+   ]
+  },
+  {
+   "sujet": "ecrans-mineurs",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Écrans et téléphone limités à l'école",
+   "position": "Interdit le téléphone portable dans les écoles, collèges et lycées et juge les compagnons IA inutiles pour les mineurs.",
+   "mesures": [
+    "collovati-le-peuple-francais-064",
+    "collovati-le-peuple-francais-112"
+   ]
+  },
+  {
+   "sujet": "reg-plateformes",
+   "candidat": "melenchon-lfi",
+   "valeur": "Régulation renforcée des plateformes",
+   "position": "Régule les plateformes pour garantir une information de qualité contre la désinformation et les ingérences, crée un organisme contre les complotismes et les haines en ligne sous l'Arcom et lutte contre les discours masculinistes.",
+   "mesures": [
+    "melenchon-lfi-432",
+    "melenchon-lfi-456",
+    "melenchon-lfi-812"
+   ]
+  },
+  {
+   "sujet": "reg-plateformes",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Régulation renforcée des plateformes",
+   "position": "Impose des règles dès la conception contre les algorithmes toxiques et crée un délit de désinformation organisée dans la loi de 1881.",
+   "mesures": [
+    "glucksmann-place-publique-ps-045",
+    "glucksmann-place-publique-ps-174"
+   ]
+  },
+  {
+   "sujet": "reg-plateformes",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Régulation renforcée des plateformes",
+   "position": "Régule à l'échelle européenne les fonctionnalités des plateformes (algorithmes opaques, dark patterns, chatbots IA).",
+   "mesures": [
+    "mikolajczak-equinoxe-227"
+   ]
+  },
+  {
+   "sujet": "reg-plateformes",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Régulation renforcée des plateformes",
+   "position": "Étend le statut d'éditeur aux grandes plateformes, impose neutralité algorithmique, modération renforcée avec amendes durcies, ARCOM indépendante et dotée de pouvoirs, et quadruple les moyens européens d'application du DSA.",
+   "mesures": [
+    "tondelier-les-ecologistes-245",
+    "tondelier-les-ecologistes-247",
+    "tondelier-les-ecologistes-248",
+    "tondelier-les-ecologistes-259",
+    "tondelier-les-ecologistes-600",
+    "tondelier-les-ecologistes-745",
+    "tondelier-les-ecologistes-780"
+   ]
+  },
+  {
+   "sujet": "reg-plateformes",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Lutte contre la désinformation et les ingérences",
+   "position": "Crée une agence de vérification de l'information indépendante, financée par un euro par an et par abonné et contrôlée par des citoyens tirés au sort.",
+   "mesures": [
+    "becht-sans-etiquette-275"
+   ]
+  },
+  {
+   "sujet": "reg-plateformes",
+   "candidat": "philippe-horizons",
+   "valeur": "Régulation renforcée des plateformes",
+   "position": "Durcit la responsabilité pénale des plateformes pour la pédopornographie, augmente massivement les amendes pour modération insuffisante et lutte contre la désinformation et les ingérences.",
+   "mesures": [
+    "philippe-horizons-043",
+    "philippe-horizons-044",
+    "philippe-horizons-201"
+   ]
+  },
+  {
+   "sujet": "reg-plateformes",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Lutte contre la désinformation et les ingérences",
+   "position": "Triple effectifs et budget de VIGINUM, s'appuie sur le DSA pour imposer le retrait accéléré des manipulations coordonnées et assume une riposte informationnelle fondée sur les faits.",
+   "mesures": [
+    "retailleau-les-republicains-405",
+    "retailleau-les-republicains-406",
+    "retailleau-les-republicains-644"
+   ]
+  },
+  {
+   "sujet": "reg-plateformes",
+   "candidat": "branco-les-ruches",
+   "valeur": "Régulation renforcée des plateformes",
+   "position": "Impose la transparence des algorithmes des réseaux sociaux et l'égalité de temps de parole sur six mois, avec comptes neutres visibilisés par l'État.",
+   "mesures": [
+    "branco-les-ruches-037",
+    "branco-les-ruches-382"
+   ]
+  },
+  {
+   "sujet": "surveillance",
+   "candidat": "melenchon-lfi",
+   "valeur": "Interdiction de la reconnaissance faciale",
+   "position": "Interdit reconnaissance faciale et technopolice biométrique, constitutionnalise le droit au chiffrement et interdit certains usages de l'IA (biométrie, police prédictive).",
+   "mesures": [
+    "melenchon-lfi-619",
+    "melenchon-lfi-739",
+    "melenchon-lfi-771",
+    "melenchon-lfi-845"
+   ]
+  },
+  {
+   "sujet": "surveillance",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Interdiction de la reconnaissance faciale",
+   "position": "Applique strictement l'interdiction de la reconnaissance faciale en temps réel, supprime les fichiers attentatoires aux libertés et encadre la vidéosurveillance.",
+   "mesures": [
+    "tondelier-les-ecologistes-246",
+    "tondelier-les-ecologistes-699",
+    "tondelier-les-ecologistes-702"
+   ]
+  },
+  {
+   "sujet": "surveillance",
+   "candidat": "attal-renaissance",
+   "valeur": "Outils technologiques de sécurité renforcés",
+   "position": "Interconnecte complètement les fichiers de la police, la gendarmerie, la justice et l'Éducation nationale.",
+   "mesures": [
+    "attal-renaissance-116"
+   ]
+  },
+  {
+   "sujet": "surveillance",
+   "candidat": "philippe-horizons",
+   "valeur": "Reconnaissance faciale autorisée sous cadre",
+   "position": "Utilise la vidéoprotection avec IA pour identifier criminels et autorise la reconnaissance faciale de façon ciblée et strictement encadrée.",
+   "mesures": [
+    "philippe-horizons-007",
+    "philippe-horizons-008"
+   ]
+  },
+  {
+   "sujet": "surveillance",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Outils technologiques de sécurité renforcés",
+   "position": "Modernise les outils policiers (vidéoprotection, radios numériques, IA de prévention) et réduit la bureaucratie.",
+   "mesures": [
+    "lisnard-nouvelle-energie-159"
+   ]
+  },
+  {
+   "sujet": "surveillance",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Vidéo intelligente sans reconnaissance faciale de masse",
+   "position": "Autorise la vision par ordinateur dans un cadre légal et contrôlé, interdit la reconnaissance faciale en temps réel de surveillance de masse, renforce les moyens technologiques des forces de sécurité et la frontière technologique.",
+   "mesures": [
+    "retailleau-les-republicains-053",
+    "retailleau-les-republicains-408",
+    "retailleau-les-republicains-409",
+    "retailleau-les-republicains-577",
+    "retailleau-les-republicains-645",
+    "retailleau-les-republicains-647"
+   ]
+  },
+  {
+   "sujet": "surveillance",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Refus de la surveillance généralisée",
+   "position": "Refuse l'identité numérique européenne, perçue comme outil de contrôle de la population.",
+   "mesures": [
+    "philippot-les-patriotes-160"
+   ]
+  },
+  {
+   "sujet": "surveillance",
+   "candidat": "asselineau-upr",
+   "valeur": "Refus de la surveillance généralisée",
+   "position": "Propose l'interdiction constitutionnelle de toute surveillance généralisée (QR code, passe, Digital ID Wallet) et consacre la neutralité du net.",
+   "mesures": [
+    "asselineau-upr-090",
+    "asselineau-upr-201"
+   ]
+  },
+  {
+   "sujet": "surveillance",
+   "candidat": "branco-les-ruches",
+   "valeur": "Refus de la surveillance généralisée",
+   "position": "Ferme les fermes à trolls gouvernementales, réduit les prérogatives de surveillance généralisée et crée un habeas corpus numérique.",
+   "mesures": [
+    "branco-les-ruches-257",
+    "branco-les-ruches-381"
+   ]
+  },
+  {
+   "sujet": "surveillance",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Reconnaissance faciale autorisée sous cadre",
+   "position": "Applique l'AI Act avec reconnaissance faciale en temps réel aux abords de sites protégés et en manifestation à des fins judiciaires.",
+   "mesures": [
+    "collovati-le-peuple-francais-113"
+   ]
+  },
+  {
+   "sujet": "surveillance",
+   "candidat": "lalanne-france-libre",
+   "valeur": "Refus de la surveillance généralisée",
+   "position": "Refuse le contrôle social (facturation électronique, flicage) et veut des caméras consultables par huissiers dans les audiences et sur les policiers.",
+   "mesures": [
+    "lalanne-france-libre-007",
+    "lalanne-france-libre-023"
+   ]
+  },
+  {
+   "sujet": "surveillance",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Refus de la surveillance généralisée",
+   "position": "Refuse le projet INDECT et réglemente strictement la vidéosurveillance.",
+   "mesures": [
+    "tinland-republique-citoyenne-261",
+    "tinland-republique-citoyenne-265"
+   ]
+  },
+  {
+   "sujet": "donnees-perso",
+   "candidat": "melenchon-lfi",
+   "valeur": "Protection renforcée des données",
+   "position": "Fait de la lutte contre les fuites une priorité nationale : formation, encadrement des transmissions, moins de sous-traitance, plus de moyens pour la CNIL.",
+   "mesures": [
+    "melenchon-lfi-744"
+   ]
+  },
+  {
+   "sujet": "donnees-perso",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Protection renforcée des données",
+   "position": "Loi sur les libertés numériques (portabilité, interdiction du ciblage comportemental), interdiction des courtiers de données en Europe et droit à la mort numérique simplifié.",
+   "mesures": [
+    "tondelier-les-ecologistes-245",
+    "tondelier-les-ecologistes-261",
+    "tondelier-les-ecologistes-522"
+   ]
+  },
+  {
+   "sujet": "donnees-perso",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Protection renforcée des données",
+   "position": "Introduit dans la Constitution une Haute Autorité pour la transparence publique et la vie privée, fusion de la CNIL, de la HATVP et de la CADA.",
+   "mesures": [
+    "becht-sans-etiquette-277"
+   ]
+  },
+  {
+   "sujet": "donnees-perso",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Protection renforcée des données",
+   "position": "Encadre strictement les transferts de données hors de France via des protocoles de chiffrement à nos standards.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-192"
+   ]
+  },
+  {
+   "sujet": "donnees-perso",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Assouplissement du cadre RGPD",
+   "position": "Recentre la CNIL sur les mineurs et abus manifestes des plateformes après audit, et instaure une dérogation expérimentale de trois ans au RGPD et à l'AI Act.",
+   "mesures": [
+    "retailleau-les-republicains-365",
+    "retailleau-les-republicains-366"
+   ]
+  },
+  {
+   "sujet": "donnees-perso",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Protection renforcée des données",
+   "position": "Protège strictement le secret médical, avec données de santé décentralisées et consultables avec l'accord explicite du patient.",
+   "mesures": [
+    "philippot-les-patriotes-050"
+   ]
+  },
+  {
+   "sujet": "donnees-perso",
+   "candidat": "branco-les-ruches",
+   "valeur": "Protection renforcée des données",
+   "position": "Crée un habeas corpus numérique, interdit la commercialisation de données personnelles locales sans intéressement des utilisateurs et développe un écosystème juridique de protection.",
+   "mesures": [
+    "branco-les-ruches-374",
+    "branco-les-ruches-381",
+    "branco-les-ruches-383"
+   ]
+  },
+  {
+   "sujet": "cyber",
+   "candidat": "melenchon-lfi",
+   "valeur": "Renforcer les moyens de cybersécurité",
+   "position": "Lance un programme national d'urgence de cryptographie post-quantique et propose aux volontaires aux compétences rares (cyber) de rejoindre les services de défense.",
+   "mesures": [
+    "melenchon-lfi-593",
+    "melenchon-lfi-747"
+   ]
+  },
+  {
+   "sujet": "cyber",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Renforcer les moyens de cybersécurité",
+   "position": "Lance un programme « cyber sentinelle » : brigades spécialisées, centres régionaux, ANSSI renforcée et formation de professionnels.",
+   "mesures": [
+    "glucksmann-place-publique-ps-003"
+   ]
+  },
+  {
+   "sujet": "cyber",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Renforcer les moyens de cybersécurité",
+   "position": "Finance la cybersécurité (0,2 Md€ en 2027).",
+   "mesures": [
+    "mikolajczak-equinoxe-114"
+   ]
+  },
+  {
+   "sujet": "cyber",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Renforcer les moyens de cybersécurité",
+   "position": "Augmente les moyens contre la cybercriminalité et de l'ANSSI, crée des pôles cyber dans les grandes juridictions et une stratégie de résilience à la guerre hybride.",
+   "mesures": [
+    "tondelier-les-ecologistes-705",
+    "tondelier-les-ecologistes-708",
+    "tondelier-les-ecologistes-837"
+   ]
+  },
+  {
+   "sujet": "cyber",
+   "candidat": "philippe-horizons",
+   "valeur": "Renforcer les moyens de cybersécurité",
+   "position": "Déploie un Bouclier Cyber : centres de protection cyber des administrations publiques.",
+   "mesures": [
+    "philippe-horizons-200"
+   ]
+  },
+  {
+   "sujet": "cyber",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Renforcer les moyens de cybersécurité",
+   "position": "Développe les capacités offensives cyber, maintient l'excellence défensive autour de l'ANSSI dans un ministère de l'intelligence économique et renforce le recrutement.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-170",
+    "dupont-aignan-debout-la-france-171",
+    "dupont-aignan-debout-la-france-172"
+   ]
+  },
+  {
+   "sujet": "cyber",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Renforcer les moyens de cybersécurité",
+   "position": "Plan Vauban numérique sous pilotage de l'ANSSI (2,3 Md€ sur le quinquennat), stress tests, inspection générale du numérique, NIS 2, recrutement cyber, coupure maîtrisée des opérateurs vitaux et neutralisation des onduleurs chinois.",
+   "mesures": [
+    "retailleau-les-republicains-267",
+    "retailleau-les-republicains-268",
+    "retailleau-les-republicains-269",
+    "retailleau-les-republicains-397",
+    "retailleau-les-republicains-398",
+    "retailleau-les-republicains-399",
+    "retailleau-les-republicains-401",
+    "retailleau-les-republicains-402",
+    "retailleau-les-republicains-403",
+    "retailleau-les-republicains-404",
+    "retailleau-les-republicains-407",
+    "retailleau-les-republicains-609",
+    "retailleau-les-republicains-712"
+   ]
+  },
+  {
+   "sujet": "cyber",
+   "candidat": "branco-les-ruches",
+   "valeur": "Sécurisation des communications présidentielles",
+   "position": "Sécurise immédiatement les communications de la Présidence par un système OTR autonome des services de l'État.",
+   "mesures": [
+    "branco-les-ruches-085"
+   ]
+  },
+  {
+   "sujet": "cyber",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Renforcer les moyens de cybersécurité",
+   "position": "Renforce les règles de cybersécurité sur les sites gouvernementaux en convoquant les sociétés spécialisées.",
+   "mesures": [
+    "collovati-le-peuple-francais-047"
+   ]
+  },
+  {
+   "sujet": "cyber",
+   "candidat": "lassalle-resistons",
+   "valeur": "Renforcer les moyens de cybersécurité",
+   "position": "Renforce la 4ᵉ armée de cyberdéfense, indépendante des sociétés informatiques, avec un budget d'un quart de celui des autres armées.",
+   "mesures": [
+    "lassalle-resistons-149"
+   ]
+  },
+  {
+   "sujet": "defense-numerique",
+   "candidat": "melenchon-lfi",
+   "valeur": "Montée en puissance technologique des armées",
+   "position": "Bâtit une armée sur les technologies de rupture avec programmes souverains, garantit Galileo, offre une alternative à Starlink et porte à l'ONU la régulation des armes létales autonomes.",
+   "mesures": [
+    "melenchon-lfi-725",
+    "melenchon-lfi-944",
+    "melenchon-lfi-945",
+    "melenchon-lfi-952"
+   ]
+  },
+  {
+   "sujet": "defense-numerique",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Montée en puissance technologique des armées",
+   "position": "Lance de grands programmes de drones et de modernisation spatiale et intègre l'IA dans la défense.",
+   "mesures": [
+    "glucksmann-place-publique-ps-002"
+   ]
+  },
+  {
+   "sujet": "defense-numerique",
+   "candidat": "roussel-pcf",
+   "valeur": "Montée en puissance technologique des armées",
+   "position": "Comble les lacunes capacitaires (cloud souverain, renseignement numérique, Galileo) et accélère une galaxie de satellites européenne (Iris2) pour ne pas dépendre de Starlink.",
+   "mesures": [
+    "roussel-pcf-429",
+    "roussel-pcf-432"
+   ]
+  },
+  {
+   "sujet": "defense-numerique",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Responsabilité humaine et refus de l'autonomie militaire",
+   "position": "Refuse l'autonomie technologique dans la guerre (responsabilité humaine des systèmes IA), développe une résilience à la guerre hybride et s'oppose aux méga-constellations.",
+   "mesures": [
+    "tondelier-les-ecologistes-828",
+    "tondelier-les-ecologistes-837",
+    "tondelier-les-ecologistes-866"
+   ]
+  },
+  {
+   "sujet": "defense-numerique",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Montée en puissance technologique des armées",
+   "position": "Poursuit la modernisation technologique des armées (hypersonique, espace, cyber) et favorise une industrie de drones, anti-drones et robots avec cloud de combat.",
+   "mesures": [
+    "becht-sans-etiquette-222",
+    "becht-sans-etiquette-225"
+   ]
+  },
+  {
+   "sujet": "defense-numerique",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Montée en puissance technologique des armées",
+   "position": "Renforce la veille technologique, la capacité spatiale, les capacités cyber offensives et le renseignement technique (Big Data, IA).",
+   "mesures": [
+    "dupont-aignan-debout-la-france-162",
+    "dupont-aignan-debout-la-france-168",
+    "dupont-aignan-debout-la-france-170",
+    "dupont-aignan-debout-la-france-184"
+   ]
+  },
+  {
+   "sujet": "defense-numerique",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Montée en puissance technologique des armées",
+   "position": "Multiplie par cinq les moyens de l'IA de défense (de ~0,13 à ~0,65 Md€/an), commande en priorité aux entreprises européennes, renforce l'ANSSI et l'AMIAD, et refuse tout désarmement unilatéral sur les armes autonomes.",
+   "mesures": [
+    "retailleau-les-republicains-394",
+    "retailleau-les-republicains-395",
+    "retailleau-les-republicains-396",
+    "retailleau-les-republicains-399",
+    "retailleau-les-republicains-711"
+   ]
+  },
+  {
+   "sujet": "defense-numerique",
+   "candidat": "branco-les-ruches",
+   "valeur": "Montée en puissance technologique des armées",
+   "position": "Vise 1 million de drones par an d'ici 2032 (extensible à 5 millions), un programme de guerre électronique et une offre satellitaire Eutelsat/Arianespace concurrente de Starlink.",
+   "mesures": [
+    "branco-les-ruches-241",
+    "branco-les-ruches-250",
+    "branco-les-ruches-400"
+   ]
+  },
+  {
+   "sujet": "defense-numerique",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Montée en puissance technologique des armées",
+   "position": "Lance un programme de construction de drones tactiques et d'attaque équipés d'IA.",
+   "mesures": [
+    "collovati-le-peuple-francais-059"
+   ]
+  },
+  {
+   "sujet": "defense-numerique",
+   "candidat": "lassalle-resistons",
+   "valeur": "Montée en puissance technologique des armées",
+   "position": "Renforce la 4ᵉ armée de cyberdéfense avec un budget d'un quart de celui des autres armées.",
+   "mesures": [
+    "lassalle-resistons-149"
+   ]
+  },
+  {
+   "sujet": "datacenters",
+   "candidat": "melenchon-lfi",
+   "valeur": "Moratoire sur les data centers non souverains",
+   "position": "Décrète un moratoire sur les centres de données non souverains, impose autorisation de construction, efficacité énergétique, réduction de l'eau et récupération de chaleur.",
+   "mesures": [
+    "melenchon-lfi-760",
+    "melenchon-lfi-761"
+   ]
+  },
+  {
+   "sujet": "datacenters",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Encadrement environnemental et local",
+   "position": "Maîtrise les installations (impact environnemental, partage local de la valeur) et impose la récupération de la chaleur fatale.",
+   "mesures": [
+    "glucksmann-place-publique-ps-369"
+   ]
+  },
+  {
+   "sujet": "datacenters",
+   "candidat": "ruffin-debout",
+   "valeur": "Moratoire sur les data centers non souverains",
+   "position": "Moratoire de cinq ans sur les projets non souverains, couloir énergétique fixé par assemblée citoyenne, fin du statut de projet d'intérêt national majeur, veto communal, chaleur récupérée obligatoire, effacement aux heures de pointe et fin de la niche fiscale.",
+   "mesures": [
+    "ruffin-debout-189",
+    "ruffin-debout-270",
+    "ruffin-debout-315",
+    "ruffin-debout-412",
+    "ruffin-debout-414",
+    "ruffin-debout-416",
+    "ruffin-debout-431",
+    "ruffin-debout-432",
+    "ruffin-debout-433",
+    "ruffin-debout-434",
+    "ruffin-debout-435",
+    "ruffin-debout-437",
+    "ruffin-debout-438",
+    "ruffin-debout-442",
+    "ruffin-debout-443",
+    "ruffin-debout-444",
+    "ruffin-debout-445",
+    "ruffin-debout-446",
+    "ruffin-debout-447",
+    "ruffin-debout-448",
+    "ruffin-debout-449"
+   ]
+  },
+  {
+   "sujet": "datacenters",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Encadrement environnemental et local",
+   "position": "Supprime le label « projet d'intérêt national majeur », rétablit la CNDP, planifie la consommation électrique et fixe des seuils maximums conditionnant les permis.",
+   "mesures": [
+    "tondelier-les-ecologistes-257"
+   ]
+  },
+  {
+   "sujet": "datacenters",
+   "candidat": "philippe-horizons",
+   "valeur": "Accélération de l'implantation",
+   "position": "Fait de la France le leader européen du calcul, crée des zones d'accélération IA avec procédure unique et réserve l'électricité décarbonée aux projets industriels locaux.",
+   "mesures": [
+    "philippe-horizons-192",
+    "philippe-horizons-193",
+    "philippe-horizons-196"
+   ]
+  },
+  {
+   "sujet": "datacenters",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Valorisation de la chaleur des data centers",
+   "position": "Utilise le refroidissement des centres de données pour le chauffage urbain.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-204"
+   ]
+  },
+  {
+   "sujet": "datacenters",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Accélération de l'implantation",
+   "position": "Vise 1 GW de data centers souverains en 2030 puis 4 GW, raccordement en dix-huit mois via guichet unique, foncier public près des parcs nucléaires et récupération systématique de la chaleur.",
+   "mesures": [
+    "retailleau-les-republicains-369",
+    "retailleau-les-republicains-370",
+    "retailleau-les-republicains-371",
+    "retailleau-les-republicains-373"
+   ]
+  },
+  {
+   "sujet": "datacenters",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Moratoire sur les data centers non souverains",
+   "position": "Moratoire sur les data centers de sociétés non européennes et géothermie pour les valoriser thermiquement.",
+   "mesures": [
+    "collovati-le-peuple-francais-041",
+    "collovati-le-peuple-francais-109"
+   ]
+  },
+  {
+   "sujet": "ecologie-numerique",
+   "candidat": "melenchon-lfi",
+   "valeur": "Réduire l'impact écologique par la réglementation",
+   "position": "Réglemente l'obsolescence programmée, incite à l'écoconception, crée un indice carbone du Web et développe des petits modèles d'IA sobres.",
+   "mesures": [
+    "melenchon-lfi-759",
+    "melenchon-lfi-763"
+   ]
+  },
+  {
+   "sujet": "ecologie-numerique",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Réduire l'impact écologique par la réglementation",
+   "position": "Écoconception obligatoire, interdiction de l'obsolescence logicielle, durées minimales de mises à jour (10 ans téléphones, 15 ans ordinateurs), low tech, garantie à 10 ans et règlement européen de sobriété.",
+   "mesures": [
+    "tondelier-les-ecologistes-219",
+    "tondelier-les-ecologistes-220",
+    "tondelier-les-ecologistes-221",
+    "tondelier-les-ecologistes-260"
+   ]
+  },
+  {
+   "sujet": "travail-plateformes",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Présomption de salariat",
+   "position": "Soutient la reconnaissance du salariat des travailleurs ubérisés avec droits sociaux, salariaux et syndicaux.",
+   "mesures": [
+    "kazib-revolution-permanente-056"
+   ]
+  },
+  {
+   "sujet": "travail-plateformes",
+   "candidat": "melenchon-lfi",
+   "valeur": "Présomption de salariat",
+   "position": "Transpose la directive européenne sur la présomption de salariat contre les faux indépendants.",
+   "mesures": [
+    "melenchon-lfi-305"
+   ]
+  },
+  {
+   "sujet": "travail-plateformes",
+   "candidat": "roussel-pcf",
+   "valeur": "Présomption de salariat",
+   "position": "Permet aux livreurs des plateformes d'accéder à un vrai contrat de travail.",
+   "mesures": [
+    "roussel-pcf-027"
+   ]
+  },
+  {
+   "sujet": "travail-plateformes",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Présomption de salariat",
+   "position": "Transpose la directive sur la présomption de salariat des travailleurs de plateformes.",
+   "mesures": [
+    "tondelier-les-ecologistes-143"
+   ]
+  },
+  {
+   "sujet": "travail-plateformes",
+   "candidat": "branco-les-ruches",
+   "valeur": "Plateformes nationales open source",
+   "position": "Lois contre la précarité, la location de comptes et la fraude fiscale des plateformes, excluant les plateformes étrangères au profit de solutions nationales open source.",
+   "mesures": [
+    "branco-les-ruches-333"
+   ]
+  },
+  {
+   "sujet": "plateformes-commerce",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Régulation des meublés et du e-commerce",
+   "position": "Travaille à une « taxe Amazon » pour le commerce de proximité et régule davantage les meublés touristiques.",
+   "mesures": [
+    "glucksmann-place-publique-ps-142",
+    "glucksmann-place-publique-ps-248"
+   ]
+  },
+  {
+   "sujet": "plateformes-commerce",
+   "candidat": "roussel-pcf",
+   "valeur": "Régulation des meublés et du e-commerce",
+   "position": "Durcit les sanctions des discriminations au logement, contrôle les plateformes en ligne et augmente la fiscalité des meublés touristiques.",
+   "mesures": [
+    "roussel-pcf-234",
+    "roussel-pcf-235"
+   ]
+  },
+  {
+   "sujet": "plateformes-commerce",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Régulation des meublés et du e-commerce",
+   "position": "Aligne les locations courtes sur les obligations hôtelières, limite les licences en zones tendues et met fin au dumping fiscal et environnemental de l'e-commerce.",
+   "mesures": [
+    "tondelier-les-ecologistes-019",
+    "tondelier-les-ecologistes-158"
+   ]
+  },
+  {
+   "sujet": "plateformes-commerce",
+   "candidat": "attal-renaissance",
+   "valeur": "Encadrer la vente d'animaux en ligne",
+   "position": "Encadre mieux les ventes d'animaux sur les plateformes en ligne.",
+   "mesures": [
+    "attal-renaissance-101"
+   ]
+  },
+  {
+   "sujet": "plateformes-commerce",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Interdire la vente d'animaux en ligne",
+   "position": "Crée une chambre dédiée aux litiges du commerce électronique et interdit la vente d'animaux en ligne sans contact direct avec l'éleveur.",
+   "mesures": [
+    "becht-sans-etiquette-172",
+    "becht-sans-etiquette-289"
+   ]
+  },
+  {
+   "sujet": "plateformes-commerce",
+   "candidat": "branco-les-ruches",
+   "valeur": "Exclusion des plateformes étrangères",
+   "position": "Interdit les plateformes commerciales étrangères monopolistiques (Airbnb, Uber…), crée des alternatives françaises et sanctionne la fraude fiscale des plateformes.",
+   "mesures": [
+    "branco-les-ruches-333",
+    "branco-les-ruches-349"
+   ]
+  },
+  {
+   "sujet": "plateformes-commerce",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Interdire la vente d'animaux en ligne",
+   "position": "Interdit la vente d'animaux sur des sites en ligne.",
+   "mesures": [
+    "markovic-parti-animaliste-345"
+   ]
+  },
+  {
+   "sujet": "dematerialisation",
+   "candidat": "melenchon-lfi",
+   "valeur": "Maintien d'un accès humain et physique",
+   "position": "Garantit guichets physiques, formulaires papier et droit à un interlocuteur humain, crée un service public contre l'illectronisme et une autorité de l'accessibilité numérique, et un outil public gratuit de facturation électronique pour TPE-PME.",
+   "mesures": [
+    "melenchon-lfi-290",
+    "melenchon-lfi-521",
+    "melenchon-lfi-741",
+    "melenchon-lfi-742",
+    "melenchon-lfi-743"
+   ]
+  },
+  {
+   "sujet": "dematerialisation",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Maintien d'un accès humain et physique",
+   "position": "Maintient les guichets France Services et l'accompagnement téléphonique, et préremplit les démarches avec les données déjà détenues.",
+   "mesures": [
+    "mikolajczak-equinoxe-147",
+    "mikolajczak-equinoxe-148"
+   ]
+  },
+  {
+   "sujet": "dematerialisation",
+   "candidat": "roussel-pcf",
+   "valeur": "Contrôle de l'accessibilité numérique",
+   "position": "Met en place un contrôle des obligations d'accessibilité par les préfets, y compris numérique.",
+   "mesures": [
+    "roussel-pcf-172"
+   ]
+  },
+  {
+   "sujet": "dematerialisation",
+   "candidat": "ruffin-debout",
+   "valeur": "Maintien d'un accès humain et physique",
+   "position": "Garantit un droit à l'humain pour toute démarche et un guichet unique des subventions avec accueil physique par canton.",
+   "mesures": [
+    "ruffin-debout-080",
+    "ruffin-debout-417"
+   ]
+  },
+  {
+   "sujet": "dematerialisation",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Maintien d'un accès humain et physique",
+   "position": "Garantit des guichets physiques, un droit opposable à la non-connexion administrative, un écosystème numérique unifié et l'accès de tous au numérique.",
+   "mesures": [
+    "tondelier-les-ecologistes-250",
+    "tondelier-les-ecologistes-262",
+    "tondelier-les-ecologistes-469"
+   ]
+  },
+  {
+   "sujet": "dematerialisation",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Maintien d'un accès humain et physique",
+   "position": "Démarches en ligne en 15 minutes avec guichet papier maintenu, et généralisation du « dites-le-nous une fois ».",
+   "mesures": [
+    "becht-sans-etiquette-243",
+    "becht-sans-etiquette-244"
+   ]
+  },
+  {
+   "sujet": "dematerialisation",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Démarches en ligne pour les Français de l'étranger",
+   "position": "Augmente les services consulaires en ligne et renforce FranceConnect pour les expatriés et leur retour.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-219",
+    "dupont-aignan-debout-la-france-222",
+    "dupont-aignan-debout-la-france-223"
+   ]
+  },
+  {
+   "sujet": "dematerialisation",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Simplification par l'échange de données",
+   "position": "Instaure le « Dites-le nous une fois » opposable, un coffre-fort numérique, la transmission dématérialisée unique et une mise à jour des fichiers sous 48 heures.",
+   "mesures": [
+    "lisnard-nouvelle-energie-267",
+    "lisnard-nouvelle-energie-276",
+    "lisnard-nouvelle-energie-277",
+    "lisnard-nouvelle-energie-278",
+    "lisnard-nouvelle-energie-280"
+   ]
+  },
+  {
+   "sujet": "dematerialisation",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Simplification par l'échange de données",
+   "position": "Rend obligatoire l'échange de données entre administrations et crée l'assistant administratif numérique « Marianne » (~1 Md€).",
+   "mesures": [
+    "retailleau-les-republicains-052",
+    "retailleau-les-republicains-381"
+   ]
+  },
+  {
+   "sujet": "dematerialisation",
+   "candidat": "branco-les-ruches",
+   "valeur": "Maintien d'un accès humain et physique",
+   "position": "Impose une obligation de service duale numérique/physique, réduit les exceptions au silence vaut acquiescement et numérise les démarches via un guichet unique.",
+   "mesures": [
+    "branco-les-ruches-386",
+    "branco-les-ruches-724"
+   ]
+  },
+  {
+   "sujet": "dematerialisation",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Simplification par l'échange de données",
+   "position": "Développe un assistant IA pour les démarches publiques avec accès et données sécurisés.",
+   "mesures": [
+    "collovati-le-peuple-francais-108"
+   ]
+  },
+  {
+   "sujet": "monnaie-crypto",
+   "candidat": "melenchon-lfi",
+   "valeur": "Euro numérique public",
+   "position": "Garantit un euro numérique 100 % public respectueux de la vie privée sans remplacer le liquide, applique strictement la réglementation crypto et augmente sa taxation (1 Md€).",
+   "mesures": [
+    "melenchon-lfi-045",
+    "melenchon-lfi-268",
+    "melenchon-lfi-269"
+   ]
+  },
+  {
+   "sujet": "monnaie-crypto",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Euro numérique public",
+   "position": "Soutient l'euro numérique sans opérateurs extra-européens, encadre fintech et crypto (avoirs limités à 20 000 €) et lutte contre blanchiment et circuits clandestins.",
+   "mesures": [
+    "tondelier-les-ecologistes-211",
+    "tondelier-les-ecologistes-215",
+    "tondelier-les-ecologistes-778",
+    "tondelier-les-ecologistes-797"
+   ]
+  },
+  {
+   "sujet": "monnaie-crypto",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Refus de l'euro numérique",
+   "position": "Garantit l'argent liquide, refuse l'euro numérique et toute monnaie numérique de banque centrale, et soutient les cryptomonnaies.",
+   "mesures": [
+    "philippot-les-patriotes-161",
+    "philippot-les-patriotes-162",
+    "philippot-les-patriotes-163"
+   ]
+  },
+  {
+   "sujet": "democratie-numerique",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Plateformes de participation et vote en ligne",
+   "position": "Organise des consultations locales numériques continues et soumet chaque grande réforme à une consultation en ligne ou en mairie.",
+   "mesures": [
+    "becht-sans-etiquette-271",
+    "becht-sans-etiquette-272"
+   ]
+  },
+  {
+   "sujet": "democratie-numerique",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Sécuriser le scrutin électronique",
+   "position": "Révise le mode de scrutin électronique avec toutes les garanties de sécurité et de transparence.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-225"
+   ]
+  },
+  {
+   "sujet": "democratie-numerique",
+   "candidat": "asselineau-upr",
+   "valeur": "Interdire les machines à voter",
+   "position": "Interdit les machines à voter et tout logiciel étranger dans la centralisation des résultats, dès le début du mandat.",
+   "mesures": [
+    "asselineau-upr-101"
+   ]
+  },
+  {
+   "sujet": "democratie-numerique",
+   "candidat": "branco-les-ruches",
+   "valeur": "Plateformes de participation et vote en ligne",
+   "position": "Crée une gouvernementalité numérique (chaîne de blocs électorale, participation législative permanente) et une application open source pour référendums, révocations et votes.",
+   "mesures": [
+    "branco-les-ruches-033",
+    "branco-les-ruches-070"
+   ]
+  },
+  {
+   "sujet": "democratie-numerique",
+   "candidat": "cheve-la-france-adulte",
+   "valeur": "Plateformes de participation et vote en ligne",
+   "position": "Met en œuvre une « Remontée Citoyenne » nationale en 7 types de requêtes, dont la demande administrative orientée.",
+   "mesures": [
+    "cheve-la-france-adulte-003",
+    "cheve-la-france-adulte-008"
+   ]
+  },
+  {
+   "sujet": "democratie-numerique",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Plateformes de participation et vote en ligne",
+   "position": "Organise le RIG sur trois niveaux avec échantillons tirés au sort par algorithme, informés et votant par ordinateur ou téléphone.",
+   "mesures": [
+    "legendre-a-nous-maintenant-003"
+   ]
+  },
+  {
+   "sujet": "democratie-numerique",
+   "candidat": "mlekuz-trajectoire",
+   "valeur": "Plateformes de participation et vote en ligne",
+   "position": "Ouvre une plateforme de contributions citoyennes, la maintient pendant l'assemblée, publie les contributions en open data et analyse les contributions avec l'IA.",
+   "mesures": [
+    "mlekuz-trajectoire-031",
+    "mlekuz-trajectoire-037",
+    "mlekuz-trajectoire-045",
+    "mlekuz-trajectoire-066"
+   ]
+  },
+  {
+   "sujet": "democratie-numerique",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Plateformes de participation et vote en ligne",
+   "position": "Offre à chaque foyer un site de vote participatif et soumet les lois stratégiques à un vote en ligne sécurisé (90 % de participation et 80 % d'acceptation).",
+   "mesures": [
+    "tinland-republique-citoyenne-176",
+    "tinland-republique-citoyenne-177"
+   ]
+  },
+  {
+   "sujet": "sante-numerique",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Numérique et IA au service de la santé",
+   "position": "Ordonnance numérique, déprescriptions et référentiels HAS (1,4 Md€ d'économies en 2027), fin des demandes abusives de certificats.",
+   "mesures": [
+    "mikolajczak-equinoxe-017",
+    "mikolajczak-equinoxe-237"
+   ]
+  },
+  {
+   "sujet": "sante-numerique",
+   "candidat": "attal-renaissance",
+   "valeur": "Numérique et IA au service de la santé",
+   "position": "Donne à chaque Français un assistant médical IA commandé à des entreprises privées.",
+   "mesures": [
+    "attal-renaissance-046"
+   ]
+  },
+  {
+   "sujet": "sante-numerique",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Numérique et IA au service de la santé",
+   "position": "Développe la téléconsultation, généralise un dossier médical partagé intégré à la carte d'identité numérique et prévoit des drones pour acheminer des traitements d'urgence.",
+   "mesures": [
+    "becht-sans-etiquette-119",
+    "becht-sans-etiquette-126",
+    "becht-sans-etiquette-137"
+   ]
+  },
+  {
+   "sujet": "sante-numerique",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Numérique et IA au service de la santé",
+   "position": "Généralise télémédecine, DMP obligatoire et prescription électronique, carte Vitale biométrique, contrôle IA, certificats numériques et cadre souple pour les innovations médicales.",
+   "mesures": [
+    "lisnard-nouvelle-energie-023",
+    "lisnard-nouvelle-energie-024",
+    "lisnard-nouvelle-energie-038",
+    "lisnard-nouvelle-energie-039",
+    "lisnard-nouvelle-energie-042",
+    "lisnard-nouvelle-energie-043",
+    "lisnard-nouvelle-energie-047",
+    "lisnard-nouvelle-energie-051",
+    "lisnard-nouvelle-energie-271"
+   ]
+  },
+  {
+   "sujet": "sante-numerique",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Numérique et IA au service de la santé",
+   "position": "Développe des IA médicales françaises sur données de santé françaises, équipe la sécurité sociale (dossier unique, prescription dématérialisée, contrôle par IA) et fusionne carte Vitale biométrique et titre de séjour.",
+   "mesures": [
+    "retailleau-les-republicains-053",
+    "retailleau-les-republicains-062",
+    "retailleau-les-republicains-411"
+   ]
+  },
+  {
+   "sujet": "sante-numerique",
+   "candidat": "le-pen-rn",
+   "valeur": "Carte Vitale biométrique",
+   "position": "Met en place la carte Vitale biométrique.",
+   "mesures": [
+    "le-pen-rn-032"
+   ]
+  },
+  {
+   "sujet": "sante-numerique",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Protection des données de santé",
+   "position": "Protège strictement le secret médical, avec données décentralisées consultables seulement avec l'accord explicite du patient.",
+   "mesures": [
+    "philippot-les-patriotes-050"
+   ]
+  },
+  {
+   "sujet": "sante-numerique",
+   "candidat": "branco-les-ruches",
+   "valeur": "Dossier médical unique public",
+   "position": "Exproprie Doctolib pour un dossier médical unique open source interopérable, fusionne PMSI, SAE, RTC, SNDS, systématise la carte Vitale et affiche les déclarations d'intérêt des médecins.",
+   "mesures": [
+    "branco-les-ruches-484",
+    "branco-les-ruches-489",
+    "branco-les-ruches-495",
+    "branco-les-ruches-496"
+   ]
+  },
+  {
+   "sujet": "sante-numerique",
+   "candidat": "villepin-la-france-humaniste-NON-DECLARE",
+   "valeur": "Numérique et IA au service de la santé",
+   "position": "Garantit l'accès rapide à un professionnel de santé par un maillage renforcé et les nouvelles technologies.",
+   "mesures": [
+    "villepin-la-france-humaniste-NON-DECLARE-040"
+   ]
+  },
+  {
+   "sujet": "publicite",
+   "candidat": "melenchon-lfi",
+   "valeur": "Restreindre la publicité dans l'espace public",
+   "position": "Fait reculer la publicité dans l'espace public, interdit les prospectus dans les boîtes aux lettres et les panneaux publicitaires numériques.",
+   "mesures": [
+    "melenchon-lfi-193"
+   ]
+  },
+  {
+   "sujet": "publicite",
+   "candidat": "batho-generation-ecologie",
+   "valeur": "Restreindre la publicité dans l'espace public",
+   "position": "Remplace progressivement les publicités par des œuvres d'art, en commençant par les écrans publicitaires numériques.",
+   "mesures": [
+    "batho-generation-ecologie-005"
+   ]
+  },
+  {
+   "sujet": "publicite",
+   "candidat": "ruffin-debout",
+   "valeur": "Interdire la publicité des produits polluants",
+   "position": "Soumet à référendum l'interdiction de la publicité pour les produits les plus polluants (voitures thermiques, billets d'avion).",
+   "mesures": [
+    "ruffin-debout-154"
+   ]
+  },
+  {
+   "sujet": "publicite",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Restreindre la publicité dans l'espace public",
+   "position": "Encadre strictement la publicité (ARCOM, influenceurs), interdit celle des produits fossiles ou malsains, les écrans publicitaires numériques et la publicité aux enfants.",
+   "mesures": [
+    "tondelier-les-ecologistes-223",
+    "tondelier-les-ecologistes-224",
+    "tondelier-les-ecologistes-225",
+    "tondelier-les-ecologistes-255"
+   ]
+  },
+  {
+   "sujet": "publicite",
+   "candidat": "branco-les-ruches",
+   "valeur": "Restreindre la publicité dans l'espace public",
+   "position": "Restreint le marché publicitaire dans l'espace public.",
+   "mesures": [
+    "branco-les-ruches-705"
+   ]
+  },
+  {
+   "sujet": "publicite",
+   "candidat": "villepin-la-france-humaniste-NON-DECLARE",
+   "valeur": "Interdire la publicité ciblant les enfants",
+   "position": "Interdit par la loi toute publicité ciblant enfants et jeunes pour des aliments trop gras, salés ou sucrés.",
+   "mesures": [
+    "villepin-la-france-humaniste-NON-DECLARE-049"
+   ]
+  },
+  {
+   "sujet": "culture-numerique",
+   "candidat": "melenchon-lfi",
+   "valeur": "Plateforme publique de culture en ligne",
+   "position": "Audiovisuel public premier financeur du cinéma, médiathèque en ligne publique et gratuite avec VOD, centre national du jeu vidéo et propriété durable des jeux achetés.",
+   "mesures": [
+    "melenchon-lfi-601",
+    "melenchon-lfi-603",
+    "melenchon-lfi-604"
+   ]
+  },
+  {
+   "sujet": "culture-numerique",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Financement par les plateformes",
+   "position": "Finance de façon stable la presse et l'audiovisuel public via une taxe sur les géants du numérique.",
+   "mesures": [
+    "glucksmann-place-publique-ps-173"
+   ]
+  },
+  {
+   "sujet": "culture-numerique",
+   "candidat": "ruffin-debout",
+   "valeur": "Pass Culture souverain",
+   "position": "Transforme la plateforme du Pass Culture en outil souverain au service des pratiques amateurs.",
+   "mesures": [
+    "ruffin-debout-100"
+   ]
+  },
+  {
+   "sujet": "culture-numerique",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Financement par les plateformes",
+   "position": "Étend la taxe CNC aux plateformes de streaming, impose quotas et responsabilités de diffuseur, droits voisins pour les médias, et encadre les jeux vidéo (jouabilité, crunch, loot boxes, e-sport).",
+   "mesures": [
+    "tondelier-les-ecologistes-363",
+    "tondelier-les-ecologistes-365",
+    "tondelier-les-ecologistes-366",
+    "tondelier-les-ecologistes-367",
+    "tondelier-les-ecologistes-368",
+    "tondelier-les-ecologistes-370",
+    "tondelier-les-ecologistes-750"
+   ]
+  },
+  {
+   "sujet": "culture-numerique",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Plateforme publique de culture en ligne",
+   "position": "Renforce l'audiovisuel public pour une plateforme francophone de streaming, soutient jeu vidéo, presse, droit d'auteur, prix unique du livre numérique et musées numériques.",
+   "mesures": [
+    "becht-sans-etiquette-298",
+    "becht-sans-etiquette-300",
+    "becht-sans-etiquette-302",
+    "becht-sans-etiquette-303",
+    "becht-sans-etiquette-304",
+    "becht-sans-etiquette-306",
+    "becht-sans-etiquette-310"
+   ]
+  },
+  {
+   "sujet": "culture-numerique",
+   "candidat": "branco-les-ruches",
+   "valeur": "Plateforme publique de culture en ligne",
+   "position": "Crée une médiathèque nationale et la licence globale, finance les médias par une taxe sur les fournisseurs d'accès et renforce l'autorisation d'émettre des plateformes de VOD.",
+   "mesures": [
+    "branco-les-ruches-627",
+    "branco-les-ruches-638",
+    "branco-les-ruches-646"
+   ]
+  },
+  {
+   "sujet": "recherche-open-access",
+   "candidat": "melenchon-lfi",
+   "valeur": "Accès libre à la recherche publique",
+   "position": "Crée un service public de la publication scientifique gratuit pour citoyens et universités, étendu au niveau international.",
+   "mesures": [
+    "melenchon-lfi-579"
+   ]
+  },
+  {
+   "sujet": "recherche-open-access",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Accès libre à la recherche publique",
+   "position": "Développe l'open access et crée une licence permettant au chercheur de fixer les conditions d'usage de ses recherches.",
+   "mesures": [
+    "tondelier-les-ecologistes-327",
+    "tondelier-les-ecologistes-328"
+   ]
+  },
+  {
+   "sujet": "recherche-open-access",
+   "candidat": "branco-les-ruches",
+   "valeur": "Accès libre à la recherche publique",
+   "position": "Crée des revues scientifiques publiques gratuites avec dépôt public type ArXiv et diffuse la recherche nationale en libre accès.",
+   "mesures": [
+    "branco-les-ruches-419",
+    "branco-les-ruches-423"
+   ]
+  },
+  {
+   "sujet": "recherche-open-access",
+   "candidat": "lassalle-resistons",
+   "valeur": "Accès libre à la recherche publique",
+   "position": "Garantit le libre accès en ligne au savoir issu de la recherche publique.",
+   "mesures": [
+    "lassalle-resistons-014"
+   ]
+  },
+  {
+   "sujet": "criminalite-en-ligne",
+   "candidat": "melenchon-lfi",
+   "valeur": "Renforcer police et justice spécialisées",
+   "position": "Renforce les moyens humains de la plateforme PHAROS.",
+   "mesures": [
+    "melenchon-lfi-827"
+   ]
+  },
+  {
+   "sujet": "criminalite-en-ligne",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Renforcer police et justice spécialisées",
+   "position": "Crée des pôles cyber dans les juridictions, lutte contre les arnaques en ligne, la propagande jihadiste et le trafic de stupéfiants sur les réseaux, avec obligations accrues pour les plateformes.",
+   "mesures": [
+    "tondelier-les-ecologistes-708",
+    "tondelier-les-ecologistes-709",
+    "tondelier-les-ecologistes-777",
+    "tondelier-les-ecologistes-787",
+    "tondelier-les-ecologistes-794"
+   ]
+  },
+  {
+   "sujet": "criminalite-en-ligne",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Renforcer police et justice spécialisées",
+   "position": "Développe une police spécialisée contre la radicalisation sur internet et les chaînes satellitaires.",
+   "mesures": [
+    "becht-sans-etiquette-216"
+   ]
+  },
+  {
+   "sujet": "criminalite-en-ligne",
+   "candidat": "philippe-horizons",
+   "valeur": "Responsabiliser les plateformes et hébergeurs",
+   "position": "Durcit la responsabilité pénale des plateformes pour la pédopornographie et ferme les sites de proxénétisme en ligne.",
+   "mesures": [
+    "philippe-horizons-043",
+    "philippe-horizons-046"
+   ]
+  },
+  {
+   "sujet": "criminalite-en-ligne",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Renforcer police et justice spécialisées",
+   "position": "Infiltre numériquement les réseaux sociaux de narcotrafic et renforce la coopération internationale.",
+   "mesures": [
+    "lisnard-nouvelle-energie-164"
+   ]
+  },
+  {
+   "sujet": "criminalite-en-ligne",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Responsabiliser les plateformes et hébergeurs",
+   "position": "Interdit constitutionnellement la consultation de contenus djihadistes et retire les annonces de passeurs en ligne sous 24h.",
+   "mesures": [
+    "retailleau-les-republicains-507",
+    "retailleau-les-republicains-526"
+   ]
+  },
+  {
+   "sujet": "criminalite-en-ligne",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Renforcer police et justice spécialisées",
+   "position": "Renforce considérablement les moyens spécialisés de la police et de la justice contre la pédocriminalité et sa diffusion.",
+   "mesures": [
+    "philippot-les-patriotes-040"
+   ]
+  },
+  {
+   "sujet": "criminalite-en-ligne",
+   "candidat": "branco-les-ruches",
+   "valeur": "Renforcer police et justice spécialisées",
+   "position": "Étend Pharos aux violences intrafamiliales, pédocriminelles et sexuelles en contexte de contrainte.",
+   "mesures": [
+    "branco-les-ruches-566"
+   ]
+  },
+  {
+   "sujet": "criminalite-en-ligne",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Responsabiliser les plateformes et hébergeurs",
+   "position": "Fait retirer les contenus zoopornographiques par hébergeurs, FAI et moteurs de recherche et dote la lutte contre la cybercriminalité liée au trafic d'animaux.",
+   "mesures": [
+    "markovic-parti-animaliste-276",
+    "markovic-parti-animaliste-277",
+    "markovic-parti-animaliste-383"
+   ]
+  },
+  {
+   "sujet": "education-numerique",
+   "candidat": "melenchon-lfi",
+   "valeur": "Usage raisonné du numérique à l'école",
+   "position": "Sort du tout numérique, consacre un droit à la déconnexion et développe l'éducation aux images et nouveaux médias.",
+   "mesures": [
+    "melenchon-lfi-534",
+    "melenchon-lfi-623"
+   ]
+  },
+  {
+   "sujet": "education-numerique",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Éducation à l'esprit critique et aux médias",
+   "position": "Enseigne dès le primaire le décryptage des médias, images et algorithmes, et instaure au lycée un module « Médias et Influence ».",
+   "mesures": [
+    "glucksmann-place-publique-ps-271",
+    "glucksmann-place-publique-ps-272"
+   ]
+  },
+  {
+   "sujet": "education-numerique",
+   "candidat": "roussel-pcf",
+   "valeur": "Éducation à l'esprit critique et aux médias",
+   "position": "Met en place une éducation à l'image et au numérique pour former l'esprit critique face aux réseaux et IA génératives.",
+   "mesures": [
+    "roussel-pcf-137"
+   ]
+  },
+  {
+   "sujet": "education-numerique",
+   "candidat": "ruffin-debout",
+   "valeur": "Équipement et plateformes éducatives",
+   "position": "Donne aux lycéens un ordinateur portable reconditionné et intègre au programme SNT un module sur la recherche d'emploi et l'accès aux droits.",
+   "mesures": [
+    "ruffin-debout-481",
+    "ruffin-debout-482"
+   ]
+  },
+  {
+   "sujet": "education-numerique",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Éducation à l'esprit critique et aux médias",
+   "position": "Refonde l'éducation scientifique et numérique : esprit critique, sobriété des données, code et plateformes éducatives ouvertes.",
+   "mesures": [
+    "tondelier-les-ecologistes-285"
+   ]
+  },
+  {
+   "sujet": "education-numerique",
+   "candidat": "attal-renaissance",
+   "valeur": "Éducation à l'esprit critique et aux médias",
+   "position": "Instaure un « plan Voltaire » : trente minutes quotidiennes consacrées à l'esprit critique.",
+   "mesures": [
+    "attal-renaissance-152"
+   ]
+  },
+  {
+   "sujet": "education-numerique",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Équipement et plateformes éducatives",
+   "position": "Crée un service public numérique de l'éducation offrant une leçon type pour chaque cours.",
+   "mesures": [
+    "becht-sans-etiquette-040"
+   ]
+  },
+  {
+   "sujet": "education-numerique",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Éducation à l'esprit critique et aux médias",
+   "position": "Lance un plan national d'éducation au numérique et à l'IA sur les risques des écrans dès l'école primaire.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-352"
+   ]
+  },
+  {
+   "sujet": "education-numerique",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Équipement et plateformes éducatives",
+   "position": "Lance un plan « Numérique éducatif » (France à 150 M€ contre 550 en Allemagne), impose la conformité des contenus aux programmes et soutient une filière française par la commande publique.",
+   "mesures": [
+    "retailleau-les-republicains-441",
+    "retailleau-les-republicains-443",
+    "retailleau-les-republicains-444"
+   ]
+  },
+  {
+   "sujet": "education-numerique",
+   "candidat": "branco-les-ruches",
+   "valeur": "Équipement et plateformes éducatives",
+   "position": "Crée des manuels uniques édités par un pôle public et une plateforme open source de cours filmés.",
+   "mesures": [
+    "branco-les-ruches-440"
+   ]
+  },
+  {
+   "sujet": "education-numerique",
+   "candidat": "lassalle-resistons",
+   "valeur": "Discipline numérique dédiée",
+   "position": "Crée une discipline pour maîtriser les outils numériques et un CAPES spécifique.",
+   "mesures": [
+    "lassalle-resistons-046",
+    "lassalle-resistons-047"
+   ]
+  },
+  {
+   "sujet": "education-numerique",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Éducation à l'esprit critique et aux médias",
+   "position": "Enseigne l'usage positif des réseaux sociaux, sans position arrêtée sur leur encadrement.",
+   "mesures": [
+    "legendre-a-nous-maintenant-085"
+   ]
+  },
+  {
+   "sujet": "education-numerique",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Équipement et plateformes éducatives",
+   "position": "Dote toutes les écoles d'ordinateurs récents, un par élève, avec internet haut ou très haut débit.",
+   "mesures": [
+    "tinland-republique-citoyenne-119"
+   ]
+  },
+  {
+   "sujet": "teletravail",
+   "candidat": "melenchon-lfi",
+   "valeur": "Droit à la déconnexion et encadrement du télétravail",
+   "position": "Rend effectif le droit à la déconnexion et encadre le télétravail.",
+   "mesures": [
+    "melenchon-lfi-333"
+   ]
+  },
+  {
+   "sujet": "teletravail",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Droit à la déconnexion et encadrement du télétravail",
+   "position": "Instaure un droit opposable à la déconnexion et de non-surveillance en télétravail, avec sanctions, et rend obligatoire une charte de télétravail négociée.",
+   "mesures": [
+    "tondelier-les-ecologistes-142",
+    "tondelier-les-ecologistes-478"
+   ]
+  },
+  {
+   "sujet": "open-data",
+   "candidat": "melenchon-lfi",
+   "valeur": "Ouverture des données publiques",
+   "position": "Publie en données ouvertes les informations des collectivités, crée un domaine public des données, maintient l'accès libre aux données satellitaires européennes et un outil Insee de suivi en temps réel.",
+   "mesures": [
+    "melenchon-lfi-082",
+    "melenchon-lfi-729",
+    "melenchon-lfi-740",
+    "melenchon-lfi-766"
+   ]
+  },
+  {
+   "sujet": "open-data",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Ouverture des données publiques",
+   "position": "Promeut l'ouverture intégrale des données publiques en formats utilisables et non commercialisables, sous licences creative commons.",
+   "mesures": [
+    "tondelier-les-ecologistes-251"
+   ]
+  },
+  {
+   "sujet": "open-data",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Ouverture des données publiques",
+   "position": "Met en ligne les factures publiques par souci de transparence.",
+   "mesures": [
+    "becht-sans-etiquette-260"
+   ]
+  },
+  {
+   "sujet": "open-data",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Revoir l'open data",
+   "position": "Veut revoir la culture de l'open source et de l'open data de l'État et des laboratoires, vue comme perte de propriété valorisable au profit d'acteurs étrangers.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-191"
+   ]
+  },
+  {
+   "sujet": "open-data",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Ouverture des données publiques",
+   "position": "Rend accessibles en ligne les statistiques d'activité et de résultats par tribunal.",
+   "mesures": [
+    "lisnard-nouvelle-energie-188"
+   ]
+  },
+  {
+   "sujet": "open-data",
+   "candidat": "branco-les-ruches",
+   "valeur": "Ouverture des données publiques",
+   "position": "Transparence absolue des dépenses publiques par chaîne de blocs, archives numérisées accessibles après vingt-cinq ans, archives des communications des élus et base publique des conflits d'intérêts.",
+   "mesures": [
+    "branco-les-ruches-063",
+    "branco-les-ruches-267",
+    "branco-les-ruches-726",
+    "branco-les-ruches-730"
+   ]
+  },
+  {
+   "sujet": "open-data",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Ouverture des données publiques",
+   "position": "Publie en open data inspections, indemnisations, rencontres de lobbyistes et documents d'expérimentation animale, et donne un pouvoir de sanction à la CADA.",
+   "mesures": [
+    "markovic-parti-animaliste-373",
+    "markovic-parti-animaliste-392",
+    "markovic-parti-animaliste-509",
+    "markovic-parti-animaliste-545",
+    "markovic-parti-animaliste-568"
+   ]
+  },
+  {
+   "sujet": "open-data",
+   "candidat": "mlekuz-trajectoire",
+   "valeur": "Ouverture des données publiques",
+   "position": "Publie en open data les contributions du débat de société et met en ligne les cahiers de doléances des Gilets jaunes et du Grand Débat.",
+   "mesures": [
+    "mlekuz-trajectoire-031",
+    "mlekuz-trajectoire-041"
+   ]
+  },
+  {
+   "sujet": "prestations-algos",
+   "candidat": "melenchon-lfi",
+   "valeur": "Interdire la notation et les algorithmes décisionnels",
+   "position": "Interdit la notation des allocataires de prestations sociales, source de sur-contrôle et de biais discriminatoires.",
+   "mesures": [
+    "melenchon-lfi-300"
+   ]
+  },
+  {
+   "sujet": "prestations-algos",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Versement automatique des droits",
+   "position": "Automatise l'accès aux droits avec un dossier social unique partagé entre tous les acteurs.",
+   "mesures": [
+    "glucksmann-place-publique-ps-198"
+   ]
+  },
+  {
+   "sujet": "prestations-algos",
+   "candidat": "ruffin-debout",
+   "valeur": "Interdire la notation et les algorithmes décisionnels",
+   "position": "Maintient l'interdiction des algorithmes décisionnels dans l'attribution des droits ou le contrôle des allocataires.",
+   "mesures": [
+    "ruffin-debout-418"
+   ]
+  },
+  {
+   "sujet": "prestations-algos",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Versement automatique des droits",
+   "position": "Automatise le versement des aides sociales contre le non-recours, avec protection face aux indus.",
+   "mesures": [
+    "tondelier-les-ecologistes-458"
+   ]
+  },
+  {
+   "sujet": "prestations-algos",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Versement automatique des droits",
+   "position": "Verse automatiquement toute prestation vérifiable sur données fiscales et sociales, sans demande annuelle (non-recours de 30 à 50 %).",
+   "mesures": [
+    "lisnard-nouvelle-energie-298"
+   ]
+  },
+  {
+   "sujet": "europe-numerique",
+   "candidat": "melenchon-lfi",
+   "valeur": "Coopération entre États volontaires",
+   "position": "Favorise la coopération entre États pour des solutions numériques émancipées des GAFAM.",
+   "mesures": [
+    "melenchon-lfi-758"
+   ]
+  },
+  {
+   "sujet": "europe-numerique",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Investissement européen commun",
+   "position": "Crée un fonds souverain européen pour des alternatives numériques libres et un régulation renforcée contre les abus de position dominante, pour sortir des GAFAM en 5 ans.",
+   "mesures": [
+    "glucksmann-place-publique-ps-049"
+   ]
+  },
+  {
+   "sujet": "europe-numerique",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Renforcement de la régulation européenne",
+   "position": "IA Act II, quadruplement des moyens de la Commission pour appliquer DSA, DMA et RGPD, et CHIPS Act 2 avec puce IA européenne.",
+   "mesures": [
+    "tondelier-les-ecologistes-258",
+    "tondelier-les-ecologistes-259"
+   ]
+  },
+  {
+   "sujet": "europe-numerique",
+   "candidat": "attal-renaissance",
+   "valeur": "Investissement européen commun",
+   "position": "Investissements massifs communs en IA, quantique et énergies propres sans attendre les 27, et politique IA commune financée par budget et dette communs (calcul de 3 à 20 %).",
+   "mesures": [
+    "attal-renaissance-021",
+    "attal-renaissance-153"
+   ]
+  },
+  {
+   "sujet": "europe-numerique",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Investissement européen commun",
+   "position": "Confédération compétente pour l'innovation et un marché unifié de l'IA, avec budget propre alimenté par une taxe data et politique technologique et spatiale commune.",
+   "mesures": [
+    "becht-sans-etiquette-339",
+    "becht-sans-etiquette-343",
+    "becht-sans-etiquette-353"
+   ]
+  },
+  {
+   "sujet": "europe-numerique",
+   "candidat": "philippe-horizons",
+   "valeur": "Préférence européenne d'achat",
+   "position": "Conclut un pacte européen de puissance numérique, adopte un « Buy European Tech Act » et groupe les achats technologiques entre États.",
+   "mesures": [
+    "philippe-horizons-197",
+    "philippe-horizons-198",
+    "philippe-horizons-199"
+   ]
+  },
+  {
+   "sujet": "europe-numerique",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Coopération entre États volontaires",
+   "position": "Renforce la coopération européenne de projets à l'initiative des États volontaires (spatial, data, énergie, technologies de rupture).",
+   "mesures": [
+    "lisnard-nouvelle-energie-106"
+   ]
+  },
+  {
+   "sujet": "controle-investissements",
+   "candidat": "melenchon-lfi",
+   "valeur": "Prise de contrôle publique",
+   "position": "Nationalise les entreprises du numérique au savoir-faire essentiel menacées, reprend les sites en difficulté et étend actions spécifiques et droit de veto au numérique et à l'IA.",
+   "mesures": [
+    "melenchon-lfi-102",
+    "melenchon-lfi-750",
+    "melenchon-lfi-765"
+   ]
+  },
+  {
+   "sujet": "controle-investissements",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Extension du contrôle des investissements étrangers",
+   "position": "Étend le contrôle des investissements étrangers au numérique, à l'agroalimentaire et aux médias, avec classement des secteurs stratégiques en trois niveaux.",
+   "mesures": [
+    "mikolajczak-equinoxe-162",
+    "mikolajczak-equinoxe-170"
+   ]
+  },
+  {
+   "sujet": "controle-investissements",
+   "candidat": "ruffin-debout",
+   "valeur": "Prise de contrôle publique",
+   "position": "Rend l'État majoritaire dans des pôles de production ciblés (santé, défense, numérique) quand les dépendances sont vitales.",
+   "mesures": [
+    "ruffin-debout-306"
+   ]
+  },
+  {
+   "sujet": "controle-investissements",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Extension du contrôle des investissements étrangers",
+   "position": "Protège les startups IA contre les rachats hostiles via le SISSE et protège CEA, INRIA et CNRS du vol de savoir.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-200",
+    "dupont-aignan-debout-la-france-208"
+   ]
+  },
+  {
+   "sujet": "controle-investissements",
+   "candidat": "branco-les-ruches",
+   "valeur": "Extension du contrôle des investissements étrangers",
+   "position": "Stratégie de contrôle des investissements concentrée sur des dirigeants locaux, avec obligations accrues pour les télécoms sous menace d'expropriation.",
+   "mesures": [
+    "branco-les-ruches-369"
+   ]
+  },
+  {
+   "sujet": "preference-souveraine",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Préférence européenne dans la commande publique",
+   "position": "Fait privilégier la souveraineté par la commande publique française et européenne (défense, énergie, numérique).",
+   "mesures": [
+    "mikolajczak-equinoxe-157"
+   ]
+  },
+  {
+   "sujet": "preference-souveraine",
+   "candidat": "attal-renaissance",
+   "valeur": "Préférence européenne dans la commande publique",
+   "position": "Prévoit une préférence européenne dans les marchés publics de l'IA et le soutien aux acteurs souverains comme Mistral.",
+   "mesures": [
+    "attal-renaissance-033"
+   ]
+  },
+  {
+   "sujet": "preference-souveraine",
+   "candidat": "philippe-horizons",
+   "valeur": "Préférence européenne dans la commande publique",
+   "position": "Adopte un « Buy European Tech Act » et groupe les achats technologiques entre États membres.",
+   "mesures": [
+    "philippe-horizons-198",
+    "philippe-horizons-199"
+   ]
+  },
+  {
+   "sujet": "preference-souveraine",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Préférence nationale dans la commande publique",
+   "position": "Préférence nationale dans les marchés publics (IA, cloud, cybersécurité, robotique), grilles de souveraineté type SecNumCloud, label « IA Made in France » et clauses de réversibilité.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-193",
+    "dupont-aignan-debout-la-france-194",
+    "dupont-aignan-debout-la-france-195",
+    "dupont-aignan-debout-la-france-196"
+   ]
+  },
+  {
+   "sujet": "preference-souveraine",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Préférence européenne dans la commande publique",
+   "position": "Applique « Buy European First » aux fonctions régaliennes et couches critiques, avec pourcentage de souveraineté dans la loi, score public, liste de solutions à remplacer, achat public modernisé et trois cercles de souveraineté.",
+   "mesures": [
+    "retailleau-les-republicains-388",
+    "retailleau-les-republicains-389",
+    "retailleau-les-republicains-390",
+    "retailleau-les-republicains-391",
+    "retailleau-les-republicains-392",
+    "retailleau-les-republicains-393",
+    "retailleau-les-republicains-394",
+    "retailleau-les-republicains-444",
+    "retailleau-les-republicains-521",
+    "retailleau-les-republicains-535"
+   ]
+  },
+  {
+   "sujet": "gouvernance-etat",
+   "candidat": "ruffin-debout",
+   "valeur": "Pilotage et compétences numériques renforcés dans l'État",
+   "position": "Ré-internalise les compétences informatiques (50 000 agents numériques) et renforce le mandat et les moyens de la DINUM.",
+   "mesures": [
+    "ruffin-debout-421",
+    "ruffin-debout-426"
+   ]
+  },
+  {
+   "sujet": "gouvernance-etat",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Architecture de l'État fondée sur la donnée",
+   "position": "Passe d'un système nerveux de l'État basé sur la norme à un système basé sur la donnée, avec acteurs privés et société civile.",
+   "mesures": [
+    "lisnard-nouvelle-energie-101"
+   ]
+  },
+  {
+   "sujet": "gouvernance-etat",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Pilotage et compétences numériques renforcés dans l'État",
+   "position": "Crée un ministère de l'IA de plein exercice, un directeur technologique de l'État, un budget de transformation centralisé, rationalise les DSI et crée une inspection générale du numérique.",
+   "mesures": [
+    "retailleau-les-republicains-383",
+    "retailleau-les-republicains-384",
+    "retailleau-les-republicains-385",
+    "retailleau-les-republicains-400",
+    "retailleau-les-republicains-401"
+   ]
+  },
+  {
+   "sujet": "gouvernance-etat",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Pilotage et compétences numériques renforcés dans l'État",
+   "position": "Adopte une loi pour la souveraineté numérique et crée un Commissariat à la souveraineté numérique.",
+   "mesures": [
+    "philippot-les-patriotes-074"
+   ]
+  },
+  {
+   "sujet": "gouvernance-etat",
+   "candidat": "branco-les-ruches",
+   "valeur": "Pilotage et compétences numériques renforcés dans l'État",
+   "position": "Crée un corps des télécoms (sortie X/ENS) spécialisé numérique et cryptographie, et un corps d'État du logiciel.",
+   "mesures": [
+    "branco-les-ruches-102",
+    "branco-les-ruches-387"
+   ]
+  },
+  {
+   "sujet": "gouvernance-etat",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Pas de ministère dédié à l'IA",
+   "position": "Ne crée pas de ministère de l'IA : ce domaine relève du Premier ministre.",
+   "mesures": [
+    "collovati-le-peuple-francais-106"
+   ]
+  },
+  {
+   "sujet": "telecoms",
+   "candidat": "melenchon-lfi",
+   "valeur": "Contrôle public des télécoms",
+   "position": "Passe sous contrôle public et relocalise les infrastructures du numérique et des télécoms.",
+   "mesures": [
+    "melenchon-lfi-749"
+   ]
+  },
+  {
+   "sujet": "telecoms",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Renforcer l'ARCEP",
+   "position": "Renforce les attributions de l'ARCEP pour viser l'intérêt général, avec devoir d'alerte environnemental.",
+   "mesures": [
+    "tondelier-les-ecologistes-746"
+   ]
+  },
+  {
+   "sujet": "telecoms",
+   "candidat": "le-pen-rn",
+   "valeur": "Taxer l'usage du réseau par les géants",
+   "position": "Taxe l'utilisation du réseau par les géants du numérique (0,55 Md€ en 2026).",
+   "mesures": [
+    "le-pen-rn-170"
+   ]
+  },
+  {
+   "sujet": "telecoms",
+   "candidat": "branco-les-ruches",
+   "valeur": "Contrôle public des télécoms",
+   "position": "Exproprie les opérateurs, crée un opérateur unique des réseaux, relance un pôle industriel télécoms sur le modèle d'Alcatel par acquisitions d'État et renforce Eutelsat et Arianespace face à Starlink.",
+   "mesures": [
+    "branco-les-ruches-369",
+    "branco-les-ruches-385",
+    "branco-les-ruches-391",
+    "branco-les-ruches-400",
+    "branco-les-ruches-402",
+    "branco-les-ruches-403"
+   ]
+  },
+  {
+   "sujet": "neutralite-net",
+   "candidat": "melenchon-lfi",
+   "valeur": "Neutralité du net",
+   "position": "Garantit la neutralité du Net : accéder aux contenus et les diffuser sans discrimination.",
+   "mesures": [
+    "melenchon-lfi-748"
+   ]
+  },
+  {
+   "sujet": "neutralite-net",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Liberté d'expression en ligne sans restriction",
+   "position": "Restaure la liberté d'expression en supprimant les lois qui la restreignent, avec critique du DSA.",
+   "mesures": [
+    "philippot-les-patriotes-149"
+   ]
+  },
+  {
+   "sujet": "neutralite-net",
+   "candidat": "asselineau-upr",
+   "valeur": "Neutralité du net",
+   "position": "Consacre la neutralité du net par la loi, interdit la censure des plateformes hors cadre légal et fait reconnaître leur rôle de service public.",
+   "mesures": [
+    "asselineau-upr-199",
+    "asselineau-upr-200",
+    "asselineau-upr-201"
+   ]
+  },
+  {
+   "sujet": "neutralite-net",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Liberté d'expression en ligne sans restriction",
+   "position": "Liberté totale du net : abroge le décret d'application de l'article 20 de la LPM et met fin à la loi Hadopi.",
+   "mesures": [
+    "tinland-republique-citoyenne-259",
+    "tinland-republique-citoyenne-262"
+   ]
+  },
+  {
+   "sujet": "agriculture-numerique",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Soutien à l'agriculture de précision et robotisée",
+   "position": "Soutient agriculture de précision, capteurs, robotisation et IA pour la gestion des cultures.",
+   "mesures": [
+    "lisnard-nouvelle-energie-083"
+   ]
+  },
+  {
+   "sujet": "agriculture-numerique",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Soutien à l'agriculture de précision et robotisée",
+   "position": "Réoriente les financements vers équipements de précision et robotisation, autorise les drones agricoles et soutient standards ouverts et maîtrise des données par les agriculteurs.",
+   "mesures": [
+    "retailleau-les-republicains-188",
+    "retailleau-les-republicains-189",
+    "retailleau-les-republicains-192"
+   ]
+  },
+  {
+   "sujet": "agriculture-numerique",
+   "candidat": "branco-les-ruches",
+   "valeur": "Soutien à l'agriculture de précision et robotisée",
+   "position": "Plan de robotisation des grandes exploitations avec filières nationales de machines agricoles.",
+   "mesures": [
+    "branco-les-ruches-593"
+   ]
+  },
+  {
+   "sujet": "justice-numerique",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Dématérialisation de la justice",
+   "position": "Développe les moyens numériques de la Justice pour faciliter les recours en ligne, avec revalorisation des métiers.",
+   "mesures": [
+    "tondelier-les-ecologistes-707"
+   ]
+  },
+  {
+   "sujet": "justice-numerique",
+   "candidat": "attal-renaissance",
+   "valeur": "IA dans la justice",
+   "position": "Fait entrer l'IA à tous les étages du traitement judiciaire pour accélérer les jugements.",
+   "mesures": [
+    "attal-renaissance-113"
+   ]
+  },
+  {
+   "sujet": "justice-numerique",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Dématérialisation de la justice",
+   "position": "Dématérialise l'ensemble du circuit judiciaire, double les effectifs correctionnels et publie en ligne les statistiques par tribunal.",
+   "mesures": [
+    "lisnard-nouvelle-energie-175",
+    "lisnard-nouvelle-energie-188"
+   ]
+  },
+  {
+   "sujet": "justice-numerique",
+   "candidat": "branco-les-ruches",
+   "valeur": "IA dans la justice",
+   "position": "Transcrit par IA toute la procédure pénale, enregistre et diffuse les audiences, crée une identité judiciaire unique et un registre public des peines.",
+   "mesures": [
+    "branco-les-ruches-117",
+    "branco-les-ruches-129",
+    "branco-les-ruches-171",
+    "branco-les-ruches-186"
+   ]
+  },
+  {
+   "sujet": "justice-numerique",
+   "candidat": "lalanne-france-libre",
+   "valeur": "Enregistrement des audiences",
+   "position": "Installe des caméras aux enregistrements consultables par huissiers dans les salles d'audience, bureaux de déposition et sur les policiers.",
+   "mesures": [
+    "lalanne-france-libre-023"
+   ]
+  },
+  {
+   "sujet": "algo-orientation",
+   "candidat": "roussel-pcf",
+   "valeur": "Remplacer Parcoursup par une plateforme publique",
+   "position": "Supprime Parcoursup et MonMaster et la sélection à l'entrée de l'université, remplacés par une plateforme publique d'orientation.",
+   "mesures": [
+    "roussel-pcf-150"
+   ]
+  },
+  {
+   "sujet": "algo-orientation",
+   "candidat": "ruffin-debout",
+   "valeur": "Transparence des algorithmes de sélection",
+   "position": "Oblige à publier la méthodologie de sélection, algorithmes compris, et remplace l'algorithme d'appariement pour prioriser le classement des vœux des élèves.",
+   "mesures": [
+    "ruffin-debout-350",
+    "ruffin-debout-355"
+   ]
+  },
+  {
+   "sujet": "algo-orientation",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Remplacer Parcoursup par une plateforme publique",
+   "position": "Remplace ParcourSup et MonMaster par une plateforme d'orientation sans lettres de motivation ni mention du lycée, avec algorithmes publiés.",
+   "mesures": [
+    "tondelier-les-ecologistes-306"
+   ]
+  },
+  {
+   "sujet": "ondes-compteurs",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Interdire Linky et limiter les ondes",
+   "position": "Interdit totalement les compteurs « intelligents » (Linky) et fixe le niveau maximum à 0,6 pour les antennes WiFi.",
+   "mesures": [
+    "tinland-republique-citoyenne-138",
+    "tinland-republique-citoyenne-140"
+   ]
+  }
+ ]
+}

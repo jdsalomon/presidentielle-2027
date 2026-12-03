@@ -1,0 +1,19 @@
+Les 11 éléments sont vérifiés et le validateur final ne signale aucune erreur. Le dossier compte `f01.jsonl` (10 éléments), `f02.jsonl` (1 élément) et `f03.jsonl` (2 incohérences).
+
+Verdicts :
+- **Approximatifs (4)** : a075 (EGalim), a121 (modèle productiviste), a123 (conversion bio) et c029 (400 000 exploitations).
+- **Invérifiables (7)** : a122, a124, c015, c027, c028, c030 et c031.
+
+Points à connaître :
+- **a075** : l'exemption des céréales et des fruits et légumes est confirmée par un article de la presse spécialisée qui cite le décret. Je n'ai pas pu ouvrir le décret sur Légifrance, ni lire le PDF du Sénat sur le contournement par les centrales d'achat, qui était illisible.
+- **c029** : « maintenir » 400 000 exploitations ne colle pas aux données. Agreste en compte 349 600 en métropole en 2023, et le nombre baisse de 3,6 % par an depuis 2020.
+- **a123** : « trois années » vaut pour les cultures pérennes. La Commission européenne indique deux ans pour les cultures annuelles. Son site m'a renvoyé une erreur 403, donc l'extrait vient d'un résultat de recherche et non de la page ouverte.
+- **Chiffrages sans montant** : pour c015, c027, c030 et c031 aucun montant n'est donné, donc aucune comparaison n'est possible. Pour c028, le calcul est juste (1,5 Md€ × 5 = 7,5 Md€ sur le quinquennat) mais aucune estimation indépendante n'existe.
+
+Dans `f03.jsonl`, une omission et une incohérence :
+- **Omission** : les 1,5 Md€ de c028 ne précisent pas s'ils incluent les autres mesures agricoles (c027, c030, c031), qui n'ont aucun montant propre.
+- **Incohérence** : le chapitre 22 critique l'agrandissement « sans fin » des exploitations, mais la proposition 224 crée un statut permettant des exploitations plus grandes. Le texte vise aussi à « maintenir » 400 000 exploitations, alors que la baisse se poursuit.
+
+TERMINÉ 11 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste/agriculture-alimentation: 11/11 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

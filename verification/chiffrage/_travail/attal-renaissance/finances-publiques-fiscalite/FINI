@@ -1,0 +1,9 @@
+Les 8 mesures ont une ligne et le validateur final n'a signalé aucune erreur.
+
+- **Lignes déjà écrites (e01.jsonl) :** j'ai ajouté le champ `operation_financiere: false` aux 7 lignes qui l'avaient oublié. Je n'ai pas rouvert leurs sources ni leurs chiffres.
+- **Mesure 189 (nouveau fichier e02.jsonl) :** je l'ai classée `inestimable`. La loi de finances rectificative n'est qu'un véhicule législatif, et le programme ne dit pas ce qu'elle contiendrait. Son contenu probable est déjà chiffré par le candidat (frein d'urgence de 20 Md€, 150 Md€ d'économies), donc je n'ai compté aucun montant supplémentaire.
+- **Mesure 054 (déjà en `inestimable` dans e01) :** les petits-enfants sont visés sans montant d'abattement ni nombre de donations publié.
+
+TERMINÉ 8 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/attal-renaissance/finances-publiques-fiscalite: 8/8 mesures chiffrées, 0 erreur(s)

@@ -1,0 +1,41 @@
+{
+ "unite": "dupont-aignan-debout-la-france/travail-salaires",
+ "a_chiffrer": [
+  {
+   "ref": "dupont-aignan-debout-la-france-025",
+   "texte": "[dupont-aignan-debout-la-france-025] Défiscaliser les heures supplémentaires au-delà de 1 607 h/an pour un temps plein, dans la limite de 300 heures/an — La défiscalisation concerne les cotisations salariales (le net sera égal au brut). | chiffres donnés : 1 607 h/an seuil temps plein (reference) ; 300 heures/an plafond (cible) | incidence estimée : baisse-recettes | où : corpus/4-droite/dupont-aignan-debout-la-france/2026-11-livret-economie.md, p. 4 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/2026-11-programme-et-plan-de-financement-economique.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-031",
+   "texte": "[dupont-aignan-debout-la-france-031] Favoriser la cogestion en réduisant l’impôt sur les sociétés pour toute entreprise qui attribuera un pourcentage des sièges aux salariés, avec voix délibérative, dans les instances de décision ou de contrôle — Pourcentage à déterminer avec les partenaires sociaux. | incidence estimée : baisse-recettes | où : corpus/4-droite/dupont-aignan-debout-la-france/2026-11-livret-economie.md, p. 4 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/2026-11-programme-et-plan-de-financement-economique.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-032",
+   "texte": "[dupont-aignan-debout-la-france-032] Avoir zéro jeune sans formation d’avenir : proposer à chaque jeune sans diplôme une formation qualifiante intensive assortie d’un emploi à la clé dans les secteurs en pénurie de main-d’œuvre — Formation aux métiers manuels, aux métiers du numérique ou aux métiers des secteurs en demande. | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/2026-11-livret-economie.md, p. 4 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/2026-11-programme-et-plan-de-financement-economique.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-242",
+   "texte": "[dupont-aignan-debout-la-france-242] Mettre en avant le Volontariat International en Entreprise ou en Administration (VIE) dans les entreprises et les établissements d’enseignement supérieur, pour une durée allant de 12 à 36 mois — Durée actuelle : 6 à 24 mois. | chiffres donnés : 12 à 36 mois durée du volontariat (cible) ; 6 à 24 mois durée du volontariat (reference) | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-09-francais-de-l-etranger.md, p. 5 (https://www.debout-la-france.fr/wp-content/uploads/2025/09/Francais-de-letranger-2025_09-04_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-262",
+   "texte": "[dupont-aignan-debout-la-france-262] Créer un label « F-H » permettant un allégement de cotisations pour les entreprises respectant l’égalité salariale | incidence estimée : baisse-recettes | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-10-combat-pour-les-femmes.md, p. 5 (https://www.debout-la-france.fr/wp-content/uploads/2025/10/Combat-pour-les-Femmes-2025_10-21_Livret.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-10-combat-pour-les-femmes.md, p. 6 (https://www.debout-la-france.fr/wp-content/uploads/2025/10/Combat-pour-les-Femmes-2025_10-21_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-264",
+   "texte": "[dupont-aignan-debout-la-france-264] Mettre en place un droit à la formation suite à un congé maternité ou congé parental pour faciliter les évolutions professionnelles | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-10-combat-pour-les-femmes.md, p. 5 (https://www.debout-la-france.fr/wp-content/uploads/2025/10/Combat-pour-les-Femmes-2025_10-21_Livret.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/livrets/2025-10-combat-pour-les-femmes.md, p. 6 (https://www.debout-la-france.fr/wp-content/uploads/2025/10/Combat-pour-les-Femmes-2025_10-21_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-346",
+   "texte": "[dupont-aignan-debout-la-france-346] Récompenser par des allègements de charges ciblés les entreprises qui favorisent des horaires compatibles avec la vie de famille | incidence estimée : baisse-recettes | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2026-01-famille.md, p. 3 (https://www.debout-la-france.fr/wp-content/uploads/2026/01/Famille-2026_01-02_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-023",
+   "texte": "[dupont-aignan-debout-la-france-023] Exonérer de charges patronales, pendant trois mois, le premier emploi en CDI d’un jeune de moins de 26 ans | chiffres donnés : trois mois durée de l’exonération (duree) ; 26 ans âge (autre) | incidence estimée : baisse-recettes | où : corpus/4-droite/dupont-aignan-debout-la-france/2026-11-livret-economie.md, p. 4 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/2026-11-programme-et-plan-de-financement-economique.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf) | CHIFFRAGE PARTIEL du candidat : Enveloppe d'ensemble de 16 milliards d'euros (baisses d'impôts et charges, soutien aux entreprises qui produisent en France), rattachée à la mesure. — À CHIFFRER ICI, SEULEMENT CETTE PARTIE : L'exonération de charges patronales de trois mois pour le premier CDI d'un jeune de moins de 26 ans n'est pas détaillée dans cette enveloppe, qui couvre charges, bonus fiscal et subventions aux relocalisations. Son coût propre reste à chiffrer."
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-024",
+   "texte": "[dupont-aignan-debout-la-france-024] Exonérer de charges patronales, pendant deux ans, le CDI d’un chômeur de longue durée (5 ans) pour insérer les personnes en extrême difficulté sociale | chiffres donnés : deux ans durée de l’exonération (duree) ; 5 ans de chômage (reference) | incidence estimée : baisse-recettes | où : corpus/4-droite/dupont-aignan-debout-la-france/2026-11-livret-economie.md, p. 4 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/2026-11-programme-et-plan-de-financement-economique.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf) | CHIFFRAGE PARTIEL du candidat : Enveloppe d'ensemble de 16 milliards d'euros (baisses d'impôts et charges, soutien aux entreprises qui produisent en France), rattachée à la mesure. — À CHIFFRER ICI, SEULEMENT CETTE PARTIE : L'exonération de charges patronales de deux ans pour le CDI d'un chômeur de longue durée (5 ans) n'est pas détaillée dans cette enveloppe. Son coût propre reste à chiffrer."
+  }
+ ]
+}

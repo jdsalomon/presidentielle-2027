@@ -1,0 +1,21 @@
+Les 9 éléments sont vérifiés et le validateur final ne signale aucune erreur. Les lignes sont dans `f01.jsonl` et l'incohérence dans `f02.jsonl`.
+
+| Réf. | Verdict | Point clé |
+|---|---|---|
+| a015 | trompeur | Le quota de 99 000 t de bœuf est exact. Mais l'UE interdit toujours l'import de viande aux hormones de croissance ; le risque porte sur les contrôles. |
+| a016 | invérifiable | Le quota de 180 000 t de volaille est exact. Je n'ai trouvé aucune donnée sur l'élevage « sur grillages ». |
+| a017 | invérifiable | Aucun contingent de céréales chiffré n'a été trouvé. Les tolérances de résidus de pesticides à l'import sont documentées par la presse spécialisée. |
+| a018 | approximatif | La règle est la même que pour les produits de l'UE. Seule l'application des contrôles dans les pays tiers pose question. |
+| a020 | faux | L'Insee donne 52,6 h en moyenne pour les exploitants en 2024, et 56,7 h à temps complet. |
+| a021 | faux | Le taux est de 17,7 % pour les exploitants en 2020. Pour l'agrégat agriculteurs, artisans, commerçants et chefs d'entreprise, il est de 24,0 % au plus (2023). Aucun indicateur n'atteint 26 %. |
+| a022 | trompeur | « Près de deux par jour » correspond à l'ensemble des assurés du régime agricole en 2015 (MSA). Pour les exploitants seuls, Santé publique France compte environ un suicide tous les deux jours (2010-2011). |
+| a024 | approximatif | Le Sénat documente des surtranspositions pénalisantes. Le mot « uniquement » n'est pas démontré. |
+| a025 | approximatif | La France est le premier producteur agricole de l'UE en valeur (93,0 Md€ en 2025, Eurostat). Je n'ai pas pu confirmer les comparaisons de rendement sur une source officielle. |
+
+- **Incohérence relevée :** le plan à 140 Md€ d'économies par an (a001) et le tract à 80 Md€ (a039) annoncent des totaux différents, sans dire si l'un est un sous-ensemble de l'autre.
+- **Sources non ouvertes :** la fiche agriculture de la Commission européenne et la page Ouest-France ont renvoyé une erreur 403. Les deux PDF (MSA, Agreste) étaient illisibles. Ce que j'en dis vient de recherches web et de pages tierces.
+- **Dates de la réponse ministérielle :** la réponse à la question écrite n° 6199 de l'Assemblée nationale vient de la 15e législature. J'ai daté la source « 2018 » sans pouvoir le confirmer.
+
+TERMINÉ 9 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/zemmour-reconquete/agriculture-alimentation: 9/9 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

@@ -1,0 +1,14 @@
+Les 4 éléments sont vérifiés et le validateur ne signale aucune erreur. Deux d'entre eux restent `invérifiable`, parce que je n'ai pas pu lire les pages qui auraient permis de trancher.
+
+| Réf. | Verdict | Détail |
+|---|---|---|
+| a022 | `approximatif` | Le chiffre de six générations vient bien du rapport de l'OCDE de juin 2018. Mais ce rapport parle d'atteindre le revenu moyen, pas la « classe moyenne ». Il part des 10 % de revenus les plus bas, et la moyenne des 24 pays étudiés est de cinq générations. La page de l'OCDE m'a renvoyé une erreur 403, donc l'extrait vient d'un article de presse qui reprend le rapport. |
+| a033 | `invérifiable` | C'est une interprétation politique, qu'aucun indicateur chiffré ne permet de trancher. |
+| a098 | `invérifiable` | Les pages du Haut Conseil à l'égalité (HCE), de Vie-publique et d'info.gouv.fr étaient illisibles (403, contenu vide ou PDF illisible). Je n'ai donc pu recopier aucun extrait. Les résumés de presse vont dans le sens du constat sur le masculinisme chez les jeunes hommes. |
+| c023 | `exact` | L'avis du CESE adopté le 28 mai 2024 préconise bien les 2,5 %, avec une loi de programmation pluriannuelle. L'extrait vient d'un article de presse, car le PDF du CESE était illisible. Le programme ne donne aucun montant en euros, et je n'ai pas pu recalculer le coût. |
+
+Je n'ai trouvé aucune incohérence ni omission parmi ces 4 éléments. Le dernier fichier, `f02.jsonl`, est donc vide.
+
+TERMINÉ 4 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste/egalite-droits-libertes: 4/4 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

@@ -1,0 +1,18 @@
+TERMINÉ 230 affirmations, 29 chiffrages
+
+Les six fichiers sont lus en entier. Le validateur donne 0 erreur sur le dossier `verification/_travail/2-gauche/ruffin-debout/p3/`. Il contient `a01` à `a08` (affirmations `ruffin-debout-a001` à `a230`) et `b01` à `b05` (chiffrages).
+
+Quelques points à connaître :
+- **Peu de chiffrages.** Les cahiers 08 à 11 donnent presque toujours leurs chiffres dans les mesures elles-mêmes. Je n'ai relevé que les financements, les sources invoquées à l'appui d'une mesure et quelques coûts qui n'étaient pas déjà dans `mesures/`. Les 29 lignes sont donc surtout des sources et des financements.
+- **Aucune affirmation `budget-global`.** Ces documents ne donnent aucun chiffrage d'ensemble du programme. L'index annonce un « plan de redressement » sans total. La mention « argumentée et chiffrée » de chaque cahier est notée comme `constat` (a057).
+- **Fusions faites.** Les affirmations répétées d'un document à l'autre portent toutes leurs sources : data centers, cahier 10 et plan d'action ; 50 Md€ versés aux fournisseurs américains ; mention « argumentée et chiffrée » des cahiers.
+- **Chiffres divergents entre documents, notés tels quels.** Je ne les ai pas fusionnés :
+  - Niche fiscale sur l'électricité des data centers : « 47 % » (cahier 10, p. 15), « 10 € contre 26 €, plus de 60 % » (cahier 10, p. 42), « 12 € contre 26 €, plus de 50 % » (plan, p. 13).
+  - 50 Md€ « comparable à » la facture pétrolière (cahier) contre « plus que » la facture pétrolière (plan).
+  - InvestAI : 10 Md€ d'argent public et 20 Md€ de privé (cahier) contre « mobilise 20 Md€ » (plan).
+  - Cahier 10 : « aucun laboratoire européen » (p. 8) contre « un seul, Mistral » (p. 14 et 44).
+  - Cahier 11 : la part des jeunes logés dans le public passe d'« un quart à un sur dix » (p. 2) à « 20 % à 13 % » (p. 13).
+- **Deux erreurs de texte reprises dans les citations.** Le corpus écrit « soir plus de 13 % » au lieu de « soit » (cahier 11, p. 14) et « 1,3 fois plus de chances » pour les étudiants dont les parents n'ont pas fait d'études (p. 20). Je les ai recopiées telles quelles.
+- **Passages non exploités.** Les témoignages individuels (encadrés d'Amanda, Julien, Sylvie, etc.) et les citations d'auteurs ou de chansons ne sont pas relevés. Les encadrés « Paroles de Gilet jaune » et les passages de pages à texte OCR (pages de titre, fond de couverture) sont également laissés de côté.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/2-gauche/ruffin-debout/p3: 230 affirmations, 29 chiffrages, 0 erreur(s)

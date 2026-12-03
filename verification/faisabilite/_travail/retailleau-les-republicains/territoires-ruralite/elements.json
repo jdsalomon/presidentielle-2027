@@ -1,0 +1,81 @@
+{
+ "unite": "retailleau-les-republicains/territoires-ruralite",
+ "a_examiner": [
+  {
+   "ref": "territoires-ruralite/echelons",
+   "position": "Plus de libertés aux collectivités, déréglementation et réorganisation territoriale fondée sur leur libre choix."
+  },
+  {
+   "ref": "territoires-ruralite/finances",
+   "position": "Maîtrise des dépenses de fonctionnement hors personnel des 2 232 collectivités de plus de 10 M€ (10 Md€ d'économies), suppression des doublons État-collectivités (4 Md€), certification des comptes et TVA forfaitaire de 9 000 € par logement neuf."
+  },
+  {
+   "ref": "territoires-ruralite/agri",
+   "position": "Dissociation foncier/outil de production via SAFER et bail rural, collectivités co-investisseurs sans gestion, revenus complémentaires et commande publique valorisant qualité et traçabilité."
+  },
+  {
+   "ref": "territoires-ruralite/maires",
+   "position": "Avis favorable du maire pour tout logement social, outils contre les abus du parc privé (permis de diviser, substitution du préfet) et mariage subordonné à la régularité du séjour."
+  },
+  {
+   "ref": "territoires-ruralite/ville",
+   "position": "Supprimer les dispositifs sans résultat démontré, dont la politique de la ville."
+  },
+  {
+   "ref": "territoires-ruralite/industrie",
+   "position": "Fonds France Production de 600 M€ par an piloté par les régions, extensions de sites facilitées, registre national des friches sous les préfets, sociétés foncières publiques et 1 000 ha disponibles."
+  },
+  {
+   "ref": "territoires-ruralite/entreprises",
+   "position": "Acheteurs publics incités à valoriser fraîcheur, saisonnalité et traçabilité sans clause d'origine illégale, et délit de favoritisme limité aux fraudes intentionnelles."
+  },
+  {
+   "ref": "territoires-ruralite/zan",
+   "position": "Supprimer le ZAN dès le début du quinquennat ; bâtiments agricoles exclus des règles d'artificialisation."
+  },
+  {
+   "ref": "territoires-ruralite/sru",
+   "position": "Supprime les quotas de 20 et 25 %, objectifs en volume par contrats avec le préfet en zone tendue, rien en zone non tendue, plafond de 30 % et avis du maire sur les attributions."
+  },
+  {
+   "ref": "territoires-ruralite/logement",
+   "position": "1 million de logements en cinq ans (450 000 par an), PLU allégé, changement de destination déclaratif, densification pavillonnaire, bail réel solidaire, contrats avec le préfet et loi d'urgence pour des délais divisés par deux."
+  },
+  {
+   "ref": "territoires-ruralite/normes",
+   "position": "Désherbage des normes dans chaque département, adaptations locales sous l'autorité de l'État, loi recentrée sur les principes, contrôle a posteriori, PLU allégé et loi d'urgence pour construire deux fois plus vite."
+  },
+  {
+   "ref": "territoires-ruralite/enr",
+   "position": "Moderniser l'hydroélectricité existante (26 GW, +4 GW possibles) et remettre à l'étude la STEP de Redenat (1 100 MW)."
+  },
+  {
+   "ref": "territoires-ruralite/eau",
+   "position": "Remplacer les PTGE par une planification opposable par bassin intégrant l'agriculture et rééquilibrer la gouvernance des agences de l'eau."
+  },
+  {
+   "ref": "territoires-ruralite/gouv-educ",
+   "position": "Lycées professionnels (650 000 élèves) et orientation aux régions, rapprochés des CFA, santé scolaire aux départements, autorité académique régionale co-décidée, concours régionalisés et 1 000 établissements innovants autonomes."
+  },
+  {
+   "ref": "territoires-ruralite/meubles",
+   "position": "Encourager les maires à utiliser les outils de la loi Le Meur (enregistrement, limite de 90 ou 120 jours, changement d'usage)."
+  },
+  {
+   "ref": "territoires-ruralite/ecoles",
+   "position": "Aucune fermeture de classe rurale sans consultation du conseil municipal, carte du primaire pluriannuelle contractualisée et « école du socle » autour du collège."
+  },
+  {
+   "ref": "territoires-ruralite/numerique",
+   "position": "Accompagner territoires et collectivités dans l'adoption de l'IA avec le Starter Pack IA, 73 % des communes de moins de 3 500 habitants n'ayant aucun projet."
+  },
+  {
+   "ref": "territoires-ruralite/carte-scolaire",
+   "position": "Cités éducatives, carte du primaire pluriannuelle contractualisée, éducation prioritaire refondée et étendue aux territoires ruraux avec meilleurs professeurs par contrats de mission."
+  },
+  {
+   "ref": "territoires-ruralite/anru",
+   "position": "Ne pas renouveler le programme de rénovation urbaine après le NPNRU en 2030 ; 100 à 150 M€ d'économies par an et 850 M€ réorientés par Action Logement."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "unite": "mikolajczak-equinoxe/protection-sociale",
+ "a_examiner": [
+  {
+   "ref": "protection-sociale/fraude",
+   "position": "Porter à 20 % la détection de la fraude à la branche Famille (12 % aujourd'hui) par contrôles, croisement de données et recouvrement ; 0,3 Md€ récupérés."
+  },
+  {
+   "ref": "protection-sociale/assurance-chomage",
+   "position": "Plafonner le salaire de référence à environ 2,5 plafonds de la Sécurité sociale : allocation maximale de 8 000 à 5 600 €/mois, 0,3 Md€ d'économies en 2027."
+  },
+  {
+   "ref": "protection-sociale/garantie-emploi",
+   "position": "+8 % d'emplois aidés en insertion par l'activité économique (0,05 Md€) et accompagnement des reconversions des secteurs en déclin via le CEP."
+  },
+  {
+   "ref": "protection-sociale/acces-droits",
+   "position": "Organisme unique de gestion des aides pour une attribution automatique, sans démarche obligatoire, contre le non-recours."
+  },
+  {
+   "ref": "protection-sociale/energie-eau",
+   "position": "Étendre le chèque énergie à environ 7 millions de ménages et le porter de 153 € à environ 285 € (1,4 Md€, 2027)."
+  },
+  {
+   "ref": "protection-sociale/indexation",
+   "position": "Revaloriser sur l'inflation en 2027 les prestations sociales (famille, AAH, prime d'activité, APL, RSA, invalidité)."
+  },
+  {
+   "ref": "protection-sociale/alimentation",
+   "position": "Poursuivre les expérimentations territoriales : somme mensuelle par foyer à dépenser dans des commerces conventionnés, cotisation selon les moyens."
+  },
+  {
+   "ref": "protection-sociale/simplification-aides",
+   "position": "Regrouper la gestion des aides sociales dans un organisme unique pour une attribution automatique et réduire le non-recours."
+  },
+  {
+   "ref": "protection-sociale/climat",
+   "position": "Climatisation des lieux sensibles (2 Md€ en 2027, dont 0,6 Md€ pour les Ehpad), veille et visites des personnes isolées, ouverture des piscines, location de climatiseurs (0,9 Md€ chacun)."
+  },
+  {
+   "ref": "protection-sociale/isolement",
+   "position": "1 Md€ pour visites à domicile, associations et lieux de lien social, veille lors des canicules (0,9 Md€), communs, partage d'habitats, prescription sociale, formation au repérage."
+  },
+  {
+   "ref": "protection-sociale/protection-enfance",
+   "position": "1 Md€ supplémentaire pour les départements : places d'accueil (0,4), éducateurs et assistants familiaux (0,4), jeunes majeurs (0,2)."
+  }
+ ]
+}

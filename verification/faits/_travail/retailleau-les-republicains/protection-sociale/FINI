@@ -1,0 +1,18 @@
+Les 62 éléments sont vérifiés et le validateur final passe sans erreur. Il compte 8 incohérences.
+
+**Points d'attention**
+- Plusieurs PDF (Unédic, Cour des comptes 2020, UCANSS) n'ont pas pu être lus par l'outil. Pour ces cas, les extraits viennent des résumés de recherche, et la fiche le dit.
+- Les 118 000 agents et les 8 Md€ de gestion de la Cour des comptes (2020) n'ont pas été retrouvés.
+- Le chiffre de 30,8 % (dépenses sociales 2012-2022) n'a pas été retrouvé dans une source officielle.
+- Les chiffres de 1,1 % et 0,82 % du PIB (frais de gestion) viennent de l'iFRAP, pas directement d'Eurostat ni de la DREES.
+
+**Erreurs de calcul et chiffrages hors des estimations indépendantes**
+- Dans l'exemple du couple, 2 375 − 1 865 fait 510 euros, pas 410. Le montant plafonné représente environ 63 % du Smic net d'un couple, pas 70 % (a069, a602).
+- Les trois mesures « environ 8 Md€ » additionnent en réalité 8,5 à 10,7 Md€ (a075).
+- Le gain sur le travail dissimulé est de 1,6 Md€ alors que la moitié de 1,6 Md€ fait 0,8 Md€ (a040).
+- Le gain de 7 à 8 Md€ sur les ruptures conventionnelles équivaut à presque tout leur coût (9,4 Md€ selon l'Unédic). L'Unédic chiffre à 730-900 M€ une limitation à 15 mois (surestimation).
+- Les « 45 Md€ d'allocations » sont en réalité les dépenses totales de l'Unédic. Les allocations seules font 37,2 Md€ (trompeur).
+
+TERMINÉ 62 éléments vérifiés, 8 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/retailleau-les-republicains/protection-sociale: 62/62 éléments vérifiés, 8 incohérence(s), 0 erreur(s)

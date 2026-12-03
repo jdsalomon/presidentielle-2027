@@ -1,0 +1,28 @@
+Les 12 mesures sont écrites dans `e01.jsonl` (10 mesures) et `e02.jsonl` (2 mesures), et le validateur final donne 0 erreur. Aucune n'a une confiance « haute » ou « moyenne » : neuf sont en « faible », et les deux inestimables aussi. Voici les montants, tous en Md€ par an en régime de croisière.
+
+| Réf. | Mesure | Montant | Méthode |
+|---|---|---|---|
+| 083 | Gros pollueurs (jets, yachts, SUV) | 0,01 à 0,3 | calcul |
+| 115 | Boissons sucrées | 0,2 à 0,8 | calcul |
+| 142 | « Taxe Amazon » | 0,4 à 1,9 | estimation indépendante |
+| 244 | Vacance longue | 0,1 à 0,4 | calcul |
+| 340 | Niches inefficaces | 5 à 11 | estimation indépendante |
+| 341 | Effort sur grands groupes et hauts patrimoines | 3,6 à 7,2 | calcul |
+| 342 | Superprofits des multinationales | 0,07 à 0,2 | estimation indépendante |
+| 343 | Niches polluantes | 3 à 6 | calcul |
+| 344 | Efficacité de la dépense | inestimable | aucune cible ni périmètre |
+| 353 | Superprofits pétroliers et gaziers (UE) | 0,07 à 0,2 | estimation indépendante |
+| 355 | Livret de souveraineté | 0,2 à 0,4 (perte de recette) | calcul |
+| 356 | Grand emprunt européen | inestimable | ni montant ni clé de répartition |
+
+- **Doublon :** 353 est marquée doublon de 342, car les deux reposent sur le même précédent (la contribution de 2022, 68,5 M€ constatés pour 200 M€ attendus par Bercy). Ne les additionne pas.
+- **Partie déjà chiffrée par le candidat :** pour 341, le volet « très hauts patrimoines » est exclu parce qu'il est déjà chiffré à 50 Md€ (352). Seul le volet « grands groupes » est compté, à partir du rendement de 7,2 Md€ de la surtaxe d'IS 2025 (rapport de l'Assemblée nationale).
+- **Montants à relativiser :**
+  - Les bornes de 083, 115, 244, 355, 340 et 343 sont des hypothèses que j'ai choisies, par exemple « le produit augmente de 25 % à 100 % ». Elles ne sont pas publiées par une source.
+  - Pour 343, la part fiscale d'environ 6 Md€ est un calcul de ma part (deux tiers de 8,8 Md€, d'après FIPECO). Je n'ai pas pu la recopier d'une page.
+  - Le chiffre de 468 M€ pour la taxe sur les boissons sucrées en 2024 vient du syndicat des boissons, pas d'une source officielle. Le Sénat n'est cité que comme source officielle de contexte.
+- **Chevauchements possibles :** 340 et 343 se recouvrent un peu, et 343 recoupe aussi la fin des exonérations sur le kérosène de c018. J'ai laissé ces chevauchements sans correction.
+
+TERMINÉ 10 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/glucksmann-place-publique-ps/finances-publiques-fiscalite: 12/12 mesures chiffrées, 0 erreur(s)

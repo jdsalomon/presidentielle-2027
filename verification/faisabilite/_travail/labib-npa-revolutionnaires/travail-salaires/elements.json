@@ -1,0 +1,29 @@
+{
+ "unite": "labib-npa-revolutionnaires/travail-salaires",
+ "a_examiner": [
+  {
+   "ref": "travail-salaires/emplois",
+   "position": "Embauches massives, besoins recensés et chiffrés par les travailleurs dans chaque atelier, service, école et hôpital."
+  },
+  {
+   "ref": "travail-salaires/hausse-salaires",
+   "position": "Augmentation massive et générale des salaires, pensions et allocations : 400, voire 500 €."
+  },
+  {
+   "ref": "travail-salaires/duree",
+   "position": "Imposer la baisse du temps de travail sans perte de salaire, jusqu'à l'extinction du chômage."
+  },
+  {
+   "ref": "travail-salaires/smic",
+   "position": "Le tract affirme qu'on ne peut pas vivre décemment avec moins de 2 200 € net par mois, et demande 400 à 500 € d'augmentation générale des salaires, pensions et allocations."
+  },
+  {
+   "ref": "travail-salaires/licenciements",
+   "position": "Imposer l'interdiction des licenciements et l'arrêt de toutes les suppressions d'emplois, y compris dans les services publics."
+  },
+  {
+   "ref": "travail-salaires/indexation",
+   "position": "Indexer salaires, pensions et allocations sur les prix."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "unite": "legendre-a-nous-maintenant/defense",
+ "a_examiner": [
+  {
+   "ref": "defense/budget-defense",
+   "position": "Refuse l'économie de guerre ; les efforts et économies réalisés doivent financer autre chose que des bombes et des chars."
+  },
+  {
+   "ref": "defense/production-armement-souverain",
+   "position": "Rétablir l'autonomie et la souveraineté pour éviter les dépendances stratégiques, dont la poudre militaire."
+  },
+  {
+   "ref": "defense/otan",
+   "position": "Maintenir et renforcer les alliances et partenariats (UE, OTAN, ONU, OMC)."
+  },
+  {
+   "ref": "defense/drones-robotique-ia-militaire",
+   "position": "Réfléchir à compléter la panoplie de défense, notamment par les drones."
+  }
+ ]
+}

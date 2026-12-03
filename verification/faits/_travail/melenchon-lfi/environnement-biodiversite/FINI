@@ -1,0 +1,21 @@
+Les 9 éléments sont vérifiés dans `f01.jsonl`, et le validateur passe sans erreur, en mode partiel comme en mode final.
+
+| Verdict | Éléments |
+|---|---|
+| exact | a112 (biodiversité marine), a206 (coupures d'eau), a238 (12,9 Md€ de Santé publique France) |
+| approximatif | a095, a096, a098, a113, a232 |
+| trompeur | a061 (zoonoses et élevage productiviste) |
+
+- **a061 :** l'IPBES relie bien l'intensification agricole au risque de zoonoses. Mais la phrase met dans le même ensemble trois maladies aux causes différentes. La France métropolitaine est indemne de rage terrestre depuis 2001, et l'origine du Covid-19 n'est pas attribuée à l'élevage productiviste.
+- **a096 :** il n'existe pas de chiffre officiel agrégé pour « des centaines de milliers » de personnes. Les ordres de grandeur trouvés sont environ 100 000 en Guadeloupe (2021) et près de 30 % de la population de Mayotte (2025). La partie sur les inondations n'a pas été vérifiée.
+- **a232 :** les 40 000 décès concernent les seules particules fines, sur 2016-2019. Ils ne couvrent pas toute la pollution de l'air.
+- **a238 :** la page de Santé publique France n'a pas pu être ouverte (erreur 404 sur l'adresse essayée). Le chiffre est repris d'une page d'Atmo France datée de mars 2026, qui s'appuie sur les données de Santé publique France. Le périmètre hexagonal et la date de l'étude viennent d'un recoupement avec la presse spécialisée.
+- **a113 :** le rang (2e ZEE du monde, environ 10,2 millions de km²) est exact. L'idée que les technologies marines sont délaissées n'a pas été confrontée à des données de dépenses publiques.
+
+**Extraits :** plusieurs extraits viennent d'extraits de recherche ou de reformulations de WebFetch, pas de la page elle-même. C'est le cas pour IPBES 2019 (a112) et pour les extraits d'Atmo France, de la 1ère et du HCSP. Le PDF du communiqué IPBES de 2020 n'a pas pu être lu : la citation de a061 vient d'un extrait de recherche. Le PDF du résumé IPBES 2019 était trop volumineux pour WebFetch.
+
+**Incohérences :** je n'en ai trouvé aucune, donc je n'ai pas créé de fichier dédié. Les chiffres du budget d'ensemble sont cohérents : 106,4 − 81,7 = 24,7 Md€. La seule piste, non retenue, est que la planification écologique est financée par les 100 Md€ du pôle public bancaire, qui ne figurent pas dans les 81,7 Md€ de dépenses.
+
+TERMINÉ 9 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/melenchon-lfi/environnement-biodiversite: 9/9 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

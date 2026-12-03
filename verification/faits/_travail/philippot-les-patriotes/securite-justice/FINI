@@ -1,0 +1,15 @@
+L'élément a059 est vérifié : le verdict est « approximatif », et le validateur passe avec zéro erreur. Je n'ai trouvé aucune incohérence ni omission à ajouter, donc je n'ai pas créé de dernier fichier.
+
+- **Ce que disent les données :** au 8 janvier 2026, 21 155 personnes étrangères étaient incarcérées sur 86 376 détenus, soit environ 24,5 %. La réponse du Sénat l'arrondit à 24 %. Au 1er mai 2026, la part était de 24 % (21 424 sur 89 091). Elle était de 25 % en 2022.
+- **Pourquoi « approximatif » :** le chiffre de 25 % donne le bon ordre de grandeur. Il est toutefois arrondi au-dessus des données de 2026, et il correspond plutôt à celles de 2022. Le candidat ne cite aucune source.
+- **Source de vérification :** la réponse du Sénat du 21 janvier 2026, dont j'ai recopié l'extrait. Les chiffres de mai 2026 et de 2022 viennent seulement de la recherche, pas d'une page que j'ai ouverte.
+- **Chiffrage d'ensemble (a046) :** je ne l'ai pas vérifié, comme demandé. Les quatre lignes d'économies (15 + 30 + 10 + 5) font bien 60 Md€, mais je n'ai pas contrôlé les 74,8 Md€ de recettes.
+
+Le fichier est `verification/faits/_travail/philippot-les-patriotes/securite-justice/f01.jsonl`.
+
+TERMINÉ 1 éléments vérifiés, 0 incohérences
+
+Sources :
+- [Sénat, question sur le nombre d'étrangers dans les prisons françaises](https://www.senat.fr/questions/base/2026/qSEQ26010878S.html)
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/philippot-les-patriotes/securite-justice: 1/1 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

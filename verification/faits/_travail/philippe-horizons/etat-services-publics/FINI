@@ -1,0 +1,17 @@
+Les quatre éléments sont vérifiés et les deux fichiers passent le validateur sans erreur.
+
+Verdicts, dans f01.jsonl :
+- **a014** (non-remplacement d'un fonctionnaire sur trois grâce à l'IA) : `invérifiable`. La Cour des comptes dit que l'effet de l'IA sur les effectifs n'est pas établi. Aucune donnée ne chiffre les « fonctions de bureau ».
+- **a015** (démarches du quotidien qui prennent des semaines) : `approximatif`. Pour les titres d'identité, le ministère de l'Intérieur indiquait en juin 2025 un rendez-vous sous 10 jours et un titre obtenu en moins de 2 mois. Aucun indicateur ne couvre toutes les démarches.
+- **a060** (un État plus lisible coûte moins cher) : `invérifiable`. C'est une formule générale, sans chiffre ni estimation indépendante.
+- **a062** (personne ne sera licencié) : `approximatif`. Les départs en retraite sont estimés à environ 55 000 par an dans l'État, selon Fipeco, ce qui rend possible une réduction sans licenciement. Le nombre de postes supprimés n'est pas donné.
+
+Pour a014, j'ai appuyé l'extrait sur un article d'Acteurs Publics qui relaie le rapport de la Cour des comptes de janvier 2025, car la page de la Cour a dépassé le délai. Pour a015, l'extrait vient de la réponse ministérielle de juin 2025, car le PDF de la Cour (mars 2024) n'était pas lisible. Pour a060, l'extrait choisi ne porte que sur le suivi des gains de productivité de l'IA, pas sur la « lisibilité » de l'État.
+
+f02.jsonl contient deux entrées sur les écarts entre chiffrage d'ensemble et mesures détaillées, sans source de vérification :
+- **Incohérence** (a014, a009, a008) : un quart de près de 150 Md€, soit environ 37 Md€, est attribué à l'État et aux collectivités. La seule mesure en effectifs concerne moins de 18 000 postes par an au maximum, sans chiffrage en euros.
+- **Omission** (a062, a014) : aucun nombre de postes supprimés ni économie attendue n'est donné, et les « fonctions de bureau » ne sont pas définies.
+
+TERMINÉ 4 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/philippe-horizons/etat-services-publics: 4/4 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

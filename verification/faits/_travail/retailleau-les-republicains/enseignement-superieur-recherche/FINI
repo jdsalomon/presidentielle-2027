@@ -1,0 +1,26 @@
+J'ai écrit les 10 lignes de vérification dans `f01.jsonl` et 4 incohérences dans `f02.jsonl`. Le validateur final donne zéro erreur.
+
+**Verdicts**
+- **Approximatifs (5)**
+  - a126 : l'évaluation CNEPI de 2021 montre un effet du CIR sur la R&D des PME. Elle n'en trouve pas de significatif pour les ETI, ni sur la localisation de la R&D des multinationales étrangères.
+  - a132, a587 : constats qualitatifs dont les indicateurs divergent.
+  - c143, 353 : le calcul est juste (0,3 Md€ × 5 = 1,5 Md€), mais le sous-ensemble d'ingénieurs à doubler n'est pas défini dans le livret.
+- **Invérifiables (5)**
+  - a414 : aucun indicateur officiel de la part des découvertes françaises industrialisées à l'étranger.
+  - a588, c259 : le « budget constant » n'est chiffré nulle part.
+  - c145 : ni effectifs ni durée pour les bourses et filières d'élite.
+  - c085 : la note technique « Recherche & innovation » n'est pas dans le corpus.
+
+**Incohérences relevées**
+- **CIR (a588, c259, a126)** : la page de la mesure le dit « préservé intégralement », mais le livret parle de le recentrer sur les dépenses réellement innovantes.
+- **1,5 Md€ (353, c143, c145)** : le même chiffre désigne le coût brut des ingénieurs (p. 46) et le coût nouveau de trois postes (p. 50).
+- **Économies IA (a389, a397)** : les ~15 Md€ sont affectés au rétablissement des comptes, mais aussi présentés comme finançant le programme.
+- **Comptes publics (a687, a014)** : 56 + 32 + 8 = 96 Md€, contre 146 Md€ annoncés pour le déficit.
+
+**Limites**
+- Plusieurs pages officielles (MESR, DEPP, profil EIS 2025) étaient inaccessibles ou illisibles. Leurs chiffres viennent des résultats de recherche : le classement EIS (a132) et le classement MESR sur le soutien fiscal à la R&D (a587). Je l'ai indiqué dans les lignes concernées.
+- Aucune ligne n'a un verdict « faux » ou « trompeur ». Ces verdicts exigent une source officielle ou un institut lue en entier, et je n'avais pas de chiffre contredisant clairement une affirmation.
+
+TERMINÉ 10 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/retailleau-les-republicains/enseignement-superieur-recherche: 10/10 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

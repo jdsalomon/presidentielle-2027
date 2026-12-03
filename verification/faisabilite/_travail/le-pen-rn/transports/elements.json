@@ -1,0 +1,41 @@
+{
+ "unite": "le-pen-rn/transports",
+ "a_examiner": [
+  {
+   "ref": "transports/autoroutes",
+   "position": "Créer un crédit d'impôt pour les transporteurs routiers déduisant le coût des péages (0,15 Md€, 2026)."
+  },
+  {
+   "ref": "transports/industrie-auto",
+   "position": "Renoncer à l'interdiction de vente des voitures thermiques en 2035 et inciter les constructeurs français à développer des véhicules propres abordables (mesure antérieure)."
+  },
+  {
+   "ref": "transports/amenagement",
+   "position": "Investissement public majeur en infrastructures numériques et de transport pour « démétropoliser », par exemple de nouvelles sorties autoroutières."
+  },
+  {
+   "ref": "transports/fiscalite-vehicules",
+   "position": "Supprimer la hausse du malus auto (0,003 Md€, 2026)."
+  },
+  {
+   "ref": "transports/velo",
+   "position": "Supprimer le plan vélo (0,031 Md€, 2026)."
+  },
+  {
+   "ref": "transports/fiscalite-aerien",
+   "position": "Supprimer la hausse de 2025 des taxes sur le secteur aérien (0,72 Md€, 2026)."
+  },
+  {
+   "ref": "transports/poids-lourds",
+   "position": "Crédit d'impôt pour les transporteurs routiers déduisant le coût des péages (0,15 Md€, 2026)."
+  },
+  {
+   "ref": "transports/zfe",
+   "position": "Supprimer les zones à faibles émissions (mesure antérieure)."
+  },
+  {
+   "ref": "transports/thermique-2035",
+   "position": "Renoncer à l'interdiction de vente des voitures thermiques en 2035 (mesure antérieure)."
+  }
+ ]
+}

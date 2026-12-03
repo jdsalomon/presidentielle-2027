@@ -1,0 +1,14 @@
+Les six mesures ont chacune une ligne et le validateur final passe : 6/6, zéro erreur. Dans ce total, quatre mesures sont chiffrées et trois sont `inestimable` (015, 021 et 027). La mesure 016, retirée par la relecture, a été refaite.
+
+- **016 (fonds régionaux au capital d'entreprises)** : la ligne est maintenant marquée `operation_financiere: true`, avec l'horizon « Md€ en une fois, opération financière ». Le montant est de 0,5 à 1,8 Md€ et n'est pas additionné au déficit.
+  - Le bas vient du Fonds France Relance État-Régions : 250 M€ de l'État, avec une souscription au moins égale des Régions.
+  - Le haut est une hypothèse de 100 M€ par Région sur 18 Régions.
+  - La confiance est « faible ».
+  - Le nombre de Régions (18) n'est pas sourcé dans la ligne.
+- **Lignes de e01 (015, 021, 026, 027, 141)** : j'ai ajouté `operation_financiere: false` à chacune, comme le demandait le validateur. Leur contenu n'a pas changé.
+
+Plusieurs sites officiels (economie.gouv.fr, bretagne.bzh, Gazette des communes) ont renvoyé une erreur 403. La page de la Région Sud n'a pas été acceptée comme source officielle, donc la ligne 016 s'appuie surtout sur la page de l'État hébergée sur aides-territoires.beta.gouv.fr.
+
+TERMINÉ 6 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/glucksmann-place-publique-ps/entreprises-industrie: 6/6 mesures chiffrées, 0 erreur(s)

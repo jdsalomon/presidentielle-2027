@@ -1,0 +1,14 @@
+Les deux mesures sont chiffrées et le validateur ne signale aucune erreur. J'ai relancé le validateur sans l'option `--partiel` à la fin.
+
+- **le-pen-rn-112** (départ à 60 ans avec 160 trimestres, `e01.jsonl`) : la ligne existait déjà. J'y ai seulement ajouté le champ `operation_financiere: false`, sans changer ses chiffres. Estimation de 5 à 15 Md€ par an, confiance faible. Elle prend pour repère le chiffrage 2022 de l'Institut Montaigne pour la même promesse (26,5 Md€ au centre) et le dispositif actuel de retraite anticipée pour carrière longue.
+- **le-pen-rn-111** (retraites progressives, `e02.jsonl`) : nouvelle ligne, de 8 à 18 Md€ par an, confiance faible.
+  - Le bas reprend les 8,2 Md€ à l'horizon 2027 que l'Institut Montaigne chiffre pour l'abrogation des mesures d'âge et de durée de 2023 (législatives 2024).
+  - Le haut reprend les 17,7 Md€ d'économies attendues de cette réforme en 2030, d'après le Sénat.
+  - Je n'ai pas repris les 5 Md€ du candidat pour la réforme Fillon, qui ne portent pas sur la partie à chiffrer.
+  - Le barème exact selon l'âge d'entrée n'est pas publié. J'ai supposé un effet voisin de l'abrogation de 2023, avec un recouvrement possible avec la mesure 112.
+
+Aucun chiffrage indépendant du programme 2027 n'était disponible, d'où la confiance faible sur les deux lignes.
+
+TERMINÉ 2 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/le-pen-rn/retraites: 2/2 mesures chiffrées, 0 erreur(s)

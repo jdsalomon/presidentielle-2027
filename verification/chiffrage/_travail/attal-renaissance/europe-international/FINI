@@ -1,0 +1,10 @@
+Les six mesures sont chiffrées dans `e01.jsonl`, et le validateur passe sans erreur. Une seule ligne devait être corrigée, la 015 (Ukraine). Les cinq autres, déjà écrites, n'ont pas été modifiées.
+
+- **Correction sur la 015 :** le validateur ne reconnaît pas l'institut de Kiel comme source d'institut. J'ai ajouté une source officielle, une question écrite du Sénat (12/02/2026). Elle donne l'aide totale de l'UE (84,6 Md€ depuis 2022), pas un montant français. Le chiffre reste donc fondé sur les données de Kiel reprises par franceinfo : 1,8 à 6 Md€ par an, confiance faible.
+- **017, taxes sur les produits chinois :** inestimable. Le niveau de taxe et les volumes ne sont pas donnés, et la France ne garde que 25 % des droits de douane, le reste allant au budget de l'UE.
+- **021, 226 et 227 :** estimations par calcul à partir du rapport Draghi, avec une part de la France d'environ 17 % que je n'ai pas sourcée. Les montants vont de 4 à 15 Md€ par an pour la 021, de 1,7 à 7,7 pour la 226 et de 7 à 23 pour la 227. La 226 est marquée comme doublon de la 021, donc à ne pas additionner. La confiance est faible partout.
+- **232, avoirs russes gelés :** 19 à 210 Md€ en une fois, marqués comme opération financière. Presque tout est déposé chez Euroclear en Belgique, donc rien n'entrerait directement dans le budget français. La borne basse de 19 Md€ (avoirs en France) vient de la presse et n'est pas vérifiée.
+
+TERMINÉ 6 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/attal-renaissance/europe-international: 6/6 mesures chiffrées, 0 erreur(s)

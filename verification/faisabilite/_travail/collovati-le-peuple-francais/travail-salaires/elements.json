@@ -1,0 +1,33 @@
+{
+ "unite": "collovati-le-peuple-francais/travail-salaires",
+ "a_examiner": [
+  {
+   "ref": "travail-salaires/emplois",
+   "position": "Diminuer les agences France Travail à une par région (5 Md€)."
+  },
+  {
+   "ref": "travail-salaires/cotisations",
+   "position": "Ne plus soumettre aux cotisations salariales, patronales et chômage le salaire des retraités encore actifs."
+  },
+  {
+   "ref": "travail-salaires/fp-salaires",
+   "position": "Réviser toutes les grilles salariales des hauts fonctionnaires (max 10 000 €) dans les trois fonctions publiques."
+  },
+  {
+   "ref": "travail-salaires/duree",
+   "position": "Mettre fin aux 35 h et revenir aux 39 h : travailler plus pour gagner plus."
+  },
+  {
+   "ref": "travail-salaires/code-travail",
+   "position": "Réformer le code du travail avec des spécialistes du droit désignés par le Conseil de la magistrature, effet sous 3 mois ; traquer et sanctionner lourdement le travail dissimulé."
+  },
+  {
+   "ref": "travail-salaires/democratie-entreprise",
+   "position": "Supprimer les subventions aux syndicats (100 M€)."
+  },
+  {
+   "ref": "travail-salaires/ecart-max",
+   "position": "Réviser les grilles salariales des hauts fonctionnaires (maximum 10 000 €) dans les trois fonctions publiques."
+  }
+ ]
+}

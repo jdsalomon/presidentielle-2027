@@ -1,0 +1,113 @@
+{
+ "unite": "tondelier-les-ecologistes/enseignement-superieur-recherche",
+ "a_examiner": [
+  {
+   "ref": "enseignement-superieur-recherche/selection-parcoursup",
+   "position": "Remplacer Parcoursup et MonMaster par une plateforme d'orientation sans lettres de motivation ni mention du lycée, algorithmes publiés; quotas de boursiers, places en BUT, BTS et CREPS, préparations aux concours dans les quartiers populaires."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/budget-esr",
+   "position": "Financement durable des universités publiques, hausse des salaires de recherche de 10 % dès la première année avec budget des labos augmenté, et doublement du financement européen de la recherche (Horizon Europe) avec dotation de 10 M€ par université."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/bourses-revenu",
+   "position": "Revaloriser et refonder le système des bourses pour les jeunes rattachés fiscalement à leur famille."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/droits-inscription",
+   "position": "Abolir la majoration des droits d'inscription pour les étudiants extracommunautaires."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/formation-sante",
+   "position": "Former des professionnels de santé en nombre suffisant, rééquilibrer la carte des formations vers les régions peu dotées, priorité aux besoins de santé dans le numerus apertus et revalorisation des métiers."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/recherche-sante",
+   "position": "Pôle public européen de recherche sur les traitements négligés par le marché, financé par une taxe sur les médicaments sous brevets; recherche indépendante sur les toxiques et sur les maladies des femmes."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/valorisation",
+   "position": "Propriété du brevet au laboratoire, TTO professionnalisés (brevets en moins de 90 jours), 15 clusters régionaux sur campus, congé innovation, Carnot restructurés, registre public des contrats avec les entreprises."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/cir",
+   "position": "Recentrer et verdir le CIR sur les PME et ETI et mutualiser les achats publics."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/pilotage-recherche",
+   "position": "Réorienter les appels à projets de l'ANR vers des conventions pluriannuelles par laboratoire; évaluation par les pairs améliorée, CNU réhabilité, Haut comité de la recherche issu du CNESER, classement alternatif à Shanghai."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/carrieres-personnels",
+   "position": "+10 % de rémunération pour les chercheurs (+15 % pour les enseignants), déprécarisation des vacataires, statut du jeune chercheur et extension des CPJ, plus de recrutements de MCF, PU, CR et DR, congé innovation."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/recherche-thematique",
+   "position": "Restructurer les instituts Carnot et créer dix nouveaux instituts sur filières stratégiques, cofinancer 1 000 chaires sur la transition écologique, observatoire des discriminations."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/accueil-talents",
+   "position": "Développer l'accueil européen des chercheurs menacés, rémunération égale et reconnaissance des diplômes des professionnels étrangers."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/formation-continue",
+   "position": "Formation rémunérée de 6 à 10 mois pour les salariés les moins qualifiés, accès simplifié via MonCompteFormation, formations de la réparation et facilitation de la reprise d'études."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/apprentissage-stages",
+   "position": "Diminuer et conditionner les subventions d'apprentissage, aides renforcées pour les niveaux IV et V, stages rémunérés quelle que soit la durée et banque des stages."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/logement-etudiant",
+   "position": "Construire 150 000 places en logements étudiants et foyers de jeunes travailleurs sur le quinquennat et rénover les anciens."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/voie-pro-cursus-courts",
+   "position": "Intégrer les CPGE aux licences universitaires et ouvrir des places en BUT, BTS et CREPS."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/maillage-territorial",
+   "position": "Financement durable des universités dans les villes moyennes et décentralisation d'universités en Outre-mer et dans les ruralités."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/immigration-etudiante",
+   "position": "Régulariser travailleurs, étudiants et parents d'enfants scolarisés sur critères objectifs (durée de résidence, lien familial, activité)."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/espace-mer",
+   "position": "Plus de moyens pour la recherche océanique (IFREMER, IRD), protection des Terres australes et de l'Antarctique avec modernisation des six bases, politique spatiale européenne durable et démilitarisée."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/international-francophonie",
+   "position": "Quintupler Erasmus pour que la moitié des étudiants étudient ou travaillent dans un autre pays européen, diplôme européen, dotation de 10 M€ par université, doubler Horizon Europe, échanges avec les anciens pays colonisés."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/experimentation-animale",
+   "position": "Développer les alternatives, réformer les comités d'éthique, rapport annuel public et financer les méthodes alternatives."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/vie-etudiante-crous",
+   "position": "Supprimer la CVEC et financer la vie étudiante par la solidarité nationale, plus de moyens pour les CROUS, repas à 1 € harmonisé, crèches universitaires."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/science-ouverte-societe",
+   "position": "Développer l'open access, licence permettant au chercheur de fixer les usages de ses recherches, évaluation par les pairs améliorée et recherche participative."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/libertes-laicite",
+   "position": "Défendre la liberté académique, sanctions pénales en cas d'entrave, protection fonctionnelle des personnels menacés, encadrement strict des ZRR."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/enseignement-prive",
+   "position": "Créer une autorité publique de contrôle des holdings d'enseignement privé, avec administrateurs publics au-delà de 20 % de recettes publiques."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/sante-handicap-etudiants",
+   "position": "Plan d'urgence : pourvoir 800 postes de médecins et 1 000 de psychologues, recruter 7 500 infirmiers scolaires, +500 € de salaire en début de carrière, centres de santé dans chaque université."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/transitions-esr-ecologie-numerique",
+   "position": "Numérique sobre : R&D low tech, réemploi et mutualisation d'équipements, garantie étendue à 10 ans, Passeport Numérique des Produits, interdiction de la sérialisation."
+  }
+ ]
+}

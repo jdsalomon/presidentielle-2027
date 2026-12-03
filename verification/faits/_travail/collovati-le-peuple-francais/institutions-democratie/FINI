@@ -1,0 +1,25 @@
+Les trois éléments sont vérifiés et le validateur donne zéro erreur. Les lignes sont dans `f01.jsonl` (les 3 éléments) et `f02.jsonl` (2 incohérences).
+
+- **007 (un parlementaire par département, 500 M€) : approximatif.**
+  - Le PLF 2026 prévoit 607,65 M€ de dotation pour l'Assemblée nationale et 353,47 M€ pour le Sénat, soit 961 M€ au total.
+  - Les plafonds constitutionnels sont de 577 députés et 348 sénateurs. Un élu par département par chambre réduirait leur nombre d'environ 78 %.
+  - Une économie proportionnelle donnerait environ 750 M€, donc 500 M€ reste dans l'ordre de grandeur.
+  - Le délai de 3 mois n'est pas vérifiable, car il dépend du calendrier d'une loi organique ou d'une révision constitutionnelle.
+  - Le nombre de départements n'a pas été revérifié en ligne.
+- **120 (supprimer le CESE et les CESER, 60 M€) : approximatif.**
+  - Le CESE coûte 34 M€ en 2025 (source : le CESE lui-même).
+  - Je n'ai trouvé aucune source officielle sur le total des CESER. Des estimations non officielles le placent entre 30 et 60 M€.
+  - Le chiffre de 60 M€ n'est donc pas contredit, mais il n'est pas confirmé.
+- **126 (supprimer les députés de l'étranger, 10 M€) : surestimé.**
+  - Il y a 11 députés élus hors de France.
+  - Avec les chiffres 2026 de l'Assemblée nationale (indemnité, dotation de fonctionnement, crédit collaborateurs), le coût est d'environ 316 000 € par an et par député, soit environ 3,5 M€ pour les 11.
+  - C'est un plancher qui exclut les charges patronales et les frais de voyage. Même avec eux, le coût reste autour de 4 à 5 M€, soit la moitié de 10 M€.
+  - Ce verdict repose sur le seul tarif officiel de l'Assemblée nationale. Il n'existe pas de chiffrage indépendant du coût de ces 11 sièges.
+
+Les deux incohérences portent sur les chiffrages du candidat:
+1. Les lignes d'économies visibles totalisent au moins 325 Md€, ou 355 Md€ avec la fourchette haute du non-remplacement des départs. Ce total dépasse le budget de l'État annoncé (300 Md€) et dépasse deux fois les recettes d'impôt sur le revenu et d'impôt sur les sociétés (152 Md€). Les lignes situées avant celle de l'ANAH n'ont pas été additionnées.
+2. Les 10 M€ des députés de l'étranger et les 500 M€ de la réduction du nombre de parlementaires se recouvrent peut-être. Le document ne dit pas si les premiers sont inclus dans les seconds.
+
+TERMINÉ 3 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/collovati-le-peuple-francais/institutions-democratie: 3/3 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

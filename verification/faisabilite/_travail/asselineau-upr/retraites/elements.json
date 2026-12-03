@@ -1,0 +1,21 @@
+{
+ "unite": "asselineau-upr/retraites",
+ "a_examiner": [
+  {
+   "ref": "retraites/indexation-revalorisation",
+   "position": "Garantie d'État du pouvoir d'achat des retraités : réévaluation annuelle des pensions au moins égale à l'inflation, imposée par la loi."
+  },
+  {
+   "ref": "retraites/capitalisation",
+   "position": "Préserver le choix personnel et facultatif d'une retraite complémentaire par capitalisation."
+  },
+  {
+   "ref": "retraites/gouvernance",
+   "position": "Mettre fin au processus de réforme « par le bas » ; le rebond d'activité doit créer la richesse assurant l'équilibre."
+  },
+  {
+   "ref": "retraites/systeme-points-repartition",
+   "position": "Inscrire dans la Constitution le principe d'un régime général par répartition."
+  }
+ ]
+}

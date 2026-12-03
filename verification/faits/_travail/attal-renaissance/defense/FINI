@@ -1,0 +1,10 @@
+Les 10 éléments sont vérifiés et la validation finale passe sans erreur.
+
+- **Déjà en place :** f01 (8 éléments, de a034 à a154) était valide.
+- **Ajouté :** f02 contenait seulement une omission, placée trop tôt. Je l'ai remplacé par a171 (rançongiciels, `approximatif`) et a179 (seule puissance nucléaire de l'UE, `exact`). L'omission est passée dans f03, après tous les éléments.
+- **Omission signalée :** les mesures de défense (réarmement, dôme de fer, fonds d'investissement, livre blanc) ne figurent dans aucune ligne du chiffrage de 150 Md€ d'économies (a071).
+- **Limite sur a171 :** je n'ai pas pu lire le PDF du panorama ANSSI, car l'outil ne l'a pas rendu lisible. Les extraits viennent donc de la presse spécialisée. Les pourcentages 2024 pour l'enseignement supérieur et les entreprises stratégiques viennent d'une recherche web, sans extrait recopié de l'ANSSI. Je l'ai indiqué dans `explication`.
+
+TERMINÉ 10 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/defense: 10/10 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

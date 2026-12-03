@@ -1,0 +1,25 @@
+{
+ "unite": "attal-renaissance/retraites",
+ "a_examiner": [
+  {
+   "ref": "retraites/age-legal",
+   "position": "Remplacer l'âge légal de départ par la durée de cotisation et mener une nouvelle réforme des retraites."
+  },
+  {
+   "ref": "retraites/pension-minimale",
+   "position": "Protéger les petites pensions, sans autre précision."
+  },
+  {
+   "ref": "retraites/capitalisation",
+   "position": "Introduire un pilier de capitalisation à côté de la répartition, un plan d'épargne retraite de 1 000 euros à chaque naissance, et fléchage obligatoire de 50 % de l'intéressement et de la participation vers des PER."
+  },
+  {
+   "ref": "retraites/emploi-seniors-cumul",
+   "position": "Remplacer l'âge légal par la durée de cotisation comme enjeu pour l'emploi des seniors."
+  },
+  {
+   "ref": "retraites/duree-cotisation",
+   "position": "Remplacer l'âge légal par la durée de cotisation comme enjeu pour l'emploi des seniors."
+  }
+ ]
+}

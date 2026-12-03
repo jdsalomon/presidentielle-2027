@@ -1,0 +1,16 @@
+Les 6 éléments sont vérifiés et la validation finale passe sans erreur. Le détail est dans `f01.jsonl` (les 6 éléments) et `f02.jsonl` (1 omission).
+
+| Réf. | Verdict | Point principal |
+|---|---|---|
+| a074 | exact | 583 articles déposés et 1 302 promulgués en 2023, soit +123 %. Le chiffre vient du Secrétariat général du gouvernement (SGG), repris par un article de Gilles Carrez de février 2026. Le document du SGG n'a pas été ouvert. |
+| a172 | approximatif | La liste compte 335 ordonnances entre le 11 juin 1958 et le 7 janvier 1959. 241 sont de 1958 et 94 de 1959. La source est Wikipédia, sans source officielle. |
+| a198 | approximatif | Les décomptes vont de 16 à 28 lois selon le périmètre. Le Musée de l'histoire de l'immigration en compte 28 depuis 1986. Le chiffre de 21 ne correspond à aucun décompte trouvé. |
+| a215 | approximatif | Le chiffre de 5 niveaux dépend du comptage retenu. Pour Paris, la fusion commune-département de 2019 réduit un niveau. Je n'ai pas pu établir les « 6 ou 7 ». |
+| c009 | approximatif | Le candidat écrit « Robert Lyon-Caen », mais le co-auteur est Antoine Lyon-Caen. La référence à Badinter et Lyon-Caen existe bien. Je n'ai pas pu lire le PDF du rapport de 2016. Le chiffre de 61 principes vient d'une recherche web. |
+| c012 | exact | Debré proposait 47 grands départements, ce qui est cohérent avec « une quarantaine ou cinquantaine ». |
+
+L'omission porte sur a252 et c012. Les 200 Md€ d'économies ne sont pas détaillés, et la réforme en provinces n'est pas chiffrée. Je n'ai trouvé aucune incohérence entre deux chiffres du programme.
+
+TERMINÉ 6 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/lisnard-nouvelle-energie/institutions-democratie: 6/6 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

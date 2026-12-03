@@ -1,0 +1,26 @@
+Les 26 éléments ont une ligne de vérification dans f01, f02 et f03, avec une omission signalée. Le validateur final donne zéro erreur.
+
+Les résultats par verdict :
+
+- **Exacts (2) :** a049 (49 % de femmes parmi les salariés) et a082 (taux d'emploi des personnes handicapées, 39 % contre 68 % en 2023, selon l'Agefiph).
+- **Approximatifs (13) :** a001, a024, a028, a039, a052, a083, a087, a226, a228, a230, a231, c056 et 333.
+- **Trompeurs (3) :**
+  - a025 : aucun indicateur Insee ne donne 25 %, le plus haut est 22,2 %.
+  - a026 : le 17 % est un pic lié aux revalorisations de 2022-2023, alors que la Dares donne 11,8 % en janvier 2026.
+  - a227 : le candidat écrit 2,3 Md€ versés, alors que le versement est fixé à 1,6 Md€ en 2025.
+- **Invérifiables (8) :** a084, a086, a197, a229, a249, c002, c022 et c061. Aucune donnée fiable ne permettait de trancher, et c022 cite un document du PCF que je n'ai pas retrouvé.
+
+**Omission :** le chiffrage de 6 à 10 Md€ de cotisations CNAV (c056 et 333) ne déduit pas les pensions supplémentaires. L'étude de la Cnav rapportée par Franceinfo les évalue à 13 Md€ en 2050, face à 18,5 Md€ de cotisations.
+
+Plusieurs lignes reposent sur des résumés de recherche plutôt que sur la page ouverte :
+
+- Les PDF de l'Assurance Maladie, de l'ARPE et de la Dares n'étaient pas lisibles, et la Dares affichait un écran de vérification.
+- La ligne a026 cite 17,3 % d'après une source secondaire, non retrouvée sur la page Dares.
+- Les extraits des lignes a226, a228 et a230 viennent de pages de reprise, pas du rapport officiel.
+- Le calcul de 10 points de valeur ajoutée (a197) et l'inflation cumulée (a024) sont mes calculs, signalés comme tels.
+
+L'élément a072 (plan jeunesse) n'a pas été vérifié ; il servait seulement à repérer les incohérences et ne relève pas de ce thème.
+
+TERMINÉ 26 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/roussel-pcf/travail-salaires: 26/26 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

@@ -1,0 +1,22 @@
+Les 32 mesures sont écrites dans `verification/chiffrage/_travail/melenchon-lfi/ecole/` (e01 à e04), et le validateur indique 0 erreur. Beaucoup de montants reposent sur des hypothèses de ma part.
+
+**Ce qui est solide :**
+- Le Pacte enseignant (531) est chiffré par la Cour des comptes : environ 0,75 Md€ d'économie, confiance haute.
+- Les AESH (397) s'appuient sur le rapport du Sénat : plus de 4 Md€ par an pour le texte voté, et 2,9 Md€ déjà dépensés aujourd'hui.
+- L'EVARS (549), les remplaçants (526) et l'EPS à 4 h (624) ont des bases officielles ou des calculs détaillés.
+
+**Les plus gros montants :**
+- Le rattrapage du point d'indice (545) pèse 14 à 22 Md€ par an, après déduction des 17 Md€ que le candidat chiffre déjà pour +10 %.
+- Les AESH (397, jusqu'à 4,4 Md€), la gratuité (525, jusqu'à 3 Md€), le périscolaire (529, jusqu'à 4,5 Md€), l'illettrisme (519, jusqu'à 4,4 Md€) et le bâti scolaire (556, 2,5 à 5 Md€) viennent ensuite.
+- Plusieurs de ces fourchettes sont très larges.
+
+**Limites à garder en tête :**
+- Quatre mesures n'ont pas de montant : 398, 537, 560 et 1133. Il manque des cibles ou des coûts unitaires.
+- La 1133 est aussi marquée doublon de la 569.
+- Les coûts unitaires et les nombres de postes ou d'élèves sont souvent mes propres hypothèses. Elles sont écrites dans les champs `hypotheses`, avec une confiance faible.
+- Plusieurs extraits viennent de résumés de recherche et non de la page lue en entier. C'est le cas du rapport de l'Assemblée sur le bâti scolaire, du dossier de presse de l'Assemblée sur le privé, du chiffre de 622 M€ pour l'EVARS et de certains passages de la Cour des comptes. Ces PDF n'ont pas pu être lus. Ces extraits sont à revérifier avant publication.
+- Les montants du candidat déjà chiffrés ne sont pas recomptés : la cantine, les 10 000 postes et le +10 % du point d'indice.
+
+TERMINÉ 32 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/melenchon-lfi/ecole: 32/32 mesures chiffrées, 0 erreur(s)

@@ -1,0 +1,14 @@
+{
+ "examinees": [
+  "dupont-aignan-debout-la-france-002",
+  "dupont-aignan-debout-la-france-038"
+ ],
+ "partiels": [
+  {
+   "ref": "dupont-aignan-debout-la-france-002",
+   "couverture": "partielle",
+   "couvert": "Le chiffrage c025 couvre uniquement la suppression de la TVA sur la taxe sur les carburants (13 centimes), pour 4 milliards d'euros de coût. L'enveloppe c019 (9 Md€ immédiatement, 12,5 Md€ en fin de quinquennat) est une enveloppe d'allègement d'impôts des particuliers qui cite les carburants.",
+   "non_couvert": "Restent à chiffrer la suppression des certificats d'économies d'énergie (17 centimes) et le plafonnement des marges des raffineurs (10 centimes). Ces deux volets ne figurent pas dans le chiffrage de 4 Md€ et n'ont pas de ligne détaillée propre."
+  }
+ ]
+}

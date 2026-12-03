@@ -1,0 +1,113 @@
+{
+ "unite": "branco-les-ruches/numerique-ia",
+ "a_examiner": [
+  {
+   "ref": "numerique-ia/education-numerique",
+   "position": "Crée des manuels uniques édités par un pôle public et une plateforme open source de cours filmés."
+  },
+  {
+   "ref": "numerique-ia/industrie-numerique",
+   "position": "Plan d'indépendance sur 20 ans avec relocalisation matérielle, plan calcul avec co-nationalisation de STMicro et fonderies nationales (RISC-V), filières robotique, politique douanière envers TSMC et filière EUV."
+  },
+  {
+   "ref": "numerique-ia/taxation-numerique",
+   "position": "Mène une offensive juridique et commerciale pour obtenir 30 Md€ de compensation pour le pillage des données françaises par les LLM, et finance les médias par une taxe sur les fournisseurs d'accès."
+  },
+  {
+   "ref": "numerique-ia/surveillance",
+   "position": "Ferme les fermes à trolls gouvernementales, réduit les prérogatives de surveillance généralisée et crée un habeas corpus numérique."
+  },
+  {
+   "ref": "numerique-ia/dematerialisation",
+   "position": "Impose une obligation de service duale numérique/physique, réduit les exceptions au silence vaut acquiescement et numérise les démarches via un guichet unique."
+  },
+  {
+   "ref": "numerique-ia/souverainete-cloud",
+   "position": "Développe des solutions de stockage souveraines sur le modèle d'OVH et lance des enquêtes sur les atteintes à la souveraineté (Health Data Hub, Palantir, Microsoft)."
+  },
+  {
+   "ref": "numerique-ia/cyber",
+   "position": "Sécurise immédiatement les communications de la Présidence par un système OTR autonome des services de l'État."
+  },
+  {
+   "ref": "numerique-ia/defense-numerique",
+   "position": "Vise 1 million de drones par an d'ici 2032 (extensible à 5 millions), un programme de guerre électronique et une offre satellitaire Eutelsat/Arianespace concurrente de Starlink."
+  },
+  {
+   "ref": "numerique-ia/logiciels-libres",
+   "position": "Impose logiciels libres et source ouverte à l'administration, crée un corps d'État du logiciel et des alternatives nationales aux GAFAM après imposition de l'interopérabilité à trois ans."
+  },
+  {
+   "ref": "numerique-ia/sante-numerique",
+   "position": "Exproprie Doctolib pour un dossier médical unique open source interopérable, fusionne PMSI, SAE, RTC, SNDS, systématise la carte Vitale et affiche les déclarations d'intérêt des médecins."
+  },
+  {
+   "ref": "numerique-ia/criminalite-en-ligne",
+   "position": "Étend Pharos aux violences intrafamiliales, pédocriminelles et sexuelles en contexte de contrainte."
+  },
+  {
+   "ref": "numerique-ia/dependance-gafam",
+   "position": "Interdit les plateformes commerciales étrangères monopolistiques, crée des alternatives françaises, double les organes normatifs américains et mène une politique d'acquisition dans le numérique."
+  },
+  {
+   "ref": "numerique-ia/reg-plateformes",
+   "position": "Impose la transparence des algorithmes des réseaux sociaux et l'égalité de temps de parole sur six mois, avec comptes neutres visibilisés par l'État."
+  },
+  {
+   "ref": "numerique-ia/democratie-numerique",
+   "position": "Crée une gouvernementalité numérique (chaîne de blocs électorale, participation législative permanente) et une application open source pour référendums, révocations et votes."
+  },
+  {
+   "ref": "numerique-ia/open-data",
+   "position": "Transparence absolue des dépenses publiques par chaîne de blocs, archives numérisées accessibles après vingt-cinq ans, archives des communications des élus et base publique des conflits d'intérêts."
+  },
+  {
+   "ref": "numerique-ia/donnees-perso",
+   "position": "Crée un habeas corpus numérique, interdit la commercialisation de données personnelles locales sans intéressement des utilisateurs et développe un écosystème juridique de protection."
+  },
+  {
+   "ref": "numerique-ia/plateformes-commerce",
+   "position": "Interdit les plateformes commerciales étrangères monopolistiques (Airbnb, Uber…), crée des alternatives françaises et sanctionne la fraude fiscale des plateformes."
+  },
+  {
+   "ref": "numerique-ia/ia-droit-auteur",
+   "position": "Mène une offensive juridique et commerciale pour un dédommagement de 30 Md€ pour le pillage des données françaises par les LLM."
+  },
+  {
+   "ref": "numerique-ia/publicite",
+   "position": "Restreint le marché publicitaire dans l'espace public."
+  },
+  {
+   "ref": "numerique-ia/culture-numerique",
+   "position": "Crée une médiathèque nationale et la licence globale, finance les médias par une taxe sur les fournisseurs d'accès et renforce l'autorisation d'émettre des plateformes de VOD."
+  },
+  {
+   "ref": "numerique-ia/gouvernance-etat",
+   "position": "Crée un corps des télécoms (sortie X/ENS) spécialisé numérique et cryptographie, et un corps d'État du logiciel."
+  },
+  {
+   "ref": "numerique-ia/travail-plateformes",
+   "position": "Lois contre la précarité, la location de comptes et la fraude fiscale des plateformes, excluant les plateformes étrangères au profit de solutions nationales open source."
+  },
+  {
+   "ref": "numerique-ia/controle-investissements",
+   "position": "Stratégie de contrôle des investissements concentrée sur des dirigeants locaux, avec obligations accrues pour les télécoms sous menace d'expropriation."
+  },
+  {
+   "ref": "numerique-ia/justice-numerique",
+   "position": "Transcrit par IA toute la procédure pénale, enregistre et diffuse les audiences, crée une identité judiciaire unique et un registre public des peines."
+  },
+  {
+   "ref": "numerique-ia/recherche-open-access",
+   "position": "Crée des revues scientifiques publiques gratuites avec dépôt public type ArXiv et diffuse la recherche nationale en libre accès."
+  },
+  {
+   "ref": "numerique-ia/telecoms",
+   "position": "Exproprie les opérateurs, crée un opérateur unique des réseaux, relance un pôle industriel télécoms sur le modèle d'Alcatel par acquisitions d'État et renforce Eutelsat et Arianespace face à Starlink."
+  },
+  {
+   "ref": "numerique-ia/agriculture-numerique",
+   "position": "Plan de robotisation des grandes exploitations avec filières nationales de machines agricoles."
+  }
+ ]
+}

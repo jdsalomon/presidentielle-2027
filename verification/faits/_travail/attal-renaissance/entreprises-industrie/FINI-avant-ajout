@@ -1,0 +1,12 @@
+J'ai vérifié l'élément c035 (crédit d'impôt productivité pour l'IA) : verdict `invérifiable`. Le validateur ne signale aucune erreur.
+
+- **Pourquoi :** la mesure ne donne ni taux, ni assiette, ni plafond, ni montant. Je n'ai trouvé aucune estimation officielle ou d'institut pour la chiffrer, donc même l'ordre de grandeur est impossible à établir.
+- **Périmètre :** le crédit d'impôt innovation (CII) existant est réservé aux PME, à 20 % jusqu'au 31 décembre 2027 (entreprises.gouv.fr). La mesure vise aussi les ETI, donc le périmètre diffère.
+- **Autre repère :** la Cour des comptes chiffre le crédit d'impôt recherche à 8,07 Md€ en 2025. Je ne l'ai pas rouvert : ce chiffre vient d'un résumé de recherche, pas d'un extrait recopié de la page. Le PDF de la Cour des comptes était illisible par l'outil, et l'extrait cité dans la ligne vient du CII.
+- **Omission signalée :** ce crédit d'impôt et la formation de 20 millions de salariés n'ont aucun montant. Ils ne figurent dans aucune ligne du chiffrage d'ensemble (150 Md€ d'économies, aucune hausse d'impôt).
+
+Les fichiers sont `f01.jsonl` (la ligne de vérification) et `f02.jsonl` (l'omission), dans `verification/faits/_travail/attal-renaissance/entreprises-industrie/`.
+
+TERMINÉ 1 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/entreprises-industrie: 1/1 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

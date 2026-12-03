@@ -1,0 +1,23 @@
+Les 9 éléments du thème « famille-enfance » sont vérifiés, avec une omission relevée. Le validateur ne signale aucune erreur.
+
+| Réf. | Verdict | Point clé |
+|---|---|---|
+| a082 | approximatif | Le taux est passé de 3,5 ‰ (2011) à 4,1 ‰ (2024) pour la France entière. L'Insee ne donne pas d'évolution par territoire, donc « partout » n'est pas démontré. |
+| a083 | approximatif | Les 28 directions viennent de la Cour des comptes (2025). Le chômage des jeunes est de 2,2 à 3,9 fois celui des aînés selon le diplôme, et de 2,5 pour l'ensemble. |
+| a086 | approximatif | 59,7 % de naissances hors mariage (2024) et 25 % de familles monoparentales (2020) sont exacts. Le nombre de divorces de 1975 n'a pas été trouvé, donc le triplement n'est pas tranché. |
+| a091 | approximatif | Les maltraitances révélées sont étayées. Le lien avec la course aux profits est contesté : la commission d'enquête de l'Assemblée n'a pas établi de lien avec le secteur lucratif. |
+| a182 | approximatif | 2,9 millions d'enfants pauvres en 2024 (22,4 %), arrondis à 3 millions. |
+| a186 | approximatif | 34,0 % de pauvreté pour les familles monoparentales en 2024. L'Insee ne donne pas de taux séparé pour les mères isolées. |
+| a209 | exact | La position du Défenseur des droits est confirmée. |
+| a224 | invérifiable | Le 75 % vient d'un rapport du Haut Conseil à l'Égalité (2014). Il porte sur les enfants et les personnes âgées, et je n'ai trouvé aucune source primaire. |
+| 007 | sous-estime | Le seuil de 1 337 € est exact. L'Institut Montaigne chiffrait à 14,8 Md€ la mesure équivalente de 2022, contre 9,5 Md€ ici. La comparaison reste indicative. |
+
+**Omission relevée :** le plan « pauvreté » étend la garantie d'autonomie à plus de dix millions de personnes. Le chiffrage du budget 2027 ne retient que la version pour les jeunes (9,5 Md€).
+
+**Extraits peu fiables :** les extraits de a091 (Sénat) et de la Cour des comptes (a083) ne sont pas recopiés à l'identique de la page. Les PDF de la Cour des comptes et de l'Assemblée nationale étaient illisibles avec WebFetch, et j'ai repris les formulations des résumés de recherche. Le validateur ne l'a pas relevé, mais ces extraits sont à revoir.
+
+Les fichiers sont dans `verification/faits/_travail/melenchon-lfi/famille-enfance/` : `f01.jsonl` (les 9 éléments) et `f02.jsonl` (l'omission).
+
+TERMINÉ 9 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/melenchon-lfi/famille-enfance: 9/9 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

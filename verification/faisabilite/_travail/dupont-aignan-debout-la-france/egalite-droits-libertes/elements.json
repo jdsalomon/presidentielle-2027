@@ -1,0 +1,101 @@
+{
+ "unite": "dupont-aignan-debout-la-france/egalite-droits-libertes",
+ "a_examiner": [
+  {
+   "ref": "egalite-droits-libertes/laicite-principes",
+   "position": "Suspendre les aides sociales des récidivistes qui enfreignent les principes de laïcité."
+  },
+  {
+   "ref": "egalite-droits-libertes/expression-presse",
+   "position": "Renforcer les sanctions contre les propos et images misogynes appelant à la violence ; peine de 10 ans et 100 000 € pour les prédicateurs séditieux."
+  },
+  {
+   "ref": "egalite-droits-libertes/nationalite-vote",
+   "position": "Naturalisation conditionnée à la langue, aux valeurs de la République et à un service civique obligatoire de 3 mois."
+  },
+  {
+   "ref": "egalite-droits-libertes/vss-justice-protection",
+   "position": "Réponse pénale immédiate sur le modèle espagnol et tribunaux dédiés aux violences conjugales (instruction en 72 heures, procès sous 15 jours), peines planchers, bracelet anti-rapprochement généralisé (alerte à 2 km pour la victime, 1 km pour la police), formation obligatoire, sanctions des propos misogynes et amende contre le harcèlement."
+  },
+  {
+   "ref": "egalite-droits-libertes/lois-securitaires",
+   "position": "État d'urgence au cas par cas dans certaines zones contre les narcotrafiquants, harmonisation par le haut des pouvoirs de saisie, palpation, fouille et perquisition."
+  },
+  {
+   "ref": "egalite-droits-libertes/donnees-numerique",
+   "position": "Encadrer strictement les transferts de données hors de France par un chiffrement avancé et imposer des clauses de réversibilité aux services numériques étrangers."
+  },
+  {
+   "ref": "egalite-droits-libertes/egalite-salariale",
+   "position": "Label « F-H » allégeant les cotisations des entreprises respectant l'égalité salariale, et score d'égalité salariale à poste égal remplaçant l'index."
+  },
+  {
+   "ref": "egalite-droits-libertes/lgbt-droits",
+   "position": "Réserver le droit d'asile aux menaces individuelles et mettre fin à la jurisprudence de la CNDA qui l'étend à des groupes sociaux (LGBT, mariages forcés, femmes afghanes)."
+  },
+  {
+   "ref": "egalite-droits-libertes/ecole-laicite",
+   "position": "Cérémonie mensuelle de lever de drapeau dans chaque établissement, présence obligatoire du personnel et des élèves."
+  },
+  {
+   "ref": "egalite-droits-libertes/mixite-ecole",
+   "position": "Supprimer les procédures d'exception aux concours des grandes écoles lorsqu'elles violent l'égalité républicaine."
+  },
+  {
+   "ref": "egalite-droits-libertes/hebergement-victimes",
+   "position": "Créer un centre d'hébergement d'urgence par intercommunalité pour les femmes victimes de violences."
+  },
+  {
+   "ref": "egalite-droits-libertes/islamisme-cultes",
+   "position": "Fermer immédiatement les mosquées fondamentalistes et celles refusant la Charte de conformité de l'Islam, conditionner l'ouverture d'une mosquée à un Serment de fidélité, peine de 10 ans et 100 000 € pour les prédicateurs séditieux, formation des imams à Strasbourg."
+  },
+  {
+   "ref": "egalite-droits-libertes/asile-immigration",
+   "position": "Interdire les mariages avec des étrangers en situation irrégulière, limiter strictement le regroupement familial et supprimer le régime algérien, réserver l'asile aux menaces individuelles."
+  },
+  {
+   "ref": "egalite-droits-libertes/pma-filiation-gpa",
+   "position": "Refuse catégoriquement la GPA : l'enfant a des droits mais n'est pas un droit."
+  },
+  {
+   "ref": "egalite-droits-libertes/prostitution",
+   "position": "Aider les femmes victimes des réseaux de prostitution (associations, lutte contre les trafics)."
+  },
+  {
+   "ref": "egalite-droits-libertes/conges-famille",
+   "position": "Congé parental rémunéré à 75 % du SMIC pendant trois ans, partagé entre les parents (9 mois minimum chacun), utilisable une fois par couple ; droit à la formation après congé."
+  },
+  {
+   "ref": "egalite-droits-libertes/sante-femmes",
+   "position": "Renforcer la politique de santé publique pour que les soins spécifiques (gynécologie, maternité, IVG, dépistage) soient correctement prodigués."
+  },
+  {
+   "ref": "egalite-droits-libertes/signes-religieux",
+   "position": "Bannir les signes religieux dans les universités, hôpitaux et service public sans accommodement, permettre aux entreprises de les interdire dans leur règlement, rétablir l'uniforme de prisonnier."
+  },
+  {
+   "ref": "egalite-droits-libertes/financement-cultes",
+   "position": "Interdire les financements étrangers des lieux de culte et créer à Strasbourg une filière publique de formation des imams."
+  },
+  {
+   "ref": "egalite-droits-libertes/maintien-ordre",
+   "position": "Présomption de légitime défense pour les policiers ayant fait usage de leur arme, jusqu'à preuve du contraire."
+  },
+  {
+   "ref": "egalite-droits-libertes/ivg-contraception",
+   "position": "Campagnes d'information sur la contraception par le Planning familial, y compris au lycée, et renforcement de la santé publique des femmes dont l'accès à l'IVG."
+  },
+  {
+   "ref": "egalite-droits-libertes/trans-intersexes",
+   "position": "Interdire définitivement les transitions de genre médicales chez les mineurs, en privilégiant un accompagnement psychologique."
+  },
+  {
+   "ref": "egalite-droits-libertes/justice-garanties",
+   "position": "Remplacer les syndicats de magistrats par des associations professionnelles, garantir leur neutralité politique, garde à vue possible sans avocat présent, renforcer les droits des victimes dans la procédure."
+  },
+  {
+   "ref": "egalite-droits-libertes/ia-biais",
+   "position": "Audit systématique des modèles d'IA contre les biais et filtrages, et interdiction des biais « wokistes » introduits par les fournisseurs."
+  }
+ ]
+}

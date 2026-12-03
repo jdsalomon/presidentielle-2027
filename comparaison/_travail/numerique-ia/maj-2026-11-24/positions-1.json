@@ -1,0 +1,397 @@
+{
+ "positions": [
+  {
+   "sujet": "souverainete-cloud",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Hébergement en Europe sous droit européen",
+   "position": "Les données des Français doivent être stockées en Europe, sous loi européenne, et non sur des serveurs soumis au droit d'une autre puissance.",
+   "mesures": [
+    "cazeneuve-la-convention-125"
+   ]
+  },
+  {
+   "sujet": "dependance-gafam",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Alternatives nationales ou européennes",
+   "position": "Créer un consortium européen de modèles frontières pour une IA souveraine, doté d'un milliard d'euros par membre, pour viser au moins 400 milliards d'euros de capacité d'action au bout de cinq ans.",
+   "mesures": [
+    "villepin-la-france-humaniste-041"
+   ]
+  },
+  {
+   "sujet": "industrie-numerique",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Politique industrielle publique du numérique",
+   "position": "Faire du quantique un axe majeur de souveraineté, avec achats mutualisés de semiconducteurs quantiques et un marché européen du quantique, et déployer une DARPA européenne d'innovation duale (IA, drones, quantique, spatial, biotech, nanotech).",
+   "mesures": [
+    "villepin-la-france-humaniste-042",
+    "villepin-la-france-humaniste-098"
+   ]
+  },
+  {
+   "sujet": "taxation-numerique",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Taxer l'usage de l'IA",
+   "position": "Assujettir les tokens d'IA des entreprises à la CSG, taxer à l'acte les contenus culturels générés par IA, financer un fonds européen de la création par des prélèvements sur plateformes et moteurs d'IA, et proposer l'assujettissement des modèles d'IA étrangers au MACF.",
+   "mesures": [
+    "villepin-la-france-humaniste-045",
+    "villepin-la-france-humaniste-113",
+    "villepin-la-france-humaniste-183",
+    "villepin-la-france-humaniste-314"
+   ]
+  },
+  {
+   "sujet": "ia-strategie",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Soutien à l'investissement privé et usages non marchands",
+   "position": "L'État ne paie pas la puissance de calcul mais restaure les conditions du retour de l'épargne européenne vers le calcul, et priorise les usages qui ne se vendent pas (hôpital, école, État).",
+   "mesures": [
+    "cazeneuve-la-convention-123",
+    "cazeneuve-la-convention-124"
+   ]
+  },
+  {
+   "sujet": "ia-strategie",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Soutien aux champions et à la souveraineté IA",
+   "position": "Plan sous l'autorité du Président pour une IA souveraine, sûre et sobre, avec un consortium européen de modèles frontières (1 milliard d'euros par membre, 400 milliards d'euros visés en cinq ans), une DARPA européenne et une Alliance francophone de l'IA.",
+   "mesures": [
+    "villepin-la-france-humaniste-041",
+    "villepin-la-france-humaniste-098",
+    "villepin-la-france-humaniste-114",
+    "villepin-la-france-humaniste-237"
+   ]
+  },
+  {
+   "sujet": "ia-regulation",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Régulation renforcée",
+   "position": "Transformer l'INESIA en véritable autorité contraignante évaluant les IA les plus puissantes avant déploiement, et garantir dès aujourd'hui dans les services publics ce que l'UE remet à demain.",
+   "mesures": [
+    "cazeneuve-la-convention-128",
+    "cazeneuve-la-convention-129"
+   ]
+  },
+  {
+   "sujet": "ia-regulation",
+   "candidat": "attal-renaissance",
+   "valeur": "Allègement de la régulation",
+   "position": "Demander une révision en profondeur de l'AI Act jugé déséquilibré, et instaurer une régulation internationale de l'IA sur le modèle du nucléaire, avec des règles communes sans entraver l'innovation.",
+   "mesures": [
+    "attal-renaissance-155",
+    "attal-renaissance-202"
+   ]
+  },
+  {
+   "sujet": "ia-regulation",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Régulation renforcée",
+   "position": "Créer une autorité de sûreté de l'IA et un Centre d'Études de l'IA, porter un traité onusien et une agence internationale de l'IA (acté à Genève en juin 2027), une Déclaration des droits cognitifs (10 décembre 2028) et une allocation universelle de tokens.",
+   "mesures": [
+    "villepin-la-france-humaniste-043",
+    "villepin-la-france-humaniste-047",
+    "villepin-la-france-humaniste-102",
+    "villepin-la-france-humaniste-103"
+   ]
+  },
+  {
+   "sujet": "ia-droit-auteur",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Protection et rémunération des créateurs",
+   "position": "Label de transparence sur les œuvres générées par IA, rémunération des auteurs dont les œuvres ont servi à l'entraînement, fonds européen de la création alimenté par des prélèvements sur plateformes et moteurs d'IA, et taxation à l'acte des contenus culturels générés par IA.",
+   "mesures": [
+    "villepin-la-france-humaniste-113",
+    "villepin-la-france-humaniste-313",
+    "villepin-la-france-humaniste-314"
+   ]
+  },
+  {
+   "sujet": "ia-travail",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Négociation et droits des salariés face à l'IA",
+   "position": "Faire du déploiement des outils d'IA dans l'entreprise un objet de délibération collective.",
+   "mesures": [
+    "cazeneuve-la-convention-127"
+   ]
+  },
+  {
+   "sujet": "ia-travail",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Négociation et droits des salariés face à l'IA",
+   "position": "Instituer un dialogue social technologique périodique dans les CSE des entreprises de plus de 50 salariés exposées à l'IA, pour négocier transformations, reconversions et partage des gains de productivité ; allocation universelle de tokens imposée aux fournisseurs.",
+   "mesures": [
+    "villepin-la-france-humaniste-047",
+    "villepin-la-france-humaniste-184"
+   ]
+  },
+  {
+   "sujet": "ia-formation",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Formation de masse à l'IA",
+   "position": "Former massivement les enseignants au numérique, garantir l'égalité d'accès partout aux formations numériques de qualité et la formation tout au long de la vie face à la crainte du déclassement par l'IA.",
+   "mesures": [
+    "cazeneuve-la-convention-087",
+    "cazeneuve-la-convention-091",
+    "cazeneuve-la-convention-097"
+   ]
+  },
+  {
+   "sujet": "ia-formation",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Formation de masse à l'IA",
+   "position": "Démultiplier la formation de tous les fonctionnaires à l'IA dans une stratégie volontariste d'adoption, et viser 50 % de filles dans les nouvelles formations d'ingénieurs et du numérique d'ici 2035.",
+   "mesures": [
+    "villepin-la-france-humaniste-048",
+    "villepin-la-france-humaniste-250"
+   ]
+  },
+  {
+   "sujet": "ia-services-publics",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "IA sous conditions",
+   "position": "Priorité aux usages non marchands (hôpital, école, État), droit de recours à l'intelligence humaine opposable pour tout refus (« la machine instruit, l'homme tranche »), garanties appliquées dès aujourd'hui dans les services publics.",
+   "mesures": [
+    "cazeneuve-la-convention-124",
+    "cazeneuve-la-convention-126",
+    "cazeneuve-la-convention-129"
+   ]
+  },
+  {
+   "sujet": "ia-services-publics",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "IA pour améliorer le service",
+   "position": "Stratégie volontariste d'adoption de l'IA dans l'administration avec formation de tous les fonctionnaires, plan de simplification et personnalisation des démarches, et corps d'ingénieurs des systèmes.",
+   "mesures": [
+    "villepin-la-france-humaniste-046",
+    "villepin-la-france-humaniste-048",
+    "villepin-la-france-humaniste-065"
+   ]
+  },
+  {
+   "sujet": "ia-education",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "IA intégrée à l'école",
+   "position": "Bâtir un service public de l'intelligence artificielle éducative.",
+   "mesures": [
+    "cazeneuve-la-convention-088"
+   ]
+  },
+  {
+   "sujet": "ia-education",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "IA encadrée par paliers d'âge",
+   "position": "Exposition maîtrisée et graduée des enfants à l'IA selon les âges et usages, avec des temps-sanctuaires sans technologies consacrés au lien humain.",
+   "mesures": [
+    "villepin-la-france-humaniste-260"
+   ]
+  },
+  {
+   "sujet": "ecrans-mineurs",
+   "candidat": "attal-renaissance",
+   "valeur": "Réseaux sociaux interdits avant 15 ans",
+   "position": "Interdire les réseaux sociaux aux moins de 15 ans, soumettre cette interdiction à référendum après sa censure par le Conseil constitutionnel, et vérifier l'âge via des opérateurs tiers sécurisés sans accès de l'État ni des plateformes aux données d'identité.",
+   "mesures": [
+    "attal-renaissance-009",
+    "attal-renaissance-203",
+    "attal-renaissance-204"
+   ]
+  },
+  {
+   "sujet": "ecrans-mineurs",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Écrans et téléphone limités à l'école",
+   "position": "Interdiction effective des téléphones dans les établissements, interdiction du défilement infini, et exposition graduée des enfants à l'IA avec temps-sanctuaires sans technologies.",
+   "mesures": [
+    "villepin-la-france-humaniste-260",
+    "villepin-la-france-humaniste-261",
+    "villepin-la-france-humaniste-312"
+   ]
+  },
+  {
+   "sujet": "reg-plateformes",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Régulation renforcée des plateformes",
+   "position": "Étendre les pouvoirs de l'ARCOM jusqu'à la suspension de diffusion, consacrer la responsabilité d'éditeur des réseaux sociaux pour les contenus publics, et interdire les algorithmes de défilement infini.",
+   "mesures": [
+    "villepin-la-france-humaniste-031",
+    "villepin-la-france-humaniste-312"
+   ]
+  },
+  {
+   "sujet": "surveillance",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Encadrement des enregistrements dissimulés",
+   "position": "Interdire les dispositifs d'enregistrement dissimulés et garantir le droit à l'image, avec signalement visible de tout enregistrement en cours.",
+   "mesures": [
+    "villepin-la-france-humaniste-210"
+   ]
+  },
+  {
+   "sujet": "donnees-perso",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Protection renforcée des données",
+   "position": "Stocker les données des Français en Europe, sous loi européenne, hors de portée du droit d'une autre puissance.",
+   "mesures": [
+    "cazeneuve-la-convention-125"
+   ]
+  },
+  {
+   "sujet": "donnees-perso",
+   "candidat": "attal-renaissance",
+   "valeur": "Protection renforcée des données",
+   "position": "Vérifier l'âge des utilisateurs auprès d'opérateurs tiers sécurisés (France Identité, Docaposte, application européenne), sans accès de l'État ni des plateformes aux données d'identité ; messageries privées hors dispositif.",
+   "mesures": [
+    "attal-renaissance-204"
+   ]
+  },
+  {
+   "sujet": "donnees-perso",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Protection renforcée des données",
+   "position": "Interdire les dispositifs d'enregistrement dissimulés et garantir le droit à l'image des personnes privées avec signalement visible.",
+   "mesures": [
+    "villepin-la-france-humaniste-210"
+   ]
+  },
+  {
+   "sujet": "cyber",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Renforcer les moyens de cybersécurité",
+   "position": "Créer un corps des ingénieurs des systèmes chargé de la sécurisation de l'IA dans les administrations, et identifier les opérateurs d'intérêt vital agroalimentaires pour garantir leur résilience face aux cyberattaques.",
+   "mesures": [
+    "villepin-la-france-humaniste-065",
+    "villepin-la-france-humaniste-298"
+   ]
+  },
+  {
+   "sujet": "defense-numerique",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Montée en puissance technologique des armées",
+   "position": "Consolider les filières de défense : maîtrise des chaînes de valeur, innovations de rupture (IA, biotechnologies), sécurisation de la donnée souveraine, financement de champions européens et instrument discrétionnaire auprès de la DGA pour une filière drones.",
+   "mesures": [
+    "villepin-la-france-humaniste-053"
+   ]
+  },
+  {
+   "sujet": "datacenters",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Solidarité territoriale",
+   "position": "Créer un versement territorial rémunérant les résidents des communes d'accueil des grands équipements (énergie, calcul) par une baisse de facture ou des services gratuits.",
+   "mesures": [
+    "villepin-la-france-humaniste-325"
+   ]
+  },
+  {
+   "sujet": "ecologie-numerique",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Réduire l'impact écologique par la réglementation",
+   "position": "Obliger à la transparence sur les coûts énergétiques des tokens d'IA envers le consommateur, et proposer l'assujettissement des modèles d'IA étrangers au MACF après transparence sur leur consommation et contenu carbone.",
+   "mesures": [
+    "villepin-la-france-humaniste-044",
+    "villepin-la-france-humaniste-045"
+   ]
+  },
+  {
+   "sujet": "dematerialisation",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Maintien d'un accès humain et physique",
+   "position": "Aucun refus d'aide, de place ou de titre sans examen, explication et réponse d'un agent, dans un délai opposable : réexamen humain opposable de tout refus.",
+   "mesures": [
+    "cazeneuve-la-convention-126"
+   ]
+  },
+  {
+   "sujet": "dematerialisation",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Simplification par l'IA",
+   "position": "Lancer un plan de simplification et de personnalisation des démarches administratives grâce à l'IA.",
+   "mesures": [
+    "villepin-la-france-humaniste-046"
+   ]
+  },
+  {
+   "sujet": "sante-numerique",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Numérique et IA au service de la santé",
+   "position": "Accès rapide aux soignants via maisons de santé et recours accru aux téléconsultations, téléexpertise, plateformes et accompagnement IA, plus une plateforme numérique et téléphonique sur la santé féminine, maternelle et infantile.",
+   "mesures": [
+    "villepin-la-france-humaniste-136",
+    "villepin-la-france-humaniste-144"
+   ]
+  },
+  {
+   "sujet": "culture-numerique",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Financement par les plateformes",
+   "position": "Fonds européen de la création alimenté par des prélèvements sur plateformes, maisons de ventes et moteurs d'IA, taxation à l'acte des contenus culturels générés par IA, label des œuvres assistées par IA avec rémunération des auteurs, et Alliance francophone de l'IA et des langues.",
+   "mesures": [
+    "villepin-la-france-humaniste-113",
+    "villepin-la-france-humaniste-114",
+    "villepin-la-france-humaniste-313",
+    "villepin-la-france-humaniste-314"
+   ]
+  },
+  {
+   "sujet": "education-numerique",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Éducation à l'esprit critique et aux médias",
+   "position": "Enseigner l'éthique des données et l'esprit critique dès le collège, former massivement les enseignants au numérique et garantir l'égalité d'accès aux formations numériques de qualité.",
+   "mesures": [
+    "cazeneuve-la-convention-084",
+    "cazeneuve-la-convention-087",
+    "cazeneuve-la-convention-091"
+   ]
+  },
+  {
+   "sujet": "prestations-algos",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Réexamen humain des décisions",
+   "position": "Aucun refus d'aide, de place ou de titre sans examen, explication et réponse d'un agent dans un délai opposable : la machine instruit, l'homme tranche.",
+   "mesures": [
+    "cazeneuve-la-convention-126"
+   ]
+  },
+  {
+   "sujet": "europe-numerique",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Investissement européen commun",
+   "position": "Consortium européen de modèles frontières (1 milliard d'euros par membre, 400 milliards d'euros visés en cinq ans, emprunts européens) et DARPA européenne d'innovation duale.",
+   "mesures": [
+    "villepin-la-france-humaniste-041",
+    "villepin-la-france-humaniste-098"
+   ]
+  },
+  {
+   "sujet": "preference-souveraine",
+   "candidat": "attal-renaissance",
+   "valeur": "Préférence européenne dans la commande publique",
+   "position": "Préférence européenne dans les marchés publics et soutien aux acteurs souverains comme Mistral dans une stratégie globale de l'IA, et remplacement de la subvention par la commande publique, y compris sur les 200 milliards d'euros de France 2040.",
+   "mesures": [
+    "attal-renaissance-033",
+    "attal-renaissance-201"
+   ]
+  },
+  {
+   "sujet": "gouvernance-etat",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Pilotage présidentiel de l'IA",
+   "position": "Étendre le domaine réservé du Président à l'IA, placer un plan IA souveraine sous son autorité, créer une autorité de sûreté de l'IA et un Centre d'Études de l'IA, et un corps des ingénieurs des systèmes.",
+   "mesures": [
+    "villepin-la-france-humaniste-014",
+    "villepin-la-france-humaniste-043",
+    "villepin-la-france-humaniste-065",
+    "villepin-la-france-humaniste-237"
+   ]
+  },
+  {
+   "sujet": "justice-numerique",
+   "candidat": "attal-renaissance",
+   "valeur": "IA dans la justice",
+   "position": "Introduire l'IA à tous les étages du traitement judiciaire pour accélérer les délais, moderniser les outils des greffiers et magistrats, et atteindre le zéro papier dans toutes les juridictions.",
+   "mesures": [
+    "attal-renaissance-113",
+    "attal-renaissance-213"
+   ]
+  }
+ ]
+}

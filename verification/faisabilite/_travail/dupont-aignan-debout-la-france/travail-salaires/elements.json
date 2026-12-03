@@ -1,0 +1,81 @@
+{
+ "unite": "dupont-aignan-debout-la-france/travail-salaires",
+ "a_examiner": [
+  {
+   "ref": "travail-salaires/emplois",
+   "position": "Industrie manufacturière à 15 % du PIB en 10 ans, relocaliser 1 million d'emplois et en créer un autre ; exonérations de charges pour jeunes et chômeurs de longue durée ; 30 000 postes d'aides-soignants."
+  },
+  {
+   "ref": "travail-salaires/apprentissage-jeunes",
+   "position": "Doper l'apprentissage en valorisant les filières professionnelles, formation qualifiante intensive avec emploi à la clé pour les jeunes sans diplôme, allonger le VIE de 12 à 36 mois."
+  },
+  {
+   "ref": "travail-salaires/cotisations",
+   "position": "Exonérer de charges patronales le premier CDI d'un jeune de moins de 26 ans (3 mois), le CDI d'un chômeur de longue durée (2 ans) et l'embauche d'un travailleur handicapé (2 ans)."
+  },
+  {
+   "ref": "travail-salaires/formation",
+   "position": "Crédit d'études ou de formation pour les jeunes ayant quitté tôt l'école."
+  },
+  {
+   "ref": "travail-salaires/fp-salaires",
+   "position": "Professeurs : +20 % automatique et +20 % en contrepartie d'heures de soutien (8 Md€ par an) ; réindexer les traitements des fonctionnaires sur l'inflation ; revaloriser le métier d'aide à domicile."
+  },
+  {
+   "ref": "travail-salaires/smic",
+   "position": "Augmenter le SMIC à 1 600 € net (+98 € par mois) en compensant par une baisse proportionnelle des cotisations salariales, dégressive, pour 2,5 millions de salariés ; coût estimé à 3 Md€."
+  },
+  {
+   "ref": "travail-salaires/code-travail",
+   "position": "Permettre aux entreprises d'interdire dans leur règlement intérieur le port de signes religieux ostentatoires."
+  },
+  {
+   "ref": "travail-salaires/conges",
+   "position": "Congé parental optionnel paritaire de 360 jours avec près de 50 % du salaire pris en charge (plafond 3 000 € nets, 1,5 Md€) ; ou congé rémunéré à 75 % du SMIC sur trois ans (9 mois minimum par parent) ; droit à la formation après congé."
+  },
+  {
+   "ref": "travail-salaires/precarite",
+   "position": "Abroger la directive « travailleurs détachés »."
+  },
+  {
+   "ref": "travail-salaires/democratie-entreprise",
+   "position": "Favoriser la cogestion en réduisant l'IS des entreprises qui attribuent des sièges aux salariés avec voix délibérative."
+  },
+  {
+   "ref": "travail-salaires/immigration",
+   "position": "Conditionner l'immigration économique au taux de chômage : exceptionnelle quand il est élevé."
+  },
+  {
+   "ref": "travail-salaires/penibilite-retraite",
+   "position": "Rétablir la possibilité du cumul emploi-retraite entre 62 et 67 ans."
+  },
+  {
+   "ref": "travail-salaires/prix",
+   "position": "TVA à zéro sur une liste de 50 produits de première nécessité (3,5 Md€)."
+  },
+  {
+   "ref": "travail-salaires/indexation",
+   "position": "Réindexer sur l'inflation les pensions de retraite et les traitements des fonctionnaires."
+  },
+  {
+   "ref": "travail-salaires/egalite-fh",
+   "position": "Label « F-H » avec allègement de cotisations, score d'égalité salariale à poste égal remplaçant l'index, droit à la formation après congé maternité ou parental."
+  },
+  {
+   "ref": "travail-salaires/partage-valeur",
+   "position": "« Participation gaullienne » : baisse de 1 % d'IS par tranche d'actionnariat salarié supplémentaire (limite de 10 points) et label pour les entreprises associant leur personnel."
+  },
+  {
+   "ref": "travail-salaires/heures-sup",
+   "position": "Défiscaliser les heures supplémentaires au-delà de 1 607 h/an pour un temps plein, dans la limite de 300 h/an, avec net égal au brut (cotisations salariales)."
+  },
+  {
+   "ref": "travail-salaires/horaires",
+   "position": "Encourager deux jours de télétravail par semaine pour les parents d'enfants de moins de 3 ans et alléger les charges des entreprises favorisant des horaires compatibles avec la vie de famille."
+  },
+  {
+   "ref": "travail-salaires/handicap",
+   "position": "Exonérer de cotisations patronales pendant deux ans l'embauche d'un travailleur handicapé avec un taux d'incapacité supérieur à 50 %."
+  }
+ ]
+}

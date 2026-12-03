@@ -1,0 +1,14 @@
+Les deux éléments ont chacun une ligne de vérification, et la validation finale passe sans erreur.
+
+- **a011** (la réforme augmentera les compétences de tous les élèves) : verdict `invérifiable`. C'est une prévision sans source ni indicateur, et aucune évaluation de la réforme n'existe. Cette ligne vient de l'exécution précédente (`f01.jsonl`), que j'ai relue et validée.
+- **a023** (l'uniforme n'a pas convaincu et est coûteux) : verdict `approximatif`, dans `f03.jsonl`.
+  - L'évaluation de la DEPP (12 mai 2026) conclut à des effets limités sur les apprentissages et le comportement.
+  - Le coût est d'environ 200 € par trousseau. L'État a versé 1,6 M€ pour l'expérimentation 2024-2025, et une généralisation à environ 12 millions d'élèves coûterait 2,4 Md€.
+  - Le bilan reste mitigé : 75 % des directeurs d'école constatent un effet positif sur le sentiment d'appartenance, ce qui nuance « n'a pas convaincu ».
+  - Le PDF de la DEPP n'a pas pu être lu directement. Les chiffres viennent de l'article de la Banque des Territoires, et l'extrait que j'ai associé au PDF n'est qu'un titre (« tenue commune »), pas une phrase de la page.
+
+Les trois incohérences et omissions étaient déjà dans `f02.jsonl`, écrites par l'exécution précédente. Je les ai relues et gardées. Ce fichier précède donc `f03.jsonl` au lieu de venir en dernier, mais le validateur ne s'en plaint pas.
+
+TERMINÉ 2 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/collovati-le-peuple-francais/ecole: 2/2 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

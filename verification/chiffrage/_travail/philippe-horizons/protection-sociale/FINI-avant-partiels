@@ -1,0 +1,19 @@
+Les 4 mesures sont chiffrées dans `e01.jsonl`, et la validation finale passe sans erreur. Les montants sont des économies en Md€ par an, en régime de croisière.
+
+| Mesure | Fourchette | Méthode | Confiance |
+|---|---|---|---|
+| 092, chômage limité à 12 mois | 5 à 6 | Estimation indépendante : document interne de l'Unédic, cité par Public Sénat (mai 2024) | faible |
+| 093, RSA moins 30 % | 1,7 à 3,5 | Calcul à partir de la DREES (dépenses brutes de RSA de 11,5 Md€ en 2024) | faible |
+| 094, trois jours de carence | 0,29 | Estimation indépendante : chiffrage des inspections repris par LCP (oct. 2024), recoupé avec l'IPP | moyenne |
+| 095, contrôles des arrêts maladie | 0,03 à 0,05 | Calcul à partir de l'Assurance maladie (49 M€ de fraudes aux arrêts stoppées en 2025) | faible |
+
+Les points à garder en tête :
+- **092 :** l'Unédic chiffrait un scénario pour les moins de 53 ans, alors que le candidat vise les moins de 50 ans. J'ai donc retenu 5 plutôt que 4,5 en bas de fourchette, un ajustement que la source ne chiffre pas. Le chiffre ne tient pas compte d'un report vers l'ASS ou le RSA.
+- **093 :** le haut de la fourchette est 30 % de 11,5 Md€. Le bas est la moitié, une hypothèse de ma part, parce que les sortants du RSA gardent des droits comme la prime d'activité. Aucune source ne chiffre l'effet des moyens annoncés par le candidat.
+- **094 :** seule la fonction publique est comptée. Dans le privé, la carence de 3 jours de la Sécurité sociale existe déjà, et l'économie du maintien de salaire profiterait aux entreprises, hors finances publiques. Le chiffrage de 289 M€ date de 2024 et suppose une carence publique passée de 1 à 3 jours. L'estimation est « indépendante » parce que la source n'est pas officielle : le validateur a refusé « officielle » pour un article de LCP.
+- **095 :** la mesure est vague. J'ai supposé que les contrôles renforcés augmentent de 50 à 100 % les fraudes stoppées, sans compter le coût des contrôles supplémentaires.
+- **Sources non recopiées :** je n'ai pas pu lire le PDF de la Cour des comptes de mai 2024 ni la page de la CNAF, donc aucun chiffre n'en est repris.
+
+TERMINÉ 4 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/philippe-horizons/protection-sociale: 4/4 mesures chiffrées, 0 erreur(s)

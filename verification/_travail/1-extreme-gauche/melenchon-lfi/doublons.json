@@ -1,0 +1,18 @@
+{
+ "doublons": [
+  {
+   "ids": [
+    "107",
+    "226"
+   ],
+   "raison": "Même phrase : 40 % des cancers évitables en agissant sur l'environnement (documents santé/ruralité vs chapitre 4)."
+  },
+  {
+   "ids": [
+    "106",
+    "233"
+   ],
+   "raison": "Même affirmation : 80 % de la santé déterminée par l'environnement (106 ajoute seulement des précisions sur les études)."
+  }
+ ]
+}

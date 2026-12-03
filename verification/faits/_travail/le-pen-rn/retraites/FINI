@@ -1,0 +1,24 @@
+Les 7 éléments du thème « retraites » sont vérifiés et le validateur ne signale aucune erreur. Les fichiers sont `f01.jsonl` (7 éléments) et `f02.jsonl` (3 incohérences ou omissions).
+
+Verdicts :
+- **a038 (27 ans, 10 points d'écart avec l'Allemagne) : trompeur.** Le chiffre de 27 ans vient d'une déclaration de la ministre du Travail en 2016, sans source établie. Pour les 15-24 ans, l'écart d'emploi avec l'Allemagne est d'environ 16 points (50,8 % contre 34,5 % en décembre 2025).
+- **a039 (5 Md€ de pertes pour la réforme « Fillon ») : trompeur.** Le passage à 62 ans est la loi de 2010 (dite Woerth). Selon la commission des comptes de la sécurité sociale citée par le Sénat, elle a fait économiser 3,3 Md€ en 2014 et 4 Md€ en 2015 au régime général. Le texte du candidat ne retient que d'éventuels coûts.
+- **a040 (hausse des recettes de l'État) : invérifiable.** Aucun chiffrage de recettes n'existe. Le candidat estime lui-même le coût du dispositif à plus de 18 Md€ d'ici 2032.
+- **c009 (proposition de loi n° 1212) : approximatif.** Le texte existe et soutient bien les paramètres de la mesure, mais il ne contient aucun chiffrage.
+- **c010 (5 Md€ de pertes) : invérifiable.** Le montant n'apparaît dans aucune source consultée, et son signe est opposé aux estimations officielles.
+- **111 (réforme progressive, 1,5 Md€) : approximatif.** Les 1,5 Md€ correspondent à la première année seulement.
+- **204 (3,61 Md€ pour indexer les retraites) : exact.** Il correspond à l'estimation du Sénat sur le projet initial. D'après la presse, le gel a ensuite été abandonné et les pensions ont été revalorisées de 0,9 % en janvier 2026.
+
+Les trois incohérences ou omissions :
+1. Le livret annonce une hausse des recettes de l'État, alors que le candidat chiffre lui-même un coût de plus de 18 Md€ d'ici 2032.
+2. Le livret place la cible de 62 ans et 168 trimestres à une entrée à 25 ans. La proposition de loi qu'il cite l'atteint dès 23,5 ans pour la durée.
+3. Le coût de la réforme en régime de croisière et son financement par des taxes additionnelles ne figurent dans aucun chiffrage d'ensemble.
+
+Limites de la vérification :
+- **Taux d'emploi des jeunes :** la série annuelle Eurostat n'a pas pu être ouverte. J'ai utilisé Trading Economics, qui reprend les données Eurostat.
+- **Sources secondaires :** certains chiffres viennent de presse ou d'un site privé, sans source primaire consultée. C'est le cas du gel des pensions abandonné au Parlement, de la revalorisation de 0,9 % et du coût de 18 Md€.
+- **Contre-budget :** l'OCR du document est ambigu sur les lignes retraites. J'ai déduit l'attribution des montants (1,5 Md€ pour la réforme, 3,61 Md€ pour l'indexation) en rapprochant les libellés et les valeurs du tableau annexe, et en retrouvant le total de 5,6 Md€ de « justice sociale ».
+
+TERMINÉ 7 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/le-pen-rn/retraites: 7/7 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

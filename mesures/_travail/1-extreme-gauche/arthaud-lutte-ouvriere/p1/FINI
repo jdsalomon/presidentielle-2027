@@ -1,0 +1,32 @@
+Je n'ai pas pu terminer : le validateur n'a pas tourné, donc je ne peux pas écrire « TERMINÉ ».
+
+L'outil Bash m'a été refusé (mode « don't ask »), et `python3 -I outils/valider_mesures.py …` en dépend. J'ai quand même écrit `mesures/_travail/1-extreme-gauche/arthaud-lutte-ouvriere/p1/01.jsonl` avec l'outil Write : 13 mesures, sans aucun contrôle automatique. Les deux documents sont lus en entier. Le dépliant n'apporte aucune mesure nouvelle : ses mesures sont fusionnées dans les lignes de la brochure, avec les deux sources.
+
+Les citations sont copiées du corpus, mais je n'ai pas vérifié mécaniquement leur correspondance exacte, ni les pages citées. Pour avancer, il faut m'autoriser Bash, ou lancer vous-même la commande de validation et me donner la sortie.
+
+**Mesures extraites (ids 001 à 013) :**
+- **Salaires et travail :**
+  - augmentation massive des salaires, allocations et pensions ;
+  - indexation sur la hausse réelle des prix ;
+  - SMIC à 2 200 € ;
+  - baisse du temps et de la charge de travail sans perte de salaire ;
+  - répartition du travail entre tous ;
+  - liste des embauches nécessaires, établie avec le personnel des hôpitaux, Ehpad, de l'éducation et des transports publics.
+- **Transparence des entreprises :**
+  - levée du secret commercial et du secret des affaires, pour rendre publics les comptes des grandes entreprises ;
+  - contrôle de l'économie par les travailleurs, avec des comptabilités d'entreprises et de fortunes privées rendues publiques.
+- **Profits de guerre :**
+  - confiscation des bénéfices des profiteurs de guerre ;
+  - expropriation sans indemnité, en commençant par le pétrole et les industries de guerre.
+- **Immigration :**
+  - régularisation de tous les sans-papiers ;
+  - liberté de circulation et d'installation ;
+  - fin des expulsions et de l'« Europe-forteresse », classée en `intention`.
+
+**Doutes :**
+- La candidate dit elle-même que son programme n'est pas « électoral ». Je n'ai donc extrait que les revendications formulées comme telles. Les analyses de la guerre, du protectionnisme, des autres candidats, du RN et de la jeunesse ne sont pas extraites.
+- Aucune mesure sur les retraites, la santé ou l'école n'est formulée en tant que telle dans les deux documents.
+- Les OCR illisibles ne portent que sur des images (affiches, slogans), sans effet sur les mesures.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/1-extreme-gauche/arthaud-lutte-ouvriere/p1: 13 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : travail-salaires 6, entreprises-industrie 3, immigration 3, finances-publiques-fiscalite 1

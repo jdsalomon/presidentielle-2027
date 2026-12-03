@@ -1,0 +1,24 @@
+Les 6 éléments sont vérifiés et le validateur indique zéro erreur.
+
+| Réf. | Verdict | Point principal |
+|---|---|---|
+| a044 | approximatif | La Cour des comptes (2019) relève des surcoûts et pas d'économies d'échelle pour les régions fusionnées. Elle les chiffre à environ 50 M€, ce qui est loin d'une « fuite en avant ». Elle n'a pas mesuré la qualité des services. |
+| a072 | approximatif | Le 39 % correspond au second tour de 2022 à l'étranger (38,62 %). Le 75,5 % national ne correspond à aucun tour (73,69 % puis 71,99 %). Le 37 % contre 66 % correspond aux législatives de 2024 (36,55 % à l'étranger), pas à la dernière présidentielle. |
+| a149 | approximatif | Aucun référendum national depuis 2005, et Lisbonne a été ratifié par voie parlementaire. Le lien de cause avec le désaveu de 2005 est une interprétation. |
+| a150 | approximatif | Au niveau fédéral suisse, l'initiative populaire (100 000 signatures) porte sur la Constitution, pas sur les lois ordinaires. |
+| a151 | invérifiable | Aucune évaluation de l'effet d'un statut de l'élu sur le renouvellement des élus. |
+| 040 | surestime | Aucune estimation indépendante n'approche 10 Md€. Le CESE et les CESER représentent environ 0,1 Md€, et l'IFRAP chiffre à 5 Md€ un alignement des régions sur la moins dépensière. |
+
+J'ai relevé 3 incohérences ou omissions :
+- **Régions :** le livret de 2024 réemploie une partie des économies sur les régions pour les dotations aux communes. Les documents de 2026 comptent pourtant 10 Md€ d'économies nettes.
+- **Trajectoire du déficit et de la dette :** le titre « déficit à 3 % dès 2030 » ne correspond pas au tableau du cahier rouge (−2,9 % en 2030, puis −2,0 % en 2032). La dette y plafonne à 130 % en 2030, alors que le texte la dit en baisse à partir de 2030.
+- **Omission :** le coût du statut de l'élu et du RIC, comme les économies sur le nombre de parlementaires, n'apparaît dans aucun chiffrage.
+
+**Limites de la vérification :**
+- Les pages de la Cour des comptes ne se sont pas ouvertes (erreur de connexion). Pour a044, l'extrait vient de l'IFRAP, qui cite la Cour.
+- Le chiffre de 38,62 % (EasyExpat) et celui d'environ 66,7 % de participation nationale en 2024 viennent de résultats de recherche, pas de pages ouvertes.
+- Les estimations de Fipeco (2017) et de l'IFRAP sont anciennes ou émanent d'un think tank. Elles donnent un ordre de grandeur, pas un chiffrage officiel de la mesure.
+
+TERMINÉ 6 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/dupont-aignan-debout-la-france/institutions-democratie: 6/6 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

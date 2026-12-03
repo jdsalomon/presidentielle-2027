@@ -1,0 +1,37 @@
+{
+ "unite": "le-pen-rn/institutions-democratie",
+ "a_examiner": [
+  {
+   "ref": "institutions-democratie/ric",
+   "position": "Instaure dans la Constitution un RIC législatif."
+  },
+  {
+   "ref": "institutions-democratie/constitution-droits",
+   "position": "Supprime les dispositions dogmatiques de la Charte de l'environnement."
+  },
+  {
+   "ref": "institutions-democratie/reforme-ue",
+   "position": "Remplace la Commission européenne par un secrétariat général centré sur les règles du marché commun et la coopération entre pays volontaires."
+  },
+  {
+   "ref": "institutions-democratie/echelons",
+   "position": "Simplifie drastiquement le millefeuille territorial pour réduire la dépense et rendre du pouvoir aux élus de proximité."
+  },
+  {
+   "ref": "institutions-democratie/nominations",
+   "position": "Crée un Ministère d'État de la Mer et de l'Outre-mer."
+  },
+  {
+   "ref": "institutions-democratie/referendum-revision",
+   "position": "Réserve au peuple seul, par référendum, le pouvoir de modifier la Constitution."
+  },
+  {
+   "ref": "institutions-democratie/cese-ceser",
+   "position": "Supprime les CESER (0,04 Md€) et baisse le train de vie de l'État dont le CESE."
+  },
+  {
+   "ref": "institutions-democratie/avantages-sommet",
+   "position": "Baisse le train de vie de l'État (Élysée, AN, Sénat, CESE), 0,513 Md€ en 2026."
+  }
+ ]
+}

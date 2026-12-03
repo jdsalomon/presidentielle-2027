@@ -1,0 +1,37 @@
+{
+ "unite": "collovati-le-peuple-francais/territoires-ruralite",
+ "a_examiner": [
+  {
+   "ref": "territoires-ruralite/amenagement",
+   "position": "Recensement des citoyens dans chaque commune sur 2 mois pour mettre à plat le référentiel habitants et logements."
+  },
+  {
+   "ref": "territoires-ruralite/agri",
+   "position": "Pas d'importation de denrées produites sur le territoire."
+  },
+  {
+   "ref": "territoires-ruralite/ville",
+   "position": "Supprimer la politique de la ville (8 Md€)."
+  },
+  {
+   "ref": "territoires-ruralite/industrie",
+   "position": "Dresser l'état des lieux des secteurs économiques et industriels de chaque territoire pour les favoriser."
+  },
+  {
+   "ref": "territoires-ruralite/zan",
+   "position": "Pas ou peu de nouvelles constructions, plus de modification du PLU pour étendre les zones constructibles ; favoriser réhabilitation et rénovation."
+  },
+  {
+   "ref": "territoires-ruralite/sru",
+   "position": "Supprimer la loi SRU qui impose des contraintes budgétaires et sécuritaires aux communes."
+  },
+  {
+   "ref": "territoires-ruralite/logement",
+   "position": "Pas ou peu de nouvelles constructions, réhabilitation privilégiée et procédure simplifiée pour les maisons abandonnées (mise en demeure sous 3 mois puis acquisition communale)."
+  },
+  {
+   "ref": "territoires-ruralite/climat",
+   "position": "Plus d'arbres, moins de bitume et béton, et recours aux architectes (géothermie, toits blancs à la chaux)."
+  }
+ ]
+}

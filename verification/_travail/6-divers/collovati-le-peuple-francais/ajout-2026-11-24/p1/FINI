@@ -1,0 +1,13 @@
+TERMINÉ 3 affirmations, 1 chiffrage
+
+Le validateur ne signale aucune erreur. Presque tout le contenu de la page était déjà relevé. J'ai ajouté seulement ce qui était nouveau :
+- **a022** (constat) : le rachat des concessions d'autoroutes coûterait cher et n'apporterait pas de plus-value. Il justifie la mesure 140.
+- **a023** (constat) : l'uniforme à l'école n'a pas convaincu et coûte cher. Il justifie la mesure 137.
+- **a024** (prévision) : le non-remplacement des départs à la retraite dans la fonction publique rapporterait de 10 à 40 Mds, sur la base de 469 000 départs. Ce chiffre de 469 000 n'était relevé nulle part. Il se rattache à la mesure 107.
+- **b01** : le même chiffrage, 10 à 40 Mds, en économie pour la mesure 107, avec la base de 469 000 départs.
+
+Le candidat ne cite aucune source dans ces passages. J'ai donc laissé `source_citee` à `null` partout.
+
+Je n'ai pas relevé deux formules : « pas de concurrence déloyale » (néonicotinoïdes) et les « connotations de dépendance » des compagnons IA. Je les ai jugées trop proches de l'opinion pour être des affirmations vérifiables.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/6-divers/collovati-le-peuple-francais/ajout-2026-11-24/p1: 3 affirmations, 1 chiffrages, 0 erreur(s)

@@ -1,0 +1,15 @@
+{
+ "examinees": [
+  "zemmour-reconquete-003",
+  "zemmour-reconquete-004",
+  "zemmour-reconquete-005"
+ ],
+ "partiels": [
+  {
+   "ref": "zemmour-reconquete-003",
+   "couverture": "partielle",
+   "couvert": "Économie de 15 à 20 Md€ par an liée à la réservation des prestations sociales non contributives (RSA, APL, allocations familiales…) aux Français.",
+   "non_couvert": "Le périmètre exact des prestations incluses n'est pas détaillé, notamment les allocations familiales citées dans les priorités. Le chiffrage est une enveloppe globale sans ligne par prestation. Ce qui chevauche d'autres lignes (RSA limité à trois ans, AME, hébergement d'urgence, aide juridictionnelle) n'est pas séparé."
+  }
+ ]
+}

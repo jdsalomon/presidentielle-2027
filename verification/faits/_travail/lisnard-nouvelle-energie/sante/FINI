@@ -1,0 +1,28 @@
+Les 42 éléments sont vérifiés et le validateur ne signale aucune erreur. J'ai relevé 5 incohérences ou omissions.
+
+Les extraits de plusieurs sources viennent des résumés de recherche, pas de la page ouverte. Les PDF de la DREES (délai chez l'ophtalmologue) et de la Cour des comptes (personnel non soignant) n'ont pas pu être lus. Les extraits associés sont donc des titres, ou des phrases rapportées par la recherche.
+
+Principaux écarts :
+- **Temps administratif (a007) :** les médecins consacreraient 20 heures par semaine à l'administratif. La DREES donne 5,9 heures et une enquête déclarative environ 7 heures. Verdict : faux.
+- **43 %, 33 % et 45 % (a023) :** ces chiffres viennent du baromètre 2026 de France Assos Santé et concernent les pénuries de médicaments. Le livret les place après le paragraphe sur le renoncement aux soins. Verdict : trompeur.
+- **87 % du territoire (a003, a184) :** c'est une part de la superficie avec une définition large, alors que la DREES compte des personnes en zone sous-dotée. Verdict : trompeur.
+- **Autres éléments trompeurs :**
+  - a018 : les 189 jours chez l'ophtalmologue étaient le seuil atteint par 10 % des patients en 2016-2017.
+  - a107 : les laboratoires de biologie ont été regroupés, mais leurs sites sont toujours environ 4 700.
+  - a188 : les « 4 000 médicaments » sont en fait 4 925 signalements de ruptures.
+- **Chiffres confirmés :** 333 Md€ de dépenses de santé en 2024, 15,3 Md€ de déficit de la Sécurité sociale en 2024, 27 % de Français touchés par des pénuries de médicaments, et le déficit 2026 de 19,4 Md€ dont 13,8 Md€ pour la branche maladie. Le déficit 2025 de 23 Md€ est celui du PLFSS initial. Un document du Sénat sur le PLFSS 2027 cite 21,6 Md€, que je n'ai pas vérifié à la source.
+
+Les incohérences portent sur :
+- les 60 000 jeunes (livret) et les 90 000 (page santé) ;
+- les trois définitions du 87 % ;
+- les 9,5 pour 100 000 habitants, décrits comme « diplômés » dans un document et comme « médecins formés » dans l'autre ;
+- le mélange des chiffres sur le renoncement aux soins et sur les pénuries de médicaments ;
+- une omission : les 200 Md€ d'économies annoncés ne comportent aucun détail pour la santé.
+
+Neuf éléments sont invérifiables, faute de donnée fiable : a002, a009, a010, a014, a016, a105, a119, a133 et a144. Il faut y ajouter a186 et c001, aussi invérifiables.
+
+Fichiers dans `verification/faits/_travail/lisnard-nouvelle-energie/sante/` : `f01.jsonl` à `f05.jsonl`.
+
+TERMINÉ 42 éléments vérifiés, 5 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/lisnard-nouvelle-energie/sante: 42/42 éléments vérifiés, 5 incohérence(s), 0 erreur(s)

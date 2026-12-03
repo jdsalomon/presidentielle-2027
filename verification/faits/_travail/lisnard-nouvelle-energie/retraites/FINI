@@ -1,0 +1,21 @@
+Les 8 éléments sont vérifiés et le validateur donne zéro erreur. Les lignes sont dans `f01.jsonl` (les 8 éléments) et `f02.jsonl` (les incohérences et omissions).
+
+Plusieurs extraits sont des phrases tirées des résultats de recherche, faute de page lisible. Les PDF de la DREES, de la Cour des comptes et du COR sont illisibles par WebFetch, et la page de l'OCDE a renvoyé une erreur 403. J'ai donc recopié l'extrait OCDE (a236) et celui de la Cour des comptes (a239) depuis les résultats de recherche. L'extrait COR de a237 vient d'une synthèse de la CFDT, pas du COR. Pour a239, le chiffre DREES de 370 Md€ (pensions 2023) est mentionné dans `realite` mais n'a pas d'extrait source.
+
+Verdicts :
+- **a122 (réversion, 89 ans) :** invérifiable. C'est un cas individuel, et Info Retraite ne cite pas le non-remariage comme condition au régime général.
+- **a128 (devis, dix mois) :** invérifiable. Je n'ai trouvé aucune statistique officielle de délai.
+- **a236 (« tous les autres pays » à 65 ans au moins) :** faux. L'âge normal moyen de l'OCDE en 2024 est de 64,7 ans pour les hommes et 63,9 ans pour les femmes. Plusieurs pays de l'UE ont un âge légal inférieur à 65 ans (Pologne 60 ans pour les femmes, Grèce 62 ans).
+- **a237 (sans 65 ans, pensions baissées) :** approximatif. Le déficit existe et se creuse selon le COR, mais baisser les pensions n'est pas la seule option.
+- **a238 (propriétaires +20 à 30 %) :** invérifiable. L'Insee donne +14,8 % de niveau de vie médian avec les loyers imputés (2018), pour l'ensemble des ménages. Je n'ai trouvé aucun écart propriétaires/locataires.
+- **a239 (116 Md€ = 40 % des retraites) :** approximatif. 116 Md€ font environ 31 % de 370 Md€, et le programme ne précise pas la base du pourcentage.
+- **a240 et c018 (revenus supérieurs avec la capitalisation) :** invérifiables, source `introuvable`. Le candidat cite « toutes les études » sans en nommer aucune.
+
+Dans `f02.jsonl`, j'ai relevé 3 points :
+- **Incohérence sur a239 :** la base du 40 % ne correspond pas au total des pensions.
+- **Omission :** le coût de transition vers la capitalisation n'apparaît pas, et les 200 Md€ d'économies ne sont pas détaillés.
+- **Incohérence entre a237 et a240 :** le programme annonce à la fois des pensions qui baissent sans 65 ans et des revenus « garantis » supérieurs avec la capitalisation.
+
+TERMINÉ 8 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/lisnard-nouvelle-energie/retraites: 8/8 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

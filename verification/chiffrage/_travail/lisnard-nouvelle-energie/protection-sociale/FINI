@@ -1,0 +1,13 @@
+J'ai chiffré la mesure à 3 à 8 Md€ de dépense en plus par an, avec une confiance faible. Le validateur ne signale aucune erreur.
+
+- **Bas (3 Md€)** : RSA seul. La DREES (dossier n°92, février 2022, repris par la Banque des Territoires) estime les sommes non versées à 750 M€ par trimestre, soit environ 3 Md€ par an. Je n'ai pas pu lire le PDF de la DREES, car il n'avait pas de texte extractible. L'extrait vient donc de l'article de la Banque des Territoires.
+- **Haut (8 Md€)** : RSA plus prime d'activité. La DREES (juillet 2026) place le non-recours à la prime d'activité entre 48 % et 52 %. Le manque à gagner d'environ 5 Md€ par an (1,3 Md€ par trimestre) vient de la presse. Je ne l'ai pas retrouvé dans une source officielle, et c'est ce qui limite la confiance.
+- **Ce qui n'est pas compté** : les petites bourses, les suppléments familiaux, la complémentaire santé solidaire, les aides au logement et le minimum vieillesse, faute de montants sourcés. Le coût réel serait donc plus élevé.
+- **Plafond** : un versement automatique ne ferait probablement pas disparaître tout le non-recours. La fourchette est donc plutôt un plafond pour les deux prestations retenues.
+- **Doublon avec les chiffrages du candidat** : aucun de ses chiffrages ne recouvre cette mesure.
+
+Le fichier est `verification/chiffrage/_travail/lisnard-nouvelle-energie/protection-sociale/e01.jsonl`.
+
+TERMINÉ 1 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/lisnard-nouvelle-energie/protection-sociale: 1/1 mesures chiffrées, 0 erreur(s)

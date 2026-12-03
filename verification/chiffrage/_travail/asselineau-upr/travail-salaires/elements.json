@@ -1,0 +1,17 @@
+{
+ "unite": "asselineau-upr/travail-salaires",
+ "a_chiffrer": [
+  {
+   "ref": "asselineau-upr-002",
+   "texte": "[asselineau-upr-002] Augmenter le SMIC brut de 24 % sur le quinquennat — Soit une moyenne de +4,8 % par an cumulés sur 5 ans ; l'augmentation doit entraîner mécaniquement celle des salaires du secteur privé. | chiffres donnés : 24 % du SMIC brut (cible) ; 4,8 % par an (taux) | échéance : sur le quinquennat | incidence estimée : depense | où : corpus/6-divers/asselineau-upr/programme-2022-REFERENCE-pas-2027.md, p. 5 (https://upr.fr/post-img/uploads/2022/10/20220215_Programme-presi-leg-2022.pdf) | document ANTÉRIEUR à la campagne 2027"
+  },
+  {
+   "ref": "asselineau-upr-004",
+   "texte": "[asselineau-upr-004] Relancer et approfondir les dispositifs incitatifs de participation des salariés au capital des entreprises — Afin d'accroître la part de rémunération complémentaire des salariés sous forme de participation au capital. | incidence estimée : baisse-recettes | où : corpus/6-divers/asselineau-upr/programme-2022-REFERENCE-pas-2027.md, p. 5 (https://upr.fr/post-img/uploads/2022/10/20220215_Programme-presi-leg-2022.pdf) | document ANTÉRIEUR à la campagne 2027"
+  },
+  {
+   "ref": "asselineau-upr-011",
+   "texte": "[asselineau-upr-011] Accorder un abattement supplémentaire de 5 % de charges aux entreprises scrupuleusement respectueuses de l'égalité des salaires hommes-femmes — À postes égaux et carrières égales, quelle que soit la taille de l'entreprise. | chiffres donnés : 5 % de charges (taux) | incidence estimée : baisse-recettes | où : corpus/6-divers/asselineau-upr/programme-2022-REFERENCE-pas-2027.md, p. 6 (https://upr.fr/post-img/uploads/2022/10/20220215_Programme-presi-leg-2022.pdf) | document ANTÉRIEUR à la campagne 2027"
+  }
+ ]
+}

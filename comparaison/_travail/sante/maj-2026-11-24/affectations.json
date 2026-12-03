@@ -1,0 +1,300 @@
+{
+ "nouveaux_sujets": [
+  {
+   "slug": "parcours-maladies-chroniques",
+   "question": "Quelle organisation du parcours de soins coordonné et de l'accompagnement personnalisé des patients atteints de maladies chroniques ou d'ALD (parcours, référent personnel, coordination ville-hôpital) ?",
+   "description": "Coordination des soins, parcours pour les maladies chroniques et référent personnel pour les patients en ALD ou à besoins spécifiques."
+  }
+ ],
+ "affectations": [
+  {
+   "id": "cazeneuve-la-convention-014",
+   "sujets": [
+    "personnels-soignants"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-015",
+   "sujets": [
+    "sante-mentale",
+    "sante-scolaire-jeunes"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-016",
+   "sujets": [
+    "sante-mentale",
+    "sante-scolaire-jeunes"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-017",
+   "sujets": [
+    "dependance-ehpad"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-124",
+   "sujets": [
+    "numerique-ia-donnees"
+   ]
+  },
+  {
+   "id": "collovati-le-peuple-francais-139",
+   "sujets": [
+    "formation-medecins",
+    "deserts-medicaux"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-075",
+   "sujets": [
+    "violences-enfance",
+    "sante-femmes-reproductive"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-136",
+   "sujets": [
+    "deserts-medicaux",
+    "acces-delais-urgences",
+    "numerique-ia-donnees"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-137",
+   "sujets": [
+    "acces-delais-urgences"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-138",
+   "sujets": [
+    "parcours-maladies-chroniques"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-139",
+   "sujets": [
+    "prevention"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-140",
+   "sujets": [
+    "prevention",
+    "tabac-alcool",
+    "sante-mentale",
+    "chaleur-climat"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-141",
+   "sujets": [
+    "alimentation"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-142",
+   "sujets": [
+    "prevention",
+    "sante-scolaire-jeunes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-143",
+   "sujets": [
+    "couverture-remboursement"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-144",
+   "sujets": [
+    "sante-femmes-reproductive"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-145",
+   "sujets": [
+    "financement-hopital",
+    "economies-assurance-maladie"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-146",
+   "sujets": [
+    "financement-hopital"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-147",
+   "sujets": [
+    "financement-hopital"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-148",
+   "sujets": [
+    "secteur-prive-financiarisation",
+    "financement-hopital"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-149",
+   "sujets": [
+    "parcours-maladies-chroniques",
+    "dependance-ehpad",
+    "handicap"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-161",
+   "sujets": [
+    "violences-enfance",
+    "sante-femmes-reproductive",
+    "sante-mentale"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-164",
+   "sujets": [
+    "violences-enfance",
+    "sante-mentale"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-166",
+   "sujets": [
+    "sante-mentale",
+    "sante-scolaire-jeunes",
+    "prevention"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-168",
+   "sujets": [
+    "prevention",
+    "sante-mentale"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-172",
+   "sujets": [
+    "prevention",
+    "dependance-ehpad"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-173",
+   "sujets": [
+    "dependance-ehpad",
+    "fin-de-vie"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-174",
+   "sujets": [
+    "fin-de-vie"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-180",
+   "sujets": [
+    "sante-travail"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-181",
+   "sujets": [
+    "sante-travail"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-189",
+   "sujets": []
+  },
+  {
+   "id": "villepin-la-france-humaniste-194",
+   "sujets": []
+  },
+  {
+   "id": "villepin-la-france-humaniste-204",
+   "sujets": [
+    "prevention",
+    "sante-scolaire-jeunes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-206",
+   "sujets": [
+    "prevention",
+    "couverture-remboursement"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-213",
+   "sujets": [
+    "sante-mentale",
+    "sante-scolaire-jeunes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-215",
+   "sujets": [
+    "sante-travail"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-218",
+   "sujets": [
+    "violences-enfance"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-222",
+   "sujets": [
+    "sante-scolaire-jeunes"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-226",
+   "sujets": [
+    "sante-femmes-reproductive",
+    "prevention"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-227",
+   "sujets": [
+    "alimentation",
+    "sante-scolaire-jeunes",
+    "prevention"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-228",
+   "sujets": [
+    "hopital-capacites"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-248",
+   "sujets": [
+    "violences-enfance",
+    "sante-femmes-reproductive"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-288",
+   "sujets": [
+    "chaleur-climat"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-289",
+   "sujets": [
+    "sante-environnement"
+   ]
+  }
+ ]
+}

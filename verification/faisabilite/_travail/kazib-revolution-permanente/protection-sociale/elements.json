@@ -1,0 +1,49 @@
+{
+ "unite": "kazib-revolution-permanente/protection-sociale",
+ "a_examiner": [
+  {
+   "ref": "protection-sociale/remboursement-soins",
+   "position": "Sécu universelle avec remboursement intégral financée par les cotisations patronales, nationalisation des mutuelles et intégration à la Sécu."
+  },
+  {
+   "ref": "protection-sociale/assurance-chomage",
+   "position": "S'oppose à toute réduction des prestations chômage et à la réforme de l'assurance-chômage du gouvernement."
+  },
+  {
+   "ref": "protection-sociale/financement-secu",
+   "position": "Sécu universelle gratuite financée intégralement par les cotisations patronales, gérée par professionnels et usagers."
+  },
+  {
+   "ref": "protection-sociale/logement-aides",
+   "position": "Gel ou remise des loyers et des factures d'eau, gaz, électricité pour les plus précaires."
+  },
+  {
+   "ref": "protection-sociale/minima-sociaux",
+   "position": "Allocation universelle à hauteur du SMIC pour ceux sans revenus ou avec de fortes pertes ; ne plus décompter les périodes de minima sociaux des annuités de retraite."
+  },
+  {
+   "ref": "protection-sociale/energie-eau",
+   "position": "Gel ou remise des loyers et des factures d'eau, gaz et électricité pour les plus précaires."
+  },
+  {
+   "ref": "protection-sociale/indexation",
+   "position": "Indexation des salaires sur l'inflation et revalorisation de toutes les allocations."
+  },
+  {
+   "ref": "protection-sociale/minimum-vieillesse",
+   "position": "Minimum vieillesse ou pensions au moins au niveau du SMIC, quel que soit le nombre de trimestres."
+  },
+  {
+   "ref": "protection-sociale/salaires",
+   "position": "Indexation des salaires sur l'inflation."
+  },
+  {
+   "ref": "protection-sociale/services-essentiels",
+   "position": "Gratuité de tous les transports, du téléphone et d'internet ; gel des tarifs des services publics ou gratuité pour les familles modestes."
+  },
+  {
+   "ref": "protection-sociale/banque-dette",
+   "position": "Échelonnement des crédits, annulation pour les plus démunis et suppression des frais bancaires."
+  }
+ ]
+}

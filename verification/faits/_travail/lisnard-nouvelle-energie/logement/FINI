@@ -1,0 +1,22 @@
+Les 14 éléments du thème « logement » sont vérifiés. Le validateur passe sans erreur sur `f01.jsonl` (10 éléments), `f02.jsonl` (4 éléments) et `f03.jsonl` (1 omission).
+
+Verdicts :
+- **Faux (1)** : a111. Le seuil d'architecte est de 150 m² de surface de plancher (service-public.gouv.fr). Une maison de 120 m² avec un garage de 20 m² fait 140 m².
+- **Exact (1)** : a230. L'ANCOLS (mars 2024) compte 70 % des ménages de France métropolitaine théoriquement éligibles au logement social, soit plus des deux tiers.
+- **Approximatif (4)** :
+  - a092 (ZAN) : le Sénat note un renchérissement du foncier et un « choc réglementaire », mais aucune donnée ne montre une construction « paralysée ».
+  - a093 (55 000 ha) : le chiffre vient d'une estimation de 2022 de Frey et de la Banque des Territoires, limitée aux 21 plus grandes aires urbaines.
+  - a098 (taxe sur les logements vacants) : l'exonération pour travaux existe, mais seulement pour des travaux lourds et sur justificatifs.
+  - a232 (SRU) : le Sénat confirme plus de logements sociaux et pas de progrès de la mixité, mais pas le « au contraire ».
+- **Invérifiable (8)** :
+  - a089 : le seul « 453 000 » trouvé est un article de presse sur les logements encore classés G, pas sur des logements retirés.
+  - a091 (ABF et double vitrage), a094 (préemption préfectorale) et a231 (SRU et foncier) : aucune source officielle ne permet de trancher.
+  - a112, a115, a126 et a131 : ce sont des anecdotes non identifiées.
+
+J'ai ajouté une omission : les 200 Md€ d'économies annoncés (a252) ne détaillent pas les mesures du logement, comme les 55 000 ha (a093), la SRU ou le ZAN. Aucune autre incohérence chiffrée n'est apparue.
+
+Deux limites : plusieurs pages officielles (impots.gouv.fr, economie.gouv.fr, Légifrance) n'étaient pas accessibles, et j'ai donc utilisé service-public.gouv.fr. Je n'ai pas pu lire le texte de l'article R.431-2 du code de l'urbanisme. Le verdict « faux » de a111 repose sur la page service-public, en supposant qu'un garage séparé n'entre pas dans le calcul du seuil, ce que j'ai écrit dans l'explication.
+
+TERMINÉ 14 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/lisnard-nouvelle-energie/logement: 14/14 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

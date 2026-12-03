@@ -1,0 +1,15 @@
+J'ai vérifié l'élément `polony-nous-sommes-la-france-a011`. Le verdict est `approximatif`, et le validateur ne signale aucune erreur.
+
+- **Affirmation :** « La violence et les trafics empoisonnent des quartiers entiers. » Le candidat ne cite aucune source.
+- **Ce que disent les données :** le ministère de l'Intérieur compte 110 morts et 341 blessés en 2024 dans des violences liées au narcotrafic. Les infractions de trafic de stupéfiants progressent de 8 % en 2025.
+- **Pourquoi `approximatif` :** le constat va dans le bon sens, mais aucun indicateur ne mesure ce qu'est un « quartier entier ». Les victimes du narcotrafic ont baissé en 2024, et les homicides sont stables en 2025.
+- **Limites des sources :**
+  - La page du ministère a renvoyé une erreur 403 et le PDF du SSMSI n'était pas lisible. Seul le chiffre 2024 a été relu, sur une page de presse qui reprend le ministère (ICI, ex-France Bleu).
+  - Les chiffres 2025 (trafic +8 %, 975 homicides) viennent des résultats de recherche. Ils n'ont pas pu être confirmés sur la page ou le PDF eux-mêmes.
+- **Incohérences et omissions :** je n'en ai trouvé aucune pour cet élément. Je n'ai pas créé de fichier dédié pour elles, et la validation finale passe sans.
+
+Le fichier est `verification/faits/_travail/polony-nous-sommes-la-france/securite-justice/f01.jsonl`.
+
+TERMINÉ 1 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/polony-nous-sommes-la-france/securite-justice: 1/1 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

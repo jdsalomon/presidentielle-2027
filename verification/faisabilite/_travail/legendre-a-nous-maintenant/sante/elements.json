@@ -1,0 +1,33 @@
+{
+ "unite": "legendre-a-nous-maintenant/sante",
+ "a_examiner": [
+  {
+   "ref": "sante/couverture-remboursement",
+   "position": "Réduit les remboursements pour les actes médicaux et les médicaments."
+  },
+  {
+   "ref": "sante/prevention",
+   "position": "Met au programme scolaire l'alimentation saine, la lutte contre les addictions (malbouffe, écrans) et le respect de la nature."
+  },
+  {
+   "ref": "sante/sante-mentale",
+   "position": "Numéro de téléphone d'urgence pour les petits agriculteurs, avec suivi immédiat des appels."
+  },
+  {
+   "ref": "sante/alimentation",
+   "position": "Met au programme scolaire l'apprentissage d'une alimentation saine."
+  },
+  {
+   "ref": "sante/souverainete-medicaments",
+   "position": "Rétablit l'autonomie et la souveraineté sur médicaments, masques et vaccins."
+  },
+  {
+   "ref": "sante/arrets-maladie",
+   "position": "Analyse la hausse de 30 % des arrêts maladie sur dix ans et sanctionne les abus ; le Peuple décidera par référendum."
+  },
+  {
+   "ref": "sante/economies-assurance-maladie",
+   "position": "Réduit les remboursements pour les actes médicaux et les médicaments."
+  }
+ ]
+}

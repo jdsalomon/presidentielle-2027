@@ -1,0 +1,45 @@
+{
+ "unite": "dupont-aignan-debout-la-france/transports",
+ "a_chiffrer": [
+  {
+   "ref": "dupont-aignan-debout-la-france-052",
+   "texte": "[dupont-aignan-debout-la-france-052] Remplacer les trains diesel de la SNCF par des trains Alstom à hydrogène pour développer la filière hydrogène (fabriqué à partir d’électricité) en France | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/2026-11-livret-economie.md, p. 5 (https://www.dupontaignan.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/2026-11-programme-et-plan-de-financement-economique.md, p. 5 (https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-124",
+   "texte": "[dupont-aignan-debout-la-france-124] Maintenir et rénover le réseau ferroviaire traditionnel qui irrigue l’ensemble des territoires | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2024-equilibre-du-territoire.md, p. 6 (https://www.debout-la-france.fr/wp-content/uploads/2025/01/Equilibre-du-territoire-2024_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-320",
+   "texte": "[dupont-aignan-debout-la-france-320] Financer la moitié du coût du permis de conduire en échange d’un travail d’intérêt général dans une collectivité, comme à Yerres (Essonne) | chiffres donnés : la moitié du coût du permis de conduire (cible) | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2026-01-automobilistes-motards.md, p. 2 (https://www.debout-la-france.fr/wp-content/uploads/2026/01/Automobilistes-et-motards-2026_01-02_Livret.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/livrets/2026-01-automobilistes-motards.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2026/01/Automobilistes-et-motards-2026_01-02_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-323",
+   "texte": "[dupont-aignan-debout-la-france-323] Supprimer le permis à points, tout en luttant contre les vrais chauffards qui roulent sans permis avec des sanctions pénales fortes — Comme en Belgique ou en Suède. | incidence estimée : baisse-recettes | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2026-01-automobilistes-motards.md, p. 2 (https://www.debout-la-france.fr/wp-content/uploads/2026/01/Automobilistes-et-motards-2026_01-02_Livret.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/livrets/2026-01-automobilistes-motards.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2026/01/Automobilistes-et-motards-2026_01-02_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-328",
+   "texte": "[dupont-aignan-debout-la-france-328] Rendre gratuites les autoroutes autour de l’Île-de-France (et favoriser ainsi son contournement) afin de limiter le trafic des poids lourds qui saturent le réseau routier francilien | incidence estimée : baisse-recettes | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2026-01-automobilistes-motards.md, p. 3 (https://www.debout-la-france.fr/wp-content/uploads/2026/01/Automobilistes-et-motards-2026_01-02_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-330",
+   "texte": "[dupont-aignan-debout-la-france-330] Réaliser les aménagements nécessaires sur les réseaux routiers et combler notamment les nids-de-poule, extrêmement dangereux pour les motards | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2026-01-automobilistes-motards.md, p. 3 (https://www.debout-la-france.fr/wp-content/uploads/2026/01/Automobilistes-et-motards-2026_01-02_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-331",
+   "texte": "[dupont-aignan-debout-la-france-331] Développer le transport par voie ferrée (ferroutage) pour réduire le trafic des camions et réduire la pollution | incidence estimée : depense | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2026-01-automobilistes-motards.md, p. 3 (https://www.debout-la-france.fr/wp-content/uploads/2026/01/Automobilistes-et-motards-2026_01-02_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-334",
+   "texte": "[dupont-aignan-debout-la-france-334] Supprimer la taxe sur les véhicules de société produits en France | incidence estimée : baisse-recettes | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2026-01-automobilistes-motards.md, p. 3 (https://www.debout-la-france.fr/wp-content/uploads/2026/01/Automobilistes-et-motards-2026_01-02_Livret.pdf) ; corpus/4-droite/dupont-aignan-debout-la-france/livrets/2026-01-automobilistes-motards.md, p. 4 (https://www.debout-la-france.fr/wp-content/uploads/2026/01/Automobilistes-et-motards-2026_01-02_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-335",
+   "texte": "[dupont-aignan-debout-la-france-335] Mettre en place des droits de douane élevés pour les importations de véhicules extra-européens, comme l’ont fait les États-Unis pour défendre leur marché | incidence estimée : hausse-recettes | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2026-01-automobilistes-motards.md, p. 3 (https://www.debout-la-france.fr/wp-content/uploads/2026/01/Automobilistes-et-motards-2026_01-02_Livret.pdf)"
+  },
+  {
+   "ref": "dupont-aignan-debout-la-france-322",
+   "texte": "[dupont-aignan-debout-la-france-322] Supprimer les péages à horizon 2030 et financer l’entretien du réseau autoroutier par une taxe sur les camions étrangers l’empruntant | échéance : à horizon 2030 | incidence estimée : baisse-recettes | où : corpus/4-droite/dupont-aignan-debout-la-france/livrets/2026-01-automobilistes-motards.md, p. 2 (https://www.debout-la-france.fr/wp-content/uploads/2026/01/Automobilistes-et-motards-2026_01-02_Livret.pdf) | CHIFFRAGE PARTIEL du candidat : Le chiffrage rattaché ne porte que sur les bénéfices des sociétés d'autoroutes (4 milliards d'euros par an), cités à l'appui de la renationalisation sans indemnité. — À CHIFFRER ICI, SEULEMENT CETTE PARTIE : Le coût de la suppression des péages à horizon 2030 (recettes de péage perdues), le coût d'entretien du réseau autoroutier à financer, et le rendement attendu de la taxe sur les camions étrangers (qui n'a pas de montant) ne sont pas chiffrés."
+  }
+ ]
+}

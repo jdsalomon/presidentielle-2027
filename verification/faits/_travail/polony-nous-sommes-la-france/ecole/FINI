@@ -1,0 +1,15 @@
+Je viens de finir : le validateur final passe à zéro erreur. Je n'ai pas ajouté de dernier fichier d'incohérences, parce que je n'en ai trouvé aucune avec un seul élément.
+
+**Élément a009, « L'école ne tient plus sa promesse d'émancipation » : `approximatif`.**
+- **Pour l'affirmation :** à 15 ans, l'écart de score en mathématiques entre élèves très favorisés et très défavorisés est de 113 points en France, selon PISA 2022 repris par l'Observatoire des inégalités. C'est le plus élevé des pays comparés. L'Insee classe la France parmi les pays de l'OCDE aux inégalités les plus prononcées à cet âge.
+- **Contre l'affirmation :** l'Insee place les inégalités d'obtention d'un diplôme du supérieur dans la moyenne de l'OCDE.
+- **Ce que je n'ai pas pu établir :** une dégradation (« ne tient plus »). Je n'ai pas de comparaison avec une date antérieure.
+- **Source officielle OCDE :** sa page était bloquée (403). Je me suis appuyé sur l'Insee et sur l'Observatoire des inégalités, qui reprend les chiffres de PISA 2022.
+
+Le candidat ne cite aucune source (`source_candidat: absente`).
+
+La ligne est dans `verification/faits/_travail/polony-nous-sommes-la-france/ecole/f01.jsonl`.
+
+TERMINÉ 1 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/polony-nous-sommes-la-france/ecole: 1/1 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

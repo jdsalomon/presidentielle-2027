@@ -1,0 +1,14 @@
+TERMINÉ 11 affirmations, 1 chiffrage
+
+- **Aucune source citée.** Les trois documents sont des pages web de programme. Ils ne citent ni étude, ni rapport, ni institution. Tous les `source_citee` valent donc `null`.
+- **Peu de chiffrages.** Le seul relevé est le livret universel abondé par les droits de succession. Il est rattaché aux mesures 011 et 070. Les autres chiffres des documents (200 Md€, −15 %, 500 000 logements, etc.) figurent déjà dans les mesures. Aucun coût, aucune économie et aucune recette n'est donné.
+- **Pas de `budget-global`.** Aucun chiffrage d'ensemble du programme n'apparaît dans les documents.
+- **Affirmations.**
+  - Trois sont des prévisions chiffrées sur ses propres mesures : +200 € nets par mois, −15 % sur la facture d'électricité, ×2 la croissance potentielle.
+  - Une quatrième est une prévision sans chiffre (l'impôt sur le patrimoine « frappe la rente qui dort »).
+  - Les sept autres sont des constats, dont les actifs publics de 1 200 à 1 500 Md€.
+- **Cibles non relevées.** Je n'ai pas relevé les cibles affichées en gros chiffres (0 accident mortel en 2032, 1/3 des sièges, −1/3 de mortalité infantile, etc.). Ce sont des objectifs de mesures, pas des énoncés factuels.
+- **Chroniques non lues.** `projet-france-2027.md` n'est qu'une page d'accueil avec des extraits de chroniques. Je n'y ai relevé que les phrases visibles, et les chroniques complètes ne sont pas dans le corpus.
+- **Pas de vérification dans le fichier des mesures.** Ma commande Bash de lecture du `document_statut` a été refusée. J'ai donc mis `programme-2027` sans l'avoir vérifié dans `mesures/`. Le nom des fichiers ne contient pas `REFERENCE-pas-2027`, ce qui justifie ce choix.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/6-divers/villepin-la-france-humaniste-NON-DECLARE/p1: 11 affirmations, 1 chiffrages, 0 erreur(s)

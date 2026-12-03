@@ -1,0 +1,21 @@
+Les 7 éléments sont vérifiés dans `f01.jsonl`. La validation finale passe sans erreur. Je n'ai trouvé aucune incohérence ni omission dans cette unité, donc je n'ai pas créé de fichier pour elles.
+
+| Réf. | Verdict | Point clé |
+|---|---|---|
+| a056 | approximatif | Le retrait d'une brigade en Roumanie en octobre 2025 est avéré. Les effectifs américains en Europe ont toutefois augmenté après 2022, et je n'ai pas trouvé de série 2010-2025 pour confirmer un « abandon progressif ». |
+| a057 | approximatif | L'expression « second choc chinois » et les secteurs touchés sont repris par l'Institut Montaigne et par la Commission. « Menace » reste une qualification. |
+| a058 | exact | Les cinq pays pèsent environ 65,9 % de la population de l'UE (au 1er janvier 2025) et environ 65,9 % de son PIB (2025). |
+| a059 | approximatif | Les estimations convergent vers un effet négatif : l'OBR retient −4 % de productivité, et une étude CEP/NBER de novembre 2025 estime le PIB par habitant 6 à 8 % plus bas en 2025. Le NIESR est plus bas, à −2-3 % en 2023 et −5-6 % en 2035. « Échec » est un jugement. |
+| a060 | approximatif | Le retour dans le commandement intégré (mars 2009) et la ratification parlementaire de Lisbonne (février 2008) sont exacts. L'« abandon » de la politique au Moyen-Orient n'est pas vérifiable. |
+| a061 | approximatif | C'est une projection. La convention de 2008 compte 111 États parties en 2025. Pour les armes autonomes, la résolution 80/57 a été adoptée par 164 voix pour et 6 contre, dont les États-Unis et la Russie, sans mandat de traité. |
+| a062 | approximatif | Le traité pose bien la non-appropriation (article II). En revanche, il n'interdit pas toute militarisation de l'espace : l'article IV vise les armes de destruction massive en orbite et le militaire sur les corps célestes. |
+
+Quelques limites sur les sources :
+- **Extraits non vérifiés :** l'extrait de l'OBR (a059) vient d'un résultat de recherche, car la page a renvoyé une erreur 403. Les extraits du traité (NASA) et de la loi américaine (Cornell) sont des citations courtes issues des résumés renvoyés par l'outil de lecture de pages, que je n'ai pas relues sur les pages elles-mêmes.
+- **Parts en population (a058) :** les parts de l'Espagne et de la Pologne viennent du tableau Wikipédia qui reprend Eurostat, car la page Eurostat ne les donne pas.
+- **Parts du PIB (a058) :** elles viennent d'un article d'Euronews qui cite Eurostat. Je n'ai pas retrouvé le tableau Eurostat lui-même.
+- **Loi luxembourgeoise (a062) :** je n'ai pas trouvé de source primaire.
+
+TERMINÉ 7 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste/europe-international: 7/7 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

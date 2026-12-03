@@ -1,0 +1,105 @@
+{
+ "unite": "asselineau-upr/securite-justice",
+ "a_examiner": [
+  {
+   "ref": "securite-justice/pol-effectifs",
+   "position": "Augmenter de 20 % le budget de la police pour renforcer la chaîne pénale et le contre-terrorisme."
+  },
+  {
+   "ref": "securite-justice/justice-moyens",
+   "position": "Augmenter de 20 % le budget de la justice pour que toute condamnation soit exécutée."
+  },
+  {
+   "ref": "securite-justice/protection-enfance",
+   "position": "Renforcer le suivi des signalements de violences faites aux enfants et garantir une enquête après chaque signalement."
+  },
+  {
+   "ref": "securite-justice/violences-femmes",
+   "position": "Veiller à l'application des dispositions protectrices : traitement de toutes les plaintes, éloignement du conjoint violent, bracelets anti-rapprochement."
+  },
+  {
+   "ref": "securite-justice/etrangers-delinquants",
+   "position": "Porter à 75 % minimum le taux d'expulsion, systématiser l'éloignement des étrangers condamnés, améliorer le suivi des OQTF, simplifier procédures et contentieux."
+  },
+  {
+   "ref": "securite-justice/pol-proximite",
+   "position": "Remettre en place une police de proximité dans les quartiers."
+  },
+  {
+   "ref": "securite-justice/peines-severite",
+   "position": "Rétablir des peines planchers croissantes pour les récidivistes violents et développer l'emprisonnement, même court, dès la première atteinte violente aux personnes."
+  },
+  {
+   "ref": "securite-justice/procedure-penale",
+   "position": "Veiller à ce que les suspects d'infractions violentes contre les personnes soient systématiquement présentés à un juge."
+  },
+  {
+   "ref": "securite-justice/amenagements-peines",
+   "position": "Supprimer l'aménagement automatique des peines de moins d'un an pour infractions violentes et les crédits automatiques, remplacés par des remises conditionnées à un projet de réinsertion."
+  },
+  {
+   "ref": "securite-justice/probite-elus",
+   "position": "Créer une commission de contrôle des conflits d'intérêts des élus et hauts fonctionnaires dotée d'un pouvoir d'injonction."
+  },
+  {
+   "ref": "securite-justice/terro-strategie",
+   "position": "Lancer une initiative multilatérale de sanction des États finançant le terrorisme, présentée comme possible en quittant l'OTAN."
+  },
+  {
+   "ref": "securite-justice/detention-conditions",
+   "position": "Rendre obligatoire le travail ou le suivi d'une formation en prison."
+  },
+  {
+   "ref": "securite-justice/squat-expulsions",
+   "position": "Prolonger le délai de flagrance de 48 heures à 7 jours et créer une procédure accélérée d'expulsion en moins de trois mois."
+  },
+  {
+   "ref": "securite-justice/islamisme",
+   "position": "Interdire tout financement étranger des lieux de culte en France."
+  },
+  {
+   "ref": "securite-justice/alternatives-peines",
+   "position": "Systématiser les TIG, à encadrement civil ou militaire, pour les délits non violents."
+  },
+  {
+   "ref": "securite-justice/frontieres",
+   "position": "Se retirer de l'espace Schengen dès la première année et établir des contrôles à toutes les frontières."
+  },
+  {
+   "ref": "securite-justice/statistiques-performance",
+   "position": "Refondre la collecte des statistiques de délinquance pour que chacun accède aux vraies informations."
+  },
+  {
+   "ref": "securite-justice/renseignement",
+   "position": "Reconstituer un grand service de renseignement intérieur centré sur l'analyse de terrain pour déceler les filières terroristes."
+  },
+  {
+   "ref": "securite-justice/ecole-securite",
+   "position": "Retour de la discipline : sanctions immédiates voire poursuites judiciaires pour la moindre agression d'enseignant, même verbale."
+  },
+  {
+   "ref": "securite-justice/passeurs",
+   "position": "Créer un délit d'obstruction et d'aide au contournement de la loi visant les organisations qui organisent le travail de passeur clandestin."
+  },
+  {
+   "ref": "securite-justice/securite-routiere",
+   "position": "Sanctionner sévèrement les délits de très haute vitesse, supprimer la perte de point pour excès de moins de 10 km/h, plan d'équipement en glissières pour les motards."
+  },
+  {
+   "ref": "securite-justice/maltraitance-animale",
+   "position": "Aggraver les peines encourues par les auteurs de maltraitance animale."
+  },
+  {
+   "ref": "securite-justice/rapatriement-djihadistes",
+   "position": "S'opposer à tout rapatriement des personnes ayant combattu pour une organisation terroriste et légalement détenues localement."
+  },
+  {
+   "ref": "securite-justice/perpetuite-mort",
+   "position": "Introduire la perpétuité incompressible pour les auteurs de crimes terroristes."
+  },
+  {
+   "ref": "securite-justice/decheance-nationalite",
+   "position": "Proposer de modifier la Constitution pour déchoir de la nationalité les personnes ayant rejoint à l'étranger une entreprise terroriste."
+  }
+ ]
+}

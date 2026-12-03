@@ -1,0 +1,19 @@
+J'ai chiffré les 7 mesures dans `e01.jsonl`, et le validateur ne signale aucune erreur, en mode partiel comme en mode final. Le chiffrage d'ensemble de 200 Md€ n'a pas été revérifié, comme demandé.
+
+| Mesure | Fourchette (Md€/an) | Méthode et confiance |
+|---|---|---|
+| 109 – Hausse de 20 % des salaires des enseignants | 6,6 à 11,8 | Estimation indépendante, confiance moyenne |
+| 112 – Bourses sociales et au mérite | 0,2 à 0,9 | Calcul, confiance faible |
+| 116 – Éducation artistique et culturelle | 0,03 à 0,15 | Calcul, confiance faible |
+| 121 – Internats et externats d'excellence | 0,15 à 0,7 | Calcul, confiance faible |
+| 122 – Lycées professionnels, CFA et apprentissage | 1,6 à 3,3 | Calcul, confiance faible |
+| 123 – Classes d'excellence en maths et sciences | 0,002 à 0,02 | Calcul, confiance faible |
+| 167 – Contrôle des écoles hors contrat | 0,001 à 0,005 | Calcul, confiance faible |
+
+- **Mesure 109** : la borne basse double le chiffrage de l'Institut Montaigne, qui estime à près de 3,3 Md€ par an une hausse de 10 %. La borne haute applique 20 % aux 59,23 Md€ de dépenses de personnel de la mission Enseignement scolaire (rapport du Sénat sur le PLF 2026) ; elle surestime, car ce montant inclut des personnels non enseignants. Je n'ai pas déduit la réduction de masse salariale que le candidat annonce par ailleurs sans la chiffrer (c008).
+- **Mesures 112, 116, 121, 122, 123, 167** : le programme ne donne ni objectif ni montant. Chaque fourchette repose donc sur une hypothèse que j'ai écrite dans le champ `hypotheses` (par exemple +25 % à +100 % de l'enveloppe des bourses, ou un doublement des inspections hors contrat).
+- **Sources relues par recherche seulement** : pour certains chiffres, je n'ai pas pu rouvrir la page ou le PDF. C'est le cas du RERS 2025 (836,1 M€ de bourses) et de la Cour des comptes sur les internats (2014) ; les 16,5 Md€ de la Cour sur l'apprentissage sont dans le même cas. Les chiffres sur le pass Culture (part collective de 72 M€) viennent de la réponse ministérielle, qui, elle, a bien été ouverte. Le chiffre de 63 % des élèves déjà couverts par la part collective vient d'un résumé de recherche, pas d'une page ouverte. Je l'ai signalé dans `calcul` ou `hypotheses` pour les mesures 112, 116 et 121.
+
+TERMINÉ 7 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/lisnard-nouvelle-energie/ecole: 7/7 mesures chiffrées, 0 erreur(s)

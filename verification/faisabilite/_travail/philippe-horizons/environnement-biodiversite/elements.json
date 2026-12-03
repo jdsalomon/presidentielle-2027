@@ -1,0 +1,41 @@
+{
+ "unite": "philippe-horizons/environnement-biodiversite",
+ "a_examiner": [
+  {
+   "ref": "environnement-biodiversite/biodiversite-protection",
+   "position": "Lancer un plan de protection des mangroves et coraux."
+  },
+  {
+   "ref": "environnement-biodiversite/constitution-principes",
+   "position": "Inscrire le développement agricole dans la Charte de l'environnement pour cesser d'opposer environnement et production agricole."
+  },
+  {
+   "ref": "environnement-biodiversite/eau-prelevements-stockage",
+   "position": "Accélérer le stockage de l'eau agricole en plaçant « la protection avant la procédure » et créer plus vite des retenues collinaires outre-mer."
+  },
+  {
+   "ref": "environnement-biodiversite/nature-en-ville",
+   "position": "Multiplier les plantations d'arbres pour donner de l'ombre aux villes."
+  },
+  {
+   "ref": "environnement-biodiversite/ocean-protection",
+   "position": "Relancer une conférence régionale sur les sargasses dans les Antilles et lancer un plan de protection des mangroves et coraux."
+  },
+  {
+   "ref": "environnement-biodiversite/eau-reseaux-qualite",
+   "position": "Lancer un plan baignade national : rendre les rivières baignables et rénover les piscines."
+  },
+  {
+   "ref": "environnement-biodiversite/simplification-normes",
+   "position": "Supprimer la Commission nationale du débat public (CNDP)."
+  },
+  {
+   "ref": "environnement-biodiversite/eau-outre-mer",
+   "position": "Garantir l'accès à l'eau en sécurisant les financements (à Mayotte jusqu'en 2032) et accélérer les retenues collinaires à La Réunion."
+  },
+  {
+   "ref": "environnement-biodiversite/eaux-usees-reutilisation",
+   "position": "Réutiliser 10 % des eaux usées traitées (moins de 1 % aujourd'hui) pour les usages ne demandant pas d'eau potable."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+Les 22 éléments sont vérifiés et le validateur final ne signale aucune erreur. Le dernier fichier compte 4 incohérences et 1 omission, soit 5 entrées. Le validateur n'en compte que 4, sans doute parce qu'il ne retient que le type `incoherence`.
+
+Résultats par verdict :
+- **Exact (5)** : a003, a007, a008, a070, a091. Les 57 % de dépenses sociales correspondent à la protection sociale (41 %) plus la santé (16 %) selon l'Insee 2024. Le déficit 2026 de 5,4 % est la prévision actualisée du gouvernement, jugée plausible par le Haut Conseil des finances publiques.
+- **Approximatif (8)** : a001, a005, a092, a133, a134, c011, c018, 082.
+- **Trompeur (1)** : a094. Le chiffre « selon l'INSEE, première baisse depuis quinze ans » n'a pas été retrouvé chez l'Insee.
+- **Faux (1)** : a113. Les « deux tiers » de dépenses sociales contredisent les 57 % de l'Insee et les propres chiffres du programme (a003, a008).
+- **Surestime (4)** : a093, c017, 055 et, dans le même sens, les 150 Md€. La Cour des comptes estime l'effort nécessaire pour passer sous 3 % à environ 105 Md€ (horizon 2029) en 2025, puis à environ 80 Md€ en février 2026.
+- **Invérifiable (4)** : a002, a004, a010, a132. Je n'ai trouvé ni la série des retraites depuis 1995, ni de répartition de la dette par cause.
+
+Limites de la vérification :
+- **Chiffre Cour 2026 (80 Md€), décret de 10 Md€, OAT à 5 %** : ils viennent de résumés de recherche, pas de pages que j'ai ouvertes. Les extraits recopiés ne portent que sur les pages ouvertes.
+- **Pages inaccessibles** : celle d'info.gouv.fr sur le décret a renvoyé une erreur 403. Je n'ai pas pu extraire le contenu du PDF du Conseil d'orientation des retraites ni celui de la page de France Stratégie sur l'ISF et la flat tax.
+- **Date de la source de la Cour des comptes** : j'ai indiqué 2025-07 pour son rapport sur la situation et les perspectives des finances publiques. Je n'ai pas pu la confirmer sur la page.
+
+Entrées finales :
+- **Incohérences** : trois chiffres différents pour la part des dépenses sociales (a003, a008, a113) ; les mêmes 150 Md€ utilisés à la fois pour repasser sous 3 % et pour remplacer les impôts ; l'annulation de crédits présentée de deux façons (a005, a094).
+- **Omission** : le coût de l'annulation des taxes décidées depuis la dissolution, de la baisse des impôts de production et de la transmission aux petits-enfants n'est pas chiffré dans les 150 Md€.
+
+TERMINÉ 22 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/finances-publiques-fiscalite: 22/22 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

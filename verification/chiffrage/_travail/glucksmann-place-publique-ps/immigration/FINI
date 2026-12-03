@@ -1,0 +1,19 @@
+Les quatre mesures sont dans `e01.jsonl`, et le validateur passe sans erreur, en mode partiel comme en mode final. Trois sont chiffrées, une est classée inestimable, et les trois chiffrages reposent sur des hypothèses fortes (confiance « faible »).
+
+| Réf. | Mesure | Estimation (Md€/an) | Méthode |
+|---|---|---|---|
+| 322 | Guichets uniques pour les primo-arrivants | 0,04 à 0,15 | Calcul |
+| 324 | Cours de français universels jusqu'au niveau A2 | 0,07 à 0,44 | Calcul |
+| 326 | Force européenne de sauvetage en mer | non chiffrée | Inestimable |
+| 328 | Appliquer les OQTF, fin de la politique du chiffre | 0,04 à 0,30 | Calcul |
+
+- **322 (guichets uniques) :** le seul coût de référence trouvé est celui du réseau portugais de guichets en 2017-2018, soit 1,43 M€ sur un an. Je l'ai ramené à environ 0,36 M€ par site, en supposant 4 sites. Je l'ai transposé à 100 guichets en France, un par département, ce qui est mon hypothèse. Ce coût portugais ne couvre qu'un projet financé par le Fonds social européen. Il ne comprend ni les loyers ni les agents détachés.
+- **324 (cours de français) :** j'ai retenu 7,40 € l'heure (Sénat) et un parcours de 600 heures (service-public.gouv.fr). Le dispositif actuel (116,9 M€ en 2023) n'est pas recompté. J'ai estimé l'extension à 30 000 à 100 000 personnes hors contrat d'intégration républicaine, faute de donnée officielle sur ce public.
+- **326 (sauvetage en mer) :** le candidat ne précise ni le périmètre de la force, ni son financement, ni la part française. Le seul repère trouvé est l'opération italienne Mare Nostrum, environ 9 à 12 M€ par mois en 2014, soit environ 0,11 à 0,14 Md€ par an. Il vient d'une source de presse (Asile.ch, qui cite l'amiral De Giorgi et l'ISPI) et le validateur n'accepte pas ce type de source. Je l'ai donc noté dans le calcul comme piste, sans le retenir comme montant.
+- **328 (OQTF) :** j'ai supposé 10 000 à 30 000 éloignements forcés de plus par an, car le candidat ne fixe aucune cible. J'ai pris 4 414 € par éloignement pour le bas et 10 000 € pour le haut. Les 10 000 € incluent la rétention et l'escorte, mais ce montant n'est pas sourcé. Le chiffre de 4 414 € vient du Sénat, qui cite la Cour des comptes, et je ne l'ai pas retrouvé dans la page de la Cour elle-même.
+
+Pour les mesures 322, 324 et 328, les fourchettes dépendent surtout de mes hypothèses sur le nombre de guichets, de bénéficiaires et d'éloignements.
+
+TERMINÉ 3 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/glucksmann-place-publique-ps/immigration: 4/4 mesures chiffrées, 0 erreur(s)

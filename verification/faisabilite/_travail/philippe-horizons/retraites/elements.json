@@ -1,0 +1,37 @@
+{
+ "unite": "philippe-horizons/retraites",
+ "a_examiner": [
+  {
+   "ref": "retraites/age-legal",
+   "position": "Porter progressivement l'âge de départ à 65 ans et la durée de cotisation à 45 ans en moins de dix ans, sans hausse de cotisations ni baisse des pensions. Maintenir l'âge actuel pour les personnes en mauvaise santé (55, 60 ou 62 ans), pour qu'un Français sur trois parte avant 65 ans."
+  },
+  {
+   "ref": "retraites/penibilite-carrieres-longues",
+   "position": "Maintenir l'âge de départ actuel des personnes en mauvaise santé (55, 60, 62 ans) et les départs anticipés pour carrières longues ; négocier la pénibilité avec les partenaires sociaux."
+  },
+  {
+   "ref": "retraites/indexation-revalorisation",
+   "position": "Accélérer la convergence du SMIC et des retraites de Mayotte avec l'Hexagone jusqu'à l'égalité, de façon maîtrisée et financée (87,5 % du niveau national actuel)."
+  },
+  {
+   "ref": "retraites/capitalisation",
+   "position": "Pilier de capitalisation étendu au secteur privé sans alourdir les cotisations, et PER individuel pour chaque Français abondé de 500 € par l'État dès le premier emploi."
+  },
+  {
+   "ref": "retraites/financement",
+   "position": "Règle d'or d'équilibre démographique, avec pilotage confié aux partenaires sociaux une fois l'équilibre rétabli."
+  },
+  {
+   "ref": "retraites/emploi-seniors-cumul",
+   "position": "Développer l'emploi des seniors, la retraite progressive et le cumul emploi-retraite, avec formation et accompagnement après 50 ans."
+  },
+  {
+   "ref": "retraites/duree-cotisation",
+   "position": "Porter progressivement la durée de cotisation à 45 ans, avec l'âge de départ à 65 ans, en moins de dix ans."
+  },
+  {
+   "ref": "retraites/gouvernance",
+   "position": "Confier la gestion aux partenaires sociaux une fois l'équilibre rétabli, avec une règle d'or d'équilibre fondée sur une règle démographique."
+  }
+ ]
+}

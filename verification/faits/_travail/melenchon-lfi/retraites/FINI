@@ -1,0 +1,23 @@
+Le travail est fini et le validateur passe sans erreur. Les trois éléments sont vérifiés (`f01.jsonl`) et les deux incohérences sont notées dans `f02.jsonl`.
+
+**Verdicts**
+- **a080** : approximatif. Les syndicats et l'opinion étaient bien opposés, et l'Assemblée n'a pas voté le texte (article 49.3). « Contre le Parlement » va plus loin que mes sources, et je n'ai pas vérifié la position du Sénat. La partie sur le financement par le partage des richesses n'est pas vérifiable.
+- **c005** : approximatif, calcul juste. 9 Md€ pour l'abrogation plus 3 Md€ pour l'assurance chômage font bien 12 Md€.
+- **028** : approximatif. Je n'ai pas trouvé de chiffrage officiel de l'abrogation en 2027, donc le 9 Md€ n'est qu'encadré.
+  - La suspension de la réforme coûte 1,8 Md€ en 2027 selon le Premier ministre.
+  - Le gain attendu de la réforme est de 17,7 Md€ à l'horizon 2030.
+  - Le document ne dit pas que la réforme est déjà suspendue dans la loi actuelle.
+
+**Incohérences et omissions**
+- Le bloc « sécurité sociale » ne contient que deux postes chiffrés. La pension minimum au niveau du SMIC et le refus de la désindexation des pensions n'ont pas de coût propre, alors que ces mesures sont listées dans le même bloc.
+- Le retour à la retraite à 60 ans avec 40 annuités n'est chiffré dans aucun total. Le document précise lui-même qu'il n'est pas un chiffrage complet.
+
+**Limites de la vérification**
+- Plusieurs pages n'ont pas pu être lues : l'amendement de l'Assemblée sur l'estimation de la CNAV, l'article d'Ouest-France (erreur 403) et le PDF de la Cour des comptes. Je n'ai donc pas cité ces estimations.
+- Les extraits viennent de Wikipédia, de la CFDT UFETAM et du Sénat. Ce sont des sources de second rang pour le COR et pour l'étude d'impact.
+
+Les sommes du document (81,7 Md€ de dépenses, 106,4 Md€ de recettes) sont cohérentes entre elles, donc je n'ai relevé aucune incohérence sur a009 et a010.
+
+TERMINÉ 3 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/melenchon-lfi/retraites: 3/3 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

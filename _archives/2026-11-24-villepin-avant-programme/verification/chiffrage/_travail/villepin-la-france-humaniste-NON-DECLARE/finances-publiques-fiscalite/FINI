@@ -1,0 +1,18 @@
+Les six mesures sont chiffrées dans `e01.jsonl`, et le validateur ne signale aucune erreur. Les six estimations sont des calculs de confiance « faible », parce que le programme reste très vague sur chacune.
+
+| Mesure | Sens | Md€/an | Base du calcul |
+|---|---|---|---|
+| 056 Impôts de production | perte de recettes | 17,1 à 89,4 | Fipeco : 89,4 Md€ payés par les entreprises. La borne basse additionne CFE, CVAE et C3S (8,1 + 3,7 + 5,3). |
+| 065 Niches fiscales | recette | 45 à 91,7 | Coût total des dépenses fiscales : 91,7 Md€ selon Fipeco, avec la nouvelle méthode de calcul. La borne basse est environ la moitié de ce coût. |
+| 068 Impôt unique sur le patrimoine | recette | 0,7 à 5,7 | Repères : ISF 2017 à 4,2 Md€ nets, IFI 2025 à 2,3 Md€. Rendement brut supposé de 3 à 8 Md€, moins l'IFI supposé remplacé. |
+| 069 Transmission sans droits sous 1 M€ | perte de recettes | 2,0 à 3,5 | Droits de donation de 4,3 Md€ en 2023, dont 45 à 80 % supposés disparaître. |
+| 070 Droits de succession reversés aux enfants nés dans l'année | dépense | 14 à 16,6 | Droits de succession de 16,6 Md€ en 2023, supposés reversés en totalité. |
+| 071 Taxe locale sur le foncier nu | recette | 0,2 à 1,7 | Taxe sur le non bâti de 1,7 Md€ (DGFiP, 2024). Je suppose que la taxe sur le bâti existant est conservée. |
+
+Deux points sont fragiles :
+- **Mesure 068 :** l'extrait de la Cour des comptes (ISF 2017) vient d'un résultat de recherche, car le PDF n'était pas accessible. La page était injoignable à la récupération.
+- **Mesure 071 :** si la taxe sur le bâti était remplacée en totalité (42,9 Md€), la mesure deviendrait une perte de recettes bien plus grande. C'est écrit dans les hypothèses.
+
+TERMINÉ 6 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/villepin-la-france-humaniste-NON-DECLARE/finances-publiques-fiscalite: 6/6 mesures chiffrées, 0 erreur(s)

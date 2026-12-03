@@ -1,0 +1,17 @@
+  18786 mots  1 partie(s)  3-centre/attal-renaissance
+   4828 mots  1 partie(s)  6-divers/collovati-le-peuple-francais
+   3288 mots  1 partie(s)  3-centre/philippe-horizons
+14:12:55 début collovati-le-peuple-francais/ajout-2026-11-24-p1 (essai 1, 4828 mots)
+14:12:55 début attal-renaissance/ajout-2026-11-24-p1 (essai 1, 18786 mots)
+14:12:55 début philippe-horizons/ajout-2026-11-24-p1 (essai 1, 3288 mots)
+14:13:23 fin collovati-le-peuple-francais/ajout-2026-11-24-p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/6-divers/collovati-le-peuple-francais/ajout-2026-11-24/p1: 3 affirmations, 1 chiffrages, 0 erreur(s)
+14:13:25 assemblé (ajout) collovati-le-peuple-francais : +3 affirmations (0 doublons fusionnés), +1 chiffrages ; == /Users/juliensalomon/Documents/presidentielle-2027/verification/6-divers/collovati-le-peuple-francais.affirmations.jsonl: 24 affirmations, 0 chiffrages, 0 erreur(s) == /Users/juliensalomon/Documents/presidentielle-2027/verification/6-divers/collovati-le-peuple-francais.chiffrages.jsonl: 0 affirmations, 4 chiffrages, 0 erreur(s)
+14:13:29 FINI collovati-le-peuple-francais
+14:13:37 fin philippe-horizons/ajout-2026-11-24-p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/3-centre/philippe-horizons/ajout-2026-11-24/p1: 6 affirmations, 1 chiffrages, 0 erreur(s)
+14:13:40 assemblé (ajout) philippe-horizons : +6 affirmations (0 doublons fusionnés), +1 chiffrages ; == /Users/juliensalomon/Documents/presidentielle-2027/verification/3-centre/philippe-horizons.affirmations.jsonl: 92 affirmations, 0 chiffrages, 0 erreur(s) == /Users/juliensalomon/Documents/presidentielle-2027/verification/3-centre/philippe-horizons.chiffrages.jsonl: 0 affirmations, 13 chiffrages, 0 erreur(s)
+14:13:43 FINI philippe-horizons
+14:15:36 fin attal-renaissance/ajout-2026-11-24-p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/3-centre/attal-renaissance/ajout-2026-11-24/p1: 43 affirmations, 2 chiffrages, 0 erreur(s)
+14:15:43 assemblé (ajout) attal-renaissance : +42 affirmations (1 doublons fusionnés), +2 chiffrages ; == /Users/juliensalomon/Documents/presidentielle-2027/verification/3-centre/attal-renaissance.affirmations.jsonl: 211 affirmations, 0 chiffrages, 0 erreur(s) == /Users/juliensalomon/Documents/presidentielle-2027/verification/3-centre/attal-renaissance.chiffrages.jsonl: 0 affirmations, 37 chiffrages, 0 erreur(s)
+14:15:49 FINI attal-renaissance
+14:15:49 bilan : attal-renaissance ok, collovati-le-peuple-francais ok, philippe-horizons ok
+rendu : 34 candidats -> verification/README.md, bilan.csv

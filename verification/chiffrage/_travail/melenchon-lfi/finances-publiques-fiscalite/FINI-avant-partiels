@@ -1,0 +1,29 @@
+Les 15 mesures sont chiffrées dans `e01.jsonl` et `e02.jsonl`, et la validation finale passe sans erreur. Sept ont une fourchette, huit sont déclarées inestimables.
+
+**Mesures avec une fourchette**
+
+| Réf. | Mesure | Estimation | Source principale |
+|---|---|---|---|
+| 117 | Niches kérosène | 0,3 à 0,6 Md€ de recettes, vols intérieurs seulement | Réponse ministérielle à l'Assemblée |
+| 237 | Exit tax renforcée | 0,07 à 0,8 Md€ de recettes | Assemblée nationale, rapport du Conseil des prélèvements obligatoires |
+| 238 | Exonération des successions sous 150 000 € | 1 à 3 Md€ de perte | Institut Montaigne |
+| 240 | Fin du quotient conjugal | 3,8 à 10 Md€ de recettes | Insee, Institut Montaigne |
+| 277 | Fin des OATi | 0,05 à 0,4 Md€ d'économie par an | FIPECO |
+| 411 | Pensions alimentaires défiscalisées | 0,12 à 0,26 Md€ de perte | Rapport de l'Assemblée nationale |
+| 868 | Taxe d'habitation progressive | 7,8 à 10 Md€ de recettes | FIPECO |
+
+**Mesures inestimables**
+- **032, 264 et 266 (pôle public bancaire, banques de détail, banques de désinvestissement)** : le programme ne dit pas ce qui passe par le budget de l'État.
+- **120, 239, 247, 896 (assurance-vie à l'étranger, TVA grand luxe, nouvel impôt sur les entreprises, taxe foncière progressive)** : il manque les barèmes, les taux ou l'assiette.
+- **1113 (fin des privilèges fiscaux)** : c'est un objectif d'ensemble, marqué `objectif_global`, qui recoupe des mesures déjà chiffrées par le candidat.
+
+**Points de méthode**
+- La mesure 238 n'est pas à ajouter aux 20 Md€ de recettes que le candidat chiffre déjà pour les successions. Ce chiffre est probablement net de cette exonération.
+- La mesure 247 est surtout couverte par les 3 Md€ que le candidat chiffre pour la CVAE.
+- Les fourchettes des mesures 277 et 868 reposent sur des hypothèses fortes : confiance faible.
+- Le chiffre de la mesure 411 porte sur les pensions pour enfants mineurs.
+- Pour la mesure 237, le validateur refusait deux sources de presse ou d'un site juridique. J'ai ajouté la page de l'Assemblée nationale qui reprend le chiffre du Conseil des prélèvements obligatoires.
+
+TERMINÉ 15 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/melenchon-lfi/finances-publiques-fiscalite: 15/15 mesures chiffrées, 0 erreur(s)

@@ -1,0 +1,20 @@
+Les 125 éléments du thème logement sont vérifiés et le validateur final passe : 125/125, 8 incohérences ou omissions, 0 erreur. Les lignes sont dans `f01.jsonl` à `f11.jsonl`, et les incohérences dans `f12.jsonl`.
+
+Quelques limites sur la qualité des preuves :
+- **Extraits :** plusieurs PDF (CPO, SDES, rapport Daubresse-Cosson, IGF) étaient illisibles ou bloqués. Pour certaines sources, l'extrait n'est donc que le titre de la page ; les chiffres viennent alors des résumés de recherche et de reprises de presse, signalés comme tels dans les fiches.
+- **Verdicts forts :** les seuls verdicts forts (`faux`, `trompeur`, `surestime`) reposent sur des sources officielles :
+  - Le PTZ (a303) : l'étude IGF-CGEDD de 2019 chiffre à 84 % la part du coût du PTZ sans effet décisif, alors que le candidat annonce 15 % d'aubaine.
+  - Propriétaires 57 % contre 70 % (a300, a520, c138) : l'Insee mesure en ménages, Eurostat en population, donc les deux chiffres ne sont pas comparables.
+  - Besoins en logements (a297) : le SDES retient 208 000 par an, contre plus de 450 000 annoncés.
+- **Éléments invérifiables :** beaucoup d'éléments sont marqués `invérifiable` quand aucune donnée n'a été trouvée. C'est le cas notamment des délais de sept ans, des 750 000 logements du coefficient, des 600 M€ du supplément de loyer et des 84 % de la chute de l'accession.
+- **Incohérences relevées :**
+  - le chiffre de 450 000 logements DPE est tantôt un total (livret), tantôt une part (page thème) ;
+  - les mesures DPE se recoupent ;
+  - l'exonération d'IS des HLM est donnée à 350 M€ contre 1,0 Md€ chez la Cour des comptes ;
+  - les économies sur la rénovation urbaine ne commencent qu'après 2030 ;
+  - les APL des étudiants étrangers sont déjà supprimées par la loi de finances 2026.
+- **Omissions :** le coût de la déduction des intérêts d'emprunt n'est chiffré nulle part. Il en va de même pour l'indemnisation des expulsions non exécutées, le fonds de mutualisation des ventes HLM et le PTZ porté par la Caisse des dépôts.
+
+TERMINÉ 125 éléments vérifiés, 8 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/retailleau-les-republicains/logement: 125/125 éléments vérifiés, 8 incohérence(s), 0 erreur(s)

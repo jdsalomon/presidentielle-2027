@@ -1,0 +1,23 @@
+Les 5 mesures sont chiffrées dans `e01.jsonl` et la validation finale passe sans erreur. Toutes les estimations sont à confiance faible, parce qu'elles reposent sur des hypothèses fortes. Le candidat ne chiffre aucune de ces mesures.
+
+| Réf. | Mesure | Md€ par an (bas – haut) | Méthode |
+|---|---|---|---|
+| 003 | Hausse de 400 à 500 € des salaires, pensions et allocations | 120,2 – 155,6 | calcul |
+| 004 | Indexation sur les prix | 3,6 – 6,0 (première année, cumulatif) | calcul |
+| 006 | Arrêt des suppressions d'emplois | 0,25 – 0,5 (par année de suppressions évitées) | calcul |
+| 007 | Baisse du temps de travail sans perte de salaire | 21,9 – 34,0 | calcul |
+| 008 | Embauches massives | 7,2 – 18,1 | calcul |
+
+- **003** : je ne compte que ce qui passe par les finances publiques. Les trois blocs sont les agents publics (environ 28 à 35 Md€), les pensions (environ 83 à 109 Md€) et les allocations (environ 10 à 12 Md€). Les salaires du privé sont payés par les employeurs et sont exclus. Le bloc allocations est sous-estimé : je n'ai pas pu recopier de source pour les prestations familiales, les aides au logement et la prime d'activité.
+- **004** : les pensions et la plupart des prestations sont déjà revalorisées sur l'inflation. Le surcoût porte donc surtout sur le point d'indice des fonctionnaires, à 2,4 Md€ par point d'après le ministre de l'Action et des Comptes publics. J'ai supposé une inflation de 1,5 à 2,5 %, sans source.
+- **006** : seule l'Éducation nationale est chiffrée, à partir des 4 018 suppressions votées par le Sénat sur le PLF 2026 et des 8 018 proposées par sa commission des finances. Le chiffre est un plancher.
+- **007** : j'ai supposé une durée de 32 à 33 heures, avec des embauches compensatoires dans toute la fonction publique. Les économies de chômage (environ 37 Md€ d'allocations) ne sont pas déduites.
+- **008** : le candidat ne donne aucun nombre d'embauches. La fourchette de +2 % à +5 % des effectifs publics est mon hypothèse, sans source. Cette mesure recoupe en partie la 007 et la 006, donc leurs montants ne doivent pas être additionnés tels quels.
+
+Deux limites sur les sources :
+- Pour la 004, le chiffre de 2,07 Md€ par point d'indice vient de la Cour des comptes, mais je l'ai cité via un article d'Acteurs Publics de 2021. Je n'ai pas retrouvé la note de la Cour elle-même.
+- Pour le coût moyen par agent (environ 62 000 €), j'ai divisé la rémunération de 362,1 Md€ des administrations publiques par les 5,83 millions d'agents de la fonction publique. Ce calcul surestime un peu le coût réel. L'extrait de l'INSEE que j'ai cité ne donne que la hausse de 15,9 Md€ en 2024, pas le total de 362,1 Md€, qui vient d'une recherche web.
+
+TERMINÉ 5 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/labib-npa-revolutionnaires/travail-salaires: 5/5 mesures chiffrées, 0 erreur(s)

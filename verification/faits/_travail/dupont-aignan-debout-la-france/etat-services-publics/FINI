@@ -1,0 +1,23 @@
+Les 4 éléments sont vérifiés et le validateur final donne zéro erreur. Voici les verdicts :
+
+| Élément | Verdict | Raison principale |
+|---|---|---|
+| a018 : les agences coûtent 80 Md€ par an | faux | L'ensemble des 423 opérateurs de l'État reçoit 72,6 Md€ en PLF 2027 (FIPECO). Les agences citées pèsent bien moins : AFITF 4,6 Md€ et ANAH 3,8 Md€ en charges d'intervention (Sénat, 2025). |
+| c006 : 40 Md€ par an de rationalisation du millefeuille | surestime | L'addition 20 + 10 + 10 est juste. Le Sénat chiffre l'économie à 0,54 Md€ pour une baisse de 20 % des fonctions support, et à 2,2 Md€ pour une baisse de 8 % des charges de personnel et de fonctionnement. |
+| c007 : 20 Md€ par an au bout de 3 ans | surestime | Si les ministères reprennent les missions, seuls les frais de structure sont économisables. Les 20 Md€ sont de 9 à 37 fois supérieurs aux estimations du Sénat. |
+| 039 : 80 Md€ de coût et 20 Md€ d'économie | surestime | Le rapport 20/80 est cohérent en interne. La base de 80 Md€ dépasse le total des opérateurs et l'économie reste très supérieure aux estimations du Sénat. |
+
+Aucune source n'est citée par le candidat pour ces chiffres.
+
+Pour c006, je n'ai pas trouvé de source officielle comparable sur les deux autres lignes (échelon régional, subventions aux associations). Le verdict s'appuie donc sur la ligne « agences ». Le montant de 72,6 Md€ vient de FIPECO, et non du jaune budgétaire : le PDF de l'Assemblée dépassait la taille que l'outil accepte.
+
+J'ai relevé trois incohérences dans le cahier rouge :
+- **80 Md€ et total des opérateurs :** les 80 Md€ de coût des agences dépassent le total de tous les opérateurs (72,6 Md€).
+- **« Excédent » et déficit :** l'« excédent » de 50,05 Md€ en 2031-32 ne correspond à aucun solde public. C'est l'écart entre ressources et dépenses nouvelles, alors que le tableau macroéconomique du même document donne un déficit de 67 Md€ en 2032. Les soustractions du tableau sont justes.
+- **Titre « 3 % dès 2030 » :** il ne correspond pas au tableau, qui indique −2,9 % en 2030 puis −2,0 % en 2032. Le texte annonce aussi un déficit « inférieur à 100 milliards à terme », alors que le tableau donne 91 Md€ en 2030 et 67 Md€ en 2032.
+
+Les fichiers sont `f01.jsonl` (les 4 éléments) et `f02.jsonl` (les 3 incohérences), dans `verification/faits/_travail/dupont-aignan-debout-la-france/etat-services-publics/`.
+
+TERMINÉ 4 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/dupont-aignan-debout-la-france/etat-services-publics: 4/4 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

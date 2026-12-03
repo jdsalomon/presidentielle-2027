@@ -1,0 +1,15 @@
+J'ai chiffré trois des quatre mesures et classé la quatrième comme inestimable. Les résultats sont dans `e01.jsonl`, et le validateur final indique zéro erreur. Les trois estimations ont une confiance « faible » : elles reposent sur des hypothèses de ma part, parce que le candidat ne précise ni dispositif, ni plafond, ni public visé.
+
+| Mesure | Estimation (Md€ par an) | Méthode |
+|---|---|---|
+| 031, productivité et innovation | non chiffrée | Inestimable : aucun instrument ni enveloppe n'est précisé. |
+| 038, aide carburant sans charges ni impôts | perte de recettes de 0,1 à 1,0 | Calcul : le dispositif existe déjà, avec un plafond d'exonération de 200 € par an et par salarié. Je suppose un plafond relevé et 1 à 5 millions de salariés concernés, avec la moitié des prélèvements évités. |
+| 097, « droit au brut » | perte de recettes de 66 à 96 | Calcul : 250 € par mois, soit 3 000 € par an, représentent environ 8,9 points de cotisations. Le rendement d'un point selon Fipeco est de 7,4 Md€ sur les salaires du privé et de 10,8 Md€ sur tous les revenus d'activité. |
+| 117, intéressement des petites structures | perte de recettes de 0,1 à 0,6 | Calcul : environ 350 000 salariés de TPE perçoivent une prime en 2023. J'ai supposé un gain de couverture de 10 à 20 points et une prime moyenne d'environ 2 000 €. |
+
+- **Droit au brut :** le montant est une perte de recettes brute. Je n'ai pas déduit les économies chiffrées ailleurs par le candidat (assurance chômage, frein d'urgence), car il les présente comme le financement. Le ratio net/brut de 78 % est une hypothèse non sourcée. Des chiffrages de presse (40 à 50 Md€) sont ressortis des recherches, mais je n'ai pas pu les vérifier sur une page d'auteur et je ne les ai pas retenus.
+- **Intéressement :** je n'ai pas pu lire les pages de la Dares, bloquées par un contrôle anti-robot. L'extrait vient d'une synthèse de Clés du social, et le validateur a exigé une source officielle ou un institut. J'ai donc ajouté l'extrait Fipeco sur l'assiette des cotisations. La prime moyenne de 2 000 € est un ordre de grandeur issu de la Dares que je n'ai pas pu recopier.
+
+TERMINÉ 4 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/attal-renaissance/travail-salaires: 4/4 mesures chiffrées, 0 erreur(s)

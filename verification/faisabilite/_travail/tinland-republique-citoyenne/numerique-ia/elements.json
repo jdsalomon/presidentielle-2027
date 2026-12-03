@@ -1,0 +1,37 @@
+{
+ "unite": "tinland-republique-citoyenne/numerique-ia",
+ "a_examiner": [
+  {
+   "ref": "numerique-ia/education-numerique",
+   "position": "Dote toutes les écoles d'ordinateurs récents, un par élève, avec internet haut ou très haut débit."
+  },
+  {
+   "ref": "numerique-ia/taxation-numerique",
+   "position": "Instaure une taxe annuelle sur les machines et l'IA (TAMIA) payée par les propriétaires de matériel, taxe les grands groupes internationaux et ne taxe pas les sites d'échanges entre particuliers."
+  },
+  {
+   "ref": "numerique-ia/surveillance",
+   "position": "Refuse le projet INDECT et réglemente strictement la vidéosurveillance."
+  },
+  {
+   "ref": "numerique-ia/acces-internet",
+   "position": "Déploie l'internet très haut débit sur l'ensemble du territoire pour un accès gratuit et direct à l'information, notamment au site de vote participatif."
+  },
+  {
+   "ref": "numerique-ia/ia-travail",
+   "position": "Instaure la TAMIA, taxe annuelle sur les machines et l'IA proportionnelle à leur performance, finançant revenu universel et assurance maladie."
+  },
+  {
+   "ref": "numerique-ia/democratie-numerique",
+   "position": "Offre à chaque foyer un site de vote participatif et soumet les lois stratégiques à un vote en ligne sécurisé (90 % de participation et 80 % d'acceptation)."
+  },
+  {
+   "ref": "numerique-ia/neutralite-net",
+   "position": "Liberté totale du net : abroge le décret d'application de l'article 20 de la LPM et met fin à la loi Hadopi."
+  },
+  {
+   "ref": "numerique-ia/ondes-compteurs",
+   "position": "Interdit totalement les compteurs « intelligents » (Linky) et fixe le niveau maximum à 0,6 pour les antennes WiFi."
+  }
+ ]
+}

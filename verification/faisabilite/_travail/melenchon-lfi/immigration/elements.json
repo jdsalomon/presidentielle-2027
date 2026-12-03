@@ -1,0 +1,77 @@
+{
+ "unite": "melenchon-lfi/immigration",
+ "a_examiner": [
+  {
+   "ref": "immigration/asile-criteres",
+   "position": "Garantit sans concession le droit d'asile, supprime la liste des pays d'origine sûrs, améliore la prise en compte des identités de genre et orientations sexuelles et garantit l'indépendance de l'Ofpra."
+  },
+  {
+   "ref": "immigration/integration",
+   "position": "Développe les structures d'alphabétisation et les cours de français pour non-francophones et sépare les dispositifs pour illettrés et allophones."
+  },
+  {
+   "ref": "immigration/schengen-ue",
+   "position": "Met en place par de nouveaux traités un dispositif d'accueil digne des demandeurs d'asile et sanctionne les États membres qui ne respectent pas les droits humains."
+  },
+  {
+   "ref": "immigration/regularisation",
+   "position": "Veut régulariser les travailleurs, étudiants et parents d'enfants scolarisés sans papiers."
+  },
+  {
+   "ref": "immigration/droit-sol",
+   "position": "Garantit le droit du sol intégral, le rétablit sur tout le territoire et facilite l'accès à la nationalité."
+  },
+  {
+   "ref": "immigration/naturalisation",
+   "position": "Garantit le droit du sol intégral et facilite l'accès à la nationalité française."
+  },
+  {
+   "ref": "immigration/etudiants",
+   "position": "Instaure la gratuité de l'enseignement supérieur quelle que soit la nationalité et rétablit l'égalité d'accès aux aides au logement, y compris pour les étrangers."
+  },
+  {
+   "ref": "immigration/asile-accueil-droits",
+   "position": "Accueille dignement les demandeurs d'asile avec structures d'hébergement suffisantes et guichet unique, renforce le HCR, sanctionne les États membres violant les droits humains."
+  },
+  {
+   "ref": "immigration/titres-sejour",
+   "position": "Facilite l'accès aux visas et fait de la carte de séjour de dix ans le titre de référence."
+  },
+  {
+   "ref": "immigration/retention",
+   "position": "Abolit l'enfermement des mineurs et des familles avec enfants en rétention et fait respecter l'interdiction d'expulsion des enfants."
+  },
+  {
+   "ref": "immigration/ame-sante",
+   "position": "Intègre l'AME au régime général de la Sécurité sociale, abroge les restrictions de 2026, renforce sa couverture et maintient l'accès aux soins des sans-titre."
+  },
+  {
+   "ref": "immigration/talents",
+   "position": "Pérennise et élargit le programme PAUSE pour étudiants et scientifiques réfugiés et permet aux médecins diplômés hors UE d'exercer durablement par validation des équivalences."
+  },
+  {
+   "ref": "immigration/codeveloppement",
+   "position": "S'oppose aux accords commerciaux inéquitables pour éviter l'exil des populations."
+  },
+  {
+   "ref": "immigration/vote-etrangers",
+   "position": "Institue le droit de vote des étrangers aux élections locales."
+  },
+  {
+   "ref": "immigration/contentieux-admin",
+   "position": "Garantit l'égalité de traitement des étrangers devant la justice, en abolissant les procédures d'exception."
+  },
+  {
+   "ref": "immigration/droits-fondamentaux",
+   "position": "Abroge les dernières lois asile et immigration, la circulaire Retailleau et les textes criminalisant étrangers et aidants, garantit l'accès aux droits, l'égalité devant la justice et interdit certains usages de l'IA sur les flux migratoires."
+  },
+  {
+   "ref": "immigration/solidarite-aidants",
+   "position": "Abroge les textes criminalisant les personnes étrangères et aidantes et ne plus utiliser associations et services publics comme accessoires de la politique migratoire."
+  },
+  {
+   "ref": "immigration/climat",
+   "position": "Crée un statut de « détresse environnementale » avec protection temporaire pouvant devenir durable, et agit sur les conséquences climatiques par transferts de technologies et coopération."
+  }
+ ]
+}

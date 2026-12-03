@@ -1,0 +1,468 @@
+{
+ "nouveaux_sujets": [
+  {
+   "slug": "accessibilite",
+   "question": "Quel calendrier et quels moyens pour rendre accessibles aux personnes handicapées les bâtiments publics, les équipements et la mobilité dans les territoires ?",
+   "description": "Échéances de mise en accessibilité des bâtiments et équipements publics, intégration du handicap dans l'urbanisme, les transports et la commande publique."
+  },
+  {
+   "slug": "integration",
+   "question": "Quel rôle pour les communes et les départements dans la politique d'intégration des personnes immigrées ?",
+   "description": "Niveau de décentralisation de la politique d'intégration, apprentissage du français et actions locales d'intégration."
+  }
+ ],
+ "affectations": [
+  {
+   "id": "cazeneuve-la-convention-019",
+   "sujets": [
+    "securite"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-046",
+   "sujets": [
+    "justice"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-051",
+   "sujets": [
+    "echelons",
+    "asso"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-068",
+   "sujets": [
+    "industrie",
+    "entreprises",
+    "sup"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-069",
+   "sujets": [
+    "entreprises",
+    "industrie"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-076",
+   "sujets": [
+    "mobilite"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-079",
+   "sujets": [
+    "ecoles",
+    "climat"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-081",
+   "sujets": [
+    "ecoles",
+    "climat",
+    "amenagement"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-082",
+   "sujets": [
+    "climat",
+    "amenagement",
+    "etat"
+   ]
+  },
+  {
+   "id": "attal-renaissance-206",
+   "sujets": [
+    "carte-scolaire"
+   ]
+  },
+  {
+   "id": "attal-renaissance-217",
+   "sujets": [
+    "justice"
+   ]
+  },
+  {
+   "id": "attal-renaissance-218",
+   "sujets": [
+    "justice"
+   ]
+  },
+  {
+   "id": "attal-renaissance-220",
+   "sujets": [
+    "illegal"
+   ]
+  },
+  {
+   "id": "philippe-horizons-262",
+   "sujets": [
+    "commerce",
+    "amenagement"
+   ]
+  },
+  {
+   "id": "collovati-le-peuple-francais-139",
+   "sujets": [
+    "medecins"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-040",
+   "sujets": [
+    "securite"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-061",
+   "sujets": [
+    "integration",
+    "echelons"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-071",
+   "sujets": [
+    "securite",
+    "justice"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-078",
+   "sujets": [
+    "securite",
+    "maires"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-081",
+   "sujets": [
+    "ville"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-085",
+   "sujets": [
+    "fiscalite"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-086",
+   "sujets": [
+    "etat",
+    "sp"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-087",
+   "sujets": [
+    "etat",
+    "maires"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-088",
+   "sujets": [
+    "maires"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-089",
+   "sujets": [
+    "amenagement",
+    "echelons"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-090",
+   "sujets": [
+    "amenagement"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-118",
+   "sujets": [
+    "logement",
+    "sru"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-120",
+   "sujets": [
+    "fiscalite",
+    "logement"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-124",
+   "sujets": [
+    "mobilite"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-125",
+   "sujets": [
+    "rail",
+    "mobilite"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-127",
+   "sujets": [
+    "mobilite"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-136",
+   "sujets": [
+    "soins",
+    "medecins"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-146",
+   "sujets": [
+    "soins"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-151",
+   "sujets": [
+    "social"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-159",
+   "sujets": [
+    "accessibilite"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-162",
+   "sujets": [
+    "autonomie"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-171",
+   "sujets": [
+    "autonomie",
+    "asso"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-190",
+   "sujets": [
+    "sp",
+    "asso"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-201",
+   "sujets": [
+    "asso",
+    "climat",
+    "autonomie"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-205",
+   "sujets": [
+    "accessibilite"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-207",
+   "sujets": [
+    "sport"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-209",
+   "sujets": [
+    "asso",
+    "commerce"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-221",
+   "sujets": [
+    "autonomie",
+    "asso"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-224",
+   "sujets": [
+    "integration"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-228",
+   "sujets": [
+    "soins"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-263",
+   "sujets": [
+    "carte-scolaire"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-269",
+   "sujets": [
+    "culture",
+    "ecoles"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-271",
+   "sujets": [
+    "culture",
+    "asso",
+    "sport",
+    "sp"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-288",
+   "sujets": [
+    "climat"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-292",
+   "sujets": [
+    "zan"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-294",
+   "sujets": [
+    "agri"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-300",
+   "sujets": [
+    "entreprises",
+    "climat"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-301",
+   "sujets": [
+    "agri",
+    "ecoles"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-303",
+   "sujets": [
+    "industrie",
+    "entreprises"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-304",
+   "sujets": [
+    "industrie",
+    "entreprises"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-305",
+   "sujets": [
+    "industrie",
+    "entreprises"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-311",
+   "sujets": [
+    "entreprises"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-316",
+   "sujets": [
+    "culture"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-318",
+   "sujets": [
+    "amenagement",
+    "etat"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-319",
+   "sujets": [
+    "amenagement",
+    "rail"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-320",
+   "sujets": [
+    "climat"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-321",
+   "sujets": [
+    "mobilite",
+    "amenagement"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-322",
+   "sujets": [
+    "anru",
+    "logement"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-323",
+   "sujets": [
+    "etat",
+    "sp"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-324",
+   "sujets": [
+    "sp"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-325",
+   "sujets": [
+    "enr",
+    "amenagement"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-326",
+   "sujets": [
+    "climat",
+    "tourisme"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-327",
+   "sujets": [
+    "amenagement",
+    "tourisme",
+    "etat"
+   ]
+  }
+ ]
+}

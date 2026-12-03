@@ -1,0 +1,11 @@
+Les 8 mesures ont chacune une ligne, et le validateur ne signale aucune erreur. Cinq d'entre elles n'ont pas de montant, et la ligne 014 repose sur un repère que j'ai choisi.
+
+- **014 (réarmement) :** 3,8 à 7,6 Md€ par an, confiance faible. Le candidat ne donne aucun montant. J'ai pris comme repère l'écart entre le projet de loi actualisant la loi de programmation militaire (76,3 Md€ en 2030) et l'option haute de la commission du Sénat (83,9 Md€).
+- **089 (DARPA européenne) :** 1 à 3,8 Md€ par an, confiance faible. Le bas est le budget de l'Agence de l'innovation de défense française, le haut celui de la DARPA américaine. Je n'ai pas pu ouvrir la page de la Cour des comptes pour recopier ce second chiffre.
+- **090 (dôme de fer) :** 10 à 50 Md€ par an, confiance faible. C'est un coût européen lissé sur 10 ans, la part française n'est pas fixée.
+- **108 (fonds d'investissement) :** 0,15 à 0,24 Md€ en une fois, confiance faible. C'est une opération financière, qui touche la dette et non le déficit. Je l'ai calculée d'après le fonds Ace Aéro Partenaires.
+- **Inestimables :** 059 (revue des programmes d'armement), 088 (dépendance logistique), 156 (préférence européenne) et 200. Il manque un objectif, un périmètre ou un écart de prix pour chacune. La ligne 200 est marquée doublon de 014, sans montant ajouté.
+
+TERMINÉ 8 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/attal-renaissance/defense: 8/8 mesures chiffrées, 0 erreur(s)

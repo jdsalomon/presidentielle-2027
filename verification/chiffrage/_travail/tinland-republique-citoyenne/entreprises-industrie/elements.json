@@ -1,0 +1,37 @@
+{
+ "unite": "tinland-republique-citoyenne/entreprises-industrie",
+ "a_chiffrer": [
+  {
+   "ref": "tinland-republique-citoyenne-054",
+   "texte": "[tinland-republique-citoyenne-054] Encourager et promouvoir les activités de réparation et de recyclage des biens matériels et les filières de production de pièces détachées — Afin d'éviter de produire inutilement de nouveaux biens. | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/constitution-1ere-republique-citoyenne.md (https://www.sergetinland2027.fr/constitution-1ere-republique-citoyenne/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-061",
+   "texte": "[tinland-republique-citoyenne-061] Taxer le transport routier, ferroviaire et aérien de marchandises en fonction de la distance parcourue, pour rendre compétitives les productions locales — Plus un produit est lointain, plus il est cher. Sont exemptées les productions qui n'existent pas sur le sol de la République. | incidence estimée : hausse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/constitution-1ere-republique-citoyenne.md (https://www.sergetinland2027.fr/constitution-1ere-republique-citoyenne/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-072",
+   "texte": "[tinland-republique-citoyenne-072] Passer les effectifs de la DGCCRF de 3 000 à 10 000 inspecteurs et contrôleurs — Action immédiate pour protéger les consommateurs. | chiffres donnés : 10 000 inspecteurs et contrôleurs (cible) ; 3 000 inspecteurs et contrôleurs (reference) | échéance : dès avril 2027 | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/economie.md (https://www.sergetinland2027.fr/economie/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-091",
+   "texte": "[tinland-republique-citoyenne-091] Allègement fiscal des entreprises | incidence estimée : baisse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/economie.md (https://www.sergetinland2027.fr/economie/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-098",
+   "texte": "[tinland-republique-citoyenne-098] Ne pas attribuer le CIR et le CICE aux entreprises qui suppriment des emplois sur le territoire français | incidence estimée : hausse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/economie.md (https://www.sergetinland2027.fr/economie/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-349",
+   "texte": "[tinland-republique-citoyenne-349] Baisse des charges sur les entreprises | échéance : le plus vite possible | incidence estimée : baisse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/social.md (https://www.sergetinland2027.fr/social/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-389",
+   "texte": "[tinland-republique-citoyenne-389] Mettre au point au niveau industriel les nouveaux matériaux et propulseurs de troisième et quatrième génération permettant le retour permanent de l'homme sur la Lune | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/spatial.md (https://www.sergetinland2027.fr/spatial/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-390",
+   "texte": "[tinland-republique-citoyenne-390] Établir le programme de colonisation de la Lune afin de développer une industrie minière conséquente et permanente, aide directe aux industries terrestres | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/spatial.md (https://www.sergetinland2027.fr/spatial/)"
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "unite": "becht-sans-etiquette/ecole",
+ "a_examiner": [
+  {
+   "ref": "ecole/enseignements-nouveaux",
+   "position": "Cours d'hygiène et de santé, sophrologie et méditation, histoire des religions sans prosélytisme."
+  },
+  {
+   "ref": "ecole/numerique",
+   "position": "IA outil quotidien de l'élève et du professeur, service public numérique de l'éducation avec leçon type pour chaque cours."
+  },
+  {
+   "ref": "ecole/salaires",
+   "position": "Porter le début de carrière à 1,8 SMIC pour un professeur des écoles et 2,3 SMIC pour un agrégé (contre 1,5 et 1,8), financé notamment par la baisse démographique."
+  },
+  {
+   "ref": "ecole/sante",
+   "position": "À terme un infirmier par établissement du secondaire veillant à la santé mentale, cours d'hygiène et de santé, temps de sophrologie et méditation."
+  },
+  {
+   "ref": "ecole/arts-sport",
+   "position": "Quatre après-midis de sport en clubs scolaires, Louvre et Orsay itinérants, CAPES d'histoire de l'art."
+  },
+  {
+   "ref": "ecole/fondamentaux",
+   "position": "Plan « mathématiques et sciences » avec examen de sciences en fin de collège, valorisation du français et de l'orthographe."
+  },
+  {
+   "ref": "ecole/formation-ens",
+   "position": "Former les enseignants dès la première année d'université dans des écoles normales recréées, axées sur la pédagogie autant que les savoirs."
+  },
+  {
+   "ref": "ecole/pilotage",
+   "position": "Replacer la France dans les 10 premiers pays au classement PISA."
+  },
+  {
+   "ref": "ecole/discipline",
+   "position": "Poursuite systématique des agressions d'enseignants, protection légale face aux élèves violents, écoles de la dernière chance, apprentissage du respect et de la propreté."
+  },
+  {
+   "ref": "ecole/pedagogie-notes",
+   "position": "Réformer les méthodes vers plus de transversalité pour apprendre à réfléchir, créer et innover."
+  },
+  {
+   "ref": "ecole/handicap",
+   "position": "Maintenir la scolarisation en classe ordinaire ou Ulis, accompagnants revalorisés, plus de classes spécialisées, places en IME et passerelles."
+  },
+  {
+   "ref": "ecole/civique-laicite",
+   "position": "Acceptation des lois et valeurs de la République comme condition pour vivre en France, enfants formés dans les écoles de la République, pas de menus religieux dans les cantines publiques, histoire des religions."
+  },
+  {
+   "ref": "ecole/recrutement",
+   "position": "Doter les établissements de l'autonomie de recruter les enseignants selon leur projet pédagogique ; créer un CAPES d'histoire de l'art."
+  },
+  {
+   "ref": "ecole/prive",
+   "position": "Faire veiller l'école publique comme privée à la mixité tout en visant l'excellence."
+  },
+  {
+   "ref": "ecole/carte-mixite",
+   "position": "Faire veiller l'école publique comme privée à la mixité."
+  },
+  {
+   "ref": "ecole/college-brevet",
+   "position": "Remplacer le brevet des collèges par un brevet primaire et créer une classe passerelle d'un an après le CM2."
+  },
+  {
+   "ref": "ecole/autonomie-gouvernance",
+   "position": "Autonomie des établissements pour recruter les enseignants et décentralisation de leur gestion au niveau des territoires."
+  },
+  {
+   "ref": "ecole/superieur",
+   "position": "Supprimer Parcoursup au profit d'une épreuve complémentaire au bac propre à chaque spécialité, places ajustées aux besoins de l'emploi ; classes Prépa-Talents dans les quartiers prioritaires."
+  },
+  {
+   "ref": "ecole/cantine",
+   "position": "Garantir un menu sans viande dans la restauration collective mais pas de menus religieux dans les cantines publiques."
+  },
+  {
+   "ref": "ecole/rythmes",
+   "position": "Retour à cinq jours avec le mercredi matin, classe finissant à 15 heures, quatre après-midis de sport en clubs scolaires."
+  },
+  {
+   "ref": "ecole/soutien-periscolaire",
+   "position": "Rendre le périscolaire quasi gratuit, hors repas, animé par des bénévoles formés dans un cadre intergénérationnel."
+  },
+  {
+   "ref": "ecole/obligation-famille",
+   "position": "Enfants apprenant les lois et valeurs de la République dans les écoles de la République et non dans des écoles religieuses hors contrat."
+  },
+  {
+   "ref": "ecole/ecoles-proximite",
+   "position": "Garantie des 15 services de proximité : école maternelle et élémentaire à moins de 20 minutes, collège et lycée à moins de 40 minutes."
+  },
+  {
+   "ref": "ecole/gratuite",
+   "position": "Périscolaire quasi gratuit hors repas, animé par des bénévoles formés."
+  },
+  {
+   "ref": "ecole/langues-outremer",
+   "position": "Garantir le maintien et l'enseignement des langues régionales sur le territoire."
+  },
+  {
+   "ref": "ecole/illettrisme-fle",
+   "position": "Imposer à toute personne légalement accueillie d'apprendre la langue et la culture, avec les moyens de le faire vite."
+  },
+  {
+   "ref": "ecole/etranger",
+   "position": "Renforcer les bourses scolaires pour les Français de l'étranger."
+  }
+ ]
+}

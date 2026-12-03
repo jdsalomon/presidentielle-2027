@@ -1,0 +1,22 @@
+Les 17 éléments du thème « travail-salaires » sont vérifiés et le validateur final ne signale aucune erreur. Les lignes sont dans `f01.jsonl` (10 éléments), `f02.jsonl` (7 éléments) et `f03.jsonl` (4 incohérences ou omissions).
+
+**Verdicts :**
+- **Exacts (5) :** a035 (Cour des comptes), a036 (accidents du travail), a037 (syndicalisation), 187 (taxe sur les avantages sociaux) et 191 (exonération des apprentis).
+- **Trompeurs (2) :** a014 (consommation des ménages) et a028 (taux d'activité des jeunes).
+- **Approximatifs (4) :** a032 et c008 (économies de cotisations), a054 (nationalité dans la fonction publique) et 145 (chèques apprentissage).
+- **Invérifiables (6) :** a033, a034, a055, c007, 182 et 192.
+
+**Réserves sur les sources :**
+- **a032 et c008 :** je n'ai pas pu ouvrir la page Urssaf. Le barème vient d'une page de economie.gouv.fr et de résumés de recherche. Le calcul est donc une estimation d'ordre de grandeur.
+- **191 :** le chiffre de 320 M€ vient du rapport du Sénat tel que résumé par une recherche. Je n'ai pas pu le recopier depuis la page. L'extrait cité porte sur le maintien de l'exonération.
+- **145 :** le contre-budget ne dit pas quel dispositif désignent les « chèques apprentissages ». J'ai pris les aides aux employeurs d'apprentis comme repère, donc le verdict reste prudent.
+
+**Incohérences et omissions :**
+- **Partage en tiers :** le livret annonce un tiers des économies pour le déficit, un tiers pour les ménages, un tiers pour les entreprises. Le contre-budget donne environ 44 %, 31 % et 25 %.
+- **Baisse des prélèvements :** le livret vise 46 à 40 % du PIB. Le contre-budget ne prévoit qu'une baisse nette de 14 Md€ (45 Md€ de baisses moins 31 Md€ de nouvelles recettes).
+- **Montant des baisses d'impôts :** le bilan de la page 5 affiche « -20 Md€ » alors que le tableau annexe indique 45 Md€. Les deux se rejoignent en net, mais le montant affiché n'est pas le même.
+- **Omission :** l'exonération de cotisations liée à la hausse de 10 % des salaires n'apparaît dans aucune ligne du contre-budget.
+
+TERMINÉ 17 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/le-pen-rn/travail-salaires: 17/17 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

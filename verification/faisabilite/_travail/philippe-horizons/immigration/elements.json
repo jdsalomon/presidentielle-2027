@@ -1,0 +1,73 @@
+{
+ "unite": "philippe-horizons/immigration",
+ "a_examiner": [
+  {
+   "ref": "immigration/eloignement",
+   "position": "Exécute les éloignements depuis Mayotte via des centres de retour dans des pays tiers et expulse les étudiants étrangers qui ne vont pas en cours."
+  },
+  {
+   "ref": "immigration/volume-flux",
+   "position": "Veut diviser par deux l'immigration légale pour revenir au niveau d'il y a 15 ans, et fixer des quotas pour l'immigration de travail."
+  },
+  {
+   "ref": "immigration/asile-criteres",
+   "position": "Supprime l'asile à vie par une révision régulière de la protection, fait voter chaque année la liste des pays sûrs, met fin à la protection des étrangers délinquants, crée un régime européen d'urgence contre le chantage migratoire et suspend les demandes à Mayotte et en Guyane pendant le quinquennat."
+  },
+  {
+   "ref": "immigration/immigration-travail",
+   "position": "Fixe des quotas pour choisir l'immigration de travail, notamment dans les métiers en tension."
+  },
+  {
+   "ref": "immigration/integration",
+   "position": "Renforce l'intégration par la langue, le travail et l'adhésion aux valeurs républicaines, notamment laïcité et égalité femmes-hommes."
+  },
+  {
+   "ref": "immigration/schengen-ue",
+   "position": "Instaure un verrou Schengen contre les régularisations massives, un régime européen d'urgence contre le chantage migratoire et demande l'aide de Frontex à Mayotte."
+  },
+  {
+   "ref": "immigration/regularisation",
+   "position": "Instaure un verrou Schengen empêchant tout État européen d'engager seul une régularisation massive au-delà d'un seuil défini en commun."
+  },
+  {
+   "ref": "immigration/regroupement-familial",
+   "position": "Suspend le regroupement familial pendant tout le quinquennat, avec un moratoire total sur les voies d'immigration à Mayotte, familiale comprise."
+  },
+  {
+   "ref": "immigration/droit-sol",
+   "position": "Sans revenir sur le droit du sol, rend l'acquisition de la nationalité non automatique ; suspend totalement le droit du sol à Mayotte pendant plusieurs années."
+  },
+  {
+   "ref": "immigration/naturalisation",
+   "position": "Sans revenir sur le droit du sol, la nationalité ne doit plus jamais être acquise automatiquement."
+  },
+  {
+   "ref": "immigration/etudiants",
+   "position": "Vérifie que les étudiants étrangers peuvent financer leurs études, applique la hausse des droits d'inscription hors Europe et expulse ceux qui ne vont pas en cours."
+  },
+  {
+   "ref": "immigration/etrangers-delinquants",
+   "position": "Rétablit la double peine (expulsion immédiate et retrait des aides) et met fin à la protection internationale des étrangers délinquants."
+  },
+  {
+   "ref": "immigration/prestations-sociales",
+   "position": "Aligne les aides sociales versées aux étrangers sur la moyenne européenne."
+  },
+  {
+   "ref": "immigration/centres-retour",
+   "position": "Utilise les centres de retour du règlement européen pour exécuter les éloignements, avec un centre français en Afrique de l'Est pour Mayotte."
+  },
+  {
+   "ref": "immigration/passeurs",
+   "position": "Sanctionne les passeurs à l'échelle européenne : gel des avoirs, interdiction du territoire, réseaux frappés."
+  },
+  {
+   "ref": "immigration/algerie",
+   "position": "Dénonce l'accord franco-algérien de 1968 et applique aux Algériens les mêmes règles qu'aux autres étrangers."
+  },
+  {
+   "ref": "immigration/outre-mer",
+   "position": "Moratoire total sur les voies d'immigration à Mayotte, suspension du droit du sol à Mayotte pendant plusieurs années, suspension des demandes d'asile à Mayotte et en Guyane pendant le quinquennat, centres de retour et appui de Frontex."
+  }
+ ]
+}

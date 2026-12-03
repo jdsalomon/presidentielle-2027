@@ -1,0 +1,970 @@
+{
+ "unite": "mikolajczak-equinoxe/finances-publiques-fiscalite",
+ "a_verifier": [
+  {
+   "ref": "mikolajczak-equinoxe-a006",
+   "texte": "[mikolajczak-equinoxe-a006] AFFIRMATION (constat) : Le pouvoir économique se concentre entre les mains de quelques oligarques et la finance se déconnecte de l'économie réelle | source citée par le candidat : aucune | citation : « nous voyons le pouvoir économique se concentrer entre les mains de quelques oligarques. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-08-manifeste-pour-en-finir-avec-la-demesure.md, p. 6 (https://parti-equinoxe.fr/wp-content/uploads/2026/08/Manifeste-du-parti-Equinoxe-Pour-en-finir-avec-la-demesure.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-a011",
+   "texte": "[mikolajczak-equinoxe-a011] AFFIRMATION (constat) : Le document est un contre-budget d'urgence borné à 2027, qui ne chiffre pas le programme sur cinq ans et ne contient aucune réforme structurelle | source citée par le candidat : aucune | citation : « Ce document est un contre-budget d’urgence, borné à l’année 2027. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 5 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-a012",
+   "texte": "[mikolajczak-equinoxe-a012] AFFIRMATION (constat) : Le Gouvernement propose 43 milliards d'euros d'économies et son seul horizon est de stabiliser le déficit à 5 % du PIB | chiffres : 43 milliards d’euros économies ; 5% du PIB déficit | source citée par le candidat : aucune | citation : « Alors que le Gouvernement propose 43 milliards d’euros d’économies, son seul horizon reste de stabiliser le déficit à 5% du PIB. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 3 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-a013",
+   "texte": "[mikolajczak-equinoxe-a013] AFFIRMATION (constat) : Sans mesure nouvelle, le déficit public atteindrait 6,4 % du PIB en 2027 | chiffres : 6,4% du PIB | source citée par le candidat : aucune | citation : « sans mesure nouvelle, le déficit public atteindrait 6,4% du PIB en 2027. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 3 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-a014",
+   "texte": "[mikolajczak-equinoxe-a014] AFFIRMATION (constat) : Le déficit a atteint 5,4 % du PIB en 2026 et devrait se dégrader à 6,4 % en 2027 si aucune mesure n'est prise, alors que la France ne traverse pas de crise économique | chiffres : 5,4% du PIB ; 6,4% du PIB | source citée par le candidat : aucune | citation : « a atteint 5,4% du PIB en 2026 et devrait se dégrader à 6,4% en 2027 si aucune mesure n’est prise » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 8 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-a015",
+   "texte": "[mikolajczak-equinoxe-a015] AFFIRMATION (constat) : La dette publique s'établit à 119 % du PIB fin 2026 | chiffres : 119% du PIB | source citée par le candidat : aucune | citation : « Cette dernière s’établit à 119% du PIB fin 2026. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 8 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-a016",
+   "texte": "[mikolajczak-equinoxe-a016] AFFIRMATION (constat) : En 2027, l'État paiera 91 milliards d'euros d'intérêts, 12 Md€ de plus qu'en 2026 et davantage que le budget des armées | chiffres : 91 milliards d’euros intérêts ; 12 Md€ de plus qu'en 2026 | source citée par le candidat : aucune | citation : « En 2027, l’État paiera 91 milliards d’euros d’intérêts, c’est 12 Md€ de plus qu’en 2026 et davantage que le budget des armées. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 8 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-a017",
+   "texte": "[mikolajczak-equinoxe-a017] AFFIRMATION (constat) : Le taux d'emprunt à dix ans a franchi 5 % en octobre 2026, niveau inédit depuis le début des années 2000, avec un écart croissant avec l'Allemagne ; la facture d'intérêts augmentera d'environ 10 Md€ par an | chiffres : 5% taux d'emprunt à dix ans ; 10 Md€ par an | source citée par le candidat : aucune | citation : « Notre taux d’emprunt à dix ans a franchi 5% en octobre 2026, un niveau inédit depuis le début des années 2000 » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 8 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-a019",
+   "texte": "[mikolajczak-equinoxe-a019] AFFIRMATION (constat) : Les Français épargnent près de 18 % de leur revenu en 2025, contre 14,6 % en moyenne avant le Covid | chiffres : près de 18% du revenu ; 14,6% du revenu | source citée par le candidat : aucune | citation : « les Français épargnent beaucoup : près de 18% de leur revenu en 2025, contre 14,6% en moyenne avant le Covid. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 9 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-a020",
+   "texte": "[mikolajczak-equinoxe-a020] AFFIRMATION (constat) : Les 20 % de ménages les plus aisés, en particulier les retraités, mettent de côté plus d'un quart de leur revenu, les plus modestes presque rien | chiffres : 20% des ménages les plus aisés | source citée par le candidat : aucune | citation : « les 20% de ménages les plus aisés, en particulier les retraités, mettent de côté plus d’un quart de leur revenu, les plus modestes, presque rien. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 9 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-a021",
+   "texte": "[mikolajczak-equinoxe-a021] AFFIRMATION (constat) : Le tendanciel 2027 comprend des hausses déjà décidées ou inévitables : charge de la dette +12 Mds, loi de programmation militaire +6,4 Mds, sécurité intérieure et justice +1,3 Md, contribution au budget européen +2,5 Mds | chiffres : +12 Mds d'euros ; +6,4 Mds d'euros ; +1,3 Md d'euros ; +2,5 Mds d'euros | source citée par le candidat : aucune | citation : « Ce tendanciel comprend aussi des hausses déjà décidées ou inévitables : la charge de la dette (+12 Mds), le budget des armées prévu par la loi de programmation militaire (+6,4 Mds) » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 10 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-a029",
+   "texte": "[mikolajczak-equinoxe-a029] AFFIRMATION (constat) : Dans les deux cas (indexation sur l'inflation hors croissance ou désindexation totale), le PLF ne baisse pas en valeur absolue les crédits alloués | source citée par le candidat : aucune | citation : « Dans les deux cas, il n’y a pas de baisse absolue des crédits alloués. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 18 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-a030",
+   "texte": "[mikolajczak-equinoxe-a030] AFFIRMATION (constat) : 0,4 milliard d'euros d'économies du PLF ne sont pas repris dans le contre-budget : 0,2 sur l'écologie et 0,2 sur l'aide médicale de l'État | chiffres : 0,4 milliard d’euros économies du PLF non reprises | source citée par le candidat : aucune | citation : « 0,4 milliard d’euros d’économies du PLF n’ont pas été repris dans » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 18 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-a035",
+   "texte": "[mikolajczak-equinoxe-a035] AFFIRMATION (constat) : Les fraudes fiscale et sociale estimées en France en 2023 : graphique indiquant 80 à 120 milliards d'euros, 13 milliards dont 2 détectés, et 18 milliards (attribution des montants entre fraude fiscale et sociale peu lisible) | chiffres : 80 à 120 milliards d’euros fraude estimée ; 13 milliards d’euros fraude estimée ; 2 milliards d’euros détectés ; 18 milliards d’euros fraude | source citée par le candidat : Haut Conseil du financement de la protection sociale et Assemblée nationale (2025), d'après Vie publique | citation : « Les fraudes fiscale et sociale estimées en France en 2023 » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 26 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-a036",
+   "texte": "[mikolajczak-equinoxe-a036] AFFIRMATION (constat) : Les recettes publiques ont diminué, passant de 54,3 % du PIB en 2017 à 51 % en 2027 (estimation) | chiffres : 54,3% du PIB ; 51% du PIB | source citée par le candidat : aucune | citation : « Les recettes publiques ont diminué ces dernières années, passant de 54,3% du PIB en 2017 à 51% en 2027 (estimation). » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 23 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-a038",
+   "texte": "[mikolajczak-equinoxe-a038] AFFIRMATION (constat) : Le taux de prélèvements obligatoires de la France est élevé si l'on se compare à ses voisins | source citée par le candidat : aucune | citation : « Malgré un taux de prélèvements obligatoires élevé si l’on se compare à nos voisins » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 23 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-a039",
+   "texte": "[mikolajczak-equinoxe-a039] AFFIRMATION (constat) : Les exonérations de cotisations sociales pèsent aujourd'hui environ 80 milliards d'euros | chiffres : environ 80 milliards d’euros exonérations | source citée par le candidat : aucune | citation : « Les exonérations de cotisations sociales pèsent aujourd’hui environ 80 milliards d’euros. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 24 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-a041",
+   "texte": "[mikolajczak-equinoxe-a041] AFFIRMATION (constat) : Certaines multinationales réduisent leurs impôts en France grâce à des prix de transfert abusifs, notamment via des filiales dans des pays à fiscalité privilégiée | source citée par le candidat : aucune | citation : « Certaines multinationales réduisent leurs impôts en France grâce à des prix de transfert abusifs » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 24 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-a042",
+   "texte": "[mikolajczak-equinoxe-a042] AFFIRMATION (constat) : Le patrimoine des Françaises et des Français est de plus en plus concentré, tandis que la transmission des gros héritages bénéficie de nombreuses exonérations | source citée par le candidat : aucune | citation : « Le patrimoine des Françaises et des Français est de plus en plus concentré, tandis que la transmission des gros héritages bénéficie de nombreuses exonérations. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 25 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-a043",
+   "texte": "[mikolajczak-equinoxe-a043] AFFIRMATION (constat) : La taxe d'habitation sur la résidence principale a été supprimée en 2023 | chiffres : 2023 année | source citée par le candidat : aucune | citation : « Supprimée en 2023 sur la résidence principale, la taxe d’habitation est rétablie uniquement pour les 20% de ménages les plus aisés. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 25 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-a073",
+   "texte": "[mikolajczak-equinoxe-a073] AFFIRMATION (constat) : Le pacte Dutreil a coûté 5,5 Md€ en 2024 et 1 % des bénéficiaires captent 65 % de l'avantage | chiffres : 5,5 Md€ coût en 2024 ; 65% de l'avantage | source citée par le candidat : aucune | citation : « Le pacte Dutreil a coûté 5,5 Md€ en 2024 ; 1% des » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-a074",
+   "texte": "[mikolajczak-equinoxe-a074] AFFIRMATION (constat) : Avec un plafond d'exonération des indemnités de rupture ramené à environ 48 000 € (contre jusqu'à 300 000 €), 95 % des salariés restent entièrement exonérés | chiffres : 95% des salariés ; 48 000€ plafond d'exonération | source citée par le candidat : aucune | citation : « contre jusqu’à 300 000€ ; 95% des salariés restent entièrement exonérés. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-a076",
+   "texte": "[mikolajczak-equinoxe-a076] AFFIRMATION (constat) : Équinoxe affirme avoir veillé à ce que les recettes attendues des hausses d'impôts ne soient pas surestimées et à comptabiliser les impacts économiques sur l'activité | source citée par le candidat : aucune | citation : « Nous avons été vigilants à ce que les recettes attendues suite aux augmentations d’impôts ne soient pas surestimées » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 23 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-a081",
+   "texte": "[mikolajczak-equinoxe-a081] AFFIRMATION (prevision) : La réduction du déficit permet une moindre charge d'intérêts de 0,8 Md€ : 0,6 Md€ d'effet volume (32 Md€ d'emprunts en moins à 3,6 % de coût marginal) et 0,2 Md€ d'effet taux | chiffres : 0,8 Md€ moindre charge d'intérêts ; 32 Md€ d'emprunts en moins ; 3,6% coût marginal | source citée par le candidat : RESF PLF 2027, OAT 10 ans 4,3 %, taux apparent 2,5 % | citation : « Effet volume : 32 Md€ d’emprunts en moins × 3,6% de coût » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 43 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-a082",
+   "texte": "[mikolajczak-equinoxe-a082] AFFIRMATION (prevision) : Les dépenses pour l'hôpital, l'école, l'enfance et la justice ont des effets rapides sur les emplois, les salaires et les services : une part importante revient en recettes dès 2027 | source citée par le candidat : aucune | citation : « une part importante revient en recettes dès 2027. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 32 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-a085",
+   "texte": "[mikolajczak-equinoxe-a085] AFFIRMATION (constat) : Le livret de synthèse ne contient pas de chiffrage : un chiffrage complet, réaliste et sourcé du programme sera publié | source citée par le candidat : aucune | citation : « nous sortirons un chiffrage complet, réaliste, sourcé de notre programme. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-l-essentiel-programme-synthetique.md, p. 4 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-a086",
+   "texte": "[mikolajczak-equinoxe-a086] AFFIRMATION (constat) : Le livret sera complété par un contre-budget 2027 et par un programme complet intégrant un chiffrage sur cinq ans | chiffres : cinq ans durée du chiffrage | source citée par le candidat : aucune | citation : « par notre programme complet, auquel il sera intégré avec un chiffrage sur cinq ans » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-l-essentiel-programme-synthetique.md, p. 5 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c003",
+   "texte": "[mikolajczak-equinoxe-c003] CHIFFRAGE (recette) : 4,7 Md€ pour 15,1 millions de ménages — coût de l'abattement de 10 % en 2026, base du chiffrage de sa suppression | mesures : Supprimer l'abattement de 10 % sur le revenu fiscal de référence des retraités pour aligner la fiscalité des pensions su | source citée par le candidat : Voies et moyens 2026, tome II ; CAE, Focus n° 147 | citation : « CHIFFRAGE · Coût de l’abattement en 2026 : 4,7 Md€ pour 15,1 » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c004",
+   "texte": "[mikolajczak-equinoxe-c004] CHIFFRAGE (source) : Voies et moyens 2026, tome II ; CAE, Focus n° 147 — chiffrage de la suppression de l'abattement de 10 % sur les pensions | mesures : Supprimer l'abattement de 10 % sur le revenu fiscal de référence des retraités pour aligner la fiscalité des pensions su | source citée par le candidat : Voies et moyens 2026, tome II ; CAE, Focus n° 147 | citation : « Sources : Voies et moyens 2026, tome II ; CAE, Focus n° 147. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c005",
+   "texte": "[mikolajczak-equinoxe-c005] CHIFFRAGE (recette) : 1,4 Md€ moins 0,2 d'interaction, soit 1,2 Md€ — alignement du taux normal de CSG des pensions : assiette d'environ 160 Md€ × 0,9 point | mesures : Aligner le taux normal de CSG des pensions (8,3 %) sur celui des actifs | citation : « CHIFFRAGE · Assiette ≈ 160 Md€ en 2027 × 0,9 point ≈ 1,4 Md€, » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 45 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c006",
+   "texte": "[mikolajczak-equinoxe-c006] CHIFFRAGE (source) : Conseil des prélèvements obligatoires (2024) ; CAE ; IPP — chiffrage de l'alignement de la CSG des pensions | mesures : Aligner le taux normal de CSG des pensions (8,3 %) sur celui des actifs | source citée par le candidat : Conseil des prélèvements obligatoires (2024) ; CAE ; IPP | citation : « Sources : Conseil des prélèvements obligatoires (2024) ; CAE ; IPP. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 45 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c030",
+   "texte": "[mikolajczak-equinoxe-c030] CHIFFRAGE (source) : PLFSS 2027 ; RESF PLF 2027, tableau 11 — prise en compte de l'intéressement, de la participation et des primes dans la réduction générale (3,7 Md€) | mesures : Prendre en compte l'intéressement, la participation, l'abondement et la prime de partage de la valeur dans le calcul de  | source citée par le candidat : PLFSS 2027 ; RESF PLF 2027, tableau 11 | citation : « Sources : PLFSS 2027 ; RESF PLF 2027, tableau 11. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c031",
+   "texte": "[mikolajczak-equinoxe-c031] CHIFFRAGE (source) : RESF PLF 2027, tableau 11 — gel des allègements généraux (Smic de référence non revalorisé, 2,8 Md€) | mesures : Prolonger le gel des allègements généraux : le Smic de référence reste celui du 1er janvier 2026 | source citée par le candidat : RESF PLF 2027, tableau 11 | citation : « Sources : RESF PLF 2027, tableau 11. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c032",
+   "texte": "[mikolajczak-equinoxe-c032] CHIFFRAGE (recette) : 4,6 Md€ en année pleine (CAE), environ 57 % retenus — lutte contre les prix de transfert abusifs : 57 % retenus du fait de l'impôt minimum mondial et de la montée en charge | mesures : Lutter contre l'évasion fiscale des multinationales (prix de transfert abusifs) par une documentation renforcée et des c | source citée par le candidat : CAE | citation : « CHIFFRAGE · CAE : 4,6 Md€ en année pleine ; environ 57% retenus » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c033",
+   "texte": "[mikolajczak-equinoxe-c033] CHIFFRAGE (source) : CAE, Focus n° 147 et note de 2019 sur la fiscalité internationale — chiffrage de la lutte contre les prix de transfert abusifs | mesures : Lutter contre l'évasion fiscale des multinationales (prix de transfert abusifs) par une documentation renforcée et des c | source citée par le candidat : CAE, Focus n° 147 et note de 2019 sur la fiscalité internationale | citation : « Sources : CAE, Focus n° 147 et note de 2019 sur la fiscalité internationale. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c034",
+   "texte": "[mikolajczak-equinoxe-c034] CHIFFRAGE (source) : MESR, Le CIR en 2023 ; Voies et moyens 2026 ; Sénat (2022) — recentrage du crédit d'impôt recherche (33 grands groupes : créance plafonnée à 6,7 M€ contre environ 55 M€, soit 1,6 Md€) | mesures : Recentrer le crédit d'impôt recherche par un barème progressif : 30 % jusqu'à 2 M€ de dépenses, 20 % de 2 à 10 M€, 5 % d | source citée par le candidat : MESR, Le CIR en 2023 ; Voies et moyens 2026 ; Sénat (2022) | citation : « Sources : MESR, Le CIR en 2023 ; Voies et moyens 2026 ; Sénat (2022). » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c035",
+   "texte": "[mikolajczak-equinoxe-c035] CHIFFRAGE (source) : PLF 2027, article 22 — taxe sur les autoroutes concédées et les grands aéroports | mesures : Instaurer une taxe sur les autoroutes concédées et les grands aéroports, de 4,6 % à 12,2 % selon la rentabilité | source citée par le candidat : PLF 2027 | citation : « Sources : PLF 2027, article 22. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c036",
+   "texte": "[mikolajczak-equinoxe-c036] CHIFFRAGE (source) : RESF PLF 2027, tableau 11 — prolongation de la contribution exceptionnelle sur les grands armateurs (0,3 Md€) | mesures : Prolonger la contribution exceptionnelle sur les grands armateurs | source citée par le candidat : RESF PLF 2027, tableau 11 | citation : « Sources : RESF PLF 2027, tableau 11. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c037",
+   "texte": "[mikolajczak-equinoxe-c037] CHIFFRAGE (recette) : 0,4 Md€ de cotisations et 0,4 Md€ d'impôt — décomposition de la recette du plafonnement de l'exonération des indemnités de rupture (RESF) | mesures : Ramener le plafond d'exonération des indemnités de rupture à environ 48 000 € | source citée par le candidat : RESF | citation : « CHIFFRAGE · RESF : 0,4 Md€ de cotisations et 0,4 Md€ d’impôt. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c038",
+   "texte": "[mikolajczak-equinoxe-c038] CHIFFRAGE (recette) : 0,17 Md€ par an (non routier) et 0,16 Md€ (poids lourds), trajectoire de l'IGF — fin progressive des tarifs réduits d'accise sur le gazole non routier et les poids lourds | mesures : Mettre fin progressivement aux tarifs réduits sur le gazole non routier, hors agriculture | source citée par le candidat : IGF | citation : « CHIFFRAGE · Trajectoire de l’IGF : 0,17 Md€ par an (non routier) et » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c039",
+   "texte": "[mikolajczak-equinoxe-c039] CHIFFRAGE (source) : IGF (mai 2023) ; CAE, Focus n° 147 — fin des tarifs réduits sur le gazole non routier | mesures : Mettre fin progressivement aux tarifs réduits sur le gazole non routier, hors agriculture | source citée par le candidat : IGF (mai 2023) ; CAE, Focus n° 147 | citation : « Sources : IGF (mai 2023) ; CAE, Focus n° 147. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c040",
+   "texte": "[mikolajczak-equinoxe-c040] CHIFFRAGE (source) : CAE, Focus n° 147 et Repenser l’héritage (2021) ; Cour des comptes et IPP (novembre 2025) ; Oxfam (2026) ; Fondation Jean-Jaurès (2024) — taxation des grands héritages (assurance-vie, Dutreil, plus-values latentes, démembrement) | mesures : Recentrer le pacte Dutreil : exonération de 75 % jusqu'à 2 millions d'euros transmis par bénéficiaire, 50 % de 2 à 10 mi ; Faire revenir l'assurance-vie au barème de droit commun des successions au-delà de 152 500 € par bénéficiaire ; Mettre fin à l'effacement des plus-values latentes à la succession ; Réduire de moitié les effets du démembrement de propriété sur les transmissions | source citée par le candidat : CAE, Focus n° 147 et Repenser l’héritage (2021) ; Cour des comptes et IPP (novembre 2025) ; Oxfam (2026) ; Fondation Jean-Jaurès (2024) | citation : « Sources : CAE, Focus n° 147 et Repenser l’héritage (2021) ; Cour des comptes et IPP » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c041",
+   "texte": "[mikolajczak-equinoxe-c041] CHIFFRAGE (source) : Terra Nova, « Mettons fin à l’effacement des plus-values au moment de la transmission » (2022) — fin de l'effacement des plus-values latentes à la succession | mesures : Mettre fin à l'effacement des plus-values latentes à la succession | source citée par le candidat : Terra Nova | citation : « Terra Nova, « Mettons fin à l’effacement des plus-values au moment de la transmission » (2022) » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c042",
+   "texte": "[mikolajczak-equinoxe-c042] CHIFFRAGE (recette) : 1,0 Md€ retenu en 2027, 2 à 4 Md€ en régime de croisière (base d'environ 15 Md€ par an, dont 40 % reportés) — fin de l'effacement des plus-values latentes à la succession | mesures : Mettre fin à l'effacement des plus-values latentes à la succession | citation : « 1,0 retenu en 2027, 2 à 4 Md€ en régime de croisière. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c043",
+   "texte": "[mikolajczak-equinoxe-c043] CHIFFRAGE (recette) : 21,8 Md€ pour un rétablissement concernant tous les ménages — repère : rendement de la taxe d'habitation rétablie pour tous (contre 9,3 Md€ pour les 20 % les plus aisés) | mesures : Rétablir la taxe d'habitation sur la résidence principale uniquement pour les 20 % de ménages les plus aisés | citation : « REPÈRES · Rétablissement pour tous les ménages : 21,8 Md€. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c044",
+   "texte": "[mikolajczak-equinoxe-c044] CHIFFRAGE (source) : CAE, Focus n° 147 ; Cour des comptes (2021, 2023, 2025) — rétablissement de la taxe d'habitation pour les 20 % les plus aisés | mesures : Rétablir la taxe d'habitation sur la résidence principale uniquement pour les 20 % de ménages les plus aisés | source citée par le candidat : CAE, Focus n° 147 ; Cour des comptes (2021, 2023, 2025) | citation : « Sources : CAE, Focus n° 147 ; Cour des comptes (2021, 2023, 2025). » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c045",
+   "texte": "[mikolajczak-equinoxe-c045] CHIFFRAGE (recette) : 3,0 Md€ attendus en 2027 × (0,5/0,4 − 1) ≈ 0,7 Md€ — hausse de la taxe sur les transactions financières de 0,4 % à 0,5 % | mesures : Porter la taxe sur les transactions financières de 0,4 % à 0,5 % | source citée par le candidat : PLF 2027, Voies et moyens | citation : « CHIFFRAGE · 3,0 Md€ attendus en 2027 × (0,5/0,4 − 1) ≈ 0,7 Md€. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c046",
+   "texte": "[mikolajczak-equinoxe-c046] CHIFFRAGE (source) : PLF 2027, Voies et moyens — rendement attendu de la taxe sur les transactions financières | mesures : Porter la taxe sur les transactions financières de 0,4 % à 0,5 % | source citée par le candidat : PLF 2027, Voies et moyens | citation : « Sources : PLF 2027, Voies et moyens. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c047",
+   "texte": "[mikolajczak-equinoxe-c047] CHIFFRAGE (source) : Conseil des prélèvements obligatoires (2024, 2025) ; CAE, Focus n° 147 — fin de l'amortissement en meublé non professionnel et réforme des plus-values immobilières | mesures : Mettre fin à l'amortissement pour les locations meublées non professionnelles ; Remplacer, pour les plus-values immobilières hors résidence principale, les abattements pour durée de détention par une  | source citée par le candidat : Conseil des prélèvements obligatoires (2024, 2025) ; CAE, Focus n° 147 | citation : « Sources : Conseil des prélèvements obligatoires (2024, 2025) ; CAE, Focus n° 147. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c048",
+   "texte": "[mikolajczak-equinoxe-c048] CHIFFRAGE (source) : CAE, Focus n° 147 ; Institut Montaigne — prélèvement forfaitaire de 35 % sur les dividendes exceptionnels et rétablissement de l'exit tax | mesures : Porter le prélèvement forfaitaire à 35 % sur les dividendes exceptionnellement élevés ; Rétablir l'exit tax sur les plus-values latentes | source citée par le candidat : CAE, Focus n° 147 ; Institut Montaigne | citation : « Sources : CAE, Focus n° 147 ; Institut Montaigne. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c049",
+   "texte": "[mikolajczak-equinoxe-c049] CHIFFRAGE (recette) : près de 4 Md€ de hausse évitée par l'indexation de 2,1 % (selon le Gouvernement) — non-indexation du barème de l'impôt sur le revenu en 2027 | mesures : Ne pas indexer sur l'inflation le barème de l'impôt sur le revenu en 2027 | source citée par le candidat : PLF 2027, article 2 | citation : « CHIFFRAGE · Selon le Gouvernement, l’indexation de 2,1% évite une hausse de près de 4 Md€. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 45 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c050",
+   "texte": "[mikolajczak-equinoxe-c050] CHIFFRAGE (source) : PLF 2027, article 2 ; CAE (1,9 Md€ par point) — non-indexation du barème de l'impôt sur le revenu | mesures : Ne pas indexer sur l'inflation le barème de l'impôt sur le revenu en 2027 | source citée par le candidat : PLF 2027, article 2 ; CAE (1,9 Md€ par point) | citation : « Sources : PLF 2027, article 2 ; CAE (1,9 Md€ par point). » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 45 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c051",
+   "texte": "[mikolajczak-equinoxe-c051] CHIFFRAGE (source) : Terra Nova ; CAE ; PLF 2027, Voies et moyens (IFI 3,1 Md€) — ISF sur le patrimoine non professionnel et contribution de 0,3 % sur le patrimoine professionnel (montage repris de Terra Nova) | mesures : Rétablir un ISF sur le patrimoine non professionnel, selon le barème d'avant 2018 ; Appliquer une contribution de 0,3 % au patrimoine professionnel des très grandes fortunes | source citée par le candidat : Terra Nova ; CAE ; PLF 2027, Voies et moyens (IFI 3,1 Md€) | citation : « Sources : Terra Nova ; CAE ; PLF 2027, Voies et moyens (IFI 3,1 Md€). » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c052",
+   "texte": "[mikolajczak-equinoxe-c052] CHIFFRAGE (recette) : 3 Md€ statique, 1,5 à 2 Md€ après comportements — contribution de 0,3 % sur les 500 premières fortunes (environ 1 000 Md€ de patrimoine professionnel) | mesures : Appliquer une contribution de 0,3 % au patrimoine professionnel des très grandes fortunes | citation : « Md€) : 3 Md€ statique, 1,5 à 2 Md€ après comportements. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c053",
+   "texte": "[mikolajczak-equinoxe-c053] CHIFFRAGE (source) : estimation plancher de la Cour des comptes — recouvrement de 2,2 Md€ de fraude fiscale supplémentaire | mesures : Recouvrer 2,2 milliards d'euros supplémentaires de fraude fiscale (particuliers et TVA), au-delà de ce que prévoit le PL | source citée par le candidat : Cour des comptes | citation : « en suivant une estimation plancher de la Cour des comptes. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 26 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c054",
+   "texte": "[mikolajczak-equinoxe-c054] CHIFFRAGE (source) : CAE, Focus n° 147 ; Cour des comptes (2023) ; DGFiP (2024) — recouvrement de fraude fiscale supplémentaire (CAE : 3,3 Md€ ; estimation basse retenue) | mesures : Recouvrer 2,2 milliards d'euros supplémentaires de fraude fiscale (particuliers et TVA), au-delà de ce que prévoit le PL | source citée par le candidat : CAE, Focus n° 147 ; Cour des comptes (2023) ; DGFiP (2024) | citation : « Sources : CAE, Focus n° 147 ; Cour des comptes (2023) ; DGFiP (2024). » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 45 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c055",
+   "texte": "[mikolajczak-equinoxe-c055] CHIFFRAGE (source) : barème recommandé par la Convention citoyenne pour le climat — taxe sur les billets d'avion selon la classe et la distance, avec exception pour l'outre-mer | mesures : Appliquer le barème de la Convention citoyenne pour le climat : une taxe sur les billets d'avion selon la classe et la d | source citée par le candidat : Convention citoyenne pour le climat | citation : « par la Convention citoyenne pour le climat : une » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 27 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c056",
+   "texte": "[mikolajczak-equinoxe-c056] CHIFFRAGE (source) : CAE, Focus n° 147 ; Réseau Action Climat (2024) — taxe sur les billets d'avion et TVA au taux normal sur les billets | mesures : Appliquer le barème de la Convention citoyenne pour le climat : une taxe sur les billets d'avion selon la classe et la d ; Appliquer le taux normal de TVA aux billets d'avion | source citée par le candidat : CAE, Focus n° 147 ; Réseau Action Climat (2024) | citation : « Sources : CAE, Focus n° 147 ; Réseau Action Climat (2024). » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 45 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c057",
+   "texte": "[mikolajczak-equinoxe-c057] CHIFFRAGE (recette) : barème de la taxe moins 0,9 Md€ déjà dans le tendanciel (hausse de 2025) ; TVA 0,3 Md€ (montant du barème brut mal lisible : « 5: Md€ ») — décomposition de la recette aérienne de 3 Md€ | mesures : Appliquer le barème de la Convention citoyenne pour le climat : une taxe sur les billets d'avion selon la classe et la d ; Appliquer le taux normal de TVA aux billets d'avion | citation : « CHIFFRAGE · Barème 5: Md€, moins 0,9 déjà dans le tendanciel » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 45 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c059",
+   "texte": "[mikolajczak-equinoxe-c059] CHIFFRAGE (recette) : 10,8 Md€ pour 10 points ; 2 points = 2,2 Md€ — coût des taux à 10 % sur la restauration, les travaux hors rénovation énergétique, l'hôtellerie et les campings | mesures : Porter la TVA de 10 % à 12 % pour la restauration, les travaux hors rénovation énergétique, l'hôtellerie et les campings | source citée par le candidat : Voies et moyens, tome II ; Trésor-Éco n° 371 | citation : « CHIFFRAGE · Coût des taux à 10% sur ces postes : 10,8 Md€ pour » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 45 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c060",
+   "texte": "[mikolajczak-equinoxe-c060] CHIFFRAGE (source) : Voies et moyens, tome II ; Trésor-Éco n° 371 — passage de la TVA de 10 % à 12 % sur quatre postes | mesures : Porter la TVA de 10 % à 12 % pour la restauration, les travaux hors rénovation énergétique, l'hôtellerie et les campings | source citée par le candidat : Voies et moyens, tome II ; Trésor-Éco n° 371 | citation : « Sources : Voies et moyens, tome II ; Trésor-Éco n° 371. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 45 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c061",
+   "texte": "[mikolajczak-equinoxe-c061] CHIFFRAGE (recette) : 258 M€ pour la part État, soit environ 0,5 Md€ toutes administrations — retour au taux normal de TVA des taux réduits injustifiés | mesures : Faire repasser au taux normal de TVA les autres taux réduits injustifiés (œuvres d'art, billetterie sportive, équitation | source citée par le candidat : Voies et moyens 2026, tome II | citation : « CHIFFRAGE · 258 M€ pour la part État, soit ≈ 0,5 Md€ toutes » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 45 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c062",
+   "texte": "[mikolajczak-equinoxe-c062] CHIFFRAGE (source) : Voies et moyens 2026, tome II — taux réduits de TVA injustifiés (œuvres d'art, billetterie sportive, équitation, soins thermaux) | mesures : Faire repasser au taux normal de TVA les autres taux réduits injustifiés (œuvres d'art, billetterie sportive, équitation | source citée par le candidat : Voies et moyens 2026, tome II | citation : « Sources : Voies et moyens 2026, tome II. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 45 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c097",
+   "texte": "[mikolajczak-equinoxe-c097] CHIFFRAGE (cout) : rendement de 5,4 Md€ × (0,16 − 0,13) / 0,16 ≈ 1,0 Md€ — baisse de la C3S de 0,16 % à 0,13 % du chiffre d'affaires | mesures : Alléger les impôts de production : baisser la C3S de 0,16 % à 0,13 % du chiffre d'affaires | citation : « CHIFFRAGE · Rendement 5,4 Md€ × (0,16 − 0,13) / 0,16 ≈ 1,0 Md€. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 46 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c104",
+   "texte": "[mikolajczak-equinoxe-c104] CHIFFRAGE (financement) : 6,3 milliards d'euros de fiscalité écologique affectés à la transition bas-carbone — usage des recettes « pollueur, payeur » | mesures : Appliquer le barème de la Convention citoyenne pour le climat : une taxe sur les billets d'avion selon la classe et la d ; Appliquer le taux normal de TVA aux billets d'avion ; Abaisser le seuil du malus au poids pour l'achat d'un véhicule neuf de 1 500 à 1 400 kg ; Appliquer une taxe de 5 % sur la publicité pour les produits les plus polluants (voitures thermiques, aérien, énergies f | citation : « 6,3 milliards d’euros, qui financent l’accélération de notre transition bas-carbone » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 27 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-c106",
+   "texte": "[mikolajczak-equinoxe-c106] CHIFFRAGE (financement) : épargne privée : livret Développement durable revu, crédit des PME industrielles facilité par la Caisse Nationale de la Transition Énergétique — financement des aides publiques et des aides au maintien industriel | mesures : Revoir le livret Développement durable pour offrir une plus grande capacité de placement et des critères alignés avec le ; Faciliter l'accès au crédit des PME industrielles écologiques et stratégiques, notamment par la Caisse Nationale de la T | citation : « se financent notamment par l’épargne privée : le livret Développement durable est revu pour offrir » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-l-essentiel-programme-synthetique.md, p. 28 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-003",
+   "texte": "[mikolajczak-equinoxe-003] MESURE CHIFFRÉE : Supprimer l'abattement de 10 % sur le revenu fiscal de référence des retraités pour aligner la fiscalité des pensions sur celle des actifs | chiffres : 4,7 Md€ de recettes (recette) ; 10 % abattement (reference) | échéance : 2027 | citation : « Nous proposons de supprimer l’abattement de 10% sur le revenu fiscal de référence. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 17 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 22 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-004",
+   "texte": "[mikolajczak-equinoxe-004] MESURE CHIFFRÉE : Aligner le taux normal de CSG des pensions (8,3 %) sur celui des actifs | chiffres : 1,2 Md€ de recettes (recette) ; 8,3 % taux normal actuel (reference) ; 9,2 % taux normal (taux) | échéance : 2027 | citation : « Enfin, l’alignement du taux de CSG normal (à 8,3%) sur celui des actifs permettra, au total, une augmentation des recettes d’environ 6 milliards d’euros. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 17 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 45 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-025",
+   "texte": "[mikolajczak-equinoxe-025] MESURE CHIFFRÉE : Ramener les recettes publiques à 53 % du PIB, soit 59 milliards d'euros de recettes supplémentaires | chiffres : 53 % du PIB recettes publiques (cible) ; 59 Md€ de recettes supplémentaires (recette) ; 51 % du PIB recettes publiques (reference) | échéance : 2027 | citation : « Nous proposons de ramener ces recettes à 53%, ce qui représente 59 milliards de recettes supplémentaires. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 23 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-026",
+   "texte": "[mikolajczak-equinoxe-026] MESURE CHIFFRÉE : Prendre en compte l'intéressement, la participation, l'abondement et la prime de partage de la valeur dans le calcul de la réduction générale de cotisations | chiffres : 3,7 Md€ de recettes (recette) ; 80 Md€ d'exonérations (reference) | échéance : 2027 | citation : « l’intéressement, la participation, l’abondement et la prime de partage de la valeur sont pris en compte dans le calcul de la réduction générale (3,7 milliards d’euros) » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 24 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-027",
+   "texte": "[mikolajczak-equinoxe-027] MESURE CHIFFRÉE : Prolonger le gel des allègements généraux : le Smic de référence reste celui du 1er janvier 2026 | chiffres : 2,8 Md€ de recettes (recette) | échéance : 2027 | citation : « le gel des allègements généraux est prolongé : le Smic de référence reste celui du 1er janvier 2026 (2,8 milliards) » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 24 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-028",
+   "texte": "[mikolajczak-equinoxe-028] MESURE CHIFFRÉE : Lutter contre l'évasion fiscale des multinationales (prix de transfert abusifs) par une documentation renforcée et des contrôles ciblés | chiffres : 2,6 Md€ de recettes (recette) | échéance : 2027 | citation : « Nous renforçons la documentation exigée et les contrôles ciblés sur ces groupes. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 24 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-029",
+   "texte": "[mikolajczak-equinoxe-029] MESURE CHIFFRÉE : Recentrer le crédit d'impôt recherche par un barème progressif : 30 % jusqu'à 2 M€ de dépenses, 20 % de 2 à 10 M€, 5 % de 10 à 100 M€, rien au-delà | chiffres : 3 Md€ de recettes (recette) ; 30 % taux (taux) ; 20 % taux (taux) ; 5 % taux (taux) | échéance : 2027 | citation : « Nous mettons en place un barème progressif : 30% jusqu’à deux millions d’euros de dépenses, 20% de deux à 10 millions, 5% de 10 à 100 millions, rien au-delà. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 24 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-030",
+   "texte": "[mikolajczak-equinoxe-030] MESURE CHIFFRÉE : Instaurer une taxe sur les autoroutes concédées et les grands aéroports, de 4,6 % à 12,2 % selon la rentabilité | chiffres : 4,6 % à 12,2 % taux selon la rentabilité (taux) ; 0,8 Md€ de recettes (recette) | échéance : 2027 | citation : « une taxe sur les autoroutes concédées et les grands aéroports, de 4,6% à 12,2% selon la rentabilité (0,8) » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 24 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-031",
+   "texte": "[mikolajczak-equinoxe-031] MESURE CHIFFRÉE : Prolonger la contribution exceptionnelle sur les grands armateurs | chiffres : 0,3 Md€ de recettes (recette) | échéance : 2027 | citation : « la prolongation de la contribution exceptionnelle sur les grands armateurs (0,3) » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 24 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-032",
+   "texte": "[mikolajczak-equinoxe-032] MESURE CHIFFRÉE : Ramener le plafond d'exonération des indemnités de rupture à environ 48 000 € | chiffres : 48 000 € plafond d'exonération (cible) ; 300 000 € plafond actuel maximal (reference) ; 0,8 Md€ de recettes (recette) | échéance : 2027 | citation : « un plafond d’exonération des indemnités de rupture ramené à environ 48 000€, contre jusqu’à 300 000€ aujourd’hui (0,8) » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 24 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-033",
+   "texte": "[mikolajczak-equinoxe-033] MESURE CHIFFRÉE : Instaurer une contribution de 25 % sur la marge exceptionnelle des raffineurs en 2026 | chiffres : 25 % contribution (taux) ; 0,7 Md€ de recettes (recette) | échéance : 2027 | citation : « une contribution de 25% sur la marge exceptionnelle des raffineurs en 2026 (0,7) » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 24 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-034",
+   "texte": "[mikolajczak-equinoxe-034] MESURE CHIFFRÉE : Mettre fin progressivement aux tarifs réduits sur le gazole non routier, hors agriculture | chiffres : 0,3 Md€ de recettes (recette) | échéance : 2027 | citation : « la fin progressive des tarifs réduits sur le gazole non routier, hors agriculture (0,3) » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 24 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-035",
+   "texte": "[mikolajczak-equinoxe-035] MESURE CHIFFRÉE : Recentrer le pacte Dutreil : exonération de 75 % jusqu'à 2 millions d'euros transmis par bénéficiaire, 50 % de 2 à 10 millions, rien au-delà | chiffres : 2,5 Md€ de recettes (recette) ; 75 % exonération (taux) ; 50 % exonération (taux) | échéance : 2027 | citation : « Le pacte Dutreil est recentré : exonération de 75% jusqu’à 2 millions d’euros transmis par bénéficiaire, 50% de 2 à 10 millions, rien au-delà (2,5). » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 25 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-036",
+   "texte": "[mikolajczak-equinoxe-036] MESURE CHIFFRÉE : Faire revenir l'assurance-vie au barème de droit commun des successions au-delà de 152 500 € par bénéficiaire | chiffres : 152 500 € par bénéficiaire (cible) ; 4,0 Md€ de recettes (recette) | échéance : 2027 | citation : « L’assurance-vie revient au barème de droit commun au-delà de 152 500€ par bénéficiaire (4,0). » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 25 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-037",
+   "texte": "[mikolajczak-equinoxe-037] MESURE CHIFFRÉE : Mettre fin à l'effacement des plus-values latentes à la succession | chiffres : 1,0 Md€ de recettes (recette) | échéance : 2027 | citation : « L’effacement des plus-values latentes à la succession prend fin (1,0) » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 25 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-038",
+   "texte": "[mikolajczak-equinoxe-038] MESURE CHIFFRÉE : Réduire de moitié les effets du démembrement de propriété sur les transmissions | chiffres : 2,0 Md€ de recettes (recette) | échéance : 2027 | citation : « les effets du démembrement de propriété sont réduits de moitié (2,0) » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 25 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-039",
+   "texte": "[mikolajczak-equinoxe-039] MESURE CHIFFRÉE : Rétablir la taxe d'habitation sur la résidence principale uniquement pour les 20 % de ménages les plus aisés | chiffres : 20 % des ménages les plus aisés (cible) ; 9,3 Md€ de recettes (recette) | échéance : 2027 | citation : « Nous rétablissons la taxe d’habitation pour les 20% de ménages les plus aisés. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 25 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-040",
+   "texte": "[mikolajczak-equinoxe-040] MESURE CHIFFRÉE : Porter la taxe sur les transactions financières de 0,4 % à 0,5 % | chiffres : 0,4 % taux actuel (reference) ; 0,5 % taux (taux) ; 0,7 Md€ de recettes (recette) | échéance : 2027 | citation : « La taxe sur les transactions financières passe de 0,4% à 0,5% (0,7). » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 26 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-041",
+   "texte": "[mikolajczak-equinoxe-041] MESURE CHIFFRÉE : Mettre fin à l'amortissement pour les locations meublées non professionnelles | chiffres : 0,65 Md€ de recettes (recette) | échéance : 2027 | citation : « Pour les locations meublées non professionnelles, l’amortissement prend fin » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 26 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-043",
+   "texte": "[mikolajczak-equinoxe-043] MESURE CHIFFRÉE : Porter le prélèvement forfaitaire à 35 % sur les dividendes exceptionnellement élevés | chiffres : 35 % prélèvement forfaitaire (taux) ; 0,35 Md€ de recettes (recette) | échéance : 2027 | citation : « le prélèvement forfaitaire monte à 35% sur les dividendes exceptionnellement élevés » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 26 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-044",
+   "texte": "[mikolajczak-equinoxe-044] MESURE CHIFFRÉE : Rétablir l'exit tax sur les plus-values latentes | chiffres : 0,07 Md€ de recettes (recette) | échéance : 2027 | citation : « l’exit tax est rétablie sur les plus-values latentes (0,4). » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 26 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-045",
+   "texte": "[mikolajczak-equinoxe-045] MESURE CHIFFRÉE : Ne pas indexer sur l'inflation le barème de l'impôt sur le revenu en 2027 | chiffres : 4 Md€ de recettes (recette) | échéance : 2027 | citation : « En 2027, le barème de l’impôt sur le revenu n’est pas indexé sur l’inflation. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 26 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-046",
+   "texte": "[mikolajczak-equinoxe-046] MESURE CHIFFRÉE : Rétablir un ISF sur le patrimoine non professionnel, selon le barème d'avant 2018 | chiffres : 5 Md€ de recettes (recette) | échéance : 2027 | citation : « Nous rétablissons un ISF sur le patrimoine non professionnel, selon le barème d’avant 2018. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 26 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-047",
+   "texte": "[mikolajczak-equinoxe-047] MESURE CHIFFRÉE : Appliquer une contribution de 0,3 % au patrimoine professionnel des très grandes fortunes | chiffres : 0,3 % contribution (taux) ; 5 Md€ de recettes (recette) | échéance : 2027 | citation : « Une contribution de 0,3% s’applique en plus au patrimoine professionnel des très grandes fortunes. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 26 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 44 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-048",
+   "texte": "[mikolajczak-equinoxe-048] MESURE CHIFFRÉE : Recouvrer 2,2 milliards d'euros supplémentaires de fraude fiscale (particuliers et TVA), au-delà de ce que prévoit le PLF | chiffres : 2,2 Md€ de recettes (recette) | échéance : 2027 | citation : « Nous recouvrons 2,2 milliards d’euros supplémentaires, en suivant une estimation plancher de la Cour des comptes. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 26 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 45 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-049",
+   "texte": "[mikolajczak-equinoxe-049] MESURE CHIFFRÉE : Appliquer le barème de la Convention citoyenne pour le climat : une taxe sur les billets d'avion selon la classe et la distance, avec une exception pour l'outre-mer | chiffres : 3 Md€ de recettes (recette) | échéance : 2027 | citation : « Nous appliquons le barème recommandé par la Convention citoyenne pour le climat : une taxe sur les billets d’avion selon la classe et la distance, avec une exception pour l’outre-mer. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 27 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 45 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-050",
+   "texte": "[mikolajczak-equinoxe-050] MESURE CHIFFRÉE : Appliquer le taux normal de TVA aux billets d'avion | chiffres : 0,3 Md€ de recettes (recette) | échéance : 2027 | citation : « Nous appliquerons aussi le taux normal de TVA aux billets. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 27 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 45 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-052",
+   "texte": "[mikolajczak-equinoxe-052] MESURE CHIFFRÉE : Appliquer une taxe de 5 % sur la publicité pour les produits les plus polluants (voitures thermiques, aérien, énergies fossiles) | chiffres : 5 % taxe (taux) ; 0,2 Md€ de recettes (recette) | échéance : 2027 | citation : « une taxe de 5% est appliquée sur la publicité pour les produits les plus polluants (voitures thermiques, aérien, énergies fossiles). » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 27 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 45 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-053",
+   "texte": "[mikolajczak-equinoxe-053] MESURE CHIFFRÉE : Porter la TVA de 10 % à 12 % pour la restauration, les travaux hors rénovation énergétique, l'hôtellerie et les campings | chiffres : 10 % taux actuel (reference) ; 12 % taux (taux) ; 2,2 Md€ de recettes (recette) | échéance : 2027 | citation : « Le taux de 10% passe à 12% pour quatre secteurs : la restauration, les travaux hors rénovation énergétique, l’hôtellerie et les campings (2,2). » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 27 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 45 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-054",
+   "texte": "[mikolajczak-equinoxe-054] MESURE CHIFFRÉE : Faire repasser au taux normal de TVA les autres taux réduits injustifiés (œuvres d'art, billetterie sportive, équitation, soins thermaux) | chiffres : 0,5 Md€ de recettes (recette) | échéance : 2027 | citation : « Les autres taux réduits injustifiés (œuvres d’art, billetterie sportive, équitation et soins thermaux) repassent aux taux normaux de TVA (0,5). » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 27 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 45 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  },
+  {
+   "ref": "mikolajczak-equinoxe-111",
+   "texte": "[mikolajczak-equinoxe-111] MESURE CHIFFRÉE : Alléger les impôts de production : baisser la C3S de 0,16 % à 0,13 % du chiffre d'affaires | chiffres : 0,16 % taux actuel (reference) ; 0,13 % taux du chiffre d'affaires (taux) ; 1 Md€ de baisse d'impôt (cout) | échéance : 2027 | citation : « Nous passons son taux de 0,16% à 0,13% du chiffre d’affaires, l’abattement restant inchangé. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 39 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf) ; corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 47 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+  }
+ ],
+ "contexte": [
+  "Chiffrage d'ensemble annoncé par le candidat :",
+  "[mikolajczak-equinoxe-a007] AFFIRMATION (budget-global) : Le contre-budget prévoit 59 milliards d'euros de recettes (gros patrimoines, successions, hauts revenus, grandes entreprises) et 25 milliards d'euros d'économies sur les retraites les plus élevées | chiffres : 59 milliards d’euros recettes ; 25 milliards d’euros économies | source citée par le candidat : aucune | citation : « Les 59 milliards d’euros de recettes prévues dans notre contrebudget portent d’abord sur les gros patrimoines, les successions, les hauts revenus et les grandes entreprises, et 25 milliards d’euros d’économies sont prévus sur les retraites les plus élevées. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 4 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)",
+  "[mikolajczak-equinoxe-a008] AFFIRMATION (budget-global) : Le contre-budget propose de réinvestir ou de rendre aux ménages 32 milliards d'euros (transition écologique, adaptation, réindustrialisation, baisse du prix de l'électricité) | chiffres : 32 milliards d’euros réinvestis ou rendus aux ménages | source citée par le candidat : aucune | citation : « Nous proposons de réinvestir ou de rendre aux ménages 32 milliards d’euros : transition écologique, adaptation au changement climatique, réindustrialisation, baisse du prix de l’électricité. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 4 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)",
+  "[mikolajczak-equinoxe-a009] AFFIRMATION (budget-global) : Le contre-budget ramène le déficit de 6,4 % à 3,9 % du PIB en 2027 : -46 Md€ de dépenses, +59 Md€ de recettes, +32 Md€ d'investissements (déficit de 124 Md€ contre 157,6 Md€ pour le Gouvernement à 5,0 %) | chiffres : 6,4% du PIB ; 3,9% du PIB ; -46 Mds d'euros ; +59 Mds d'euros ; +32,0 Mds d'euros ; 124 Mds déficit public 2027 avec Équinoxe ; 157,6 Mds déficit prévu par le Gouvernement | source citée par le candidat : aucune | citation : « Comment nous ramenons le déficit de 6,4% à 3,9% du PIB » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 11 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)",
+  "[mikolajczak-equinoxe-a010] AFFIRMATION (budget-global) : Le contre-budget reprend les hypothèses du PLF 2027 : inflation de 1,7 %, croissance de 1,0 % en 2027, taux d'intérêt à 10 ans de 4,3 % | chiffres : 1,7% inflation ; 1,0% croissance en 2027 ; 4,3% taux d'intérêt à 10 ans | source citée par le candidat : projet de loi de finances 2027 (PLF), hypothèses du Gouvernement | citation : « reprenons ses hypothèses : une inflation de 1,7%, une croissance de 1,0% en 2027 et un taux d’intérêt à 10 ans de 4,3%. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 10 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)",
+  "[mikolajczak-equinoxe-a037] AFFIRMATION (budget-global) : Le contre-budget ramène les recettes publiques à 53 % du PIB, soit 59 milliards d'euros de recettes supplémentaires | chiffres : 53% du PIB ; 59 milliards d'euros de recettes supplémentaires | source citée par le candidat : aucune | citation : « Nous proposons de ramener ces recettes à 53%, ce qui représente 59 milliards de recettes supplémentaires. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 23 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)",
+  "[mikolajczak-equinoxe-a072] AFFIRMATION (budget-global) : Le contre-budget prévoit cinq milliards d'euros de prêts et d'apports de fonds propres, dont 3,8 consacrés à la transition, qui ne constituent pas une dépense publique | chiffres : cinq milliards d’euros prêts et apports de fonds propres ; 3,8 milliards consacrés à la transition | source citée par le candidat : aucune | citation : « Notre contre-budget prévoit cinq milliards d’euros de prêts et d’apports de fonds propres, dont 3,8 consacrés à la transition. » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 36 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)",
+  "[mikolajczak-equinoxe-a077] AFFIRMATION (budget-global) : Le contre-budget présente un total de 32 milliards d'euros injectés dans l'économie, accompagnés de cinq milliards d'euros de prêts et des hausses déjà programmées dans le tendanciel (défense 6,4 Md€ ; sécurité et justice 1,3 Md€) | chiffres : 32 milliards d’euros injectés dans l'économie ; cinq milliards d’euros prêts ; 6,4 Md€ défense ; 1,3 Md€ sécurité et justice | source citée par le candidat : aucune | citation : « Ce contre-budget présente ainsi un total de 32 milliards d’euros injectés dans notre économie, accompagnés de cinq milliards d’euros de prêts » | où : corpus/2-gauche/mikolajczak-equinoxe/2026-11-contre-budget-2027.md, p. 31 (https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Contre-budget-2027.pdf)"
+ ],
+ "refs_contexte": [
+  "mikolajczak-equinoxe-a007",
+  "mikolajczak-equinoxe-a008",
+  "mikolajczak-equinoxe-a009",
+  "mikolajczak-equinoxe-a010",
+  "mikolajczak-equinoxe-a037",
+  "mikolajczak-equinoxe-a072",
+  "mikolajczak-equinoxe-a077",
+  "mikolajczak-equinoxe-001",
+  "mikolajczak-equinoxe-002",
+  "mikolajczak-equinoxe-003",
+  "mikolajczak-equinoxe-004",
+  "mikolajczak-equinoxe-005",
+  "mikolajczak-equinoxe-006",
+  "mikolajczak-equinoxe-007",
+  "mikolajczak-equinoxe-008",
+  "mikolajczak-equinoxe-009",
+  "mikolajczak-equinoxe-010",
+  "mikolajczak-equinoxe-011",
+  "mikolajczak-equinoxe-012",
+  "mikolajczak-equinoxe-013",
+  "mikolajczak-equinoxe-014",
+  "mikolajczak-equinoxe-015",
+  "mikolajczak-equinoxe-016",
+  "mikolajczak-equinoxe-017",
+  "mikolajczak-equinoxe-018",
+  "mikolajczak-equinoxe-019",
+  "mikolajczak-equinoxe-020",
+  "mikolajczak-equinoxe-021",
+  "mikolajczak-equinoxe-022",
+  "mikolajczak-equinoxe-023",
+  "mikolajczak-equinoxe-024",
+  "mikolajczak-equinoxe-025",
+  "mikolajczak-equinoxe-026",
+  "mikolajczak-equinoxe-027",
+  "mikolajczak-equinoxe-028",
+  "mikolajczak-equinoxe-029",
+  "mikolajczak-equinoxe-030",
+  "mikolajczak-equinoxe-031",
+  "mikolajczak-equinoxe-032",
+  "mikolajczak-equinoxe-033",
+  "mikolajczak-equinoxe-034",
+  "mikolajczak-equinoxe-035",
+  "mikolajczak-equinoxe-036",
+  "mikolajczak-equinoxe-037",
+  "mikolajczak-equinoxe-038",
+  "mikolajczak-equinoxe-039",
+  "mikolajczak-equinoxe-040",
+  "mikolajczak-equinoxe-041",
+  "mikolajczak-equinoxe-042",
+  "mikolajczak-equinoxe-043",
+  "mikolajczak-equinoxe-044",
+  "mikolajczak-equinoxe-045",
+  "mikolajczak-equinoxe-046",
+  "mikolajczak-equinoxe-047",
+  "mikolajczak-equinoxe-048",
+  "mikolajczak-equinoxe-049",
+  "mikolajczak-equinoxe-050",
+  "mikolajczak-equinoxe-051",
+  "mikolajczak-equinoxe-052",
+  "mikolajczak-equinoxe-053",
+  "mikolajczak-equinoxe-054",
+  "mikolajczak-equinoxe-055",
+  "mikolajczak-equinoxe-056",
+  "mikolajczak-equinoxe-057",
+  "mikolajczak-equinoxe-058",
+  "mikolajczak-equinoxe-059",
+  "mikolajczak-equinoxe-060",
+  "mikolajczak-equinoxe-061",
+  "mikolajczak-equinoxe-062",
+  "mikolajczak-equinoxe-063",
+  "mikolajczak-equinoxe-064",
+  "mikolajczak-equinoxe-065",
+  "mikolajczak-equinoxe-066",
+  "mikolajczak-equinoxe-067",
+  "mikolajczak-equinoxe-068",
+  "mikolajczak-equinoxe-069",
+  "mikolajczak-equinoxe-070",
+  "mikolajczak-equinoxe-071",
+  "mikolajczak-equinoxe-072",
+  "mikolajczak-equinoxe-073",
+  "mikolajczak-equinoxe-074",
+  "mikolajczak-equinoxe-075",
+  "mikolajczak-equinoxe-076",
+  "mikolajczak-equinoxe-077",
+  "mikolajczak-equinoxe-078",
+  "mikolajczak-equinoxe-079",
+  "mikolajczak-equinoxe-080",
+  "mikolajczak-equinoxe-081",
+  "mikolajczak-equinoxe-082",
+  "mikolajczak-equinoxe-083",
+  "mikolajczak-equinoxe-084",
+  "mikolajczak-equinoxe-085",
+  "mikolajczak-equinoxe-086",
+  "mikolajczak-equinoxe-087",
+  "mikolajczak-equinoxe-088",
+  "mikolajczak-equinoxe-089",
+  "mikolajczak-equinoxe-090",
+  "mikolajczak-equinoxe-091",
+  "mikolajczak-equinoxe-092",
+  "mikolajczak-equinoxe-093",
+  "mikolajczak-equinoxe-094",
+  "mikolajczak-equinoxe-095",
+  "mikolajczak-equinoxe-096",
+  "mikolajczak-equinoxe-097",
+  "mikolajczak-equinoxe-098",
+  "mikolajczak-equinoxe-099",
+  "mikolajczak-equinoxe-100",
+  "mikolajczak-equinoxe-101",
+  "mikolajczak-equinoxe-102",
+  "mikolajczak-equinoxe-103",
+  "mikolajczak-equinoxe-104",
+  "mikolajczak-equinoxe-105",
+  "mikolajczak-equinoxe-106",
+  "mikolajczak-equinoxe-107",
+  "mikolajczak-equinoxe-108",
+  "mikolajczak-equinoxe-109",
+  "mikolajczak-equinoxe-110",
+  "mikolajczak-equinoxe-111",
+  "mikolajczak-equinoxe-112",
+  "mikolajczak-equinoxe-113",
+  "mikolajczak-equinoxe-114",
+  "mikolajczak-equinoxe-115",
+  "mikolajczak-equinoxe-116",
+  "mikolajczak-equinoxe-117",
+  "mikolajczak-equinoxe-118",
+  "mikolajczak-equinoxe-119",
+  "mikolajczak-equinoxe-120",
+  "mikolajczak-equinoxe-121",
+  "mikolajczak-equinoxe-122",
+  "mikolajczak-equinoxe-123",
+  "mikolajczak-equinoxe-124",
+  "mikolajczak-equinoxe-125",
+  "mikolajczak-equinoxe-126",
+  "mikolajczak-equinoxe-127",
+  "mikolajczak-equinoxe-128",
+  "mikolajczak-equinoxe-129",
+  "mikolajczak-equinoxe-130",
+  "mikolajczak-equinoxe-131",
+  "mikolajczak-equinoxe-132",
+  "mikolajczak-equinoxe-133",
+  "mikolajczak-equinoxe-134",
+  "mikolajczak-equinoxe-135",
+  "mikolajczak-equinoxe-136",
+  "mikolajczak-equinoxe-137",
+  "mikolajczak-equinoxe-138",
+  "mikolajczak-equinoxe-139",
+  "mikolajczak-equinoxe-140",
+  "mikolajczak-equinoxe-141",
+  "mikolajczak-equinoxe-142",
+  "mikolajczak-equinoxe-143",
+  "mikolajczak-equinoxe-144",
+  "mikolajczak-equinoxe-145",
+  "mikolajczak-equinoxe-146",
+  "mikolajczak-equinoxe-147",
+  "mikolajczak-equinoxe-148",
+  "mikolajczak-equinoxe-149",
+  "mikolajczak-equinoxe-150",
+  "mikolajczak-equinoxe-151",
+  "mikolajczak-equinoxe-152",
+  "mikolajczak-equinoxe-153",
+  "mikolajczak-equinoxe-154",
+  "mikolajczak-equinoxe-155",
+  "mikolajczak-equinoxe-156",
+  "mikolajczak-equinoxe-157",
+  "mikolajczak-equinoxe-158",
+  "mikolajczak-equinoxe-159",
+  "mikolajczak-equinoxe-160",
+  "mikolajczak-equinoxe-161",
+  "mikolajczak-equinoxe-162",
+  "mikolajczak-equinoxe-163",
+  "mikolajczak-equinoxe-164",
+  "mikolajczak-equinoxe-165",
+  "mikolajczak-equinoxe-166",
+  "mikolajczak-equinoxe-167",
+  "mikolajczak-equinoxe-168",
+  "mikolajczak-equinoxe-169",
+  "mikolajczak-equinoxe-170",
+  "mikolajczak-equinoxe-171",
+  "mikolajczak-equinoxe-172",
+  "mikolajczak-equinoxe-173",
+  "mikolajczak-equinoxe-174",
+  "mikolajczak-equinoxe-175",
+  "mikolajczak-equinoxe-176",
+  "mikolajczak-equinoxe-177",
+  "mikolajczak-equinoxe-178",
+  "mikolajczak-equinoxe-179",
+  "mikolajczak-equinoxe-180",
+  "mikolajczak-equinoxe-181",
+  "mikolajczak-equinoxe-182",
+  "mikolajczak-equinoxe-183",
+  "mikolajczak-equinoxe-184",
+  "mikolajczak-equinoxe-185",
+  "mikolajczak-equinoxe-186",
+  "mikolajczak-equinoxe-187",
+  "mikolajczak-equinoxe-188",
+  "mikolajczak-equinoxe-189",
+  "mikolajczak-equinoxe-190",
+  "mikolajczak-equinoxe-191",
+  "mikolajczak-equinoxe-192",
+  "mikolajczak-equinoxe-193",
+  "mikolajczak-equinoxe-194",
+  "mikolajczak-equinoxe-195",
+  "mikolajczak-equinoxe-196",
+  "mikolajczak-equinoxe-197",
+  "mikolajczak-equinoxe-198",
+  "mikolajczak-equinoxe-199",
+  "mikolajczak-equinoxe-200",
+  "mikolajczak-equinoxe-201",
+  "mikolajczak-equinoxe-202",
+  "mikolajczak-equinoxe-203",
+  "mikolajczak-equinoxe-204",
+  "mikolajczak-equinoxe-205",
+  "mikolajczak-equinoxe-206",
+  "mikolajczak-equinoxe-207",
+  "mikolajczak-equinoxe-208",
+  "mikolajczak-equinoxe-209",
+  "mikolajczak-equinoxe-210",
+  "mikolajczak-equinoxe-211",
+  "mikolajczak-equinoxe-212",
+  "mikolajczak-equinoxe-213",
+  "mikolajczak-equinoxe-214",
+  "mikolajczak-equinoxe-215",
+  "mikolajczak-equinoxe-216",
+  "mikolajczak-equinoxe-217",
+  "mikolajczak-equinoxe-218",
+  "mikolajczak-equinoxe-219",
+  "mikolajczak-equinoxe-220",
+  "mikolajczak-equinoxe-221",
+  "mikolajczak-equinoxe-222",
+  "mikolajczak-equinoxe-223",
+  "mikolajczak-equinoxe-224",
+  "mikolajczak-equinoxe-225",
+  "mikolajczak-equinoxe-226",
+  "mikolajczak-equinoxe-227",
+  "mikolajczak-equinoxe-228",
+  "mikolajczak-equinoxe-229",
+  "mikolajczak-equinoxe-230",
+  "mikolajczak-equinoxe-231",
+  "mikolajczak-equinoxe-232",
+  "mikolajczak-equinoxe-233",
+  "mikolajczak-equinoxe-234",
+  "mikolajczak-equinoxe-235",
+  "mikolajczak-equinoxe-236",
+  "mikolajczak-equinoxe-237",
+  "mikolajczak-equinoxe-238",
+  "mikolajczak-equinoxe-239",
+  "mikolajczak-equinoxe-240",
+  "mikolajczak-equinoxe-241",
+  "mikolajczak-equinoxe-242",
+  "mikolajczak-equinoxe-a001",
+  "mikolajczak-equinoxe-a002",
+  "mikolajczak-equinoxe-a003",
+  "mikolajczak-equinoxe-a004",
+  "mikolajczak-equinoxe-a005",
+  "mikolajczak-equinoxe-a006",
+  "mikolajczak-equinoxe-a007",
+  "mikolajczak-equinoxe-a008",
+  "mikolajczak-equinoxe-a009",
+  "mikolajczak-equinoxe-a010",
+  "mikolajczak-equinoxe-a011",
+  "mikolajczak-equinoxe-a012",
+  "mikolajczak-equinoxe-a013",
+  "mikolajczak-equinoxe-a014",
+  "mikolajczak-equinoxe-a015",
+  "mikolajczak-equinoxe-a016",
+  "mikolajczak-equinoxe-a017",
+  "mikolajczak-equinoxe-a018",
+  "mikolajczak-equinoxe-a019",
+  "mikolajczak-equinoxe-a020",
+  "mikolajczak-equinoxe-a021",
+  "mikolajczak-equinoxe-a022",
+  "mikolajczak-equinoxe-a023",
+  "mikolajczak-equinoxe-a024",
+  "mikolajczak-equinoxe-a025",
+  "mikolajczak-equinoxe-a026",
+  "mikolajczak-equinoxe-a027",
+  "mikolajczak-equinoxe-a028",
+  "mikolajczak-equinoxe-a029",
+  "mikolajczak-equinoxe-a030",
+  "mikolajczak-equinoxe-a031",
+  "mikolajczak-equinoxe-a032",
+  "mikolajczak-equinoxe-a033",
+  "mikolajczak-equinoxe-a034",
+  "mikolajczak-equinoxe-a035",
+  "mikolajczak-equinoxe-a036",
+  "mikolajczak-equinoxe-a037",
+  "mikolajczak-equinoxe-a038",
+  "mikolajczak-equinoxe-a039",
+  "mikolajczak-equinoxe-a040",
+  "mikolajczak-equinoxe-a041",
+  "mikolajczak-equinoxe-a042",
+  "mikolajczak-equinoxe-a043",
+  "mikolajczak-equinoxe-a044",
+  "mikolajczak-equinoxe-a045",
+  "mikolajczak-equinoxe-a046",
+  "mikolajczak-equinoxe-a047",
+  "mikolajczak-equinoxe-a048",
+  "mikolajczak-equinoxe-a049",
+  "mikolajczak-equinoxe-a050",
+  "mikolajczak-equinoxe-a051",
+  "mikolajczak-equinoxe-a052",
+  "mikolajczak-equinoxe-a053",
+  "mikolajczak-equinoxe-a054",
+  "mikolajczak-equinoxe-a055",
+  "mikolajczak-equinoxe-a056",
+  "mikolajczak-equinoxe-a057",
+  "mikolajczak-equinoxe-a058",
+  "mikolajczak-equinoxe-a059",
+  "mikolajczak-equinoxe-a060",
+  "mikolajczak-equinoxe-a061",
+  "mikolajczak-equinoxe-a062",
+  "mikolajczak-equinoxe-a063",
+  "mikolajczak-equinoxe-a064",
+  "mikolajczak-equinoxe-a065",
+  "mikolajczak-equinoxe-a066",
+  "mikolajczak-equinoxe-a067",
+  "mikolajczak-equinoxe-a068",
+  "mikolajczak-equinoxe-a069",
+  "mikolajczak-equinoxe-a070",
+  "mikolajczak-equinoxe-a071",
+  "mikolajczak-equinoxe-a072",
+  "mikolajczak-equinoxe-a073",
+  "mikolajczak-equinoxe-a074",
+  "mikolajczak-equinoxe-a075",
+  "mikolajczak-equinoxe-a076",
+  "mikolajczak-equinoxe-a077",
+  "mikolajczak-equinoxe-a078",
+  "mikolajczak-equinoxe-a079",
+  "mikolajczak-equinoxe-a080",
+  "mikolajczak-equinoxe-a081",
+  "mikolajczak-equinoxe-a082",
+  "mikolajczak-equinoxe-a083",
+  "mikolajczak-equinoxe-a084",
+  "mikolajczak-equinoxe-a085",
+  "mikolajczak-equinoxe-a086",
+  "mikolajczak-equinoxe-a087",
+  "mikolajczak-equinoxe-a088",
+  "mikolajczak-equinoxe-a089",
+  "mikolajczak-equinoxe-a090",
+  "mikolajczak-equinoxe-a091",
+  "mikolajczak-equinoxe-a092",
+  "mikolajczak-equinoxe-a093",
+  "mikolajczak-equinoxe-a094",
+  "mikolajczak-equinoxe-a095",
+  "mikolajczak-equinoxe-a096",
+  "mikolajczak-equinoxe-a097",
+  "mikolajczak-equinoxe-a098",
+  "mikolajczak-equinoxe-a099",
+  "mikolajczak-equinoxe-a100",
+  "mikolajczak-equinoxe-a101",
+  "mikolajczak-equinoxe-a102",
+  "mikolajczak-equinoxe-a103",
+  "mikolajczak-equinoxe-a104",
+  "mikolajczak-equinoxe-a105",
+  "mikolajczak-equinoxe-a106",
+  "mikolajczak-equinoxe-a107",
+  "mikolajczak-equinoxe-a108",
+  "mikolajczak-equinoxe-a109",
+  "mikolajczak-equinoxe-a110",
+  "mikolajczak-equinoxe-a111",
+  "mikolajczak-equinoxe-a112",
+  "mikolajczak-equinoxe-a113",
+  "mikolajczak-equinoxe-a114",
+  "mikolajczak-equinoxe-a115",
+  "mikolajczak-equinoxe-a116",
+  "mikolajczak-equinoxe-a117",
+  "mikolajczak-equinoxe-a118",
+  "mikolajczak-equinoxe-a119",
+  "mikolajczak-equinoxe-a120",
+  "mikolajczak-equinoxe-a121",
+  "mikolajczak-equinoxe-a122",
+  "mikolajczak-equinoxe-a123",
+  "mikolajczak-equinoxe-a124",
+  "mikolajczak-equinoxe-a125",
+  "mikolajczak-equinoxe-a126",
+  "mikolajczak-equinoxe-a127",
+  "mikolajczak-equinoxe-a128",
+  "mikolajczak-equinoxe-a129",
+  "mikolajczak-equinoxe-a130",
+  "mikolajczak-equinoxe-a131",
+  "mikolajczak-equinoxe-a132",
+  "mikolajczak-equinoxe-a133",
+  "mikolajczak-equinoxe-a134",
+  "mikolajczak-equinoxe-a135",
+  "mikolajczak-equinoxe-a136",
+  "mikolajczak-equinoxe-a137",
+  "mikolajczak-equinoxe-a138",
+  "mikolajczak-equinoxe-a139",
+  "mikolajczak-equinoxe-a140",
+  "mikolajczak-equinoxe-a141",
+  "mikolajczak-equinoxe-a142",
+  "mikolajczak-equinoxe-a143",
+  "mikolajczak-equinoxe-a144",
+  "mikolajczak-equinoxe-a145",
+  "mikolajczak-equinoxe-a146",
+  "mikolajczak-equinoxe-a147",
+  "mikolajczak-equinoxe-a148",
+  "mikolajczak-equinoxe-a149",
+  "mikolajczak-equinoxe-a150",
+  "mikolajczak-equinoxe-a151",
+  "mikolajczak-equinoxe-a152",
+  "mikolajczak-equinoxe-a153",
+  "mikolajczak-equinoxe-a154",
+  "mikolajczak-equinoxe-a155",
+  "mikolajczak-equinoxe-a156",
+  "mikolajczak-equinoxe-a157",
+  "mikolajczak-equinoxe-a158",
+  "mikolajczak-equinoxe-a159",
+  "mikolajczak-equinoxe-a160",
+  "mikolajczak-equinoxe-a161",
+  "mikolajczak-equinoxe-a162",
+  "mikolajczak-equinoxe-a163",
+  "mikolajczak-equinoxe-a164",
+  "mikolajczak-equinoxe-a165",
+  "mikolajczak-equinoxe-a166",
+  "mikolajczak-equinoxe-a167",
+  "mikolajczak-equinoxe-a168",
+  "mikolajczak-equinoxe-a169",
+  "mikolajczak-equinoxe-a170",
+  "mikolajczak-equinoxe-a171",
+  "mikolajczak-equinoxe-a172",
+  "mikolajczak-equinoxe-a173",
+  "mikolajczak-equinoxe-a174",
+  "mikolajczak-equinoxe-a175",
+  "mikolajczak-equinoxe-a176",
+  "mikolajczak-equinoxe-a177",
+  "mikolajczak-equinoxe-a178",
+  "mikolajczak-equinoxe-a179",
+  "mikolajczak-equinoxe-a180",
+  "mikolajczak-equinoxe-a181",
+  "mikolajczak-equinoxe-a182",
+  "mikolajczak-equinoxe-c001",
+  "mikolajczak-equinoxe-c002",
+  "mikolajczak-equinoxe-c003",
+  "mikolajczak-equinoxe-c004",
+  "mikolajczak-equinoxe-c005",
+  "mikolajczak-equinoxe-c006",
+  "mikolajczak-equinoxe-c007",
+  "mikolajczak-equinoxe-c008",
+  "mikolajczak-equinoxe-c009",
+  "mikolajczak-equinoxe-c010",
+  "mikolajczak-equinoxe-c011",
+  "mikolajczak-equinoxe-c012",
+  "mikolajczak-equinoxe-c013",
+  "mikolajczak-equinoxe-c014",
+  "mikolajczak-equinoxe-c015",
+  "mikolajczak-equinoxe-c016",
+  "mikolajczak-equinoxe-c017",
+  "mikolajczak-equinoxe-c018",
+  "mikolajczak-equinoxe-c019",
+  "mikolajczak-equinoxe-c020",
+  "mikolajczak-equinoxe-c021",
+  "mikolajczak-equinoxe-c022",
+  "mikolajczak-equinoxe-c023",
+  "mikolajczak-equinoxe-c024",
+  "mikolajczak-equinoxe-c025",
+  "mikolajczak-equinoxe-c026",
+  "mikolajczak-equinoxe-c027",
+  "mikolajczak-equinoxe-c028",
+  "mikolajczak-equinoxe-c029",
+  "mikolajczak-equinoxe-c030",
+  "mikolajczak-equinoxe-c031",
+  "mikolajczak-equinoxe-c032",
+  "mikolajczak-equinoxe-c033",
+  "mikolajczak-equinoxe-c034",
+  "mikolajczak-equinoxe-c035",
+  "mikolajczak-equinoxe-c036",
+  "mikolajczak-equinoxe-c037",
+  "mikolajczak-equinoxe-c038",
+  "mikolajczak-equinoxe-c039",
+  "mikolajczak-equinoxe-c040",
+  "mikolajczak-equinoxe-c041",
+  "mikolajczak-equinoxe-c042",
+  "mikolajczak-equinoxe-c043",
+  "mikolajczak-equinoxe-c044",
+  "mikolajczak-equinoxe-c045",
+  "mikolajczak-equinoxe-c046",
+  "mikolajczak-equinoxe-c047",
+  "mikolajczak-equinoxe-c048",
+  "mikolajczak-equinoxe-c049",
+  "mikolajczak-equinoxe-c050",
+  "mikolajczak-equinoxe-c051",
+  "mikolajczak-equinoxe-c052",
+  "mikolajczak-equinoxe-c053",
+  "mikolajczak-equinoxe-c054",
+  "mikolajczak-equinoxe-c055",
+  "mikolajczak-equinoxe-c056",
+  "mikolajczak-equinoxe-c057",
+  "mikolajczak-equinoxe-c058",
+  "mikolajczak-equinoxe-c059",
+  "mikolajczak-equinoxe-c060",
+  "mikolajczak-equinoxe-c061",
+  "mikolajczak-equinoxe-c062",
+  "mikolajczak-equinoxe-c063",
+  "mikolajczak-equinoxe-c064",
+  "mikolajczak-equinoxe-c065",
+  "mikolajczak-equinoxe-c066",
+  "mikolajczak-equinoxe-c067",
+  "mikolajczak-equinoxe-c068",
+  "mikolajczak-equinoxe-c069",
+  "mikolajczak-equinoxe-c070",
+  "mikolajczak-equinoxe-c071",
+  "mikolajczak-equinoxe-c072",
+  "mikolajczak-equinoxe-c073",
+  "mikolajczak-equinoxe-c074",
+  "mikolajczak-equinoxe-c075",
+  "mikolajczak-equinoxe-c076",
+  "mikolajczak-equinoxe-c077",
+  "mikolajczak-equinoxe-c078",
+  "mikolajczak-equinoxe-c079",
+  "mikolajczak-equinoxe-c080",
+  "mikolajczak-equinoxe-c081",
+  "mikolajczak-equinoxe-c082",
+  "mikolajczak-equinoxe-c083",
+  "mikolajczak-equinoxe-c084",
+  "mikolajczak-equinoxe-c085",
+  "mikolajczak-equinoxe-c086",
+  "mikolajczak-equinoxe-c087",
+  "mikolajczak-equinoxe-c088",
+  "mikolajczak-equinoxe-c089",
+  "mikolajczak-equinoxe-c090",
+  "mikolajczak-equinoxe-c091",
+  "mikolajczak-equinoxe-c092",
+  "mikolajczak-equinoxe-c093",
+  "mikolajczak-equinoxe-c094",
+  "mikolajczak-equinoxe-c095",
+  "mikolajczak-equinoxe-c096",
+  "mikolajczak-equinoxe-c097",
+  "mikolajczak-equinoxe-c098",
+  "mikolajczak-equinoxe-c099",
+  "mikolajczak-equinoxe-c100",
+  "mikolajczak-equinoxe-c101",
+  "mikolajczak-equinoxe-c102",
+  "mikolajczak-equinoxe-c103",
+  "mikolajczak-equinoxe-c104",
+  "mikolajczak-equinoxe-c105",
+  "mikolajczak-equinoxe-c106",
+  "mikolajczak-equinoxe-c107",
+  "mikolajczak-equinoxe-c108",
+  "mikolajczak-equinoxe-c109",
+  "mikolajczak-equinoxe-c110",
+  "mikolajczak-equinoxe-c111",
+  "mikolajczak-equinoxe-c112",
+  "mikolajczak-equinoxe-c113",
+  "mikolajczak-equinoxe-c114",
+  "mikolajczak-equinoxe-c115",
+  "mikolajczak-equinoxe-c116",
+  "mikolajczak-equinoxe-c117",
+  "mikolajczak-equinoxe-c118",
+  "mikolajczak-equinoxe-c119",
+  "mikolajczak-equinoxe-c120",
+  "mikolajczak-equinoxe-c121",
+  "mikolajczak-equinoxe-c122",
+  "mikolajczak-equinoxe-c123",
+  "mikolajczak-equinoxe-c124",
+  "mikolajczak-equinoxe-c125",
+  "mikolajczak-equinoxe-c126",
+  "mikolajczak-equinoxe-c127",
+  "mikolajczak-equinoxe-c128",
+  "mikolajczak-equinoxe-c129",
+  "mikolajczak-equinoxe-c130",
+  "mikolajczak-equinoxe-c131",
+  "mikolajczak-equinoxe-c132",
+  "mikolajczak-equinoxe-c133",
+  "mikolajczak-equinoxe-c134"
+ ]
+}

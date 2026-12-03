@@ -1,0 +1,546 @@
+{
+ "positions": [
+  {
+   "sujet": "nucleaire-nouveau",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Nouveaux réacteurs, sans objectif chiffré",
+   "position": "Il assume la filière électronucléaire, juge irresponsable de s'en passer et veut planifier le renouvellement du parc, sans chiffre de réacteurs.",
+   "mesures": [
+    "cazeneuve-la-convention-063",
+    "cazeneuve-la-convention-064"
+   ]
+  },
+  {
+   "sujet": "nucleaire-nouveau",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "6 EPR2, puis 8 de plus sous condition",
+   "position": "Il poursuit le programme des six EPR2 et veut prendre en compte l'ensemble des coûts et options avant de lancer les tranches suivantes. Le déploiement de nouvelles capacités se décide technologie par technologie selon le prix de production de long terme. Il prévoit un Plan sous l'autorité du Président incluant le nouveau nucléaire.",
+   "mesures": [
+    "villepin-la-france-humaniste-007",
+    "villepin-la-france-humaniste-130",
+    "villepin-la-france-humaniste-237"
+   ]
+  },
+  {
+   "sujet": "nucleaire-existant",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Maintenir le parc",
+   "position": "Il assume la filière électronucléaire, dont la lettre juge irresponsable de se passer.",
+   "mesures": [
+    "cazeneuve-la-convention-063"
+   ]
+  },
+  {
+   "sujet": "nucleaire-surete-dechets",
+   "candidat": "attal-renaissance",
+   "valeur": "Fermeture du cycle du combustible",
+   "position": "Il veut lancer un grand programme de recherche sur la fermeture du cycle nucléaire pour réutiliser et valoriser les déchets, dans le cadre du plan Messmer II, afin de produire à nouveau de l'électricité et de réduire la dépendance à l'uranium importé.",
+   "mesures": [
+    "attal-renaissance-194"
+   ]
+  },
+  {
+   "sujet": "eolien-solaire",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Soutien conditionné aux renouvelables",
+   "position": "Il veut rationaliser les investissements dans les énergies renouvelables.",
+   "mesures": [
+    "cazeneuve-la-convention-065"
+   ]
+  },
+  {
+   "sujet": "eolien-solaire",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Soutien conditionné aux renouvelables",
+   "position": "Il associe nucléaire et renouvelable, veut un éolien en mer industrialisé, et décide les nouvelles capacités technologie par technologie selon le prix de production de long terme, avec des appels d'offres ajustés chaque année. Il crée aussi un versement territorial pour les riverains des grands équipements.",
+   "mesures": [
+    "villepin-la-france-humaniste-007",
+    "villepin-la-france-humaniste-130",
+    "villepin-la-france-humaniste-241",
+    "villepin-la-france-humaniste-325"
+   ]
+  },
+  {
+   "sujet": "mix-sortie-fossiles",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Sortie des énergies fossiles",
+   "position": "Il veut s'émanciper des énergies fossiles et présente la décarbonation comme une obligation.",
+   "mesures": [
+    "cazeneuve-la-convention-067"
+   ]
+  },
+  {
+   "sujet": "mix-sortie-fossiles",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Nucléaire et renouvelable",
+   "position": "Il veut une électricité abondante, bon marché, souveraine et décarbonée, fondée sur le nucléaire et le renouvelable contre les fossiles. Il soutient aussi une organisation internationale d'exportation et d'importation d'énergies fossiles fixant des niveaux annuels de production, pour tenir 1,5-2 °C.",
+   "mesures": [
+    "villepin-la-france-humaniste-007",
+    "villepin-la-france-humaniste-104"
+   ]
+  },
+  {
+   "sujet": "prix-electricite-gaz",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Maîtriser les prix",
+   "position": "Il veut une facture d'énergie maîtrisée dans une logique d'ensemble du pouvoir d'achat, sans mesure unique ni formule magique.",
+   "mesures": [
+    "cazeneuve-la-convention-130"
+   ]
+  },
+  {
+   "sujet": "prix-electricite-gaz",
+   "candidat": "philippe-horizons",
+   "valeur": "Baisser le prix de l'électricité pour l'industrie",
+   "position": "Il veut baisser le prix de l'électricité pour les industriels et réserver l'électricité décarbonée aux projets industriels localisés en France, avec engagements de production, d'emploi et de formation.",
+   "mesures": [
+    "philippe-horizons-196",
+    "philippe-horizons-253"
+   ]
+  },
+  {
+   "sujet": "prix-electricite-gaz",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Électricité au coût de production",
+   "position": "Il propose des contrats pour différence garantissant pour 95 % de la facture des prix proches du coût de production du parc français, pour les ménages et les industriels (−15 % sur la facture d'électricité). Il supprime les CEE sur l'électricité et la part abonnement de la CTA, et encadre le prix du gaz entre une fois et deux fois le prix de l'électricité.",
+   "mesures": [
+    "villepin-la-france-humaniste-005",
+    "villepin-la-france-humaniste-128",
+    "villepin-la-france-humaniste-129",
+    "villepin-la-france-humaniste-306"
+   ]
+  },
+  {
+   "sujet": "marche-europeen-energie",
+   "candidat": "attal-renaissance",
+   "valeur": "Interconnexions et stockage européens",
+   "position": "Il veut bâtir un « éco-continent » : interconnexions et stockage de l'énergie, sécurité des approvisionnements, économie circulaire et dette commune pour financer l'adaptation.",
+   "mesures": [
+    "attal-renaissance-227"
+   ]
+  },
+  {
+   "sujet": "marche-europeen-energie",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Défendre l'avantage électrique français face à l'UE",
+   "position": "Il veut des contrats pour différence donnant aux ménages et aux entreprises, pour 95 % de leur facture, des prix proches du coût de production du parc électrique français.",
+   "mesures": [
+    "villepin-la-france-humaniste-128",
+    "villepin-la-france-humaniste-306"
+   ]
+  },
+  {
+   "sujet": "controle-public-energie",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Solidarité territoriale autour des équipements",
+   "position": "Il crée un versement territorial rémunérant les résidents des communes d'accueil des grands équipements (énergie, calcul) par une baisse de facture ou des services gratuits.",
+   "mesures": [
+    "villepin-la-france-humaniste-325"
+   ]
+  },
+  {
+   "sujet": "precarite-energetique",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Dividende climatique",
+   "position": "Il veut instaurer un dividende climatique.",
+   "mesures": [
+    "villepin-la-france-humaniste-244"
+   ]
+  },
+  {
+   "sujet": "reseau-stockage",
+   "candidat": "attal-renaissance",
+   "valeur": "Investir dans le réseau et le stockage",
+   "position": "Il veut des interconnexions et du stockage de l'énergie dans un « éco-continent » européen.",
+   "mesures": [
+    "attal-renaissance-227"
+   ]
+  },
+  {
+   "sujet": "reseau-stockage",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Investir dans le réseau et le stockage",
+   "position": "Il déploie une stratégie « Grands réseaux » avec l'Union européenne pour moderniser les infrastructures (électricité, bornes de recharge, eau, communications, gaz en démantèlement ordonné), financée par le Fonds France et des contributions européennes.",
+   "mesures": [
+    "villepin-la-france-humaniste-319"
+   ]
+  },
+  {
+   "sujet": "electrification-chauffage",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Électrification massive des usages",
+   "position": "Il veut rendre attractive l'électrification des usages.",
+   "mesures": [
+    "cazeneuve-la-convention-066"
+   ]
+  },
+  {
+   "sujet": "electrification-chauffage",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Électrification massive des usages",
+   "position": "Il veut une électrification massive des usages, pour les ménages comme pour l'industrie, et 1 million de pompes à chaleur.",
+   "mesures": [
+    "villepin-la-france-humaniste-242",
+    "villepin-la-france-humaniste-243"
+   ]
+  },
+  {
+   "sujet": "renovation-logements",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Plan massif de rénovation",
+   "position": "Il veut un grand plan de constructions et de rénovations, social et écologique, rénover massivement les logements, rénover les écoles sur dix ans et bâtir une filière du bâtiment écologique (centaines de milliers d'emplois).",
+   "mesures": [
+    "cazeneuve-la-convention-025",
+    "cazeneuve-la-convention-075",
+    "cazeneuve-la-convention-079",
+    "cazeneuve-la-convention-080"
+   ]
+  },
+  {
+   "sujet": "renovation-logements",
+   "candidat": "attal-renaissance",
+   "valeur": "Plan massif de rénovation",
+   "position": "Il veut une rénovation thermique massive, une loi de programmation du logement sur cinq ans, la simplification des contraintes des Architectes des Bâtiments de France et la sanctuarisation de l'isolation dans les bâtiments pour publics fragiles.",
+   "mesures": [
+    "attal-renaissance-005",
+    "attal-renaissance-095",
+    "attal-renaissance-096",
+    "attal-renaissance-192"
+   ]
+  },
+  {
+   "sujet": "renovation-logements",
+   "candidat": "philippe-horizons",
+   "valeur": "Assouplir les normes et recentrer les aides",
+   "position": "Il suspend les paliers 2028 et 2031 de la RE2020, concentre MaPrimeRénov' sur le changement de chauffage et confie aux maires la distribution des aides. Il fait de la rénovation une des trois priorités de réduction des émissions et rénove les bâtiments publics.",
+   "mesures": [
+    "philippe-horizons-169",
+    "philippe-horizons-175",
+    "philippe-horizons-228",
+    "philippe-horizons-251",
+    "philippe-horizons-254"
+   ]
+  },
+  {
+   "sujet": "vehicules-electriques",
+   "candidat": "attal-renaissance",
+   "valeur": "Leasing social de voitures électriques",
+   "position": "Il veut développer massivement l'électrique : amplifier le leasing social et l'ouvrir à l'occasion, étendre le bonus à l'occasion, électrifier les poids lourds et multiplier les bornes. Il finance aussi la moitié d'un boîtier E85.",
+   "mesures": [
+    "attal-renaissance-006",
+    "attal-renaissance-145",
+    "attal-renaissance-146",
+    "attal-renaissance-147",
+    "attal-renaissance-148",
+    "attal-renaissance-193"
+   ]
+  },
+  {
+   "sujet": "vehicules-electriques",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Leasing social de voitures électriques",
+   "position": "Il propose un million de véhicules électriques compacts en leasing social sur le quinquennat, avec une tranche pour revenus intermédiaires, et des appels à projets de voitures communales électriques.",
+   "mesures": [
+    "villepin-la-france-humaniste-126",
+    "villepin-la-france-humaniste-127"
+   ]
+  },
+  {
+   "sujet": "fret-rail-mobilites",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Développer les transports collectifs",
+   "position": "Il veut développer les transports collectifs dans les territoires qui en manquent.",
+   "mesures": [
+    "cazeneuve-la-convention-076"
+   ]
+  },
+  {
+   "sujet": "fiscalite-carbone-fossiles",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Prix du carbone encadré sur les carburants",
+   "position": "Il fixe un prix du carbone par un encadrement fiscal des carburants, plafonné à 2,50 €/L et maintenu à 1,75 €/L au minimum, via l'accise. Il veut aussi un dividende climatique.",
+   "mesures": [
+    "villepin-la-france-humaniste-004",
+    "villepin-la-france-humaniste-244"
+   ]
+  },
+  {
+   "sujet": "financement-transition",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Investissement public massif",
+   "position": "Il veut faire du plan École-Climat-Solidarité les grands travaux de la prochaine majorité et engager une vaste relance de l'économie ancrée dans ce plan.",
+   "mesures": [
+    "cazeneuve-la-convention-081",
+    "cazeneuve-la-convention-131"
+   ]
+  },
+  {
+   "sujet": "financement-transition",
+   "candidat": "attal-renaissance",
+   "valeur": "Dette commune européenne",
+   "position": "Il veut une dette commune européenne pour financer l'adaptation au dérèglement climatique, dans un « éco-continent ».",
+   "mesures": [
+    "attal-renaissance-227"
+   ]
+  },
+  {
+   "sujet": "financement-transition",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Budget de décarbonation à la tonne évitée",
+   "position": "Il investit dans la décarbonation au prix de la tonne évitée, avec environ 4,5 Md€ par an supplémentaires, financés notamment par la taxe d'encadrement du prix du carbone et le Fonds France. Il crée des dotations pour les acteurs de la transition, incite les entreprises à mission et lance une stratégie « Grands réseaux ».",
+   "mesures": [
+    "villepin-la-france-humaniste-009",
+    "villepin-la-france-humaniste-300",
+    "villepin-la-france-humaniste-310",
+    "villepin-la-france-humaniste-319"
+   ]
+  },
+  {
+   "sujet": "planification-trajectoire",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Neutralité carbone en 2050",
+   "position": "Il inscrit dans la Constitution la neutralité carbone en 2050 et une empreinte de 2 t éqCO2 par habitant. Il adosse à la loi de finances une loi de programmation de l'énergie et une trajectoire carbone mesurée par le HCFP, et investit à la tonne évitée (4,5 Md€ par an).",
+   "mesures": [
+    "villepin-la-france-humaniste-006",
+    "villepin-la-france-humaniste-008",
+    "villepin-la-france-humaniste-009",
+    "villepin-la-france-humaniste-130"
+   ]
+  },
+  {
+   "sujet": "industrie-relocalisation",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Filière du bâtiment écologique",
+   "position": "Il veut bâtir une filière française et européenne du bâtiment écologique et des centaines de milliers d'emplois.",
+   "mesures": [
+    "cazeneuve-la-convention-080"
+   ]
+  },
+  {
+   "sujet": "industrie-relocalisation",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Électricité au coût de production pour l'industrie",
+   "position": "Il donne aux industriels l'accès au prix de production du parc électrique français pour 95 % de leur facture par des contrats pour différence, pour la visibilité des investissements.",
+   "mesures": [
+    "villepin-la-france-humaniste-306"
+   ]
+  },
+  {
+   "sujet": "mines-matieres",
+   "candidat": "attal-renaissance",
+   "valeur": "Rouvrir les mines",
+   "position": "Il veut rouvrir le dossier minier en France et en Europe, accélérer les projets de lithium stratégiques (Massif central, Alsace), viser 30 % des besoins couverts par réutilisation et recyclage, et substituer les matières critiques.",
+   "mesures": [
+    "attal-renaissance-150",
+    "attal-renaissance-151",
+    "attal-renaissance-196",
+    "attal-renaissance-198"
+   ]
+  },
+  {
+   "sujet": "commerce-carbone-frontieres",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Renforcer le MACF",
+   "position": "Il veut augmenter graduellement l'extension et le niveau du MACF, et proposer d'y assujettir les modèles d'IA étrangers après transparence sur leur consommation énergétique et leur contenu carbone.",
+   "mesures": [
+    "villepin-la-france-humaniste-045",
+    "villepin-la-france-humaniste-099"
+   ]
+  },
+  {
+   "sujet": "diplomatie-climat",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Organisation internationale des énergies fossiles",
+   "position": "Il soutient une organisation internationale d'exportation et d'importation d'énergies fossiles, associant producteurs et consommateurs, fixant des niveaux annuels de production cohérents avec 1,5-2 °C, avec compensations financières.",
+   "mesures": [
+    "villepin-la-france-humaniste-104"
+   ]
+  },
+  {
+   "sujet": "datacenters",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Développer les data centers",
+   "position": "Il veut restaurer les conditions du retour de l'épargne européenne vers la puissance de calcul, en s'appuyant sur l'électricité décarbonée, sans financement de l'État.",
+   "mesures": [
+    "cazeneuve-la-convention-123"
+   ]
+  },
+  {
+   "sujet": "datacenters",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Transparence énergétique de l'IA",
+   "position": "Il impose la transparence sur le coût énergétique des tokens des modèles d'IA, demande la transparence des modèles étrangers avec assujettissement au MACF, prévoit une IA souveraine et sobre, et un versement territorial pour les communes d'accueil.",
+   "mesures": [
+    "villepin-la-france-humaniste-044",
+    "villepin-la-france-humaniste-045",
+    "villepin-la-france-humaniste-237",
+    "villepin-la-france-humaniste-325"
+   ]
+  },
+  {
+   "sujet": "chaleur-batiments-villes",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Plan d'adaptation des bâtiments à la chaleur",
+   "position": "Il lance le plan École-Climat-Solidarité sur dix ans : écoles rénovées, cours désimperméabilisées et plantées en îlots de fraîcheur, comme grands travaux de la majorité.",
+   "mesures": [
+    "cazeneuve-la-convention-079",
+    "cazeneuve-la-convention-081"
+   ]
+  },
+  {
+   "sujet": "chaleur-batiments-villes",
+   "candidat": "attal-renaissance",
+   "valeur": "Plan d'adaptation des bâtiments à la chaleur",
+   "position": "Il veut une rénovation thermique massive, un plan d'urgence de climatisation des écoles et établissements médico-sociaux, un droit à la climatisation, l'adaptation des établissements scolaires en cinq ans (2 Md€) et la simplification des règles patrimoniales.",
+   "mesures": [
+    "attal-renaissance-005",
+    "attal-renaissance-074",
+    "attal-renaissance-094",
+    "attal-renaissance-095",
+    "attal-renaissance-096",
+    "attal-renaissance-195"
+   ]
+  },
+  {
+   "sujet": "chaleur-batiments-villes",
+   "candidat": "philippe-horizons",
+   "valeur": "Plan d'adaptation des bâtiments à la chaleur",
+   "position": "Il veut climatiser massivement les lieux accueillant des personnes fragiles, étendre le fonds chaleur aux réseaux de froid, lever les règles d'urbanisme freinant l'adaptation, planter des arbres, un plan baignade et rénover les bâtiments publics.",
+   "mesures": [
+    "philippe-horizons-237",
+    "philippe-horizons-238",
+    "philippe-horizons-239",
+    "philippe-horizons-240",
+    "philippe-horizons-241",
+    "philippe-horizons-242",
+    "philippe-horizons-254"
+   ]
+  },
+  {
+   "sujet": "chaleur-batiments-villes",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Sanctuaires de fraîcheur et plan de résilience",
+   "position": "Il lance un plan de sanctuaires de fraîcheur et de calme à moins de 20 minutes, et contractualise avec les grandes villes un plan de résilience : végétalisation, réseaux de froid, espaces de fraîcheur, bâtiments publics scolaires.",
+   "mesures": [
+    "villepin-la-france-humaniste-288",
+    "villepin-la-france-humaniste-320"
+   ]
+  },
+  {
+   "sujet": "incendies-securite-civile",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Résilience civique avec les associations",
+   "position": "Il articule les associations d'aide aux personnes vulnérables dans les plans de résilience, avec cartographie des vulnérabilités dans les plans communaux de sauvegarde et exercices communs ; les crédits d'adaptation financent les réseaux de voisinage.",
+   "mesures": [
+    "villepin-la-france-humaniste-201"
+   ]
+  },
+  {
+   "sujet": "assurance-indemnisation",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Plan Littoral 2050",
+   "position": "Il lance la concertation d'un Plan Littoral 2050 sur le recul du trait de côte, les assurances et les infrastructures liées au tourisme.",
+   "mesures": [
+    "villepin-la-france-humaniste-326"
+   ]
+  },
+  {
+   "sujet": "inondations-littoral",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Plan Littoral 2050",
+   "position": "Il lance la concertation d'un Plan Littoral 2050 sur le recul du trait de côte, les assurances et les infrastructures liées au tourisme.",
+   "mesures": [
+    "villepin-la-france-humaniste-326"
+   ]
+  },
+  {
+   "sujet": "adaptation-gouvernance",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "DATAR du climat",
+   "position": "Il crée une DATAR du climat rattachée au Premier ministre, chargée de cartographier les vulnérabilités de chaque région et d'ordonner l'effort public, coordonné avec l'investissement privé.",
+   "mesures": [
+    "cazeneuve-la-convention-082"
+   ]
+  },
+  {
+   "sujet": "adaptation-gouvernance",
+   "candidat": "philippe-horizons",
+   "valeur": "Fonds d'adaptation de 2 Md€ par an",
+   "position": "Il crée un Fonds d'adaptation de 2 Md€ par an (fusion Barnier et Fonds vert) et un opérateur public unique fusionnant quatre agences. Il ajoute un volet environnemental au service national, une journée nationale d'alerte et la rénovation des bâtiments publics.",
+   "mesures": [
+    "philippe-horizons-072",
+    "philippe-horizons-231",
+    "philippe-horizons-232",
+    "philippe-horizons-235",
+    "philippe-horizons-254"
+   ]
+  },
+  {
+   "sujet": "adaptation-gouvernance",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Contrats d'adaptation État-collectivités",
+   "position": "Il contractualise avec les grandes villes un plan de résilience, déploie une stratégie « Grands réseaux » avec l'UE, un plan montagnard 2050 avec préfets de massifs, et intègre les associations dans les plans de résilience.",
+   "mesures": [
+    "villepin-la-france-humaniste-201",
+    "villepin-la-france-humaniste-319",
+    "villepin-la-france-humaniste-320",
+    "villepin-la-france-humaniste-327"
+   ]
+  },
+  {
+   "sujet": "eau-agriculture",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Stratégie nationale de transformation agricole",
+   "position": "Il co-construit avec les agriculteurs une stratégie nationale de transformation de l'agriculture, dotée de 1,5 Md€ supplémentaires par an, via les chambres d'agriculture et des contrats d'objectifs par terroir.",
+   "mesures": [
+    "villepin-la-france-humaniste-293"
+   ]
+  },
+  {
+   "sujet": "recherche-energies-futur",
+   "candidat": "attal-renaissance",
+   "valeur": "Fusion nucléaire",
+   "position": "Il veut réunir les meilleurs ingénieurs européens autour de la fusion nucléaire, et lancer un programme de recherche sur la fermeture du cycle nucléaire (plan Messmer II).",
+   "mesures": [
+    "attal-renaissance-110",
+    "attal-renaissance-194"
+   ]
+  },
+  {
+   "sujet": "consommation-publicite",
+   "candidat": "attal-renaissance",
+   "valeur": "Substitution des matières et lutte contre le gaspillage",
+   "position": "Il veut innover pour substituer les matières critiques et lutter contre les gaspillages : aluminium à la place du cuivre, durée de vie des équipements, ciment et acier plus verts, alternatives aux plastiques.",
+   "mesures": [
+    "attal-renaissance-198"
+   ]
+  },
+  {
+   "sujet": "consommation-publicite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Transparence énergétique de l'IA",
+   "position": "Il fixe un principe de transparence sur les coûts énergétiques des tokens des modèles d'IA, avec obligation de communication au consommateur final.",
+   "mesures": [
+    "villepin-la-france-humaniste-044"
+   ]
+  },
+  {
+   "sujet": "agriculture-biomasse-carbone",
+   "candidat": "attal-renaissance",
+   "valeur": "Boîtier E85 cofinancé",
+   "position": "Il veut faire financer par l'État la moitié du coût d'installation d'un boîtier E85, aide ciblée face à la hausse des prix du carburant.",
+   "mesures": [
+    "attal-renaissance-193"
+   ]
+  },
+  {
+   "sujet": "agriculture-biomasse-carbone",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Stratégie nationale de transformation agricole",
+   "position": "Il co-construit une stratégie nationale de transformation de l'agriculture dotée de 1,5 Md€ supplémentaires par an, en cohérence avec la stratégie nationale de réduction des gaz à effet de serre.",
+   "mesures": [
+    "villepin-la-france-humaniste-293"
+   ]
+  }
+ ]
+}

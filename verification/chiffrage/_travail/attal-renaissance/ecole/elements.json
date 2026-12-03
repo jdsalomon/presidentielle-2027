@@ -1,0 +1,73 @@
+{
+ "unite": "attal-renaissance/ecole",
+ "a_chiffrer": [
+  {
+   "ref": "attal-renaissance-010",
+   "texte": "[attal-renaissance-010] Viser moins de 20 élèves par classe en primaire, grâce à la baisse démographique — La baisse attendue de 1,7 million d’élèves d’ici 10 ans n’est pas vue comme une source d’économies. | chiffres donnés : 20 élèves par classe (cible) ; 1,7 million élèves (reference) | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/chantiers/education.md (https://attalpresident.fr/programme/education)"
+  },
+  {
+   "ref": "attal-renaissance-011",
+   "texte": "[attal-renaissance-011] Affecter les moyens dégagés par la baisse démographique à une meilleure rémunération des professeurs et des personnels, dont les accompagnants d’élèves en situation de handicap | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/chantiers/education.md (https://attalpresident.fr/programme/education)"
+  },
+  {
+   "ref": "attal-renaissance-045",
+   "texte": "[attal-renaissance-045] Instaurer une année passerelle pour les élèves de CM2 qui n’atteignent pas le niveau du certificat d’études — Ces élèves ne sont ni sanctionnés ni écartés du collège : année consacrée à la lecture, à l’écriture et au calcul, puis entrée en sixième. | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/annee-passerelle.md (https://attalpresident.fr/programme/mesures/annee-passerelle) ; corpus/3-centre/attal-renaissance/mesures/certificat-etudes-cm2.md (https://attalpresident.fr/programme/mesures/certificat-etudes-cm2)"
+  },
+  {
+   "ref": "attal-renaissance-066",
+   "texte": "[attal-renaissance-066] Orienter les élèves qui échouent au brevet vers une prépa Lycée, classe de consolidation en petits effectifs, plutôt qu’un redoublement de troisième — Centrée sur les savoirs fondamentaux ; les élèves reviennent l’année suivante dans la voie choisie. | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/brevet-obligatoire-entree-lycee.md (https://attalpresident.fr/programme/mesures/brevet-obligatoire-entree-lycee)"
+  },
+  {
+   "ref": "attal-renaissance-072",
+   "texte": "[attal-renaissance-072] Rétablir un certificat d’études à la fin du CM2, nécessaire pour entrer au collège — Les élèves qui échouent ne sont pas sanctionnés mais accompagnés par une année passerelle. | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/certificat-etudes-cm2.md (https://attalpresident.fr/programme/mesures/certificat-etudes-cm2) ; corpus/3-centre/attal-renaissance/mesures/annee-passerelle.md (https://attalpresident.fr/programme/mesures/annee-passerelle)"
+  },
+  {
+   "ref": "attal-renaissance-109",
+   "texte": "[attal-renaissance-109] Former la totalité des enseignants à l’intelligence artificielle — L’IA aide l’élève à comprendre et à apprendre, jamais elle ne fait le travail à sa place ; le professeur formé décide de l’usage de l’IA en classe. | chiffres donnés : 100 % % des enseignants (cible) | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/former-tous-enseignants-ia.md (https://attalpresident.fr/programme/mesures/former-tous-enseignants-ia) ; corpus/3-centre/attal-renaissance/mesures/plan-voltaire-esprit-critique.md (https://attalpresident.fr/programme/mesures/plan-voltaire-esprit-critique)"
+  },
+  {
+   "ref": "attal-renaissance-111",
+   "texte": "[attal-renaissance-111] Rétablir dès 2027 les groupes de niveau au collège et les généraliser en mathématiques et en français — Le principe est national, l’organisation revient aux établissements ; inscrit dans la loi de programmation pour l’École. | échéance : dès 2027 | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/groupes-de-niveau-college.md (https://attalpresident.fr/programme/mesures/groupes-de-niveau-college) ; corpus/3-centre/attal-renaissance/mesures/methode-singapour.md (https://attalpresident.fr/programme/mesures/methode-singapour)"
+  },
+  {
+   "ref": "attal-renaissance-167",
+   "texte": "[attal-renaissance-167] Garantir le remplacement des enseignants absents en donnant aux établissements les moyens, l’autonomie et la responsabilité d’assurer la permanence des enseignements — Au collège et au lycée, le chef d’établissement construit une organisation garantissant les remplacements de courte durée, avec la participation des professeurs ; autonomie ensuite étendue au primaire. | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/remplacement-enseignants-absents.md (https://attalpresident.fr/programme/mesures/remplacement-enseignants-absents) ; corpus/3-centre/attal-renaissance/mes-chantiers-capitaux.md (https://attalpresident.fr/programme)"
+  },
+  {
+   "ref": "attal-renaissance-168",
+   "texte": "[attal-renaissance-168] Consacrer les marges de manœuvre de la baisse démographique à réduire le nombre d’élèves par classe et à recréer des postes de remplaçants | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/remplacement-enseignants-absents.md (https://attalpresident.fr/programme/mesures/remplacement-enseignants-absents)"
+  },
+  {
+   "ref": "attal-renaissance-172",
+   "texte": "[attal-renaissance-172] Rétablir le redoublement, avec davantage de cordes de rappel, notamment en CP — Fait partie d’un plan avec le certificat d’études, l’année passerelle et le brevet obligatoire pour entrer au lycée. | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/retablir-redoublement.md (https://attalpresident.fr/programme/mesures/retablir-redoublement) ; corpus/3-centre/attal-renaissance/mes-chantiers-capitaux.md (https://attalpresident.fr/programme)"
+  },
+  {
+   "ref": "attal-renaissance-173",
+   "texte": "[attal-renaissance-173] Revaloriser les professeurs de 200 euros nets par mois dès la rentrée 2027, jusqu’à 500 euros nets par mois pour les enseignants en milieu de carrière — Financée notamment par des économies sur les dépenses sociales. | chiffres donnés : 200 euros nets par mois € par mois (cible) ; 500 euros nets par mois € par mois (cible) | échéance : dès la rentrée 2027 | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/revalorisation-salaires-professeurs.md (https://attalpresident.fr/programme/mesures/revalorisation-salaires-professeurs) ; corpus/3-centre/attal-renaissance/chantiers/education.md (https://attalpresident.fr/programme/education)"
+  },
+  {
+   "ref": "attal-renaissance-183",
+   "texte": "[attal-renaissance-183] Donner gratuitement à chaque élève un tuteur d’IA sécurisé, souverain et validé par l’Éducation nationale — Il réexplique une notion mal comprise, propose des exercices adaptés au niveau et repère les lacunes ; l’État le commandera à des entreprises privées plutôt que de le développer lui-même. | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/tuteur-numerique-souverain.md (https://attalpresident.fr/programme/mesures/tuteur-numerique-souverain) ; corpus/3-centre/attal-renaissance/mesures/plan-voltaire-esprit-critique.md (https://attalpresident.fr/programme/mesures/plan-voltaire-esprit-critique)"
+  },
+  {
+   "ref": "attal-renaissance-185",
+   "texte": "[attal-renaissance-185] Faire voter dès 2027 une loi de programmation pour l’École fixant objectifs et moyens pour toute la durée du mandat — Elle reprend les mesures du « choc des savoirs » : groupes de niveau au collège, brevet obligatoire pour entrer au lycée, professeurs revalorisés. | échéance : dès 2027 | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/un-seul-ministre-education.md (https://attalpresident.fr/programme/mesures/un-seul-ministre-education) ; corpus/3-centre/attal-renaissance/mesures/groupes-de-niveau-college.md (https://attalpresident.fr/programme/mesures/groupes-de-niveau-college)"
+  },
+  {
+   "ref": "attal-renaissance-205",
+   "texte": "[attal-renaissance-205] Faire signer à chaque lycéen en enseignement professionnel, dès l'entrée en première, un contrat avec une entreprise partenaire — Le contrat garantit, dès l'obtention du diplôme, une proposition d'emploi, une alternance ou une poursuite d'études supérieures. | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/contrat-entreprise-lyceen-professionnel.md (https://attalpresident.fr/programme/mesures/contrat-entreprise-lyceen-professionnel) ; corpus/3-centre/attal-renaissance/chantiers/travail-salaires.md (https://attalpresident.fr/programme/travail-salaires)"
+  },
+  {
+   "ref": "attal-renaissance-206",
+   "texte": "[attal-renaissance-206] Fermer les 100 collèges qui concentrent le plus de difficultés scolaires et sociales — Leurs élèves sont accueillis dans d'autres établissements, avec un double objectif : la mixité sociale et la réussite scolaire. | chiffres donnés : 100 collèges (cible) | incidence estimée : economie | où : corpus/3-centre/attal-renaissance/mesures/fermer-cent-colleges-difficulte.md (https://attalpresident.fr/programme/mesures/fermer-cent-colleges-difficulte) ; corpus/3-centre/attal-renaissance/chantiers/education.md (https://attalpresident.fr/programme/education)"
+  },
+  {
+   "ref": "attal-renaissance-208",
+   "texte": "[attal-renaissance-208] Créer un véritable corps professionnel pour les AESH — Statut ouvrant des perspectives de carrière et de revalorisation, de formation, de promotions et d'évolution vers d'autres fonctions de l'Éducation nationale. | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/corps-professionnel-aesh.md (https://attalpresident.fr/programme/mesures/corps-professionnel-aesh) ; corpus/3-centre/attal-renaissance/chantiers/education.md (https://attalpresident.fr/programme/education)"
+  },
+  {
+   "ref": "attal-renaissance-209",
+   "texte": "[attal-renaissance-209] Poursuivre la revalorisation de la rémunération des AESH — Les AESH ont obtenu 100 euros nets de plus par mois quand Gabriel Attal était ministre ; les moyens libérés par la baisse du nombre d'élèves doivent servir à mieux rémunérer professeurs et personnels comme les AESH. | chiffres donnés : 100 euros nets par mois (reference) | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/aesh-cent-euros-corps-dedie.md (https://attalpresident.fr/programme/mesures/aesh-cent-euros-corps-dedie) ; corpus/3-centre/attal-renaissance/chantiers/education.md (https://attalpresident.fr/programme/education)"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+Les deux mesures sont traitées dans `e01.jsonl`. Le validateur donne zéro erreur, en mode partiel et en mode final.
+
+- **cazeneuve-la-convention-114 (politique industrielle commune)** : inestimable. Le rapport Draghi chiffre le besoin à 750-800 Md€ par an pour l'UE, mais c'est surtout de l'investissement privé. Le programme ne dit ni quel fonds commun ni quelle part française, donc je n'ai pas pu en tirer un coût. La ligne n'a aucune source, ce que les consignes permettent pour `inestimable`. Le volet industrie de défense est compté dans la mesure 117, pour ne pas le compter deux fois.
+- **cazeneuve-la-convention-117 (défense européenne crédible)** : de 7,2 à 25,8 Md€ par an de coût, confiance faible. Le bas vient du surcroît de 36 Md€ sur 2026-2030 de l'actualisation de la loi de programmation militaire, divisé par 5. Le haut vient de la hausse des crédits de la mission Défense, de 50,5 Md€ en 2025 à 76,3 Md€ en 2030. Une partie de ces montants est déjà décidée par le gouvernement actuel.
+
+Le chiffre de 36 Md€ et les 50,5 et 76,3 Md€ viennent d'une analyse de l'Ifrap, qui cite l'avis du Haut Conseil des finances publiques. Je n'ai pas pu lire l'avis lui-même : le PDF du Sénat et le compte rendu de l'Assemblée étaient illisibles, et deux pages (Conseil de l'UE, Commission) ont refusé l'accès. Les prêts SAFE (environ 15-16 Md€ pour la France) ne sont pas ajoutés, car ils financent une partie de ces dépenses et sont remboursables.
+
+TERMINÉ 1 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/cazeneuve-la-convention/europe-international: 2/2 mesures chiffrées, 0 erreur(s)

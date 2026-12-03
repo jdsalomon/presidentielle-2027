@@ -1,0 +1,73 @@
+{
+ "unite": "philippot-les-patriotes/sante",
+ "a_examiner": [
+  {
+   "ref": "sante/couverture-remboursement",
+   "position": "Supprime les réformes récentes sur les lits d'hôpital et le remboursement des médicaments."
+  },
+  {
+   "ref": "sante/deserts-medicaux",
+   "position": "Investit massivement dans des centres de santé locaux équipés pour gérer soins courants et urgences non vitales."
+  },
+  {
+   "ref": "sante/hopital-capacites",
+   "position": "Supprime les récentes réformes sur les lits d'hôpital et recentre l'hôpital sur pathologies lourdes et actes complexes, avec effectifs redéployés vers les soignants."
+  },
+  {
+   "ref": "sante/sante-mentale",
+   "position": "Renforce l'offre de santé mentale pour les personnes handicapées : dépistage précoce, prise en charge continue et accompagnement adapté."
+  },
+  {
+   "ref": "sante/alimentation",
+   "position": "Bannit les insectes et les larves de l'alimentation."
+  },
+  {
+   "ref": "sante/financement-hopital",
+   "position": "Simplifie la gestion hospitalière et supprime les obligations inutiles pour rendre la maîtrise du métier aux soignants."
+  },
+  {
+   "ref": "sante/souverainete-medicaments",
+   "position": "Refuse les transferts de souveraineté en santé à l'UE (achat de médicaments et vaccins, gestion des crises)."
+  },
+  {
+   "ref": "sante/dependance-ehpad",
+   "position": "Crée des unités spécifiques en maisons de retraite pour les personnes handicapées mentales vieillissantes, dès 55 ans."
+  },
+  {
+   "ref": "sante/numerique-ia-donnees",
+   "position": "Protège strictement le secret médical et la confidentialité : données stockées de façon décentralisée, par exemple sur la carte Vitale, consultables avec l'accord explicite du patient."
+  },
+  {
+   "ref": "sante/pandemies-crises",
+   "position": "Liberté vaccinale pour tous, y compris les soignants, refus du passe sanitaire, sortie de l'OMS et du traité pandémies, refus des transferts de souveraineté santé à l'UE."
+  },
+  {
+   "ref": "sante/recherche-sante",
+   "position": "Aide à mettre en œuvre des essais cliniques testant la réaffectation d'anciennes molécules."
+  },
+  {
+   "ref": "sante/agences-administration",
+   "position": "Supprime les Agences régionales de santé."
+  },
+  {
+   "ref": "sante/professions-sante",
+   "position": "Supprime le Conseil de l'Ordre au nom de l'indépendance des soignants et cesse de diaboliser les thérapies non conventionnelles."
+  },
+  {
+   "ref": "sante/handicap",
+   "position": "Renforce l'offre de santé mentale pour personnes handicapées, crée des unités en maisons de retraite pour handicapés vieillissants dès 55 ans et refuse l'incitation à l'euthanasie."
+  },
+  {
+   "ref": "sante/outre-mer",
+   "position": "Plan d'investissement national dans les Outre-mer pour moderniser les réseaux et renforcer l'offre de soins."
+  },
+  {
+   "ref": "sante/fin-de-vie",
+   "position": "Refuse toute politique d'incitation à l'euthanasie, assumée ou déguisée, des personnes handicapées."
+  },
+  {
+   "ref": "sante/sante-mondiale",
+   "position": "Sort de l'OMS et dénonce le Traité mondial sur les pandémies."
+  }
+ ]
+}

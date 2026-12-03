@@ -1,0 +1,18 @@
+J'ai vérifié l'élément `zemmour-reconquete-008` : le verdict est `surestime`, et le validateur ne signale aucune erreur.
+
+- **Chiffre du programme :** la suppression de l'Anah est comptée pour 6 Md€ par an.
+- **Réalité :** le communiqué de l'Anah de décembre 2025 annonce un budget 2026 d'environ 4,6 Md€, dont près de 4,4 Md€ d'aides aux ménages. Ce budget était encore soumis au vote de la loi de finances.
+- **Économie nette :** elle serait plus faible que le budget total, car une part est financée par les certificats d'économies d'énergie. La presse spécialisée cite environ 1 Md€ de certificats et 1,5 Md€ de crédits de l'État dans le projet de loi de finances 2026. Je n'ai pas trouvé de source officielle pour ces deux chiffres.
+- **Source du candidat :** le candidat n'en cite aucune pour ce montant, donc `source_candidat` vaut `absente`.
+
+J'ai relevé quatre points dans `f02.jsonl` :
+- **Total des 24 mesures :** la somme des lignes va d'environ 138,4 à 145,4 Md€, donc le « 140 au minimum » n'est tenu que si l'on retient une partie du haut des fourchettes.
+- **Anah et total :** les 6 Md€ de l'Anah dépassent le budget total de l'agence et pèsent dans le total de 140 Md€.
+- **80 contre 140 Md€ :** le tract annonce 80 Md€ en renvoyant à budget2026.fr, et le périmètre de ces 80 Md€ n'est pas précisé. Je n'ai pas pu le rapprocher des 140 Md€.
+- **Aides non reprises :** aucune dépense de remplacement n'est prévue pour les aides gérées par l'Anah, comme MaPrimeRénov'. C'est classé en omission.
+
+Je n'ai pas vérifié a001 ni a039 un par un, comme demandé.
+
+TERMINÉ 1 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/zemmour-reconquete/logement: 1/1 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

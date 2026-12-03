@@ -1,0 +1,33 @@
+{
+ "unite": "zemmour-reconquete/protection-sociale",
+ "a_examiner": [
+  {
+   "ref": "protection-sociale/remboursement-soins",
+   "position": "Fin de l'aide médicale d'État (1,3 Md€ par an)."
+  },
+  {
+   "ref": "protection-sociale/fraude",
+   "position": "Lutte contre la fraude sociale et retrait des aides aux délinquants et criminels (2 à 3 Md€ par an)."
+  },
+  {
+   "ref": "protection-sociale/hebergement-urgence",
+   "position": "Interdire l'hébergement d'urgence aux étrangers en situation irrégulière (0,7 Md€ par an)."
+  },
+  {
+   "ref": "protection-sociale/minima-sociaux",
+   "position": "Limiter à trois ans le RSA pour ceux en capacité de travailler (4,8 Md€ par an)."
+  },
+  {
+   "ref": "protection-sociale/etrangers",
+   "position": "Réserver les prestations non contributives aux citoyens français (15 à 20 Md€), supprimer l'AME (1,3 Md€) et interdire l'hébergement d'urgence aux étrangers irréguliers (0,7 Md€)."
+  },
+  {
+   "ref": "protection-sociale/contreparties-activite",
+   "position": "Limiter à trois ans le RSA pour les bénéficiaires en capacité de travailler (4,8 Md€ par an)."
+  },
+  {
+   "ref": "protection-sociale/suspension-comportement",
+   "position": "Retrait des aides aux délinquants et criminels (2 à 3 Md€) et prélèvement des amendes sur salaires et aides sociales."
+  }
+ ]
+}

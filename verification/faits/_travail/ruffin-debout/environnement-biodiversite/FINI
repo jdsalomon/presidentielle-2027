@@ -1,0 +1,28 @@
+Les 52 éléments sont vérifiés et le validateur indique zéro erreur. Les fichiers sont dans `verification/faits/_travail/ruffin-debout/environnement-biodiversite/` (`f01.jsonl` à `f06.jsonl`).
+
+**Verdicts :**
+- **Exacts :** a143, a144, a193, a300, a302, a303, a552 et a797.
+- **Trompeur :** a156. Les 18 % désignent des espèces éteintes *ou menacées*, pas « disparues ».
+- **Invérifiables :** 15 éléments, faute de source retrouvée. Parmi eux, a120 (insectes divisés par 3 ou 4), a181, a182, a188, a191, a192, a206 et c047.
+- **Approximatifs :** tous les autres.
+
+**Points notables :**
+- **a124 :** le programme dit « deux fois moins de pluie ». Météo-France mesure un déficit de près de 70 % en juillet 2026, soit environ trois fois moins.
+- **a189 et c048 :** les 3,1 Md€ d'écocontributions pour 2024 sont une projection du rapport IGF-CGE. Les montants constatés sont de 2,3 Md€ (Sénat) à 2,8 Md€ (Assemblée).
+- **a553 :** les sources donnent 195 ha pour le terrain d'Ozans, pas 212.
+- **a299 :** la consommation d'ENAF est tombée à 15 119 ha en 2024, ce que le mot « encore » masque.
+
+**Limites de la vérification :**
+- Plusieurs PDF officiels (Cour des comptes, bulletin hydrologique, retour d'expérience de 2022) n'étaient pas lisibles par l'outil. Pour certains éléments, je me suis appuyé sur des relais (presse spécialisée, associations).
+- Plusieurs extraits viennent de la reprise d'une page par l'outil de lecture, pas d'une lecture directe du texte.
+- L'article de Fairfax et Whittle et plusieurs pages de l'Ademe n'ont pas pu être ouverts.
+- La citation exacte de la Cour des comptes (a119) n'a pas été retrouvée. J'ai marqué la source « introuvable » avec un verdict approximatif.
+
+**Incohérences et omissions (3) :**
+- **a675 / a676 / a790 :** 22 Md€ d'économies plus 26 à 44,5 Md€ de recettes font 48 à 66,5 Md€. Le plan annonce 48 à 62 Md€, donc la borne haute dépasse de 4,5 Md€.
+- **Omission a136 / a791 :** les PSE sont « non chiffrés » dans le tableau de coût du plan de redressement.
+- **Omission a182 / c047 / a791 :** les Maisons de la Réparation n'ont aucun montant, ni en coût ni en recette, dans le chiffrage d'ensemble.
+
+TERMINÉ 52 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/ruffin-debout/environnement-biodiversite: 52/52 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

@@ -1,0 +1,27 @@
+Les 7 positions sont examinées et le validateur ne signale aucune erreur. Les lignes sont dans `verification/faisabilite/_travail/lisnard-nouvelle-energie/retraites/` (`p01.jsonl` et `p02.jsonl`).
+
+| Position | Voie | Verdict juridique | Verdict politique |
+|---|---|---|---|
+| Âge légal à 65 ans | loi | possible | une majorité suffit |
+| Socle de pension et minimum vieillesse | loi | sous conditions | une majorité suffit |
+| Capitalisation | loi | sous conditions | une majorité suffit |
+| Cumul emploi-retraite des soignants | loi | possible | une majorité suffit |
+| Agence centrale de retraite | loi | sous conditions | une majorité suffit |
+| Architecture (comptes capitalisés) | loi | sous conditions | une majorité suffit |
+| Certificat de non-remariage | loi | sous conditions | une majorité suffit |
+
+**À signaler**
+- **Minimum vieillesse :** l'allocation actuelle (ASPA) garantit déjà 1 043,59 € par mois à une personne seule en 2026. Les 1 000 € proposés seraient inférieurs s'il s'agit du total garanti, et le programme ne le précise pas.
+- **Non-remariage :** le remariage ne supprime pas la réversion au régime général. Le répertoire national d'identification ne contient pas les mariages, d'après une fiche de la CNIL signalée comme ancienne.
+- **Cumul des soignants :** l'exonération de 2023 visait les seuls médecins, alors que la position couvre tous les soignants libéraux.
+
+**Limites à vérifier avant publication**
+- **Arrêt européen sur la Pologne (C-271/09) :** le site de la Cour a refusé l'accès. L'extrait vient d'une note du cabinet CMS, pas du texte officiel.
+- **Extraits :** plusieurs ont été relevés par l'outil de lecture web, qui résume les pages. Une relecture sur les pages d'origine est utile, en particulier pour le Conseil constitutionnel et Légifrance.
+- **Presse et sources secondaires :** les positions des acteurs sur la capitalisation et sur l'âge reposent en partie sur la presse.
+- **Précédents :** aucune évaluation n'a été trouvée pour le cumul des soignants ni pour les fusions de caisses. Aucun précédent comparable n'a été trouvé pour le signalement des remariages.
+- **Pension de base à l'étranger :** j'ai retenu les Pays-Bas. L'étude néo-zélandaise, pourtant ministérielle, n'était pas reconnue comme officielle par le validateur.
+
+TERMINÉ 7 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/lisnard-nouvelle-energie/retraites: 7/7 positions examinées, 0 erreur(s)

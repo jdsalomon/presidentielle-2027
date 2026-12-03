@@ -1,0 +1,73 @@
+{
+ "unite": "tinland-republique-citoyenne/famille-enfance",
+ "a_examiner": [
+  {
+   "ref": "famille-enfance/ecole-scolarite",
+   "position": "Crée des organisations spéciales de parents qui, avec l'école, aident les élèves à résoudre leurs problèmes psychologiques."
+  },
+  {
+   "ref": "famille-enfance/service-national",
+   "position": "Crée un service militaire civil non obligatoire de 6 mois minimum pour rompre avec la professionnalisation du métier."
+  },
+  {
+   "ref": "famille-enfance/petite-enfance",
+   "position": "Augmente très fortement les modes de garde publics et relève les aides à la garde des enfants."
+  },
+  {
+   "ref": "famille-enfance/allocations-familiales",
+   "position": "Relève les prestations familiales et verse une prime de 1000 € à chaque naissance."
+  },
+  {
+   "ref": "famille-enfance/fiscalite-familles",
+   "position": "Relève le quotient familial."
+  },
+  {
+   "ref": "famille-enfance/emploi-formation-jeunes",
+   "position": "Lance un grand plan d'investissement pour l'emploi des jeunes via la valorisation de l'apprentissage, l'immersion en entreprise et la formation professionnelle."
+  },
+  {
+   "ref": "famille-enfance/prevention-violences-enfants",
+   "position": "Lutte contre toutes les formes de violence, notamment envers les femmes, enfants, personnes âgées et animaux."
+  },
+  {
+   "ref": "famille-enfance/pedocriminalite-penal",
+   "position": "Crée une cellule spéciale et indépendante contre la pédocriminalité et rouvre le dossier Zandvoort pour démanteler les réseaux."
+  },
+  {
+   "ref": "famille-enfance/conge-parental",
+   "position": "Maintient les trois années de prestation de congé parental : 6 mois pour un premier enfant et 3 ans pour un second."
+  },
+  {
+   "ref": "famille-enfance/pma-gpa-filiation",
+   "position": "Encadre strictement la PMA et la GPA et facilite grandement l'adoption sur le territoire sans attendre des années."
+  },
+  {
+   "ref": "famille-enfance/sante-enfants-jeunes",
+   "position": "Interdit totalement la vente de tabac et d'alcool aux mineurs, avec fermeture immédiate des établissements fautifs et contrôles systématiques, et informe intensivement dès le plus jeune âge."
+  },
+  {
+   "ref": "famille-enfance/placement-ase",
+   "position": "Veut une gestion humaine et efficace des orphelins au sein des DDASS."
+  },
+  {
+   "ref": "famille-enfance/pilotage-politique-jeunesse",
+   "position": "Maintient et développe missions locales, MJC et centres sociaux sur tout le territoire."
+  },
+  {
+   "ref": "famille-enfance/violences-femmes",
+   "position": "Éloigne immédiatement les hommes violents du domicile conjugal, femmes et enfants y restant, et donne aux femmes le statut de victime pour une mise en examen directe des agresseurs."
+  },
+  {
+   "ref": "famille-enfance/accompagnement-parentalite",
+   "position": "Renforce la PMI à domicile pour les parents isolés en difficulté et augmente les aides aux PMI."
+  },
+  {
+   "ref": "famille-enfance/natalite-demographie",
+   "position": "Verse une prime de 1000 € par naissance et veut réfléchir aux moyens de réguler la population tout en assurant le renouvellement des générations."
+  },
+  {
+   "ref": "famille-enfance/cadre-politique-familiale",
+   "position": "Lie une vraie politique familiale à une vraie intégration sociale."
+  }
+ ]
+}

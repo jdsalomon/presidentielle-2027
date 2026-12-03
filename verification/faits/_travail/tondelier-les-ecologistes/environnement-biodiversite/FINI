@@ -1,0 +1,18 @@
+Les 9 éléments sont vérifiés dans `f01.jsonl`, et la validation finale passe avec zéro erreur. Je n'ai pas créé de fichier d'incohérences : sur ce thème je n'ai pas relevé d'incohérence ni d'omission que je puisse étayer.
+
+Verdicts :
+- **a021 (puits océanique, 6 %)** : invérifiable. Le Global Carbon Budget donne une part océanique stable autour de 27 %. Aucun chiffre de baisse de 6 % n'apparaît dans les pages consultées.
+- **a026 (un milliard d'animaux abattus)** : approximatif. Agreste donne 943 millions en 2024, et je n'ai pas trouvé de total 2025. La page ouverte est un site associatif qui cite Agreste, pas Agreste lui-même.
+- **a028 (débit du Rhône)** : approximatif. Les chiffres viennent bien de l'étude de l'Agence de l'eau, mais ils portent sur les débits d'étiage et d'été, pas sur le débit annuel moyen.
+- **a029 (20 000 ha artificialisés par an)** : approximatif. Le Cerema donne un peu plus de 15 000 ha en 2024.
+- **a047 (empreinte matière, 13,5 t/hab.)** : approximatif. Le SDES donne 12,2 t/hab. en 2023, en recul deux années de suite.
+- **a048 (fabrication, 78 % de l'empreinte carbone)** : approximatif. Le chiffre vient de l'étude Ademe-Arcep sur le numérique, dont la page ouverte indique 79 % ; il ne couvre pas tous les produits électriques et électroniques.
+- **a049 (renouvellement d'appareils encore fonctionnels)** : approximatif. Le sondage Ifop-Occurrence pour l'association HOP donne 64 % pour les smartphones, pas 71 %. Les chiffres pour les aspirateurs et les télévisions concordent.
+- **c005 (UICN, 10 % de protection stricte)** : invérifiable. Je n'ai trouvé aucun document de l'UICN fixant cette cible et je n'ai pas ouvert de page source UICN.
+- **c016 (dépollution des PFAS par redevances et REP élargie)** : approximatif. La redevance PFAS existe depuis la loi de finances 2026. Les montants de rendement (5 à 10 M€ contre environ 2 Md€ de besoin par an) viennent de résultats de recherche (IGF, IGAS) que je n'ai pas ouverts.
+
+Je n'ai conclu ni « faux » ni « trompeur » : aucun écart n'était assez net, ou je ne disposais pas d'une source officielle ouverte pour l'établir.
+
+TERMINÉ 9 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/tondelier-les-ecologistes/environnement-biodiversite: 9/9 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

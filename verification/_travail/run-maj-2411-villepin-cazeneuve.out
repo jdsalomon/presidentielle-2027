@@ -1,0 +1,14 @@
+  58306 mots  2 partie(s)  6-divers/villepin-la-france-humaniste
+  26369 mots  1 partie(s)  2-gauche/cazeneuve-la-convention
+14:18:12 début cazeneuve-la-convention/p1 (essai 1, 26369 mots)
+14:18:12 début villepin-la-france-humaniste/p2 (essai 1, 14295 mots)
+14:18:12 début villepin-la-france-humaniste/p1 (essai 1, 44011 mots)
+14:20:28 fin villepin-la-france-humaniste/p2 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/6-divers/villepin-la-france-humaniste/p2: 40 affirmations, 19 chiffrages, 0 erreur(s)
+14:21:44 fin cazeneuve-la-convention/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/2-gauche/cazeneuve-la-convention/p1: 60 affirmations, 4 chiffrages, 0 erreur(s)
+14:21:44 assemblé cazeneuve-la-convention : 60 affirmations (0 doublons fusionnés), 4 chiffrages ; == /Users/juliensalomon/Documents/presidentielle-2027/verification/2-gauche/cazeneuve-la-convention.affirmations.jsonl: 60 affirmations, 0 chiffrages, 0 erreur(s) == /Users/juliensalomon/Documents/presidentielle-2027/verification/2-gauche/cazeneuve-la-convention.chiffrages.jsonl: 0 affirmations, 4 chiffrages, 0 erreur(s)
+14:21:56 FINI cazeneuve-la-convention
+14:22:54 fin villepin-la-france-humaniste/p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/6-divers/villepin-la-france-humaniste/p1: 99 affirmations, 23 chiffrages, 0 erreur(s)
+14:22:57 assemblé villepin-la-france-humaniste : 136 affirmations (3 doublons fusionnés), 42 chiffrages ; == /Users/juliensalomon/Documents/presidentielle-2027/verification/6-divers/villepin-la-france-humaniste.affirmations.jsonl: 136 affirmations, 0 chiffrages, 0 erreur(s) == /Users/juliensalomon/Documents/presidentielle-2027/verification/6-divers/villepin-la-france-humaniste.chiffrages.jsonl: 0 affirmations, 42 chiffrages, 0 erreur(s)
+14:23:25 FINI villepin-la-france-humaniste
+14:23:25 bilan : villepin-la-france-humaniste ok, cazeneuve-la-convention ok
+rendu : 36 candidats -> verification/README.md, bilan.csv

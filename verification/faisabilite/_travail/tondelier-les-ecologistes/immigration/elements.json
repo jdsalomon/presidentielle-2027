@@ -1,0 +1,129 @@
+{
+ "unite": "tondelier-les-ecologistes/immigration",
+ "a_examiner": [
+  {
+   "ref": "immigration/eloignement",
+   "position": "Supprime les OQTF automatiques ou inapplicables et revoit les modalités coûteuses de la politique d'immigration (OQTF non exécutées, rétention)."
+  },
+  {
+   "ref": "immigration/asile-criteres",
+   "position": "Assure un respect impartial du droit d'asile (procédure accélérée limitée aux demandes ultérieures, non-refoulement, collégialité à la CNDA), soutient les défenseurs des droits humains et crée des voies sûres pour les femmes persécutées."
+  },
+  {
+   "ref": "immigration/immigration-travail",
+   "position": "Crée des voies légales et sécurisées d'immigration via une révision du Pacte européen, avec allers-retours, mobilité intra-européenne et immigration circulaire."
+  },
+  {
+   "ref": "immigration/integration",
+   "position": "Droit effectif au FLE jusqu'au niveau A2 avec moyens pour l'OFII et cours en présentiel, plus incitation fiscale aux entreprises inclusives et accès au logement."
+  },
+  {
+   "ref": "immigration/schengen-ue",
+   "position": "Démantèle Frontex au profit d'une agence de protection des droits des migrants, remplace Dublin par une répartition, révise le Pacte pour créer des voies légales et met fin à l'externalisation."
+  },
+  {
+   "ref": "immigration/regularisation",
+   "position": "Veut régulariser travailleurs, étudiants et parents d'enfants scolarisés sur critères objectifs : durée de résidence, lien familial effectif, durée ou promesse d'activité professionnelle."
+  },
+  {
+   "ref": "immigration/regroupement-familial",
+   "position": "Rend le droit effectif par une révision des conditions d'octroi des titres, avec renouvellement automatique et pluriannuel."
+  },
+  {
+   "ref": "immigration/controle-frontieres",
+   "position": "Met fin aux violences, à la militarisation et aux refoulements illégaux dans les zones frontières (Briançonnais, littoral Nord)."
+  },
+  {
+   "ref": "immigration/droit-sol",
+   "position": "Garantit le droit du sol à Mayotte."
+  },
+  {
+   "ref": "immigration/naturalisation",
+   "position": "Facilite l'obtention de la nationalité française."
+  },
+  {
+   "ref": "immigration/etudiants",
+   "position": "Abroge la discrimination dans l'accès aux aides au logement et abolit la majoration des droits d'inscription pour les étudiants extracommunautaires."
+  },
+  {
+   "ref": "immigration/asile-lieu-procedure",
+   "position": "Remplace Dublin par une répartition au prorata de la population et de la richesse, renonce à l'enfermement aux frontières et met fin à l'externalisation (accords UE et franco-britanniques, règlement retour, pays tiers sûr)."
+  },
+  {
+   "ref": "immigration/asile-accueil-droits",
+   "position": "Automatise le droit au travail dès l'attestation de demande, augmente et indexe l'ADA (205 à 426 €/mois) et crée un label pour les clubs accueillant des réfugiés."
+  },
+  {
+   "ref": "immigration/titres-sejour",
+   "position": "Renouvellement automatique et pluriannuel, présomption d'accord pour les longues durées et titres étudiants, titre jusqu'à 25 ans pour anciens mineurs pris en charge, fin du titre territorialisé à Mayotte avant 2030."
+  },
+  {
+   "ref": "immigration/retention",
+   "position": "En finir avec la rétention administrative, jugée coûteuse et indigne."
+  },
+  {
+   "ref": "immigration/etrangers-delinquants",
+   "position": "Améliore la réponse pénale contre recruteurs jihadistes et extrême droite violente, avec expulsion s'ils sont étrangers et jugés coupables."
+  },
+  {
+   "ref": "immigration/pays-origine-pression",
+   "position": "Supprime les contreparties de l'aide visant des marchés pour les multinationales françaises ou une politique migratoire."
+  },
+  {
+   "ref": "immigration/ame-sante",
+   "position": "Garantit l'accès à l'AME et à la PUMA, supprime les délais de carence et interdit les expulsions des personnes en ALD."
+  },
+  {
+   "ref": "immigration/talents",
+   "position": "Rémunère de façon égale les professionnels étrangers (médecins, chercheurs, ingénieurs) et reconnaît leurs diplômes."
+  },
+  {
+   "ref": "immigration/codeveloppement",
+   "position": "Supprime les contreparties de l'aide, renforce le tissu productif local et les organisations de la société civile."
+  },
+  {
+   "ref": "immigration/vote-etrangers",
+   "position": "Étend le droit de vote aux extracommunautaires pour les élections locales après cinq années de résidence."
+  },
+  {
+   "ref": "immigration/contentieux-admin",
+   "position": "Abroge les lois asile et immigration de Macron et met fin à la centralisation par l'Intérieur (OFPRA aux Affaires étrangères, santé au ministère de la Santé)."
+  },
+  {
+   "ref": "immigration/centres-retour",
+   "position": "Met fin à l'externalisation : dénonce les accords UE, renonce aux accords franco-britanniques, abandonne le « règlement retour » et la notion de pays tiers sûr."
+  },
+  {
+   "ref": "immigration/passeurs",
+   "position": "Crée un parquet européen contre le trafic d'êtres humains avec moyens d'investigation propres et améliore la coordination des polices aux frontières."
+  },
+  {
+   "ref": "immigration/hebergement-logement",
+   "position": "Garantit l'accès à des hébergements dignes aux personnes exilées et développe leur accès au logement via le parc social et privé des communes peu tendues, avec incitation fiscale aux entreprises inclusives."
+  },
+  {
+   "ref": "immigration/mna",
+   "position": "Garantit aux mineurs étrangers le même accès aux droits que les enfants français, refond l'évaluation de minorité (présomption de minorité, fin des tests osseux) et donne un titre jusqu'à 25 ans aux anciens mineurs pris en charge."
+  },
+  {
+   "ref": "immigration/sauvetage-mer",
+   "position": "Remplace Frontex par une agence de protection des droits des migrants, notamment du sauvetage en mer et sur terre."
+  },
+  {
+   "ref": "immigration/droits-fondamentaux",
+   "position": "Garantit les droits fondamentaux des exilés (scolarisation, AME et PUMA, hébergement digne) et abroge les lois Macron."
+  },
+  {
+   "ref": "immigration/outre-mer",
+   "position": "À Mayotte, supprime les exceptions au droit commun, garantit le droit du sol et supprime le titre de séjour territorialisé avant 2030."
+  },
+  {
+   "ref": "immigration/solidarite-aidants",
+   "position": "Réforme le délit d'aide à l'entrée et au séjour irréguliers pour protéger les citoyens militants humanitaires."
+  },
+  {
+   "ref": "immigration/climat",
+   "position": "Ouvre une négociation internationale sur un cadre juridique pour les déplacés climatiques, permettant accueil et protection."
+  }
+ ]
+}

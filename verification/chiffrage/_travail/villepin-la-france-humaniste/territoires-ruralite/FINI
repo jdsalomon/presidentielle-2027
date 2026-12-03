@@ -1,0 +1,21 @@
+Le fichier `e01.jsonl` contient les 9 mesures et la validation finale passe sans erreur. Quatre mesures ont un montant, cinq sont jugées inestimables.
+
+| Mesure | Résultat | Fourchette (Md€/an) |
+|---|---|---|
+| 081, doubler les médiateurs sociaux en QPV | Calcul : environ 5 000 postes de plus à 20 000 à 35 000 € chacun. | 0,1 à 0,2 |
+| 190, Maisons du lien | Calcul : 1 707 bassins de vie (INSEE), au coût d'un espace France services (50 000 à 123 000 €). | 0,09 à 0,21 |
+| 209, cafés ruraux | Calcul : 10 000 cafés, avec une dotation de 10 000 à 30 000 € par lieu. | 0,1 à 0,3 |
+| 086, sous-préfet aux champs et DDE | Inestimable : ni effectifs ni budget donnés, et je n'ai pas trouvé de source officielle sur les effectifs des DDT/DDI. | – |
+| 300, dotations aux acteurs de la transition | Inestimable : ni enveloppe ni bénéficiaires précisés. | – |
+| 318, DATAR régionales et DDE | Inestimable. Marquée comme doublon de 086, car la recréation des DDE y est déjà comptée. | – |
+| 324, réseau de Maisons du lien dans un rayon de vingt minutes | Inestimable. Marquée comme doublon de 190, dont elle reprend le réseau. Le coût d'un maillage plus dense n'est pas estimable sans nombre de sites. | – |
+| 325, versement territorial aux riverains | Inestimable : nombre d'équipements, montant par habitant et financeur non précisés. | – |
+| 327, Plan Montagne 2050 | Inestimable : ni enveloppe ni durée donnés. | – |
+
+Les trois montants reposent sur des hypothèses fortes (confiance « faible »). Pour 081, les 5 000 postes viennent d'un article de la Banque des Territoires (presse), complété par une question écrite du Sénat. Le candidat ne donne pas l'effectif de départ des médiateurs.
+
+Pour 327, j'avais d'abord chiffré 0,09 à 0,17 Md€ par an, par analogie avec le plan Avenir montagnes de 2021 (331 M€ sur deux ans). Le validateur a refusé ce calcul, parce que je n'ai pas obtenu de source officielle pour ce montant. Le repère reste dans le texte de la ligne, signalé comme non officiel.
+
+TERMINÉ 3 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/villepin-la-france-humaniste/territoires-ruralite: 9/9 mesures chiffrées, 0 erreur(s)

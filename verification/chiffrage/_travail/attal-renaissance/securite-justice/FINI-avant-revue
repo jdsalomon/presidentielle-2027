@@ -1,0 +1,30 @@
+Les 13 mesures sont chiffrées dans `e01.jsonl` (10 mesures) et `e02.jsonl` (3 mesures), et la validation finale passe à zéro erreur. Je n'ai lancé que la validation finale. Les contrôles `--partiel` après chaque fichier n'ont pas été faits.
+
+Toutes les estimations sont des calculs, pas des estimations officielles ou d'instituts. Aucune source ne chiffrait ces mesures directement.
+
+- **Confiance :** elle est « faible » partout, sauf pour la mesure 178 (3 000 magistrats et greffiers), notée « moyenne ». Les hypothèses clés ne viennent d'aucune source : effectifs, durées, taux de recouvrement, coûts unitaires. Elles sont écrites dans le champ `hypotheses` de chaque ligne.
+- **Coût moyen par agent :** 54 500 € par agent, soit 5 352 M€ de masse salariale divisés par 98 248 ETPT. Ces chiffres viennent du rapport du Sénat sur le PLF 2026 (Justice). Ce coût sert aux mesures 129, 169, 178, 179 et 181.
+- **Installations illicites :** les mesures 043, 085 et 105 reposent sur les 569 installations illégales recensées en 2024 (Sénat).
+- **Coût de détention :** 128 € par jour en 2024 (Sénat, avis sur l'administration pénitentiaire). Il sert à la mesure 130, dont le coût n'apparaît qu'après plusieurs décennies.
+
+| Mesure | Sens | Fourchette (Md€ par an) |
+|---|---|---|
+| 043 constat des raccordements sauvages | coût | 0,0001 – 0,001 |
+| 049 surveillance des prédateurs sexuels | coût | 0,02 – 0,2 |
+| 085 délit de maintien illicite, préfets | coût | 0,0005 – 0,005 |
+| 105 facturation au tarif camping | recette | 0,0005 – 0,005 |
+| 113 IA dans le traitement judiciaire | coût | 0,04 – 0,2 |
+| 116 interconnexion des fichiers | coût | 0,03 – 0,15 (investissement étalé sur 5 ans) |
+| 129 parquet national pédocriminalité | coût | 0,005 – 0,02 |
+| 130 perpétuité réelle | coût | 0,035 – 0,3 |
+| 169 service de renseignement adossé à l'OFMIN | coût | 0,01 – 0,04 |
+| 178 3 000 magistrats et greffiers | coût | 0,16 – 0,35 |
+| 179 suppression du juge de l'application des peines | économie | 0,02 – 0,05 (effet net nul si les postes sont réaffectés) |
+| 180 « Tu casses, tu répares » | recette | 0,002 – 0,05 |
+| 181 TIG et sanctions éducatives pour les mineurs | coût | 0,02 – 0,06 |
+
+La mesure 179 est un équivalent en postes : le candidat réaffecte les postes libérés, donc l'économie nette est nulle.
+
+TERMINÉ 13 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/attal-renaissance/securite-justice: 13/13 mesures chiffrées, 0 erreur(s)

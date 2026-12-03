@@ -1,0 +1,49 @@
+{
+ "unite": "becht-sans-etiquette/travail-salaires",
+ "a_examiner": [
+  {
+   "ref": "travail-salaires/apprentissage-jeunes",
+   "position": "Plan Techniciens : former par l'apprentissage en entreprise plus de 1,5 million de personnes."
+  },
+  {
+   "ref": "travail-salaires/formation",
+   "position": "Plan Techniciens : former par l'apprentissage en entreprise plus de 1,5 million de personnes aux métiers recherchés."
+  },
+  {
+   "ref": "travail-salaires/fp-salaires",
+   "position": "Porter les enseignants en début de carrière à 1,8 SMIC (professeur des écoles) et 2,3 SMIC (agrégé), contre 1,5 et 1,8 aujourd'hui ; revaloriser les auxiliaires de vie."
+  },
+  {
+   "ref": "travail-salaires/hausse-salaires",
+   "position": "Faire croître le pouvoir d'achat de plus de 25 % en 10 ans par le travail ; « bouclier travail » : 60 % de toute augmentation de revenu en net pour le salarié, contre 40 % aujourd'hui."
+  },
+  {
+   "ref": "travail-salaires/conges",
+   "position": "Permettre de prendre 12 mois sabbatiques rémunérés tout au long de la vie, en compensation de l'allongement de la vie active."
+  },
+  {
+   "ref": "travail-salaires/precarite",
+   "position": "CDI universel portable d'une entreprise à l'autre, garanti par l'État via une Entreprise pour l'Emploi, jamais en deçà du salaire minimum ; plus de 20 Md€ d'économies attendues."
+  },
+  {
+   "ref": "travail-salaires/sante-securite",
+   "position": "Groupes de parole, gestion du stress, cours de manutention contre les TMS, stages financés contre l'épuisement."
+  },
+  {
+   "ref": "travail-salaires/chomage",
+   "position": "CDI universel remplaçant assurance chômage, revenu de solidarité et aides au logement ; sans poste, obligation de se former ou de consacrer 25 h par semaine à une collectivité ou association."
+  },
+  {
+   "ref": "travail-salaires/immigration",
+   "position": "Cinq variantes de titres pour les travailleurs étrangers selon les besoins du marché, nationalité possible après 10 ans ; travail légal quelques mois après l'arrivée pour ceux qui s'intègrent."
+  },
+  {
+   "ref": "travail-salaires/egalite-fh",
+   "position": "Garantir l'égalité salariale à fonction égale par une obligation de transparence dans les rapports annuels, comme en Islande ; conditionner les bonus des comités de direction à la parité."
+  },
+  {
+   "ref": "travail-salaires/partage-valeur",
+   "position": "Renforcer intéressement et participation jusqu'à l'actionnariat salarié (sans droit de vote en assemblée, avec une voix au conseil), lever le blocage de cinq ans, fusionner les primes de partage de la valeur et relever leur avantage."
+  }
+ ]
+}

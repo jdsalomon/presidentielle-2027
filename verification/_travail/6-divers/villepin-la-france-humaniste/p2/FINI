@@ -1,0 +1,12 @@
+TERMINÉ 40 affirmations, 19 chiffrages
+
+Le validateur donne 0 erreur sur les fichiers `a01.jsonl` à `a06.jsonl` et `b01.jsonl` à `b05.jsonl`.
+
+- **Aucune source citée :** Villepin ne cite presque aucune source dans ces chapitres. Seuls les classements PISA (chapitres 20) et les classements de Shanghai et les Prix Nobel (chapitre 21) sont mentionnés, et sans précision. Les autres affirmations ont `source_citee: null`.
+- **Chapitres 18 et 19 :** ils sont surtout doctrinaux. Je n'ai relevé que quelques affirmations dans le chapitre 18 et le chapitre 19 (investissement inférieur à celui des voisins, besoin de plus de 4 points de PIB par an, actifs de l'État). Je n'ai écrit aucun chiffrage pour ces deux chapitres : leurs chiffres figurent déjà dans les mesures.
+- **Chapitres 24 et 25 :** les affirmations y sont rares, car ce sont surtout des propositions. Les chiffrages sont des modes de financement (taxe sur les billets, taxation des contenus IA, Fonds France).
+- **Citations :** elles sont copiées du corpus. La seule faute corrigée est celle du chapitre 23 (« du lignage du Comité Rueff Armand »).
+- **Hors liste :** aucun chiffrage global du programme (`budget-global`) n'apparaît dans mes chapitres.
+- **Limite de lecture :** les introductions se terminent par « Lire la suite » dans les pages web. Je n'ai relevé que le texte présent dans les fichiers.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/6-divers/villepin-la-france-humaniste/p2: 40 affirmations, 19 chiffrages, 0 erreur(s)

@@ -1,0 +1,61 @@
+{
+ "unite": "philippe-horizons/numerique-ia",
+ "a_examiner": [
+  {
+   "ref": "numerique-ia/ia-regulation",
+   "position": "Simplifie le cadre juridique européen de l'IA sans renoncer à une régulation éthique, défend la protection des enfants et réfléchit à la modération a priori des contenus illicites générés."
+  },
+  {
+   "ref": "numerique-ia/ia-strategie",
+   "position": "Fait de la France le leader européen du calcul et des data centers, avec zones d'accélération IA, plan Horizon 2050 (un euro public pour un euro privé), épargne mobilisée et soutien à Mistral."
+  },
+  {
+   "ref": "numerique-ia/surveillance",
+   "position": "Utilise la vidéoprotection avec IA pour identifier criminels et autorise la reconnaissance faciale de façon ciblée et strictement encadrée."
+  },
+  {
+   "ref": "numerique-ia/ia-services-publics",
+   "position": "Déploie l'IA pour accélérer l'instruction des dossiers, avec réponse automatique en moins d'une minute et recours humain toujours possible."
+  },
+  {
+   "ref": "numerique-ia/cyber",
+   "position": "Déploie un Bouclier Cyber : centres de protection cyber des administrations publiques."
+  },
+  {
+   "ref": "numerique-ia/ecrans-mineurs",
+   "position": "Réécrit la loi d'interdiction des réseaux sociaux aux moins de 15 ans, interdit strictement le portable de l'école au lycée et défend une régulation européenne de l'IA protégeant les enfants."
+  },
+  {
+   "ref": "numerique-ia/criminalite-en-ligne",
+   "position": "Durcit la responsabilité pénale des plateformes pour la pédopornographie et ferme les sites de proxénétisme en ligne."
+  },
+  {
+   "ref": "numerique-ia/ia-travail",
+   "position": "Instaure un droit à la reconversion pour les salariés dont le métier est menacé par l'IA."
+  },
+  {
+   "ref": "numerique-ia/ia-formation",
+   "position": "Passe de 40 000 à 100 000 ingénieurs formés par an en cinq ans et adapte enseignement, recrutement et formation continue à l'IA."
+  },
+  {
+   "ref": "numerique-ia/ia-education",
+   "position": "Aucune IA avant le collège, sensibilisation au collège, intégration progressive au lycée."
+  },
+  {
+   "ref": "numerique-ia/reg-plateformes",
+   "position": "Durcit la responsabilité pénale des plateformes pour la pédopornographie, augmente massivement les amendes pour modération insuffisante et lutte contre la désinformation et les ingérences."
+  },
+  {
+   "ref": "numerique-ia/datacenters",
+   "position": "Fait de la France le leader européen du calcul, crée des zones d'accélération IA avec procédure unique et réserve l'électricité décarbonée aux projets industriels locaux."
+  },
+  {
+   "ref": "numerique-ia/europe-numerique",
+   "position": "Conclut un pacte européen de puissance numérique, adopte un « Buy European Tech Act » et groupe les achats technologiques entre États."
+  },
+  {
+   "ref": "numerique-ia/preference-souveraine",
+   "position": "Adopte un « Buy European Tech Act » et groupe les achats technologiques entre États membres."
+  }
+ ]
+}

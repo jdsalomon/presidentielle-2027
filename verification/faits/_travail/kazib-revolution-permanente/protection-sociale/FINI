@@ -1,0 +1,11 @@
+J'ai vérifié les 3 éléments. Je n'ai trouvé aucune incohérence ni omission à signaler, donc je n'ai pas créé de dernier fichier. Le validateur donne 0 erreur, y compris en exécution finale sans `--partiel`.
+
+- **a016, `exact`** : la réforme visée est celle de 2019-2021, car le document date de 2022. L'évaluation de l'Unédic confirme la baisse du montant d'allocation pour près de 1 million de personnes. Elle chiffre aussi à 190 000 par an les personnes qui n'atteignent plus les conditions d'ouverture de droits. Deux nuances figurent dans la ligne. La baisse des entrées n'est qu'en partie attribuable à la réforme, et la partie « va fragiliser » est une prévision non vérifiable.
+- **a022, `approximatif`, source `conforme`** : les chiffres de 30 % et 20 % reprennent le baromètre Ipsos / Secours populaire 2021. La source parle d'« impossibilité » et non de « difficultés ». C'est un sondage d'adultes, et la vague 2022 n'a pas pu être lue.
+- **c004, `approximatif`, source `conforme`** : la source établit un besoin déclaré, mais ne chiffre ni l'allocation au niveau du SMIC ni le gel des loyers et factures. Aucune estimation indépendante n'est donc comparable.
+
+Pour a022 et c004, l'extrait recopié vient de la page 2021 du Secours populaire. Pour a016, la date de l'évaluation de l'Unédic est notée « 2025 » sans plus de précision. La page, lue via WebFetch, ne donnait pas de date exacte.
+
+TERMINÉ 3 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/kazib-revolution-permanente/protection-sociale: 3/3 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

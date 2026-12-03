@@ -1,0 +1,37 @@
+{
+ "unite": "lisnard-nouvelle-energie/famille-enfance",
+ "a_examiner": [
+  {
+   "ref": "famille-enfance/petite-enfance",
+   "position": "Investit dans les structures d'accueil et mène une politique du logement familial."
+  },
+  {
+   "ref": "famille-enfance/ecole-scolarite",
+   "position": "Recentre l'Éducation nationale sur le tronc commun obligatoire de 6 à 16 ans, l'éveil (1-6 ans) étant confié aux communes. Développe internats et externats d'excellence."
+  },
+  {
+   "ref": "famille-enfance/justice-mineurs",
+   "position": "Abaisse la majorité pénale à 16 ans et inverse le principe de l'excuse de minorité dès 13 ans. Étend la comparution immédiate dès 13 ans pour les cas graves, généralise les TIG, crée des internats disciplinaires fermés et un délit d'instrumentalisation de mineur."
+  },
+  {
+   "ref": "famille-enfance/allocations-familiales",
+   "position": "Relance la politique familiale par des allocations financières, notamment le déplafonnement du quotient familial."
+  },
+  {
+   "ref": "famille-enfance/fiscalite-familles",
+   "position": "Relance la politique familiale notamment par le déplafonnement du quotient familial."
+  },
+  {
+   "ref": "famille-enfance/immigration-familles-mna",
+   "position": "Conditionne le regroupement familial à des critères de ressources et des tests d'intégration et limite strictement les titres « vie privée et familiale »."
+  },
+  {
+   "ref": "famille-enfance/sante-enfants-jeunes",
+   "position": "Met en place une stratégie nationale de santé mentale : dépistage précoce, accès simplifié aux soins, renforcement massif de la pédopsychiatrie."
+  },
+  {
+   "ref": "famille-enfance/logement-familles",
+   "position": "Mène une politique du logement familial et investit dans les structures d'accueil."
+  }
+ ]
+}

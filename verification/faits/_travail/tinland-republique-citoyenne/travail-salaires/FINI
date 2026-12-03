@@ -1,0 +1,20 @@
+Les six éléments sont vérifiés et le validateur donne zéro erreur. Trois réserves sur la solidité des verdicts :
+- Aucun élément n'a de verdict `faux` ou `trompeur`, car ces verdicts exigent une source officielle ou un institut et je n'en ai pas trouvé qui les justifie.
+- Plusieurs extraits viennent de sites secondaires (ManpowerGroup, Clés du social, ENSAE), parce que les pages de l'Insee et de la Dares, ainsi que info.gouv.fr, n'étaient pas lisibles.
+- Je n'ai pas relu le passage du candidat sur Mamie Nova ni trouvé de source primaire à son sujet.
+
+Verdicts :
+- **a023 (32 heures) : approximatif.** Les 35 heures ont créé environ 300 000 emplois sur 1998-2001, mais rien ne documente la performance des sociétés ni un effet pour « l'ensemble des actifs ». La MACIF est revenue aux 35 heures après un coût nettement supérieur, d'après Manpower, seule source trouvée.
+- **a024 (emploi des jeunes) : invérifiable.** Aucune étude sur l'effet d'une réduction à 32 heures sur l'emploi des jeunes.
+- **a104 (garantie à l'emploi puis revenu universel) : invérifiable.** La seule évaluation proche est celle de Territoires zéro chômeur de longue durée, qui porte sur un autre dispositif.
+- **a114 (3,6 millions de personnes au SMIC) : invérifiable.** La Dares compte 2,25 millions de bénéficiaires de la revalorisation en 2020 dans le secteur privé, et aucun chiffre de 3,6 millions n'apparaît pour cette année. Le périmètre du candidat n'est pas précisé.
+- **a115 (SMIC à 1 600 € net) : invérifiable.** Le SMIC net était de 1 443,11 € en janvier 2026, donc 1 600 € représente environ +10,9 %. Aucune estimation indépendante sur la pauvreté ou la relance.
+- **c005 (MACIF et Mamie Nova) : approximatif.** Ce sont deux cas d'entreprises, non des évaluations d'ensemble. La MACIF va dans le sens inverse de ce que cite le candidat, et Mamie Nova repose sur des articles de presse favorables sans source primaire.
+
+J'ai relevé une omission : les pages examinées ne chiffrent ni le coût du passage à 32 heures, ni celui du SMIC à 1 600 € net, pour les employeurs ou les finances publiques.
+
+Fichiers dans `verification/faits/_travail/tinland-republique-citoyenne/travail-salaires/` : `f01.jsonl` pour les six éléments, `f02.jsonl` pour l'omission.
+
+TERMINÉ 6 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/tinland-republique-citoyenne/travail-salaires: 6/6 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

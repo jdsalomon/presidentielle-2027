@@ -1,0 +1,97 @@
+{
+ "unite": "retailleau-les-republicains/securite-justice",
+ "a_examiner": [
+  {
+   "ref": "securite-justice/protection-enfance",
+   "position": "Criblage systématique et continu sur le modèle britannique, signalement obligatoire au fichier national, interdiction définitive d'exercer au contact d'enfants pour les condamnés, obligation de signaler le moindre doute."
+  },
+  {
+   "ref": "securite-justice/etrangers-delinquants",
+   "position": "Expulsion obligatoire de tout étranger condamné ou menaçant l'ordre public, rétention jusqu'à 24 mois des profils dangereux, interdiction de retour de dix ou vingt ans, CRA en projet d'intérêt national, départ forcé comme règle."
+  },
+  {
+   "ref": "securite-justice/peines-severite",
+   "position": "Peines minimales obligatoires inscrites dans la Constitution et peines plancher pour les récidivistes par référendum législatif (printemps 2028)."
+  },
+  {
+   "ref": "securite-justice/justice-mineurs",
+   "position": "Majorité pénale à quinze ans inscrite dans la Constitution et réforme de l'excuse de minorité par référendum (printemps 2028)."
+  },
+  {
+   "ref": "securite-justice/probite-elus",
+   "position": "Revenir sur la loi Sapin 2 : le délit de favoritisme ne serait retenu qu'en cas de comportement frauduleux intentionnel."
+  },
+  {
+   "ref": "securite-justice/terro-strategie",
+   "position": "Rétention de sûreté des terroristes en fin de peine et interdiction de consulter des contenus djihadistes inscrites dans la Constitution, surveillance des radicalisés par référendum (printemps 2028)."
+  },
+  {
+   "ref": "securite-justice/fraude",
+   "position": "Gel administratif des avoirs étendu au fiscal, liste noire nationale des fraudeurs, lutte contre la fraude fiscale et aux aides publiques pour 8 Md€."
+  },
+  {
+   "ref": "securite-justice/squat-expulsions",
+   "position": "Tolérance zéro : expulsion administrative sous dix jours, suspension de l'eau et de l'électricité, contravention de 5e classe pour impayés, titre exécutoire en référé, exécution sous trente jours avec indemnisation automatique."
+  },
+  {
+   "ref": "securite-justice/islamisme",
+   "position": "Dissoudre les associations communautaristes, possible seulement après révision constitutionnelle."
+  },
+  {
+   "ref": "securite-justice/surveillance-techno",
+   "position": "Autoriser la vision par ordinateur dans un cadre légal contrôlé (contrôle parlementaire, autorité indépendante, conservation limitée), avec interdiction de la reconnaissance faciale en temps réel dans l'espace public."
+  },
+  {
+   "ref": "securite-justice/frontieres",
+   "position": "Autoriser les contrôles aux frontières intérieures sans limitation de temps (Constitution), police aux frontières étendue, Force frontière et frontière technologique (drones, scanners, IA, EES et ETIAS), refus d'entrée garanti."
+  },
+  {
+   "ref": "securite-justice/parents-responsabilite",
+   "position": "Permettre par décision de justice la suspension temporaire du Revenu familial en cas de défaillance éducative."
+  },
+  {
+   "ref": "securite-justice/justice-environnement",
+   "position": "Supprimer l'Office français de la biodiversité et confier la police de l'environnement hors chasse à la gendarmerie nationale."
+  },
+  {
+   "ref": "securite-justice/ecole-securite",
+   "position": "Pouvoirs des chefs d'établissement et conseils de discipline restaurés jusqu'à l'exclusion définitive, c'est le harceleur qui part, un établissement disciplinaire par académie, professeur reconnu dépositaire de l'autorité publique."
+  },
+  {
+   "ref": "securite-justice/pouvoirs-protection-forces",
+   "position": "Inscrire dans la Constitution un droit à la sécurité et renforcer les prérogatives et moyens technologiques des forces de sécurité, et reconnaître le professeur dépositaire de l'autorité publique."
+  },
+  {
+   "ref": "securite-justice/justice-economique",
+   "position": "Déjudiciariser la vie des affaires, l'erreur non intentionnelle cessant d'être une faute."
+  },
+  {
+   "ref": "securite-justice/passeurs",
+   "position": "Frapper les filières dans les pays de départ, peines jusqu'à quinze ans de réclusion et un million d'euros d'amende, gel et confiscation des avoirs et des bateaux."
+  },
+  {
+   "ref": "securite-justice/dangerosite",
+   "position": "Rétention de sûreté des terroristes en fin de peine inscrite dans la Constitution, et rétention jusqu'à 24 mois renouvelable pour sortants de prison et profils dangereux."
+  },
+  {
+   "ref": "securite-justice/detention-regime-securite",
+   "position": "Sécuriser les fouilles en prison et permettre l'audition à distance des détenus dangereux, inscrit dans la Constitution."
+  },
+  {
+   "ref": "securite-justice/cyber",
+   "position": "« Plan Vauban numérique » (2,3 Md€ sur le quinquennat) : cloud souverain, cartographie des dépendances, inspection générale du numérique, coupure maîtrisée des opérateurs vitaux, trois cercles de souveraineté, neutralisation des risques liés aux onduleurs chinois."
+  },
+  {
+   "ref": "securite-justice/decheance-nationalite",
+   "position": "Étendre les cas de déchéance, notamment pour les assassins de policiers et de gendarmes."
+  },
+  {
+   "ref": "securite-justice/contentieux-administratif",
+   "position": "Limiter l'intérêt à agir, consignation financière, procédure prioritaire et purge juridique raccourcie en urbanisme, délais courts et contrôle limité sur les projets agricoles, simplification du contentieux des étrangers dès 2027, juge administratif unique sans appel."
+  },
+  {
+   "ref": "securite-justice/constitution-securite",
+   "position": "Droit à la sécurité constitutionnalisé pour permettre peines minimales, majorité pénale à quinze ans, rétention de sûreté, contrôles aux frontières sans limite, expulsion obligatoire des étrangers condamnés ; référendums législatifs (printemps et été 2028) sur politique pénale et immigration."
+  }
+ ]
+}

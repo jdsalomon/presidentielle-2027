@@ -1,0 +1,19 @@
+Les quatre éléments sont vérifiés et les six incohérences ou omissions sont écrites. Le validateur final passe sans erreur.
+
+Verdicts :
+- **a675 (48 à 62 Md€, 1,5 à 2 points de PIB) : faux, erreur de calcul.** Les lignes du plan donnent 22 Md€ d'économies et 26 à 44,5 Md€ de recettes, soit 48 à 66,5 Md€. La borne basse se reconstitue, pas la borne haute de 62 Md€. Avec le PIB 2025 de l'Insee (2 991,1 Md€), 48 Md€ font environ 1,6 point et 62 Md€ environ 2,1 points.
+- **a676 (22 Md€ d'économies) : approximatif.** Le total est juste : 10 + 3 + 6 + 3 = 22. En revanche, les 3 Md€ de santé sont attribués à 2027 alors que les sources du plan les situent à 9 Md€ en 2030. Je n'ai pas pu ouvrir le texte du CAE, donc je n'ai pas recopié ses montants.
+- **a790 (26 à 44,5 Md€ de recettes) : approximatif.** L'addition est juste : 18,5 + 20 + 6 = 44,5, et 20 + 6 = 26. Le plan retient 20 Md€ pour les grandes successions, alors qu'un des auteurs du rapport avance 10 à 15 Md€ par an. Il retient aussi 18,5 Md€ pour la taxe Zucman, dans le haut de la fourchette de 15 à 25 Md€. Je n'ai trouvé aucune évaluation indépendante de l'administration. Les extraits viennent de The Conversation et de franceinfo, pas de sources officielles. Le verdict est donc prudent.
+- **a791 (5,7 Md€ en 2027, 12,6 Md€ par an sur 5 ans) : approximatif, calcul juste.** La colonne 2027 donne 5,74 Md€. La colonne annuelle donne 12,7 Md€ contre 12,6 affichés, un écart d'arrondi. Les sources sont des noms d'organismes sans titre de document : je n'ai pas pu retrouver le chiffre précis chez elles, d'où `introuvable`.
+
+Incohérences et omissions relevées :
+- La borne haute de 62 Md€ ne correspond pas à la somme des lignes (écart de 4,5 Md€).
+- Le taux de la taxe sur les dividendes diffère selon le document : 4 % et 2 % dans le livret écologie, 2 % pour toutes les entreprises dans le plan de redressement.
+- Le matériel de sécurité civile est chiffré à 3,5 Md€ dans le plan de redressement, contre environ 1,5 Md€ sur cinq ans dans le plan Urgence climat.
+- Le plan dit « sans réduire les crédits ministériels », alors que 6 Md€ d'économies portent sur l'apprentissage et 3 Md€ sur la santé.
+- Omission : l'annexe 2 exclut des dépenses chiffrées ailleurs dans le programme (logement social, logement des jeunes, laboratoire d'IA, friches, salles des fêtes, Fonds Barnier). Elle exclut aussi des mesures sans chiffrage, comme le SMIC à 1 600 € et la retraite à 60 ans.
+- Omission : aucun chiffrage d'ensemble pour la revalorisation des salaires des enseignants, les bourses étudiantes et le budget de l'école maintenu à élèves décroissants.
+
+TERMINÉ 4 éléments vérifiés, 6 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/ruffin-debout/budget: 4/4 éléments vérifiés, 6 incohérence(s), 0 erreur(s)

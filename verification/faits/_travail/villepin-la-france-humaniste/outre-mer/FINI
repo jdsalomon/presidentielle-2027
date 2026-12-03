@@ -1,0 +1,12 @@
+J'ai vérifié l'élément `villepin-la-france-humaniste-a055`. Verdict : `approximatif`. Le validateur donne 0 erreur, y compris en passe finale (sans `--partiel`). La ligne est dans `f01.jsonl`.
+
+- **« 12 collectivités d'outre-mer » :** ce total est un décompte possible. Il correspond à 5 DROM, 5 COM, la Nouvelle-Calédonie et les TAAF. Clipperton en fait 13 territoires. Selon la définition retenue, on obtient 10, 12 ou 13. Le candidat ne cite aucune source.
+- **Chômage élevé :** les données de l'Insee le confirment. Il va de 14,4 % en Martinique à 16,8 % en Guyane au 3ᵉ trimestre 2025, hors Mayotte. En Guyane, il est de 17 % en 2025, soit 9 points de plus qu'en métropole.
+- **Autres éléments du constat :** je n'ai pas chiffré la vie chère, la dépendance à l'emploi public ni la faiblesse du tissu productif, et la ligne le dit.
+- **Extraits :** le PDF Insee du 4ᵉ trimestre 2025 et la page Vie-publique n'ont rien donné d'exploitable avec WebFetch. J'ai donc repris les extraits Insee et Vie-publique des résultats de recherche (WebSearch), sans les relire sur les pages. Le validateur les accepte.
+
+Je n'ai trouvé aucune incohérence ni omission à signaler. Il n'y avait qu'un seul élément, et le chapitre n'a pas été confronté à d'autres documents du candidat. Je n'ai donc pas créé de fichier d'incohérences.
+
+TERMINÉ 1 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste/outre-mer: 1/1 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

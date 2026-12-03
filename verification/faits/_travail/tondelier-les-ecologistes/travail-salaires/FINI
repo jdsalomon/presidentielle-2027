@@ -1,0 +1,25 @@
+Les six éléments sont vérifiés et le validateur final ne signale aucune erreur.
+
+| Réf. | Verdict |
+|---|---|
+| a036, pouvoir d'achat sous Macron | trompeur |
+| a037, écarts de rémunération et concentration | approximatif |
+| a038, 750 morts par accident du travail | approximatif |
+| a039, invalidité des travailleurs de deuxième ligne | invérifiable |
+| c007, financement du congé climatique | invérifiable |
+| c009, campagne sur les métiers de la réparation | invérifiable |
+
+- **a036 :** les données Insee ne montrent pas de baisse du pouvoir d'achat des classes populaires. Pour les fonctionnaires, la baisse vaut pour la valeur réelle du point d'indice, pas forcément pour le salaire perçu.
+- **a037 :** l'indice de Gini passe de 0,281 à 0,302 entre 2017 et 2024. Le rapport D9/D1 ne passe que de 3,43 à 3,48, donc « explosent » est exagéré.
+- **a038 :** Eurostat compte 811 décès en 2023, contre 759 pour l'Assurance maladie. Le chiffre de 759 vient d'un résultat de recherche que je n'ai pas ouvert. Une partie de l'écart avec les autres pays tient à des méthodes de recensement différentes.
+- **a039 :** la page DARES était bloquée par une vérification anti-robot, et je n'ai trouvé aucun chiffre comparable.
+- **c007 :** le programme ne donne aucun coût. La seule estimation trouvée concerne la proposition de loi des députés écologistes, avec un autre mécanisme.
+- **c009 :** aucun montant n'est donné, et les articles du code de l'environnement consultés ne prévoient pas de campagne financée par les éco-organismes.
+
+**Incohérences et omissions :** j'ai relevé une omission, liée à c007. Le congé climatique n'a ni coût ni répartition chiffrée dans le programme, alors que la proposition de loi retient une cotisation patronale de 0,1 %, soit environ 1,5 milliard d'euros selon LCP.
+
+Les lignes sont dans `f01.jsonl` et l'omission dans `f02.jsonl`, sous `verification/faits/_travail/tondelier-les-ecologistes/travail-salaires/`.
+
+TERMINÉ 6 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/tondelier-les-ecologistes/travail-salaires: 6/6 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

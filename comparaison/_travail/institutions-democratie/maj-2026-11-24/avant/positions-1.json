@@ -1,0 +1,4815 @@
+{
+ "positions": [
+  {
+   "sujet": "constituante",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Fin de la Ve République",
+   "position": "Prône la fin de la Ve République, du Sénat et de la figure présidentielle.",
+   "mesures": [
+    "kazib-revolution-permanente-028"
+   ]
+  },
+  {
+   "sujet": "constituante",
+   "candidat": "melenchon-lfi",
+   "valeur": "Assemblée constituante",
+   "position": "Convoque une Assemblée constituante pour fonder la 6e République : référendum (article 11) pour lancer le processus et fixer la composition de l'assemblée, puis référendum sur le projet de Constitution.",
+   "mesures": [
+    "melenchon-lfi-070"
+   ]
+  },
+  {
+   "sujet": "constituante",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Assemblée constituante",
+   "position": "Lance une grande convention citoyenne qui jettera les bases d'une assemblée constituante pour changer la Constitution.",
+   "mesures": [
+    "glucksmann-place-publique-ps-162"
+   ]
+  },
+  {
+   "sujet": "constituante",
+   "candidat": "ruffin-debout",
+   "valeur": "États généraux de la démocratie",
+   "position": "Convoque, après ceux de la fiscalité, des États généraux de la démocratie pour demander au peuple quelle République il veut, quitte à changer de République, dès l'arrivée au pouvoir.",
+   "mesures": [
+    "ruffin-debout-409"
+   ]
+  },
+  {
+   "sujet": "constituante",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Assemblée constituante",
+   "position": "Convoque un processus constituant transparent, participatif, pluraliste et indépendant pour abolir la monarchie présidentielle et passer à une Première République écologique et citoyenne.",
+   "mesures": [
+    "tondelier-les-ecologistes-661"
+   ]
+  },
+  {
+   "sujet": "constituante",
+   "candidat": "branco-les-ruches",
+   "valeur": "Assemblée constituante",
+   "position": "Convoque par référendum (article 11) une constituante au mandat de 12 mois, élue aux deux tiers à la proportionnelle et tirée au sort pour un tiers ; mesures de rupture adoptées par référendum dans les six mois suivant l'accession au pouvoir.",
+   "mesures": [
+    "branco-les-ruches-024",
+    "branco-les-ruches-001"
+   ]
+  },
+  {
+   "sujet": "constituante",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Initiative citoyenne constituante",
+   "position": "Réviser l'article 89 par la voie de l'article 11 pour inscrire l'initiative citoyenne constituante et le contrôle de la Constitution par les citoyens (engagement numéro un), et permettre aux Français de proposer et voter des lois constitutionnelles.",
+   "mesures": [
+    "egger-solution-democratique-001",
+    "egger-solution-democratique-047"
+   ]
+  },
+  {
+   "sujet": "constituante",
+   "candidat": "lalanne-france-libre",
+   "valeur": "Assemblée constituante",
+   "position": "Propose la création d'une assemblée constituante.",
+   "mesures": [
+    "lalanne-france-libre-011"
+   ]
+  },
+  {
+   "sujet": "constituante",
+   "candidat": "mathieu-sans-etiquette",
+   "valeur": "Constituante tirée au sort",
+   "position": "Consacre le mandat présidentiel à l'écriture d'une nouvelle Constitution par 500 citoyens tirés au sort (encadrés par le CESE), neuf mois de délibération en douze sessions de trois jours et dix commissions de 50 ; référendum article 11 au début et à la fin du processus.",
+   "mesures": [
+    "mathieu-sans-etiquette-001",
+    "mathieu-sans-etiquette-002",
+    "mathieu-sans-etiquette-003",
+    "mathieu-sans-etiquette-008",
+    "mathieu-sans-etiquette-010"
+   ]
+  },
+  {
+   "sujet": "constituante",
+   "candidat": "mlekuz-trajectoire",
+   "valeur": "Constituante tirée au sort",
+   "position": "Double référendum en juin-juillet 2027 pour mettre fin à la Ve République et fixer le processus ; assemblée de 200 citoyens tirés au sort (novembre 2027 à 2028), référendum d'adoption en décembre 2028 et VIe République promulguée le 1er janvier 2029 ; processus irréversible, limité à trois propositions de texte en cas de rejet.",
+   "mesures": [
+    "mlekuz-trajectoire-001",
+    "mlekuz-trajectoire-002",
+    "mlekuz-trajectoire-003",
+    "mlekuz-trajectoire-004",
+    "mlekuz-trajectoire-007",
+    "mlekuz-trajectoire-011",
+    "mlekuz-trajectoire-012",
+    "mlekuz-trajectoire-018",
+    "mlekuz-trajectoire-024",
+    "mlekuz-trajectoire-047",
+    "mlekuz-trajectoire-060",
+    "mlekuz-trajectoire-070"
+   ]
+  },
+  {
+   "sujet": "constituante",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "VIe République",
+   "position": "Mise en place de la VIème République, et référendum pour que le peuple s'exprime sur la modernisation de la constitution.",
+   "mesures": [
+    "tinland-republique-citoyenne-180",
+    "tinland-republique-citoyenne-181"
+   ]
+  },
+  {
+   "sujet": "referendum-revision",
+   "candidat": "melenchon-lfi",
+   "valeur": "Référendum obligatoire",
+   "position": "Rend obligatoire le référendum pour toute modification de la Constitution ou nouveau traité européen ; tout accord de changement des traités sera soumis à référendum.",
+   "mesures": [
+    "melenchon-lfi-780",
+    "melenchon-lfi-935"
+   ]
+  },
+  {
+   "sujet": "referendum-revision",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Référendum obligatoire",
+   "position": "Référendum obligatoire pour toute modification affectant la Constitution, l'indépendance nationale ou l'intégrité du territoire ; rétablit par référendum la primauté du droit français sur les normes européennes.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-432",
+    "dupont-aignan-debout-la-france-423"
+   ]
+  },
+  {
+   "sujet": "referendum-revision",
+   "candidat": "le-pen-rn",
+   "valeur": "Référendum obligatoire",
+   "position": "Réserve au peuple seul, par référendum, le pouvoir de modifier la Constitution.",
+   "mesures": [
+    "le-pen-rn-046"
+   ]
+  },
+  {
+   "sujet": "referendum-revision",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Référendum obligatoire",
+   "position": "Ne permet la révision de la Constitution que par référendum et supprime la procédure de révision par le Congrès.",
+   "mesures": [
+    "philippot-les-patriotes-006"
+   ]
+  },
+  {
+   "sujet": "referendum-revision",
+   "candidat": "asselineau-upr",
+   "valeur": "Référendum obligatoire",
+   "position": "Impose le référendum pour toute future révision de la Constitution.",
+   "mesures": [
+    "asselineau-upr-094"
+   ]
+  },
+  {
+   "sujet": "referendum-revision",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Référendum obligatoire",
+   "position": "Référendum obligatoire sur les révisions constitutionnelles ; aucun nouveau traité sans consentement du peuple (référendum obligatoire ou veto), vote citoyen pour les traités à implications constitutionnelles.",
+   "mesures": [
+    "egger-solution-democratique-003",
+    "egger-solution-democratique-011",
+    "egger-solution-democratique-022",
+    "egger-solution-democratique-023"
+   ]
+  },
+  {
+   "sujet": "ric",
+   "candidat": "melenchon-lfi",
+   "valeur": "RIC",
+   "position": "Référendums citoyens sur signatures permettant de révoquer des élus, proposer ou abroger une loi et modifier la Constitution.",
+   "mesures": [
+    "melenchon-lfi-071"
+   ]
+  },
+  {
+   "sujet": "ric",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "RIC",
+   "position": "Instaure un droit d'initiative citoyenne déclenchant des séquences démocratiques avec référendums locaux et nationaux.",
+   "mesures": [
+    "glucksmann-place-publique-ps-163"
+   ]
+  },
+  {
+   "sujet": "ric",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "RIC",
+   "position": "Met en place des dispositifs de démocratie directe : RIC, conventions citoyennes délibératives ou renforcement du RIP.",
+   "mesures": [
+    "mikolajczak-equinoxe-130"
+   ]
+  },
+  {
+   "sujet": "ric",
+   "candidat": "roussel-pcf",
+   "valeur": "RIC",
+   "position": "Instaure un RIC encadré, un droit de pétition effectif et des conventions citoyennes suivies d'un projet de loi débattu au Parlement.",
+   "mesures": [
+    "roussel-pcf-069"
+   ]
+  },
+  {
+   "sujet": "ric",
+   "candidat": "ruffin-debout",
+   "valeur": "RIC",
+   "position": "RIC législatif, abrogatif et constitutionnel dès l'arrivée au pouvoir, par révision de l'article 11 : pétition d'1 million de signataires, contrôle du Conseil constitutionnel, question rédigée par le CESE en six mois, vote 4 à 6 mois après.",
+   "mesures": [
+    "ruffin-debout-157",
+    "ruffin-debout-395",
+    "ruffin-debout-396",
+    "ruffin-debout-397",
+    "ruffin-debout-398"
+   ]
+  },
+  {
+   "sujet": "ric",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "RIC",
+   "position": "Met en œuvre un RIC propositionnel ou abrogatif, sous condition d'un contrôle de constitutionnalité préalable.",
+   "mesures": [
+    "tondelier-les-ecologistes-676"
+   ]
+  },
+  {
+   "sujet": "ric",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "RIC",
+   "position": "RIC sur tout sujet de l'article 34 avec 2 % du corps électoral en six mois, deux sujets retenus par an, contrôle du Conseil constitutionnel, débat de six mois (50 citoyens tirés au sort pour le oui, 50 pour le non) ; adoption à la majorité avec au moins 50 % de participation.",
+   "mesures": [
+    "becht-sans-etiquette-267",
+    "becht-sans-etiquette-268",
+    "becht-sans-etiquette-269"
+   ]
+  },
+  {
+   "sujet": "ric",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "RIC",
+   "position": "RIC portant sur la loi ou la Constitution dès qu'un million d'inscrits soutiennent la pétition, précédé d'un débat équitable de six mois.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-431"
+   ]
+  },
+  {
+   "sujet": "ric",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Abaisser le seuil du RIP",
+   "position": "Abaisse le seuil du référendum d'initiative partagée, aujourd'hui près de 5 millions de signatures ; exemple de 2,5 millions de signatures.",
+   "mesures": [
+    "retailleau-les-republicains-084"
+   ]
+  },
+  {
+   "sujet": "ric",
+   "candidat": "le-pen-rn",
+   "valeur": "RIC",
+   "position": "Instaure dans la Constitution un RIC législatif.",
+   "mesures": [
+    "le-pen-rn-045"
+   ]
+  },
+  {
+   "sujet": "ric",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "RIC",
+   "position": "Crée le RIC sur tout sujet et l'inscrit dans la Constitution.",
+   "mesures": [
+    "philippot-les-patriotes-005"
+   ]
+  },
+  {
+   "sujet": "ric",
+   "candidat": "asselineau-upr",
+   "valeur": "RIC",
+   "position": "Crée le RIC par modification de la Constitution soumise aux Français.",
+   "mesures": [
+    "asselineau-upr-092"
+   ]
+  },
+  {
+   "sujet": "ric",
+   "candidat": "branco-les-ruches",
+   "valeur": "RIC",
+   "position": "RIC en toutes matières, dont les modalités sont définies par la Constituante après consultation populaire ; application open source sécurisée pour soumettre les propositions, sous la responsabilité du Défenseur des Peuples.",
+   "mesures": [
+    "branco-les-ruches-006",
+    "branco-les-ruches-070"
+   ]
+  },
+  {
+   "sujet": "ric",
+   "candidat": "egger-solution-democratique",
+   "valeur": "RIC",
+   "position": "Réforme de l'article 89 : référendum d'initiative citoyenne avec 700 000 signatures en 18 mois (engagement numéro un), y compris budget alternatif citoyen et décisions sur les missions de la police, de l'armée et des services publics.",
+   "mesures": [
+    "egger-solution-democratique-001",
+    "egger-solution-democratique-002",
+    "egger-solution-democratique-010",
+    "egger-solution-democratique-018",
+    "egger-solution-democratique-027",
+    "egger-solution-democratique-047"
+   ]
+  },
+  {
+   "sujet": "ric",
+   "candidat": "lalanne-france-libre",
+   "valeur": "RIC",
+   "position": "Inscrit le RIC en toutes matières dans la Constitution.",
+   "mesures": [
+    "lalanne-france-libre-010"
+   ]
+  },
+  {
+   "sujet": "ric",
+   "candidat": "lassalle-resistons",
+   "valeur": "RIC",
+   "position": "Instaure le RIC ; sa proposition de loi constitutionnelle de novembre 2021 prévoit un seuil de 700 000 citoyens.",
+   "mesures": [
+    "lassalle-resistons-009"
+   ]
+  },
+  {
+   "sujet": "ric",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "RIC",
+   "position": "Permet au peuple de proposer des textes de référendum dont le résultat devient loi, sur signatures ; modifie la Constitution pour officialiser le RIC.",
+   "mesures": [
+    "legendre-a-nous-maintenant-002",
+    "legendre-a-nous-maintenant-006"
+   ]
+  },
+  {
+   "sujet": "ric",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "RIC",
+   "position": "RIC législatif et abrogatoire en toutes matières, avec un seuil d'un million de signatures.",
+   "mesures": [
+    "markovic-parti-animaliste-566"
+   ]
+  },
+  {
+   "sujet": "ric",
+   "candidat": "mlekuz-trajectoire",
+   "valeur": "RIC constituant",
+   "position": "Ouvre la révision future de la Constitution de la Ve République par RIC constituant (pétition d'un million de signatures), comme cliquet de sécurité en cas d'échec du processus constituant.",
+   "mesures": [
+    "mlekuz-trajectoire-023"
+   ]
+  },
+  {
+   "sujet": "ric",
+   "candidat": "rohou-mei",
+   "valeur": "RIC",
+   "position": "Référendum d'initiative populaire avec 10 % des inscrits ; le résultat s'impose si la moitié des électeurs vote et si le oui atteint 60 % + une voix ; exclut les traités internationaux.",
+   "mesures": [
+    "rohou-mei-069"
+   ]
+  },
+  {
+   "sujet": "ric",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "RIC",
+   "position": "Référendum d'initiative populaire ouvert dès 1 % de signatures du corps électoral, ainsi que référendum à l'initiative du chef du gouvernement.",
+   "mesures": [
+    "tinland-republique-citoyenne-021"
+   ]
+  },
+  {
+   "sujet": "referendum-usage",
+   "candidat": "melenchon-lfi",
+   "valeur": "Référendums thématiques",
+   "position": "Soumet à référendum les fusions d'établissements universitaires déjà réalisées ou amorcées, après audit public.",
+   "mesures": [
+    "melenchon-lfi-1072"
+   ]
+  },
+  {
+   "sujet": "referendum-usage",
+   "candidat": "ruffin-debout",
+   "valeur": "Référendums thématiques",
+   "position": "Soumet à référendum l'interdiction de la publicité pour les produits polluants, une taxe de 4 % sur les dividendes (2 % sous 10 M€) et l'interdiction des vols intérieurs avec alternative en train de moins de 4 heures ; les propositions des États généraux peuvent aller au référendum.",
+   "mesures": [
+    "ruffin-debout-154",
+    "ruffin-debout-155",
+    "ruffin-debout-156",
+    "ruffin-debout-404"
+   ]
+  },
+  {
+   "sujet": "referendum-usage",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Consultation locale",
+   "position": "Prévoit une réelle consultation locale avant toute candidature à de grands événements sportifs.",
+   "mesures": [
+    "tondelier-les-ecologistes-381"
+   ]
+  },
+  {
+   "sujet": "referendum-usage",
+   "candidat": "attal-renaissance",
+   "valeur": "Journée référendaire annuelle",
+   "position": "Instaure chaque année à date fixe une journée référendaire à questions à choix multiples, allège les seuils du référendum local et soumet au vote une réforme institutionnelle.",
+   "mesures": [
+    "attal-renaissance-119",
+    "attal-renaissance-120",
+    "attal-renaissance-062"
+   ]
+  },
+  {
+   "sujet": "referendum-usage",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Consultation systématique des citoyens",
+   "position": "Soumet chaque grande réforme à une consultation en ligne ou en mairie, après trois courtes vidéos (pour, contre, blanc).",
+   "mesures": [
+    "becht-sans-etiquette-272"
+   ]
+  },
+  {
+   "sujet": "referendum-usage",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Référendums fréquents sur les grands choix",
+   "position": "Recourt au référendum pour tous les choix structurants : droit du sol, peine de mort pour les meurtres d'enfants, nouveau Code de procédure pénale sous six mois.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-443",
+    "dupont-aignan-debout-la-france-389",
+    "dupont-aignan-debout-la-france-413",
+    "dupont-aignan-debout-la-france-409"
+   ]
+  },
+  {
+   "sujet": "referendum-usage",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Référendums thématiques",
+   "position": "Référendum pour arbitrer en cas de blocage lié à des règles supranationales, et référendum constitutionnel pour valider le schéma État/Province/Bloc communal.",
+   "mesures": [
+    "lisnard-nouvelle-energie-104",
+    "lisnard-nouvelle-energie-124"
+   ]
+  },
+  {
+   "sujet": "referendum-usage",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Référendum législatif élargi",
+   "position": "Ouvre le référendum à toute la matière législative (hors révision constitutionnelle) : révision constitutionnelle à l'automne 2027, référendums législatifs sur la politique pénale (printemps 2028) et l'immigration (été 2028), règle d'or, précaution.",
+   "mesures": [
+    "retailleau-les-republicains-074",
+    "retailleau-les-republicains-497",
+    "retailleau-les-republicains-512",
+    "retailleau-les-republicains-696",
+    "retailleau-les-republicains-073",
+    "retailleau-les-republicains-083",
+    "retailleau-les-republicains-050",
+    "retailleau-les-republicains-051",
+    "retailleau-les-republicains-075"
+   ]
+  },
+  {
+   "sujet": "referendum-usage",
+   "candidat": "asselineau-upr",
+   "valeur": "Référendums thématiques",
+   "position": "Référendums sur la propriété nationale des grands services publics, la laïcité, le regroupement familial, le droit du sol et la déchéance de nationalité.",
+   "mesures": [
+    "asselineau-upr-047",
+    "asselineau-upr-127",
+    "asselineau-upr-171",
+    "asselineau-upr-172",
+    "asselineau-upr-190"
+   ]
+  },
+  {
+   "sujet": "referendum-usage",
+   "candidat": "branco-les-ruches",
+   "valeur": "Référendums thématiques",
+   "position": "Référendums sur la sortie de l'UE, de l'euro, de l'OTAN, les privatisations, la laïcité, le licenciement simple, les dépassements d'honoraires, les hydrocarbures et la politique pénale en cas de divergence ; mesures de rupture adoptées par référendum dans les six mois.",
+   "mesures": [
+    "branco-les-ruches-001",
+    "branco-les-ruches-002",
+    "branco-les-ruches-003",
+    "branco-les-ruches-018",
+    "branco-les-ruches-040",
+    "branco-les-ruches-132",
+    "branco-les-ruches-325",
+    "branco-les-ruches-469",
+    "branco-les-ruches-672"
+   ]
+  },
+  {
+   "sujet": "referendum-usage",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Référendums thématiques",
+   "position": "Organise un référendum sur le rétablissement de la peine de mort à effet immédiat pour violeurs, terroristes et meurtriers.",
+   "mesures": [
+    "collovati-le-peuple-francais-048"
+   ]
+  },
+  {
+   "sujet": "referendum-usage",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Référendums fréquents sur les grands choix",
+   "position": "Référendum annuel sur la loi de finances, sur les grandes politiques de retraites, d'environnement, d'énergie, de santé, de migration (si assez de Français le demandent), les lois touchant la justice, et votes citoyens sur les mesures d'urgence.",
+   "mesures": [
+    "egger-solution-democratique-008",
+    "egger-solution-democratique-012",
+    "egger-solution-democratique-014",
+    "egger-solution-democratique-015",
+    "egger-solution-democratique-024",
+    "egger-solution-democratique-032",
+    "egger-solution-democratique-037",
+    "egger-solution-democratique-038",
+    "egger-solution-democratique-040",
+    "egger-solution-democratique-042",
+    "egger-solution-democratique-049",
+    "egger-solution-democratique-055",
+    "egger-solution-democratique-056"
+   ]
+  },
+  {
+   "sujet": "referendum-usage",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Référendum d'initiative gouvernementale",
+   "position": "Instaure le RIG à l'initiative du Président, sur trois niveaux (1 million tirés au sort, 10 millions tirés au sort, ou référendum général), sans limite annuelle, dont le résultat est intégré dans la loi.",
+   "mesures": [
+    "legendre-a-nous-maintenant-001",
+    "legendre-a-nous-maintenant-003",
+    "legendre-a-nous-maintenant-004",
+    "legendre-a-nous-maintenant-006"
+   ]
+  },
+  {
+   "sujet": "referendum-usage",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Référendums thématiques",
+   "position": "Référendum local sur l'implantation d'antennes relais ou d'éoliennes à 5 km des habitations, et débat national puis référendum sur les grands choix énergétiques.",
+   "mesures": [
+    "markovic-parti-animaliste-495",
+    "markovic-parti-animaliste-498"
+   ]
+  },
+  {
+   "sujet": "referendum-usage",
+   "candidat": "mathieu-sans-etiquette",
+   "valeur": "Référendum constituant",
+   "position": "Engage la procédure de l'article 11 pour que les Français valident le processus constituant au début et le texte à la fin.",
+   "mesures": [
+    "mathieu-sans-etiquette-008"
+   ]
+  },
+  {
+   "sujet": "referendum-usage",
+   "candidat": "mlekuz-trajectoire",
+   "valeur": "Référendum constituant",
+   "position": "Référendum d'initiative constituante en juin ou juillet 2027, déclenché par l'article 89, l'article 11 ou un changement de régime (choix non arrêté).",
+   "mesures": [
+    "mlekuz-trajectoire-001",
+    "mlekuz-trajectoire-024"
+   ]
+  },
+  {
+   "sujet": "referendum-usage",
+   "candidat": "polony-nous-sommes-la-france",
+   "valeur": "Respect du résultat des référendums",
+   "position": "Consulter le peuple et respecter le résultat d'un référendum.",
+   "mesures": [
+    "polony-nous-sommes-la-france-015"
+   ]
+  },
+  {
+   "sujet": "referendum-usage",
+   "candidat": "rohou-mei",
+   "valeur": "Référendums thématiques",
+   "position": "Appelle les Français à dire par référendum s'ils souhaitent entrer dans l'union politique européenne.",
+   "mesures": [
+    "rohou-mei-061"
+   ]
+  },
+  {
+   "sujet": "referendum-usage",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Consultation systématique des citoyens",
+   "position": "Consultation systématique par vote en ligne sécurisé sur tous les projets et lois stratégiques (adoption si 90 % ont voté et 80 % des votants approuvent), référendum d'initiative populaire dès 1 % et référendum sur la sortie de l'Europe.",
+   "mesures": [
+    "tinland-republique-citoyenne-177",
+    "tinland-republique-citoyenne-021",
+    "tinland-republique-citoyenne-281"
+   ]
+  },
+  {
+   "sujet": "participation",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Auto-organisation des luttes",
+   "position": "Défend l'auto-organisation et la coordination des luttes de la classe ouvrière et de tous les secteurs opprimés.",
+   "mesures": [
+    "kazib-revolution-permanente-033"
+   ]
+  },
+  {
+   "sujet": "participation",
+   "candidat": "melenchon-lfi",
+   "valeur": "Assemblées et conventions citoyennes",
+   "position": "Présente systématiquement au bureau de l'Assemblée les propositions des conventions citoyennes, crée des assemblées citoyennes régionales pour la planification écologique, organise des états généraux et assises et co-construit les politiques avec les personnes concernées.",
+   "mesures": [
+    "melenchon-lfi-778",
+    "melenchon-lfi-873",
+    "melenchon-lfi-879",
+    "melenchon-lfi-1177",
+    "melenchon-lfi-1112",
+    "melenchon-lfi-1118"
+   ]
+  },
+  {
+   "sujet": "participation",
+   "candidat": "batho-generation-ecologie",
+   "valeur": "Délibération citoyenne et corps intermédiaires",
+   "position": "En finir avec le présidentialisme en faisant place à la délibération citoyenne et aux corps intermédiaires ; cadre de soutien solide à la vie associative.",
+   "mesures": [
+    "batho-generation-ecologie-025",
+    "batho-generation-ecologie-027"
+   ]
+  },
+  {
+   "sujet": "participation",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Assemblées et conventions citoyennes",
+   "position": "Crée une Assemblée citoyenne du futur tirée au sort, généralise les conventions citoyennes (constituante, climat régional, drogues, École) et les assemblées locales.",
+   "mesures": [
+    "glucksmann-place-publique-ps-062",
+    "glucksmann-place-publique-ps-063",
+    "glucksmann-place-publique-ps-162",
+    "glucksmann-place-publique-ps-164",
+    "glucksmann-place-publique-ps-229",
+    "glucksmann-place-publique-ps-270"
+   ]
+  },
+  {
+   "sujet": "participation",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Assemblées et conventions citoyennes",
+   "position": "Chambre citoyenne permanente pour l'écologie de 150 citoyens tirés au sort avec droit de veto, six conventions sectorielles, Assise des territoires, conventions citoyennes délibératives, et part des sièges de l'Assemblée tirée au sort selon le vote blanc.",
+   "mesures": [
+    "mikolajczak-equinoxe-171",
+    "mikolajczak-equinoxe-172",
+    "mikolajczak-equinoxe-173",
+    "mikolajczak-equinoxe-174",
+    "mikolajczak-equinoxe-132",
+    "mikolajczak-equinoxe-130",
+    "mikolajczak-equinoxe-128"
+   ]
+  },
+  {
+   "sujet": "participation",
+   "candidat": "roussel-pcf",
+   "valeur": "Assemblées et conventions citoyennes",
+   "position": "Refonde la République avec de nouveaux pouvoirs aux citoyens et travailleurs : conventions citoyennes suivies d'un projet de loi, droit de pétition, conventions des personnes handicapées, consultation obligatoire des habitants en rénovation urbaine.",
+   "mesures": [
+    "roussel-pcf-013",
+    "roussel-pcf-069",
+    "roussel-pcf-158",
+    "roussel-pcf-159",
+    "roussel-pcf-224"
+   ]
+  },
+  {
+   "sujet": "participation",
+   "candidat": "ruffin-debout",
+   "valeur": "Assemblées et conventions citoyennes",
+   "position": "États généraux déclenchables par pétition d'1 million de signatures, résolution du Parlement ou demande présidentielle, autour d'une assemblée de 250 membres (150 tirés au sort), congé citoyen, inscription dans la Constitution, premiers États généraux dès l'élection ; Assemblée des Jeunesses de 577 membres, conventions et assemblées sur l'IA.",
+   "mesures": [
+    "ruffin-debout-399",
+    "ruffin-debout-400",
+    "ruffin-debout-401",
+    "ruffin-debout-402",
+    "ruffin-debout-403",
+    "ruffin-debout-404",
+    "ruffin-debout-405",
+    "ruffin-debout-406",
+    "ruffin-debout-407",
+    "ruffin-debout-408",
+    "ruffin-debout-409",
+    "ruffin-debout-483",
+    "ruffin-debout-412",
+    "ruffin-debout-413",
+    "ruffin-debout-414",
+    "ruffin-debout-059"
+   ]
+  },
+  {
+   "sujet": "participation",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Assemblées et conventions citoyennes",
+   "position": "Convention citoyenne permanente au sein d'un CESE transformé, budgets participatifs, conseils de développement renforcés, commissions régionales du débat public, participation des personnes concernées aux politiques publiques.",
+   "mesures": [
+    "tondelier-les-ecologistes-677",
+    "tondelier-les-ecologistes-679",
+    "tondelier-les-ecologistes-276",
+    "tondelier-les-ecologistes-684",
+    "tondelier-les-ecologistes-352",
+    "tondelier-les-ecologistes-381",
+    "tondelier-les-ecologistes-456",
+    "tondelier-les-ecologistes-589"
+   ]
+  },
+  {
+   "sujet": "participation",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Consultations citoyennes",
+   "position": "Consultations locales numériques en continu, consultation en ligne ou en mairie sur chaque grande réforme, commission de contrôle de la gestion publique de 50 citoyens tirés au sort pour deux ans, débat de six mois avant chaque RIC.",
+   "mesures": [
+    "becht-sans-etiquette-271",
+    "becht-sans-etiquette-272",
+    "becht-sans-etiquette-262",
+    "becht-sans-etiquette-268"
+   ]
+  },
+  {
+   "sujet": "participation",
+   "candidat": "branco-les-ruches",
+   "valeur": "Tirage au sort et outils numériques",
+   "position": "Assemblées locales d'un tiers d'élus et deux tiers de citoyens tirés au sort, commissions citoyennes tirées au sort, HATVP intégrant des citoyens tirés au sort, participation permanente au processus législatif par une application numérique.",
+   "mesures": [
+    "branco-les-ruches-030",
+    "branco-les-ruches-033",
+    "branco-les-ruches-070",
+    "branco-les-ruches-108",
+    "branco-les-ruches-318"
+   ]
+  },
+  {
+   "sujet": "participation",
+   "candidat": "cheve-la-france-adulte",
+   "valeur": "Remontée citoyenne",
+   "position": "Met en œuvre un système national de « Remontée Citoyenne » en 7 types de requêtes (avis, rétro-contrôle, questions aux dirigeants, propositions, remarques), après test à petite échelle et vérification par des experts.",
+   "mesures": [
+    "cheve-la-france-adulte-001",
+    "cheve-la-france-adulte-002",
+    "cheve-la-france-adulte-003",
+    "cheve-la-france-adulte-004",
+    "cheve-la-france-adulte-005",
+    "cheve-la-france-adulte-006",
+    "cheve-la-france-adulte-007",
+    "cheve-la-france-adulte-010"
+   ]
+  },
+  {
+   "sujet": "participation",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Société civile entendue avant arbitrage populaire",
+   "position": "Réunit régulièrement la société civile pour préparer les réformes et veille à ce que tout mouvement de la société civile puisse discuter avec les élus avant tout appel à l'arbitrage populaire.",
+   "mesures": [
+    "egger-solution-democratique-012",
+    "egger-solution-democratique-031"
+   ]
+  },
+  {
+   "sujet": "participation",
+   "candidat": "lassalle-resistons",
+   "valeur": "Conseil national de la résistance",
+   "position": "Convoque le moment venu un Conseil national de la résistance réunissant forces politiques et sociales pour élaborer un nouveau contrat social.",
+   "mesures": [
+    "lassalle-resistons-007"
+   ]
+  },
+  {
+   "sujet": "participation",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Assemblée citoyenne budgétaire",
+   "position": "Une Assemblée citoyenne élue hors des partis propose les efforts budgétaires, soumis à référendum avant application.",
+   "mesures": [
+    "legendre-a-nous-maintenant-021"
+   ]
+  },
+  {
+   "sujet": "participation",
+   "candidat": "mathieu-sans-etiquette",
+   "valeur": "Assemblées et conventions citoyennes",
+   "position": "500 citoyens tirés au sort rédigent la Constitution ; les Français sont associés par consultations, rencontres territoriales et publication intégrale des propositions.",
+   "mesures": [
+    "mathieu-sans-etiquette-001",
+    "mathieu-sans-etiquette-002",
+    "mathieu-sans-etiquette-006"
+   ]
+  },
+  {
+   "sujet": "participation",
+   "candidat": "mlekuz-trajectoire",
+   "valeur": "Assemblées et conventions citoyennes",
+   "position": "Débat de société de septembre 2027 à janvier 2028, États Généraux dans les 35 000 communes, plateforme en ligne, assemblée de 200 citoyens tirés au sort rétribués (7 500 € bruts mensuels) avec congé citoyen et panel statistique de 1 500 personnes.",
+   "mesures": [
+    "mlekuz-trajectoire-006",
+    "mlekuz-trajectoire-035",
+    "mlekuz-trajectoire-036",
+    "mlekuz-trajectoire-037",
+    "mlekuz-trajectoire-040",
+    "mlekuz-trajectoire-041",
+    "mlekuz-trajectoire-043",
+    "mlekuz-trajectoire-045",
+    "mlekuz-trajectoire-047",
+    "mlekuz-trajectoire-048",
+    "mlekuz-trajectoire-049",
+    "mlekuz-trajectoire-050",
+    "mlekuz-trajectoire-053",
+    "mlekuz-trajectoire-066"
+   ]
+  },
+  {
+   "sujet": "participation",
+   "candidat": "rohou-mei",
+   "valeur": "Participation des habitants aux décisions locales",
+   "position": "Mieux associer les habitants aux décisions locales (urbanisme, environnement, équipements, grands projets) et renforcer leur participation à l'élaboration des documents d'urbanisme.",
+   "mesures": [
+    "rohou-mei-051",
+    "rohou-mei-097"
+   ]
+  },
+  {
+   "sujet": "participation",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Vote participatif en ligne",
+   "position": "Site de vote participatif gratuit dans chaque foyer, consultation systématique en ligne précédée d'une campagne d'information objective, évaluation annuelle du gouvernement par les citoyens.",
+   "mesures": [
+    "tinland-republique-citoyenne-176",
+    "tinland-republique-citoyenne-177",
+    "tinland-republique-citoyenne-178",
+    "tinland-republique-citoyenne-020"
+   ]
+  },
+  {
+   "sujet": "petition",
+   "candidat": "melenchon-lfi",
+   "valeur": "Obligation de débat à 500 000 signatures",
+   "position": "Oblige l'Assemblée nationale à débattre des pétitions ayant recueilli plus de 500 000 signatures.",
+   "mesures": [
+    "melenchon-lfi-779"
+   ]
+  },
+  {
+   "sujet": "petition",
+   "candidat": "roussel-pcf",
+   "valeur": "Droit de pétition effectif",
+   "position": "Instaure un droit de pétition effectif, avec RIC encadré et conventions citoyennes.",
+   "mesures": [
+    "roussel-pcf-069"
+   ]
+  },
+  {
+   "sujet": "petition",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Obligation de vote à 500 000 signatures",
+   "position": "Vote obligatoire à l'Assemblée nationale si 500 000 signatures dans 30 départements ; droit d'interpellation de toutes les assemblées avec un seuil abaissé.",
+   "mesures": [
+    "tondelier-les-ecologistes-678",
+    "tondelier-les-ecologistes-655"
+   ]
+  },
+  {
+   "sujet": "petition",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Pétition européenne à un million de citoyens",
+   "position": "Porte l'inscription à l'ordre du jour du Parlement européen d'une proposition législative soutenue par 1/10e des eurodéputés ou un million de citoyens européens.",
+   "mesures": [
+    "markovic-parti-animaliste-389"
+   ]
+  },
+  {
+   "sujet": "revocation",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Mandat révocable",
+   "position": "Membres de l'assemblée élus pour deux ans dès seize ans sur la base d'assemblées locales, révocables à tout moment.",
+   "mesures": [
+    "kazib-revolution-permanente-098"
+   ]
+  },
+  {
+   "sujet": "revocation",
+   "candidat": "melenchon-lfi",
+   "valeur": "Référendum révocatoire",
+   "position": "Référendum sur signatures permettant de révoquer un élu, du conseiller municipal au président.",
+   "mesures": [
+    "melenchon-lfi-071"
+   ]
+  },
+  {
+   "sujet": "revocation",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Référendum révocatoire",
+   "position": "Retour au septennat avec possibilité d'un référendum révocatoire d'initiative citoyenne à mi-mandat.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-433"
+   ]
+  },
+  {
+   "sujet": "revocation",
+   "candidat": "asselineau-upr",
+   "valeur": "Mandat présidentiel remis en jeu à mi-mandat",
+   "position": "Remet en jeu son mandat à deux ans et demi si au moins 14 des 27 engagements ne sont pas tenus ou en cours.",
+   "mesures": [
+    "asselineau-upr-219"
+   ]
+  },
+  {
+   "sujet": "revocation",
+   "candidat": "branco-les-ruches",
+   "valeur": "Mandat révocable",
+   "position": "Mandat révocable et transformation possible en mandat impératif à toute échelle (référendums révocatoires à la majorité des deux tiers), ministres révocables par référendum.",
+   "mesures": [
+    "branco-les-ruches-007",
+    "branco-les-ruches-016",
+    "branco-les-ruches-070"
+   ]
+  },
+  {
+   "sujet": "president-pouvoirs",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Suppression de la figure présidentielle",
+   "position": "Fin de la Ve République, du Sénat et de la figure présidentielle.",
+   "mesures": [
+    "kazib-revolution-permanente-028"
+   ]
+  },
+  {
+   "sujet": "president-pouvoirs",
+   "candidat": "batho-generation-ecologie",
+   "valeur": "Fin du présidentialisme",
+   "position": "Abolit la concentration des pouvoirs, fait place à la délibération citoyenne, respecte le Parlement et reconnaît les corps intermédiaires.",
+   "mesures": [
+    "batho-generation-ecologie-025"
+   ]
+  },
+  {
+   "sujet": "president-pouvoirs",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Élection au jugement majoritaire",
+   "position": "Élit le président au jugement majoritaire ; il se concentre sur la représentation et la garantie du bon fonctionnement des institutions.",
+   "mesures": [
+    "mikolajczak-equinoxe-123"
+   ]
+  },
+  {
+   "sujet": "president-pouvoirs",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Président garant des institutions",
+   "position": "Abolit la monarchie présidentielle via un processus constituant ; garde un chef de l'État gardien du temps long (veille au respect de la Constitution, nomination du chef de la majorité comme Premier ministre, promulgation) avec septennat unique.",
+   "mesures": [
+    "tondelier-les-ecologistes-661",
+    "tondelier-les-ecologistes-674"
+   ]
+  },
+  {
+   "sujet": "president-pouvoirs",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Président recentré sur trois fonctions",
+   "position": "Recentre le Président sur préparer et prendre les grandes décisions (avec le Haut-Commissariat au Plan), gérer les crises majeures et assurer le lien entre les composantes de la Nation.",
+   "mesures": [
+    "lisnard-nouvelle-energie-093"
+   ]
+  },
+  {
+   "sujet": "president-pouvoirs",
+   "candidat": "branco-les-ruches",
+   "valeur": "Exécutif concentré à la Présidence",
+   "position": "Supprime le poste de Premier ministre (Matignon devient ministère de la présidence), déménage la Présidence au palais du Luxembourg et sécurise ses communications.",
+   "mesures": [
+    "branco-les-ruches-015",
+    "branco-les-ruches-078",
+    "branco-les-ruches-085"
+   ]
+  },
+  {
+   "sujet": "president-pouvoirs",
+   "candidat": "mlekuz-trajectoire",
+   "valeur": "Président en retrait pendant la constituante",
+   "position": "Pendant la période constituante, un président en retrait garantit l'intégrité de l'assemblée, dans une période similaire à une cohabitation.",
+   "mesures": [
+    "mlekuz-trajectoire-017"
+   ]
+  },
+  {
+   "sujet": "president-pouvoirs",
+   "candidat": "rohou-mei",
+   "valeur": "Président garant des institutions",
+   "position": "Rétablit le septennat ; le Président nomme le Premier ministre, ne peut être destitué et assure la pérennité des institutions, le respect de la Constitution et la représentation du pays.",
+   "mesures": [
+    "rohou-mei-068"
+   ]
+  },
+  {
+   "sujet": "president-pouvoirs",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Chef du gouvernement chef de l'État",
+   "position": "Le chef du gouvernement devient chef de l'État, issu de la majorité parlementaire et élu par les députés à la majorité absolue pour cinq ans.",
+   "mesures": [
+    "tinland-republique-citoyenne-039"
+   ]
+  },
+  {
+   "sujet": "mandat-presidentiel",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Septennat unique",
+   "position": "Mandat unique de sept ans pour la présidence.",
+   "mesures": [
+    "mikolajczak-equinoxe-124"
+   ]
+  },
+  {
+   "sujet": "mandat-presidentiel",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Septennat unique",
+   "position": "Établit un septennat unique.",
+   "mesures": [
+    "tondelier-les-ecologistes-674"
+   ]
+  },
+  {
+   "sujet": "mandat-presidentiel",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Septennat",
+   "position": "Retour au septennat avec référendum révocatoire d'initiative citoyenne à mi-mandat.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-433"
+   ]
+  },
+  {
+   "sujet": "mandat-presidentiel",
+   "candidat": "asselineau-upr",
+   "valeur": "Septennat",
+   "position": "Rétablit le septennat présidentiel et ramène le mandat des députés de 5 à 4 ans.",
+   "mesures": [
+    "asselineau-upr-099"
+   ]
+  },
+  {
+   "sujet": "mandat-presidentiel",
+   "candidat": "branco-les-ruches",
+   "valeur": "Septennat",
+   "position": "Mandat présidentiel de 7 ans avec limitation à trois mandats.",
+   "mesures": [
+    "branco-les-ruches-020"
+   ]
+  },
+  {
+   "sujet": "mandat-presidentiel",
+   "candidat": "lassalle-resistons",
+   "valeur": "Choix par référendum entre septennat et quinquennat",
+   "position": "Revoit la durée des mandats : choix par référendum entre septennat et maintien du quinquennat ; retour possible de la dissolution.",
+   "mesures": [
+    "lassalle-resistons-005"
+   ]
+  },
+  {
+   "sujet": "mandat-presidentiel",
+   "candidat": "rohou-mei",
+   "valeur": "Septennat",
+   "position": "Rétablit le septennat de sept ans.",
+   "mesures": [
+    "rohou-mei-068"
+   ]
+  },
+  {
+   "sujet": "article-16",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Supprimer l'article 16",
+   "position": "Supprime l'article 16 de la Constitution.",
+   "mesures": [
+    "glucksmann-place-publique-ps-159"
+   ]
+  },
+  {
+   "sujet": "article-16",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Supprimer l'article 16",
+   "position": "Abroge les pouvoirs de l'article 16 et confie au Gouvernement les nominations de l'article 13.",
+   "mesures": [
+    "tondelier-les-ecologistes-675"
+   ]
+  },
+  {
+   "sujet": "article-16",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Appliquer l'article 16",
+   "position": "Applique l'article 16 pour six mois d'état d'urgence avec couvre-feu de 22h à 06h contre la délinquance et le trafic de drogue.",
+   "mesures": [
+    "collovati-le-peuple-francais-016"
+   ]
+  },
+  {
+   "sujet": "article-16",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Usage strictement encadré",
+   "position": "Ne recourt à l'article 16 qu'en cas de menace grave et immédiate, saisit le Conseil constitutionnel dès le premier jour et rend compte devant le Parlement.",
+   "mesures": [
+    "egger-solution-democratique-048"
+   ]
+  },
+  {
+   "sujet": "dissolution",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Dissolution encadrée",
+   "position": "Limite le droit de dissolution aux crises graves et à l'après-présidentielle.",
+   "mesures": [
+    "becht-sans-etiquette-273"
+   ]
+  },
+  {
+   "sujet": "dissolution",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Dissolution annoncée",
+   "position": "Dissout l'Assemblée nationale pour novembre 2027.",
+   "mesures": [
+    "collovati-le-peuple-francais-009"
+   ]
+  },
+  {
+   "sujet": "dissolution",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Dissolution encadrée",
+   "position": "Ne dissout que si le Parlement ne peut former ou soutenir un gouvernement, ou si les citoyens le demandent par une procédure constitutionnelle ; jamais par convenance.",
+   "mesures": [
+    "egger-solution-democratique-007"
+   ]
+  },
+  {
+   "sujet": "dissolution",
+   "candidat": "mlekuz-trajectoire",
+   "valeur": "Dissolution annoncée",
+   "position": "Procède à une nouvelle dissolution s'il est au pouvoir, pour gouverner pendant l'écriture de la Constitution.",
+   "mesures": [
+    "mlekuz-trajectoire-015"
+   ]
+  },
+  {
+   "sujet": "dissolution",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Dissolution annoncée",
+   "position": "Dissolution immédiate de l'Assemblée nationale.",
+   "mesures": [
+    "tinland-republique-citoyenne-179"
+   ]
+  },
+  {
+   "sujet": "executif-parlement",
+   "candidat": "melenchon-lfi",
+   "valeur": "Fin du 49.3",
+   "position": "Abolit les votes forcés comme le 49.3 et oblige le gouvernement à rendre des comptes au Parlement, dans le cadre de la Constituante.",
+   "mesures": [
+    "melenchon-lfi-790",
+    "melenchon-lfi-791"
+   ]
+  },
+  {
+   "sujet": "executif-parlement",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Motion de censure constructive",
+   "position": "Investiture du Premier ministre par vote de confiance de l'Assemblée et motion de censure constructive, ce qui met fin au 49.3.",
+   "mesures": [
+    "glucksmann-place-publique-ps-155",
+    "glucksmann-place-publique-ps-156"
+   ]
+  },
+  {
+   "sujet": "executif-parlement",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Motion de censure constructive",
+   "position": "Entrée en fonction du gouvernement conditionnée à un vote de confiance sur programme pré-publié, et motion de censure constructive.",
+   "mesures": [
+    "mikolajczak-equinoxe-125",
+    "mikolajczak-equinoxe-126"
+   ]
+  },
+  {
+   "sujet": "executif-parlement",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Fin du 49.3",
+   "position": "Le Parlement contrôle mieux son ordre du jour et n'est plus limité par l'article 49-3 ni l'article 34.",
+   "mesures": [
+    "tondelier-les-ecologistes-669"
+   ]
+  },
+  {
+   "sujet": "executif-parlement",
+   "candidat": "branco-les-ruches",
+   "valeur": "Fin du 49.3",
+   "position": "Abroge l'article 49.3 et assimilés.",
+   "mesures": [
+    "branco-les-ruches-027"
+   ]
+  },
+  {
+   "sujet": "executif-parlement",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Refus du 49.3 sauf urgence",
+   "position": "S'oppose en Conseil des ministres au recours au 49.3, sauf circonstances exceptionnelles liées à des urgences flagrantes.",
+   "mesures": [
+    "egger-solution-democratique-006"
+   ]
+  },
+  {
+   "sujet": "executif-parlement",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Fin du 49.3",
+   "position": "Met fin au 49.3 et aux marchandages au sein des Assemblées.",
+   "mesures": [
+    "legendre-a-nous-maintenant-005"
+   ]
+  },
+  {
+   "sujet": "executif-parlement",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Fin du 49.3",
+   "position": "Abroge l'article 49.3 pour en finir avec le passage en force.",
+   "mesures": [
+    "tinland-republique-citoyenne-186"
+   ]
+  },
+  {
+   "sujet": "pouvoirs-parlement",
+   "candidat": "melenchon-lfi",
+   "valeur": "Débats et votes parlementaires sur les orientations",
+   "position": "Débat annuel avec vote sur la stratégie industrielle de l'État et sur l'orientation de la politique pénale ; volet santé dans les études d'impact ; contrôle parlementaire face aux pandémies.",
+   "mesures": [
+    "melenchon-lfi-098",
+    "melenchon-lfi-846",
+    "melenchon-lfi-1224",
+    "melenchon-lfi-1233"
+   ]
+  },
+  {
+   "sujet": "pouvoirs-parlement",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Renforcer le Parlement",
+   "position": "Renforce le contrôle du gouvernement (décrets d'application, évaluation du budget, droit d'enquête) et l'initiative et l'amendement (fin de l'article 40).",
+   "mesures": [
+    "glucksmann-place-publique-ps-157",
+    "glucksmann-place-publique-ps-160"
+   ]
+  },
+  {
+   "sujet": "pouvoirs-parlement",
+   "candidat": "roussel-pcf",
+   "valeur": "Renforcer le Parlement",
+   "position": "Redonne au Parlement pouvoirs de contrôle et d'initiative, capacité d'évaluation et maîtrise de son ordre du jour, contre les articles 49.3 et 40.",
+   "mesures": [
+    "roussel-pcf-068"
+   ]
+  },
+  {
+   "sujet": "pouvoirs-parlement",
+   "candidat": "ruffin-debout",
+   "valeur": "Renforcer le Parlement",
+   "position": "Révise la Constitution pour rééquilibrer au profit du législatif avec des moyens d'expertise renforcés, permet aux parlementaires de s'opposer aux nominations à la majorité simple (article 13) et soumet les décisions sur les fleurons industriels à la commission des affaires économiques.",
+   "mesures": [
+    "ruffin-debout-071",
+    "ruffin-debout-062",
+    "ruffin-debout-069"
+   ]
+  },
+  {
+   "sujet": "pouvoirs-parlement",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Renforcer le Parlement",
+   "position": "Maîtrise de l'ordre du jour, assouplissement de l'article 40, commissions et expertise autonome renforcées, audition préalable des ministres, droits des oppositions et fin du vote « boîtier » au Sénat.",
+   "mesures": [
+    "tondelier-les-ecologistes-669",
+    "tondelier-les-ecologistes-670",
+    "tondelier-les-ecologistes-672",
+    "tondelier-les-ecologistes-673",
+    "tondelier-les-ecologistes-684"
+   ]
+  },
+  {
+   "sujet": "pouvoirs-parlement",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Initiative des lois aux parlementaires",
+   "position": "Fait revenir pour l'essentiel l'initiative des lois aux parlementaires, hors textes budgétaires.",
+   "mesures": [
+    "becht-sans-etiquette-274"
+   ]
+  },
+  {
+   "sujet": "pouvoirs-parlement",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Renforcer le Parlement",
+   "position": "Droit d'initiative réservé sur un périmètre législatif, contrôle renforcé du gouvernement et diagnostic préalable avant toute nouvelle norme.",
+   "mesures": [
+    "lisnard-nouvelle-energie-090",
+    "lisnard-nouvelle-energie-091",
+    "lisnard-nouvelle-energie-092"
+   ]
+  },
+  {
+   "sujet": "pouvoirs-parlement",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Lois-cadres budgétaires",
+   "position": "Lois-cadres sur au moins trois ans fixant plafond de dépenses et mesures nouvelles en recettes (pas de loi-cadre, pas de budget) et débat parlementaire annuel « Compétences et compétitivité ».",
+   "mesures": [
+    "retailleau-les-republicains-583",
+    "retailleau-les-republicains-567"
+   ]
+  },
+  {
+   "sujet": "pouvoirs-parlement",
+   "candidat": "asselineau-upr",
+   "valeur": "Quorum de présence",
+   "position": "Quorum de présence effective de 60 % pour toutes les décisions de l'Assemblée et du Sénat.",
+   "mesures": [
+    "asselineau-upr-095"
+   ]
+  },
+  {
+   "sujet": "pouvoirs-parlement",
+   "candidat": "branco-les-ruches",
+   "valeur": "Procédures accélérées",
+   "position": "Procédures accélérées pour les lois interprétatives ou abrogatives liées à une incompatibilité constitutionnelle ou conventionnelle.",
+   "mesures": [
+    "branco-les-ruches-028"
+   ]
+  },
+  {
+   "sujet": "pouvoirs-parlement",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Renforcer le Parlement",
+   "position": "Annonce formellement que le Parlement redevient une institution centrale, sous la seule primauté des citoyens, et refuse de signer les ordonnances qui le priveraient d'un débat.",
+   "mesures": [
+    "egger-solution-democratique-004",
+    "egger-solution-democratique-005"
+   ]
+  },
+  {
+   "sujet": "pouvoirs-parlement",
+   "candidat": "lassalle-resistons",
+   "valeur": "Vote du Parlement sur le droit européen",
+   "position": "Débat et vote au Parlement de toute législation d'origine européenne plutôt qu'approbation par ordonnance.",
+   "mesures": [
+    "lassalle-resistons-137"
+   ]
+  },
+  {
+   "sujet": "pouvoirs-parlement",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Droit de visite des parlementaires",
+   "position": "Porte un droit de visite inopinée des parlementaires dans abattoirs, élevages, cirques, zoos et lieux de détention d'animaux à des fins commerciales.",
+   "mesures": [
+    "markovic-parti-animaliste-375"
+   ]
+  },
+  {
+   "sujet": "pouvoirs-parlement",
+   "candidat": "rohou-mei",
+   "valeur": "Initiative des lois à l'exécutif",
+   "position": "Donne à l'exécutif l'initiative des lois et du budget, adoptés lorsque tous les amendements ont été votés ; amendements budgétaires équilibrés en recettes et dépenses.",
+   "mesures": [
+    "rohou-mei-066",
+    "rohou-mei-067"
+   ]
+  },
+  {
+   "sujet": "scrutin-legislatives",
+   "candidat": "melenchon-lfi",
+   "valeur": "Proportionnelle",
+   "position": "Élit l'Assemblée nationale à la proportionnelle, dans le cadre de la 6e République.",
+   "mesures": [
+    "melenchon-lfi-789"
+   ]
+  },
+  {
+   "sujet": "scrutin-legislatives",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Proportionnelle",
+   "position": "Instaure immédiatement la proportionnelle, de préférence par circonscriptions régionales avec fléchage départemental.",
+   "mesures": [
+    "glucksmann-place-publique-ps-158"
+   ]
+  },
+  {
+   "sujet": "scrutin-legislatives",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Scrutin mixte",
+   "position": "Deux voix par électeur : 350 députés de circonscription et 227 sièges à la proportionnelle nationale.",
+   "mesures": [
+    "mikolajczak-equinoxe-127"
+   ]
+  },
+  {
+   "sujet": "scrutin-legislatives",
+   "candidat": "roussel-pcf",
+   "valeur": "Proportionnelle",
+   "position": "Instaure une proportionnelle réelle donnant à tous les courants une représentation correspondant à leur influence électorale.",
+   "mesures": [
+    "roussel-pcf-067"
+   ]
+  },
+  {
+   "sujet": "scrutin-legislatives",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Proportionnelle",
+   "position": "Proportionnelle intégrale sans prime majoritaire, à partir de circonscriptions régionales.",
+   "mesures": [
+    "tondelier-les-ecologistes-680"
+   ]
+  },
+  {
+   "sujet": "scrutin-legislatives",
+   "candidat": "asselineau-upr",
+   "valeur": "Proportionnelle partielle",
+   "position": "Introduit une proportionnelle partielle aux législatives.",
+   "mesures": [
+    "asselineau-upr-098"
+   ]
+  },
+  {
+   "sujet": "scrutin-legislatives",
+   "candidat": "branco-les-ruches",
+   "valeur": "Trois options soumises à la Constituante",
+   "position": "Trois options : chambre basse de 200 députés à la proportionnelle et 101 en uninominal avec chambre haute tirée au sort, 14 500 agoras de 3 500 citoyens, ou Chambre du peuple à scrutin mixte.",
+   "mesures": [
+    "branco-les-ruches-026"
+   ]
+  },
+  {
+   "sujet": "scrutin-legislatives",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Proportionnelle",
+   "position": "Instaure un scrutin proportionnel pour les législatives.",
+   "mesures": [
+    "markovic-parti-animaliste-569"
+   ]
+  },
+  {
+   "sujet": "scrutin-legislatives",
+   "candidat": "rohou-mei",
+   "valeur": "Proportionnelle",
+   "position": "Élit toutes les assemblées, Parlement compris, à la proportionnelle au seuil de 5 %.",
+   "mesures": [
+    "rohou-mei-064"
+   ]
+  },
+  {
+   "sujet": "scrutin-legislatives",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Proportionnelle avec prime majoritaire",
+   "position": "Députés élus pour cinq ans à la proportionnelle ajustée avec prime à la majorité, en prenant en compte vote blanc et abstention.",
+   "mesures": [
+    "tinland-republique-citoyenne-038"
+   ]
+  },
+  {
+   "sujet": "senat-parlementaires",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Suppression du Sénat",
+   "position": "Fin du Sénat et de la présidence, au profit d'une assemblée unique concentrant pouvoirs législatif et exécutif.",
+   "mesures": [
+    "kazib-revolution-permanente-028",
+    "kazib-revolution-permanente-097"
+   ]
+  },
+  {
+   "sujet": "senat-parlementaires",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Sénat tiré au sort",
+   "position": "Compose le Sénat de représentants tirés au sort parmi les élus locaux, avec parité et équilibre des territoires.",
+   "mesures": [
+    "mikolajczak-equinoxe-129"
+   ]
+  },
+  {
+   "sujet": "senat-parlementaires",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Démocratiser le Sénat",
+   "position": "Démocratise le Sénat pour mieux représenter les territoires sur une base régionale et l'ouvre à l'élection dès 18 ans.",
+   "mesures": [
+    "tondelier-les-ecologistes-671",
+    "tondelier-les-ecologistes-690"
+   ]
+  },
+  {
+   "sujet": "senat-parlementaires",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Réduire le nombre de parlementaires",
+   "position": "Passe de 577 à 500 députés et de 348 à 300 sénateurs.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-438"
+   ]
+  },
+  {
+   "sujet": "senat-parlementaires",
+   "candidat": "asselineau-upr",
+   "valeur": "Réduire le nombre de parlementaires",
+   "position": "Réduit de 35 % le nombre de parlementaires : 500 députés et environ 100 sénateurs, 120 M€ d'économies.",
+   "mesures": [
+    "asselineau-upr-019"
+   ]
+  },
+  {
+   "sujet": "senat-parlementaires",
+   "candidat": "branco-les-ruches",
+   "valeur": "Réorganisation selon trois options",
+   "position": "Trois options soumises à la Constituante, dont une chambre haute absorbant Sénat et CESE avec 200 représentants tirés au sort, ou suppression du Sénat et de l'Assemblée au profit d'agoras.",
+   "mesures": [
+    "branco-les-ruches-026"
+   ]
+  },
+  {
+   "sujet": "senat-parlementaires",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Réduire le nombre de parlementaires",
+   "position": "Un parlementaire par département (500 M€ d'économies), fin du renouvellement par tiers du Sénat, suppression des députés de l'étranger.",
+   "mesures": [
+    "collovati-le-peuple-francais-007",
+    "collovati-le-peuple-francais-010",
+    "collovati-le-peuple-francais-126"
+   ]
+  },
+  {
+   "sujet": "senat-parlementaires",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Suppression du Sénat",
+   "position": "Fermeture immédiate et totale du Sénat.",
+   "mesures": [
+    "tinland-republique-citoyenne-187"
+   ]
+  },
+  {
+   "sujet": "cese-ceser",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Supprimer le CESE et les CESER",
+   "position": "Supprime l'échelon régional, le CESE et les intercommunalités inutiles, pour 10 Md€ d'économies par an au terme de 3 ans.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-040"
+   ]
+  },
+  {
+   "sujet": "cese-ceser",
+   "candidat": "le-pen-rn",
+   "valeur": "Supprimer les CESER",
+   "position": "Supprime les CESER (0,04 Md€) et baisse le train de vie de l'État dont le CESE.",
+   "mesures": [
+    "le-pen-rn-157",
+    "le-pen-rn-153"
+   ]
+  },
+  {
+   "sujet": "cese-ceser",
+   "candidat": "zemmour-reconquete",
+   "valeur": "Supprimer le CESE et les CESER",
+   "position": "Suppression du CESE et des Ceser, 66 M€ par an.",
+   "mesures": [
+    "zemmour-reconquete-013"
+   ]
+  },
+  {
+   "sujet": "cese-ceser",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Supprimer le CESE et les CESER",
+   "position": "Supprime le CESE et les CESER (60 M€).",
+   "mesures": [
+    "collovati-le-peuple-francais-120"
+   ]
+  },
+  {
+   "sujet": "cese-ceser",
+   "candidat": "lassalle-resistons",
+   "valeur": "Redonner un rôle au CESE",
+   "position": "Redonne vie au CESE en incubateur d'idées issues de la recherche et des aspirations citoyennes.",
+   "mesures": [
+    "lassalle-resistons-008"
+   ]
+  },
+  {
+   "sujet": "cese-ceser",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Supprimer le CESE",
+   "position": "Fermeture immédiate du CESE.",
+   "mesures": [
+    "tinland-republique-citoyenne-188"
+   ]
+  },
+  {
+   "sujet": "vote-blanc",
+   "candidat": "melenchon-lfi",
+   "valeur": "Reconnaître le vote blanc",
+   "position": "Reconnaît le vote blanc.",
+   "mesures": [
+    "melenchon-lfi-773"
+   ]
+  },
+  {
+   "sujet": "vote-blanc",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Sièges tirés au sort proportionnels au vote blanc",
+   "position": "Une part des sièges de l'Assemblée proportionnelle aux votes blancs est attribuée à des citoyens tirés au sort (5 % de blancs = 5 % des sièges) ; même principe pour l'assemblée de pays.",
+   "mesures": [
+    "mikolajczak-equinoxe-128",
+    "mikolajczak-equinoxe-142"
+   ]
+  },
+  {
+   "sujet": "vote-blanc",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Sièges tirés au sort proportionnels au vote blanc",
+   "position": "Attribue le taux équivalent de sièges à des citoyens tirés au sort pour les élections territoriales.",
+   "mesures": [
+    "tondelier-les-ecologistes-688"
+   ]
+  },
+  {
+   "sujet": "vote-blanc",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Élection annulée si le vote blanc est majoritaire",
+   "position": "Quand le vote blanc atteint la moitié des votants, l'élection est annulée et rejouée dans les trois mois, le sortant restant en fonction.",
+   "mesures": [
+    "becht-sans-etiquette-270"
+   ]
+  },
+  {
+   "sujet": "vote-blanc",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Élection annulée si le vote blanc est majoritaire",
+   "position": "Si le vote blanc est majoritaire, le scrutin est reporté et les candidats battus ne peuvent pas se représenter.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-435"
+   ]
+  },
+  {
+   "sujet": "vote-blanc",
+   "candidat": "branco-les-ruches",
+   "valeur": "Élection annulée si le vote blanc est majoritaire",
+   "position": "Le vote nul et blanc réduit proportionnellement le financement public et rend caduc le mandat en cas de majorité de vote blanc ; vote obligatoire.",
+   "mesures": [
+    "branco-les-ruches-023"
+   ]
+  },
+  {
+   "sujet": "vote-blanc",
+   "candidat": "lassalle-resistons",
+   "valeur": "Reconnaître le vote blanc",
+   "position": "Reconnaît le vote blanc, distinct de l'abstention, selon sa proposition de loi constitutionnelle.",
+   "mesures": [
+    "lassalle-resistons-004"
+   ]
+  },
+  {
+   "sujet": "vote-blanc",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Reconnaître le vote blanc",
+   "position": "Reconnaît le vote blanc comme suffrage exprimé.",
+   "mesures": [
+    "markovic-parti-animaliste-567"
+   ]
+  },
+  {
+   "sujet": "vote-blanc",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Reconnaître le vote blanc",
+   "position": "Prend en compte le vote blanc et l'abstention dans l'élection des députés.",
+   "mesures": [
+    "tinland-republique-citoyenne-038"
+   ]
+  },
+  {
+   "sujet": "vote-16-ans",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Vote à 16 ans",
+   "position": "Membres de l'assemblée élus au suffrage universel direct dès seize ans.",
+   "mesures": [
+    "kazib-revolution-permanente-098"
+   ]
+  },
+  {
+   "sujet": "vote-16-ans",
+   "candidat": "melenchon-lfi",
+   "valeur": "Vote à 16 ans",
+   "position": "Donne le droit de vote à 16 ans.",
+   "mesures": [
+    "melenchon-lfi-772"
+   ]
+  },
+  {
+   "sujet": "vote-16-ans",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Vote à 16 ans",
+   "position": "Ouvre le droit de vote à 16 ans.",
+   "mesures": [
+    "glucksmann-place-publique-ps-166"
+   ]
+  },
+  {
+   "sujet": "vote-16-ans",
+   "candidat": "ruffin-debout",
+   "valeur": "Vote à 16 ans",
+   "position": "Abaisse le droit de vote à 16 ans pour toutes les élections, avec renforcement de la citoyenneté dans les établissements.",
+   "mesures": [
+    "ruffin-debout-486"
+   ]
+  },
+  {
+   "sujet": "vote-16-ans",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Vote à 16 ans",
+   "position": "Ouvre le droit de vote à 16 ans et transforme l'Enseignement moral et civique en Enseignement civique, professionnel et politique.",
+   "mesures": [
+    "tondelier-les-ecologistes-505"
+   ]
+  },
+  {
+   "sujet": "vote-etrangers",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Vote à toutes les élections",
+   "position": "Droit de vote à toutes les élections pour toutes et tous les immigrés.",
+   "mesures": [
+    "kazib-revolution-permanente-087"
+   ]
+  },
+  {
+   "sujet": "vote-etrangers",
+   "candidat": "melenchon-lfi",
+   "valeur": "Vote aux élections locales",
+   "position": "Institue le droit de vote des étrangers aux élections locales.",
+   "mesures": [
+    "melenchon-lfi-463"
+   ]
+  },
+  {
+   "sujet": "vote-etrangers",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Vote aux élections locales",
+   "position": "Ouvre le droit de vote aux étrangers extra-communautaires aux élections locales.",
+   "mesures": [
+    "glucksmann-place-publique-ps-167"
+   ]
+  },
+  {
+   "sujet": "vote-etrangers",
+   "candidat": "roussel-pcf",
+   "valeur": "Vote aux élections locales",
+   "position": "Accorde droit de vote et d'éligibilité aux étrangers extracommunautaires aux élections locales.",
+   "mesures": [
+    "roussel-pcf-087"
+   ]
+  },
+  {
+   "sujet": "vote-etrangers",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Vote aux élections locales",
+   "position": "Étend le droit de vote aux étrangers extra-communautaires aux élections locales après cinq années de résidence.",
+   "mesures": [
+    "tondelier-les-ecologistes-691"
+   ]
+  },
+  {
+   "sujet": "vote-etrangers",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Vote réservé aux nationaux",
+   "position": "Limite le droit de vote aux personnes de nationalité française.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-394"
+   ]
+  },
+  {
+   "sujet": "vote-etrangers",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Vote à toutes les élections",
+   "position": "Après cinq ans de résidence permanente (casier vierge, aucune enquête en cours), droit de vote aux élections locales, européennes et nationales ; éligibilité aux législatives et fonctions exécutives réservée aux Français.",
+   "mesures": [
+    "tinland-republique-citoyenne-069",
+    "tinland-republique-citoyenne-070"
+   ]
+  },
+  {
+   "sujet": "vote-obligatoire",
+   "candidat": "melenchon-lfi",
+   "valeur": "Vote obligatoire",
+   "position": "Met en place le vote obligatoire et un seuil de votes exprimés pour valider une élection.",
+   "mesures": [
+    "melenchon-lfi-774",
+    "melenchon-lfi-775"
+   ]
+  },
+  {
+   "sujet": "vote-obligatoire",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Incitation à voter",
+   "position": "Conditionne l'activation de la carte Vitale à la participation au vote.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-434"
+   ]
+  },
+  {
+   "sujet": "vote-obligatoire",
+   "candidat": "branco-les-ruches",
+   "valeur": "Vote obligatoire",
+   "position": "Instaure le vote obligatoire et prend en compte le vote nul et blanc.",
+   "mesures": [
+    "branco-les-ruches-023"
+   ]
+  },
+  {
+   "sujet": "inscription-listes",
+   "candidat": "melenchon-lfi",
+   "valeur": "Inscription automatique",
+   "position": "Moratoire sur les radiations des listes électorales et inscription automatique.",
+   "mesures": [
+    "melenchon-lfi-788"
+   ]
+  },
+  {
+   "sujet": "inscription-listes",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Inscription automatique",
+   "position": "Généralise l'inscription automatique sur les listes électorales.",
+   "mesures": [
+    "glucksmann-place-publique-ps-168"
+   ]
+  },
+  {
+   "sujet": "inscription-listes",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Inscription automatique",
+   "position": "Généralise l'inscription automatique et garantit l'inscription de tous, y compris les gens du voyage via les aires d'accueil.",
+   "mesures": [
+    "tondelier-les-ecologistes-689"
+   ]
+  },
+  {
+   "sujet": "inscription-listes",
+   "candidat": "branco-les-ruches",
+   "valeur": "Inscription automatique",
+   "position": "Congé républicain de six mois deux fois par carrière et inscription automatique sur les listes pour faciliter l'accès aux charges électives.",
+   "mesures": [
+    "branco-les-ruches-021"
+   ]
+  },
+  {
+   "sujet": "modalites-scrutin",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Accessibilité des scrutins",
+   "position": "Rend accessibles tous les processus démocratiques (bureaux de vote, sites, documents électoraux).",
+   "mesures": [
+    "glucksmann-place-publique-ps-216"
+   ]
+  },
+  {
+   "sujet": "modalites-scrutin",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Jugement majoritaire à la présidentielle",
+   "position": "Élit le président au jugement majoritaire (mentions de « à rejeter » à « excellent ») et l'assemblée de pays à la proportionnelle sur liste paritaire.",
+   "mesures": [
+    "mikolajczak-equinoxe-123",
+    "mikolajczak-equinoxe-142"
+   ]
+  },
+  {
+   "sujet": "modalites-scrutin",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Proportionnelle aux scrutins locaux",
+   "position": "Proportionnelle au scrutin départemental, prime majoritaire municipale abaissée à 25 %, bureaux de vote dans les prisons.",
+   "mesures": [
+    "tondelier-les-ecologistes-681",
+    "tondelier-les-ecologistes-731"
+   ]
+  },
+  {
+   "sujet": "modalites-scrutin",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Faciliter le vote des Français de l'étranger",
+   "position": "Augmente le nombre de bureaux de vote à l'étranger et révise le scrutin électronique avec garanties de sécurité et de transparence.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-224",
+    "dupont-aignan-debout-la-france-225"
+   ]
+  },
+  {
+   "sujet": "modalites-scrutin",
+   "candidat": "asselineau-upr",
+   "valeur": "Interdire les machines à voter",
+   "position": "Interdit les machines à voter et tout logiciel étranger dans la centralisation des résultats, dès le début du mandat.",
+   "mesures": [
+    "asselineau-upr-101"
+   ]
+  },
+  {
+   "sujet": "modalites-scrutin",
+   "candidat": "branco-les-ruches",
+   "valeur": "Tirage au sort et transparence numérique",
+   "position": "Tirage au sort dans les communes de moins de 1000 habitants sans liste ou avec une seule liste, retour du panachage, fin de la parité ; transparence des procédures électorales par chaîne de blocs.",
+   "mesures": [
+    "branco-les-ruches-032",
+    "branco-les-ruches-033"
+   ]
+  },
+  {
+   "sujet": "modalites-scrutin",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Règles harmonisées aux européennes",
+   "position": "Harmonise les règles électorales européennes, supprime le seuil électoral pour une proportionnelle intégrale et instaure le bulletin unique.",
+   "mesures": [
+    "markovic-parti-animaliste-399",
+    "markovic-parti-animaliste-400",
+    "markovic-parti-animaliste-402"
+   ]
+  },
+  {
+   "sujet": "modalites-scrutin",
+   "candidat": "rohou-mei",
+   "valeur": "Proportionnelle aux assemblées, majoritaire aux exécutifs",
+   "position": "Assemblées élues à la proportionnelle au seuil de 5 % ; exécutifs (maire, présidents de département et région, Président) au scrutin direct majoritaire à deux tours.",
+   "mesures": [
+    "rohou-mei-064",
+    "rohou-mei-065"
+   ]
+  },
+  {
+   "sujet": "modalites-scrutin",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Bulletin unique",
+   "position": "Met en place le bulletin unique pour toutes les élections sur le sol français.",
+   "mesures": [
+    "tinland-republique-citoyenne-198"
+   ]
+  },
+  {
+   "sujet": "parrainages-campagne",
+   "candidat": "melenchon-lfi",
+   "valeur": "Parrainages citoyens",
+   "position": "Remplace les 500 parrainages d'élus par des parrainages citoyens et interdit la sous-traitance de la propagande électorale à des entreprises privées.",
+   "mesures": [
+    "melenchon-lfi-776",
+    "melenchon-lfi-777"
+   ]
+  },
+  {
+   "sujet": "parrainages-campagne",
+   "candidat": "branco-les-ruches",
+   "valeur": "Parrainages citoyens",
+   "position": "50 000 parrainages citoyens avec quotas territoriaux et soutien de 150 maires, délais allongés, campagne rallongée avec égalité de temps de parole sur six mois.",
+   "mesures": [
+    "branco-les-ruches-035",
+    "branco-les-ruches-036",
+    "branco-les-ruches-037"
+   ]
+  },
+  {
+   "sujet": "financement-politique",
+   "candidat": "melenchon-lfi",
+   "valeur": "Abaisser le plafond des dons",
+   "position": "Réforme le financement de la vie politique et abaisse le plafond des dons individuels aux partis.",
+   "mesures": [
+    "melenchon-lfi-798"
+   ]
+  },
+  {
+   "sujet": "financement-politique",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Bon pour la démocratie",
+   "position": "Crée un « bon pour la démocratie » : chaque citoyen flèche une part du financement public vers le parti de son choix lors de sa déclaration d'impôts.",
+   "mesures": [
+    "glucksmann-place-publique-ps-165"
+   ]
+  },
+  {
+   "sujet": "financement-politique",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Bon pour la démocratie",
+   "position": "Remplace la déduction fiscale des dons par un bon public distribué par chaque citoyen, limite les espèces et étend les pouvoirs de la CNCCFP.",
+   "mesures": [
+    "tondelier-les-ecologistes-686",
+    "tondelier-les-ecologistes-685"
+   ]
+  },
+  {
+   "sujet": "financement-politique",
+   "candidat": "asselineau-upr",
+   "valeur": "Supprimer le financement public",
+   "position": "Abolit les financements publics aux partis, qui vivraient d'adhésions et cotisations (70 M€ d'économies).",
+   "mesures": [
+    "asselineau-upr-021"
+   ]
+  },
+  {
+   "sujet": "financement-politique",
+   "candidat": "branco-les-ruches",
+   "valeur": "Banque publique du financement politique",
+   "position": "Crée une banque publique du financement de la vie politique sur le modèle Lessig.",
+   "mesures": [
+    "branco-les-ruches-022"
+   ]
+  },
+  {
+   "sujet": "financement-politique",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Remboursement dès 2 % aux européennes",
+   "position": "Abaisse à 2 % le seuil de remboursement des frais de campagne pour les européennes.",
+   "mesures": [
+    "markovic-parti-animaliste-401"
+   ]
+  },
+  {
+   "sujet": "financement-politique",
+   "candidat": "mlekuz-trajectoire",
+   "valeur": "Interdire l'argent privé pour la constituante",
+   "position": "Interdit tout argent privé, sponsoring d'entreprise ou de philanthrope pour financer l'assemblée constituante.",
+   "mesures": [
+    "mlekuz-trajectoire-055"
+   ]
+  },
+  {
+   "sujet": "financement-politique",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Supprimer le financement public",
+   "position": "Interdit toute forme de financement des partis par l'État.",
+   "mesures": [
+    "tinland-republique-citoyenne-195"
+   ]
+  },
+  {
+   "sujet": "probite",
+   "candidat": "melenchon-lfi",
+   "valeur": "Inéligibilité des condamnés",
+   "position": "Fait appliquer la loi rendant inéligible toute personne condamnée pour corruption et lance un plan national de lutte contre la corruption.",
+   "mesures": [
+    "melenchon-lfi-793"
+   ]
+  },
+  {
+   "sujet": "probite",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Renforcer le contrôle de la probité",
+   "position": "Agit contre le pantouflage, renforce transparence et moyens des organismes anticorruption, crée un observatoire de l'intégrité publique.",
+   "mesures": [
+    "glucksmann-place-publique-ps-180",
+    "glucksmann-place-publique-ps-181",
+    "glucksmann-place-publique-ps-182"
+   ]
+  },
+  {
+   "sujet": "probite",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Inéligibilité des condamnés",
+   "position": "Sanctionne lourdement, notamment par l'inéligibilité définitive, les atteintes graves à la probité ; renforce la HATVP et crée des juridictions spécialisées.",
+   "mesures": [
+    "mikolajczak-equinoxe-154",
+    "mikolajczak-equinoxe-151",
+    "mikolajczak-equinoxe-155"
+   ]
+  },
+  {
+   "sujet": "probite",
+   "candidat": "ruffin-debout",
+   "valeur": "Casier judiciaire vierge exigé",
+   "position": "Exige un casier vierge, des impôts à jour et l'absence de conflit d'intérêts des candidats et ministres ; gestion des actifs par un tiers indépendant ; fusion des organes dans une Haute Autorité à la Probité dotée de pouvoirs d'enquête et de sanction.",
+   "mesures": [
+    "ruffin-debout-027",
+    "ruffin-debout-028",
+    "ruffin-debout-032",
+    "ruffin-debout-035",
+    "ruffin-debout-036",
+    "ruffin-debout-037"
+   ]
+  },
+  {
+   "sujet": "probite",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Inéligibilité des condamnés",
+   "position": "Inéligibilité à vie et démission pour les élus condamnés pour détournement ou corruption ; moyens accrus pour HATVP et AFA, registre des déports, soutien aux associations anticorruption.",
+   "mesures": [
+    "tondelier-les-ecologistes-798",
+    "tondelier-les-ecologistes-799",
+    "tondelier-les-ecologistes-800",
+    "tondelier-les-ecologistes-659"
+   ]
+  },
+  {
+   "sujet": "probite",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Casier judiciaire vierge exigé",
+   "position": "Casier judiciaire vierge obligatoire pour tous les élus.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-437"
+   ]
+  },
+  {
+   "sujet": "probite",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Inéligibilité des condamnés",
+   "position": "Inéligibilité à vie et interdiction de toute charge publique pour les élus définitivement condamnés pour corruption ; lutte contre les conflits d'intérêts.",
+   "mesures": [
+    "philippot-les-patriotes-003",
+    "philippot-les-patriotes-004"
+   ]
+  },
+  {
+   "sujet": "probite",
+   "candidat": "asselineau-upr",
+   "valeur": "Renforcer le contrôle de la probité",
+   "position": "Crée une Commission de contrôle des conflits d'intérêts des élus et hauts fonctionnaires, dotée de pouvoir d'injonction, dès le début du mandat.",
+   "mesures": [
+    "asselineau-upr-103"
+   ]
+  },
+  {
+   "sujet": "probite",
+   "candidat": "branco-les-ruches",
+   "valeur": "Renforcer le contrôle de la probité",
+   "position": "Publie rétroactivement les avis de la HATVP, refondée avec des citoyens tirés au sort, et adopte une loi de transparence financière sur le patrimoine des élus.",
+   "mesures": [
+    "branco-les-ruches-108",
+    "branco-les-ruches-732"
+   ]
+  },
+  {
+   "sujet": "probite",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Renforcer le contrôle de la probité",
+   "position": "Garantit la transparence de la vie politique pour réduire les coûts et risques de corruption, en s'inspirant de bonnes pratiques étrangères.",
+   "mesures": [
+    "egger-solution-democratique-020"
+   ]
+  },
+  {
+   "sujet": "probite",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Protéger les lanceurs d'alerte",
+   "position": "Porte le renforcement de la protection des lanceurs d'alerte et un organe indépendant remplaçant le comité sur la conduite des députés européens.",
+   "mesures": [
+    "markovic-parti-animaliste-376",
+    "markovic-parti-animaliste-394"
+   ]
+  },
+  {
+   "sujet": "probite",
+   "candidat": "mlekuz-trajectoire",
+   "valeur": "Contrôle HATVP des constituants",
+   "position": "La HATVP contrôle l'absence d'enrichissement personnel lié à la corruption chez les constituants tirés au sort, qui sont formés à repérer les tentatives d'influence.",
+   "mesures": [
+    "mlekuz-trajectoire-051"
+   ]
+  },
+  {
+   "sujet": "probite",
+   "candidat": "polony-nous-sommes-la-france",
+   "valeur": "Renforcer le contrôle de la probité",
+   "position": "Ouvre un chantier majeur contre la corruption et les conflits d'intérêts et protège les lanceurs d'alerte.",
+   "mesures": [
+    "polony-nous-sommes-la-france-009",
+    "polony-nous-sommes-la-france-010"
+   ]
+  },
+  {
+   "sujet": "probite",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Inéligibilité des condamnés",
+   "position": "Interdit à vie, avec effet rétroactif, à toute personne politique condamnée de se représenter, et interdit tout conflit d'intérêt dans les institutions.",
+   "mesures": [
+    "tinland-republique-citoyenne-190",
+    "tinland-republique-citoyenne-036"
+   ]
+  },
+  {
+   "sujet": "lobbying",
+   "candidat": "melenchon-lfi",
+   "valeur": "Encadrer le lobbying",
+   "position": "Transparence des agendas du gouvernement et des bureaux des chambres, interdiction d'entrée des lobbyistes au Parlement et des cadeaux.",
+   "mesures": [
+    "melenchon-lfi-792"
+   ]
+  },
+  {
+   "sujet": "lobbying",
+   "candidat": "batho-generation-ecologie",
+   "valeur": "Encadrer le lobbying",
+   "position": "Soumet au Parlement une loi de séparation des lobbies et de l'État.",
+   "mesures": [
+    "batho-generation-ecologie-023"
+   ]
+  },
+  {
+   "sujet": "lobbying",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Encadrer le lobbying",
+   "position": "Crée un observatoire de l'intégrité publique pour garantir la transparence et prévenir la capture privée de la décision publique.",
+   "mesures": [
+    "glucksmann-place-publique-ps-182"
+   ]
+  },
+  {
+   "sujet": "lobbying",
+   "candidat": "ruffin-debout",
+   "valeur": "Encadrer le lobbying",
+   "position": "Empreinte de décision publique sur chaque texte, registre simplifié et étendu, interdiction des cadeaux et du passage direct lobby-État, cahier des visiteurs du soir, plafond de dépenses des lobbies et consultation publique par défaut.",
+   "mesures": [
+    "ruffin-debout-047",
+    "ruffin-debout-048",
+    "ruffin-debout-049",
+    "ruffin-debout-050",
+    "ruffin-debout-051",
+    "ruffin-debout-052",
+    "ruffin-debout-053",
+    "ruffin-debout-054",
+    "ruffin-debout-055",
+    "ruffin-debout-056",
+    "ruffin-debout-057",
+    "ruffin-debout-058",
+    "ruffin-debout-059"
+   ]
+  },
+  {
+   "sujet": "lobbying",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Encadrer le lobbying",
+   "position": "Protège la démocratie européenne de l'influence des entreprises fossiles en limitant au strict minimum les contacts, sur le modèle de la convention-cadre de l'OMS sur le tabac.",
+   "mesures": [
+    "tondelier-les-ecologistes-823"
+   ]
+  },
+  {
+   "sujet": "lobbying",
+   "candidat": "branco-les-ruches",
+   "valeur": "Encadrer le lobbying",
+   "position": "Transparence intégrale des agendas ministériels, des membres du gouvernement et des élus, et des patrimoines des hauts fonctionnaires.",
+   "mesures": [
+    "branco-les-ruches-072"
+   ]
+  },
+  {
+   "sujet": "lobbying",
+   "candidat": "lalanne-france-libre",
+   "valeur": "Encadrer le lobbying",
+   "position": "Blocage des lobbys et des soumissions aux intérêts étrangers et multinationales.",
+   "mesures": [
+    "lalanne-france-libre-013"
+   ]
+  },
+  {
+   "sujet": "lobbying",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Encadrer le lobbying",
+   "position": "Au niveau européen : commission d'enquête sur le lobbying, open data des rencontres, interdiction des cadeaux, indépendance vis-à-vis des lobbys ; déclaration de liens d'intérêt des chercheurs avec l'agroalimentaire.",
+   "mesures": [
+    "markovic-parti-animaliste-390",
+    "markovic-parti-animaliste-391",
+    "markovic-parti-animaliste-392",
+    "markovic-parti-animaliste-393",
+    "markovic-parti-animaliste-211"
+   ]
+  },
+  {
+   "sujet": "lobbying",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Encadrer le lobbying",
+   "position": "Met fin à la pression des lobbyistes au sein du gouvernement et aux lobbies de l'industrie chimique, notamment auprès de l'EFSA.",
+   "mesures": [
+    "tinland-republique-citoyenne-075",
+    "tinland-republique-citoyenne-340"
+   ]
+  },
+  {
+   "sujet": "pantouflage",
+   "candidat": "melenchon-lfi",
+   "valeur": "Interdire le pantouflage",
+   "position": "Un haut fonctionnaire qui part dans le privé démissionne et rembourse sa formation s'il a servi moins de dix ans ; interdiction de dix ans d'exercer dans le privé dans le même secteur.",
+   "mesures": [
+    "melenchon-lfi-794",
+    "melenchon-lfi-795"
+   ]
+  },
+  {
+   "sujet": "pantouflage",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Encadrer le pantouflage",
+   "position": "Agit contre le pantouflage et renforce la transparence.",
+   "mesures": [
+    "glucksmann-place-publique-ps-180"
+   ]
+  },
+  {
+   "sujet": "pantouflage",
+   "candidat": "ruffin-debout",
+   "valeur": "Encadrer le pantouflage",
+   "position": "Refroidissement de dix ans pour les ministres sortants, contrôle de la Haute Autorité à la Probité pour les reconversions, droit de regard étendu à 5 ans, interdiction du rétro-pantouflage et du passage direct lobby-État.",
+   "mesures": [
+    "ruffin-debout-036",
+    "ruffin-debout-038",
+    "ruffin-debout-039",
+    "ruffin-debout-040",
+    "ruffin-debout-041",
+    "ruffin-debout-057"
+   ]
+  },
+  {
+   "sujet": "pantouflage",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Encadrer le pantouflage",
+   "position": "Meilleur contrôle des mobilités public-privé, registre public des déports, prise illégale d'intérêt durcie, exigences éthiques accrues pour pantouflage et rétro-pantouflage.",
+   "mesures": [
+    "tondelier-les-ecologistes-800",
+    "tondelier-les-ecologistes-807"
+   ]
+  },
+  {
+   "sujet": "pantouflage",
+   "candidat": "branco-les-ruches",
+   "valeur": "Interdire le pantouflage",
+   "position": "Interdit tout pantouflage (exception sous double contrôle parlementaire et pénal), impose démission préalable des hauts fonctionnaires candidats et cinq ans de carence aux élus pour accéder à la haute fonction publique.",
+   "mesures": [
+    "branco-les-ruches-728",
+    "branco-les-ruches-106",
+    "branco-les-ruches-107"
+   ]
+  },
+  {
+   "sujet": "pantouflage",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Encadrer le pantouflage",
+   "position": "Instaure un délai de carence pour le passage d'un secteur public de l'UE au privé.",
+   "mesures": [
+    "markovic-parti-animaliste-395"
+   ]
+  },
+  {
+   "sujet": "pantouflage",
+   "candidat": "polony-nous-sommes-la-france",
+   "valeur": "Encadrer le pantouflage",
+   "position": "Encadre strictement les passages entre fonctions publiques stratégiques et intérêts privés (cabinets, haute administration, banques, multinationales).",
+   "mesures": [
+    "polony-nous-sommes-la-france-011"
+   ]
+  },
+  {
+   "sujet": "cumul-mandats",
+   "candidat": "melenchon-lfi",
+   "valeur": "Non-cumul effectif",
+   "position": "Rend effectif le non-cumul des mandats et des indemnités, y compris dans le temps.",
+   "mesures": [
+    "melenchon-lfi-785"
+   ]
+  },
+  {
+   "sujet": "cumul-mandats",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Limiter à deux mandats",
+   "position": "Limite à deux mandats pour une même fonction, sauf maires des petites communes.",
+   "mesures": [
+    "mikolajczak-equinoxe-152"
+   ]
+  },
+  {
+   "sujet": "cumul-mandats",
+   "candidat": "ruffin-debout",
+   "valeur": "Fin du cumul ministre-exécutif local",
+   "position": "Met fin au cumul des fonctions ministérielles avec des responsabilités exécutives locales.",
+   "mesures": [
+    "ruffin-debout-033"
+   ]
+  },
+  {
+   "sujet": "cumul-mandats",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Limiter à trois mandats",
+   "position": "Limite le cumul dans le temps à trois mandats par type de mandat.",
+   "mesures": [
+    "tondelier-les-ecologistes-687"
+   ]
+  },
+  {
+   "sujet": "cumul-mandats",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Supprimer le cumul de rémunération",
+   "position": "Supprime le cumul de rémunération des élus.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-442"
+   ]
+  },
+  {
+   "sujet": "cumul-mandats",
+   "candidat": "branco-les-ruches",
+   "valeur": "Supprimer le cumul de rémunération",
+   "position": "Interdit le cumul emploi-indemnité d'élu à fonctions exécutives dans les collectivités de plus de 25 000 habitants.",
+   "mesures": [
+    "branco-les-ruches-723"
+   ]
+  },
+  {
+   "sujet": "cumul-mandats",
+   "candidat": "lassalle-resistons",
+   "valeur": "Rétablir le cumul député-maire",
+   "position": "Rétablit les mandats de député-maire et sénateur-maire pour renouer le lien entre territoires et représentation nationale.",
+   "mesures": [
+    "lassalle-resistons-080"
+   ]
+  },
+  {
+   "sujet": "cumul-mandats",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Limiter à deux mandats",
+   "position": "Interdit immédiatement le cumul des mandats électifs et limite tous les mandats à deux consécutifs dans le même échelon.",
+   "mesures": [
+    "tinland-republique-citoyenne-037",
+    "tinland-republique-citoyenne-041"
+   ]
+  },
+  {
+   "sujet": "statut-elus",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Aligner le salaire des élus sur celui des Français",
+   "position": "Élus de l'assemblée plafonnés au salaire médian.",
+   "mesures": [
+    "kazib-revolution-permanente-099"
+   ]
+  },
+  {
+   "sujet": "statut-elus",
+   "candidat": "melenchon-lfi",
+   "valeur": "Améliorer le statut des élus",
+   "position": "Protection sociale, retraite, formation continue et protection contre les violences pour les élus locaux ; droit à la formation en sortie de mandat ; indemnités fondées sur le temps de travail réel et les responsabilités.",
+   "mesures": [
+    "melenchon-lfi-1117",
+    "melenchon-lfi-786",
+    "melenchon-lfi-864"
+   ]
+  },
+  {
+   "sujet": "statut-elus",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Adapter les institutions aux élus handicapés",
+   "position": "Adapte les institutions aux élus en situation de handicap et intègre les personnes concernées à l'élaboration des politiques.",
+   "mesures": [
+    "glucksmann-place-publique-ps-217"
+   ]
+  },
+  {
+   "sujet": "statut-elus",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Représentation des personnes handicapées",
+   "position": "Représentation effective des personnes handicapées, voix délibérative dans les instances concernées et obstacles à leur candidature levés.",
+   "mesures": [
+    "tondelier-les-ecologistes-589"
+   ]
+  },
+  {
+   "sujet": "statut-elus",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Statut de l'élu et baisse des indemnités",
+   "position": "Statut de l'élu (formation, retour à l'emploi, retraite), meilleur statut des maires, indemnités des parlementaires réduites de 25 %, rémunération selon la présence, fin du cumul de rémunération.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-104",
+    "dupont-aignan-debout-la-france-439",
+    "dupont-aignan-debout-la-france-440",
+    "dupont-aignan-debout-la-france-441",
+    "dupont-aignan-debout-la-france-442"
+   ]
+  },
+  {
+   "sujet": "statut-elus",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Réduire les avantages des parlementaires",
+   "position": "Réduit les régimes spéciaux des élus de la République.",
+   "mesures": [
+    "philippot-les-patriotes-094"
+   ]
+  },
+  {
+   "sujet": "statut-elus",
+   "candidat": "branco-les-ruches",
+   "valeur": "Faciliter l'accès aux charges électives",
+   "position": "Congé républicain de six mois, deux fois par carrière, hors grands corps de l'État.",
+   "mesures": [
+    "branco-les-ruches-021"
+   ]
+  },
+  {
+   "sujet": "statut-elus",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Réduire les avantages des parlementaires",
+   "position": "Réduit les indemnités des parlementaires et supprime les avantages de retraite des députés et sénateurs.",
+   "mesures": [
+    "collovati-le-peuple-francais-008",
+    "collovati-le-peuple-francais-105"
+   ]
+  },
+  {
+   "sujet": "statut-elus",
+   "candidat": "lalanne-france-libre",
+   "valeur": "Aligner le salaire des élus sur celui des Français",
+   "position": "Aligne le salaire de tous les élus sur le salaire moyen des Français.",
+   "mesures": [
+    "lalanne-france-libre-019"
+   ]
+  },
+  {
+   "sujet": "statut-elus",
+   "candidat": "lassalle-resistons",
+   "valeur": "Réduire les avantages des parlementaires",
+   "position": "Aligne les régimes sociaux des parlementaires sur le droit commun.",
+   "mesures": [
+    "lassalle-resistons-006"
+   ]
+  },
+  {
+   "sujet": "statut-elus",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Réduire les avantages des parlementaires",
+   "position": "Met fin aux retraites dorées des anciens présidents, ministres, députés et sénateurs, plafonnées à 3 768 € nets par mois, à effet immédiat et rétroactif.",
+   "mesures": [
+    "tinland-republique-citoyenne-189"
+   ]
+  },
+  {
+   "sujet": "avantages-sommet",
+   "candidat": "ruffin-debout",
+   "valeur": "Supprimer les avantages des anciens dirigeants",
+   "position": "Met fin aux avantages personnels des présidents et ministres, supprime la rente post-mandat, aligne leur salaire sur l'échelle des salaires et économise 20 M€ sur le budget de l'Élysée.",
+   "mesures": [
+    "ruffin-debout-023",
+    "ruffin-debout-024",
+    "ruffin-debout-025",
+    "ruffin-debout-026"
+   ]
+  },
+  {
+   "sujet": "avantages-sommet",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Supprimer les avantages des anciens dirigeants",
+   "position": "Supprime les privilèges et avantages indus des anciens présidents et autres élus.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-436"
+   ]
+  },
+  {
+   "sujet": "avantages-sommet",
+   "candidat": "le-pen-rn",
+   "valeur": "Baisser le train de vie de l'État",
+   "position": "Baisse le train de vie de l'État (Élysée, AN, Sénat, CESE), 0,513 Md€ en 2026.",
+   "mesures": [
+    "le-pen-rn-153"
+   ]
+  },
+  {
+   "sujet": "avantages-sommet",
+   "candidat": "asselineau-upr",
+   "valeur": "Baisser le train de vie de l'État",
+   "position": "Réduit de 30 % les frais de fonctionnement et de déplacement du président et du gouvernement (42 M€ d'économies).",
+   "mesures": [
+    "asselineau-upr-022"
+   ]
+  },
+  {
+   "sujet": "avantages-sommet",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Mandat présidentiel non rémunéré",
+   "position": "Ne perçoit aucune rémunération pour le mandat présidentiel, vécu comme une mission de redressement.",
+   "mesures": [
+    "collovati-le-peuple-francais-006"
+   ]
+  },
+  {
+   "sujet": "avantages-sommet",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Supprimer les avantages des anciens dirigeants",
+   "position": "Abolit totalement les avantages accordés aux anciens présidents (6 M€ par an) et plafonne les retraites des anciens dirigeants à 3 768 € nets par mois.",
+   "mesures": [
+    "tinland-republique-citoyenne-194",
+    "tinland-republique-citoyenne-189"
+   ]
+  },
+  {
+   "sujet": "responsabilite-penale",
+   "candidat": "ruffin-debout",
+   "valeur": "Supprimer la CJR",
+   "position": "Supprime la CJR, met fin à l'inviolabilité du Président et au privilège de juridiction des ministres ; un ministre mis en examen quitte le Gouvernement.",
+   "mesures": [
+    "ruffin-debout-029",
+    "ruffin-debout-030",
+    "ruffin-debout-031"
+   ]
+  },
+  {
+   "sujet": "responsabilite-penale",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Supprimer la CJR",
+   "position": "Supprime la Cour de justice de la République.",
+   "mesures": [
+    "tondelier-les-ecologistes-663"
+   ]
+  },
+  {
+   "sujet": "responsabilite-penale",
+   "candidat": "branco-les-ruches",
+   "valeur": "Transformer la CJR en haute cour populaire",
+   "position": "Transforme la CJR en haute cour sous l'autorité d'un Tribunal populaire et d'un Comité de clémence de droit spécial pour dix ans, jury tiré au sort.",
+   "mesures": [
+    "branco-les-ruches-112",
+    "branco-les-ruches-045"
+   ]
+  },
+  {
+   "sujet": "responsabilite-penale",
+   "candidat": "lassalle-resistons",
+   "valeur": "Supprimer la CJR",
+   "position": "Abolit la CJR et place les ministres sous le coup de la justice ordinaire.",
+   "mesures": [
+    "lassalle-resistons-010"
+   ]
+  },
+  {
+   "sujet": "conseil-constitutionnel",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Réformer le Conseil constitutionnel",
+   "position": "Réforme le Conseil pour renforcer son impartialité et ses moyens.",
+   "mesures": [
+    "glucksmann-place-publique-ps-161"
+   ]
+  },
+  {
+   "sujet": "conseil-constitutionnel",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Cour constitutionnelle",
+   "position": "Transforme le Conseil en Cour constitutionnelle, membres approuvés à majorité qualifiée des commissions parlementaires, fin de la nomination de droit des anciens présidents, déclarations d'intérêts et opinions dissidentes.",
+   "mesures": [
+    "tondelier-les-ecologistes-666"
+   ]
+  },
+  {
+   "sujet": "conseil-constitutionnel",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Dernier mot au peuple face à la censure",
+   "position": "Donne le dernier mot au peuple quand une loi est censurée (Congrès, trois cinquièmes) et charge le Conseil de vérifier que les institutions européennes respectent leurs limites.",
+   "mesures": [
+    "retailleau-les-republicains-075",
+    "retailleau-les-republicains-496"
+   ]
+  },
+  {
+   "sujet": "conseil-constitutionnel",
+   "candidat": "asselineau-upr",
+   "valeur": "Cour constitutionnelle",
+   "position": "Remplace le Conseil par une Cour constitutionnelle de professionnels, élus par les parlementaires pour 12 ans non renouvelables.",
+   "mesures": [
+    "asselineau-upr-097"
+   ]
+  },
+  {
+   "sujet": "conseil-constitutionnel",
+   "candidat": "branco-les-ruches",
+   "valeur": "Fusion en Cour des peuples",
+   "position": "Fusionne Conseil constitutionnel, Cour de cassation et Conseil d'État en une Cour des peuples, abroge le contrôle a priori, maintient le contrôle par exception, cassation populaire sur quorum.",
+   "mesures": [
+    "branco-les-ruches-008"
+   ]
+  },
+  {
+   "sujet": "conseil-constitutionnel",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Mise en sommeil",
+   "position": "Met en sommeil le Conseil d'État, le Conseil constitutionnel et les traités européens et internationaux concernés par les retours, condition préalable aux départs d'étrangers.",
+   "mesures": [
+    "collovati-le-peuple-francais-030"
+   ]
+  },
+  {
+   "sujet": "conseil-constitutionnel",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Réformer le Conseil constitutionnel",
+   "position": "Nomme les membres de manière transparente, chaque candidat devant être approuvé par trois cinquièmes des suffrages exprimés dans les commissions compétentes des deux assemblées.",
+   "mesures": [
+    "egger-solution-democratique-009"
+   ]
+  },
+  {
+   "sujet": "conseil-constitutionnel",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Cinq députés tirés au sort",
+   "position": "Compose le Conseil de cinq députés tirés au sort parmi les cinq courants principaux, pour un an à plein temps ; saisine par tout citoyen.",
+   "mesures": [
+    "tinland-republique-citoyenne-040",
+    "tinland-republique-citoyenne-042"
+   ]
+  },
+  {
+   "sujet": "justice-independance",
+   "candidat": "melenchon-lfi",
+   "valeur": "Indépendance de la justice",
+   "position": "Interdit les remontées d'information individuelles de la justice vers l'exécutif, sauf intervention directe en matière d'ordre public (ex. terrorisme).",
+   "mesures": [
+    "melenchon-lfi-847"
+   ]
+  },
+  {
+   "sujet": "justice-independance",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Indépendance de la justice",
+   "position": "Rend les magistrats du parquet complètement indépendants du ministère de la Justice.",
+   "mesures": [
+    "mikolajczak-equinoxe-153"
+   ]
+  },
+  {
+   "sujet": "justice-independance",
+   "candidat": "roussel-pcf",
+   "valeur": "Indépendance de la justice",
+   "position": "Garantit l'indépendance de la justice.",
+   "mesures": [
+    "roussel-pcf-035"
+   ]
+  },
+  {
+   "sujet": "justice-independance",
+   "candidat": "ruffin-debout",
+   "valeur": "Indépendance de la justice",
+   "position": "Abroge le pouvoir de nomination des magistrats du parquet par le Gouvernement ; le garde des Sceaux garde les grandes orientations de politique pénale.",
+   "mesures": [
+    "ruffin-debout-060"
+   ]
+  },
+  {
+   "sujet": "justice-independance",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Indépendance de la justice",
+   "position": "Aligne le parquet sur le siège (nomination, avancement, discipline, avis conforme du CSM) et réforme le Conseil d'État et la nomination des juges administratifs.",
+   "mesures": [
+    "tondelier-les-ecologistes-664",
+    "tondelier-les-ecologistes-665"
+   ]
+  },
+  {
+   "sujet": "justice-independance",
+   "candidat": "philippe-horizons",
+   "valeur": "Rétablir l'autorité du garde des Sceaux",
+   "position": "Abroge la loi Taubira de 2013 pour permettre au garde des Sceaux d'adresser des instructions individuelles écrites et versées au dossier.",
+   "mesures": [
+    "philippe-horizons-034"
+   ]
+  },
+  {
+   "sujet": "justice-independance",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Réformer le CSM",
+   "position": "Transforme le CSM en Conseil supérieur de la justice plus pluraliste et ne couvre plus par la hiérarchie les manquements de la justice.",
+   "mesures": [
+    "lisnard-nouvelle-energie-193",
+    "lisnard-nouvelle-energie-194"
+   ]
+  },
+  {
+   "sujet": "justice-independance",
+   "candidat": "branco-les-ruches",
+   "valeur": "Refonte de l'organisation judiciaire",
+   "position": "Cour des peuples, fusion des ordres administratif et judiciaire, séparation siège/parquet, Procureur de la nation élu, CSM absorbé par le Défenseur des peuples, instructions individuelles publiées après cinq ans.",
+   "mesures": [
+    "branco-les-ruches-008",
+    "branco-les-ruches-012",
+    "branco-les-ruches-014",
+    "branco-les-ruches-017",
+    "branco-les-ruches-061",
+    "branco-les-ruches-111",
+    "branco-les-ruches-132",
+    "branco-les-ruches-137"
+   ]
+  },
+  {
+   "sujet": "justice-independance",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Indépendance de la justice",
+   "position": "Soumet à référendum toute loi qui affecte le fonctionnement du pouvoir judiciaire.",
+   "mesures": [
+    "egger-solution-democratique-008"
+   ]
+  },
+  {
+   "sujet": "justice-independance",
+   "candidat": "lalanne-france-libre",
+   "valeur": "Indépendance de la justice",
+   "position": "Refonte de la Justice sur le principe d'indépendance et de séparation des pouvoirs.",
+   "mesures": [
+    "lalanne-france-libre-021"
+   ]
+  },
+  {
+   "sujet": "justice-independance",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Indépendance de la justice",
+   "position": "Garantit l'indépendance totale et réelle de la justice, juges et procureurs, face à l'exécutif.",
+   "mesures": [
+    "tinland-republique-citoyenne-221"
+   ]
+  },
+  {
+   "sujet": "jures-juges",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Jurés populaires et élection des juges",
+   "position": "Élection directe des juges et généralisation des procès avec jurés populaires.",
+   "mesures": [
+    "kazib-revolution-permanente-082",
+    "kazib-revolution-permanente-083"
+   ]
+  },
+  {
+   "sujet": "jures-juges",
+   "candidat": "melenchon-lfi",
+   "valeur": "Jurés populaires",
+   "position": "Rétablit pleinement les jurés populaires, supprime les cours criminelles sans jurés et expérimente des jurés en correctionnelle.",
+   "mesures": [
+    "melenchon-lfi-857"
+   ]
+  },
+  {
+   "sujet": "jures-juges",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Jurés populaires",
+   "position": "Rétablit la cour d'assises avec jurys populaires systématiques et supprime les cours criminelles départementales.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-429"
+   ]
+  },
+  {
+   "sujet": "jures-juges",
+   "candidat": "branco-les-ruches",
+   "valeur": "Jurés populaires et élection des juges",
+   "position": "Inscrit dans la Constitution le juré citoyen et l'élection et la révocation des magistrats ; rétablit les jurés d'assises, les étend à la correctionnelle et à la juridiction administrative ; prud'hommes par tirage au sort.",
+   "mesures": [
+    "branco-les-ruches-013",
+    "branco-les-ruches-119",
+    "branco-les-ruches-178",
+    "branco-les-ruches-332"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "melenchon-lfi",
+   "valeur": "Communes, départements, éco-régions",
+   "position": "Trois échelons : communes, départements, éco-régions calées sur les bassins-versants ; fin des métropoles et intercommunalités géantes, suppression des eurorégions, collectivité unique réservée aux territoires insulaires et Outre-mer.",
+   "mesures": [
+    "melenchon-lfi-056",
+    "melenchon-lfi-781",
+    "melenchon-lfi-870",
+    "melenchon-lfi-871"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "350 pays",
+   "position": "Crée 350 pays remplaçant départements et intercommunalités, dirigés par une assemblée élue, dessinés par une Assise des territoires sur trois ans.",
+   "mesures": [
+    "mikolajczak-equinoxe-131",
+    "mikolajczak-equinoxe-132"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Fédéralisme différencié",
+   "position": "Fédéralisme différencié reconnaissant les régions historiques, dissolution de la métropole du Grand Paris, référendums locaux pour collectivités uniques en Guadeloupe et à La Réunion.",
+   "mesures": [
+    "tondelier-les-ecologistes-263",
+    "tondelier-les-ecologistes-265",
+    "tondelier-les-ecologistes-641",
+    "tondelier-les-ecologistes-643",
+    "tondelier-les-ecologistes-668"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "attal-renaissance",
+   "valeur": "Supprimer un échelon",
+   "position": "Supprime un échelon de collectivité et les doublons administratifs, chaque compétence relevant d'un seul échelon ; réforme soumise au vote des Français.",
+   "mesures": [
+    "attal-renaissance-061",
+    "attal-renaissance-062"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Provinces",
+   "position": "Permet aux territoires volontaires de supprimer une strate : des départements fusionnent en Province reprenant les compétences des Régions, avec 15 Md€ d'économies.",
+   "mesures": [
+    "becht-sans-etiquette-236"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Supprimer les régions",
+   "position": "Supprime l'échelon régional, le mandat de conseiller régional et les intercommunalités inutiles ; redonne au département sa clause de compétence générale ; fusions volontaires de communes et départements.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-040",
+    "dupont-aignan-debout-la-france-102",
+    "dupont-aignan-debout-la-france-108"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Provinces",
+   "position": "Trois niveaux (État / Province / Bloc communal) avec quarante ou cinquante provinces remplaçant départements et régions, validé par référendum constitutionnel.",
+   "mesures": [
+    "lisnard-nouvelle-energie-124"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "le-pen-rn",
+   "valeur": "Simplifier le millefeuille territorial",
+   "position": "Simplifie drastiquement le millefeuille territorial pour réduire la dépense et rendre du pouvoir aux élus de proximité.",
+   "mesures": [
+    "le-pen-rn-052"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "asselineau-upr",
+   "valeur": "Réduire les conseillers départementaux",
+   "position": "Réduit de 50 % le nombre de conseillers départementaux (75 M€ d'économies).",
+   "mesures": [
+    "asselineau-upr-020"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "branco-les-ruches",
+   "valeur": "Supprimer les régions",
+   "position": "Fédération Française supprimant les régions (commissariats transitoires) et intercommunalités, commune échelon principal, préfets et conseils départementaux fusionnés en Commissaires de la République, tutelle de Paris pendant trois ans.",
+   "mesures": [
+    "branco-les-ruches-025",
+    "branco-les-ruches-029",
+    "branco-les-ruches-030",
+    "branco-les-ruches-083"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "lassalle-resistons",
+   "valeur": "Provinces",
+   "position": "Simplifie les collectivités et reprend la réflexion sur les Régions en s'orientant vers des Provinces cohérentes.",
+   "mesures": [
+    "lassalle-resistons-002",
+    "lassalle-resistons-078"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Provinces",
+   "position": "Communes et provinces remplaçant départements et régions, avec parlement provincial élu ; large autonomie régionale ; collectivité unique en Corse ; refus de la disparition programmée des départements.",
+   "mesures": [
+    "tinland-republique-citoyenne-043",
+    "tinland-republique-citoyenne-029",
+    "tinland-republique-citoyenne-276",
+    "tinland-republique-citoyenne-196"
+   ]
+  },
+  {
+   "sujet": "communes-epci",
+   "candidat": "melenchon-lfi",
+   "valeur": "Liberté d'association des communes",
+   "position": "Supprime les métropoles technocratiques, rend aux communes leur libre choix d'association et réforme la désignation des conseils communautaires pour la parité.",
+   "mesures": [
+    "melenchon-lfi-861",
+    "melenchon-lfi-867"
+   ]
+  },
+  {
+   "sujet": "communes-epci",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Élection directe des intercommunalités",
+   "position": "Élit les conseils communautaires au suffrage universel direct par scrutin de liste paritaire.",
+   "mesures": [
+    "glucksmann-place-publique-ps-171"
+   ]
+  },
+  {
+   "sujet": "communes-epci",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Liberté d'association des communes",
+   "position": "Intercommunalité non imposée : les communes s'associent par convention, pour une durée fixe renouvelable, autour d'un projet ; chambre des élus dans chaque pays.",
+   "mesures": [
+    "mikolajczak-equinoxe-137",
+    "mikolajczak-equinoxe-138"
+   ]
+  },
+  {
+   "sujet": "communes-epci",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Élection directe des intercommunalités",
+   "position": "Élit directement les dirigeants des communautés urbaines, d'agglomération et métropoles, transforme les EPCI en collectivités et impose la parité aux communautés de communes et syndicats.",
+   "mesures": [
+    "tondelier-les-ecologistes-682",
+    "tondelier-les-ecologistes-683"
+   ]
+  },
+  {
+   "sujet": "communes-epci",
+   "candidat": "attal-renaissance",
+   "valeur": "Maire élu le plus puissant",
+   "position": "Fait du maire l'élu le plus puissant de France par une nouvelle organisation territoriale.",
+   "mesures": [
+    "attal-renaissance-063"
+   ]
+  },
+  {
+   "sujet": "communes-epci",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Liberté d'association des communes",
+   "position": "Commune avec clause de compétence générale, retour de la liberté de choix d'intercommunalité (abrogation de la loi NOTRe), fusions forcées interdites, seuil de représentation des petites communes, fusions volontaires.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-101",
+    "dupont-aignan-debout-la-france-105",
+    "dupont-aignan-debout-la-france-106",
+    "dupont-aignan-debout-la-france-107",
+    "dupont-aignan-debout-la-france-108"
+   ]
+  },
+  {
+   "sujet": "communes-epci",
+   "candidat": "asselineau-upr",
+   "valeur": "Fusions de communes par référendum",
+   "position": "Conditionne les fusions de communes à un référendum.",
+   "mesures": [
+    "asselineau-upr-043"
+   ]
+  },
+  {
+   "sujet": "communes-epci",
+   "candidat": "branco-les-ruches",
+   "valeur": "Commune et département échelons de base",
+   "position": "Commune échelon principal, duopole commune/département rétabli, 4 000 maisons de services publics, communes plus fortes sous contrôle des commissaires et maisons du peuple.",
+   "mesures": [
+    "branco-les-ruches-025",
+    "branco-les-ruches-031",
+    "branco-les-ruches-714"
+   ]
+  },
+  {
+   "sujet": "communes-epci",
+   "candidat": "lassalle-resistons",
+   "valeur": "Liberté d'association des communes",
+   "position": "Abroge les lois NOTRe et Maptam : la commune retrouve le choix d'intégrer ou non une intercommunalité à taille humaine, sans fiscalité directe.",
+   "mesures": [
+    "lassalle-resistons-074"
+   ]
+  },
+  {
+   "sujet": "competences-locales",
+   "candidat": "batho-generation-ecologie",
+   "valeur": "Plus de décentralisation",
+   "position": "L'État se concentre sur la défense, la sécurité et les grands services publics ; le local reçoit les clés de l'adaptation climatique avec des ressources autonomes.",
+   "mesures": [
+    "batho-generation-ecologie-018"
+   ]
+  },
+  {
+   "sujet": "competences-locales",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Plus de décentralisation",
+   "position": "Nouvelle loi de décentralisation et de clarification des compétences après concertation, loi pluriannuelle des finances locales, pouvoir d'imposition renforcé, « pacte girondin ».",
+   "mesures": [
+    "glucksmann-place-publique-ps-012",
+    "glucksmann-place-publique-ps-169",
+    "glucksmann-place-publique-ps-170",
+    "glucksmann-place-publique-ps-172"
+   ]
+  },
+  {
+   "sujet": "competences-locales",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Une compétence, un échelon",
+   "position": "Chaque compétence relève d'un seul échelon responsable : à la commune le quotidien, au pays la proximité (collèges, lycées, santé, aide sociale, urbanisme, logement, économie) ; projet de loi parallèle à l'Assise.",
+   "mesures": [
+    "mikolajczak-equinoxe-133",
+    "mikolajczak-equinoxe-135"
+   ]
+  },
+  {
+   "sujet": "competences-locales",
+   "candidat": "ruffin-debout",
+   "valeur": "Plus de décentralisation",
+   "position": "Bâtit un État moins jacobin qui co-construit les politiques publiques avec les élus locaux et les forces vives.",
+   "mesures": [
+    "ruffin-debout-072"
+   ]
+  },
+  {
+   "sujet": "competences-locales",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Plus de décentralisation",
+   "position": "Fédéralisme différencié avec pouvoir réglementaire et leviers fiscaux autonomes, compensation intégrale des transferts, nouveau pacte État-collectivités, droit d'expérimentation, préfets rattachés au Premier ministre.",
+   "mesures": [
+    "tondelier-les-ecologistes-668",
+    "tondelier-les-ecologistes-200",
+    "tondelier-les-ecologistes-263",
+    "tondelier-les-ecologistes-273",
+    "tondelier-les-ecologistes-274",
+    "tondelier-les-ecologistes-276"
+   ]
+  },
+  {
+   "sujet": "competences-locales",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Plus de décentralisation",
+   "position": "Redonne au département sa clause de compétence générale, en liaison avec l'État.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-102"
+   ]
+  },
+  {
+   "sujet": "competences-locales",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Plus de décentralisation",
+   "position": "Transfère aux collectivités l'essentiel des compétences de l'État hors régalien et un pouvoir normatif, avec subsidiarité ascendante constitutionnalisée.",
+   "mesures": [
+    "lisnard-nouvelle-energie-126",
+    "lisnard-nouvelle-energie-220"
+   ]
+  },
+  {
+   "sujet": "competences-locales",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Plus de décentralisation",
+   "position": "Autorité académique dans chaque région (« qui paie co-décide »), enseignement professionnel et orientation aux régions, santé scolaire aux départements.",
+   "mesures": [
+    "retailleau-les-republicains-454",
+    "retailleau-les-republicains-455"
+   ]
+  },
+  {
+   "sujet": "competences-locales",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Concertation avec les maires",
+   "position": "Réunit les maires de France dès la première année pour élaborer des réformes territoriales avec attention aux zones rurales et périphériques.",
+   "mesures": [
+    "egger-solution-democratique-029"
+   ]
+  },
+  {
+   "sujet": "competences-locales",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Plus de décentralisation",
+   "position": "Reconnaît les particularismes régionaux et accorde de larges autonomies aux instances parlementaires régionales.",
+   "mesures": [
+    "tinland-republique-citoyenne-029"
+   ]
+  },
+  {
+   "sujet": "competences-locales",
+   "candidat": "villepin-la-france-humaniste-NON-DECLARE",
+   "valeur": "Une compétence, un échelon",
+   "position": "Une compétence, une collectivité, un impôt voté localement, les maires en première ligne.",
+   "mesures": [
+    "villepin-la-france-humaniste-NON-DECLARE-087"
+   ]
+  },
+  {
+   "sujet": "outre-mer-corse",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Droit à l'autodétermination",
+   "position": "Soutient le droit des peuples encore colonisés à décider de leur avenir, y compris autodétermination, séparation et réparation (Antilles, Kanaky, Guyane, Réunion, Polynésie, Pays basque nord, Bretagne, Corse).",
+   "mesures": [
+    "kazib-revolution-permanente-101"
+   ]
+  },
+  {
+   "sujet": "outre-mer-corse",
+   "candidat": "melenchon-lfi",
+   "valeur": "Autonomie",
+   "position": "Structure fédérative donnant l'autonomie aux territoires insulaires et éloignés, statut de la Corse dans la Constitution, indépendance de la Kanaky-Nouvelle-Calédonie au 1er janvier 2028, conférence sur l'avenir institutionnel, abrogation du concordat d'Alsace-Moselle et des statuts spécifiques outre-mer.",
+   "mesures": [
+    "melenchon-lfi-072",
+    "melenchon-lfi-782",
+    "melenchon-lfi-783",
+    "melenchon-lfi-784",
+    "melenchon-lfi-801",
+    "melenchon-lfi-871"
+   ]
+  },
+  {
+   "sujet": "outre-mer-corse",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Dialogue en Nouvelle-Calédonie",
+   "position": "En Nouvelle-Calédonie, renoue avec l'esprit des accords de Nouméa, un dialogue respectueux et une co-construction politique.",
+   "mesures": [
+    "glucksmann-place-publique-ps-256"
+   ]
+  },
+  {
+   "sujet": "outre-mer-corse",
+   "candidat": "roussel-pcf",
+   "valeur": "Opposition à l'autonomie corse",
+   "position": "S'oppose au projet constitutionnel d'autonomie de la Corse, atteinte à la conception de la nation et de la République.",
+   "mesures": [
+    "roussel-pcf-070"
+   ]
+  },
+  {
+   "sujet": "outre-mer-corse",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Autonomie",
+   "position": "Congrès général des territoires d'Outre-mer, discussion sur leur autonomie voire indépendance, négociations en Kanaky fondées sur autodétermination et décolonisation, référendums locaux pour collectivité unique en Guadeloupe et à La Réunion.",
+   "mesures": [
+    "tondelier-les-ecologistes-625",
+    "tondelier-les-ecologistes-632",
+    "tondelier-les-ecologistes-641",
+    "tondelier-les-ecologistes-643",
+    "tondelier-les-ecologistes-891"
+   ]
+  },
+  {
+   "sujet": "outre-mer-corse",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Fin des statuts particuliers",
+   "position": "Met un terme à la création de collectivités à statut particulier, qui minent le caractère unitaire du pays.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-103"
+   ]
+  },
+  {
+   "sujet": "outre-mer-corse",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Départementalisation pour qui le souhaite",
+   "position": "Refuse la création d'un État de Nouvelle-Calédonie et propose la départementalisation aux territoires d'Outre-mer qui le souhaitent.",
+   "mesures": [
+    "philippot-les-patriotes-139",
+    "philippot-les-patriotes-147"
+   ]
+  },
+  {
+   "sujet": "outre-mer-corse",
+   "candidat": "branco-les-ruches",
+   "valeur": "Droit à l'autodétermination",
+   "position": "Propose des référendums d'indépendance à l'ensemble des outremers.",
+   "mesures": [
+    "branco-les-ruches-231"
+   ]
+  },
+  {
+   "sujet": "outre-mer-corse",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Autonomie",
+   "position": "Permet aux peuples des DOM-TOM d'obtenir leur autonomie et met en place la collectivité unique en Corse.",
+   "mesures": [
+    "tinland-republique-citoyenne-235",
+    "tinland-republique-citoyenne-276"
+   ]
+  },
+  {
+   "sujet": "droit-europeen",
+   "candidat": "melenchon-lfi",
+   "valeur": "Désobéir aux règles européennes bloquantes",
+   "position": "Non-régression écologique et sociale inscrite dans la Constitution, droit d'objection souveraine (suspension de règles de l'UE par le Parlement), négociation et désobéissance aux règles bloquantes, tout accord soumis à référendum.",
+   "mesures": [
+    "melenchon-lfi-910",
+    "melenchon-lfi-912",
+    "melenchon-lfi-935"
+   ]
+  },
+  {
+   "sujet": "droit-europeen",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Primauté du droit national",
+   "position": "Rétablit par référendum dans la Constitution la primauté du droit français sur toute norme européenne (CJUE, CEDH) et réexamine la protection subsidiaire.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-423",
+    "dupont-aignan-debout-la-france-378"
+   ]
+  },
+  {
+   "sujet": "droit-europeen",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Primauté du droit national",
+   "position": "Bras de fer avec la CEDH, primauté du droit national en matière migratoire inscrite dans la Constitution, référendum en cas de blocage supranational avec révision de la hiérarchie des normes.",
+   "mesures": [
+    "lisnard-nouvelle-energie-104",
+    "lisnard-nouvelle-energie-197",
+    "lisnard-nouvelle-energie-205"
+   ]
+  },
+  {
+   "sujet": "droit-europeen",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Écarter le droit européen hors compétences",
+   "position": "Écarte le droit européen lorsqu'il excède ses compétences, protège les lois d'interprétations non acceptées, interdit la surtransposition par loi organique et utilise les recours européens ; le Conseil constitutionnel vérifie les limites fixées aux institutions européennes.",
+   "mesures": [
+    "retailleau-les-republicains-076",
+    "retailleau-les-republicains-077",
+    "retailleau-les-republicains-263",
+    "retailleau-les-republicains-302",
+    "retailleau-les-republicains-495",
+    "retailleau-les-republicains-496",
+    "retailleau-les-republicains-664"
+   ]
+  },
+  {
+   "sujet": "droit-europeen",
+   "candidat": "asselineau-upr",
+   "valeur": "Limiter les transferts de souveraineté",
+   "position": "Supprime de la Constitution les références à la construction européenne et interdit les transferts de souveraineté non limités dans leur objet et dans leur temps.",
+   "mesures": [
+    "asselineau-upr-093",
+    "asselineau-upr-096"
+   ]
+  },
+  {
+   "sujet": "droit-europeen",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Suspendre les traités",
+   "position": "Met en sommeil les traités européens et internationaux concernés et suspend tous les traités et décisions de l'UE jusqu'à la fin de 2027.",
+   "mesures": [
+    "collovati-le-peuple-francais-030",
+    "collovati-le-peuple-francais-083"
+   ]
+  },
+  {
+   "sujet": "droit-europeen",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Respecter les traités sauf référendum",
+   "position": "Respecte les traités en vigueur ; si les Français décident par référendum de revenir sur un engagement, suit leur décision et négocie des clauses de retrait.",
+   "mesures": [
+    "egger-solution-democratique-023",
+    "egger-solution-democratique-051"
+   ]
+  },
+  {
+   "sujet": "droit-europeen",
+   "candidat": "lassalle-resistons",
+   "valeur": "Vote du Parlement sur le droit européen",
+   "position": "Débat et vote au Parlement de toute législation d'origine européenne au lieu d'une approbation par ordonnance.",
+   "mesures": [
+    "lassalle-resistons-137"
+   ]
+  },
+  {
+   "sujet": "sortie-ue",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Sortir de l'UE",
+   "position": "Sortir de l'UE (économie de 15 Md€ de solde contributeur) pour une Europe des Nations à la carte ; après un moratoire d'un an, référendum sur la sortie et le nouveau traité de coopération.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-034",
+    "dupont-aignan-debout-la-france-130"
+   ]
+  },
+  {
+   "sujet": "sortie-ue",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Sortir de l'UE",
+   "position": "Frexit, avec sortie de l'euro, de Schengen, de la CEDH, de l'OTAN et de l'OMS ; activation de l'article 50 et suppression du titre XV de la Constitution dès après une victoire présidentielle.",
+   "mesures": [
+    "philippot-les-patriotes-001",
+    "philippot-les-patriotes-002"
+   ]
+  },
+  {
+   "sujet": "sortie-ue",
+   "candidat": "branco-les-ruches",
+   "valeur": "Référendum sur la sortie",
+   "position": "Référendum (article 11) sur la sortie de l'UE, de l'euro, du Conseil de l'Europe et/ou de Schengen, avec politiques de transition.",
+   "mesures": [
+    "branco-les-ruches-002"
+   ]
+  },
+  {
+   "sujet": "sortie-ue",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Référendum sur la sortie",
+   "position": "Si les Français décident de quitter l'UE, respecte leur volonté et négocie la sortie dans leur intérêt.",
+   "mesures": [
+    "egger-solution-democratique-052"
+   ]
+  },
+  {
+   "sujet": "sortie-ue",
+   "candidat": "lalanne-france-libre",
+   "valeur": "Sortir de l'UE",
+   "position": "Frexit organisé pour retrouver la maîtrise des lois et des frontières.",
+   "mesures": [
+    "lalanne-france-libre-001"
+   ]
+  },
+  {
+   "sujet": "sortie-ue",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Référendum sur la sortie",
+   "position": "Organise un référendum sur la sortie immédiate ou non de l'Europe.",
+   "mesures": [
+    "tinland-republique-citoyenne-281"
+   ]
+  },
+  {
+   "sujet": "reforme-ue",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "États-Unis socialistes d'Europe",
+   "position": "Ni Frexit ni Europe du Capital : gouvernements ouvriers dans la perspective des États-Unis socialistes d'Europe.",
+   "mesures": [
+    "kazib-revolution-permanente-105"
+   ]
+  },
+  {
+   "sujet": "reforme-ue",
+   "candidat": "melenchon-lfi",
+   "valeur": "Révision des traités",
+   "position": "Propose de nouveaux traités fondés sur la souveraineté budgétaire des parlements nationaux et une autorité éthique indépendante contre les conflits d'intérêts.",
+   "mesures": [
+    "melenchon-lfi-925",
+    "melenchon-lfi-930"
+   ]
+  },
+  {
+   "sujet": "reforme-ue",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Approfondissement fédéral",
+   "position": "Grand traité de refondation institutionnelle d'ici 2030 : majorité qualifiée au Conseil européen, initiative législative du Parlement européen, Initiatives Citoyennes facilitées ; nouveau contrat de souveraineté clarifiant les compétences.",
+   "mesures": [
+    "glucksmann-place-publique-ps-011",
+    "glucksmann-place-publique-ps-012"
+   ]
+  },
+  {
+   "sujet": "reforme-ue",
+   "candidat": "roussel-pcf",
+   "valeur": "Révision des traités",
+   "position": "Remet en cause les traités et la logique capitaliste de l'UE pour une Europe de peuples et nations souverains et associés, coopérations à géométrie choisie.",
+   "mesures": [
+    "roussel-pcf-040"
+   ]
+  },
+  {
+   "sujet": "reforme-ue",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Approfondissement fédéral",
+   "position": "Saut fédéral avec majorité qualifiée à la place des vetos, fin d'un commissaire par État, droit d'initiative du Parlement européen, listes transnationales, élargissement graduel, réversibilité de l'adhésion et commandement militaire intégré.",
+   "mesures": [
+    "tondelier-les-ecologistes-808",
+    "tondelier-les-ecologistes-809",
+    "tondelier-les-ecologistes-810",
+    "tondelier-les-ecologistes-811",
+    "tondelier-les-ecologistes-815",
+    "tondelier-les-ecologistes-816",
+    "tondelier-les-ecologistes-838"
+   ]
+  },
+  {
+   "sujet": "reforme-ue",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Confédération européenne",
+   "position": "Europe des 3 cercles et Confédération de 6 à 10 États volontaires autour de l'axe franco-allemand, Parlement élu à la proportionnelle avec prime majoritaire, Président du Conseil confédéral et cinq ministres, litiges réglés par la Cour de justice.",
+   "mesures": [
+    "becht-sans-etiquette-336",
+    "becht-sans-etiquette-338",
+    "becht-sans-etiquette-340",
+    "becht-sans-etiquette-341",
+    "becht-sans-etiquette-342"
+   ]
+  },
+  {
+   "sujet": "reforme-ue",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Europe des nations",
+   "position": "Reconstruit avec les États volontaires une Europe des Nations libres et des coopérations à la carte ; référendum après un moratoire d'un an.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-130"
+   ]
+  },
+  {
+   "sujet": "reforme-ue",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Révision des traités",
+   "position": "Négocie un Traité de démocratisation de l'Europe renforçant Conseil européen et Parlement, et redéfinit les compétences européennes.",
+   "mesures": [
+    "lisnard-nouvelle-energie-103",
+    "lisnard-nouvelle-energie-107"
+   ]
+  },
+  {
+   "sujet": "reforme-ue",
+   "candidat": "le-pen-rn",
+   "valeur": "Europe des nations",
+   "position": "Remplace la Commission européenne par un secrétariat général centré sur les règles du marché commun et la coopération entre pays volontaires.",
+   "mesures": [
+    "le-pen-rn-131"
+   ]
+  },
+  {
+   "sujet": "reforme-ue",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Retrait des institutions européennes de France",
+   "position": "Invite le Parlement européen et les institutions européennes à quitter le territoire français, dans des délais négociables.",
+   "mesures": [
+    "philippot-les-patriotes-167"
+   ]
+  },
+  {
+   "sujet": "reforme-ue",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Les peuples décident de la coopération",
+   "position": "Sans vote sur la sortie, défend au sein de l'Union un modèle où les peuples décident de la coopération, ligne soumise au contrôle des Français.",
+   "mesures": [
+    "egger-solution-democratique-053"
+   ]
+  },
+  {
+   "sujet": "reforme-ue",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Supprimer l'unanimité",
+   "position": "Supprime la règle de l'unanimité au sein de l'UE.",
+   "mesures": [
+    "legendre-a-nous-maintenant-072"
+   ]
+  },
+  {
+   "sujet": "reforme-ue",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Renforcer le Parlement européen",
+   "position": "Initiative législative du Parlement européen, inscription à l'ordre du jour sur proposition d'un million de citoyens, proportionnelle intégrale, harmonisation des règles électorales, commission d'enquête sur le lobbying, et protection animale dans les traités et institutions.",
+   "mesures": [
+    "markovic-parti-animaliste-388",
+    "markovic-parti-animaliste-389",
+    "markovic-parti-animaliste-400",
+    "markovic-parti-animaliste-399",
+    "markovic-parti-animaliste-401",
+    "markovic-parti-animaliste-390",
+    "markovic-parti-animaliste-367",
+    "markovic-parti-animaliste-369",
+    "markovic-parti-animaliste-371",
+    "markovic-parti-animaliste-377",
+    "markovic-parti-animaliste-378",
+    "markovic-parti-animaliste-379"
+   ]
+  },
+  {
+   "sujet": "reforme-ue",
+   "candidat": "rohou-mei",
+   "valeur": "Union politique européenne",
+   "position": "Relance la construction politique : les pays ayant approuvé le traité constitutionnel désignent un Président et un ministre des Affaires étrangères de l'Union ; référendum sur l'entrée dans l'union politique.",
+   "mesures": [
+    "rohou-mei-060",
+    "rohou-mei-061"
+   ]
+  },
+  {
+   "sujet": "regle-or",
+   "candidat": "philippe-horizons",
+   "valeur": "Règle d'or constitutionnelle",
+   "position": "Inscrit dans la Constitution une règle d'or budgétaire, adoptée par référendum dès le début du quinquennat.",
+   "mesures": [
+    "philippe-horizons-081"
+   ]
+  },
+  {
+   "sujet": "regle-or",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Règle d'or constitutionnelle",
+   "position": "Instaure une règle d'or de limitation des déficits publics, appliquée au fonctionnement mais pas à l'investissement.",
+   "mesures": [
+    "lisnard-nouvelle-energie-085"
+   ]
+  },
+  {
+   "sujet": "regle-or",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Règle d'or constitutionnelle",
+   "position": "Soumet par l'article 89 au référendum, dans les cent jours, le projet de loi de 2011 sur l'équilibre des finances publiques ; lois-cadres sur au moins trois ans avec plafond de dépenses (pas de loi-cadre, pas de budget).",
+   "mesures": [
+    "retailleau-les-republicains-073",
+    "retailleau-les-republicains-583"
+   ]
+  },
+  {
+   "sujet": "regle-or",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Vote citoyen sur le budget",
+   "position": "Soumet chaque année la loi de finances à référendum, aucun déficit sans consentement des électeurs ; vote à la mi-décembre, loi spéciale en cas de rejet.",
+   "mesures": [
+    "egger-solution-democratique-014",
+    "egger-solution-democratique-015",
+    "egger-solution-democratique-017"
+   ]
+  },
+  {
+   "sujet": "regle-or",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Vote citoyen sur le budget",
+   "position": "Une Assemblée citoyenne élue hors des partis propose les efforts budgétaires, soumis à référendum avant application.",
+   "mesures": [
+    "legendre-a-nous-maintenant-021"
+   ]
+  },
+  {
+   "sujet": "regle-or",
+   "candidat": "villepin-la-france-humaniste-NON-DECLARE",
+   "valeur": "Règles budgétaires pluriannuelles",
+   "position": "Loi de finances sur cinq ans avec déficit sous 3 % en 2031 opposable à chaque budget annuel ; majorité des trois cinquièmes pour créer un impôt ou une niche, verrouillée par la Constitution.",
+   "mesures": [
+    "villepin-la-france-humaniste-NON-DECLARE-084",
+    "villepin-la-france-humaniste-NON-DECLARE-067"
+   ]
+  },
+  {
+   "sujet": "constitution-droits",
+   "candidat": "melenchon-lfi",
+   "valeur": "Droits et biens communs",
+   "position": "Inscrit la règle verte, la liste des biens communs, l'eau comme commun, la non-régression écologique et sociale, le droit de mourir dans la dignité, la Convention des droits de l'enfant, le droit au chiffrement et le droit à la défense.",
+   "mesures": [
+    "melenchon-lfi-055",
+    "melenchon-lfi-216",
+    "melenchon-lfi-489",
+    "melenchon-lfi-910",
+    "melenchon-lfi-352",
+    "melenchon-lfi-358",
+    "melenchon-lfi-739",
+    "melenchon-lfi-858",
+    "melenchon-lfi-351",
+    "melenchon-lfi-073"
+   ]
+  },
+  {
+   "sujet": "constitution-droits",
+   "candidat": "batho-generation-ecologie",
+   "valeur": "Habitabilité et santé",
+   "position": "Inscrit la pleine santé et le principe d'habitabilité ainsi que la liberté de création dans la Constitution.",
+   "mesures": [
+    "batho-generation-ecologie-017",
+    "batho-generation-ecologie-008"
+   ]
+  },
+  {
+   "sujet": "constitution-droits",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Principes écologiques",
+   "position": "Déclare l'état d'urgence écologique et l'inscrit dans la Constitution : la France devient une République écologique.",
+   "mesures": [
+    "glucksmann-place-publique-ps-346"
+   ]
+  },
+  {
+   "sujet": "constitution-droits",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Principes écologiques",
+   "position": "Inscrit l'alimentation durable comme droit structurant dans la Constitution.",
+   "mesures": [
+    "mikolajczak-equinoxe-210"
+   ]
+  },
+  {
+   "sujet": "constitution-droits",
+   "candidat": "roussel-pcf",
+   "valeur": "Droits sociaux",
+   "position": "Inscrit la protection de l'enfance, l'accessibilité et le droit au logement dans la Constitution.",
+   "mesures": [
+    "roussel-pcf-077",
+    "roussel-pcf-166",
+    "roussel-pcf-179"
+   ]
+  },
+  {
+   "sujet": "constitution-droits",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Principes écologiques",
+   "position": "Inscrit le principe d'habitabilité (limites planétaires, biens communs, non-régression, alimentation saine) et le droit à une information intègre et au pluralisme des médias.",
+   "mesures": [
+    "tondelier-les-ecologistes-662",
+    "tondelier-les-ecologistes-667"
+   ]
+  },
+  {
+   "sujet": "constitution-droits",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Égalité et autorité de transparence",
+   "position": "Enrichit l'article 1er pour l'égalité sans distinction (sexe, orientation, identité de genre, santé, handicap) et inscrit une Haute Autorité pour la transparence publique et la vie privée.",
+   "mesures": [
+    "becht-sans-etiquette-284",
+    "becht-sans-etiquette-277"
+   ]
+  },
+  {
+   "sujet": "constitution-droits",
+   "candidat": "philippe-horizons",
+   "valeur": "Agriculture dans la Charte de l'environnement",
+   "position": "Inscrit le développement agricole dans la Charte de l'environnement.",
+   "mesures": [
+    "philippe-horizons-155"
+   ]
+  },
+  {
+   "sujet": "constitution-droits",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Supprimer le principe de précaution",
+   "position": "Supprime le principe de précaution de la Constitution pour établir un principe de responsabilité.",
+   "mesures": [
+    "lisnard-nouvelle-energie-055"
+   ]
+  },
+  {
+   "sujet": "constitution-droits",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Sécurité et laïcité",
+   "position": "Inscrit laïcité et racines judéo-chrétiennes, droit à la sécurité (peines minimales, majorité pénale à quinze ans, rétention de sûreté, contrôles aux frontières sans limite de temps), intérêts fondamentaux de la Nation ; supprime le principe de précaution par référendum.",
+   "mesures": [
+    "retailleau-les-republicains-079",
+    "retailleau-les-republicains-080",
+    "retailleau-les-republicains-083",
+    "retailleau-les-republicains-168",
+    "retailleau-les-republicains-499",
+    "retailleau-les-republicains-502",
+    "retailleau-les-republicains-503",
+    "retailleau-les-republicains-504",
+    "retailleau-les-republicains-505",
+    "retailleau-les-republicains-506",
+    "retailleau-les-republicains-508",
+    "retailleau-les-republicains-518"
+   ]
+  },
+  {
+   "sujet": "constitution-droits",
+   "candidat": "le-pen-rn",
+   "valeur": "Alléger la Charte de l'environnement",
+   "position": "Supprime les dispositions dogmatiques de la Charte de l'environnement.",
+   "mesures": [
+    "le-pen-rn-087"
+   ]
+  },
+  {
+   "sujet": "constitution-droits",
+   "candidat": "asselineau-upr",
+   "valeur": "Souveraineté, services publics et libertés",
+   "position": "Propriété nationale des grands services publics, tradition laïque et chrétienne, retraite par répartition, interdiction du confinement non limité et de la surveillance généralisée, incessibilité du siège français à l'ONU.",
+   "mesures": [
+    "asselineau-upr-047",
+    "asselineau-upr-089",
+    "asselineau-upr-090",
+    "asselineau-upr-127",
+    "asselineau-upr-137",
+    "asselineau-upr-215"
+   ]
+  },
+  {
+   "sujet": "constitution-droits",
+   "candidat": "branco-les-ruches",
+   "valeur": "Nationalisation et souveraineté",
+   "position": "Réécrit le bloc de constitutionnalité (réquisition, expropriation, nationalisation si intérêts de la nation en jeu), contrôle des principes de souveraineté, référendum sur la laïcité et charte constitutionnelle du droit du vivant.",
+   "mesures": [
+    "branco-les-ruches-009",
+    "branco-les-ruches-011",
+    "branco-les-ruches-040",
+    "branco-les-ruches-568"
+   ]
+  },
+  {
+   "sujet": "constitution-droits",
+   "candidat": "lassalle-resistons",
+   "valeur": "Droits sociaux",
+   "position": "Garantit par la Constitution le maintien du pouvoir d'achat des retraités face à l'inflation.",
+   "mesures": [
+    "lassalle-resistons-113"
+   ]
+  },
+  {
+   "sujet": "constitution-droits",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Protection animale",
+   "position": "Adosse à la Constitution une Charte de la protection animale et élargit le principe de précaution à la protection des animaux.",
+   "mesures": [
+    "markovic-parti-animaliste-404",
+    "markovic-parti-animaliste-368"
+   ]
+  },
+  {
+   "sujet": "constitution-droits",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Droits sociaux",
+   "position": "Garantie à l'emploi pour tous inscrite dans la Constitution.",
+   "mesures": [
+    "tinland-republique-citoyenne-350"
+   ]
+  },
+  {
+   "sujet": "constitution-droits",
+   "candidat": "villepin-la-france-humaniste-NON-DECLARE",
+   "valeur": "Droits sociaux",
+   "position": "Inscrit une charte des droits sociaux et l'égalité réelle femmes-hommes (égalité salariale) à l'article 1er.",
+   "mesures": [
+    "villepin-la-france-humaniste-NON-DECLARE-004",
+    "villepin-la-france-humaniste-NON-DECLARE-029"
+   ]
+  },
+  {
+   "sujet": "immigration-constitution",
+   "candidat": "attal-renaissance",
+   "valeur": "Quotas votés par le Parlement",
+   "position": "Quotas migratoires limitatifs votés tous les deux ans par métier, origine et nationalité, et « préférence travail » inscrite dans la Constitution.",
+   "mesures": [
+    "attal-renaissance-161",
+    "attal-renaissance-100"
+   ]
+  },
+  {
+   "sujet": "immigration-constitution",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Quotas votés par le Parlement",
+   "position": "Resserre l'asile avec un nombre annuel limité d'éligibles fixé par le Parlement ; réforme de la Constitution et révision du droit européen pour permettre ces règles.",
+   "mesures": [
+    "becht-sans-etiquette-188",
+    "becht-sans-etiquette-194"
+   ]
+  },
+  {
+   "sujet": "immigration-constitution",
+   "candidat": "philippe-horizons",
+   "valeur": "Quotas votés par le Parlement",
+   "position": "Fait voter chaque année par le Parlement la liste des pays sûrs.",
+   "mesures": [
+    "philippe-horizons-052"
+   ]
+  },
+  {
+   "sujet": "immigration-constitution",
+   "candidat": "dupont-aignan-debout-la-france",
+   "valeur": "Référendum sur le droit du sol",
+   "position": "Supprime le droit du sol par référendum, vote annuel d'un plafond de naturalisations, interdiction des mariages avec étrangers en situation irrégulière.",
+   "mesures": [
+    "dupont-aignan-debout-la-france-389",
+    "dupont-aignan-debout-la-france-393",
+    "dupont-aignan-debout-la-france-367"
+   ]
+  },
+  {
+   "sujet": "immigration-constitution",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Primauté du droit national dans la Constitution",
+   "position": "Inscrit la primauté du droit national en matière migratoire dans la Constitution pour rendre inapplicables les décisions contraires de la CJUE et de la CEDH ; un référendum sera nécessaire.",
+   "mesures": [
+    "lisnard-nouvelle-energie-205"
+   ]
+  },
+  {
+   "sujet": "immigration-constitution",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Référendum législatif sur l'immigration",
+   "position": "Révision constitutionnelle puis référendum législatif à l'été 2028 sur expulsions, quotas de visas, prestations (cinq ans de séjour et travail), droit du sol ; asile examiné hors des frontières ; quotas fixés par la loi.",
+   "mesures": [
+    "retailleau-les-republicains-050",
+    "retailleau-les-republicains-051",
+    "retailleau-les-republicains-078",
+    "retailleau-les-republicains-082",
+    "retailleau-les-republicains-509",
+    "retailleau-les-republicains-511",
+    "retailleau-les-republicains-696"
+   ]
+  },
+  {
+   "sujet": "immigration-constitution",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Lois nationales contre le gouvernement des juges",
+   "position": "Adopte des lois nationales limitant le « gouvernement des juges » pour inverser les flux migratoires et conditionne nationalité ou droits civiques à la langue, l'histoire et l'adhésion aux valeurs.",
+   "mesures": [
+    "philippot-les-patriotes-125",
+    "philippot-les-patriotes-153"
+   ]
+  },
+  {
+   "sujet": "immigration-constitution",
+   "candidat": "asselineau-upr",
+   "valeur": "Référendum sur l'immigration et la nationalité",
+   "position": "Référendums sur le regroupement familial et le droit du sol, et modification de la Constitution pour la déchéance de nationalité des personnes ayant rejoint une entreprise terroriste.",
+   "mesures": [
+    "asselineau-upr-171",
+    "asselineau-upr-172",
+    "asselineau-upr-190"
+   ]
+  },
+  {
+   "sujet": "immigration-constitution",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Référendum sur demande des Français",
+   "position": "Soumet à référendum les décisions les plus importantes en matière migratoire si suffisamment de Français le demandent.",
+   "mesures": [
+    "egger-solution-democratique-042"
+   ]
+  },
+  {
+   "sujet": "social-entreprise",
+   "candidat": "arthaud-lutte-ouvriere",
+   "valeur": "Contrôle par les travailleurs",
+   "position": "Fait contrôler l'économie par les travailleurs en rendant publiques les comptabilités des entreprises et des fortunes privées.",
+   "mesures": [
+    "arthaud-lutte-ouvriere-008"
+   ]
+  },
+  {
+   "sujet": "social-entreprise",
+   "candidat": "melenchon-lfi",
+   "valeur": "Caisses de Sécurité sociale élues",
+   "position": "Fait revenir les caisses de la Sécurité sociale sous la responsabilité des cotisants, avec élection des administrateurs par les assurés et pouvoir de lever les cotisations.",
+   "mesures": [
+    "melenchon-lfi-058"
+   ]
+  },
+  {
+   "sujet": "social-entreprise",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Retraites pilotées par les partenaires sociaux",
+   "position": "Crée un Haut Conseil du Pilotage des Retraites où les partenaires sociaux sont majoritaires.",
+   "mesures": [
+    "glucksmann-place-publique-ps-153"
+   ]
+  },
+  {
+   "sujet": "social-entreprise",
+   "candidat": "roussel-pcf",
+   "valeur": "Caisses de Sécurité sociale élues",
+   "position": "Rétablit les élections aux conseils d'administration des caisses de Sécu avec fin du paritarisme, représentants de la démocratie participative, un tiers de sièges aux locataires dans le logement social, contrôle de l'argent public aux entreprises et nouveaux pouvoirs des salariés.",
+   "mesures": [
+    "roussel-pcf-320",
+    "roussel-pcf-321",
+    "roussel-pcf-336",
+    "roussel-pcf-354",
+    "roussel-pcf-244",
+    "roussel-pcf-245",
+    "roussel-pcf-250",
+    "roussel-pcf-074"
+   ]
+  },
+  {
+   "sujet": "social-entreprise",
+   "candidat": "ruffin-debout",
+   "valeur": "Salariés au conseil d'administration",
+   "position": "Un tiers de salariés au conseil d'administration, une demi-journée par mois de discussion sans hiérarchie, codécision sur les outils numériques.",
+   "mesures": [
+    "ruffin-debout-410",
+    "ruffin-debout-411",
+    "ruffin-debout-415"
+   ]
+  },
+  {
+   "sujet": "social-entreprise",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Salariés au conseil d'administration",
+   "position": "Postes de droit pour les travailleurs aux conseils (2 postes au-delà de 250 salariés, un tiers au-delà de 1000, la moitié au-delà de 5000) et soutien au droit syndical.",
+   "mesures": [
+    "tondelier-les-ecologistes-149",
+    "tondelier-les-ecologistes-138"
+   ]
+  },
+  {
+   "sujet": "social-entreprise",
+   "candidat": "philippe-horizons",
+   "valeur": "Retraites pilotées par les partenaires sociaux",
+   "position": "Confie la gestion des retraites aux partenaires sociaux une fois l'équilibre rétabli, avec une règle d'or d'équilibre.",
+   "mesures": [
+    "philippe-horizons-090"
+   ]
+  },
+  {
+   "sujet": "social-entreprise",
+   "candidat": "lassalle-resistons",
+   "valeur": "Retraités troisième partenaire social",
+   "position": "Reconnaît aux 17,8 millions de retraités le statut de troisième partenaire social, à parité avec syndicats et employeurs.",
+   "mesures": [
+    "lassalle-resistons-112"
+   ]
+  },
+  {
+   "sujet": "social-entreprise",
+   "candidat": "rohou-mei",
+   "valeur": "Usagers dans les conseils d'administration",
+   "position": "Introduit les usagers (associations de chômeurs, de patients) dans les conseils d'administration des assurances sociales.",
+   "mesures": [
+    "rohou-mei-070"
+   ]
+  },
+  {
+   "sujet": "social-entreprise",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Rôle renforcé des partenaires sociaux",
+   "position": "Encourage l'activité syndicale et fait des syndicats des partenaires indispensables dans l'élaboration de toute législation sociale.",
+   "mesures": [
+    "tinland-republique-citoyenne-056"
+   ]
+  },
+  {
+   "sujet": "social-entreprise",
+   "candidat": "villepin-la-france-humaniste-NON-DECLARE",
+   "valeur": "Rôle renforcé des partenaires sociaux",
+   "position": "Garantit aux partenaires sociaux des compétences propres et une négociation préalable aux grandes réformes sociales.",
+   "mesures": [
+    "villepin-la-france-humaniste-NON-DECLARE-001"
+   ]
+  },
+  {
+   "sujet": "ecole-universite",
+   "candidat": "melenchon-lfi",
+   "valeur": "Plus de représentation des élèves et étudiants",
+   "position": "Mandat unique des présidents d'université désignés par les élus, plus d'élus étudiants, instances des CROUS rénovées, fin du Hcéres, référendum sur les fusions, participation des élèves dès le primaire et droit d'association des lycéens.",
+   "mesures": [
+    "melenchon-lfi-1063",
+    "melenchon-lfi-1064",
+    "melenchon-lfi-1065",
+    "melenchon-lfi-1072",
+    "melenchon-lfi-586",
+    "melenchon-lfi-360",
+    "melenchon-lfi-557"
+   ]
+  },
+  {
+   "sujet": "ecole-universite",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Plus de représentation des élèves et étudiants",
+   "position": "Refonde la démocratie scolaire avec un Acte III de la Vie Lycéenne et Collégienne et lance une convention citoyenne pour l'École.",
+   "mesures": [
+    "glucksmann-place-publique-ps-266",
+    "glucksmann-place-publique-ps-270"
+   ]
+  },
+  {
+   "sujet": "ecole-universite",
+   "candidat": "roussel-pcf",
+   "valeur": "Plus de représentation des élèves et étudiants",
+   "position": "Revalorise le statut de délégué des élèves et repense les instances de la démocratie lycéenne (CVL, Maison des Lycéens).",
+   "mesures": [
+    "roussel-pcf-152"
+   ]
+  },
+  {
+   "sujet": "ecole-universite",
+   "candidat": "ruffin-debout",
+   "valeur": "Plus de représentation des élèves et étudiants",
+   "position": "Plus d'élèves élus dans les conseils, CVL décisionnaire avec budget propre, Conseil de pilotage éducatif, éducation civique par le vote et la délibération, fin des représentants d'intérêts privés dans les conseils d'universités.",
+   "mesures": [
+    "ruffin-debout-484",
+    "ruffin-debout-485",
+    "ruffin-debout-320",
+    "ruffin-debout-323",
+    "ruffin-debout-330",
+    "ruffin-debout-477"
+   ]
+  },
+  {
+   "sujet": "ecole-universite",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Renforcer l'éducation civique",
+   "position": "Transforme l'Enseignement moral et civique en Enseignement civique, professionnel et politique.",
+   "mesures": [
+    "tondelier-les-ecologistes-505"
+   ]
+  },
+  {
+   "sujet": "ecole-universite",
+   "candidat": "philippot-les-patriotes",
+   "valeur": "Renforcer l'éducation civique",
+   "position": "Met en place une éducation civique exigeante à tous les niveaux du secondaire.",
+   "mesures": [
+    "philippot-les-patriotes-086"
+   ]
+  },
+  {
+   "sujet": "ecole-universite",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Renforcer l'éducation civique",
+   "position": "Enseignement de la citoyenneté et des institutions dès la 6e, avec épreuve diplômante à fort coefficient.",
+   "mesures": [
+    "markovic-parti-animaliste-480"
+   ]
+  },
+  {
+   "sujet": "medias-sondages",
+   "candidat": "melenchon-lfi",
+   "valeur": "Audiovisuel public indépendant et sondages encadrés",
+   "position": "Élit au Parlement les présidents de France Télévisions et Radio France, interdit les sondages politiques avant que les candidats soient connus et les derniers jours avant l'élection, publication des colonnes de redressement.",
+   "mesures": [
+    "melenchon-lfi-815",
+    "melenchon-lfi-820"
+   ]
+  },
+  {
+   "sujet": "medias-sondages",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Régulation des plateformes, médias et sondages",
+   "position": "Statut d'éditeur pour les grandes plateformes, neutralité des algorithmes en période électorale, audiovisuel public indépendant, ARCOM indépendante aux pouvoirs élargis, droit d'agrément des journalistes, transparence des sondeurs, droit à l'information dans la Constitution.",
+   "mesures": [
+    "tondelier-les-ecologistes-247",
+    "tondelier-les-ecologistes-248",
+    "tondelier-les-ecologistes-667",
+    "tondelier-les-ecologistes-743",
+    "tondelier-les-ecologistes-745",
+    "tondelier-les-ecologistes-747",
+    "tondelier-les-ecologistes-752",
+    "tondelier-les-ecologistes-801"
+   ]
+  },
+  {
+   "sujet": "medias-sondages",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Agence de vérification de l'information",
+   "position": "Agence indépendante de vérification financée par un euro par an et par abonné, contrôlée par des citoyens tirés au sort ; l'ARCOM peut demander un meilleur équilibre entre bonnes et mauvaises nouvelles.",
+   "mesures": [
+    "becht-sans-etiquette-275",
+    "becht-sans-etiquette-276"
+   ]
+  },
+  {
+   "sujet": "medias-sondages",
+   "candidat": "philippe-horizons",
+   "valeur": "Lutter contre la désinformation et les ingérences",
+   "position": "Protège le débat démocratique contre la désinformation et les ingérences étrangères.",
+   "mesures": [
+    "philippe-horizons-201"
+   ]
+  },
+  {
+   "sujet": "medias-sondages",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Lutter contre la désinformation et les ingérences",
+   "position": "Triple les effectifs et le budget de VIGINUM et s'appuie sur le DSA pour le retrait accéléré des campagnes de manipulation coordonnées.",
+   "mesures": [
+    "retailleau-les-republicains-405",
+    "retailleau-les-republicains-406"
+   ]
+  },
+  {
+   "sujet": "medias-sondages",
+   "candidat": "asselineau-upr",
+   "valeur": "Interdire la concentration des médias",
+   "position": "Interdit la concentration des médias, crée un statut de la presse et une Cour supérieure de l'audiovisuel, et interdit l'usage abusif des conditions d'utilisation des plateformes pour censurer des responsables.",
+   "mesures": [
+    "asselineau-upr-100",
+    "asselineau-upr-200"
+   ]
+  },
+  {
+   "sujet": "medias-sondages",
+   "candidat": "branco-les-ruches",
+   "valeur": "Expropriation des médias oligarchiques",
+   "position": "Exproprie les propriétaires de médias oligarchiques et transforme les médias en SCOP, transparence de l'actionnariat, institut de sondage unique étatique, interdiction des sondages un an avant les présidentielles, Arcom constituée populairement.",
+   "mesures": [
+    "branco-les-ruches-019",
+    "branco-les-ruches-629",
+    "branco-les-ruches-073",
+    "branco-les-ruches-038",
+    "branco-les-ruches-637",
+    "branco-les-ruches-037"
+   ]
+  },
+  {
+   "sujet": "medias-sondages",
+   "candidat": "lassalle-resistons",
+   "valeur": "Conditionner le financement public à l'indépendance",
+   "position": "Conditionne le financement public des médias privés et de la culture à l'indépendance des propriétaires.",
+   "mesures": [
+    "lassalle-resistons-081"
+   ]
+  },
+  {
+   "sujet": "medias-sondages",
+   "candidat": "mlekuz-trajectoire",
+   "valeur": "Information du public sur la constituante",
+   "position": "Partenariats avec France TV et Radio France, ARCOM missionnée pour le pluralisme et contre les fake news sur le processus, spots obligatoires sur l'assemblée constituante, journalistes et influenceurs accrédités.",
+   "mesures": [
+    "mlekuz-trajectoire-038",
+    "mlekuz-trajectoire-039",
+    "mlekuz-trajectoire-063",
+    "mlekuz-trajectoire-064",
+    "mlekuz-trajectoire-065"
+   ]
+  },
+  {
+   "sujet": "transparence",
+   "candidat": "melenchon-lfi",
+   "valeur": "Transparence accrue de l'action publique",
+   "position": "Publie systématiquement en données ouvertes les informations publiques des collectivités.",
+   "mesures": [
+    "melenchon-lfi-740"
+   ]
+  },
+  {
+   "sujet": "transparence",
+   "candidat": "ruffin-debout",
+   "valeur": "Transparence accrue de l'action publique",
+   "position": "Publie les missions de conseil commandées par l'État, une empreinte de décision sur chaque texte important, les notes des représentants d'intérêts et les montants versés aux acteurs externes des privatisations.",
+   "mesures": [
+    "ruffin-debout-045",
+    "ruffin-debout-047",
+    "ruffin-debout-055",
+    "ruffin-debout-065"
+   ]
+  },
+  {
+   "sujet": "transparence",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Transparence accrue de l'action publique",
+   "position": "Publication obligatoire des déclarations d'intérêts et situations patrimoniales des dirigeants de médias, actionnaires, producteurs et chroniqueurs réguliers.",
+   "mesures": [
+    "tondelier-les-ecologistes-801"
+   ]
+  },
+  {
+   "sujet": "transparence",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Transparence accrue de l'action publique",
+   "position": "Récapitulatif annuel des prélèvements et prestations par foyer, factures publiques en ligne, Haute Autorité pour la transparence publique inscrite dans la Constitution.",
+   "mesures": [
+    "becht-sans-etiquette-259",
+    "becht-sans-etiquette-260",
+    "becht-sans-etiquette-277"
+   ]
+  },
+  {
+   "sujet": "transparence",
+   "candidat": "asselineau-upr",
+   "valeur": "Transparence accrue de l'action publique",
+   "position": "Dévoile les contrats de l'État ou de l'UE avec les entreprises pharmaceutiques et lève le secret des conseils de défense sur la Covid-19.",
+   "mesures": [
+    "asselineau-upr-087"
+   ]
+  },
+  {
+   "sujet": "transparence",
+   "candidat": "branco-les-ruches",
+   "valeur": "Transparence accrue de l'action publique",
+   "position": "Transparence absolue des agendas et dépenses publiques tracées par chaîne de blocs, revenus fiscaux publiés, levée du secret sur les conseils de défense Covid, CADA renforcée, déclarations d'intérêts des magistrats et forces de sécurité.",
+   "mesures": [
+    "branco-les-ruches-072",
+    "branco-les-ruches-267",
+    "branco-les-ruches-276",
+    "branco-les-ruches-047",
+    "branco-les-ruches-725",
+    "branco-les-ruches-176",
+    "branco-les-ruches-060",
+    "branco-les-ruches-063",
+    "branco-les-ruches-137",
+    "branco-les-ruches-730"
+   ]
+  },
+  {
+   "sujet": "transparence",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Transparence accrue de l'action publique",
+   "position": "Lit et commente publiquement le projet de loi de finances début septembre, rend publiques et accessibles les discussions parlementaires et garantit la transparence de la vie politique.",
+   "mesures": [
+    "egger-solution-democratique-016",
+    "egger-solution-democratique-020"
+   ]
+  },
+  {
+   "sujet": "transparence",
+   "candidat": "lalanne-france-libre",
+   "valeur": "Transparence accrue de l'action publique",
+   "position": "Transparence des décisions gouvernementales, avec des caméras filmant les Conseils des ministres.",
+   "mesures": [
+    "lalanne-france-libre-012"
+   ]
+  },
+  {
+   "sujet": "transparence",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Transparence accrue de l'action publique",
+   "position": "Facilite l'accès aux données administratives et donne un pouvoir de sanction et d'astreinte à la CADA.",
+   "mesures": [
+    "markovic-parti-animaliste-568"
+   ]
+  },
+  {
+   "sujet": "transparence",
+   "candidat": "mathieu-sans-etiquette",
+   "valeur": "Transparence du processus constituant",
+   "position": "Publie un budget détaillé et des rapports réguliers sur dépenses, contrats et coûts électoraux, avec contrôle financier et évaluation indépendante (convention 17 à 33 M€, référendum 150 à 220 M€, soit 167 à 253 M€).",
+   "mesures": [
+    "mathieu-sans-etiquette-011"
+   ]
+  },
+  {
+   "sujet": "transparence",
+   "candidat": "mlekuz-trajectoire",
+   "valeur": "Transparence du processus constituant",
+   "position": "Publie en open data les contributions anonymisées du débat de société, les synthèses et la méthodologie.",
+   "mesures": [
+    "mlekuz-trajectoire-031"
+   ]
+  },
+  {
+   "sujet": "transparence",
+   "candidat": "rohou-mei",
+   "valeur": "Transparence accrue de l'action publique",
+   "position": "Rend consultables sur Internet les revenus imposables, à commencer par ceux des élus, et renforce la transparence de la vie publique.",
+   "mesures": [
+    "rohou-mei-009",
+    "rohou-mei-099"
+   ]
+  },
+  {
+   "sujet": "transparence",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Transparence accrue de l'action publique",
+   "position": "Transparence totale des comptes publics.",
+   "mesures": [
+    "tinland-republique-citoyenne-185"
+   ]
+  },
+  {
+   "sujet": "gouvernance-ecologique",
+   "candidat": "melenchon-lfi",
+   "valeur": "Planification écologique démocratique",
+   "position": "Lois-cadres de planification écologique et démocratique, conseil à la planification écologique, communes échelon de base et éco-régions chargées de l'eau, l'air, la terre ; revient sur l'affaiblissement des mécanismes de participation publique.",
+   "mesures": [
+    "melenchon-lfi-056",
+    "melenchon-lfi-076",
+    "melenchon-lfi-078",
+    "melenchon-lfi-479"
+   ]
+  },
+  {
+   "sujet": "gouvernance-ecologique",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Démocratiser la gouvernance de l'eau",
+   "position": "Transforme les comités de bassin en véritables « Parlements de l'eau ».",
+   "mesures": [
+    "glucksmann-place-publique-ps-125"
+   ]
+  },
+  {
+   "sujet": "gouvernance-ecologique",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Chambre citoyenne pour l'écologie",
+   "position": "Chambre citoyenne permanente de 150 citoyens tirés au sort organisée par le CESE, avec droit de veto, et six conventions sectorielles.",
+   "mesures": [
+    "mikolajczak-equinoxe-171",
+    "mikolajczak-equinoxe-172",
+    "mikolajczak-equinoxe-173",
+    "mikolajczak-equinoxe-174"
+   ]
+  },
+  {
+   "sujet": "gouvernance-ecologique",
+   "candidat": "ruffin-debout",
+   "valeur": "Démocratiser la gouvernance de l'eau",
+   "position": "Respecte et étend les prérogatives des parlements locaux de l'eau avec des collèges de citoyens tirés au sort ; gouvernance des éco-organismes révisée avec la société civile.",
+   "mesures": [
+    "ruffin-debout-152",
+    "ruffin-debout-210"
+   ]
+  },
+  {
+   "sujet": "gouvernance-ecologique",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Démocratiser la gouvernance de l'eau",
+   "position": "Change le mode de nomination des comités de bassin et commissions locales de l'eau pour supprimer la mainmise du préfet, avec représentation des écosystèmes et participation des citoyens.",
+   "mesures": [
+    "tondelier-les-ecologistes-088"
+   ]
+  },
+  {
+   "sujet": "gouvernance-ecologique",
+   "candidat": "rohou-mei",
+   "valeur": "Autorités indépendantes et recours environnementaux",
+   "position": "Mieux coordonner les règles environnementales, renforcer l'indépendance des autorités de contrôle et protéger l'accès au recours environnemental des citoyens et associations.",
+   "mesures": [
+    "rohou-mei-073",
+    "rohou-mei-098"
+   ]
+  },
+  {
+   "sujet": "defenseurs",
+   "candidat": "melenchon-lfi",
+   "valeur": "Défenseur des biens communs",
+   "position": "Crée un Défenseur des biens communs, chargé d'un rapport annuel public sur leur état.",
+   "mesures": [
+    "melenchon-lfi-215"
+   ]
+  },
+  {
+   "sujet": "defenseurs",
+   "candidat": "batho-generation-ecologie",
+   "valeur": "Défenseur de la santé",
+   "position": "Crée un Défenseur de la santé humaine et animale, doté de pouvoirs d'enquête et saisissable par les citoyens.",
+   "mesures": [
+    "batho-generation-ecologie-016"
+   ]
+  },
+  {
+   "sujet": "defenseurs",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Renforcer le Défenseur des droits",
+   "position": "Renforce pouvoirs, moyens et indépendance du Défenseur des droits : injonctions contraignantes, accès aux données sensibles, sanctions sur le modèle de la CNIL.",
+   "mesures": [
+    "glucksmann-place-publique-ps-311"
+   ]
+  },
+  {
+   "sujet": "defenseurs",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Défenseur de la santé",
+   "position": "Nomme un Défenseur de la santé pour prendre en compte la santé globale dans toutes les lois, avec pouvoir de suspendre des projets aux répercussions sanitaires insuffisamment évaluées.",
+   "mesures": [
+    "mikolajczak-equinoxe-197"
+   ]
+  },
+  {
+   "sujet": "defenseurs",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Renforcer le Défenseur des droits",
+   "position": "Remplace l'IGPN et l'IGGN par un organisme indépendant rattaché à la Défenseure des droits, compétent pour toutes les forces de sécurité.",
+   "mesures": [
+    "tondelier-les-ecologistes-703"
+   ]
+  },
+  {
+   "sujet": "defenseurs",
+   "candidat": "branco-les-ruches",
+   "valeur": "Défenseur des peuples",
+   "position": "Crée un défenseur des peuples élu pour neuf ans avec un collège de 36 membres, rattachant CSM, HATVP, inspections et Conseil d'État (conseil), avec droit de réquisition et d'appel de toute décision judiciaire.",
+   "mesures": [
+    "branco-les-ruches-010",
+    "branco-les-ruches-075",
+    "branco-les-ruches-100"
+   ]
+  },
+  {
+   "sujet": "defenseurs",
+   "candidat": "rohou-mei",
+   "valeur": "Défenseur de l'environnement",
+   "position": "Crée un Défenseur de l'Environnement indépendant chargé d'alerter, conseiller et intervenir face aux décisions menaçant gravement l'environnement.",
+   "mesures": [
+    "rohou-mei-072"
+   ]
+  },
+  {
+   "sujet": "simplification",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Simplifier les codes",
+   "position": "Simplifie les codes juridiques en supprimant dispositions inutiles, redondantes ou contradictoires, à partir des difficultés remontées par France Simplification.",
+   "mesures": [
+    "mikolajczak-equinoxe-144"
+   ]
+  },
+  {
+   "sujet": "simplification",
+   "candidat": "attal-renaissance",
+   "valeur": "Accélérer les projets",
+   "position": "Délai maximal de deux mois pour répondre aux porteurs de projets (silence vaut accord) inscrit dans la Constitution, un seul recours par projet avec décision en dix-huit mois, « test PME » avant chaque loi.",
+   "mesures": [
+    "attal-renaissance-084",
+    "attal-renaissance-132",
+    "attal-renaissance-177"
+   ]
+  },
+  {
+   "sujet": "simplification",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Recentrer la loi sur les principes",
+   "position": "Recentre la loi sur les grands principes (hors fiscalité et droit pénal), codes simplifiés, réécriture du droit sur des principes clairs, diagnostic préalable, rapport annuel des contradictions avec réponse législative sous douze mois.",
+   "mesures": [
+    "lisnard-nouvelle-energie-089",
+    "lisnard-nouvelle-energie-092",
+    "lisnard-nouvelle-energie-220",
+    "lisnard-nouvelle-energie-224",
+    "lisnard-nouvelle-energie-284"
+   ]
+  },
+  {
+   "sujet": "simplification",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Recentrer la loi sur les principes",
+   "position": "Recentre la loi sur les principes essentiels (le reste au règlement), loi annuelle de simplification ciblée et autorité indépendante de contrôle préalable dotée d'un pouvoir de veto.",
+   "mesures": [
+    "retailleau-les-republicains-112",
+    "retailleau-les-republicains-103",
+    "retailleau-les-republicains-111"
+   ]
+  },
+  {
+   "sujet": "defense-parlement",
+   "candidat": "melenchon-lfi",
+   "valeur": "Contrôle parlementaire des exportations d'armes",
+   "position": "Instaure un contrôle parlementaire effectif des exportations d'armes pour garantir le respect du droit international humanitaire.",
+   "mesures": [
+    "melenchon-lfi-950"
+   ]
+  },
+  {
+   "sujet": "defense-parlement",
+   "candidat": "roussel-pcf",
+   "valeur": "Contrôle parlementaire de la défense",
+   "position": "Reconstruit une défense nationale et populaire indépendante, sous contrôle exclusif du Parlement et du peuple.",
+   "mesures": [
+    "roussel-pcf-042"
+   ]
+  },
+  {
+   "sujet": "defense-parlement",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Contrôle parlementaire de la défense",
+   "position": "Associe le Parlement à la doctrine de dissuasion, crée un Office de contrôle parlementaire validant les exportations d'armes hors UE et OTAN, ouvre les données aux chercheurs, ONG et parlementaires, et renforce le rôle du Parlement en politique étrangère.",
+   "mesures": [
+    "tondelier-les-ecologistes-833",
+    "tondelier-les-ecologistes-834",
+    "tondelier-les-ecologistes-862"
+   ]
+  },
+  {
+   "sujet": "defense-parlement",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Transparence et vote populaire",
+   "position": "Rend transparentes les décisions de défense et d'intervention armée ; les décisions d'urgence confirmées par le Parlement (article 35) pourront être remises en cause par un vote populaire.",
+   "mesures": [
+    "egger-solution-democratique-024"
+   ]
+  },
+  {
+   "sujet": "defense-parlement",
+   "candidat": "lassalle-resistons",
+   "valeur": "Contrôle parlementaire de la défense",
+   "position": "Ouvre le Conseil de Défense à la représentation nationale pour contrôler par référendum ou vote l'engagement ou le retrait des forces, et permet au Parlement de contrôler les ventes d'armes.",
+   "mesures": [
+    "lassalle-resistons-144",
+    "lassalle-resistons-147"
+   ]
+  },
+  {
+   "sujet": "nominations",
+   "candidat": "ruffin-debout",
+   "valeur": "Contrôle des nominations",
+   "position": "Permet aux parlementaires de s'opposer à une nomination à la majorité simple (article 13), nomination des dirigeants d'établissements publics par un collège selon une procédure publique, stages d'immersion des ministres.",
+   "mesures": [
+    "ruffin-debout-062",
+    "ruffin-debout-063",
+    "ruffin-debout-034"
+   ]
+  },
+  {
+   "sujet": "nominations",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Contrôle des nominations",
+   "position": "Audition préalable des ministres par les deux chambres et vote de confirmation, pouvoirs de l'article 13 confiés au Gouvernement, nominations à l'audiovisuel public validées à la majorité qualifiée.",
+   "mesures": [
+    "tondelier-les-ecologistes-673",
+    "tondelier-les-ecologistes-675",
+    "tondelier-les-ecologistes-743"
+   ]
+  },
+  {
+   "sujet": "nominations",
+   "candidat": "attal-renaissance",
+   "valeur": "Spoil system",
+   "position": "Réforme les règles de nomination aux plus hautes fonctions et instaure un « spoil system à la française » par la Constitution.",
+   "mesures": [
+    "attal-renaissance-164",
+    "attal-renaissance-165"
+   ]
+  },
+  {
+   "sujet": "nominations",
+   "candidat": "lisnard-nouvelle-energie",
+   "valeur": "Gouvernement de douze ministres",
+   "position": "Nomme dès le premier jour un gouvernement de douze ministres et fait déposer dans les trente jours une loi d'habilitation pour transformer l'État par ordonnances.",
+   "mesures": [
+    "lisnard-nouvelle-energie-226",
+    "lisnard-nouvelle-energie-228"
+   ]
+  },
+  {
+   "sujet": "nominations",
+   "candidat": "le-pen-rn",
+   "valeur": "Ministère d'État de la Mer et de l'Outre-mer",
+   "position": "Crée un Ministère d'État de la Mer et de l'Outre-mer.",
+   "mesures": [
+    "le-pen-rn-044"
+   ]
+  },
+  {
+   "sujet": "nominations",
+   "candidat": "branco-les-ruches",
+   "valeur": "Ministères d'État et contrôle de l'administration",
+   "position": "Supprime le Premier ministre, crée des ministères d'État, valide les directeurs de cabinet et crée un contrôleur national dans chaque ministère.",
+   "mesures": [
+    "branco-les-ruches-015",
+    "branco-les-ruches-067",
+    "branco-les-ruches-095",
+    "branco-les-ruches-727"
+   ]
+  },
+  {
+   "sujet": "nominations",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Gouvernement issu de la société civile",
+   "position": "Nomme un Premier ministre et un gouvernement sans personnalités politiques, issus de la société civile et sans rémunération en attendant des résultats.",
+   "mesures": [
+    "collovati-le-peuple-francais-011"
+   ]
+  },
+  {
+   "sujet": "nominations",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Transparence des nominations",
+   "position": "Justifie publiquement toutes les nominations aux emplois civils et militaires, avec des critères permettant d'en comprendre la base.",
+   "mesures": [
+    "egger-solution-democratique-026"
+   ]
+  },
+  {
+   "sujet": "nominations",
+   "candidat": "markovic-parti-animaliste",
+   "valeur": "Ministre d'État de la Protection animale",
+   "position": "Crée un ministre d'État à la Protection animale, indépendant des autres ministères et doté de moyens suffisants.",
+   "mesures": [
+    "markovic-parti-animaliste-405"
+   ]
+  },
+  {
+   "sujet": "nominations",
+   "candidat": "mlekuz-trajectoire",
+   "valeur": "Premier ministre issu de la coalition arrivée en tête",
+   "position": "Nomme Premier ministre le ou la président·e du parti ou de la coalition arrivée en tête aux législatives, qui dirige la politique pendant la rédaction de la Constitution.",
+   "mesures": [
+    "mlekuz-trajectoire-016"
+   ]
+  },
+  {
+   "sujet": "nominations",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Gouvernement issu de la société civile",
+   "position": "Gouvernement participatif sans politiques professionnels : ministres et assistants issus de candidatures libres, mandat maximum d'un an renouvelable seulement en cas de résultat évident.",
+   "mesures": [
+    "tinland-republique-citoyenne-174"
+   ]
+  },
+  {
+   "sujet": "redevabilite",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Indicateurs de prospérité écologique",
+   "position": "Définit la politique économique selon des indicateurs de prospérité écologique (le PIB n'étant plus un objectif) et rattache le Haut commissariat au Plan au Parlement pour l'évaluation préalable des lois.",
+   "mesures": [
+    "tondelier-les-ecologistes-157"
+   ]
+  },
+  {
+   "sujet": "redevabilite",
+   "candidat": "becht-sans-etiquette",
+   "valeur": "Liste d'engagements suivie par les foyers",
+   "position": "Distribue à chaque foyer en début de mandat la liste des engagements, que les citoyens cochent au fil du temps lorsqu'ils sont tenus.",
+   "mesures": [
+    "becht-sans-etiquette-258"
+   ]
+  },
+  {
+   "sujet": "redevabilite",
+   "candidat": "retailleau-les-republicains",
+   "valeur": "Démissionner si le référendum est perdu",
+   "position": "Démissionne si le peuple désavoue par référendum la révision constitutionnelle.",
+   "mesures": [
+    "retailleau-les-republicains-498"
+   ]
+  },
+  {
+   "sujet": "redevabilite",
+   "candidat": "asselineau-upr",
+   "valeur": "Mandat remis en jeu à mi-mandat",
+   "position": "Remet en jeu son mandat à deux ans et demi si au moins 14 des 27 engagements ne sont pas tenus ou en cours.",
+   "mesures": [
+    "asselineau-upr-219"
+   ]
+  },
+  {
+   "sujet": "redevabilite",
+   "candidat": "egger-solution-democratique",
+   "valeur": "Bilan public mensuel",
+   "position": "Présente chaque mois un bilan public de la politique du gouvernement, des lois votées et des traités en négociation.",
+   "mesures": [
+    "egger-solution-democratique-013"
+   ]
+  },
+  {
+   "sujet": "redevabilite",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "Évaluation citoyenne directe",
+   "position": "Évaluation annuelle directe du gouvernement par les citoyens (démission d'un ministre jugé insatisfaisant deux fois de suite), évaluation des élus locaux, mandat validé au mérite et renouvelable tous les deux ans, y compris pour le Président.",
+   "mesures": [
+    "tinland-republique-citoyenne-020",
+    "tinland-republique-citoyenne-044",
+    "tinland-republique-citoyenne-175",
+    "tinland-republique-citoyenne-192"
+   ]
+  },
+  {
+   "sujet": "nature-regime",
+   "candidat": "kazib-revolution-permanente",
+   "valeur": "Assemblée unique",
+   "position": "Assemblée unique concentrant pouvoirs législatif et exécutif à la place du Sénat et de la Présidence, élue pour deux ans dès seize ans, révocable à tout moment.",
+   "mesures": [
+    "kazib-revolution-permanente-097",
+    "kazib-revolution-permanente-098"
+   ]
+  },
+  {
+   "sujet": "nature-regime",
+   "candidat": "roussel-pcf",
+   "valeur": "Refonder la République avec de nouveaux pouvoirs citoyens",
+   "position": "Refonde la République en donnant de nouveaux pouvoirs aux citoyens comme aux travailleurs.",
+   "mesures": [
+    "roussel-pcf-013"
+   ]
+  },
+  {
+   "sujet": "nature-regime",
+   "candidat": "ruffin-debout",
+   "valeur": "Rééquilibrer au profit du législatif et des contre-pouvoirs",
+   "position": "Rééquilibre les pouvoirs au profit du législatif avec des moyens renforcés, et donne plus de garanties à la justice, aux médias, aux associations et aux lanceurs d'alerte.",
+   "mesures": [
+    "ruffin-debout-071",
+    "ruffin-debout-070"
+   ]
+  },
+  {
+   "sujet": "nature-regime",
+   "candidat": "branco-les-ruches",
+   "valeur": "Refonte symbolique et conseil exécutif",
+   "position": "Refond les distinctions républicaines, intègre l'abeille à l'emblème national et crée un conseil exécutif des élus locaux et des cultes.",
+   "mesures": [
+    "branco-les-ruches-034",
+    "branco-les-ruches-076"
+   ]
+  },
+  {
+   "sujet": "nature-regime",
+   "candidat": "cheve-la-france-adulte",
+   "valeur": "République à quatre pouvoirs",
+   "position": "Sépare l'exécutif en un pouvoir décisionnaire central et un pouvoir appliquant local pour établir une République à quatre pouvoirs ; les décisions finales restent aux représentants élus.",
+   "mesures": [
+    "cheve-la-france-adulte-011",
+    "cheve-la-france-adulte-012",
+    "cheve-la-france-adulte-013"
+   ]
+  },
+  {
+   "sujet": "nature-regime",
+   "candidat": "legendre-a-nous-maintenant",
+   "valeur": "Disparition des partis",
+   "position": "Souhaite la disparition des partis politiques.",
+   "mesures": [
+    "legendre-a-nous-maintenant-050"
+   ]
+  },
+  {
+   "sujet": "nature-regime",
+   "candidat": "rohou-mei",
+   "valeur": "Exécutifs élus au scrutin direct",
+   "position": "Élit les exécutifs (maire, présidents de département et région, Président) au scrutin direct majoritaire à deux tours.",
+   "mesures": [
+    "rohou-mei-065"
+   ]
+  },
+  {
+   "sujet": "nature-regime",
+   "candidat": "tinland-republique-citoyenne",
+   "valeur": "République parlementaire",
+   "position": "Instaure une république parlementaire fondée sur la stricte séparation des pouvoirs, le chef du gouvernement étant chef de l'État élu par les députés pour cinq ans.",
+   "mesures": [
+    "tinland-republique-citoyenne-035",
+    "tinland-republique-citoyenne-039"
+   ]
+  },
+  {
+   "sujet": "parite",
+   "candidat": "melenchon-lfi",
+   "valeur": "Imposer la parité",
+   "position": "Impose la parité dans les institutions politiques et économiques, administrations, syndicats et associations, dans les exécutifs municipaux et communautaires (binôme maire-premier adjoint) et réforme la désignation des conseils communautaires.",
+   "mesures": [
+    "melenchon-lfi-425",
+    "melenchon-lfi-866",
+    "melenchon-lfi-867"
+   ]
+  },
+  {
+   "sujet": "parite",
+   "candidat": "glucksmann-place-publique-ps",
+   "valeur": "Imposer la parité",
+   "position": "Élit les conseils communautaires au suffrage universel direct par scrutin de liste paritaire.",
+   "mesures": [
+    "glucksmann-place-publique-ps-171"
+   ]
+  },
+  {
+   "sujet": "parite",
+   "candidat": "mikolajczak-equinoxe",
+   "valeur": "Imposer la parité",
+   "position": "Élit l'assemblée de pays à la proportionnelle sans prime majoritaire, sur liste paritaire.",
+   "mesures": [
+    "mikolajczak-equinoxe-142"
+   ]
+  },
+  {
+   "sujet": "parite",
+   "candidat": "tondelier-les-ecologistes",
+   "valeur": "Imposer la parité",
+   "position": "Contraint les communautés de communes et syndicats intercommunaux à respecter la parité.",
+   "mesures": [
+    "tondelier-les-ecologistes-683"
+   ]
+  },
+  {
+   "sujet": "parite",
+   "candidat": "branco-les-ruches",
+   "valeur": "Fin de la parité en petites communes",
+   "position": "Dans les communes de moins de 1000 habitants : tirage au sort si aucune ou une seule liste, retour du panachage et fin de la parité.",
+   "mesures": [
+    "branco-les-ruches-032"
+   ]
+  }
+ ]
+}

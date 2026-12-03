@@ -1,0 +1,77 @@
+{
+ "unite": "ruffin-debout/environnement-biodiversite",
+ "a_examiner": [
+  {
+   "ref": "environnement-biodiversite/agriculture-modele",
+   "position": "Transition vers une agriculture paysanne et bio, élevage herbager, haies et fermes à taille humaine, PSE généralisés (100 à 150 €/ha), fonds de garantie bio et PSE pour l'élevage semi-extensif."
+  },
+  {
+   "ref": "environnement-biodiversite/biodiversite-protection",
+   "position": "Investir dans la régénération des cours d'eau et zones humides, renforcer les Agences de l'eau pour la renaturation, lancer un programme de réhydratation des territoires et adapter les centrales nucléaires pour protéger la biodiversité aquatique."
+  },
+  {
+   "ref": "environnement-biodiversite/pesticides",
+   "position": "Transition vers une agriculture paysanne, bio en première ligne, sortant pas à pas des intrants de synthèse, rémunérée et accompagnée plutôt qu'imposée par des normes."
+  },
+  {
+   "ref": "environnement-biodiversite/zan",
+   "position": "Réformer le financement des collectivités via une dotation « transition écologique » pour la qualité des projets (sobriété foncière, renaturation), et ne pas artificialiser de terres pour un data center tant qu'une friche adaptée existe."
+  },
+  {
+   "ref": "environnement-biodiversite/eau-gouvernance",
+   "position": "Renforcer la démocratie de l'eau : respecter et étendre les pouvoirs des commissions locales de l'eau avec citoyens tirés au sort, fonds de péréquation amont-aval pour la GEMAPI et plus de moyens aux Agences de l'eau."
+  },
+  {
+   "ref": "environnement-biodiversite/condition-elevage",
+   "position": "Soutenir un modèle résilient privilégiant haies, parcours arborés et fermes à taille humaine plutôt que les fermes usines."
+  },
+  {
+   "ref": "environnement-biodiversite/nature-en-ville",
+   "position": "Organiser de grands chantiers participatifs de végétalisation et d'ombrage des espaces publics, cofinancés par la dotation « reconstruction écologique »."
+  },
+  {
+   "ref": "environnement-biodiversite/friches-urbanisme",
+   "position": "Urbanisme circulaire, encadrement des espaces commerciaux, plateformes logistiques et data centers, et prise en charge par l'État de 100 % des surcoûts de remobilisation des friches (environ 1 Md€/an)."
+  },
+  {
+   "ref": "environnement-biodiversite/forets",
+   "position": "Limiter la biomasse à 250-300 TWh/an, gérer ou acquérir publiquement les forêts privées délaissées, protéger les forêts des incendies et gérer le combustible."
+  },
+  {
+   "ref": "environnement-biodiversite/plastique-consigne",
+   "position": "Acter le retour de la consigne du verre pour bouteilles et contenants (20 à 50 réutilisations par bouteille)."
+  },
+  {
+   "ref": "environnement-biodiversite/reemploi-reparation",
+   "position": "Créer une Maison de la Réparation et du Réemploi par quartier et canton (environ 50 000 emplois), financées par une part des écocontributions, bonus réparation augmentés, prêt de matériel en médiathèques et financement des ateliers de réparation."
+  },
+  {
+   "ref": "environnement-biodiversite/justice-ecocide",
+   "position": "Créer une présomption de connaissance pour le dirigeant de la maison-mère, un délit de faute systémique, un délit de manquement au devoir de vigilance, encadrer la délégation de pouvoir et renforcer le statut des lanceurs d'alerte."
+  },
+  {
+   "ref": "environnement-biodiversite/rep-ecoconception",
+   "position": "Renforcer la supervision de l'État sur les filières REP, fin de la concurrence entre éco-organismes, gouvernance renforcée, fonds réemploi retirés aux éco-organismes, taxe « balai » et ambition accrue d'écoconception."
+  },
+  {
+   "ref": "environnement-biodiversite/zfe-air",
+   "position": "Faire organiser par toutes les métropoles des assises de la qualité de l'air, les mesures comme les ZFE venant des citoyens."
+  },
+  {
+   "ref": "environnement-biodiversite/dechets-traitement",
+   "position": "Grand programme d'investissement dans les usines de recyclage du futur et renforcement de la demande en produits recyclés via la commande publique."
+  },
+  {
+   "ref": "environnement-biodiversite/numerique-datacenters",
+   "position": "Moratoire de cinq ans sur les data centers non souverains, valorisation obligatoire de la chaleur, pas d'artificialisation tant qu'une friche existe, saisine obligatoire de la CNDP et dossier ICPE unique."
+  },
+  {
+   "ref": "environnement-biodiversite/grands-projets",
+   "position": "Mieux encadrer les implantations commerciales, logistiques et de data centers et remettre en question certains grands projets à l'empreinte foncière massive."
+  },
+  {
+   "ref": "environnement-biodiversite/risques-climat",
+   "position": "Porter le fonds Barnier de 300 M€ en 2026 à 1 Md€ en 2027, généraliser MIRAPI, péréquation amont-aval de la GEMAPI, régénération des écosystèmes, gestion du combustible et recherche-action sur incendies, eau et chaleur."
+  }
+ ]
+}

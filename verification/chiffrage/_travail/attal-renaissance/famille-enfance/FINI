@@ -1,0 +1,19 @@
+Les six mesures sont chiffrées dans `e01.jsonl`, et le validateur ne signale aucune erreur. La plupart des chiffres restent des ordres de grandeur à confiance faible.
+
+| Réf. | Mesure | Fourchette (Md€/an) | Méthode | Confiance |
+|---|---|---|---|---|
+| 026 | Former 200 000 professionnels de la petite enfance | 0,25 – 0,5 (coût) | calcul | faible |
+| 036 | Verser automatiquement la pension alimentaire | 0,05 – 0,5 (coût) | calcul | faible |
+| 069 | Carte « famille monoparentale » | 0,05 – 0,3 (coût) | calcul | faible |
+| 083 | Sortir les pensions alimentaires reçues du revenu imposable | 0,12 – 0,3 (perte de recette) | estimation officielle | moyenne |
+| 098 | Droit au répit pour les parents seuls | 0,06 – 0,75 (coût) | calcul | faible |
+| 128 | Accompagnement séparation dans chaque Caf | 0,05 – 0,3 (coût) | calcul | faible |
+
+- **083, la seule estimation officielle :** la direction de la législation fiscale chiffre l'exonération à 121 M€ par an. C'est dans le rapport n° 2121 de l'Assemblée nationale, pour les enfants mineurs. La borne haute ajoute les enfants majeurs et les droits liés au revenu fiscal de référence. Le gain de 590 M€ qu'apporterait la suppression de la déduction chez le parent payeur n'est pas retenu, car le candidat ne la propose pas.
+- **Les cinq autres sont des calculs fondés sur des hypothèses de ma part.** Ni le recours, ni les heures de garde, ni les effectifs, ni le coût par formation n'ont de source précise. Chaque calcul le dit dans le fichier.
+- **026 :** le coût par formation est une hypothèse (5 000 à 10 000 €). Je n'ai pas pu lire l'arrêté qui fixe la prise en charge du CAP petite enfance, car le PDF était illisible. Les 3 Md€ que le candidat chiffre déjà pour les places en crèche ne sont pas recomptés ici.
+- **Sources thin :** plusieurs PDF officiels n'étaient pas lisibles par l'outil (Cnaf, rapport de la Cour des comptes, arrêté), donc je n'ai pas pu en recopier d'extraits. Les mesures 069, 098 et 128 ne s'appuient que sur le taux de familles monoparentales de l'Insee (16,6 % en métropole en 2022).
+
+TERMINÉ 6 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/attal-renaissance/famille-enfance: 6/6 mesures chiffrées, 0 erreur(s)

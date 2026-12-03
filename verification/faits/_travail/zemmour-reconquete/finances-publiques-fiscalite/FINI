@@ -1,0 +1,28 @@
+J'ai vérifié les 8 éléments et relevé 5 incohérences ou omissions. Le validateur final donne zéro erreur. Les lignes sont dans `f01.jsonl` (les 8 éléments) et `f02.jsonl` (les incohérences).
+
+| Élément | Verdict | Point clé |
+|---|---|---|
+| a002 « tout est sourcé » | approximatif | Les 24 mesures sont listées et chiffrées. Une seule cite une source dans le texte consulté (IGF-IGAS 2025). |
+| a003 54 Md€ de Lecornu | exact | Annonce du 17 septembre 2026. Il s'agit d'un « effort » qui inclut aussi des mesures de recettes. |
+| a007 « seul budget qui baisse la dépense » | invérifiable | Aucun chiffrage indépendant du plan Knafo trouvé. Le RN annonce aussi 140 Md€ d'économies nettes d'ici 2032 (source de presse). |
+| a040 « peuple le plus taxé au monde » | approximatif | Eurostat 2024 : la France est 2e de l'UE (45,3 % du PIB) derrière le Danemark (45,8 %). Elle est 1re de la zone euro. La comparaison hors UE n'est pas vérifiée. |
+| a041 « dépenses les plus élevées du monde » | approximatif | La France est à 57,2 % du PIB en 2025, 2e de l'UE derrière la Finlande (57,5 %). La moyenne UE est de 49,5 %. |
+| a042 « seul parti » à baisser les impôts | approximatif | Le RN propose 30 Md€ de baisses d'impôts nettes sur le quinquennat (source de presse). Aucune source officielle ne tranche sur l'« urgence ». |
+| c003 16 Md€ | surestime | Presse 144,7 M€, syndicats 34,7 M€ de subvention d'État, associations 11,7 Md€ au total en 2022. Le site du candidat chiffre les mêmes lignes à 1,3–2,3 Md€. |
+| 022 associations politisées, 1 à 2 Md€ | invérifiable | La notion d'« association politisée » n'est définie nulle part, donc le périmètre ne peut pas être calculé. |
+
+**Incohérences et omissions relevées :**
+- **Tract et site :** le tract annonce 16 Md€ pour les subventions aux syndicats, à la presse et aux associations, contre 1,3 à 2,3 Md€ sur budget2027.fr.
+- **Autres lignes :** les montants diffèrent aussi pour l'aide au développement, les agences supprimées et l'AME. Le tract renvoie en plus à budget2026.fr alors que le plan est sur budget2027.fr.
+- **Total :** les 24 lignes donnent entre 138,4 et 145,4 Md€, donc le plancher « 140 au minimum » n'est pas garanti.
+- **« Par an » :** les 40 Md€ de la mesure 1 portent sur 5 ans, donc l'économie annuelle complète n'est atteinte qu'en fin de période.
+- **Omission :** aucune baisse d'impôt n'est chiffrée, alors que le plan se présente comme un moyen de « taxer moins ».
+
+**Limites :**
+- Plusieurs PDF (jaune budgétaire 2027, Sénat, note de l'Institut de l'Entreprise) n'ont pas pu être lus, donc je n'en ai pas recopié d'extrait. Pour les associations j'ai utilisé le chiffre 2022 (11,7 Md€) relayé par la Banque des Territoires.
+- Pour a003, l'extrait recopié se limite au mot « effort » : la page France 24 donnait la phrase complète mais trop longue pour la limite de citation.
+- Les verdicts a007 et a042 s'appuient sur Europe 1 (presse). Je n'ai donc pas conclu `faux` ou `trompeur`, que les consignes réservent aux sources officielles ou d'instituts.
+
+TERMINÉ 8 éléments vérifiés, 5 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/zemmour-reconquete/finances-publiques-fiscalite: 8/8 éléments vérifiés, 5 incohérence(s), 0 erreur(s)

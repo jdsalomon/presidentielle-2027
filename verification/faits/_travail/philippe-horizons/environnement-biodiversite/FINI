@@ -1,0 +1,18 @@
+Un seul élément était à vérifier, `philippe-horizons-a027`. Le verdict est « approximatif ». La validation finale passe sans erreur. Le fichier est `f01.jsonl`.
+
+- **Ce que dit la source officielle :** la page Eau France / Sispea, mise à jour en juin 2025, reprend l'estimation du Cerema de 2020 : « moins de 1 % du volume total des eaux traitées ». L'ordre de grandeur du candidat est donc correct.
+- **Pourquoi pas « exact » :** ce chiffre est une estimation de 2020, et je n'ai pas trouvé de mesure officielle plus récente. « Aujourd'hui » est donc un peu abusif.
+- **Cohérence avec l'objectif :** le Plan Eau de 2023 vise à multiplier par dix le volume réutilisé d'ici 2030. Cela correspond à l'objectif de 10 % du candidat, à partir d'une base inférieure à 1 %.
+
+Je n'ai relevé aucune incohérence ni omission, et je n'ai donc ajouté aucune ligne d'incohérence.
+
+- **a008 :** je n'ai pas cherché de données pour contrôler les « près de 150 milliards d'économies ». Je ne peux donc pas dire si ce chiffre tient.
+- **a009 :** les parts (la moitié, un quart, un quart) font bien 100 %.
+- **a010 :** je n'ai trouvé aucune contradiction avec les autres éléments fournis.
+
+TERMINÉ 1 éléments vérifiés, 0 incohérences
+
+Sources :
+- [La réutilisation des eaux usées traitées (REUT), Eau France / Sispea](https://www.services.eaufrance.fr/REUT)
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/philippe-horizons/environnement-biodiversite: 1/1 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

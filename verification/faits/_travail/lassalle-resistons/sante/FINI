@@ -1,0 +1,22 @@
+Les 6 éléments sont vérifiés et le validateur final ne signale aucune erreur. Les fichiers sont `f01.jsonl` (les 6 éléments) et `f02.jsonl` (1 omission et 1 incohérence).
+
+| Élément | Verdict | Points clés |
+|---|---|---|
+| a008 (27 000 lits supprimés) | approximatif | Le chiffre se situe entre 17 500 lits fermés fin 2018 et 43 500 fin 2023, d'après la DREES. Je n'ai pas obtenu le cumul exact à fin 2021. |
+| a009 (régime local « pour tous ») | trompeur | Le régime local ne vise que les salariés du régime général et leurs ayants droit (2,1 millions de bénéficiaires). Il ne remplace pas les mutuelles : 81 % de ses bénéficiaires en ont une (Sénat, 2012). |
+| a010 (la généralisation améliorerait les remboursements) | approximatif | Les remboursements seraient meilleurs, mais la généralisation supposerait environ 1,5 % de cotisations salariales en plus, ce que le programme ne dit pas. |
+| c002 (la Sécurité sociale couvrirait toutes les dépenses) | trompeur | Le régime local ne couvre pas toutes les dépenses : c'est un régime complémentaire partiel. |
+| c007 (recettes du cannabis contre l'addiction) | approximatif | Le Conseil d'analyse économique (CAE) estime les recettes à 2 à 2,8 Md€ par an. Il répartit leur affectation entre prévention, quartiers et lutte contre le trafic. |
+| c009 (appels d'offres à la place des crédits d'impôts) | invérifiable | Aucun montant n'est donné dans le programme. Le crédit d'impôt recherche représente 7,8 Md€ en 2023, tous secteurs confondus. |
+
+Plusieurs extraits viennent de relais de presse et non de la source primaire :
+- **Lits (a008) :** le PDF DREES de 2023 était illisible via WebFetch, donc l'extrait sur 43 500 lits vient de franceinfo.
+- **Cannabis (c007) :** la note du CAE était illisible aussi, donc l'extrait vient de franceinfo.
+- **Crédit d'impôt recherche (c009) :** la part de la pharmacie n'a pas pu être confirmée, la page du ministère de la Recherche répondant en erreur 503. L'extrait vient de Finance Innovation.
+- **Taux de cotisation (a010) :** l'extrait vient du site du régime local, dont la page ne décrit pas le régime comme « complémentaire ». Le taux de 1,3 % est confirmé par plusieurs sources.
+
+Dans `f02.jsonl`, l'omission porte sur la couverture de toutes les dépenses de santé, l'ouverture de 20 000 lits et le recrutement de 100 000 soignants, sans aucun chiffrage. L'incohérence oppose le « sans mutuelles » du programme au fait que le régime local est partiel.
+
+TERMINÉ 6 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/lassalle-resistons/sante: 6/6 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

@@ -1,0 +1,23 @@
+Les 19 positions sont examinées et le validateur passe avec zéro erreur. Les fichiers `p01.jsonl` à `p03.jsonl` sont dans `verification/faisabilite/_travail/lisnard-nouvelle-energie/etat-services-publics/`.
+
+**Points juridiques les plus lourds**
+- **Décentralisation :** classée « bloquée en l'état ». Le pouvoir normatif général des collectivités et la subsidiarité constitutionnelle supposent une révision.
+- **Normes :** le recentrage de la loi sur les principes demande aussi une révision.
+- **Agences :** le préfet ne peut pas reprendre la fonction des MRAe sans séparation avec son pouvoir d'autorisation.
+- **Volet agricole (démarches et droit à l'erreur) :** une partie dépend du règlement européen 2021/2116.
+
+**À relire avant publication**
+- **Extraits :** ils viennent de pages ouvertes, mais l'outil de lecture les restitue par un petit modèle. Un contrôle par sondage sur les pages d'origine est utile, en particulier pour les lignes de tableau (effectifs du Sénat et de l'Assemblée).
+- **Sources non officielles :** la décision du Conseil d'État de 2017 sur l'autorité environnementale est citée via un cabinet d'avocats. Plusieurs positions d'acteurs reposent sur la presse spécialisée.
+- **Validateur :** `outils/sources.py` ne reconnaît ni le National Audit Office, ni l'IFAU, ni le dépôt de l'université d'York. J'ai ajouté ou substitué des sources reconnues (gouvernement britannique, organisme vérificateur RPC, RePEc). Vous voudrez peut-être ajouter ces domaines à la liste.
+- **Externalisation :** le précédent britannique porte la mention « pas d'évaluation trouvée » au sens des consignes, tout en rapportant les constats de l'Institute for Government.
+
+**Lacunes**
+- Je n'ai pas vérifié de position récente des syndicats enseignants sur le recrutement par les chefs d'établissement.
+- Plusieurs positions n'ont aucun précédent évalué : organisation du gouvernement, démarches, statut, proximité et accessibilité.
+- La périodicité annuelle de la demande PAC n'est pas établie par l'article que j'ai ouvert ; la ligne le dit.
+- Aucun précédent sur une agence unique des retraites n'a été retenu.
+
+TERMINÉ 19 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/lisnard-nouvelle-energie/etat-services-publics: 19/19 positions examinées, 0 erreur(s)

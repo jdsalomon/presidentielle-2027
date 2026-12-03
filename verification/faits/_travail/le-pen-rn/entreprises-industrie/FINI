@@ -1,0 +1,18 @@
+Les 24 éléments sont vérifiés et le validateur final ne signale aucune erreur. Les fichiers `f01.jsonl` à `f04.jsonl` sont dans `verification/faits/_travail/le-pen-rn/entreprises-industrie/`.
+
+Quelques points à connaître :
+- **Productivité (a013, a019)** : la page OCDE citée par le candidat était inaccessible (403). J'ai vérifié avec Eurostat (productivité horaire, indice 2015=100). La France y recule de 2,1 % entre 2017 et 2022, contre +4,1 % pour l'UE, ce qui rend a013 approximatif. Le niveau de 2022 est au-dessus de celui de 2014, donc a019 est classé faux, avec la réserve que la série OCDE exacte n'a pas été consultée.
+- **199 règles et 34 règles (a029, c004)** : j'ai lu l'étude d'impact en PDF. Le chiffre de 199 seuils est bien à la p. 82. Le « 34 échappent au délai de carence » n'apparaît pas aux pages citées : il coïncide avec un autre sous-total du tableau. Ces deux éléments sont classés approximatifs, source déformée.
+- **Retour d'IS de 1,1 Md€ (a076)** : classé sous-estimé, d'après mon propre calcul (25 % × 16,2 Md€ = 4,05 Md€ au maximum). Je n'ai pas trouvé de chiffrage indépendant, et la déductibilité des impôts de production vient de sites secondaires, pas du Bofip.
+- **Invérifiables** : a016 (le baromètre n'est pas nommé), a061, c005 (fonds souverain, jamais chiffré), 194 (Madelin) et 201 (golden shares, détail du calcul non publié).
+- **Autres verdicts** : a012, a026, a031, a052, 188 sont exacts. a047 et c013 (rapport du Sénat) sont approximatifs : la fourchette est bien celle du Sénat, mais c'est une estimation au conditionnel. a011 est approximatif : le « plus bas historique » est vrai pour 2021, mais la part a remonté depuis. 189 (JEI) est sous-estimé : 25 M€ contre 50 M€ d'économie annoncée.
+- **Incohérences (5)** : trois incohérences et deux omissions.
+  - Le livret ne répartit pas les économies en trois tiers comme annoncé.
+  - Le contre-budget donne deux montants de baisses d'impôts, 45 Md€ et 20 Md€.
+  - Le chèque apprentissage du livret contredit la ligne d'économie de 1,6 Md€ du contre-budget.
+  - Le coût du chèque apprentissage n'est pas inscrit au contre-budget.
+  - Le fonds souverain n'est chiffré nulle part.
+
+TERMINÉ 24 éléments vérifiés, 5 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/le-pen-rn/entreprises-industrie: 24/24 éléments vérifiés, 5 incohérence(s), 0 erreur(s)

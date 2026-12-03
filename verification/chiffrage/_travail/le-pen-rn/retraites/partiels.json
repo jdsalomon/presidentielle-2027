@@ -1,0 +1,14 @@
+{
+ "examinees": [
+  "le-pen-rn-111",
+  "le-pen-rn-204"
+ ],
+ "partiels": [
+  {
+   "ref": "le-pen-rn-111",
+   "couverture": "partielle",
+   "couvert": "Le chiffrage rattaché (c010) porte sur la seule réforme Fillon : 5 Md€ de pertes sociales et fiscales pour le relèvement de l'âge légal de 60 à 62 ans, avancé pour justifier la réforme progressive.",
+   "non_couvert": "Le coût du système progressif lui-même (âge d'ouverture et durée de cotisation indexés sur l'âge d'entrée dans un emploi stable, jusqu'à 62 ans et 168 trimestres à partir de 25 ans) n'est pas établi par ce chiffrage. Il ne couvre pas non plus l'abrogation de la réforme Macron de 2023 évoquée par la mesure. Le chiffre de 1,5 Md€ de coût figure sur la mesure, mais n'est pas détaillé par ce chiffrage."
+  }
+ ]
+}

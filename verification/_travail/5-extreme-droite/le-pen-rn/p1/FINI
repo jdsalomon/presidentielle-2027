@@ -1,0 +1,12 @@
+TERMINÉ 78 affirmations, 18 chiffrages
+
+Le validateur donne 0 erreur sur les 78 affirmations et les 18 chiffrages. Les fichiers sont dans `verification/_travail/5-extreme-droite/le-pen-rn/p1/` : `a01` à `a04` et `b01` à `b03`.
+
+Quelques doutes :
+- **Contre-budget 2026 (tableaux, OCR) :** les citations des chiffres sont très courtes, par exemple « 32,4 », « 18,5 » ou « 143107 36093573 ». Les tableaux séparent les libellés de leurs montants, donc je n'ai pas pu citer une ligne complète. J'ai lu les pages 2 à 5 du PDF pour confirmer les valeurs.
+- **Écart de chiffre :** l'« économie baisse du besoin d'emprunt » vaut 1,51 Md€ en page 3 et 1,454 Md€ dans l'annexe. Je l'ai noté tel quel dans l'affirmation `a078` et dans un chiffrage `b03`.
+- **Mesures non rattachées :** le « retour TVA » de 1,82 Md€ (`a077`) a `mesures_liees: []`, car le texte ne dit pas à quelles mesures il se rattache. Les affirmations de contexte et de budget global n'ont pas non plus de mesure liée.
+- **Sources des annexes du livret entreprise :** pour `a011`, `a013` et `a017`, j'ai pris Banque Mondiale, OCDE et INSEE dans les annexes. L'annexe 4 (impôts de production) n'a pas de source clairement attribuée, donc `a022` n'en cite pas.
+- **Mesures déjà chiffrées :** je n'ai pas repris les chiffres du contre-budget qui figurent déjà dans le champ `chiffres` des mesures, comme le demandent les consignes.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/5-extreme-droite/le-pen-rn/p1: 78 affirmations, 18 chiffrages, 0 erreur(s)

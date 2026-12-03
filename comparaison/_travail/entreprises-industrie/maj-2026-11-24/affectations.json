@@ -1,0 +1,540 @@
+{
+ "nouveaux_sujets": [
+  {
+   "slug": "concentration-medias",
+   "question": "Faut-il encadrer par la loi la concentration capitalistique et sectorielle des entreprises de médias et de multimédia ?",
+   "description": "Seuils de concentration, limites à la détention capitalistique des médias."
+  },
+  {
+   "slug": "parite-dirigeants",
+   "question": "Faut-il imposer des quotas de mixité parmi les cadres dirigeants des entreprises ?",
+   "description": "Obligations de représentation de chaque sexe dans les instances dirigeantes, seuils de taille d'entreprise."
+  },
+  {
+   "slug": "infrastructures-concessions",
+   "question": "Quel avenir pour les concessions d'infrastructures (autoroutes) : régie publique ou renouvellement ?",
+   "description": "Reprise en gestion publique des autoroutes à l'échéance des concessions."
+  },
+  {
+   "slug": "fonds-souverain-actionnariat",
+   "question": "Faut-il créer un fonds souverain ou un fonds public d'actifs et quel rôle pour l'actionnariat des citoyens ?",
+   "description": "Fonds d'actifs publics, actionnariat des Français, investissement dans l'économie réelle."
+  },
+  {
+   "slug": "energie-production",
+   "question": "Quelle stratégie de production et d'électrification énergétique au service de l'industrie (nucléaire, éolien en mer, électrification des usages) ?",
+   "description": "Choix de mix et d'investissements de production d'énergie."
+  }
+ ],
+ "affectations": [
+  {
+   "id": "cazeneuve-la-convention-048",
+   "sujets": [
+    "concentration-medias"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-052",
+   "sujets": [
+    "normes-simplification"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-056",
+   "sujets": [
+    "impots-production",
+    "aides-publiques"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-059",
+   "sujets": [
+    "reindustrialisation"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-060",
+   "sujets": [
+    "etat-strategue"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-061",
+   "sujets": [
+    "normes-simplification",
+    "etat-strategue"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-062",
+   "sujets": [
+    "cir-recherche",
+    "investissement-productif"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-068",
+   "sujets": [
+    "reindustrialisation",
+    "formation-industrie",
+    "decarbonation-rse"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-069",
+   "sujets": [
+    "reindustrialisation",
+    "financement-epargne"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-070",
+   "sujets": [
+    "formation-industrie"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-078",
+   "sujets": [
+    "commande-publique"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-080",
+   "sujets": [
+    "reindustrialisation",
+    "decarbonation-rse"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-104",
+   "sujets": [
+    "industrie-defense"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-105",
+   "sujets": [
+    "industrie-defense",
+    "commande-publique"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-114",
+   "sujets": [
+    "etat-strategue",
+    "reindustrialisation"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-115",
+   "sujets": [
+    "etat-strategue"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-116",
+   "sujets": [
+    "libre-echange",
+    "protectionnisme-douanes"
+   ]
+  },
+  {
+   "id": "cazeneuve-la-convention-131",
+   "sujets": [
+    "etat-strategue",
+    "decarbonation-rse"
+   ]
+  },
+  {
+   "id": "attal-renaissance-192",
+   "sujets": []
+  },
+  {
+   "id": "attal-renaissance-196",
+   "sujets": [
+    "matieres-premieres"
+   ]
+  },
+  {
+   "id": "attal-renaissance-197",
+   "sujets": [
+    "matieres-premieres",
+    "economie-circulaire"
+   ]
+  },
+  {
+   "id": "attal-renaissance-198",
+   "sujets": [
+    "matieres-premieres",
+    "economie-circulaire"
+   ]
+  },
+  {
+   "id": "attal-renaissance-201",
+   "sujets": [
+    "aides-publiques",
+    "commande-publique"
+   ]
+  },
+  {
+   "id": "attal-renaissance-221",
+   "sujets": [
+    "financement-epargne",
+    "transmission-entreprises",
+    "tpe-pme-commerce"
+   ]
+  },
+  {
+   "id": "attal-renaissance-226",
+   "sujets": [
+    "etat-strategue",
+    "commande-publique",
+    "reindustrialisation"
+   ]
+  },
+  {
+   "id": "philippe-horizons-253",
+   "sujets": [
+    "prix-energie-industrie"
+   ]
+  },
+  {
+   "id": "collovati-le-peuple-francais-141",
+   "sujets": [
+    "commande-publique"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-034",
+   "sujets": [
+    "concentration-medias"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-041",
+   "sujets": [
+    "souverainete-numerique"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-051",
+   "sujets": [
+    "normes-simplification"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-053",
+   "sujets": [
+    "industrie-defense"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-070",
+   "sujets": []
+  },
+  {
+   "id": "villepin-la-france-humaniste-091",
+   "sujets": [
+    "outre-mer"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-099",
+   "sujets": [
+    "protectionnisme-douanes",
+    "decarbonation-rse"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-100",
+   "sujets": [
+    "commande-publique"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-115",
+   "sujets": [
+    "gouvernance-salaries"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-116",
+   "sujets": [
+    "gouvernance-salaries",
+    "dividendes-finance"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-128",
+   "sujets": [
+    "prix-energie-industrie"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-131",
+   "sujets": [
+    "filieres-agro-bois-textile"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-132",
+   "sujets": [
+    "prix-marges",
+    "filieres-agro-bois-textile"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-134",
+   "sujets": [
+    "filieres-agro-bois-textile",
+    "prix-marges"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-135",
+   "sujets": [
+    "filieres-agro-bois-textile",
+    "fonds-souverain-actionnariat"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-179",
+   "sujets": [
+    "gouvernance-salaries"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-197",
+   "sujets": [
+    "reprise-salaries-ess"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-199",
+   "sujets": [
+    "reprise-salaries-ess"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-209",
+   "sujets": [
+    "tpe-pme-commerce"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-212",
+   "sujets": [
+    "gouvernance-salaries",
+    "fonds-souverain-actionnariat"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-229",
+   "sujets": [
+    "transmission-entreprises"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-230",
+   "sujets": [
+    "foncier-projets"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-231",
+   "sujets": [
+    "impots-production"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-234",
+   "sujets": [
+    "fonds-souverain-actionnariat",
+    "nationalisations-pole-public"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-236",
+   "sujets": [
+    "infrastructures-concessions",
+    "nationalisations-pole-public"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-237",
+   "sujets": [
+    "etat-strategue",
+    "souverainete-numerique",
+    "energie-production"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-238",
+   "sujets": [
+    "reindustrialisation"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-239",
+   "sujets": [
+    "cir-recherche"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-240",
+   "sujets": [
+    "cir-recherche"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-241",
+   "sujets": [
+    "energie-production"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-242",
+   "sujets": [
+    "energie-production",
+    "decarbonation-rse"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-245",
+   "sujets": [
+    "normes-simplification"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-251",
+   "sujets": [
+    "parite-dirigeants"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-267",
+   "sujets": [
+    "formation-industrie"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-272",
+   "sujets": [
+    "formation-industrie"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-275",
+   "sujets": [
+    "cir-recherche"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-281",
+   "sujets": [
+    "cir-recherche"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-282",
+   "sujets": [
+    "cir-recherche",
+    "formation-industrie"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-283",
+   "sujets": [
+    "cir-recherche"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-284",
+   "sujets": [
+    "cir-recherche"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-295",
+   "sujets": [
+    "filieres-agro-bois-textile",
+    "normes-simplification"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-297",
+   "sujets": [
+    "filieres-agro-bois-textile",
+    "financement-epargne"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-299",
+   "sujets": [
+    "economie-circulaire"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-303",
+   "sujets": [
+    "foncier-projets",
+    "fonds-souverain-actionnariat"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-304",
+   "sujets": [
+    "fonds-souverain-actionnariat",
+    "reindustrialisation"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-305",
+   "sujets": [
+    "reindustrialisation",
+    "formation-industrie"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-306",
+   "sujets": [
+    "prix-energie-industrie"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-307",
+   "sujets": [
+    "tpe-pme-commerce",
+    "commande-publique",
+    "normes-simplification"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-308",
+   "sujets": [
+    "investissements-etrangers"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-309",
+   "sujets": [
+    "aides-publiques",
+    "decarbonation-rse"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-310",
+   "sujets": [
+    "decarbonation-rse"
+   ]
+  },
+  {
+   "id": "villepin-la-france-humaniste-311",
+   "sujets": [
+    "decarbonation-rse",
+    "transparence-controle"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "unite": "mikolajczak-equinoxe/energie-climat",
+ "a_examiner": [
+  {
+   "ref": "energie-climat/eolien-solaire",
+   "position": "Soutenir solaire et éolien : 0,8 Md€ (panneaux sur bâtiments publics, filières, raccordements) et 0,5 Md€ d'apport en 2027."
+  },
+  {
+   "ref": "energie-climat/nucleaire-nouveau",
+   "position": "Investir dans le nucléaire (0,6 Md€ : CEA, filière, formation, Autorité de sûreté), prêter 2 Md€ à EDF pour les EPR2 (taux plafonné à 2 %) et apporter 0,3 Md€ aux petits réacteurs modulaires."
+  },
+  {
+   "ref": "energie-climat/prix-electricite-gaz",
+   "position": "Baisser l'accise de 18 €/MWh pour les ménages (30,04 à 12,04) et de 10 €/MWh pour les entreprises (25,70 à 15,70), pour un coût de 4,6 Md€ en 2027."
+  },
+  {
+   "ref": "energie-climat/renovation-logements",
+   "position": "Renforcer MaPrimeRénov' (0,6 Md€), prêts de 300 M€ pour préfinancer les restes à charge, 0,2 Md€ pour le parc social et 0,2 Md€ pour les contrôles de qualité, en 2027."
+  },
+  {
+   "ref": "energie-climat/financement-transition",
+   "position": "Revoir le livret Développement durable, faciliter le crédit des PME industrielles écologiques et créer une Caisse Nationale de la Transition Énergétique avec 20 % de la taxe carbone."
+  },
+  {
+   "ref": "energie-climat/vehicules-electriques",
+   "position": "Ajouter 75 000 à 120 000 voitures en leasing social (1 Md€) et abaisser le seuil du malus au poids de 1 500 à 1 400 kg (0,4 Md€ de recettes)."
+  },
+  {
+   "ref": "energie-climat/fiscalite-carbone-fossiles",
+   "position": "Taxe carbone selon les émissions, visant au moins 100 €/tCO2e en 2030, 80 % redistribués aux ménages et 20 % à une Caisse de la transition ; contribution de 25 % sur la marge exceptionnelle des raffineurs et fin progressive des tarifs réduits du gazole non routier hors agriculture."
+  },
+  {
+   "ref": "energie-climat/chaleur-batiments-villes",
+   "position": "Adapter écoles et mairies (2 Md€ en 2027), végétaliser 5 000 cours d'école (1 Md€), ombrières, lieux frais, climatisation par pompes à chaleur réversibles des lieux sensibles (2 Md€), veille des isolés, plan blanc hôpital, logements sociaux."
+  },
+  {
+   "ref": "energie-climat/precarite-energetique",
+   "position": "Étendre le chèque énergie à environ 7 millions de ménages (2,5 millions de plus) et porter le chèque moyen de 153 € à environ 285 € (1,4 Md€)."
+  },
+  {
+   "ref": "energie-climat/industrie-relocalisation",
+   "position": "Faciliter l'accès au crédit des PME industrielles écologiques et stratégiques, notamment par la CNTE."
+  },
+  {
+   "ref": "energie-climat/commerce-carbone-frontieres",
+   "position": "Taxation douanière des produits importés selon leur empreinte carbone, en cohérence avec le MACF."
+  },
+  {
+   "ref": "energie-climat/reseau-stockage",
+   "position": "Financer le réseau : stockage par batteries et pompage (0,4 Md€), recherche et pilotage (0,2 Md€) en 2027."
+  },
+  {
+   "ref": "energie-climat/incendies-securite-civile",
+   "position": "Véhicules et avions bombardiers d'eau (0,4 Md€), 5 000 sapeurs-pompiers professionnels (0,2 Md€), débroussaillement et pare-feux (0,4 Md€) en 2027."
+  },
+  {
+   "ref": "energie-climat/nucleaire-surete-dechets",
+   "position": "Investir 0,6 Md€ en 2027 : CEA (0,3), filière et fournisseurs (0,1), formation (0,1), Autorité de sûreté (0,1)."
+  },
+  {
+   "ref": "energie-climat/aerien",
+   "position": "Taxe sur les billets selon la classe et la distance (barème de la Convention citoyenne, 3 Md€, exception outre-mer) et TVA normale sur les billets (0,3 Md€)."
+  },
+  {
+   "ref": "energie-climat/chaleur-travail",
+   "position": "Aménager les horaires et arrêter les chantiers lors des vigilances rouges, salariés indemnisés par l'activité partielle (1,2 Md€)."
+  },
+  {
+   "ref": "energie-climat/democratie-referendum",
+   "position": "Chambre citoyenne pour l'écologie de 150 citoyens tirés au sort, permanente, avec droit de veto sur les lois, et six conventions sectorielles dont l'énergie."
+  },
+  {
+   "ref": "energie-climat/consommation-publicite",
+   "position": "Taxe de 5 % sur la publicité pour les produits les plus polluants (0,2 Md€) et affichage systématique de l'éco-score."
+  }
+ ]
+}

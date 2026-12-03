@@ -1,0 +1,18 @@
+Les six éléments sont vérifiés et le validateur final ne signale aucune erreur. Les lignes sont dans `f01.jsonl`, les incohérences et omissions dans `f02.jsonl`.
+
+- **a053 (maires, confiance, démissions) : approximatif.** Le baromètre Cevipof de février 2025 donne 61 % de confiance dans les maires, contre 40 % pour les députés. Le ministère de l'Intérieur a enregistré 2 189 démissions entre juillet 2020 et mars 2025, soit 417 par an contre 129 sur le mandat 2009-2014. En revanche, la première cause de démission est la tension au sein du conseil municipal (31 %), pas le sentiment d'abandon.
+- **a054 (Limoges, 17-18 octobre) : approximatif.** L'incendie volontaire de l'hôtel de ville de Limoges le 17 octobre 2026 est confirmé. Je n'ai trouvé aucune source qui établisse le rôle des maires en général « en première ligne ».
+- **a135 (aménagement d'après-guerre) : invérifiable.** C'est un jugement historique. Je n'ai trouvé aucune donnée qui relie le tout-voiture, la pauvreté des grands ensembles ou le modèle agricole aux choix d'aménagement.
+- **a136 (mondialisation, usines, État) : approximatif.** Le recul de l'industrie est établi par l'Insee. L'attribution à la mondialisation et au désengagement de l'État reste une interprétation.
+- **c022 (plan 10 000 cafés) : invérifiable.** Le programme ne donne aucun montant. Les 1 000 nouveaux cafés représenteraient environ 3 % des quelque 35 000 cafés actuels.
+- **c041 (versement territorial) : invérifiable.** Il n'y a ni montant ni périmètre, et le compte rendu du Sénat sur les centres de données ne mentionne aucune compensation pour les riverains.
+
+J'ai relevé deux points dans `f02.jsonl` :
+- **Incohérence :** le plan s'appelle « 10 000 cafés » mais son objectif chiffré est de plus de 1 000 ouvertures.
+- **Omission :** les propositions 178 et 256 n'ont aucun coût dans le texte.
+
+Sur les extraits, WebFetch a paraphrasé certaines pages au lieu de les citer mot pour mot. J'ai donc recopié des fragments courts, tels que cités dans ses retours. Je n'ai pas pu lire le rapport n° 1026 de l'Assemblée nationale (PDF illisible) et je l'ai remplacé par le rapport du Congrès des notaires de 2018, plus ancien.
+
+TERMINÉ 6 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste/territoires-ruralite: 6/6 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

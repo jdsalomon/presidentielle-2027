@@ -1,0 +1,17 @@
+J'ai chiffré les trois mesures dans `e01.jsonl`. Le validateur donne 3/3 mesures chiffrées et 0 erreur, en mode partiel comme en mode final.
+
+Aucune des trois n'a d'estimation officielle ni indépendante propre. Ce sont donc des calculs, tous avec une confiance « faible » : les montants unitaires sont des hypothèses de ma part, écrites dans `hypotheses`.
+
+| Mesure | Sens | Fourchette (Md€/an) | Base du calcul |
+|---|---|---|---|
+| 153, « super Dutreil agricole » | perte de recette | 0,2 à 0,8 | Le Dutreil coûte plus de 5,5 Md€ en 2024 (Cour des comptes). L'agriculture en pèse 5 % (IPP), soit environ 0,25 Md€. J'ai supposé une exonération portée de 75 % à 100 %, une extension hors pacte et des aides à l'installation. |
+| 154, aides à la robotisation | coût | 0,1 à 0,4 | L'enveloppe France 2030 de 400 M€ pour les agroéquipements (environ 0,08 Md€ par an sur 5 ans) sert de repère. J'ai supposé une aide durable de 3 à 5 fois cet effort. |
+| 157, 100 territoires de souveraineté alimentaire | coût | 0,04 à 0,19 | J'ai supposé 0,5 à 2 M€ par territoire, moins les 10 M€ déjà versés en 2025 aux projets alimentaires territoriaux. |
+
+- **Source du chiffre 153 :** le rapport de l'IPP est un PDF illisible pour mon outil, et le site de la Cour des comptes était inaccessible. L'extrait « 31 % / 5 % » vient donc du résumé de recherche du rapport, non d'une lecture directe. Le coût de 5,5 Md€ est cité via Previssima, qui reprend le rapport de la Cour.
+- **Dates des sources 154 et 157 :** la source du 154 date de 2022 et 2023. Le communiqué du ministère pour le 157 n'est pas daté précisément au-delà de 2025.
+- **Chiffrages du candidat :** aucun de ceux que vous m'avez donnés ne couvre ces trois mesures, donc rien n'a été retranché.
+
+TERMINÉ 3 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/philippe-horizons/agriculture-alimentation: 3/3 mesures chiffrées, 0 erreur(s)

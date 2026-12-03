@@ -1,0 +1,105 @@
+{
+ "unite": "becht-sans-etiquette/sante",
+ "a_examiner": [
+  {
+   "ref": "sante/couverture-remboursement",
+   "position": "Porte progressivement la consultation à 40 €, rembourse mieux les actes de biologie, facture la consultation aux urgences en cas de bobo alors qu'une autre solution existe, et garantit un accès à la Sécu aux expatriés."
+  },
+  {
+   "ref": "sante/deserts-medicaux",
+   "position": "Garantit un médecin traitant à moins de 30 min sous 48 h, via téléconsultation en maisons de santé, facultés de médecine dans presque chaque département, cumul emploi-retraite facilité et renforcement des infirmiers en pratique avancée."
+  },
+  {
+   "ref": "sante/hopital-capacites",
+   "position": "Maintient des hôpitaux de proximité pour les premiers soins et organise la coopération entre grands centres et hôpitaux ruraux, en revenant sur l'hyperspécialisation."
+  },
+  {
+   "ref": "sante/prevention",
+   "position": "Rémunère la prévention comme le curatif, cours d'hygiène et de santé scolaires, sport reconnu comme thérapeutique et objectif d'espérance de vie en bonne santé au-delà de 80 ans."
+  },
+  {
+   "ref": "sante/sante-scolaire-jeunes",
+   "position": "Un infirmier à terme dans chaque établissement du secondaire, cours d'hygiène et de santé, sophrologie et méditation à l'école."
+  },
+  {
+   "ref": "sante/sante-mentale",
+   "position": "Sophrologie et méditation à l'école, groupes de parole et gestion du stress au travail, obligation de soins pour les personnes atteintes de troubles psychiatriques dangereux."
+  },
+  {
+   "ref": "sante/personnels-soignants",
+   "position": "Priorité de logement pour soignants, cumul emploi-retraite des médecins sans cotiser à fonds perdus et réforme de la nomenclature des infirmiers libéraux."
+  },
+  {
+   "ref": "sante/financement-hopital",
+   "position": "Remplace la T2A par un financement par parcours de soins (un tiers de temps soignant gagné) et harmonise les pratiques entre hôpital public et privé non lucratif."
+  },
+  {
+   "ref": "sante/souverainete-medicaments",
+   "position": "Autonomie en santé, nouvelle politique industrielle du médicament avec 20 Md€ de recherche sur 7 ans, préférence européenne dans la commande publique et stocks stratégiques gérés par un secrétariat d'État."
+  },
+  {
+   "ref": "sante/dependance-ehpad",
+   "position": "Privilégie le maintien à domicile avec une filière de la dépendance (repas, soins, aides ménagères, logement) reliée à la médecine de ville et à l'hôpital, plutôt que de nouveaux établissements."
+  },
+  {
+   "ref": "sante/pilotage-strategie",
+   "position": "Fixe le cap de la santé tous les 5 ans par une loi de programmation et crée un secrétariat d'État à la santé publique fusionnant cinq agences."
+  },
+  {
+   "ref": "sante/acces-delais-urgences",
+   "position": "Médecin traitant à moins de 30 min sous 48 h, spécialiste à moins d'une heure sous 3 mois (15 jours en urgence), scanner ou IRM en moins d'un mois, hôpitaux de proximité, maisons de santé pour urgences non vitales et garantie de 15 services de proximité."
+  },
+  {
+   "ref": "sante/sante-environnement",
+   "position": "Plan « Ambition Phyto Zéro » pour se passer des pesticides d'ici 10 ans, sous quatre conditions (production, qualité, revenus, prix)."
+  },
+  {
+   "ref": "sante/sante-travail",
+   "position": "Groupes de parole, gestion du stress et cours de manutention contre les TMS, stages financés contre l'épuisement et statut adapté pour ceux que la santé empêche de travailler."
+  },
+  {
+   "ref": "sante/formation-medecins",
+   "position": "Augmente de 20 % les quotas d'étudiants en santé, ouvre une faculté de médecine dans presque chaque département et envisage de ramener les études de médecine générale de 10 à 8 ans."
+  },
+  {
+   "ref": "sante/numerique-ia-donnees",
+   "position": "Dossier médical partagé intégré à la carte d'identité numérique, téléconsultation depuis les maisons de santé et acheminement de traitements d'urgence par drones en zone rurale."
+  },
+  {
+   "ref": "sante/pandemies-crises",
+   "position": "Fait gérer par un secrétariat d'État à la santé publique les stocks stratégiques de masques, respirateurs et médicaments."
+  },
+  {
+   "ref": "sante/recherche-sante",
+   "position": "Vaincre le cancer en 10 ans et faire reculer Alzheimer et Parkinson, 20 Md€ d'investissement dans la recherche en santé sur 7 ans et moyens pour Pasteur, laboratoires et biotechs."
+  },
+  {
+   "ref": "sante/arrets-maladie",
+   "position": "Mieux contrôler CMU, arrêts maladie et accidents du travail pour réduire les fraudes."
+  },
+  {
+   "ref": "sante/agences-administration",
+   "position": "Supprime les ARS, missions confiées aux préfets avec les élus, et fusionne les cinq grandes agences dans un secrétariat d'État à la santé publique."
+  },
+  {
+   "ref": "sante/aide-medicale-etat",
+   "position": "Supprime le titre étranger malade et les accords permettant un tourisme sanitaire, sauf situation humanitaire exceptionnelle décidée par le ministre."
+  },
+  {
+   "ref": "sante/drogues",
+   "position": "Accompagne les consommateurs par des programmes de justice résolutive pour faire baisser la demande."
+  },
+  {
+   "ref": "sante/professions-sante",
+   "position": "Renforce les infirmiers en pratique avancée, fait du généraliste le coordinateur du parcours, réforme la nomenclature infirmière et revalorise prévention et consultation (40 €)."
+  },
+  {
+   "ref": "sante/outre-mer",
+   "position": "Applique le Pacte des Territoires outre-mer avec moyens supplémentaires pour rattraper le retard en eau potable, équipements sportifs et santé."
+  },
+  {
+   "ref": "sante/pharmacies",
+   "position": "Un pharmacien traitant payé au forfait par patient, pouvant renouveler certaines ordonnances et délivrer des biosimilaires, et médicaments délivrés à la dose."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+Les neuf positions sont examinées et le validateur ne signale aucune erreur. Les lignes sont dans `p01.jsonl`, `p02.jsonl` et `p03.jsonl`, sous `verification/faisabilite/_travail/lisnard-nouvelle-energie/enseignement-superieur-recherche/`.
+
+| Position | Voie | Verdict juridique | Verdict politique |
+|---|---|---|---|
+| Parcoursup, libre accès, LAS/PASS | loi | sous conditions | majorité suffit |
+| Consortium, clusters, capital | loi | sous conditions | majorité suffit |
+| Programmation de la recherche en santé | loi | possible | majorité suffit |
+| Priorités de la recherche en santé | loi | sous conditions | majorité suffit |
+| Formation des soignants | loi | sous conditions | majorité suffit |
+| Laser et déchets nucléaires | sans objet | sans objet | sans objet |
+| Centres de formation ruraux | sans objet | sans objet | sans objet |
+| Nouvelles techniques génomiques, INRAE | droit européen | bloqué en l'état | autres acteurs |
+| Voile à l'université | loi | incertain | majorité suffit |
+
+Points à connaître avant publication :
+
+- **Contexte qui a changé** : fin octobre 2026, le gouvernement a annoncé le remplacement de Parcoursup pour la campagne 2028. Il va aussi vers une voie unique d'accès aux études de santé.
+- **Génomique** : le blocage porte sur le « sans délai », car le règlement européen adopté en juin 2026 ne s'applique qu'à partir du 17 juillet 2028. Le recentrage d'INRAE relève, lui, du droit national.
+- **Doublement en médecine** : l'arrêté d'octobre 2026 prévoit +18,9 % de places d'ici 2030, et les doyens disent être au maximum de leurs capacités.
+- **Sources de second rang** : certaines affirmations reposent sur la presse ou des sites d'information, notamment les annonces sur Parcoursup et la position des doyens. L'article 27 du règlement sur les aides d'État est cité d'après sa reproduction sur legislation.gov.uk, dans sa version d'origine.
+- **À vérifier à la main** :
+  - La version en vigueur de la directive 2005/36/CE sur la formation médicale n'a pas été ouverte.
+  - Le texte officiel de l'article L4131-2 n'a pas été ouvert : il est cité via l'Ordre des médecins.
+  - La portée de la loi de 2004 sur le voile et le statut d'INRAE viennent de résultats de recherche, sans page officielle citée.
+  - Plusieurs extraits de pages web ont été obtenus par un outil qui résume : mieux vaut les comparer aux originaux.
+
+TERMINÉ 9 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/lisnard-nouvelle-energie/enseignement-superieur-recherche: 9/9 positions examinées, 0 erreur(s)

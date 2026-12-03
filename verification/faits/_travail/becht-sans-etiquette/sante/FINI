@@ -1,0 +1,24 @@
+Les 15 éléments du thème « santé » d'Olivier Becht sont vérifiés et le validateur final n'indique aucune erreur. Les fichiers sont `f01.jsonl` (10 éléments), `f02.jsonl` (5 éléments) et `f03.jsonl` (3 incohérences ou omissions), dans `verification/faits/_travail/becht-sans-etiquette/sante/`.
+
+| Verdict | Éléments |
+|---|---|
+| Faux | a083 (espérance de vie en bonne santé de 75-76 ans) : les données donnent environ 64-65 ans. |
+| Trompeur | a087 : le ministère de la Santé indique qu'il n'y a plus de carte Vitale surnuméraire depuis avril 2024. De plus, il s'agissait de cartes en doublon, pas de « fausses » cartes. |
+| Surestimé | a001 (gain de 10 ans en bonne santé). |
+| Approximatif | a006, a038, a082, a084, a085, a086, a089, c012 |
+| Invérifiable | a039, a088, a090, c014 : aucune donnée fiable ne permet de trancher. |
+
+Quelques limites à connaître :
+- Les pages de la Cour des comptes (connexion refusée) et de l'OCDE (erreur 403) n'ont pas pu être ouvertes. Pour la Cour des comptes, le chiffre de 6,3 millions sans médecin traitant vient de Que Choisir, qui reprend son rapport. Pour l'OCDE, les extraits viennent des résultats de recherche.
+- Les PDF de la DREES étaient illisibles. Les chiffres 2024 de la DREES viennent de Silvereco, qui les reprend.
+- Les extraits de a089 (44 spécialités) viennent d'un site de préparation à l'internat, pas d'une source officielle. Le chiffre de « une trentaine » de spécialités en Europe n'a pas été vérifié.
+- La distance de 120 km entre Mulhouse et Strasbourg (a082) n'a pas été vérifiée.
+
+Les trois lignes de `f03.jsonl` :
+- **a001 / a083 :** le programme annonce +10 ans, mais son propre objectif chiffré est +4 à +5 ans (de 75-76 ans à plus de 80 ans).
+- **a129 / a138 :** « 100 milliards de dépenses nouvelles » et « 45 milliards par an » ne sont pas dans la même unité. Les deux montants ne se comparent pas à partir du texte.
+- **Omission :** la hausse de 20 % des quotas d'étudiants, les facultés de médecine départementales et la revalorisation des chercheurs ne sont pas chiffrées. Seuls les 20 milliards pour la recherche le sont.
+
+TERMINÉ 15 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/becht-sans-etiquette/sante: 15/15 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

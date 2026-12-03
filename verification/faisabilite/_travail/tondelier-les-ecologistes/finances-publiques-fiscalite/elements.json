@@ -1,0 +1,157 @@
+{
+ "unite": "tondelier-les-ecologistes/finances-publiques-fiscalite",
+ "a_examiner": [
+  {
+   "ref": "finances-publiques-fiscalite/sectoriel",
+   "position": "Financement durable des universités, suppression de la CVEC, loi intégrale VSS à 3 Md€, recherche européenne doublée, ANR vers des conventions pluriannuelles, rééquilibrage du budget culture, et subventions d'apprentissage réduites et conditionnées."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/aides-ent",
+   "position": "Aides conditionnées à des critères environnementaux et sociaux avec sanctions et remboursement, plans de transition pour les entreprises de plus de 250 salariés, conditions pour l'industrie de défense."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/is",
+   "position": "Impôt minimal sur les sociétés de plus d'un milliard de CA, taux modulé selon l'usage des bénéfices contre les rachats d'actions, TSN de 3 à 5 %, taxe sur superprofits pétrogaziers et maritimes, taux minimum de 25 %, IS réduit pour TPE-PME."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cotis",
+   "position": "Exonérations conditionnées et supprimées au-dessus de 1,6 smic, CSG progressive et +1 point pour la CNAM, hausses de cotisations vieillesse, refus de la capitalisation, bonus-malus sur contrats courts."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cadre",
+   "position": "Loi de programmation climatique, pacte fiscal vert 2027-2032, politique économique pilotée par des indicateurs de prospérité écologique (PIB comme outil technique), assouplissement de l'article 40."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/effectifs",
+   "position": "En finir avec la dépendance aux cabinets de conseil."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/successions",
+   "position": "Barème progressif unique avec tranches au-delà de 4 M€ et 13 M€, suppression de l'abattement assurance-vie et niche Copé, Dutreil plafonné à 50 % au-delà de 50 M€, part des droits à la branche autonomie."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/energie",
+   "position": "Unifier l'accise gaz-électricité, baisser la TVA sur l'abonnement électrique et supprimer progressivement les niches fiscales fossiles."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ue",
+   "position": "Supprimer les contraintes du Pacte de stabilité, exclure les investissements de transition du déficit, budget de l'UE à 2 % du PIB européen en 2035 et 5 % en 2050, ressources propres, emprunt commun, réforme de la PAC."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/banques",
+   "position": "Séparer banques de dépôt et activités spéculatives, relever les fonds propres, orienter le pôle public vers la transition, adopter un Community Reinvestment Act, plafonner les frais bancaires, créer un fonds souverain « livret industrie » et exiger des plans de sortie des fossiles."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/trajectoire",
+   "position": "Loi de programmation 2027-2032 conciliant transition, engagements européens et services publics, avec renégociation de la trajectoire de déficit et recettes complémentaires possibles ; dette stabilisée grâce à un impôt plus progressif."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/fortune",
+   "position": "Taxe Zucman de 2 % au-delà de 100 M€ de patrimoine et rétablissement de l'ISF avec composante climatique."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/fraude",
+   "position": "Lutte renforcée contre fraude et paradis fiscaux, exit tax étendue, réexamen de 125 conventions fiscales, fin de la CJIP, lutte contre blanchiment, narcotrafic et circuits clandestins."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/local",
+   "position": "Loi organique garantissant la compensation des transferts, DGF transparente, pouvoir de taux accru, CVAE rétablie, TVA et IS pour les régions, nationalisation du RSA, fédéralisme différencié."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/invest",
+   "position": "Adopter une loi de programmation climatique, créer le fonds « France Verte 2040 » avec taxe sur les superprofits pétrogaziers, doter le plan d'adaptation de 7 Md€ par an d'ici 2032 et orienter le pôle public bancaire vers la transition."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/niches",
+   "position": "Supprimer les niches fossiles et défavorables au climat, l'abattement assurance-vie et la niche Copé, plafonner le Dutreil et le total des niches par foyer."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ir",
+   "position": "Baisser l'impôt des tranches basses, créer une tranche à 60 % au-delà de 250 000 € et supprimer l'abattement de 10 % des retraités."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/capital",
+   "position": "Exit tax étendue, fin de l'abattement assurance-vie, TTF à 0,7 %, CSG capital +3 points, flat tax +3 points avec plus-values progressives selon la durée."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/subventions",
+   "position": "Subventions encadrées par conventions pour les associations, soutien au cinéma, à la musique, au sport amateur et aux médias indépendants, audiovisuel public à financement pérenne, bon public pour les partis."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/tva",
+   "position": "TVA verte selon l'impact environnemental (baisse sur première nécessité, bio, réparation, transports ; hausse sur luxe et produits nocifs), baisse sur abonnement électrique et construction sociale, lutte contre le contournement par l'e-commerce."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ecotaxe",
+   "position": "Hausse de la taxe sur billets d'avion, fin des niches fossiles, malus poids à 1 300 kg (thermique) et 1 600 kg (électrique), taxe sur bouteilles plastique, pollueur-payeur et redevances de dépollution."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/agri",
+   "position": "Réforme de la PAC fondée sur le nombre d'actifs plutôt que l'hectare, plafonnement plus strict, conditionnalités écologiques et sociales."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/prestations",
+   "position": "Supprimer les scores de risque ciblant les pauvres, remplacer les chèques énergie par un crédit d'impôt automatique et augmenter l'AAH de 250 €."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/defense",
+   "position": "Conditionner une partie des aides publiques à l'industrie de défense à des objectifs vérifiables de réduction d'empreinte carbone et de reconversion des emplois."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/immo",
+   "position": "Surtaxe modulée sur les logements vacants, réquisition, THRS majorée jusqu'à +25 %, plus-values de terrains nus plus taxées, taxe foncière sur patrimoine net d'emprunt, extension de la Tascom."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/sante",
+   "position": "Augmenter les taxes sur alcool, tabac, sucre, renégocier les prix des médicaments coûteux, limiter la T2A, transférer la dette des hôpitaux à la CADES et conditionner le remboursement des cliniques privées."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/pme",
+   "position": "Dispositifs ciblés et stables pour TPE, PME et associations (taux réduit d'IS, taxe sur les salaires) et suspension des cotisations patronales sur les premiers salariés des entreprises nouvelles pendant deux ans."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/logement",
+   "position": "Supprimer la RLS, baisser la TVA sur la construction et abonder le FNAP pour relancer le logement social."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/sud",
+   "position": "Retrouver une trajectoire de 0,7 % du PNB avec plus de dons que de prêts, restructurer voire annuler les dettes illégitimes, abonder le fonds pertes et dommages, financer le fonds Ukraine et la Facilité européenne pour la paix, et affecter 0,1 % de la TTF au Fonds mondial santé."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cir",
+   "position": "Recentrer et verdir le CIR sur les PME et ETI."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/impots-production",
+   "position": "Rétablir la CVAE pour un financement autonome des collectivités et augmenter le pouvoir de taux de la TASCOM."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/famille",
+   "position": "Défiscaliser les pensions alimentaires pour ceux qui les reçoivent et réviser les mécanismes fiscaux qui précarisent les femmes, dont le quotient conjugal."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/bce",
+   "position": "Contrôle parlementaire, climat dans la politique monétaire, exclusion des projets fossiles des garanties."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/dette",
+   "position": "Désindexer les obligations, renforcer les créanciers nationaux et européens, créer des bons spéciaux pour mobiliser l'épargne, créer un emprunt commun européen et transférer la dette des hôpitaux à la CADES."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ecole-privee",
+   "position": "Diminuer et conditionner les subventions et réviser la loi Debré pour ramener la part de financement public à 50 % avec obligations de mixité sociale."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/autoroutes",
+   "position": "Renationaliser progressivement les autoroutes, ressources fléchées vers l'AFIT et tarification plus progressive selon les véhicules."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/outremer",
+   "position": "Réformer le bouclier-prix, le prélèvement et l'affectation de l'octroi de mer et réglementer les tarifs aériens."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/prix",
+   "position": "Encadrer les prix d'un panier de biens essentiels, prix planchers pour les agriculteurs, transparence des marges et blocage des prix alimentaires en cas d'inflation anormale."
+  }
+ ]
+}

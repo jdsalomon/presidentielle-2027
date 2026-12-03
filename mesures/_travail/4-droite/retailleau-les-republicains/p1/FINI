@@ -1,0 +1,16 @@
+TERMINÉ 292 mesures
+
+Les 7 fichiers sont extraits dans `mesures/_travail/4-droite/retailleau-les-republicains/p1/` (`01.jsonl` à `11.jsonl`), et le validateur donne 0 erreur et 0 avertissement. Il ne signale plus de numéro officiel manquant.
+
+- **Reprise :** `01.jsonl` s'arrêtait à la fiche 8 de `fiches-comptes-publics-2026-10.md`. J'ai repris à partir de là.
+- **Doublons :** les mesures présentes dans plusieurs documents n'ont qu'une ligne, avec toutes leurs sources (chômage, compte social unique, RIA, seuil « zéro cotisation », 80 ans du nucléaire, réciprocité, etc.).
+- **Fiches presse :** les lignes de tableau chiffrées (« Faire moins », fraude, collectivités…) sont extraites comme mesures, avec leurs montants d'économies.
+- **Chevauchement possible avec les autres parties :** les mesures numérotées « 01.01 à 01.12 » viennent du seul thème « Pour le peuple et par le peuple » de `le-projet-avecretailleau.md`. Les autres thèmes y figurent en simple décompte (« 11 mesures »…), sans titres, donc je ne les ai pas extraits. Les mesures de ce thème peuvent recouper celles de livrets traités par d'autres agents.
+- **Numérotation :** `numero_officiel` suit chaque livret (« Proposition N », ou « 01.01 » pour le site). Les mesures de la fiche chômage portent « Proposition 05 », qui renvoie au livret « Travail gagnant ».
+
+Doutes de catégorie ou de découpage :
+- Certaines lignes se recouvrent légèrement : suppression des PTGE, intérêt général majeur du stockage d'eau, fin des soutiens au solaire et à l'éolien, CEE. J'ai gardé les deux lignes quand les formulations ou les détails diffèrent, plutôt que de risquer d'en oublier une.
+- Le « Revenu familial » et les mesures de logement du livret Famille renvoient parfois au livret « Libérer le logement », qui est traité par un autre agent.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/4-droite/retailleau-les-republicains/p1: 292 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : agriculture-alimentation 49, energie-climat 35, entreprises-industrie 24, travail-salaires 22, protection-sociale 21, finances-publiques-fiscalite 19, europe-international 16, immigration 14, famille-enfance 13, etat-services-publics 10, logement 10, retraites 10, institutions-democratie 10, environnement-biodiversite 8, enseignement-superieur-recherche 8, securite-justice 5, ecole 5, territoires-ruralite 4, sante 3, outre-mer 2, culture-medias-sport 1, egalite-droits-libertes 1, transports 1, numerique-ia 1

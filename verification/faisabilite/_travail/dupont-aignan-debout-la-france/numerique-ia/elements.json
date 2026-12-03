@@ -1,0 +1,85 @@
+{
+ "unite": "dupont-aignan-debout-la-france/numerique-ia",
+ "a_examiner": [
+  {
+   "ref": "numerique-ia/ia-regulation",
+   "position": "Crée une Agence nationale de l'éthique et de la sécurité des IA, impose traçabilité des données et audits des biais, encadre l'IA comme « Personne Numérique » et refuse les biais « dogmatiques »."
+  },
+  {
+   "ref": "numerique-ia/ia-strategie",
+   "position": "Crée un Fonds Souverain IA de plusieurs milliards, un label « IA Made in France », soutient les startups, les centres de calcul, les modèles en français et les coopérations francophones."
+  },
+  {
+   "ref": "numerique-ia/education-numerique",
+   "position": "Lance un plan national d'éducation au numérique et à l'IA sur les risques des écrans dès l'école primaire."
+  },
+  {
+   "ref": "numerique-ia/industrie-numerique",
+   "position": "Rebâtit un État stratège (commissariat au Plan) pour de nouvelles filières, crée des centres de calcul et aide la relocalisation des semi-conducteurs via le fonds « Produire en France »."
+  },
+  {
+   "ref": "numerique-ia/taxation-numerique",
+   "position": "Crée une taxe sur l'exploitation des données personnelles (5 Md€/an au terme de 5 ans) et impose la domiciliation fiscale en France des agences des géants du numérique."
+  },
+  {
+   "ref": "numerique-ia/dematerialisation",
+   "position": "Augmente les services consulaires en ligne et renforce FranceConnect pour les expatriés et leur retour."
+  },
+  {
+   "ref": "numerique-ia/souverainete-cloud",
+   "position": "Déploie un cloud souverain indépendant de Google, AWS et Azure, encadre les transferts de données hors de France et impose des clauses de réversibilité."
+  },
+  {
+   "ref": "numerique-ia/cyber",
+   "position": "Développe les capacités offensives cyber, maintient l'excellence défensive autour de l'ANSSI dans un ministère de l'intelligence économique et renforce le recrutement."
+  },
+  {
+   "ref": "numerique-ia/defense-numerique",
+   "position": "Renforce la veille technologique, la capacité spatiale, les capacités cyber offensives et le renseignement technique (Big Data, IA)."
+  },
+  {
+   "ref": "numerique-ia/acces-internet",
+   "position": "Garantit téléphonie mobile (fin des zones blanches) et très haut débit partout sans exception, avec de lourdes pénalités financières pour les opérateurs défaillants."
+  },
+  {
+   "ref": "numerique-ia/logiciels-libres",
+   "position": "Recrée un écosystème de logiciels gratuits sous maîtrise d'œuvre étatique française pour les administrations, et veut revoir la culture de l'open source/open data de l'État et des laboratoires."
+  },
+  {
+   "ref": "numerique-ia/dependance-gafam",
+   "position": "Audite et contrôle France 2030 et la French Tech pour qu'ils ne financent pas des champions consommateurs de services numériques étrangers."
+  },
+  {
+   "ref": "numerique-ia/ia-formation",
+   "position": "Crée un visa « IA et Tech », un pôle universitaire IA, forme obligatoirement les enseignants et intègre un cursus IA dès le collège, avec un plan national d'éducation au numérique."
+  },
+  {
+   "ref": "numerique-ia/ia-education",
+   "position": "Forme obligatoirement les enseignants à l'IA et intègre un cursus IA structuré dès le collège."
+  },
+  {
+   "ref": "numerique-ia/datacenters",
+   "position": "Utilise le refroidissement des centres de données pour le chauffage urbain."
+  },
+  {
+   "ref": "numerique-ia/democratie-numerique",
+   "position": "Révise le mode de scrutin électronique avec toutes les garanties de sécurité et de transparence."
+  },
+  {
+   "ref": "numerique-ia/open-data",
+   "position": "Veut revoir la culture de l'open source et de l'open data de l'État et des laboratoires, vue comme perte de propriété valorisable au profit d'acteurs étrangers."
+  },
+  {
+   "ref": "numerique-ia/donnees-perso",
+   "position": "Encadre strictement les transferts de données hors de France via des protocoles de chiffrement à nos standards."
+  },
+  {
+   "ref": "numerique-ia/controle-investissements",
+   "position": "Protège les startups IA contre les rachats hostiles via le SISSE et protège CEA, INRIA et CNRS du vol de savoir."
+  },
+  {
+   "ref": "numerique-ia/preference-souveraine",
+   "position": "Préférence nationale dans les marchés publics (IA, cloud, cybersécurité, robotique), grilles de souveraineté type SecNumCloud, label « IA Made in France » et clauses de réversibilité."
+  }
+ ]
+}

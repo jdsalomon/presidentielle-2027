@@ -1,0 +1,85 @@
+{
+ "unite": "retailleau-les-republicains/enseignement-superieur-recherche",
+ "a_examiner": [
+  {
+   "ref": "enseignement-superieur-recherche/selection-parcoursup",
+   "position": "Autoriser les universités à choisir leurs étudiants sur critères transparents et selon leurs capacités, via un Parcoursup refondé; intégrer les résultats du bac et raccourcir fortement les délais de réponse."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/droits-inscription",
+   "position": "Droits différenciés et preuve de ressources pour les extracommunautaires (1,5 Md€ d'économies dès 2027), relèvement des droits et fin du titre de séjour étudiant au premier redoublement."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/valorisation",
+   "position": "Financements publics orientés vers des partenariats industriels concrets à résultats mesurables, circulation des talents public-privé, renforcement de l'ANRT et des conventions CIFRE."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/cir",
+   "position": "Sanctuariser le CIR, intégralement préservé, en renforçant les contrôles contre les dérives et en recentrant sur les dépenses réellement innovantes."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/pilotage-recherche",
+   "position": "À budget constant, ne financer sur fonds publics que la recherche s'inscrivant dans un continuum recherche-innovation-production, avec débouché industriel identifié."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/carrieres-personnels",
+   "position": "Redéployer jusqu'à 2 000 emplois de chercheurs vers les sciences et technologies stratégiques."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/energie-nucleaire",
+   "position": "Relancer immédiatement la recherche sur un démonstrateur de réacteur à neutrons rapides, avec un premier réacteur de puissance en 2045 et ses usines de combustible."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/recherche-thematique",
+   "position": "Concentrer les financements sur sept secteurs (énergies du futur dont nucléaire, IA, biotechnologies, matériaux, microélectronique, cybersécurité, quantique) et redéployer jusqu'à 2 000 emplois de chercheurs."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/ia-numerique",
+   "position": "Doubler le nombre d'ingénieurs spécialisés (IA, informatique, robotique…) pour environ 1,5 Md€, socle IA dans tous les cursus, partenariats université-entreprise (ANRT, CIFRE), formation de millions d'actifs à l'IA (1,5 Md€ sur cinq ans)."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/accueil-talents",
+   "position": "Visa Talents Tech délivré en quelques semaines et programme « Retour au pays » (exonération d'impôt sur le revenu pendant cinq ans, chaires académiques)."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/organisation-cursus",
+   "position": "Socle de maîtrise de l'IA dans tous les cursus et tronc commun scientifique plus exigeant."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/formation-continue",
+   "position": "Former en deux ans plusieurs millions d'actifs à l'IA (socle de 20 heures), via plans des entreprises et CPF cofinancé, 1,5 Md€ sur cinq ans."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/apprentissage-stages",
+   "position": "Réorienter sur le quinquennat les aides de certaines filières du supérieur (SHS, commerce) vers Bac+2 et infra, sanctuariser les aides dans l'industrie jusqu'au Master et préserver les parcours gratuits par apprentissage."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/logement-etudiant",
+   "position": "Appliquer strictement la suppression des APL aux étudiants étrangers hors UE non boursiers (environ 100 000, 200 M€ par an) et exclure de l'APL les étudiants dont les parents sont dans les deux derniers déciles de revenus."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/ingenieurs-filieres",
+   "position": "Doubler les ingénieurs spécialisés en IA, informatique, robotique et maths appliquées (environ 1,5 Md€) et former +75 % de vétérinaires et +30 % d'ingénieurs agronomes par rapport à 2017 jusqu'en 2030."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/voie-pro-cursus-courts",
+   "position": "Réhabiliter les prépas et concours des grandes écoles sans critères non académiques, avec internats dans les lycées qui les abritent."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/immigration-etudiante",
+   "position": "Diviser par deux le flux d'étudiants étrangers (443 500 en 2024-2025), fin du visa quasi automatique, ressources relevées, caution et assurance privée, sans aide sociale ni CROUS, suppression des APL hors UE non boursiers, droits relevés."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/recherche-agri-env",
+   "position": "Intégrer pleinement les nouvelles techniques génomiques à la stratégie agricole française."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/enseignement-agricole",
+   "position": "+30 % d'effectifs dans l'enseignement technique agricole d'ici 2030, +75 % de vétérinaires et +30 % d'ingénieurs agronomes par rapport à 2017, Bachelor Agro."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/formation-enseignants",
+   "position": "École Normale du Professorat dans chaque académie sous tutelle du ministère, concours régionalisés après la licence (agrégation restant nationale), licences centrées sur les disciplines fondamentales du primaire."
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+J'ai vérifié l'élément a093 : verdict `approximatif`. La validation finale passe sans erreur. La ligne est dans `verification/faits/_travail/melenchon-lfi/immigration/f01.jsonl`.
+
+- **1515 :** un arrêt du Parlement de Paris du 23 février 1515 introduit bien « partiellement » le droit du sol. Il concerne l'héritage, pas la nationalité telle qu'on l'entend aujourd'hui. La source de l'extrait est Wikipédia, qui reprend Patrick Weil. Je n'ai pas pu ouvrir la tribune de Weil sur herodote.net (PDF illisible), ni retrouver son livre.
+- **« Détricoté » :** la restriction est réelle mais ne vaut que pour Mayotte. La condition de séjour régulier d'un parent a été posée en 2018. La loi n° 2025-412 du 12 mai 2025 exige maintenant un séjour régulier d'un an pour les deux parents, et le Conseil constitutionnel l'a validée (décision 2025-881 DC du 7 mai 2025). Ailleurs en France, le droit du sol reste en vigueur : une restriction plus large votée en 2024 a été censurée comme cavalier législatif.
+- **Extrait Sénat :** la page ne contient pas de phrase unique sur « deux parents » et « un an ». J'ai recopié « LOI n° 2025-412 du 12 mai 2025 » comme extrait. Les détails de la loi viennent de la page du Sénat (durée ramenée à un an, exigence appliquée aux deux parents), de la décision du Conseil constitutionnel et des résultats de recherche.
+- **Incohérences :** je n'en ai trouvé aucune entre a009 et a010. 106,4 − 81,7 = 24,7, ce qui correspond aux « 25 milliards » annoncés. Je n'ai donc pas créé de fichier d'incohérences, et le validateur l'accepte.
+
+TERMINÉ 1 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/melenchon-lfi/immigration: 1/1 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

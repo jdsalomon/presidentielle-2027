@@ -1,0 +1,18 @@
+Les six mesures sont dans `e01.jsonl` et la validation finale passe sans erreur. Seules trois mesures ont un montant, avec une confiance « faible » à chaque fois. Les trois autres sont « inestimable ».
+
+| Ref | Montant (Md€/an) | Méthode |
+|---|---|---|
+| 015 reprise par les salariés en Scop | aucun | inestimable : ni instrument, ni nombre de reprises, ni aide unitaire |
+| 016 fonds régionaux | 0,05 à 0,2 | calcul sur la dotation de 250 M€ du fonds de fonds État-Régions de France Relance (FFRER), étalée sur 5 ans |
+| 021 techniciens de la réparation | aucun | inestimable : le seul repère trouvé (environ 15 M€ de sous-fonds formation, financé par les éco-organismes) n'a pas de source officielle lisible |
+| 026 batteries | 0,3 à 1,0 | calcul : 2,9 Md€ de France 2030 sur environ 10 ans pour le bas, un dispositif de type IRA supposé à 1 Md€ pour le haut |
+| 027 innovation frugale | aucun | inestimable : mesure trop vague |
+| 141 commerce de proximité rural et TPE/PME | 0,007 à 0,12 | calcul entre le fonds de soutien au commerce rural (19,6 M€ depuis 2023) et la proposition du Sénat (600 M€ sur 5 ans) |
+
+- **Hypothèses fortes :** les bornes hautes de 016, 026 et 141 reposent sur des références choisies par moi, pas sur un chiffrage du candidat.
+- **Source de presse :** le chiffre de 2,9 Md€ pour 026 vient d'Industriel.net, un média. L'extrait de la Cour des comptes cité à côté ne donne pas ce montant.
+- **Pages non lisibles :** certaines pages officielles étaient illisibles ou bloquées (PDF compressés, erreur 403). Pour 016, j'ai donc recopié l'extrait de la préfecture depuis le résumé d'une recherche web. Je n'ai pas pu ouvrir la page elle-même.
+
+TERMINÉ 3 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/glucksmann-place-publique-ps/entreprises-industrie: 6/6 mesures chiffrées, 0 erreur(s)

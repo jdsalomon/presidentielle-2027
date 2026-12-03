@@ -1,0 +1,28 @@
+Les 83 éléments sont vérifiés et le validateur passe à zéro erreur. Plusieurs lignes restent fragiles, en particulier les extraits (voir plus bas).
+
+**Répartition des verdicts :** 6 exacts, 5 invérifiables, une quinzaine de lignes en `trompeur`, `faux` ou `sous-estime`, le reste en `approximatif`. Le détail est dans les fichiers.
+
+**Les écarts les plus nets :**
+- **Achat de forêts privées (a769, c158, 309) :** 4 à 5 Md€ pour environ 3,15 Mha supposent 1 300 à 1 600 €/ha. Les prix publiés sont de 2 860 à 4 850 €/ha, soit 9 à 15 Md€.
+- **Coût de gestion ONF (c182) :** 0,2 Md€ « en moyenne sur 5 ans » est incompatible avec 0,04 Md€ en 2027 et 0,2 Md€ seulement en fin de montée en charge. Calcul interne en erreur.
+- **« Déficit agroalimentaire qui explose » (a365) :** trompeur. Le solde annuel reste positif (+181 M€ en 2025) ; le négatif (–515 M€) est un solde sur douze mois glissants.
+- **Sécheresse 2026 (a799) :** trompeur. L'Insee prévoit –4 % pour l'ensemble des légumes, contre « près de la moitié détruite ».
+- **Taux de l'ISN (a819) :** légumes et viticulture sont à 28 % et non à 31,5 %.
+- **Bio en Suisse (a137) :** 18 % est la part des terres, pas des produits consommés (11,6 % selon le FiBL).
+
+**Incohérences et omissions ajoutées (8) :**
+- a137 et a201 : même chiffre, deux grandeurs différentes.
+- a105 et a365 : excédent qui s'évapore d'un côté, déficit qui explose de l'autre.
+- a131 et a382 : fourchette de 30 à 50 % devenue « au moins la moitié ».
+- a112 et a200 : seuils d'écart de revenus différents.
+- Deux incohérences sur les forêts (montée en charge de l'ONF, prix à l'hectare).
+- Deux omissions : acquisitions de forêts hors total de 12,6 Md€, et mesures agricoles et alimentaires absentes du chiffrage d'ensemble.
+
+**Limites :**
+- **PDF illisibles :** WebFetch n'a pas pu lire les PDF de l'Agreste et de l'Assemblée nationale, ni la page ScienceDirect (403). Les lignes concernées (a375, c082, a767, c161) le disent.
+- **Extraits non recopiés :** beaucoup d'extraits viennent de titres de pages ou de résumés de recherche, pas de phrases recopiées sur la page. Ils sont donc moins solides que ce que demandent les consignes. Les cas les plus faibles sont a105 (Agreste), a375, c082, a767 et c161.
+- **Pas de recherche dédiée :** a103, a106, a108, a127, a363, a800 et a815 n'ont pas eu de recherche spécifique. Ils sont classés invérifiables.
+
+TERMINÉ 83 éléments vérifiés, 8 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/ruffin-debout/agriculture-alimentation: 83/83 éléments vérifiés, 8 incohérence(s), 0 erreur(s)

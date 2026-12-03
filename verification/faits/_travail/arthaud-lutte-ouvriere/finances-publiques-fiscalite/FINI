@@ -1,0 +1,32 @@
+Les 10 éléments sont vérifiés et le validateur final ne signale aucune erreur. Il compte 3 entrées dans la catégorie « incohérences » : 2 incohérences et 1 omission.
+
+| Verdict | Éléments |
+|---|---|
+| approximatif | a005 (TotalEnergies), a010 (dette 2 000 → 3 500 Md€), a055 (intérêts « des dizaines de milliards ») |
+| trompeur | a013 (74 Md€ « aux banques »), a058 (211 Md€ de « subventions ») |
+| invérifiable | a006, a011, a012, a030, c003 |
+
+- **a005 :** le budget 2026 a maintenu la surtaxe sur les grandes entreprises. TotalEnergies dit y échapper pour 2025 faute de bénéfice imposable en France. Je n'ai pas retrouvé la formule « stigmatiser ce fleuron » telle quelle.
+- **a010 :** l'Insee donne 3 595,5 Md€ fin juin 2026. La dette de départ était d'environ 2 190 Md€ en 2016 et 2 258 Md€ en 2017, pas 2 000. Les chiffres cités sont ceux de toutes les administrations publiques, pas de l'État seul.
+- **a011 :** je n'ai trouvé aucune source pour 270 Md€. Le Sénat donne 211 Md€ pour 2023 au sens large et 108 Md€ au sens strict, et ces montants couvrent toutes les entreprises.
+- **a013 :** les 74 Md€ sont la charge d'intérêts de l'ensemble des administrations publiques inscrite en loi de finances initiale 2026, révisée à 81 Md€. Celle de l'État seul est de 58 à 64 Md€. Le dépassement de l'Éducation nationale n'est vrai qu'en euros courants, avec 63,4 contre 63,0 Md€.
+- **a055 :** la partie chiffrée est exacte. Le lien de cause avec les « cadeaux à la bourgeoisie » n'est pas établi.
+- **a058 :** le chiffre est celui du Sénat, mais ce n'est pas un total de subventions de l'État. Il inclut des exonérations et des dépenses fiscales.
+- **a006 :** je n'ai pas pu trancher le volet sur les budgets de la santé, de l'éducation et des transports : je n'ai pas ouvert les pages de crédits.
+- **a012 et a030 :** aucune donnée trouvée ne permet de confirmer ou d'infirmer ces liens de cause.
+- **c003 :** la mesure n'a aucun chiffrage à confronter.
+
+Les trois entrées de la dernière catégorie :
+- **a011 et a058 :** le candidat donne 270 puis 211 Md€ pour des aides de même nature, sans expliquer l'écart.
+- **a013 et a055 :** il passe de 74 Md€ à « des dizaines de milliards » pour les intérêts.
+- **c003 (omission) :** la confiscation des bénéfices est annoncée sans montant, sans liste d'entreprises et sans assiette.
+
+Pour a013, ma première version était rejetée faute de source officielle. J'ai ajouté un extrait du rapport du Sénat sur le PLF 2026, mais il dit seulement que la charge de la dette « devrait devenir à terme » le premier poste, sans chiffre.
+
+Fichiers dans `verification/faits/_travail/arthaud-lutte-ouvriere/finances-publiques-fiscalite/` :
+- `f01.jsonl`
+- `f02.jsonl`
+
+TERMINÉ 10 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/arthaud-lutte-ouvriere/finances-publiques-fiscalite: 10/10 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

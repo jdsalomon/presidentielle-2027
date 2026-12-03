@@ -1,0 +1,93 @@
+{
+ "unite": "dupont-aignan-debout-la-france/protection-sociale",
+ "a_examiner": [
+  {
+   "ref": "protection-sociale/remboursement-soins",
+   "position": "Supprimer le délai de carence de 3 mois pour les Français revenant s'installer en France."
+  },
+  {
+   "ref": "protection-sociale/fraude",
+   "position": "S'attaquer à la fraude sociale (cartes Vitale excédentaires, retraites versées à des morts à l'étranger) pour économiser 20 Md€ par an."
+  },
+  {
+   "ref": "protection-sociale/garantie-emploi",
+   "position": "Exonérer de charges patronales pendant deux ans le CDI d'un chômeur de longue durée (5 ans)."
+  },
+  {
+   "ref": "protection-sociale/handicap-droits",
+   "position": "Faire du handicap une grande cause nationale (3 Md€ par an) et accorder une part fiscale complète aux familles d'un enfant handicapé."
+  },
+  {
+   "ref": "protection-sociale/financement-secu",
+   "position": "Financer la dépendance (4 Md€/an) par le redéploiement de la CRDS."
+  },
+  {
+   "ref": "protection-sociale/politique-familiale",
+   "position": "Rétablir l'universalité des allocations familiales, revalorisation immédiate et indexation sur l'inflation."
+  },
+  {
+   "ref": "protection-sociale/logement-aides",
+   "position": "Maintenir et indexer les APL sur l'inflation, rétablir l'APL accession, faciliter la mobilité dans le parc social."
+  },
+  {
+   "ref": "protection-sociale/hebergement-urgence",
+   "position": "Un centre d'hébergement d'urgence par intercommunalité pour les femmes victimes de violences."
+  },
+  {
+   "ref": "protection-sociale/etrangers",
+   "position": "Conditionner les aides non contributives à 5 ans de résidence, supprimer l'AME (5 Md€ d'économies), pas d'aides financières aux étrangers irréguliers délinquants, caisse d'assurance sociale spécifique pour les travailleurs étrangers."
+  },
+  {
+   "ref": "protection-sociale/hebergement-aines",
+   "position": "Doter les EHPAD de moyens de fonctionnement et créer 30 000 postes d'aides-soignants et assistants."
+  },
+  {
+   "ref": "protection-sociale/indexation",
+   "position": "Revaloriser immédiatement les allocations familiales et les indexer sur l'inflation ; maintenir et indexer les APL."
+  },
+  {
+   "ref": "protection-sociale/maintien-domicile",
+   "position": "TVA réduite sur les travaux d'aménagement, métier d'aide à domicile revalorisé, guichet unique en préfecture pour les aides à l'aménagement."
+  },
+  {
+   "ref": "protection-sociale/aidants",
+   "position": "Reconnaître la place des aidants, avec une validation officielle de compétences."
+  },
+  {
+   "ref": "protection-sociale/aah",
+   "position": "Revaloriser l'AAH de 100 euros."
+  },
+  {
+   "ref": "protection-sociale/accessibilite",
+   "position": "Investir pour l'accessibilité."
+  },
+  {
+   "ref": "protection-sociale/statuts-protection",
+   "position": "Aligner les régimes de retraite agricole sur le régime général pour une retraite égale au minimum vieillesse."
+  },
+  {
+   "ref": "protection-sociale/minimum-vieillesse",
+   "position": "Minimum vieillesse spécifique pour les expatriés hors UE et alignement de la retraite agricole sur le régime général (égale au minimum vieillesse)."
+  },
+  {
+   "ref": "protection-sociale/dependance-organisation",
+   "position": "Dépendance grande cause nationale financée par le redéploiement de la CRDS (4 Md€ par an), maintien à domicile et moyens des EHPAD."
+  },
+  {
+   "ref": "protection-sociale/emploi-handicap",
+   "position": "Exonération de cotisations patronales pendant deux ans pour l'embauche d'un travailleur handicapé avec incapacité supérieure à 50 %."
+  },
+  {
+   "ref": "protection-sociale/suspension-comportement",
+   "position": "Suspendre les aides sociales des familles de mineurs délinquants et des récidivistes contre la laïcité ; pas d'aides financières aux étrangers irréguliers délinquants."
+  },
+  {
+   "ref": "protection-sociale/fin-de-vie",
+   "position": "Développer massivement les unités de soins palliatifs, notamment dans les EHPAD."
+  },
+  {
+   "ref": "protection-sociale/victimes",
+   "position": "Un centre d'hébergement d'urgence par intercommunalité pour les femmes victimes de violences."
+  }
+ ]
+}

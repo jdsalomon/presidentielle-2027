@@ -1,0 +1,22 @@
+Le validateur donne 7 mesures sur 7 et zéro erreur. Seule la mesure 025 a un montant. Les six autres sont classées `inestimable`.
+
+| Mesure | Résultat | Méthode et confiance |
+|---|---|---|
+| 025, heures supplémentaires | Perte de recettes de 0,3 à 2,0 Md€ par an | Calcul, confiance faible |
+| 031, cogestion contre baisse d'IS | Inestimable | Le pourcentage de sièges et la baisse d'IS ne sont pas précisés |
+| 032, zéro jeune sans formation d'avenir | Inestimable | Je n'ai pas pu ouvrir de source officielle sur le nombre de sortants sans diplôme par an ni sur le coût d'une formation |
+| 242, VIE de 12 à 36 mois | Inestimable | Les entreprises financent le VIE. Le coût budgétaire direct est probablement faible, mais aucune source ne permet de le chiffrer |
+| 262, label « F-H » | Inestimable | Taux d'allègement, critère et entreprises éligibles absents |
+| 264, droit à la formation après un congé parental | Inestimable | Volume d'heures, financement et taux de recours absents |
+| 346, allègements pour horaires compatibles avec la vie de famille | Inestimable | Critère, montant et public absents |
+
+**Mesure 025.**
+- **Existant :** les heures supplémentaires sont déjà exonérées de cotisations salariales, pour 2,3 Md€ en 2024. L'exonération de la déduction patronale (0,9 Md€) et celle de l'impôt sur le revenu (1,8 Md€) existent aussi. Ces chiffres viennent d'une intervention au Sénat citée dans le compte rendu du 20 novembre 2025.
+- **Ce que la mesure ajoute :** le surcoût vient surtout d'un plafond relevé à 300 h par an et d'une éventuelle exonération de CSG et de CRDS.
+- **Fragilité du chiffre :** la borne basse et le raisonnement de la borne haute sont des ordres de grandeur que je n'ai pas pu sourcer directement. Le chiffre est donc fragile.
+
+Plusieurs pages ou PDF n'ont pas pu être lus (PDF compressés, erreurs 403, connexion refusée). C'est pour cela que 032 reste inestimable, faute de coût unitaire et d'effectif sourcés. Le résultat est dans `verification/chiffrage/_travail/dupont-aignan-debout-la-france/travail-salaires/e01.jsonl`.
+
+TERMINÉ 7 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/dupont-aignan-debout-la-france/travail-salaires: 7/7 mesures chiffrées, 0 erreur(s)

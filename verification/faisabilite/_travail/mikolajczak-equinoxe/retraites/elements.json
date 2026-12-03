@@ -1,0 +1,21 @@
+{
+ "unite": "mikolajczak-equinoxe/retraites",
+ "a_examiner": [
+  {
+   "ref": "retraites/penibilite-carrieres-longues",
+   "position": "Porter une attention particulière à la pénibilité et aux conditions de travail pour les métiers des secteurs vitaux et stratégiques."
+  },
+  {
+   "ref": "retraites/pension-minimale",
+   "position": "Indexer les pensions sur l'inflation et préserver complètement les petites pensions (moins de 1 650 € net d'impôt) en 2027."
+  },
+  {
+   "ref": "retraites/indexation-revalorisation",
+   "position": "Indexer les pensions sur l'inflation en 2027, sans désindexation, en préservant les petites pensions (moins de 1 650 € net)."
+  },
+  {
+   "ref": "retraites/hautes-pensions-fiscalite",
+   "position": "Baisse progressive des pensions au-delà de 1 650 € net par mois (25 Md€, taux marginal 66 %), suppression de l'abattement de 10 % (4,7 Md€) et CSG alignée à 9,2 % (1,2 Md€), en 2027."
+  }
+ ]
+}

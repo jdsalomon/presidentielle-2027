@@ -1,0 +1,22 @@
+J'ai vérifié les 61 éléments du thème « agriculture-alimentation » de Bruno Retailleau, et la validation finale passe sans erreur. J'ai relevé 4 incohérences ou omissions, dans `f07.jsonl`, avec les 61 lignes réparties dans `f01.jsonl` à `f07.jsonl`.
+
+Les verdicts se répartissent ainsi : 8 exacts, 5 trompeurs et le reste approximatif ou invérifiable. Aucun verdict n'est « faux » ni « sous-estime » ou « surestime ».
+
+**Les cinq verdicts « trompeur » :**
+- **Balance agricole (a133) :** le chiffre de 2025 est exact (environ 200 M€). Le point de départ de 12 Md€ est supérieur à ce qu'indique l'Insee, qui donne environ 8 Md€ en moyenne depuis 2000 et un maximum de 11,4 Md€ en 2011-2012.
+- **Départs en retraite (a137, a524) :** « près de 60 % » d'ici 2030 dépasse les données officielles. Agreste compte la moitié des exploitations avec un dirigeant de 55 ans ou plus, et la MSA 48 % des chefs d'exploitation. Les 200 000 exploitations à reprendre n'ont pas été retrouvées.
+- **Départs en retraite (a138) :** la fourchette « 40 à 60 % » est cohérente avec ces données, d'où « approximatif ».
+
+**Deux limites sur les sources :**
+- Plusieurs PDF officiels (Agreste, ANSES, Commission européenne) étaient illisibles par l'outil de lecture. Pour ceux-là, les extraits viennent des résumés de recherche ou des titres de page, et je l'ai indiqué dans l'explication quand le chiffre en dépend.
+- Une soixantaine de lignes n'ont pas de source officielle forte. Elles sont en « invérifiable » ou « approximatif », et pas en verdict négatif.
+
+**Les 4 incohérences et omissions :**
+- Le livret donne « près de 60 % » de départs en retraite d'ici 2030 à la page 2, puis « 40 à 60 % » à la page 24.
+- La mesure sur les négociations commerciales est « à effectifs constants », alors que la mesure détaillée prévoit des « moyens accrus » pour la DGCCRF et FranceAgriMer.
+- Le montant de 700 M€ à partir de 2028 sert à la fois de crédits bio de la PAC et de ressource pour la modernisation des fermes. Il n'est pas précisé s'il est annuel ou cumulé.
+- Le plan de formation, le forfait « petit agriculteur » à 3 000 € et le différé d'imposition à la transmission n'ont aucun montant chiffré (omission).
+
+TERMINÉ 61 éléments vérifiés, 4 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/retailleau-les-republicains/agriculture-alimentation: 61/61 éléments vérifiés, 4 incohérence(s), 0 erreur(s)

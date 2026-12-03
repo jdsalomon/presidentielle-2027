@@ -1,0 +1,17 @@
+Validation propre (0 erreur). Les trois documents sont lus en entier et relevés.
+
+TERMINÉ 115 affirmations, 27 chiffrages
+
+- **Pas de chiffrage d'ensemble.** Aucun des trois documents ne donne de budget global du programme, de coût total ni de montant d'économies. Il n'y a donc aucune affirmation de type `budget-global`.
+- **Peu de mesures chiffrées en euros.** Les seuls montants sont 450 M€ sur cinq ans (mesure 113), 100 M€ (114) et 12 M€ (115). Pour les autres mesures, le financement est le plus souvent « réorienter les subventions de la PAC ou de la PCP » ou « dotation de l'État ». Je l'ai relevé comme `financement`, sans montant.
+- **Documents anciens.** Les deux programmes (européennes 2024 et national 2022) sont des documents `REFERENCE-pas-2027`, relevés avec `document_statut: "ancien"`. Seule la page de candidature est du 2027 ; elle ne contient que des faits sur le parti et les parrainages.
+- **Fichiers produits.** `a01` à `a04` pour les affirmations, `b01` et `b02` pour les chiffrages.
+- **Sources citées.** La plupart des affirmations n'ont pas de source (`source_citee: null`). Quand le texte en donne une, je l'ai reprise telle quelle (IPBES, OMS, INSEE, FAO, ANSES, EFSA…), sans rien compléter de mémoire.
+- **Rattachements des mesures.**
+  - Certains rattachements dans `mesures_liees` sont une interprétation de ma part, quand le lien n'est pas explicite dans le texte.
+  - Plusieurs mesures du national 2022 reprennent des mesures du programme européen. J'ai rattaché les chiffrages à l'id le plus proche de la liste fournie.
+  - Les sources de la mesure 114 (plateforme PEPPER) viennent des deux programmes.
+- **Pages marquées sans texte.** Quelques pages du PDF national (2, 19) sont réduites à de l'OCR ou à un simple numéro. Je n'ai pas ouvert les PDF originaux et rien d'exploitable ne semble manquer.
+- **Rubriques vides.** Dans le programme européen, des rubriques comme « 2.1 à 2.5 » de « Une production réellement viable », ou « 3.2 transports » de « Pour une société apaisée », ne contiennent que des titres, sans contenu à relever.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/6-divers/markovic-parti-animaliste/p1: 115 affirmations, 27 chiffrages, 0 erreur(s)

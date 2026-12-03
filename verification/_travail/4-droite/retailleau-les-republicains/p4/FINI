@@ -1,0 +1,11 @@
+TERMINÉ 120 affirmations, 36 chiffrages
+
+Le validateur donne 0 erreur. J'ai lu les 47 fichiers de ma liste en entier, soit 35 pages de mesures et les 12 pages thématiques.
+
+- **Pages sans numéro de page :** ce sont des pages web, donc `page` vaut `null` partout.
+- **Absence de source :** presque aucune affirmation ne cite de source (`source_citee`). Je n'en ai relevé que quelques-unes : PISA, commission d'enquête de l'Assemblée, CIIVISE, MIPROF, Sénat, Cour des comptes, EDF, Alan Turing Institute, IGF-IGAS-IGA et l'European Solar Manufacturing Council. Seul l'Alan Turing Institute et la note IGF-IGAS-IGA sont aussi notés en `source` côté chiffrage, avec le Sénat, le rapport de mai 2026 sur l'encadrement des loyers, le Council et la Cour des comptes.
+- **Pages d'index sans contenu propre :** les pages thématiques sur l'éducation, l'immigration et les comptes publics renvoient surtout vers les mesures. Elles ne m'ont donné que quelques affirmations ou ajouts de sources.
+- **Chiffrages déjà dans les mesures :** je n'ai pas repris les chiffres déjà présents dans les mesures, sauf quand ils apportent un financement ou une source (consigne). Les sous-totaux du chiffrage d'ensemble (56, 32 et 8 Md€) figurent dans l'affirmation `budget-global` a094, mais ils viennent des intitulés des mesures. Le texte de comptes-publics.md ne cite que 197 et 146 Md€.
+- **Doublons entre parties :** plusieurs affirmations reviennent dans d'autres parties du corpus, par exemple le constat PISA, le prix de l'électricité qui a doublé, l'effet de l'encadrement des loyers et le ratio actifs/retraités. Je les ai regroupées en une ligne avec toutes leurs sources, pour la fusion ultérieure.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/4-droite/retailleau-les-republicains/p4: 120 affirmations, 36 chiffrages, 0 erreur(s)

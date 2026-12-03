@@ -1,0 +1,19 @@
+J'ai vérifié l'élément `a556` (verdict : trompeur) et relevé trois points dans le chiffrage d'ensemble : deux incohérences et une omission. Le validateur donne zéro erreur.
+
+**`a556` (la fermeté est « pesée » contre des libertés sans principe de rang équivalent).** Le constat est exact pour la moitié. L'ordre public n'est pas un « droit à la sécurité », et le Conseil constitutionnel concilie bien les deux.
+- **« Aucun principe de rang équivalent » ne tient pas.** Le Conseil reconnaît un objectif de valeur constitutionnelle de prévention des atteintes à l'ordre public (décision 2021-817 DC, considérant 21). Il a rang constitutionnel et justifie des limites aux libertés.
+- **Le lien avec les lois « amputées » n'est pas établi.** Les censures de la décision 2021-817 DC portent sur la vie privée (articles 41, 47, 48) ou sur l'article 66 (article 1er), pas sur l'absence d'un droit à la sécurité. Je n'ai trouvé aucun décompte des lois « amputées ».
+- **Source citée par le candidat :** aucune.
+
+**Incohérences et omission :**
+- **`a687` / `a014`, une incohérence :** les trois postes détaillés (56 + 32 + 8) font 96 Md€, alors que la page annonce 146 Md€ pour réduire le déficit. Il manque 50 Md€. Je n'ai relu que cette page.
+- **`a077` / `a015` / `a014`, une incohérence :** les « au moins 30 Md€ » restitués du livret compétitivité ne se rapprochent pas des 51 Md€ rendus (21 aux ménages, 30 aux entreprises) ni des 65 Md€ de la fiche comptes publics. Les périmètres ne sont pas précisés.
+- **`a556`, une omission :** la mesure constitutionnelle conditionne les peines minimales, la majorité pénale à 15 ans et la rétention de sûreté, mais n'est chiffrée nulle part dans les éléments fournis.
+
+Les calculs de `a015` (21 + 30 = 51, puis 51 + 14 = 65), `a014` (146 + 51 = 197), `a389` (7,5 + 4 + 3,5 = 15) et `a397` (11,6 / 5 ≈ 2,3) sont justes. Ces éléments ne figuraient pas dans ma liste à vérifier et je ne les ai pas vérifiés un par un.
+
+Les fichiers sont `f01.jsonl` et `f02.jsonl`, dans `verification/faits/_travail/retailleau-les-republicains/securite-justice/`.
+
+TERMINÉ 1 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/retailleau-les-republicains/securite-justice: 1/1 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

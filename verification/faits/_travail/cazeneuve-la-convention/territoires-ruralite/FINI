@@ -1,0 +1,18 @@
+Les deux éléments sont vérifiés et le validateur passe sans erreur, en mode partiel comme en mode complet. Les lignes sont dans `f01.jsonl`. Je n'ai trouvé aucune incohérence ni omission entre ces deux éléments, donc je n'ai pas créé de fichier d'incohérences.
+
+- **cazeneuve-la-convention-a030 (« l'un des pays les plus centralisés d'Europe ») : approximatif.**
+  - Les dépenses locales pèsent 20 % des dépenses publiques en France, contre 31 % en moyenne dans l'UE, avec des données 2018 reprises d'une note de France Stratégie de 2019. Elles pèsent 11,1 % du PIB en France, contre 14,4 % en moyenne UE. Ces chiffres vont dans le sens de l'affirmation.
+  - Le Royaume-Uni est proche de la France, à 24 %.
+  - La part des collectivités dans l'investissement public (plus de 55 %) dépasse la moyenne européenne.
+  - L'autonomie de gestion n'est pas inférieure à celle des autres pays européens.
+  - Les indicateurs divergent donc, et la note ne classe pas la France parmi les plus centralisés.
+- **cazeneuve-la-convention-c002 (financements innovants pour la reconquête industrielle) : invérifiable.** La mesure n'a ni montant ni instrument précis. Elle ne se compare donc à aucune estimation, même en ordre de grandeur. La Banque des Territoires propose déjà aux collectivités des prêts pour le foncier et les travaux d'aménagement, mais sans montant sur la page consultée.
+
+Les sources de a030 ont des limites:
+- **Relais, pas la note elle-même.** Les extraits viennent de l'AMF et de Localtis, qui reprennent la note de France Stratégie. Je n'ai pas pu ouvrir la note originale.
+- **Pages inaccessibles.** Les pages de l'OCDE m'ont renvoyé une erreur 403. Les PDF du HCSP de 2026 et la page de vie-publique.fr n'étaient pas lisibles.
+- **Source ancienne.** La comparaison européenne date donc de 2018, sans source plus récente. Le verdict n'a pas besoin d'une source officielle, mais l'écart avec les données de 2026 n'est pas mesuré.
+
+TERMINÉ 2 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/cazeneuve-la-convention/territoires-ruralite: 2/2 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

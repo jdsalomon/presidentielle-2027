@@ -1,0 +1,49 @@
+{
+ "unite": "lassalle-resistons/agriculture-alimentation",
+ "a_examiner": [
+  {
+   "ref": "agriculture-alimentation/pac",
+   "position": "Revoir la distribution de la PAC pour qu'elle aille aux paysans respectueux de la terre et des bêtes plutôt qu'à la spéculation foncière, réviser les marges de décision sur la PAC, et affecter 3 Md€ aux campagnes."
+  },
+  {
+   "ref": "agriculture-alimentation/installation-foncier",
+   "position": "Favoriser l'accès au foncier et la formation, renforcer la préemption de la SAFER et exonérer de taxes les héritages agricoles."
+  },
+  {
+   "ref": "agriculture-alimentation/etiquetage-information",
+   "position": "Conditionner les SIQO à la transmissibilité des exploitations, au bien-être des paysans, au goût et aux bienfaits pour la santé."
+  },
+  {
+   "ref": "agriculture-alimentation/circuits-courts-transformation",
+   "position": "Outils de transformation au plus près des territoires, « ticket paysan » pour les circuits courts et projets alimentaires territoriaux pour les cantines."
+  },
+  {
+   "ref": "agriculture-alimentation/fiscalite-dette",
+   "position": "Exonérer de taxes les héritages agricoles."
+  },
+  {
+   "ref": "agriculture-alimentation/formation-recherche",
+   "position": "Favoriser l'accès au foncier, la formation et la reconversion pour faciliter la reprise des exploitations."
+  },
+  {
+   "ref": "agriculture-alimentation/restauration-collective",
+   "position": "Développer les projets alimentaires territoriaux pour les circuits courts et produits locaux dans les cantines."
+  },
+  {
+   "ref": "agriculture-alimentation/artificialisation",
+   "position": "Faciliter le changement d'usage agricole à usage d'habitation."
+  },
+  {
+   "ref": "agriculture-alimentation/gouvernance-agricole",
+   "position": "Replacer les coopératives agricoles sous la responsabilité directe des exploitants."
+  },
+  {
+   "ref": "agriculture-alimentation/filiere-bois",
+   "position": "Doter toutes les filières, dont la forêt, d'outils de première et deuxième transformation au plus près des territoires."
+  },
+  {
+   "ref": "agriculture-alimentation/biodiversite-chasse",
+   "position": "Défendre la chasse et la pêche traditionnelles et sortir des directives Habitats et Oiseaux et de la Convention de Berne."
+  }
+ ]
+}

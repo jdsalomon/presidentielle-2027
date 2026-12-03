@@ -1,0 +1,93 @@
+{
+ "unite": "egger-solution-democratique/institutions-democratie",
+ "a_examiner": [
+  {
+   "ref": "institutions-democratie/ric",
+   "position": "Réforme de l'article 89 : référendum d'initiative citoyenne avec 700 000 signatures en 18 mois (engagement numéro un), y compris budget alternatif citoyen et décisions sur les missions de la police, de l'armée et des services publics."
+  },
+  {
+   "ref": "institutions-democratie/referendum-usage",
+   "position": "Référendum annuel sur la loi de finances, sur les grandes politiques de retraites, d'environnement, d'énergie, de santé, de migration (si assez de Français le demandent), les lois touchant la justice, et votes citoyens sur les mesures d'urgence."
+  },
+  {
+   "ref": "institutions-democratie/participation",
+   "position": "Réunit régulièrement la société civile pour préparer les réformes et veille à ce que tout mouvement de la société civile puisse discuter avec les élus avant tout appel à l'arbitrage populaire."
+  },
+  {
+   "ref": "institutions-democratie/pouvoirs-parlement",
+   "position": "Annonce formellement que le Parlement redevient une institution centrale, sous la seule primauté des citoyens, et refuse de signer les ordonnances qui le priveraient d'un débat."
+  },
+  {
+   "ref": "institutions-democratie/probite",
+   "position": "Garantit la transparence de la vie politique pour réduire les coûts et risques de corruption, en s'inspirant de bonnes pratiques étrangères."
+  },
+  {
+   "ref": "institutions-democratie/reforme-ue",
+   "position": "Sans vote sur la sortie, défend au sein de l'Union un modèle où les peuples décident de la coopération, ligne soumise au contrôle des Français."
+  },
+  {
+   "ref": "institutions-democratie/transparence",
+   "position": "Lit et commente publiquement le projet de loi de finances début septembre, rend publiques et accessibles les discussions parlementaires et garantit la transparence de la vie politique."
+  },
+  {
+   "ref": "institutions-democratie/constituante",
+   "position": "Réviser l'article 89 par la voie de l'article 11 pour inscrire l'initiative citoyenne constituante et le contrôle de la Constitution par les citoyens (engagement numéro un), et permettre aux Français de proposer et voter des lois constitutionnelles."
+  },
+  {
+   "ref": "institutions-democratie/justice-independance",
+   "position": "Soumet à référendum toute loi qui affecte le fonctionnement du pouvoir judiciaire."
+  },
+  {
+   "ref": "institutions-democratie/competences-locales",
+   "position": "Réunit les maires de France dès la première année pour élaborer des réformes territoriales avec attention aux zones rurales et périphériques."
+  },
+  {
+   "ref": "institutions-democratie/nominations",
+   "position": "Justifie publiquement toutes les nominations aux emplois civils et militaires, avec des critères permettant d'en comprendre la base."
+  },
+  {
+   "ref": "institutions-democratie/immigration-constitution",
+   "position": "Soumet à référendum les décisions les plus importantes en matière migratoire si suffisamment de Français le demandent."
+  },
+  {
+   "ref": "institutions-democratie/executif-parlement",
+   "position": "S'oppose en Conseil des ministres au recours au 49.3, sauf circonstances exceptionnelles liées à des urgences flagrantes."
+  },
+  {
+   "ref": "institutions-democratie/conseil-constitutionnel",
+   "position": "Nomme les membres de manière transparente, chaque candidat devant être approuvé par trois cinquièmes des suffrages exprimés dans les commissions compétentes des deux assemblées."
+  },
+  {
+   "ref": "institutions-democratie/droit-europeen",
+   "position": "Respecte les traités en vigueur ; si les Français décident par référendum de revenir sur un engagement, suit leur décision et négocie des clauses de retrait."
+  },
+  {
+   "ref": "institutions-democratie/referendum-revision",
+   "position": "Référendum obligatoire sur les révisions constitutionnelles ; aucun nouveau traité sans consentement du peuple (référendum obligatoire ou veto), vote citoyen pour les traités à implications constitutionnelles."
+  },
+  {
+   "ref": "institutions-democratie/sortie-ue",
+   "position": "Si les Français décident de quitter l'UE, respecte leur volonté et négocie la sortie dans leur intérêt."
+  },
+  {
+   "ref": "institutions-democratie/regle-or",
+   "position": "Soumet chaque année la loi de finances à référendum, aucun déficit sans consentement des électeurs ; vote à la mi-décembre, loi spéciale en cas de rejet."
+  },
+  {
+   "ref": "institutions-democratie/redevabilite",
+   "position": "Présente chaque mois un bilan public de la politique du gouvernement, des lois votées et des traités en négociation."
+  },
+  {
+   "ref": "institutions-democratie/dissolution",
+   "position": "Ne dissout que si le Parlement ne peut former ou soutenir un gouvernement, ou si les citoyens le demandent par une procédure constitutionnelle ; jamais par convenance."
+  },
+  {
+   "ref": "institutions-democratie/defense-parlement",
+   "position": "Rend transparentes les décisions de défense et d'intervention armée ; les décisions d'urgence confirmées par le Parlement (article 35) pourront être remises en cause par un vote populaire."
+  },
+  {
+   "ref": "institutions-democratie/article-16",
+   "position": "Ne recourt à l'article 16 qu'en cas de menace grave et immédiate, saisit le Conseil constitutionnel dès le premier jour et rend compte devant le Parlement."
+  }
+ ]
+}

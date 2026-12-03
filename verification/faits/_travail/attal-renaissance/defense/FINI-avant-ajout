@@ -1,0 +1,24 @@
+Les 8 éléments sont vérifiés et le validateur final ne signale aucune erreur. Les lignes sont dans `f01.jsonl` et l'omission trouvée dans `f02.jsonl`, sous `verification/faits/_travail/attal-renaissance/defense/`.
+
+| Réf. | Verdict | Point principal |
+|---|---|---|
+| a034 | exact | Les chiffres (2 887 Md$, +2,9 %, +14 % en Europe) correspondent au SIPRI, en termes réels. |
+| a035 | exact | Le ministère des Armées indique +56 % entre 2017 et 2025. Le chiffre de 32,2 Md€ pour 2017 n'est pas confirmé sur une page officielle. |
+| a085 | invérifiable | Aucune donnée ne mesure une éviction de DELAIR ou MC2 par la commande publique. MC2 a déjà livré des brouilleurs à la Marine. |
+| a099 | approximatif | Les « 10 % » sont une estimation de l'IRIS pour la France seule, pas pour l'Europe. Le SIPRI donne 48 % d'importations d'armes européennes venues des États-Unis. La catapulte américaine du Charles-de-Gaulle est exacte. |
+| a100 | approximatif | Les drones russes en Pologne et les MiG-31 en Estonie (septembre 2025) sont documentés. Pour les États-Unis, seule une réduction des troupes en Roumanie est établie, et le commandement américain nie un retrait. |
+| a118 | approximatif | Le fonds Ace Aéro Partenaires existe (630 M€). Selon Bpifrance Le Lab, les difficultés d'obtention de prêts (25 %) sont déclarées un peu plus souvent que celles de levée de fonds (20 %). |
+| a131 | faux | Le Livre blanc date bien de 2013, mais la Revue nationale stratégique de 2022 et son actualisation de juillet 2025 existent. L'échec du SCAF est confirmé (juin 2026), avec la gouvernance comme cause principale. |
+| a154 | exact | Les importations d'armes des membres européens de l'OTAN ont augmenté de 143 %, dont 58 % fournis par les États-Unis (SIPRI, volumes de transferts). |
+
+Le validateur a refusé « trompeur » pour a099 et a118, faute de source officielle ou d'institut reconnu, d'où « approximatif ». Pour a099, SIPRI et la franceinfo sont les seules sources, et pour a118 c'est Bpifrance.
+
+Pour a099 et a154, l'URL SIPRI sur les importations d'armes (`.../2026/european-arms-imports`) est une adresse que j'ai devinée, et elle a répondu. Elle est à revérifier avant publication.
+
+Pour a085, je n'ai pas inscrit de source dans la ligne. Pour a034, la hausse de 14 % désigne bien l'Europe dans son ensemble.
+
+L'omission porte sur le chiffrage d'ensemble (a071) : ni la page « aucune hausse d'impôts » ni les pages de mesures défense consultées ne chiffrent le coût de la hausse de l'effort de défense. Je ne l'ai établi que par une recherche de mots-clés, sans relire chaque page en entier.
+
+TERMINÉ 8 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/defense: 8/8 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

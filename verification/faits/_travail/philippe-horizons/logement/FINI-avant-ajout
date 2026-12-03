@@ -1,0 +1,22 @@
+Les 4 éléments du thème « logement » sont vérifiés et le validateur donne zéro erreur. Les fichiers sont `f01.jsonl` (4 éléments) et `f02.jsonl` (3 incohérences ou omissions).
+
+| Réf. | Verdict | Résumé |
+|---|---|---|
+| a021 | approximatif | 274 000 correspond au bilan provisoire de janvier 2026. L'Insee donne 264 800 (09/07/2026), soit un écart d'environ 3 %. |
+| a022 | surestime | Pour 100 000 €, le droit de mutation est d'environ 5 810 € pour un primo-accédant, au taux global de 5,81 %. Il est d'environ 6 320 € au taux majoré de 5 %. Le gain de 7 000 € dépasse les deux. |
+| a023 | approximatif | Le ministère cite « plus de 9 millions » de m² de bureaux inoccupés en France, et la presse environ 10 millions. Je n'ai trouvé aucune source qui donne 11 millions. |
+| a024 | invérifiable | Aucune donnée ni étude ne fixe un seuil de 40 %. La loi SRU fixe un minimum de 25 % ou 20 %, sans plafond. |
+
+Trois limites sur les sources :
+- **a021 :** la page du SDES ouverte ne donnait que les autorisations de construire (379 222). Le chiffre de 274 611 et celui de 269 700 (compte du logement) viennent des résultats de recherche, pas d'une page ouverte. Seul l'Insee est cité avec un extrait.
+- **a022 :** les pages service-public.gouv.fr et economie.gouv.fr n'ont pas pu être lues. Le BOFiP confirme les taux départementaux de 4,50 % et 5 % et l'exception pour la première propriété. Les taux globaux de 5,81 % et 6,32 % viennent d'un site privé (l-expert-comptable.com). Le calcul ne dépend pas de ce site pour la conclusion : même au maximum de 5 % la charge reste sous 7 000 €.
+- **a023 :** l'article sur « plus de 10 millions » n'a pas été ouvert.
+
+Incohérences et omissions relevées :
+- **Mesure n° 93 :** son titre vise les moins de 35 ans, son texte exonère toute première résidence principale. Elle confond aussi « frais de notaire » et droits de mutation.
+- **Mesure n° 101 :** elle prévoit de « taxer plus fortement » les bureaux restés vacants, ce qui contredit « pas de prélèvements supplémentaires » (a010).
+- **Omission :** les mesures n° 92, 93, 94, 96, 101 et 102 n'ont aucun coût dans le chiffrage d'ensemble.
+
+TERMINÉ 4 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/philippe-horizons/logement: 4/4 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

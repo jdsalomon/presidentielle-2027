@@ -1,0 +1,37 @@
+{
+ "unite": "tinland-republique-citoyenne/energie-climat",
+ "a_chiffrer": [
+  {
+   "ref": "tinland-republique-citoyenne-004",
+   "texte": "[tinland-republique-citoyenne-004] Mettre en œuvre en France des centres de recherche très modernes pour trouver une nouvelle source et forme d'énergie, alternative aux énergies fossiles et au nucléaire — Horizon 2050 pour répondre aux besoins des peuples. | échéance : horizon 2050 | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/a-destination-des-maires-de-france.md (https://www.sergetinland2027.fr/a-destination-des-maires-de-france/) ; corpus/6-divers/tinland-republique-citoyenne/pages/grands-plans-nationaux.md (https://www.sergetinland2027.fr/grands-plans-nationaux/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-129",
+   "texte": "[tinland-republique-citoyenne-129] Reprise du contrôle de l'énergie par l'État au bénéfice du peuple de France | échéance : dès 2027 | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/energie.md (https://www.sergetinland2027.fr/energie/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-130",
+   "texte": "[tinland-republique-citoyenne-130] Atteindre l'autonomie énergétique pour le peuple de France | échéance : à l'horizon 2037 | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/energie.md (https://www.sergetinland2027.fr/energie/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-131",
+   "texte": "[tinland-republique-citoyenne-131] Arrêter progressivement mais totalement la filière nucléaire, avec fermeture programmée de toutes les centrales à court et moyen terme — Situation citée : 19 centrales nucléaires, 58 réacteurs, 77 % de la production électrique française. | chiffres donnés : 58 réacteurs (reference) ; 77 % de la production électrique (reference) | échéance : court et moyen terme | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/energie.md (https://www.sergetinland2027.fr/energie/) ; corpus/6-divers/tinland-republique-citoyenne/pages/environnement.md (https://www.sergetinland2027.fr/environnement/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-132",
+   "texte": "[tinland-republique-citoyenne-132] Déployer des centrales solaires thermiques à très haut rendement (concentration, générateur Stirling, miroirs de Fresnel) pour remplacer le parc nucléaire — Greffe sur l'ancienne filière en récupérant échangeurs, turbines et alternateurs, avec stockage dans des sels fondus à 400 °C ou par air comprimé. Transformer 70 000 hectares en production solaire thermique suffirait à remplacer le parc nucléaire ; combinaison possible avec dessalement, mise en culture des sites et stockage d'énergie. | chiffres donnés : 70 000 hectares (cible) | échéance : de suite | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/energie.md (https://www.sergetinland2027.fr/energie/) ; corpus/6-divers/tinland-republique-citoyenne/pages/environnement.md (https://www.sergetinland2027.fr/environnement/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-133",
+   "texte": "[tinland-republique-citoyenne-133] Augmenter très fortement la part de l'hydroélectricité, de la géothermie, du biogaz et de la biomasse | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/energie.md (https://www.sergetinland2027.fr/energie/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-135",
+   "texte": "[tinland-republique-citoyenne-135] Mettre fin aux implantations de parcs éoliens et démanteler les parcs existants — Parcs jugés sources de pollutions visuelle, sonore et environnementale et n'apportant aucune solution aux problèmes énergétiques. | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/environnement.md (https://www.sergetinland2027.fr/environnement/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-214",
+   "texte": "[tinland-republique-citoyenne-214] Enfouir la totalité des lignes électriques sur l'ensemble du territoire | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/grands-plans-nationaux.md (https://www.sergetinland2027.fr/grands-plans-nationaux/)"
+  }
+ ]
+}

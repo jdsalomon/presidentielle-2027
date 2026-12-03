@@ -1,0 +1,41 @@
+{
+ "unite": "lassalle-resistons/energie-climat",
+ "a_examiner": [
+  {
+   "ref": "energie-climat/eolien-solaire",
+   "position": "Interdire les projets éoliens non validés par les maires après consultation des habitants ; recherche sur le photovoltaïque et centrales solaires avec stockage."
+  },
+  {
+   "ref": "energie-climat/nucleaire-nouveau",
+   "position": "Développer les centrales nucléaires de 4e génération."
+  },
+  {
+   "ref": "energie-climat/prix-electricite-gaz",
+   "position": "Maîtriser le prix de l'eau et de l'électricité."
+  },
+  {
+   "ref": "energie-climat/hydro-geo-autres-enr",
+   "position": "Développer l'énergie de la mer (houle, écart thermique)."
+  },
+  {
+   "ref": "energie-climat/controle-public-energie",
+   "position": "Procéder à des renationalisations, par exemple EDF."
+  },
+  {
+   "ref": "energie-climat/fiscalite-carbone-fossiles",
+   "position": "Baisser la TVA sur les hydrocarbures de 20 % à 5,5 % (document antérieur)."
+  },
+  {
+   "ref": "energie-climat/nucleaire-existant",
+   "position": "Rénover et prolonger de 25 ans les centrales en fin de vie."
+  },
+  {
+   "ref": "energie-climat/outre-mer",
+   "position": "Développer avec les territoires d'Outre-mer les énergies nouvelles et prévenir ouragans et tempêtes (documents antérieurs)."
+  },
+  {
+   "ref": "energie-climat/recherche-energies-futur",
+   "position": "Investir dans la fusion (projet ITER de Cadarache) (document antérieur)."
+  }
+ ]
+}

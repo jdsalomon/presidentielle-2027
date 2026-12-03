@@ -1,0 +1,113 @@
+{
+ "unite": "melenchon-lfi/famille-enfance",
+ "a_examiner": [
+  {
+   "ref": "famille-enfance/ecole-scolarite",
+   "position": "Assure la gratuité réelle de l'éducation publique (cantine, transport, périscolaire, manuels, fournitures) et étend la scolarité obligatoire à 18 ans. Renforce la vie scolaire et les personnels sociaux et de santé contre le harcèlement et crée un statut de parents d'élèves délégués."
+  },
+  {
+   "ref": "famille-enfance/service-national",
+   "position": "Instaure une conscription citoyenne écologique obligatoire de neuf mois avant 25 ans, rémunérée au SMIC revalorisé, avec formation militaire initiale et objection de conscience. Offre à chaque jeune bilan de santé, remise à niveau et permis de conduire."
+  },
+  {
+   "ref": "famille-enfance/petite-enfance",
+   "position": "Crée un service public de la petite enfance avec 500 000 places supplémentaires et des crèches publiques gratuites. Gèle les ouvertures du privé lucratif et lui retire les aides publiques. Veut un ratio de 5 enfants par adulte, de meilleurs salaires et une meilleure formation des professionnelles."
+  },
+  {
+   "ref": "famille-enfance/justice-mineurs",
+   "position": "Revient sur l'alignement de la justice des mineurs sur celle des adultes, rétablit les principes de l'ordonnance de 1945 et dote la PJJ de moyens."
+  },
+  {
+   "ref": "famille-enfance/numerique-enfants",
+   "position": "Interdit la publicité alimentaire sur tous les supports à destination des enfants et adolescents."
+  },
+  {
+   "ref": "famille-enfance/autonomie-financiere-jeunes",
+   "position": "Avance vers une garantie d'autonomie portant le revenu des jeunes détachés du foyer fiscal parental au-dessus du seuil de pauvreté (1 337 €/mois, 9,5 Md€). Étend la Sécurité sociale à l'autonomie de la jeunesse, rétablit le repas à 1 € au Crous et supprime la CVEC."
+  },
+  {
+   "ref": "famille-enfance/fiscalite-familles",
+   "position": "Crée un crédit d'impôt par enfant pour toutes les familles, met fin au quotient conjugal et défiscalise les pensions alimentaires."
+  },
+  {
+   "ref": "famille-enfance/immigration-familles-mna",
+   "position": "Met fin aux violations des droits des enfants étrangers, fait respecter l'interdiction d'expulser des enfants et abolit l'enfermement des mineurs et des familles en rétention."
+  },
+  {
+   "ref": "famille-enfance/emploi-formation-jeunes",
+   "position": "Crée un « emploi spécifique jeune » de cinq ans dans le non-marchand et le public pour éliminer le chômage des jeunes. Revalorise la rémunération des apprentis et alternants, intègre stages et apprentissage dans la Sécurité sociale professionnelle et lutte contre la précarité étudiante."
+  },
+  {
+   "ref": "famille-enfance/loisirs-vacances-sport-culture",
+   "position": "Crée ou rénove des espaces jeunesse de proximité (maisons des jeunes, foyers ruraux, auberges de jeunesse) avec des animateurs dédiés et des horaires adaptés."
+  },
+  {
+   "ref": "famille-enfance/gouvernance-protection-enfance",
+   "position": "Recentralise la protection de l'enfance avec plus de moyens, constitutionnalise la CIDE et crée un Code de l'enfance. Crée un contrôleur général des lieux de placement, ajoute 2 Md€ contre les violences faites aux enfants et prévoit un plan de rattrapage pour l'Outre-mer."
+  },
+  {
+   "ref": "famille-enfance/prevention-violences-enfants",
+   "position": "Ajoute 2 Md€ contre les violences faites aux enfants et lance un plan fondé sur les préconisations de la Ciivise. Renforce le repérage et l'accès aux soins du psychotraumatisme, mène des campagnes de sensibilisation et forme tous les personnels scolaires et périscolaires."
+  },
+  {
+   "ref": "famille-enfance/pedocriminalite-penal",
+   "position": "Prolonge le délai de prescription du délit de non-dénonciation de violences sexuelles sur mineur."
+  },
+  {
+   "ref": "famille-enfance/controle-honorabilite",
+   "position": "Étend l'attestation d'honorabilité à toutes les personnes travaillant dans les établissements scolaires."
+  },
+  {
+   "ref": "famille-enfance/conge-parental",
+   "position": "Remplace les congés maternité et paternité par un congé d'accueil identique et obligatoire de 20 semaines pour chaque parent."
+  },
+  {
+   "ref": "famille-enfance/pma-gpa-filiation",
+   "position": "Refuse la GPA et fait de la reconnaissance le mode de filiation par défaut. Renforce les moyens de la PMA, y compris pour les personnes trans, réforme le don de gamètes, crée une adoption sociale et un statut de beau-parent."
+  },
+  {
+   "ref": "famille-enfance/sante-enfants-jeunes",
+   "position": "Ouvre au moins 360 lits de pédopsychiatrie dès le début du mandat et renforce secteur, CMP/CMPP et prévention périnatale. Rembourse à 100 % 12 séances de psychothérapie par an pour les moins de 26 ans et vise une jeunesse zéro tabac."
+  },
+  {
+   "ref": "famille-enfance/placement-ase",
+   "position": "Met fin aux lieux de placement indignes (hôtels, campings, Airbnb) par un plan pluriannuel de recrutement et d'ouverture de places."
+  },
+  {
+   "ref": "famille-enfance/sortie-ase",
+   "position": "Accompagne socialement et financièrement jusqu'à 25 ans les jeunes sortant de l'ASE."
+  },
+  {
+   "ref": "famille-enfance/pilotage-politique-jeunesse",
+   "position": "Crée un office pour l'autonomie des jeunes afin de donner une direction claire aux politiques de jeunesse, aujourd'hui dispersées entre 28 administrations."
+  },
+  {
+   "ref": "famille-enfance/logement-jeunes",
+   "position": "Relance la construction de logements sociaux pour étudiants et jeunes travailleurs (30 000 par an) et favorise la rénovation de l'existant."
+  },
+  {
+   "ref": "famille-enfance/conciliation-aidants-deuil",
+   "position": "Ouvre un congé de 7 jours consécutifs pour le décès d'un proche (famille ou ami). Étend la solidarité aux liens amicaux avec un congé de proche aidant et un congé parentalité pour soutenir un ami."
+  },
+  {
+   "ref": "famille-enfance/violences-femmes",
+   "position": "Crée un fonds dédié au dédommagement des enfants des victimes de féminicides."
+  },
+  {
+   "ref": "famille-enfance/accompagnement-parentalite",
+   "position": "Maille le territoire de centres de PMI et de lieux ressources pour les parents avec plus de moyens. Construit un service public de prévention périnatale jusqu'aux deux ans de l'enfant."
+  },
+  {
+   "ref": "famille-enfance/separation-justice-familiale",
+   "position": "Défiscalise les pensions alimentaires et réduit les délais de la justice familiale."
+  },
+  {
+   "ref": "famille-enfance/citoyennete-jeunes",
+   "position": "Permet aux enfants de pratiquer la démocratie dans leurs établissements et de faire entendre leur parole. Favorise l'accès des jeunes aux responsabilités associatives."
+  },
+  {
+   "ref": "famille-enfance/monoparentalite",
+   "position": "Crée un statut « famille monoparentale » ouvrant droit à des réductions dans les transports et les services publics. Déconjugalise et revalorise l'ASF."
+  }
+ ]
+}

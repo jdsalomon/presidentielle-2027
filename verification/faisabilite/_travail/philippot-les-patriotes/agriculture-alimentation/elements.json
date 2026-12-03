@@ -1,0 +1,41 @@
+{
+ "unite": "philippot-les-patriotes/agriculture-alimentation",
+ "a_examiner": [
+  {
+   "ref": "agriculture-alimentation/commerce-international",
+   "position": "Se libérer des accords de libre-échange de l'UE, quotas ou barrières tarifaires y compris intra-UE, et protectionnisme."
+  },
+  {
+   "ref": "agriculture-alimentation/souverainete-alimentaire",
+   "position": "Souveraineté alimentaire par un patriotisme économique favorisant les produits français et la planification des productions."
+  },
+  {
+   "ref": "agriculture-alimentation/pac",
+   "position": "Supprimer la PAC et la remplacer par une Politique Agricole Française (9 Md€/an) fondée sur circuits courts, qualité, bio et permaculture, sans normes PAC ni jachère obligatoire."
+  },
+  {
+   "ref": "agriculture-alimentation/bio-agroecologie",
+   "position": "Développer la permaculture et l'agriculture biologique à l'échelle locale."
+  },
+  {
+   "ref": "agriculture-alimentation/prix-planchers",
+   "position": "Rétablir les prix planchers pour un revenu décent, ce qu'il juge possible seulement en quittant l'UE pour mettre des droits de douane."
+  },
+  {
+   "ref": "agriculture-alimentation/circuits-courts-transformation",
+   "position": "Promouvoir les circuits courts, l'approvisionnement local et le protectionnisme."
+  },
+  {
+   "ref": "agriculture-alimentation/elevage-conditions",
+   "position": "Mettre un terme aux abattages massifs d'animaux sains, par exemple lors de la dermatose nodulaire."
+  },
+  {
+   "ref": "agriculture-alimentation/outre-mer",
+   "position": "Lutter contre la vie chère (30 à 40 % de surcoût) via circuits courts, production locale, fret maritime et lutte contre les monopoles, et intégrer les Outre-mer aux politiques agricoles."
+  },
+  {
+   "ref": "agriculture-alimentation/proteines-alternatives",
+   "position": "Bannir les insectes et les larves de l'alimentation."
+  }
+ ]
+}

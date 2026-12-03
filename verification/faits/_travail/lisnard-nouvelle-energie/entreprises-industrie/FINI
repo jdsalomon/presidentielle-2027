@@ -1,0 +1,14 @@
+Le validateur passe sans erreur sur les 13 éléments. Les deux fichiers sont écrits (`f01.jsonl`, `f02.jsonl`) et contiennent aussi les 2 incohérences et omissions relevées.
+
+Verdicts :
+- **a076 (28 Md€ pour les ETI) :** approximatif. Le chiffre vient du METI (étude de juin 2023) et c'est un coût annuel. Je n'ai trouvé aucune confirmation officielle.
+- **a095 (CFE et Urssaf dès la création) :** trompeur. Service-public indique que le micro-entrepreneur est exonéré de CFE la première année. Les cotisations forfaitaires de l'Urssaf ne concernent que les indépendants hors micro-entreprise. Je n'ai pas pu ouvrir la page de l'Urssaf, et je n'ai pas ouvert le texte du CGI pour les autres formes juridiques.
+- **Onze éléments invérifiables :**
+  - **Témoignages anonymes :** a135, a138, a139, a140.
+  - **Sans donnée retrouvée :** a088 (MDR), a113 (alarme incendie), a116 (ombrières), a153 (productivité), a227 (prévision), a229 (robotique), c005 (chiffrage).
+  - Pour a153, a113 et a116, les sources ouvertes étaient illisibles, refusées ou non officielles.
+- **Incohérences et omissions :** une omission (la perte de recette de c005 et l'exonération de CFE et d'Urssaf des douze premiers mois n'apparaissent dans aucun chiffrage, alors que le candidat annonce 200 Md€ d'économies) et une incohérence (le livre noir propose d'exonérer de CFE la première année, déjà acquise pour le micro-entrepreneur).
+
+TERMINÉ 13 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/lisnard-nouvelle-energie/entreprises-industrie: 13/13 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

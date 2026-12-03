@@ -1,0 +1,61 @@
+{
+ "unite": "attal-renaissance/energie-climat",
+ "a_chiffrer": [
+  {
+   "ref": "attal-renaissance-074",
+   "texte": "[attal-renaissance-074] Lancer un plan d’urgence de climatisation ciblant en priorité les établissements scolaires et les établissements médico-sociaux — Règle : rafraîchir les bâtiments sans réchauffer la rue. | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/climatisation-etablissements.md (https://attalpresident.fr/programme/mesures/climatisation-etablissements) ; corpus/3-centre/attal-renaissance/mesures/droit-a-la-climatisation.md (https://attalpresident.fr/programme/mesures/droit-a-la-climatisation)"
+  },
+  {
+   "ref": "attal-renaissance-092",
+   "texte": "[attal-renaissance-092] Doubler les fonds consacrés à la géoénergie pour atteindre 160 millions d’euros par an dès le début de 2027 — Enveloppe financée par des budgets aujourd’hui sous-consommés dans d’autres secteurs, notamment la biomasse, sans pesée sur les impôts. | chiffres donnés : 160 millions d’euros par an € par an (cible) | échéance : dès le début de 2027 | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/doubler-subventions-geoenergie.md (https://attalpresident.fr/programme/mesures/doubler-subventions-geoenergie) ; corpus/3-centre/attal-renaissance/mesures/quintupler-capacites-geoenergie.md (https://attalpresident.fr/programme/mesures/quintupler-capacites-geoenergie)"
+  },
+  {
+   "ref": "attal-renaissance-093",
+   "texte": "[attal-renaissance-093] Mettre en place un plan de formation pour structurer une filière d’emplois non délocalisables dans la géoénergie | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/doubler-subventions-geoenergie.md (https://attalpresident.fr/programme/mesures/doubler-subventions-geoenergie) ; corpus/3-centre/attal-renaissance/mesures/quintupler-capacites-geoenergie.md (https://attalpresident.fr/programme/mesures/quintupler-capacites-geoenergie)"
+  },
+  {
+   "ref": "attal-renaissance-096",
+   "texte": "[attal-renaissance-096] Sanctuariser l’isolation et le rafraîchissement dans les bâtiments qui accueillent les publics les plus fragiles — Dans la continuité de l’effort engagé dans les écoles et les EHPAD. | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/droit-a-la-climatisation.md (https://attalpresident.fr/programme/mesures/droit-a-la-climatisation)"
+  },
+  {
+   "ref": "attal-renaissance-110",
+   "texte": "[attal-renaissance-110] Réunir les meilleurs ingénieurs européens autour de la fusion nucléaire — Aucun pays européen ne peut relever seul ce défi ; effort commun pour les technologies stratégiques. | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/fusion-nucleaire-europe.md (https://attalpresident.fr/programme/mesures/fusion-nucleaire-europe) ; corpus/3-centre/attal-renaissance/mes-chantiers-capitaux.md (https://attalpresident.fr/programme)"
+  },
+  {
+   "ref": "attal-renaissance-140",
+   "texte": "[attal-renaissance-140] Plan Messmer II : réduire la part des énergies fossiles à 40 % de la consommation d’énergie en 2030, 30 % en 2035, puis atteindre la neutralité carbone en 2050 — La France importe 99 % de son pétrole et 98 % de son gaz ; les énergies fossiles représentent près de 60 % de sa consommation d’énergie. | chiffres donnés : 40 % % de la consommation d’énergie (cible) ; 30 % % de la consommation d’énergie (cible) ; 2050 année (date) | échéance : 2030, 2035 puis 2050 | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/plan-messmer-2.md (https://attalpresident.fr/programme/mesures/plan-messmer-2) ; corpus/3-centre/attal-renaissance/mesures/fusion-nucleaire-europe.md (https://attalpresident.fr/programme/mesures/fusion-nucleaire-europe)"
+  },
+  {
+   "ref": "attal-renaissance-142",
+   "texte": "[attal-renaissance-142] Sécuriser le programme de 14 EPR, avec une capacité de construction en série et l’objectif d’un réacteur construit par an — S’engage à lever chaque obstacle réglementaire ou organisationnel, sans affaiblir la sûreté. | chiffres donnés : 14 EPR (cible) ; 1 par an réacteur (cible) | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/plan-messmer-2.md (https://attalpresident.fr/programme/mesures/plan-messmer-2)"
+  },
+  {
+   "ref": "attal-renaissance-143",
+   "texte": "[attal-renaissance-143] Accélérer l’hydraulique, le solaire, l’éolien, les gaz renouvelables et la géoénergie | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/plan-messmer-2.md (https://attalpresident.fr/programme/mesures/plan-messmer-2)"
+  },
+  {
+   "ref": "attal-renaissance-144",
+   "texte": "[attal-renaissance-144] Viser environ 75 euros le mégawattheure pour le nouveau nucléaire et moins de 50 euros pour les industriels exposés à la concurrence internationale — L’électricité doit rester durablement moins chère que l’énergie fossile qu’elle remplace. | chiffres donnés : 75 euros €/MWh (cible) ; 50 euros €/MWh (cible) ; 100 euros €/MWh (reference) | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/plan-messmer-2.md (https://attalpresident.fr/programme/mesures/plan-messmer-2)"
+  },
+  {
+   "ref": "attal-renaissance-149",
+   "texte": "[attal-renaissance-149] Développer les pompes à chaleur, la géothermie et les réseaux de chaleur | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/plan-messmer-2.md (https://attalpresident.fr/programme/mesures/plan-messmer-2)"
+  },
+  {
+   "ref": "attal-renaissance-160",
+   "texte": "[attal-renaissance-160] Multiplier par cinq les capacités de production en géoénergie d’ici 2035 et placer la France au premier rang européen — Voie massive, planifiée et organisée par l’État : subventions doublées, réponse aux dossiers en moins de 90 jours, plan de formation. | chiffres donnés : ×5 capacités de production (cible) | échéance : d’ici 2035 | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/quintupler-capacites-geoenergie.md (https://attalpresident.fr/programme/mesures/quintupler-capacites-geoenergie) ; corpus/3-centre/attal-renaissance/mes-chantiers-capitaux.md (https://attalpresident.fr/programme)"
+  },
+  {
+   "ref": "attal-renaissance-175",
+   "texte": "[attal-renaissance-175] S’engager sur la stabilité des prix de l’électricité pour les cinq prochaines années — Objectif : attirer centres de calcul et usines, pour faire de la France la première puissance européenne de l’IA d’ici dix ans. | chiffres donnés : cinq ans ans (duree) | échéance : pour les cinq prochaines années | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/stabilite-prix-electricite.md (https://attalpresident.fr/programme/mesures/stabilite-prix-electricite) ; corpus/3-centre/attal-renaissance/mesures/plan-france-2040.md (https://attalpresident.fr/programme/mesures/plan-france-2040)"
+  },
+  {
+   "ref": "attal-renaissance-194",
+   "texte": "[attal-renaissance-194] Lancer un grand programme de recherche sur la fermeture du cycle nucléaire pour réutiliser et valoriser les déchets — Dans le cadre du plan Messmer II : réutiliser une partie des matières pour produire à nouveau de l'électricité et réduire la dépendance à l'uranium importé. | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/valoriser-dechets-nucleaires.md (https://attalpresident.fr/programme/mesures/valoriser-dechets-nucleaires) ; corpus/3-centre/attal-renaissance/chantiers/dette-ecologique.md (https://attalpresident.fr/programme/dette-ecologique)"
+  },
+  {
+   "ref": "attal-renaissance-195",
+   "texte": "[attal-renaissance-195] Adapter l'ensemble des établissements scolaires au changement climatique en cinq ans — Poursuivre et amplifier Edurenov, plan de rénovation thermique des bâtiments scolaires lancé en 2023 ; écoles, collèges et lycées vivables pendant les fortes chaleurs et le froid de l'hiver. | chiffres donnés : 2 milliards d'euros (reference) | échéance : en cinq ans | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/ecoles-adaptees-changement-climatique.md (https://attalpresident.fr/programme/mesures/ecoles-adaptees-changement-climatique) ; corpus/3-centre/attal-renaissance/chantiers/dette-ecologique.md (https://attalpresident.fr/programme/dette-ecologique)"
+  }
+ ]
+}

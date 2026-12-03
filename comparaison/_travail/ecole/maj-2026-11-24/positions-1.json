@@ -1,0 +1,574 @@
+{
+ "positions": [
+  {
+   "sujet": "salaires",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Revalorisation sans montant",
+   "position": "Souhaite des enseignants mieux payés, mieux formés et mieux considérés, sans montant ni calendrier précisés.",
+   "mesures": [
+    "cazeneuve-la-convention-083"
+   ]
+  },
+  {
+   "sujet": "salaires",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "+10 % minimum",
+   "position": "Revaloriser les métiers pédagogiques d'au moins 10 %.",
+   "mesures": [
+    "villepin-la-france-humaniste-255"
+   ]
+  },
+  {
+   "sujet": "recrutement",
+   "candidat": "attal-renaissance",
+   "valeur": "Ouverture aux professionnels du privé",
+   "position": "Ouvrir le recrutement des professeurs aux professionnels du privé, avec reprise de leur ancienneté pour ne pas débuter en bas de grille, en accompagnement de la revalorisation (jusqu'à 500 € nets de plus par mois en milieu de carrière).",
+   "mesures": [
+    "attal-renaissance-210"
+   ]
+  },
+  {
+   "sujet": "recrutement",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Présélection dès le bac pour boursiers et recrutement à Bac+3",
+   "position": "Ouvrir des cursus de présélection au niveau du bac réservés aux boursiers, avec bourses renforcées, en licences professionnalisantes d'enseignement, et consolider le recrutement à Bac+3 avec validation d'un niveau master.",
+   "mesures": [
+    "villepin-la-france-humaniste-265",
+    "villepin-la-france-humaniste-266"
+   ]
+  },
+  {
+   "sujet": "formation-ens",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Formation renforcée, santé mentale et numérique",
+   "position": "Veut des enseignants mieux formés, avec une formation massive au numérique et une formation des personnels de santé et d'éducation à la prise en charge de la santé mentale.",
+   "mesures": [
+    "cazeneuve-la-convention-016",
+    "cazeneuve-la-convention-083",
+    "cazeneuve-la-convention-087"
+   ]
+  },
+  {
+   "sujet": "formation-ens",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Recrutement à Bac+3 avec niveau master",
+   "position": "Consolide la réforme du recrutement à Bac+3, avec validation d'un niveau de master.",
+   "mesures": [
+    "villepin-la-france-humaniste-266"
+   ]
+  },
+  {
+   "sujet": "metier-conditions",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Reconnaissance du métier",
+   "position": "Veut des enseignants mieux considérés, mieux formés et mieux payés, sans détail de mesures sur les conditions d'exercice.",
+   "mesures": [
+    "cazeneuve-la-convention-083"
+   ]
+  },
+  {
+   "sujet": "metier-conditions",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Diversification des métiers pédagogiques",
+   "position": "Organiser une conférence sociale pour transformer les cadres du métier (permanences éducatives, diversification des tâches, équipes multidisciplinaires autonomes) et créer des auxiliaires d'enseignement pouvant devenir enseignants après dix ou quinze ans de carrière.",
+   "mesures": [
+    "villepin-la-france-humaniste-256",
+    "villepin-la-france-humaniste-258"
+   ]
+  },
+  {
+   "sujet": "personnels-ve",
+   "candidat": "attal-renaissance",
+   "valeur": "Corps professionnel et revalorisation des AESH",
+   "position": "Créer un véritable corps professionnel pour les AESH (carrière, formation, promotions) et poursuivre leur revalorisation après les 100 € nets par mois obtenus quand il était ministre.",
+   "mesures": [
+    "attal-renaissance-208",
+    "attal-renaissance-209"
+   ]
+  },
+  {
+   "sujet": "personnels-ve",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Auxiliaires d'enseignement",
+   "position": "Développer des auxiliaires d'enseignement (tutorat, remédiation, inclusion) sous l'autorité d'un enseignant référent, avec perspective de devenir enseignants après dix ou quinze ans.",
+   "mesures": [
+    "villepin-la-france-humaniste-258"
+   ]
+  },
+  {
+   "sujet": "autonomie-gouvernance",
+   "candidat": "attal-renaissance",
+   "valeur": "Autonomie des chefs de terrain évalués sur résultats",
+   "position": "Réduire les niveaux hiérarchiques et renforcer l'autonomie des chefs de terrain (directeurs d'école, etc.), évalués sur leurs résultats, avec des moyens pour que les établissements organisent le remplacement des professeurs absents.",
+   "mesures": [
+    "attal-renaissance-212"
+   ]
+  },
+  {
+   "sujet": "autonomie-gouvernance",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Pilotage de l'inclusion et désignation expérimentale des directions",
+   "position": "Confier la mission d'inclusion de l'établissement à un enseignant référent formé, et expérimenter dans le secondaire la désignation des personnels de direction (liste du rectorat, élection par le conseil pédagogique).",
+   "mesures": [
+    "villepin-la-france-humaniste-160",
+    "villepin-la-france-humaniste-259"
+   ]
+  },
+  {
+   "sujet": "pilotage",
+   "candidat": "attal-renaissance",
+   "valeur": "Loi de programmation et ministre pour cinq ans",
+   "position": "Faire voter dès 2027 une loi de programmation pour l'École reprenant le choc des savoirs, nommer un ministre de l'Éducation pour cinq ans, numéro deux du Gouvernement, viser une des premières places PISA en dix ans et renforcer l'autonomie des chefs de terrain évalués sur résultats.",
+   "mesures": [
+    "attal-renaissance-012",
+    "attal-renaissance-184",
+    "attal-renaissance-185",
+    "attal-renaissance-212"
+   ]
+  },
+  {
+   "sujet": "pilotage",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Chantier présidentiel et objectif PISA",
+   "position": "Faire du relèvement des savoirs fondamentaux un chantier présidentiel piloté à l'Élysée avec rapport annuel, avec l'objectif de +20 points d'évaluation PISA en fin de quinquennat, et organiser une conférence sociale des métiers pédagogiques.",
+   "mesures": [
+    "villepin-la-france-humaniste-015",
+    "villepin-la-france-humaniste-256",
+    "villepin-la-france-humaniste-270"
+   ]
+  },
+  {
+   "sujet": "budget",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Budget sanctuarisé en termes réels",
+   "position": "Sanctuariser le budget de l'éducation en termes réels jusqu'à l'équilibre des comptes publics, puis stabiliser sa part du PIB, pour augmenter la dépense par élève d'environ 20 % à dix ans malgré la baisse démographique.",
+   "mesures": [
+    "villepin-la-france-humaniste-254"
+   ]
+  },
+  {
+   "sujet": "prive",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Lutte contre l'entre-soi sans remise en cause du privé",
+   "position": "Lutter contre la ségrégation scolaire et l'évitement organisé ; le problème n'est pas la coexistence du public et du privé mais l'entre-soi.",
+   "mesures": [
+    "cazeneuve-la-convention-090"
+   ]
+  },
+  {
+   "sujet": "prive",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Financement modulé selon la mixité",
+   "position": "Le privé, largement financé sur fonds publics, doit prendre sa part de mixité : objectifs clairs, chiffres annuels publiés, plus d'inclusion, prise en charge publique modulée selon la condition sociale des élèves.",
+   "mesures": [
+    "villepin-la-france-humaniste-262"
+   ]
+  },
+  {
+   "sujet": "carte-mixite",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Lutte contre la ségrégation scolaire",
+   "position": "Lutter contre la ségrégation scolaire et l'évitement organisé, le problème étant l'entre-soi plus que la coexistence du public et du privé.",
+   "mesures": [
+    "cazeneuve-la-convention-090"
+   ]
+  },
+  {
+   "sujet": "carte-mixite",
+   "candidat": "attal-renaissance",
+   "valeur": "Fermeture des 100 collèges les plus en difficulté",
+   "position": "Fermer les 100 collèges concentrant le plus de difficultés et accueillir leurs élèves ailleurs, pour la mixité sociale et la réussite scolaire.",
+   "mesures": [
+    "attal-renaissance-206"
+   ]
+  },
+  {
+   "sujet": "carte-mixite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Dotations modulées selon la mixité",
+   "position": "Moduler les moyens selon les Indices de Position Sociale plutôt que par zonages rigides, faire participer le privé à la mixité avec financement modulé, et placer 5 000 artistes résidents prioritairement en zones rurales et quartiers prioritaires.",
+   "mesures": [
+    "villepin-la-france-humaniste-262",
+    "villepin-la-france-humaniste-263",
+    "villepin-la-france-humaniste-269"
+   ]
+  },
+  {
+   "sujet": "ecoles-proximite",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Égalité d'accès au numérique",
+   "position": "Garantir partout l'égalité d'accès à des formations numériques de qualité, un enfant de cadre ayant trois fois plus de chances qu'un enfant d'ouvrier d'y accéder.",
+   "mesures": [
+    "cazeneuve-la-convention-091"
+   ]
+  },
+  {
+   "sujet": "ecoles-proximite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Artistes résidents en zones rurales",
+   "position": "S'appuyer sur 5 000 artistes résidents dans les établissements, prioritairement en zones rurales et quartiers prioritaires.",
+   "mesures": [
+    "villepin-la-france-humaniste-269"
+   ]
+  },
+  {
+   "sujet": "batiments",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Plan École-Climat-Solidarité sur dix ans",
+   "position": "Plan sur dix ans pour des établissements rénovés, écologiques et modernes, avec cours désimperméabilisées en îlots de fraîcheur ouverts au quartier, au plus haut standard climatique.",
+   "mesures": [
+    "cazeneuve-la-convention-079"
+   ]
+  },
+  {
+   "sujet": "batiments",
+   "candidat": "attal-renaissance",
+   "valeur": "Plan d'urgence de climatisation",
+   "position": "Adapter tous les établissements au changement climatique en cinq ans en amplifiant Edurenov (2 milliards d'euros), et lancer un plan d'urgence de climatisation priorisant écoles et établissements médico-sociaux, sans réchauffer la rue.",
+   "mesures": [
+    "attal-renaissance-074",
+    "attal-renaissance-195"
+   ]
+  },
+  {
+   "sujet": "fondamentaux",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Retour aux Humanités et effort égal sciences et maths",
+   "position": "Retour aux Humanités et effort égal pour les sciences et les mathématiques, les résultats français reculant quand ceux des voisins progressent.",
+   "mesures": [
+    "cazeneuve-la-convention-086"
+   ]
+  },
+  {
+   "sujet": "fondamentaux",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Priorité nationale maths et compréhension de l'écrit",
+   "position": "Faire de la remontée du niveau en maths et compréhension de l'écrit une priorité nationale (+20 points PISA en fin de quinquennat), en équilibrant avec les savoirs pratiques : 100 h de pratique artistique par an et 30 min d'activité physique quotidienne.",
+   "mesures": [
+    "villepin-la-france-humaniste-268",
+    "villepin-la-france-humaniste-270"
+   ]
+  },
+  {
+   "sujet": "enseignements-nouveaux",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Éthique des données et philosophie",
+   "position": "Enseigner l'éthique des données et l'esprit critique dès le collège et introduire la philosophie dès la Seconde.",
+   "mesures": [
+    "cazeneuve-la-convention-084",
+    "cazeneuve-la-convention-085"
+   ]
+  },
+  {
+   "sujet": "enseignements-nouveaux",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Prévention santé et parcours humaniste",
+   "position": "Faire de la prévention des risques de santé physique et psychique un élément significatif de la scolarité, et créer un parcours humaniste de 3 à 18 ans (émotions, altérité, coopération) avec référent local.",
+   "mesures": [
+    "villepin-la-france-humaniste-142",
+    "villepin-la-france-humaniste-222"
+   ]
+  },
+  {
+   "sujet": "college-brevet",
+   "candidat": "attal-renaissance",
+   "valeur": "Examen d'entrée en sixième et brevet obligatoire",
+   "position": "Rétablir dès le début du mandat le choc des savoirs : groupes de niveau dès 2027, certificat d'études en CM2 avec année passerelle, brevet obligatoire pour entrer au lycée avec prépa Lycée en cas d'échec, redoublement rétabli, et un quart du temps différencié en 4e-3e.",
+   "mesures": [
+    "attal-renaissance-008",
+    "attal-renaissance-045",
+    "attal-renaissance-065",
+    "attal-renaissance-066",
+    "attal-renaissance-072",
+    "attal-renaissance-111",
+    "attal-renaissance-172",
+    "attal-renaissance-207"
+   ]
+  },
+  {
+   "sujet": "lycee-bac",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Philosophie dès la Seconde et retour aux Humanités",
+   "position": "Introduire la philosophie dès la Seconde et revenir aux Humanités avec un effort égal pour sciences et mathématiques.",
+   "mesures": [
+    "cazeneuve-la-convention-085",
+    "cazeneuve-la-convention-086"
+   ]
+  },
+  {
+   "sujet": "voie-pro",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Valorisation de la professionnalisation et de l'apprentissage",
+   "position": "Rendre leur dignité aux métiers manuels, techniques et industriels et à l'apprentissage, filière d'excellence.",
+   "mesures": [
+    "cazeneuve-la-convention-070"
+   ]
+  },
+  {
+   "sujet": "voie-pro",
+   "candidat": "attal-renaissance",
+   "valeur": "Contrat avec une entreprise dès la première",
+   "position": "Faire signer à chaque lycéen professionnel, dès la première, un contrat avec une entreprise partenaire garantissant à l'obtention du diplôme une proposition d'emploi, d'alternance ou de poursuite d'études.",
+   "mesures": [
+    "attal-renaissance-205"
+   ]
+  },
+  {
+   "sujet": "voie-pro",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Revalorisation des savoirs de la main et filières d'excellence",
+   "position": "Créer des internats d'excellence dans les métiers artisanaux et industriels, réserver aux bacheliers pro des filières d'excellence techniques, créer des filières de reconversion vers le monde rural et agricole, et des contrats territoriaux de réindustrialisation par les compétences dans 100 territoires pilotes.",
+   "mesures": [
+    "villepin-la-france-humaniste-267",
+    "villepin-la-france-humaniste-272",
+    "villepin-la-france-humaniste-301",
+    "villepin-la-france-humaniste-305"
+   ]
+  },
+  {
+   "sujet": "orientation",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Service public de l'orientation",
+   "position": "Créer partout un service d'orientation, d'accompagnement vers l'emploi et de mentorat, offrir aux élèves qui en ont le plus besoin des parcours précoces de découverte des métiers, et créer des filières de reconversion vers le monde rural et agricole.",
+   "mesures": [
+    "villepin-la-france-humaniste-214",
+    "villepin-la-france-humaniste-264",
+    "villepin-la-france-humaniste-301"
+   ]
+  },
+  {
+   "sujet": "superieur",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Parcoursup recalibrée comme aide à la décision",
+   "position": "Parcoursup devient un instrument d'aide à la décision des conseillers d'orientation, avec un service d'accompagnement et de mentorat et des filières d'excellence réservées aux bacheliers professionnels.",
+   "mesures": [
+    "villepin-la-france-humaniste-214",
+    "villepin-la-france-humaniste-264",
+    "villepin-la-france-humaniste-272"
+   ]
+  },
+  {
+   "sujet": "numerique",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Service public de l'IA éducative et formation au numérique",
+   "position": "Bâtir un service public de l'IA éducative, former massivement les enseignants au numérique, enseigner l'éthique des données dès le collège, garantir l'égalité d'accès aux formations numériques et prioriser les usages d'IA non marchands (école, hôpital, État).",
+   "mesures": [
+    "cazeneuve-la-convention-084",
+    "cazeneuve-la-convention-087",
+    "cazeneuve-la-convention-088",
+    "cazeneuve-la-convention-091",
+    "cazeneuve-la-convention-124"
+   ]
+  },
+  {
+   "sujet": "numerique",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "IA par paliers et interdiction du téléphone",
+   "position": "Exposition maîtrisée et graduée des enfants à l'IA selon les âges, avec des temps-sanctuaires sans technologies, et interdiction effective des téléphones portables dans les établissements.",
+   "mesures": [
+    "villepin-la-france-humaniste-260",
+    "villepin-la-france-humaniste-261"
+   ]
+  },
+  {
+   "sujet": "discipline",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Sanctions strictes et fin de l'uniforme",
+   "position": "Exclusion de 10 jours incompressibles pour mauvais comportement avec excuses écrites et compensations des parents, retenues le samedi, contrôles aléatoires des cartables, respect du règlement et dictées quotidiennes dès le primaire, et fin de l'uniforme.",
+   "mesures": [
+    "collovati-le-peuple-francais-062",
+    "collovati-le-peuple-francais-063",
+    "collovati-le-peuple-francais-065",
+    "collovati-le-peuple-francais-066",
+    "collovati-le-peuple-francais-137"
+   ]
+  },
+  {
+   "sujet": "discipline",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Téléphone interdit",
+   "position": "Interdiction effective des téléphones portables dans l'enceinte des établissements.",
+   "mesures": [
+    "villepin-la-france-humaniste-261"
+   ]
+  },
+  {
+   "sujet": "protection-enfance",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Coordinateur de bien-être et de protection",
+   "position": "Désigner dans chaque établissement un coordinateur de bien-être et de protection indépendant, avec contractuels plutôt que vacataires, vérifications judiciaires régulières et formations obligatoires.",
+   "mesures": [
+    "villepin-la-france-humaniste-273"
+   ]
+  },
+  {
+   "sujet": "handicap",
+   "candidat": "attal-renaissance",
+   "valeur": "Corps professionnel et revalorisation des AESH",
+   "position": "Créer un véritable corps professionnel pour les AESH (carrière, formation, promotions) et poursuivre leur revalorisation après les 100 € nets par mois déjà obtenus.",
+   "mesures": [
+    "attal-renaissance-208",
+    "attal-renaissance-209"
+   ]
+  },
+  {
+   "sujet": "handicap",
+   "candidat": "philippe-horizons",
+   "valeur": "Loi sur l'école inclusive et reconnaissance des AESH",
+   "position": "Adopter une loi sur l'école inclusive pour assurer la continuité avec le médico-social, systématiser l'intervention des professionnels du handicap à l'école et reconnaître le métier d'AESH.",
+   "mesures": [
+    "philippe-horizons-119",
+    "philippe-horizons-120",
+    "philippe-horizons-258"
+   ]
+  },
+  {
+   "sujet": "handicap",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Enseignants référents spécialisés et personnels pérennes",
+   "position": "Politique d'inclusion fondée sur des enseignants spécialisés référents et des personnels pérennes, formés et reconnus, avec un enseignant référent pilotant l'inclusion et le déploiement des AESH.",
+   "mesures": [
+    "villepin-la-france-humaniste-160",
+    "villepin-la-france-humaniste-274"
+   ]
+  },
+  {
+   "sujet": "sante",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Prévention et formation à la santé mentale",
+   "position": "Former les personnels de santé et d'éducation à la prise en charge de la santé mentale et investir dans la prévention (école, structures de prévention, seconde chance).",
+   "mesures": [
+    "cazeneuve-la-convention-016",
+    "cazeneuve-la-convention-020"
+   ]
+  },
+  {
+   "sujet": "sante",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Plan santé mentale jeunesse et prévention",
+   "position": "Plan santé mentale pour la jeunesse avec rendez-vous annuel chez un psychologue à des âges clés, prescription sociale et pair-aidance, éducation à la prévention des risques et diagnostic annuel d'exposition aux risques de la sixième à la terminale.",
+   "mesures": [
+    "villepin-la-france-humaniste-142",
+    "villepin-la-france-humaniste-166",
+    "villepin-la-france-humaniste-227"
+   ]
+  },
+  {
+   "sujet": "rythmes",
+   "candidat": "attal-renaissance",
+   "valeur": "Concertation sur le temps scolaire",
+   "position": "Adapter les rythmes de l'école à ceux des jeunes et à leur santé mentale, avec une concertation sur des fondamentaux le matin et début d'après-midi, puis sport et culture à partir de 15 heures.",
+   "mesures": [
+    "attal-renaissance-013",
+    "attal-renaissance-211"
+   ]
+  },
+  {
+   "sujet": "soutien-periscolaire",
+   "candidat": "attal-renaissance",
+   "valeur": "Sport et culture à partir de 15 heures",
+   "position": "Concertation sur une réorganisation du temps scolaire : fondamentaux le matin et début d'après-midi, puis sport, culture, arts plastiques et musique à partir de 15 heures.",
+   "mesures": [
+    "attal-renaissance-211"
+   ]
+  },
+  {
+   "sujet": "civique-laicite",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Laïcité comme civilité",
+   "position": "Transmettre à l'école la laïcité comme civilité, avec la mémoire de Samuel Paty et de Dominique Bernard.",
+   "mesures": [
+    "cazeneuve-la-convention-092"
+   ]
+  },
+  {
+   "sujet": "civique-laicite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Vote à 16 ans et temps citoyen",
+   "position": "Abaisser le droit de vote à 16 ans avec modules civiques et vote dans l'établissement, promouvoir le « temps citoyen » (semestre citoyen au lycée, réserve citoyenne) et créer un parcours humaniste de 3 à 18 ans.",
+   "mesures": [
+    "villepin-la-france-humaniste-083",
+    "villepin-la-france-humaniste-192",
+    "villepin-la-france-humaniste-222"
+   ]
+  },
+  {
+   "sujet": "egalite-genre",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Parcours humaniste émotions et altérité",
+   "position": "Créer un parcours humaniste de 3 à 18 ans éduquant aux émotions, à la compréhension du corps, à l'altérité et à la coopération, porté par une alliance éducative avec référent local.",
+   "mesures": [
+    "villepin-la-france-humaniste-222"
+   ]
+  },
+  {
+   "sujet": "cantine",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Diagnostic annuel d'exposition aux risques alimentaires",
+   "position": "Introduire un diagnostic annuel d'exposition aux risques, notamment alimentaires, de la sixième à la terminale.",
+   "mesures": [
+    "villepin-la-france-humaniste-227"
+   ]
+  },
+  {
+   "sujet": "arts-sport",
+   "candidat": "attal-renaissance",
+   "valeur": "Sport et culture l'après-midi",
+   "position": "Concertation sur un temps scolaire où sport, culture, arts plastiques et musique occupent le temps à partir de 15 heures.",
+   "mesures": [
+    "attal-renaissance-211"
+   ]
+  },
+  {
+   "sujet": "arts-sport",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Pratique artistique et sportive renforcée, Maisons dédiées",
+   "position": "100 heures de pratique artistique par an, 30 minutes d'activité physique quotidienne, 5 000 artistes résidents, loi de programmation sport 2028-2032 avec « savoir-bouger » garanti en fin de CM2, et Maisons des sports, des Arts et du Lien dans les bassins de vie.",
+   "mesures": [
+    "villepin-la-france-humaniste-204",
+    "villepin-la-france-humaniste-207",
+    "villepin-la-france-humaniste-268",
+    "villepin-la-france-humaniste-269",
+    "villepin-la-france-humaniste-271",
+    "villepin-la-france-humaniste-316"
+   ]
+  },
+  {
+   "sujet": "gratuite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Bourses renforcées pour futurs enseignants",
+   "position": "Cursus de présélection des enseignants dès le bac réservés aux boursiers, avec bourses renforcées, en licences professionnalisantes d'enseignement.",
+   "mesures": [
+    "villepin-la-france-humaniste-265"
+   ]
+  },
+  {
+   "sujet": "pedagogie-notes",
+   "candidat": "attal-renaissance",
+   "valeur": "Différenciation du temps scolaire en 4e et 3e",
+   "position": "Différencier un quart du temps scolaire en 4e et 3e : plus de matières professionnelles et technologiques pour certains, approfondissement disciplinaire pour d'autres.",
+   "mesures": [
+    "attal-renaissance-207"
+   ]
+  },
+  {
+   "sujet": "pedagogie-notes",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Diversification des situations d'apprentissage",
+   "position": "Classes à deux enseignants, remédiation en petits groupes, pair-aidance et tutorat en continuum d'apprentissage, et équilibre savoirs théoriques/pratiques (100 h de pratique artistique, 30 min d'activité physique quotidienne).",
+   "mesures": [
+    "villepin-la-france-humaniste-257",
+    "villepin-la-france-humaniste-268"
+   ]
+  },
+  {
+   "sujet": "decrochage",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Prévention et seconde chance",
+   "position": "Investir dans la prévention, via l'école, les structures de prévention et la seconde chance.",
+   "mesures": [
+    "cazeneuve-la-convention-020"
+   ]
+  }
+ ]
+}

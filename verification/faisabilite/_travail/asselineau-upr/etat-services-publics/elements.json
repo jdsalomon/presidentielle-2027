@@ -1,0 +1,53 @@
+{
+ "unite": "asselineau-upr/etat-services-publics",
+ "a_examiner": [
+  {
+   "ref": "etat-services-publics/organisation-gouvernement",
+   "position": "Reconstituer un grand service de renseignement intérieur centré sur le terrain."
+  },
+  {
+   "ref": "etat-services-publics/remuneration",
+   "position": "Revoir l'échelle des rémunérations publiques, en priorité celle des fonctionnaires de terrain, pour l'aligner sur l'augmentation du SMIC."
+  },
+  {
+   "ref": "etat-services-publics/agences-operateurs",
+   "position": "Supprimer les Conseils régionaux, remplacés par des établissements publics de coopération légers, pour 5 Md€ d'économies."
+  },
+  {
+   "ref": "etat-services-publics/simplification-normes",
+   "position": "Choc de simplification supprimant le plus de réglementations européennes non pertinentes (environ 40 Md€ d'économies pour les entreprises)."
+  },
+  {
+   "ref": "etat-services-publics/nationalisations",
+   "position": "Renationaliser ou stopper la privatisation des grands services publics, abandonner Hercule, mettre fin à l'ouverture à la concurrence et inscrire la propriété nationale dans la Constitution par référendum."
+  },
+  {
+   "ref": "etat-services-publics/decentralisation",
+   "position": "Supprimer les Conseils régionaux (5 Md€ d'économies) et réduire le mille-feuille territorial."
+  },
+  {
+   "ref": "etat-services-publics/proximite",
+   "position": "Rétablir des obligations de service public exigeantes dans les zones rurales."
+  },
+  {
+   "ref": "etat-services-publics/depense-publique",
+   "position": "Réduire les dépenses somptuaires et le mille-feuille administratif, supprimer les subventions qui ne sont pas d'intérêt public."
+  },
+  {
+   "ref": "etat-services-publics/transparence",
+   "position": "Refondre la collecte des statistiques de la délinquance pour donner accès aux vraies informations."
+  },
+  {
+   "ref": "etat-services-publics/souverainete-numerique",
+   "position": "Accompagner administrations et services publics vers des solutions informatiques françaises ou libres."
+  },
+  {
+   "ref": "etat-services-publics/investissement-services",
+   "position": "Favoriser les investissements et le renouveau des services publics par un crédit public plus audacieux, soutenu par la Banque de France."
+  },
+  {
+   "ref": "etat-services-publics/conseil-externalisation",
+   "position": "Interdire à l'État et aux collectivités le recours aux sociétés de conseil privées quand l'administration peut faire le même travail, dès le début du mandat."
+  }
+ ]
+}

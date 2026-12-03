@@ -1,0 +1,22 @@
+Le travail est terminé : les 7 lignes sont dans `e01.jsonl` et le validateur donne 0 erreur, en mode partiel comme en mode complet.
+
+| Réf. | Mesure | Estimation (Md€/an) | Méthode | Confiance |
+|---|---|---|---|---|
+| 001 | Zéro déficit en 10 ans | 152,5 (objectif global, statique) | calcul sur le déficit 2025 de l'INSEE | faible |
+| 051 | Revenir sur des taxes post-dissolution | 1,9 à 9,1 (perte de recette) | calcul sur les rendements du rapport de l'Assemblée | faible |
+| 052 | Baisse des impôts de production | 4,5, déclarée doublon de 123 | estimation indépendante (Fipeco) | faible |
+| 054 | Transmission grands-parents / petits-enfants | inestimable | – | faible |
+| 056 | Année blanche | 4,4 à 5,5 la première année | calcul sur les chiffres du PLF et du PLFSS 2026 | moyenne |
+| 123 | Suppression de la CVAE | 3,9 à 4,5 (perte de recette) | estimation indépendante (Fipeco) | moyenne |
+| 139 | Part publique du plan IA | 9,9 à 10 (coût à financer) | calcul : 100 Md€ sur 10 ans | faible |
+
+- **051 :** le programme ne liste pas les taxes visées. J'ai retenu la contribution exceptionnelle sur les bénéfices des grandes entreprises, la contribution différentielle sur les hauts revenus, la taxe sur les rachats d'actions et le versement mobilité régional et rural. C'est une hypothèse.
+- **052 :** seule la CVAE est nommée dans le programme. Toute baisse de CFE ou de C3S s'ajouterait, mais le candidat ne l'annonce pas.
+- **054 :** je n'ai trouvé ni le montant d'abattement visé ni de statistique officielle sur les donations aux petits-enfants. Elle reste donc inestimable.
+- **056 :** les gels du PLF 2026 n'ont finalement pas été adoptés. Les chiffres sont ceux du projet, et le gel du barème de l'impôt (1,9 Md€) est une recette, comptée ici dans l'année blanche.
+- **139 :** je l'ai classée en `cout` plutôt qu'en `economie` : c'est la dépense de 10 Md€/an qu'il faut financer. Son financement recoupe l'année blanche (056), donc les deux ne doivent pas être additionnées.
+- **Sources de presse :** plusieurs extraits viennent de Public Sénat et de LCP, utilisés pour reprendre des chiffres de Bercy et du Gouvernement. Pour 139, aucune source officielle ne confirme l'économie de 1 Md€ sur les arrêts maladie. Elle ne sert que de comparaison.
+
+TERMINÉ 7 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/attal-renaissance/finances-publiques-fiscalite: 7/7 mesures chiffrées, 0 erreur(s)

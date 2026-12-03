@@ -1,0 +1,22 @@
+Les 7 éléments sont vérifiés et le validateur indique zéro erreur. Les lignes sont dans `f01.jsonl`, et les 3 incohérences ou omissions sont dans `f02.jsonl`.
+
+| Réf. | Verdict | Point principal |
+|---|---|---|
+| a043 | faux | La Cour des comptes (mai 2025) donne 34 % de personnel non soignant en France contre 21 % en Allemagne, soit environ 1,6 fois. Après harmonisation des définitions, la France serait autour de 20 %, comparable à l'Allemagne. Je n'ai trouvé aucune donnée pour la partie « éducation ». |
+| a044 | approximatif | La DEPP compte 26 % de non-enseignants à la rentrée 2025, contre 23 % dans le livret. Ce chiffre inclut les personnels de vie scolaire et les AESH, pas seulement des postes administratifs. |
+| a045 | invérifiable | Le livret ne chiffre ni les économies ni les revalorisations. À l'hôpital, le personnel administratif est déjà à 8 % des effectifs. |
+| c012 | invérifiable | Aucun montant n'est annoncé et je n'ai pas de coût moyen par agent pour estimer l'ordre de grandeur. |
+| c014 | approximatif | Source citée conforme : la Cour des comptes a bien critiqué en novembre 2023 le non-respect des 1 607 heures. Je n'ai pas vérifié le caractère « multiple » ni « depuis des années » des recommandations. |
+| 140 | approximatif | 7,7 Md€ se situe entre 20 % des subventions pour charges de service public (6,8 Md€) et 20 % des crédits budgétaires aux opérateurs (10,3 Md€). L'« annexe » censée lister les agences n'en contient pas. |
+| 153 | approximatif | La mission « Pouvoirs publics » totalise 1 140,2 M€ dans le PLF 2026. Les 0,513 Md€ représentent environ 47 % des dotations de l'Élysée, de l'Assemblée et du Sénat. |
+
+Je n'ai pas pu recopier de page web pour le Panorama DEPP, car le site renvoyait une erreur 403 : l'extrait vient du PDF téléchargé par l'outil. Pour l'extrait de c014, je me suis appuyé sur un article d'Acteurs Publics qui rapporte la Cour, pas sur le rapport lui-même.
+
+Incohérences et omissions :
+- **Taux de prélèvements :** le livret promet une baisse de 46 à 40 % du PIB, répartie en trois tiers. Le contre-budget 2026 ajoute 30,9 Md€ de recettes pour 45,4 Md€ de baisses (environ 14,5 Md€ nets), et environ 62 % des baisses de dépenses vont au solde.
+- **Mesures du livret absentes du contre-budget :** la baisse des postes administratifs, les 35 heures et la revalorisation des fonctions « métier » n'y figurent pas. Seule une dépense de protection sociale complémentaire dans la fonction publique hospitalière y apparaît.
+- **Composition du total de 36 Md€ :** il inclut 3,954 Md€ de « besoin de financement » et 2,92 Md€ de « retours fiscaux », soit environ 6,9 Md€ qui ne sont pas des mesures budgétaires directes. Les arrondis de la page 3 et le tableau annexe (88,274, 52,674 et −35,600) sont en revanche cohérents entre eux.
+
+TERMINÉ 7 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/le-pen-rn/etat-services-publics: 7/7 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

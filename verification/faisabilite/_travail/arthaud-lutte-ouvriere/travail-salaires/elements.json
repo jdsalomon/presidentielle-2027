@@ -1,0 +1,25 @@
+{
+ "unite": "arthaud-lutte-ouvriere/travail-salaires",
+ "a_examiner": [
+  {
+   "ref": "travail-salaires/emplois",
+   "position": "Répartir le travail entre tous sans perte de salaire ; établir avec le personnel des hôpitaux, Ehpad, éducation et transports la liste des embauches nécessaires, des centaines de milliers d'emplois, tout de suite."
+  },
+  {
+   "ref": "travail-salaires/hausse-salaires",
+   "position": "Imposer une augmentation massive des salaires, allocations et pensions : 300, 400, 500 € d'augmentation."
+  },
+  {
+   "ref": "travail-salaires/duree",
+   "position": "Baisser le temps et la charge de travail sans perte de salaire et répartir le travail entre tous, en recensant les besoins d'embauches."
+  },
+  {
+   "ref": "travail-salaires/smic",
+   "position": "Porter le SMIC à au moins 2 200 € net par mois."
+  },
+  {
+   "ref": "travail-salaires/indexation",
+   "position": "Indexer salaires, allocations et pensions sur la hausse réelle des prix constatée au supermarché ou à la pompe, pas sur l'inflation officielle."
+  }
+ ]
+}

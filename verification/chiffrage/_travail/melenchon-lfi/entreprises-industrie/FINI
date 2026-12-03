@@ -1,0 +1,16 @@
+Les 28 mesures ont une ligne et le validateur ne signale plus aucune erreur.
+
+- **Champ `operation_financiere`** : ajouté aux 25 lignes déjà écrites (e01 à e03). Je l'ai mis à `true` pour 102, 213, 646, 723 et 750 (reprises de sites, nationalisations, pôles publics), et à `false` pour les autres.
+- **Horizon de 104** : l'horizon « en une fois » provoquait une erreur, je l'ai remplacé par « par an ». La mesure reste `inestimable`.
+- **103, ArcelorMittal France** : 1 à 6 Md€, en une fois, opération financière. C'est la fourchette du rapport du Sénat n° 410, qui cite aussi une valorisation de 3 Md€. Elle sort du chiffrage annuel.
+- **209, privatisations** : 45 à 50 Md€, en une fois, opération financière, d'après le rapport du Sénat n° 709 (évaluation du ministère de l'économie, 2020). Seules les autoroutes sont chiffrées : je n'ai pas trouvé de source officielle pour ADP et la Française des jeux, dont le rachat s'ajouterait.
+- **756, fonderie** : 0,6 à 1,5 Md€ par an, soit 3 à 7,5 Md€ d'aide lissés sur 5 ans, en confiance faible.
+  - Le plancher de 3 Md€ vient de l'aide de 2,9 Md€ au projet de Crolles. Ce chiffre vient d'un article de L'Usine Nouvelle que je n'ai pas pu ouvrir, il n'est donc pas cité en extrait.
+  - Les deux sources citées sont la page de la Commission européenne (plus de 33 Md€ d'investissements dans les usines autorisées) et Silicon.fr (20 à 40 Md€ pour une usine, estimation de la Commission). Aucune ne donne le montant de l'aide.
+  - Le plafond de 7,5 Md€ est mon hypothèse (prise en charge de toute une usine de la taille de Crolles).
+
+Les sources de ces trois lignes sont les rapports du Sénat et la page de la Commission, plus la presse comme appui. La page de la Commission sur Crolles et la proposition de règlement sur EUR-Lex n'ont pas pu être lues, et la page de la proposition de loi à l'Assemblée ne chiffre rien.
+
+TERMINÉ 28 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/melenchon-lfi/entreprises-industrie: 28/28 mesures chiffrées, 0 erreur(s)

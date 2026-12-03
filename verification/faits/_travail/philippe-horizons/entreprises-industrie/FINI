@@ -1,0 +1,24 @@
+Les 11 éléments sont vérifiés et le validateur final donne zéro erreur. Il compte 2 incohérences : une incohérence et une omission. Les lignes sont dans `f01.jsonl` (9 éléments) et `f02.jsonl` (2 éléments et les 2 incohérences).
+
+Quelques extraits viennent de pages que l'outil n'a pas pu lire : le rapport du HCSP (PDF illisible), Bpifrance Le Lab et la Chambre de commerce de l'UE (accès refusé). Pour ces éléments, j'ai utilisé des synthèses ou d'autres pages. Je l'ai signalé dans les explications concernées (le chiffre 85/191 du HCSP vient d'une synthèse de recherche).
+
+Verdicts :
+- **a018, concurrence chinoise déloyale :** approximatif. La Commission européenne documente subventions et surcapacités, mais la généralisation à « les entreprises chinoises » n'est pas établie.
+- **a019, spécifications nationales comme droits de douane cachés :** approximatif. Le FMI chiffre les obstacles internes à 45 % de droits de douane pour l'industrie manufacturière, mais ce chiffre couvre tous les obstacles, pas seulement les spécifications nationales.
+- **a020, plus grande vague de transmission de l'histoire :** approximatif. Bpifrance chiffre 370 000 entreprises concernées d'ici 2030, mais ne parle ni de record ni de vague historique.
+- **a050, 450 millions de consommateurs :** exact. Eurostat compte 452,0 millions d'habitants au 1er janvier 2026.
+- **a051, plus grand choc de compétitivité sans creuser le déficit :** approximatif. Les impôts de production pèsent 132,8 Md€ en 2025, dont 89,4 Md€ payés par les entreprises, donc 50 Md€ en représentent 56 %. Le gage repose sur des aides non détaillées, et je n'ai trouvé aucun chiffrage indépendant du programme.
+- **a052, sauver l'automobile, la sidérurgie et le nucléaire :** invérifiable. Aucune évaluation de l'effet de l'ensemble de ces mesures n'existe.
+- **a053, transferts de technologie imposés par la Chine :** approximatif. En 2021, 16 % des entreprises de la Chambre de commerce de l'UE en Chine se disaient contraintes de transférer des technologies. Les « quotas de production » ne figurent pas dans les sources consultées.
+- **c001, baisse de 50 Md€ des impôts de production :** approximatif. Le montant est compatible avec l'assiette, mais les impôts visés ne sont pas désignés.
+- **c002, suppression de 50 Md€ d'aides :** approximatif. Le Sénat estime les aides aux entreprises entre 108 et 211 Md€ en 2023, l'Insee à environ 70 Md€.
+- **c003, financement par la suppression d'aides « improductives » :** approximatif. Le montant est de bon ordre de grandeur, mais le caractère « improductif » n'est pas établi.
+- **136, mesure des 50 Md€ contre 50 Md€ :** approximatif. Le calcul (50 – 50 = 0) est juste. Les impôts et aides visés ne sont pas détaillés, et on ne sait pas si les 50 Md€ sont atteints chaque année ou seulement en fin de quinquennat.
+
+Les deux points relevés en fin de fichier :
+- **Incohérence (a010 et c003) :** le programme exclut les prélèvements supplémentaires, mais gage la baisse sur la suppression d'aides. Une partie de ces aides (exonérations de cotisations, dépenses fiscales) correspond à des prélèvements non perçus, donc les supprimer augmenterait les prélèvements.
+- **Omission (a008 et c002) :** les 150 Md€ d'économies annoncés pour le déficit ne disent pas si les 50 Md€ d'aides supprimées y sont comptés. Ils servent déjà de gage à la baisse des impôts de production.
+
+TERMINÉ 11 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/philippe-horizons/entreprises-industrie: 11/11 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

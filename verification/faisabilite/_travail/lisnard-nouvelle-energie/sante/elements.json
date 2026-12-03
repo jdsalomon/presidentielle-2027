@@ -1,0 +1,93 @@
+{
+ "unite": "lisnard-nouvelle-energie/sante",
+ "a_examiner": [
+  {
+   "ref": "sante/deserts-medicaux",
+   "position": "Garantit la liberté d'installation avec conventionnement différencié, exonérations fiscales et sociales en zone sous-dense, centres de formation ruraux, maisons de santé pluridisciplinaires par canton et télémédecine."
+  },
+  {
+   "ref": "sante/couverture-remboursement",
+   "position": "Libre accès du patient à tout professionnel compétent (spécialiste, IPA, kiné, pharmacien) avec remboursement plein."
+  },
+  {
+   "ref": "sante/sante-scolaire-jeunes",
+   "position": "Plan de recrutement d'infirmiers scolaires pour bilans de santé à des âges clés et prévention psychologique de premier niveau ; éducation à la santé aux programmes."
+  },
+  {
+   "ref": "sante/hopital-capacites",
+   "position": "Facilite les contrats passerelles ville-hôpital pour répondre aux besoins ponctuels et désengorger certains services."
+  },
+  {
+   "ref": "sante/sante-mentale",
+   "position": "Stratégie nationale de santé mentale : dépistage précoce, accès simplifié aux soins psychiques, renforcement massif de la pédopsychiatrie."
+  },
+  {
+   "ref": "sante/prevention",
+   "position": "Politique nationale de prévention évaluable par indicateurs, financement conditionné aux résultats, bilans de santé obligatoires à des âges clés, vaccination et dépistage par infirmiers et pharmaciens, prévention des chutes et éducation à la santé."
+  },
+  {
+   "ref": "sante/personnels-soignants",
+   "position": "Réduit drastiquement la charge administrative, finance une revalorisation selon expérience et responsabilités par les économies de débureaucratisation, exonère les heures supplémentaires et le cumul emploi-retraite, facilite les contrats passerelles ville-hôpital."
+  },
+  {
+   "ref": "sante/financement-hopital",
+   "position": "Simplifie la T2A, réduit la charge administrative, redonne la présidence des conseils d'administration aux maires, donne de la souplesse aux directions par contrats locaux et vise une convergence tarifaire public-privé."
+  },
+  {
+   "ref": "sante/souverainete-medicaments",
+   "position": "Relocalise les productions critiques par allègements fiscaux et administratifs et crée un consortium pharmaceutique européen sur le modèle d'Airbus."
+  },
+  {
+   "ref": "sante/numerique-ia-donnees",
+   "position": "Généralise la télémédecine, rend obligatoire le DMP et la prescription électronique, digitalise les flux, cadre souple pour les innovations médicales, données de santé sous cadre souverain et statut de cabinet de télémédecine."
+  },
+  {
+   "ref": "sante/pilotage-strategie",
+   "position": "Loi pluriannuelle de santé sur le modèle des lois de programmation militaire, communautés soignantes locales et réforme globale de la gouvernance."
+  },
+  {
+   "ref": "sante/acces-delais-urgences",
+   "position": "Libre accès à tout professionnel compétent avec remboursement plein, pour désengorger les généralistes, et clarification de la répartition SDIS/SAMU."
+  },
+  {
+   "ref": "sante/formation-medecins",
+   "position": "Double le nombre d'étudiants en médecine d'ici 2030, supprime Parcoursup/réforme LAS-PASS, diversifie les stages hors CHU, autonomise les facultés et crée des centres de formation ruraux."
+  },
+  {
+   "ref": "sante/sante-travail",
+   "position": "Incitations fiscales pour les entreprises investissant dans la santé de leurs salariés et suppression de la visite d'embauche pour les contrats de moins de trois mois sans risque."
+  },
+  {
+   "ref": "sante/recherche-sante",
+   "position": "Programmation pluriannuelle de la recherche en santé, consortium national de recherche et d'innovation public-privé et clusters de biotechnologie et de médecine génomique."
+  },
+  {
+   "ref": "sante/arrets-maladie",
+   "position": "Renforce la lutte contre la fraude avec Carte Vitale biométrique et contrôle automatisé ciblé, et numérise les certificats à faible valeur ajoutée."
+  },
+  {
+   "ref": "sante/regulation-pharma",
+   "position": "Procédures allégées pour dispositifs médicaux à faible risque, fonds d'aide aux coûts MDR pour petits fabricants, délais opposables aux organismes notifiés et plafonnement des délais COFRAC."
+  },
+  {
+   "ref": "sante/agences-administration",
+   "position": "Supprime les ARS (et DREAL, MRAe, DREETS), répartition des moyens confiée aux préfets avec collectivités et soignants."
+  },
+  {
+   "ref": "sante/aide-medicale-etat",
+   "position": "Supprime l'AME au profit d'une aide d'urgence limitée aux soins vitaux, maladies transmissibles et grossesse (700 M€ d'économies réaffectées aux déserts médicaux)."
+  },
+  {
+   "ref": "sante/economies-assurance-maladie",
+   "position": "Digitalise tous les flux entre professionnels et établissements, contrôle de cohérence par IA, entente préalable rétablie pour les prothèses dentaires et renforcée pour les actes coûteux."
+  },
+  {
+   "ref": "sante/professions-sante",
+   "position": "Élargit les compétences des paramédicaux (prescription, accès direct, pratique avancée étendue), offre graduée de premier recours, formation médicale continue effective et suppression de certificats médicaux inutiles."
+  },
+  {
+   "ref": "sante/secteur-prive-financiarisation",
+   "position": "Mène une convergence tarifaire entre public et privé pour supprimer les distorsions."
+  }
+ ]
+}

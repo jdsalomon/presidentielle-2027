@@ -1,0 +1,509 @@
+{
+ "positions": [
+  {
+   "sujet": "effectifs",
+   "candidat": "attal-renaissance",
+   "valeur": "Supprimer des postes",
+   "position": "Supprimer 100 000 postes dans l'État et les collectivités, sans licenciement, via plan de départs volontaires avec prime et non-remplacement d'une partie des départs à la retraite. Éducation nationale, Armées, Justice et Intérieur sont épargnés ; il propose aussi un corps professionnel pour les AESH.",
+   "mesures": [
+    "attal-renaissance-070",
+    "attal-renaissance-187",
+    "attal-renaissance-208"
+   ]
+  },
+  {
+   "sujet": "effectifs",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Redéployer vers le terrain",
+   "position": "Stabiliser strictement le nombre de fonctionnaires des trois fonctions publiques ; grâce à l'IA et à la simplification, les volumes d'activité dégagés sont basculés vers des recrutements de première ligne au contact des concitoyens. Il développe aussi des auxiliaires d'enseignement sous l'autorité d'un enseignant référent.",
+   "mesures": [
+    "villepin-la-france-humaniste-067",
+    "villepin-la-france-humaniste-258"
+   ]
+  },
+  {
+   "sujet": "remuneration",
+   "candidat": "attal-renaissance",
+   "valeur": "Revalorisations ciblées",
+   "position": "Ouvrir le recrutement des professeurs aux professionnels du privé avec reprise d'ancienneté, en accompagnement d'une revalorisation allant jusqu'à 500 euros nets de plus par mois en milieu de carrière.",
+   "mesures": [
+    "attal-renaissance-210"
+   ]
+  },
+  {
+   "sujet": "remuneration",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Indexer le point d'indice sur l'inflation",
+   "position": "Réindexer le point d'indice sur l'inflation, revaloriser d'au moins 10 % les métiers pédagogiques et instaurer une rémunération pluriannuelle sur objectifs de performance publics pour les directeurs d'administration centrale et chefs de service.",
+   "mesures": [
+    "villepin-la-france-humaniste-067",
+    "villepin-la-france-humaniste-068",
+    "villepin-la-france-humaniste-255"
+   ]
+  },
+  {
+   "sujet": "statut-contractuels",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Passerelles avec le privé",
+   "position": "Moderniser la haute fonction publique par des passerelles régulées avec le secteur privé, les collectivités, le monde associatif et la recherche.",
+   "mesures": [
+    "cazeneuve-la-convention-050"
+   ]
+  },
+  {
+   "sujet": "statut-contractuels",
+   "candidat": "attal-renaissance",
+   "valeur": "Passerelles avec le privé",
+   "position": "Ouvrir le recrutement des professeurs aux professionnels du privé avec reprise de leur ancienneté, et créer un véritable corps professionnel pour les AESH avec perspectives de carrière.",
+   "mesures": [
+    "attal-renaissance-208",
+    "attal-renaissance-210"
+   ]
+  },
+  {
+   "sujet": "statut-contractuels",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Diversifier les métiers et réduire la précarité",
+   "position": "Créer un corps des ingénieurs des systèmes, diversifier les métiers pédagogiques (auxiliaires d'enseignement, conférence sociale), et réduire la précarité dans l'enseignement universitaire avec un statut d'attaché permanent d'enseignement.",
+   "mesures": [
+    "villepin-la-france-humaniste-065",
+    "villepin-la-france-humaniste-256",
+    "villepin-la-france-humaniste-258",
+    "villepin-la-france-humaniste-280"
+   ]
+  },
+  {
+   "sujet": "agences-operateurs",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Réorganiser sélectivement",
+   "position": "Recréer les Directions Départementales de l'Équipement, revitaliser les administrations déconcentrées de proximité avec un « sous-préfet aux champs » par commune, et créer une Direction Générale de la Protection des Entreprises.",
+   "mesures": [
+    "villepin-la-france-humaniste-086",
+    "villepin-la-france-humaniste-308"
+   ]
+  },
+  {
+   "sujet": "nationalisations",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Fonds France d'actifs publics",
+   "position": "Créer le Fonds France : réunir 1 200 à 1 500 Md€ d'actifs publics dans une caisse inaliénable dont chaque Français est actionnaire, avec fusion des gestionnaires d'actifs publics en un pôle unique responsable devant le Parlement.",
+   "mesures": [
+    "villepin-la-france-humaniste-234"
+   ]
+  },
+  {
+   "sujet": "haute-fonction-publique",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Vocation de service et passerelles",
+   "position": "Restaurer la vocation de service face au pantouflage et moderniser la haute fonction publique par des passerelles régulées avec le privé, les collectivités, les associations et la recherche.",
+   "mesures": [
+    "cazeneuve-la-convention-049",
+    "cazeneuve-la-convention-050"
+   ]
+  },
+  {
+   "sujet": "haute-fonction-publique",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Rétablir l'ENA et ouvrir l'accès",
+   "position": "Rétablir l'ENA avec formation permanente conjointe des hauts fonctionnaires, favoriser l'ouverture sociale des concours de catégorie A, ajouter une épreuve d'écologie scientifique, rémunérer sur objectifs les directeurs d'administration centrale et ouvrir le corps préfectoral rétabli aux élus locaux.",
+   "mesures": [
+    "villepin-la-france-humaniste-062",
+    "villepin-la-france-humaniste-063",
+    "villepin-la-france-humaniste-064",
+    "villepin-la-france-humaniste-068",
+    "villepin-la-france-humaniste-087"
+   ]
+  },
+  {
+   "sujet": "deontologie",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Renforcer la HATVP",
+   "position": "Créer un pouvoir autonome de sanction administrative de la HATVP pour certaines mobilités irrégulières et un délit visant l'entreprise qui recrute illégalement un agent public.",
+   "mesures": [
+    "villepin-la-france-humaniste-069",
+    "villepin-la-france-humaniste-070"
+   ]
+  },
+  {
+   "sujet": "organisation-gouvernement",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Créer de nouvelles structures",
+   "position": "Créer une DATAR du climat rattachée au Premier ministre, chargée de cartographier les vulnérabilités régionales et d'ordonner l'effort public dans la durée.",
+   "mesures": [
+    "cazeneuve-la-convention-082"
+   ]
+  },
+  {
+   "sujet": "organisation-gouvernement",
+   "candidat": "attal-renaissance",
+   "valeur": "Créer de nouvelles structures",
+   "position": "Créer un ministère de l'Eau pour piloter le plan eau (500 réseaux vétustes à réparer) et réduire les niveaux hiérarchiques en renforçant l'autonomie des chefs de terrain évalués sur leurs résultats.",
+   "mesures": [
+    "attal-renaissance-126",
+    "attal-renaissance-212"
+   ]
+  },
+  {
+   "sujet": "organisation-gouvernement",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Créer de nouvelles structures",
+   "position": "Créer un Secrétariat d'État à la Police Judiciaire, un Secrétariat général à l'intégration et à l'accueil républicain auprès du Premier ministre, une inspection générale interministérielle indépendante et une Direction Générale de la Protection des Entreprises.",
+   "mesures": [
+    "villepin-la-france-humaniste-028",
+    "villepin-la-france-humaniste-060",
+    "villepin-la-france-humaniste-066",
+    "villepin-la-france-humaniste-308"
+   ]
+  },
+  {
+   "sujet": "decentralisation",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Services déconcentrés d'appui aux collectivités",
+   "position": "Renforcer la déconcentration : « sous-préfet aux champs », DDE départementales, DATAR régionales (projets de territoire à l'horizon 2040), corps préfectoral ouvert aux élus locaux et responsabilité ex post des maires. Il formalise aussi un service public territorial de la petite enfance.",
+   "mesures": [
+    "villepin-la-france-humaniste-086",
+    "villepin-la-france-humaniste-087",
+    "villepin-la-france-humaniste-162",
+    "villepin-la-france-humaniste-318"
+   ]
+  },
+  {
+   "sujet": "simplification-normes",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Supprimer deux normes pour une créée",
+   "position": "Engager une revue systématique des normes avec obligation de compensation : deux normes supprimées pour une créée.",
+   "mesures": [
+    "cazeneuve-la-convention-052"
+   ]
+  },
+  {
+   "sujet": "simplification-normes",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Simplifier les codes",
+   "position": "Réécrire les codes du quotidien (environnement, urbanisme, travail) en les divisant par quatre, mettre fin aux surtranspositions, passer de plus de 400 taxes à neuf impôts (code fiscal de quarante pages), refondre radicalement le régime d'autorisation des projets et débureaucratiser l'hôpital.",
+   "mesures": [
+    "villepin-la-france-humaniste-050",
+    "villepin-la-france-humaniste-051",
+    "villepin-la-france-humaniste-147",
+    "villepin-la-france-humaniste-230",
+    "villepin-la-france-humaniste-245"
+   ]
+  },
+  {
+   "sujet": "confiance-erreur",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Réexamen humain des refus",
+   "position": "Aucun refus d'aide, de place ou de titre sans qu'un agent l'examine, l'explique et en réponde, dans un délai opposable : « La machine instruit ; l'homme tranche ».",
+   "mesures": [
+    "cazeneuve-la-convention-126"
+   ]
+  },
+  {
+   "sujet": "confiance-erreur",
+   "candidat": "philippe-horizons",
+   "valeur": "Délais de réponse et déclaration",
+   "position": "Passer d'un régime d'autorisation à un régime de déclaration pour de nombreuses procédures, et exiger de la MDPH une première réponse sous deux mois et une décision définitive sous trois mois.",
+   "mesures": [
+    "philippe-horizons-142",
+    "philippe-horizons-261"
+   ]
+  },
+  {
+   "sujet": "simplification-demarches",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Automatiser les aides",
+   "position": "Simplifier, unifier et automatiser les aides fondamentales.",
+   "mesures": [
+    "cazeneuve-la-convention-027"
+   ]
+  },
+  {
+   "sujet": "simplification-demarches",
+   "candidat": "attal-renaissance",
+   "valeur": "Zéro papier dans la justice",
+   "position": "Atteindre le zéro papier dans l'ensemble des juridictions, avec circulation des dossiers entre services sans transport et remplacement des systèmes d'antécédents obsolètes.",
+   "mesures": [
+    "attal-renaissance-213"
+   ]
+  },
+  {
+   "sujet": "simplification-demarches",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Simplifier avec l'IA et les sous-préfectures",
+   "position": "Plan de simplification et de personnalisation des démarches par l'IA, refonte des autorisations, simplification fiscale (neuf impôts), cadre de simplification pour les PME et sous-préfectures offrant un bouquet de services aux élus et populations.",
+   "mesures": [
+    "villepin-la-france-humaniste-046",
+    "villepin-la-france-humaniste-050",
+    "villepin-la-france-humaniste-230",
+    "villepin-la-france-humaniste-307",
+    "villepin-la-france-humaniste-323"
+   ]
+  },
+  {
+   "sujet": "acces-droits",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Automatiser les prestations",
+   "position": "Simplifier, unifier et automatiser les aides fondamentales.",
+   "mesures": [
+    "cazeneuve-la-convention-027"
+   ]
+  },
+  {
+   "sujet": "acces-droits",
+   "candidat": "philippe-horizons",
+   "valeur": "Délais de réponse MDPH",
+   "position": "Exiger de la MDPH une première réponse sous deux mois et une décision définitive sous trois mois (délai moyen 2024 : 4,7 mois pour les enfants, 4,9 pour les adultes), avec solution provisoire si nécessaire.",
+   "mesures": [
+    "philippe-horizons-261"
+   ]
+  },
+  {
+   "sujet": "proximite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Garantir un maillage de proximité",
+   "position": "Un « sous-préfet aux champs » par commune, DATAR régionales et DDE, sous-préfecture valorisée avec bouquet de services, et Maisons du lien, des arts, des sciences, du sport assurant des services essentiels dans un rayon de vingt minutes.",
+   "mesures": [
+    "villepin-la-france-humaniste-086",
+    "villepin-la-france-humaniste-318",
+    "villepin-la-france-humaniste-323",
+    "villepin-la-france-humaniste-324"
+   ]
+  },
+  {
+   "sujet": "humain-dematerialisation",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Garantir guichet physique et interlocuteur humain",
+   "position": "Droit de recours à l'intelligence humaine : aucun refus d'aide, de place ou de titre sans examen, explication et réponse d'un agent, dans un délai opposable.",
+   "mesures": [
+    "cazeneuve-la-convention-126"
+   ]
+  },
+  {
+   "sujet": "ia-administration",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Encadrer l'IA et les algorithmes",
+   "position": "Priorité aux usages d'IA qui ne se vendent pas (hôpital, école, État), réexamen humain opposable des refus, INESIA transformé en autorité contraignante, et garanties dans les services publics sans attendre l'Union européenne.",
+   "mesures": [
+    "cazeneuve-la-convention-124",
+    "cazeneuve-la-convention-126",
+    "cazeneuve-la-convention-128",
+    "cazeneuve-la-convention-129"
+   ]
+  },
+  {
+   "sujet": "ia-administration",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "IA au service des usagers et des agents",
+   "position": "Stratégie volontariste d'adoption de l'IA dans l'administration avec formation de tous les fonctionnaires, plan de simplification et personnalisation des démarches, et corps d'ingénieurs des systèmes.",
+   "mesures": [
+    "villepin-la-france-humaniste-046",
+    "villepin-la-france-humaniste-048",
+    "villepin-la-france-humaniste-065"
+   ]
+  },
+  {
+   "sujet": "souverainete-numerique",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Souveraineté numérique et européenne",
+   "position": "Créer un corps d'ingénieurs des systèmes chargés d'adoption, sécurisation et accompagnement de l'IA, et défendre un « Buy European Act » fondé sur des critères de souveraineté et de durabilité.",
+   "mesures": [
+    "villepin-la-france-humaniste-065",
+    "villepin-la-france-humaniste-100"
+   ]
+  },
+  {
+   "sujet": "commande-publique",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Commande publique durable",
+   "position": "Rendre la commande publique réellement durable, avec des exigences sanitaires, sociales et environnementales, pour contrebalancer le « low-cost ».",
+   "mesures": [
+    "cazeneuve-la-convention-078"
+   ]
+  },
+  {
+   "sujet": "commande-publique",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Commande publique comme levier stratégique",
+   "position": "Défendre un « Buy European Act » (souveraineté, durabilité), faciliter l'accès des PME à la commande publique et renforcer les effectifs de la DGCCRF pour faire appliquer EGalim.",
+   "mesures": [
+    "villepin-la-france-humaniste-100",
+    "villepin-la-france-humaniste-133",
+    "villepin-la-france-humaniste-307"
+   ]
+  },
+  {
+   "sujet": "depense-publique",
+   "candidat": "attal-renaissance",
+   "valeur": "Réduire la dépense publique",
+   "position": "Baisse des effectifs hors Éducation nationale, Armées, Justice et Intérieur, l'effort portant sur les administrations où l'IA donne des gains de productivité ; départ immédiat de tout ministre ou directeur d'administration centrale incapable de tenir son enveloppe.",
+   "mesures": [
+    "attal-renaissance-187",
+    "attal-renaissance-190"
+   ]
+  },
+  {
+   "sujet": "fraude-controles",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Renforcer les moyens de contrôle",
+   "position": "Créer une inspection générale interministérielle indépendante contrôlant le bon usage des deniers publics, et renforcer les effectifs de la DGCCRF pour appliquer EGalim.",
+   "mesures": [
+    "villepin-la-france-humaniste-066",
+    "villepin-la-france-humaniste-133"
+   ]
+  },
+  {
+   "sujet": "moyens-justice-securite",
+   "candidat": "attal-renaissance",
+   "valeur": "Recruter davantage",
+   "position": "Recruter 3 000 magistrats et greffiers supplémentaires, d'abord dans les juridictions les plus chargées, sanctuariser les effectifs du régalien (Justice, Intérieur, Armées) et atteindre le zéro papier dans les juridictions.",
+   "mesures": [
+    "attal-renaissance-178",
+    "attal-renaissance-187",
+    "attal-renaissance-213"
+   ]
+  },
+  {
+   "sujet": "moyens-justice-securite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Gestion de carrière de la police judiciaire",
+   "position": "Créer un Secrétariat d'État à la Police Judiciaire pour améliorer le fonctionnement et la gestion de carrière de ses personnels.",
+   "mesures": [
+    "villepin-la-france-humaniste-028"
+   ]
+  },
+  {
+   "sujet": "investissement-services",
+   "candidat": "philippe-horizons",
+   "valeur": "Investissement ciblé",
+   "position": "Rénover les bâtiments publics dans le cadre du plan d'adaptation climatique.",
+   "mesures": [
+    "philippe-horizons-254"
+   ]
+  },
+  {
+   "sujet": "investissement-services",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Investissement ciblé",
+   "position": "Un Plan sous l'autorité du Président : nouveau nucléaire, IA souveraine, sûre et sobre, avec retour des Grands Projets.",
+   "mesures": [
+    "villepin-la-france-humaniste-237"
+   ]
+  },
+  {
+   "sujet": "evaluation-pilotage",
+   "candidat": "attal-renaissance",
+   "valeur": "Gouverner par les résultats",
+   "position": "Départ immédiat de tout ministre ou directeur d'administration centrale incapable de tenir son enveloppe budgétaire, et moins de niveaux hiérarchiques avec chefs de terrain autonomes évalués sur leurs résultats.",
+   "mesures": [
+    "attal-renaissance-190",
+    "attal-renaissance-212"
+   ]
+  },
+  {
+   "sujet": "evaluation-pilotage",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Évaluation et audit indépendants",
+   "position": "Créer une inspection générale interministérielle indépendante évaluant administrations et lois, rémunérer sur objectifs publics les directeurs d'administration centrale, et remplacer le Contrat d'engagement républicain par une charte d'engagements réciproques et des conventions pluriannuelles.",
+   "mesures": [
+    "villepin-la-france-humaniste-066",
+    "villepin-la-france-humaniste-068",
+    "villepin-la-france-humaniste-196"
+   ]
+  },
+  {
+   "sujet": "transparence",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Concertation continue du Plan",
+   "position": "Remplacer le Contrat d'engagement républicain par une charte des engagements réciproques et des conventions pluriannuelles, et articuler le Haut-Commissariat au Plan avec un CESE transformé en Assemblée du Futur pour une concertation continue avec territoires et société civile.",
+   "mesures": [
+    "villepin-la-france-humaniste-196",
+    "villepin-la-france-humaniste-253"
+   ]
+  },
+  {
+   "sujet": "planification",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Planification écologique",
+   "position": "Créer une DATAR du climat rattachée au Premier ministre, qui cartographie les vulnérabilités de chaque région et ordonne l'effort public dans la durée, coordonné avec l'investissement privé.",
+   "mesures": [
+    "cazeneuve-la-convention-082"
+   ]
+  },
+  {
+   "sujet": "planification",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "État stratège",
+   "position": "Plan sous l'autorité du Président (nouveau nucléaire, IA souveraine, Grands Projets), Haut-Commissariat au Plan articulé avec une Assemblée du Futur, DATAR régionales et DDE avec projets de territoire à l'horizon 2040, et planification nationale et régionale de la petite enfance.",
+   "mesures": [
+    "villepin-la-france-humaniste-162",
+    "villepin-la-france-humaniste-237",
+    "villepin-la-france-humaniste-253",
+    "villepin-la-france-humaniste-318"
+   ]
+  },
+  {
+   "sujet": "nouveaux-services",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Créer de nouveaux services publics",
+   "position": "Refonder la politique familiale avec une prise en charge ambitieuse de la petite enfance.",
+   "mesures": [
+    "cazeneuve-la-convention-101"
+   ]
+  },
+  {
+   "sujet": "nouveaux-services",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Créer de nouveaux services publics",
+   "position": "Formaliser un service public territorial de la petite enfance, créer un Secrétariat général à l'intégration et à l'accueil républicain auprès du Premier ministre et s'appuyer sur les Maisons du lien, des arts, des sciences, du sport pour des services essentiels à vingt minutes.",
+   "mesures": [
+    "villepin-la-france-humaniste-060",
+    "villepin-la-france-humaniste-162",
+    "villepin-la-france-humaniste-324"
+   ]
+  },
+  {
+   "sujet": "accessibilite",
+   "candidat": "philippe-horizons",
+   "valeur": "Garantir l'accessibilité",
+   "position": "Exiger de la MDPH une première réponse sous deux mois et une décision définitive sous trois mois, avec solution d'accompagnement provisoire si la situation le justifie.",
+   "mesures": [
+    "philippe-horizons-261"
+   ]
+  },
+  {
+   "sujet": "gestion-hopital-ecole",
+   "candidat": "attal-renaissance",
+   "valeur": "Autonomie des établissements",
+   "position": "Créer un corps professionnel pour les AESH et ouvrir le recrutement des professeurs aux professionnels du privé avec reprise d'ancienneté, en accompagnement d'une revalorisation jusqu'à 500 euros nets par mois en milieu de carrière.",
+   "mesures": [
+    "attal-renaissance-208",
+    "attal-renaissance-210"
+   ]
+  },
+  {
+   "sujet": "gestion-hopital-ecole",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Autonomie des établissements",
+   "position": "Débureaucratiser l'hôpital, revaloriser d'au moins 10 % les métiers pédagogiques, diversifier ces métiers (auxiliaires, conférence sociale, équipes autonomes), expérimenter la désignation des chefs d'établissement du secondaire et créer un statut d'attaché permanent d'enseignement à l'université.",
+   "mesures": [
+    "villepin-la-france-humaniste-147",
+    "villepin-la-france-humaniste-255",
+    "villepin-la-france-humaniste-256",
+    "villepin-la-france-humaniste-258",
+    "villepin-la-france-humaniste-259",
+    "villepin-la-france-humaniste-280"
+   ]
+  },
+  {
+   "sujet": "formation-agents",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Former les agents",
+   "position": "Démultiplier la formation de tous les fonctionnaires à l'IA, rétablir l'ENA avec formation permanente conjointe et modules communs aux ministères, et instaurer une épreuve d'écologie scientifique dans les concours.",
+   "mesures": [
+    "villepin-la-france-humaniste-048",
+    "villepin-la-france-humaniste-062",
+    "villepin-la-france-humaniste-064"
+   ]
+  }
+ ]
+}

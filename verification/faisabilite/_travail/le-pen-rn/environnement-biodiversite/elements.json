@@ -1,0 +1,33 @@
+{
+ "unite": "le-pen-rn/environnement-biodiversite",
+ "a_examiner": [
+  {
+   "ref": "environnement-biodiversite/constitution-principes",
+   "position": "Supprimer les dispositions dogmatiques de la Charte de l'environnement."
+  },
+  {
+   "ref": "environnement-biodiversite/commerce-international",
+   "position": "Réduire l'empreinte carbone par les relocalisations industrielles et la préférence aux acteurs locaux dans la commande publique (circuits courts, priorité nationale, préférence européenne)."
+  },
+  {
+   "ref": "environnement-biodiversite/eau-reseaux-qualite",
+   "position": "Plan de rénovation du réseau de distribution d'eau pour réduire les pertes et améliorer la qualité."
+  },
+  {
+   "ref": "environnement-biodiversite/eolien",
+   "position": "Démanteler certains parcs éoliens mettant en cause le patrimoine naturel ou historique."
+  },
+  {
+   "ref": "environnement-biodiversite/zfe-air",
+   "position": "Supprimer les zones à faibles émissions."
+  },
+  {
+   "ref": "environnement-biodiversite/fiscalite-finance",
+   "position": "Supprimer le fonds vert hors dépenses pour inondations et feux de forêts (0,46 Md€, 2026)."
+  },
+  {
+   "ref": "environnement-biodiversite/transport-mobilite",
+   "position": "Supprimer le plan vélo (0,031 Md€, 2026)."
+  }
+ ]
+}

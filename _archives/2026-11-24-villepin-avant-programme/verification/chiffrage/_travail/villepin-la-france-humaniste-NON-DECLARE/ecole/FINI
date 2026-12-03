@@ -1,0 +1,15 @@
+J'ai chiffré la mesure entre 0,5 et 3,6 Md€ par an, avec une confiance faible. Le validateur ne signale aucune erreur, en mode partiel comme en contrôle final.
+
+Je n'ai trouvé aucune estimation officielle ni indépendante pour ce parcours. Le programme de Villepin n'en donne ni volume horaire ni budget, seulement la tranche d'âge « 3 à 18 ans ». J'ai donc fait un calcul avec des hypothèses fortes.
+
+- **Coût d'une heure-élève :** environ 89,6 Md€ pour la mission Enseignement scolaire du PLF 2026, pensions comprises (note de présentation du Sénat), divisés par 12,6 millions d'élèves (INSEE, rentrée 2024). Cela fait environ 7 100 € par élève et par an. Rapporté aux 864 h d'enseignement annuelles de l'élémentaire (Éduscol), cela donne environ 8,2 € par heure-élève.
+- **Borne haute (3,6 Md€) :** 1 h par semaine en plus de l'existant, soit 36 h par an et par élève, payées à ce coût moyen. Ce coût moyen est majorant, puisqu'il inclut les pensions, l'administration et la vie scolaire.
+- **Borne basse (0,5 Md€) :** le parcours s'intègre aux horaires existants (enseignement moral et civique, vie de classe). Ne reste alors que la formation des enseignants, les ressources pédagogiques et les intervenants. Ce montant est une hypothèse de ma part, sans source.
+
+Le candidat ne chiffre rien sur cette mesure, donc aucun doublon n'est à écarter.
+
+Fichier : `verification/chiffrage/_travail/villepin-la-france-humaniste-NON-DECLARE/ecole/e01.jsonl`
+
+TERMINÉ 1 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/villepin-la-france-humaniste-NON-DECLARE/ecole: 1/1 mesures chiffrées, 0 erreur(s)

@@ -1,0 +1,73 @@
+{
+ "unite": "lisnard-nouvelle-energie/ecole",
+ "a_examiner": [
+  {
+   "ref": "ecole/enseignements-nouveaux",
+   "position": "Intégrer l'éducation à la santé aux programmes, avec évaluation sur des indicateurs de long terme."
+  },
+  {
+   "ref": "ecole/voie-pro",
+   "position": "Renforcer lycées professionnels et CFA liés aux entreprises, ouverture des formations décidée localement, abaissement de la limite d'âge de l'apprentissage."
+  },
+  {
+   "ref": "ecole/salaires",
+   "position": "Augmenter de 20 % les rémunérations en cinq ans, conditionné à une réorganisation : autonomie accrue, présence renforcée, formation continue obligatoire, évaluation régulière."
+  },
+  {
+   "ref": "ecole/arts-sport",
+   "position": "Éducation artistique et culturelle tout au long de la scolarité, structurée autour d'un répertoire national de grandes œuvres."
+  },
+  {
+   "ref": "ecole/sante",
+   "position": "Plan de recrutement d'infirmiers scolaires pour bilans de santé et prévention psychologique, éducation à la santé dans les programmes."
+  },
+  {
+   "ref": "ecole/fondamentaux",
+   "position": "Tronc commun à volume minimal, fin des méthodes pédagogistes, renforcement de la littérature, des langues anciennes, histoire-géographie, classes d'excellence en maths-sciences."
+  },
+  {
+   "ref": "ecole/pedagogie-notes",
+   "position": "Abandonner les méthodes pédagogistes dans les manuels et assurer une instruction renforcée évaluée individuellement."
+  },
+  {
+   "ref": "ecole/pilotage",
+   "position": "Vérifier l'efficacité de l'enseignement par des examens nationaux et déterminer objectivement et publiquement le niveau de chaque école."
+  },
+  {
+   "ref": "ecole/carte-mixite",
+   "position": "Assouplir puis supprimer la carte scolaire, avec choix sur indicateurs transparents ; développer internats et externats d'excellence."
+  },
+  {
+   "ref": "ecole/discipline",
+   "position": "Circulaire précisant que Vigipirate ne peut interdire l'accès des parents accompagnant leurs enfants mineurs, avec rescrit préfectoral sous dix jours."
+  },
+  {
+   "ref": "ecole/recrutement",
+   "position": "Autonomie des chefs d'établissement pour recruter et évaluer les enseignants, qui choisissent leur établissement ; corps unique d'enseignants contractuels recrutés sur concours national."
+  },
+  {
+   "ref": "ecole/prive",
+   "position": "Instaurer progressivement un chèque-éducation équivalent pour le public et le privé, et développer les bourses sociales et au mérite."
+  },
+  {
+   "ref": "ecole/autonomie-gouvernance",
+   "position": "Autonomie de recrutement, de méthodes et de budget des chefs d'établissement avec évaluation publique, tronc commun avec temps scolaire laissé aux écoles, éveil des 1-6 ans confié aux communes."
+  },
+  {
+   "ref": "ecole/college-brevet",
+   "position": "Certificat de fin de primaire conditionnant l'entrée au collège, avec accompagnement pour ceux qui ne maîtrisent pas les savoirs."
+  },
+  {
+   "ref": "ecole/superieur",
+   "position": "Rétablir le libre accès à l'université pour toute filière non contingentée, en remplacement de Parcoursup."
+  },
+  {
+   "ref": "ecole/metier-conditions",
+   "position": "Mettre en place progressivement un corps unique d'enseignants contractuels sur concours national, avec missions élargies et perspectives de carrière."
+  },
+  {
+   "ref": "ecole/obligation-famille",
+   "position": "Contrôler les écoles hors contrat."
+  }
+ ]
+}

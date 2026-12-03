@@ -1,0 +1,21 @@
+{
+ "unite": "arthaud-lutte-ouvriere/travail-salaires",
+ "a_chiffrer": [
+  {
+   "ref": "arthaud-lutte-ouvriere-001",
+   "texte": "[arthaud-lutte-ouvriere-001] Imposer une augmentation massive des salaires, des allocations et des pensions — Les chiffres évoqués : 300, 400, 500 euros d'augmentation. | chiffres donnés : 300, 400, 500 euros d'augmentation (cible) | incidence estimée : depense | où : corpus/1-extreme-gauche/arthaud-lutte-ouvriere/2026-06-brochure-campagne.md, p. 11 (https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf) ; corpus/1-extreme-gauche/arthaud-lutte-ouvriere/2026-11-depliant-campagne.md, p. 2 (https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf)"
+  },
+  {
+   "ref": "arthaud-lutte-ouvriere-002",
+   "texte": "[arthaud-lutte-ouvriere-002] Indexer les salaires, allocations et pensions sur la hausse des prix — Sur la hausse réelle constatée au supermarché ou à la pompe, pas sur l'inflation officielle qui sous-estime la réalité. | incidence estimée : depense | où : corpus/1-extreme-gauche/arthaud-lutte-ouvriere/2026-06-brochure-campagne.md, p. 11 (https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf) ; corpus/1-extreme-gauche/arthaud-lutte-ouvriere/2026-11-depliant-campagne.md, p. 2 (https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf)"
+  },
+  {
+   "ref": "arthaud-lutte-ouvriere-003",
+   "texte": "[arthaud-lutte-ouvriere-003] Porter le SMIC à 2 200 € (au moins 2 200 euros net par mois pour s'en sortir) | chiffres donnés : 2 200 € net par mois (cible) | incidence estimée : depense | où : corpus/1-extreme-gauche/arthaud-lutte-ouvriere/2026-11-depliant-campagne.md, p. 2 (https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf) ; corpus/1-extreme-gauche/arthaud-lutte-ouvriere/2026-06-brochure-campagne.md, p. 11 (https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf)"
+  },
+  {
+   "ref": "arthaud-lutte-ouvriere-006",
+   "texte": "[arthaud-lutte-ouvriere-006] Établir avec le personnel des hôpitaux, Ehpad, de l'éducation et des transports publics la liste des embauches nécessaires — Cela représenterait des centaines de milliers d'emplois à créer. | chiffres donnés : centaines de milliers emplois (cible) | échéance : tout de suite | incidence estimée : depense | où : corpus/1-extreme-gauche/arthaud-lutte-ouvriere/2026-06-brochure-campagne.md, p. 12 (https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf)"
+  }
+ ]
+}

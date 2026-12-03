@@ -1,0 +1,77 @@
+{
+ "unite": "collovati-le-peuple-francais/immigration",
+ "a_examiner": [
+  {
+   "ref": "immigration/eloignement",
+   "position": "Lance le départ de tous les étrangers en situation irrégulière (outre-mer compris) et des individus munis d'une OQTF."
+  },
+  {
+   "ref": "immigration/volume-flux",
+   "position": "Suspend les visas pour tous les pays non UE pendant 6 mois, puis les attribue au compte-goutte (pas d'étudiants, 3 mois maximum sur le territoire) ; veut supprimer l'immigration illégale."
+  },
+  {
+   "ref": "immigration/asile-criteres",
+   "position": "Met fin au droit d'asile, suspendu dès la prise de fonctions."
+  },
+  {
+   "ref": "immigration/regroupement-familial",
+   "position": "Met fin au regroupement familial, suspendu dès la prise de fonctions."
+  },
+  {
+   "ref": "immigration/controle-frontieres",
+   "position": "Contrôles aux frontières terrestres, aériennes et maritimes (métropole et outre-mer) avec appui militaire aux douaniers, accord en amont sur l'identité des passagers et aucun vol avec les pays ne respectant pas la France."
+  },
+  {
+   "ref": "immigration/droit-sol",
+   "position": "L'enfant né de parents non français acquiert la nationalité de ses parents, à déclarer à l'ambassade, et non la nationalité française ; frais d'accouchement et d'hospitalisation facturés au prix fort."
+  },
+  {
+   "ref": "immigration/naturalisation",
+   "position": "Interdit la double nationalité et prévoit la déchéance de nationalité pour certaines infractions."
+  },
+  {
+   "ref": "immigration/etudiants",
+   "position": "Suspend l'accueil d'étudiants étrangers et supprime leur coût (14 Mds €)."
+  },
+  {
+   "ref": "immigration/asile-lieu-procedure",
+   "position": "Dépôt des demandes depuis les ambassades et consulats des pays d'origine, acceptées ou non par le ministère des Affaires étrangères selon les accords passés."
+  },
+  {
+   "ref": "immigration/titres-sejour",
+   "position": "Suspend les visas pour les pays non UE pendant 6 mois, puis les attribue au compte-goutte (pas d'étudiants, 3 mois maximum)."
+  },
+  {
+   "ref": "immigration/etrangers-delinquants",
+   "position": "Fait partir les détenus étrangers (UE et hors UE) pour purger leur peine dans leur pays d'origine sous 1 mois, de manière volontaire."
+  },
+  {
+   "ref": "immigration/pays-origine-pression",
+   "position": "Exige un accord en amont de l'identité des passagers avec les pays tiers amis et aucun vol avec les pays ne respectant pas la France et les traités."
+  },
+  {
+   "ref": "immigration/prestations-sociales",
+   "position": "Réserve aux Français RSA, APL, RMI et allocations familiales (15 Mds €) et supprime pensions de retraite à l'étranger et toute aide aux étrangers."
+  },
+  {
+   "ref": "immigration/ame-sante",
+   "position": "Réduit l'AME (1,3 milliard €) et la supprime (1,2 Md €)."
+  },
+  {
+   "ref": "immigration/cadre-juridique",
+   "position": "Met en sommeil le Conseil d'État, le Conseil constitutionnel et les traités européens et internationaux concernés par les retours."
+  },
+  {
+   "ref": "immigration/hebergement-logement",
+   "position": "Supprime l'hébergement gratuit pour les clandestins (1 Md €)."
+  },
+  {
+   "ref": "immigration/couts-taxes",
+   "position": "Fait payer au prix fort les frais d'accouchement et d'hospitalisation pour la naissance d'un enfant de parents non français."
+  },
+  {
+   "ref": "immigration/retraites-etranger",
+   "position": "Supprime les pensions de retraite pour les étrangers résidant à l'étranger et exige que le retraité réside en France pour toucher sa pension."
+  }
+ ]
+}

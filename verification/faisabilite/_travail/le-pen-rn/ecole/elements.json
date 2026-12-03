@@ -1,0 +1,37 @@
+{
+ "unite": "le-pen-rn/ecole",
+ "a_examiner": [
+  {
+   "ref": "ecole/salaires",
+   "position": "Revaloriser le métier d'enseignant du recrutement à la fin de la carrière."
+  },
+  {
+   "ref": "ecole/voie-pro",
+   "position": "Chèque apprentissage/alternance (5 700 € ou 8 000 €) bénéficiant à parts égales aux jeunes et entreprises, revenu supplémentaire de 230 à 330 € par mois, préservation de l'exonération de cotisations des apprentis."
+  },
+  {
+   "ref": "ecole/sante",
+   "position": "Rendre les visites médicales scolaires de nouveau systématiques."
+  },
+  {
+   "ref": "ecole/fondamentaux",
+   "position": "Priorité absolue au français, aux mathématiques et à l'histoire de France dans le primaire."
+  },
+  {
+   "ref": "ecole/college-brevet",
+   "position": "Faire du brevet un examen d'orientation post-3e vers le général, technologique, professionnel ou l'apprentissage."
+  },
+  {
+   "ref": "ecole/cantine",
+   "position": "Plan « Manger français » obligeant les cantines à utiliser 80 % de produits agricoles français."
+  },
+  {
+   "ref": "ecole/metier-conditions",
+   "position": "Revaloriser le métier, réduire la bureaucratie, faire passer de 23 % à 18 % la part de personnels non enseignants et réduire les postes administratifs au profit des postes « métiers » pour améliorer leur rémunération."
+  },
+  {
+   "ref": "ecole/personnels-ve",
+   "position": "Faire passer de 23 % à 18 % la part de personnels non enseignants à court terme."
+  }
+ ]
+}

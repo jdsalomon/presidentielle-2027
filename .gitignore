@@ -1,0 +1,14 @@
+# Journaux complets des agents (transcriptions, pages web lues) : volumineux, chemins locaux
+**/journaux/
+*.log
+# Pages web en cache pour le contrôle des extraits (contenu de tiers)
+verification/faits/_travail/pages/
+# Documents bruts des candidats : on garde le texte (.txt, corpus/) ; les originaux se retéléchargent
+# avec outils/telecharger.sh (adresses et empreintes sha256 dans programmes/telechargements.tsv)
+programmes/**/*.pdf
+programmes/**/*.html
+programmes/**/*.part
+# Système
+.DS_Store
+__pycache__/
+*.pyc

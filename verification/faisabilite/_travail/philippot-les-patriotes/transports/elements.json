@@ -1,0 +1,29 @@
+{
+ "unite": "philippot-les-patriotes/transports",
+ "a_examiner": [
+  {
+   "ref": "transports/autoroutes",
+   "position": "Renationaliser les autoroutes."
+  },
+  {
+   "ref": "transports/secteur-public",
+   "position": "Renationaliser les autoroutes et rétablir les monopoles publics dans le rail et l'énergie."
+  },
+  {
+   "ref": "transports/amenagement",
+   "position": "Stimuler l'investissement dans les infrastructures et dans la production."
+  },
+  {
+   "ref": "transports/outre-mer",
+   "position": "Plan d'investissement national dans les Outre-mer pour moderniser les réseaux, renforcer les soins, soutenir l'école et améliorer la continuité territoriale."
+  },
+  {
+   "ref": "transports/organisation-ferroviaire",
+   "position": "Rétablir les monopoles publics dans le rail et l'énergie."
+  },
+  {
+   "ref": "transports/thermique-2035",
+   "position": "Préserver la voiture thermique au-delà de 2035, en refusant l'interdiction européenne."
+  }
+ ]
+}

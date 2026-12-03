@@ -1,0 +1,17 @@
+Les quatre mesures sont écrites dans `e01.jsonl`. Le validateur donne zéro erreur, en mode partiel comme en mode final. Une mesure (176) est classée `inestimable`, donc la ligne finale compte cette ligne parmi les quatre.
+
+| Réf. | Estimation (Md€/an) | Méthode | Confiance |
+|---|---|---|---|
+| 007, industrie décarbonée | 0,4 à 1,2 | Calcul sur le crédit d'impôt industrie verte (C3IV) | Faible |
+| 020, dépendance à la Chine | 0,1 à 0,5 | Calcul à partir de l'enveloppe médicaments de France 2030 | Faible |
+| 138, crédit d'impôt IA | 0,4 à 0,8 (perte de recette) | Estimation indépendante de l'Institut Montaigne | Moyenne |
+| 176, Auto-TPE | Non estimé | Inestimable | Faible |
+
+- **007** : le programme ne nomme aucun outil. J'ai supposé un maintien du rythme du C3IV. Le bas vient de la prolongation estimée à 1,1 Md€ sur 3 ans (source : ministère de l'Économie, août 2026). Le haut vient du bilan de 3,6 Md€ pour environ 73 projets, lissé sur 3 ans. Les 3,6 Md€ sont du soutien cumulé, pas un coût annuel observé.
+- **020** : la seule donnée officielle vérifiée est l'enveloppe de 50 M€ du guichet France 2030 pour la relocalisation des médicaments (13 juin 2023). La fourchette repose sur mon hypothèse d'une enveloppe 10 à 50 fois plus grande pour les trois domaines visés. Aucune source ne la confirme. Je n'ai pas pu ouvrir les pages sur le fonds de métaux critiques, donc je ne l'ai pas citée.
+- **138** : j'ai lu l'extrait directement dans le PDF de la note (juin 2026, p. 101) : « Le coût budgétaire annuel correspondant, en régime de croisière, pourrait s'établir entre 400 et 800 millions d'euros ». Les années 1 et 2, le coût serait plus bas (200 à 400 M€ par an). Le programme du candidat ne précise ni taux ni plafond. J'ai donc supposé un dispositif proche de celui de l'Institut Montaigne.
+- **176** : le programme ne dit pas si le statut comporte une exonération de cotisations, une aide ou seulement des simplifications de procédure. Sans cela, je n'ai pas de base de calcul, et je n'ai trouvé aucun chiffrage d'une mesure équivalente.
+
+TERMINÉ 4 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/attal-renaissance/entreprises-industrie: 4/4 mesures chiffrées, 0 erreur(s)

@@ -1,0 +1,48 @@
+{
+ "unite": "lalanne-france-libre/defense",
+ "a_verifier": [
+  {
+   "ref": "lalanne-france-libre-a006",
+   "texte": "[lalanne-france-libre-a006] AFFIRMATION (constat) : Des troupes françaises interviennent à l'étranger sur des territoires en guerre | source citée par le candidat : aucune | citation : « Retrait des troupes françaises intervenant à l’étranger sur des territoires en guerre. » | où : corpus/6-divers/lalanne-france-libre/projet-2027.md (https://dieudolalanne2027.com/programme/)"
+  }
+ ],
+ "contexte": [],
+ "refs_contexte": [
+  "lalanne-france-libre-001",
+  "lalanne-france-libre-002",
+  "lalanne-france-libre-003",
+  "lalanne-france-libre-004",
+  "lalanne-france-libre-005",
+  "lalanne-france-libre-006",
+  "lalanne-france-libre-007",
+  "lalanne-france-libre-008",
+  "lalanne-france-libre-009",
+  "lalanne-france-libre-010",
+  "lalanne-france-libre-011",
+  "lalanne-france-libre-012",
+  "lalanne-france-libre-013",
+  "lalanne-france-libre-014",
+  "lalanne-france-libre-015",
+  "lalanne-france-libre-016",
+  "lalanne-france-libre-017",
+  "lalanne-france-libre-018",
+  "lalanne-france-libre-019",
+  "lalanne-france-libre-020",
+  "lalanne-france-libre-021",
+  "lalanne-france-libre-022",
+  "lalanne-france-libre-023",
+  "lalanne-france-libre-024",
+  "lalanne-france-libre-025",
+  "lalanne-france-libre-026",
+  "lalanne-france-libre-027",
+  "lalanne-france-libre-028",
+  "lalanne-france-libre-029",
+  "lalanne-france-libre-030",
+  "lalanne-france-libre-a001",
+  "lalanne-france-libre-a002",
+  "lalanne-france-libre-a003",
+  "lalanne-france-libre-a004",
+  "lalanne-france-libre-a005",
+  "lalanne-france-libre-a006"
+ ]
+}

@@ -1,0 +1,14 @@
+Les deux éléments sont vérifiés et le validateur final donne zéro erreur. Voici le détail.
+
+- **a034 (loyers, foncier, logements insuffisants) : approximatif.**
+  - Fin 2024, 2,8 millions de demandes de logement social étaient en attente. La Cour des comptes juge ce chiffre peu fiable : un tiers des demandes viennent de ménages déjà logés dans le parc social.
+  - L'indice de référence des loyers progresse de 1,57 % sur un an au 3ᵉ trimestre 2026 (Insee). Cet indice ne mesure pas les loyers de marché, donc il ne permet pas de trancher sur « flambent ».
+  - Je n'ai trouvé aucune donnée chiffrée sur la pression foncière. Le rapport de la Fondation pour le logement était illisible en ligne (PDF trop volumineux ou non lisible).
+  - L'extrait sur le logement social vient de l'Ifrap, qui relaie la Cour des comptes. Je n'ai pas pu remonter au rapport de la Cour.
+- **a035 (BRS) : exact.** D'après l'ANIL, le BRS dissocie le terrain du bâti. Le prix est en général 30 à 50 % inférieur à celui du marché.
+  - La date « 2026-11 » de la source ANIL est une estimation : la page n'en affiche pas.
+- **Incohérence ajoutée.** Elle porte sur a045 et a054. Le projet de 2025 ne chiffre aucun total, alors que le livret de 2026 annonce 200 Md€ et affirme que « chacun » des engagements est financé. Ce constat repose sur les extraits fournis, sans lecture complète des deux documents.
+
+TERMINÉ 2 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/glucksmann-place-publique-ps/logement: 2/2 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

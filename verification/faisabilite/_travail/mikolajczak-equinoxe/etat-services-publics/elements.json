@@ -1,0 +1,65 @@
+{
+ "unite": "mikolajczak-equinoxe/etat-services-publics",
+ "a_examiner": [
+  {
+   "ref": "etat-services-publics/agences-operateurs",
+   "position": "Mutualiser achats, informatique, immobilier et paie des opérateurs, avec fusions au cas par cas, pour 0,5 Md€ d'économies en 2027."
+  },
+  {
+   "ref": "etat-services-publics/simplification-normes",
+   "position": "Simplifier les codes en supprimant les dispositions inutiles, redondantes ou contradictoires, à partir du dispositif France Simplification, et cadre pluriannuel pour les normes sur les immobilisations."
+  },
+  {
+   "ref": "etat-services-publics/decentralisation",
+   "position": "Loi clarifiant les compétences (un seul échelon responsable), répartition commune/pays, guide en ligne de l'action publique locale."
+  },
+  {
+   "ref": "etat-services-publics/simplification-demarches",
+   "position": "Pré-remplir les démarches à partir des informations déjà détenues par les administrations."
+  },
+  {
+   "ref": "etat-services-publics/proximite",
+   "position": "Maintenir les guichets physiques de France Services et l'accompagnement téléphonique."
+  },
+  {
+   "ref": "etat-services-publics/depense-publique",
+   "position": "Reprendre les économies du PLF 2027 sur l'État et ses opérateurs (6,9 Md€) et 0,5 Md€ par mutualisation des fonctions support."
+  },
+  {
+   "ref": "etat-services-publics/evaluation-pilotage",
+   "position": "Privilégier le renforcement des dispositifs existants et fonder les évolutions sur l'évaluation de leurs effets et la consultation des personnes concernées."
+  },
+  {
+   "ref": "etat-services-publics/ia-administration",
+   "position": "Déployer l'IA dans les services publics au service des agents et des usagers (0,05 Md€ en 2027)."
+  },
+  {
+   "ref": "etat-services-publics/souverainete-numerique",
+   "position": "Financer des infrastructures de calcul et cloud de confiance françaises (0,25 Md€ en 2027) pour réduire la dépendance aux outils américains."
+  },
+  {
+   "ref": "etat-services-publics/conseil-externalisation",
+   "position": "Réduire de moitié le recours aux cabinets de conseil avec réinternalisation des compétences (0,1 Md€ d'économies en 2027)."
+  },
+  {
+   "ref": "etat-services-publics/commande-publique",
+   "position": "Faciliter l'accès des PME locales à la commande publique et attribuer les marchés selon des critères d'impact environnemental et sanitaire contrôlés."
+  },
+  {
+   "ref": "etat-services-publics/deontologie",
+   "position": "Renforcer la HATVP pour prévenir et contrôler les atteintes à la probité, avec plus de transparence sur l'argent public."
+  },
+  {
+   "ref": "etat-services-publics/acces-droits",
+   "position": "Regrouper la gestion des aides sociales dans un organisme unique pour une attribution automatique sans démarche obligatoire."
+  },
+  {
+   "ref": "etat-services-publics/humain-dematerialisation",
+   "position": "Maintenir les guichets physiques de France Services et l'accompagnement téléphonique."
+  },
+  {
+   "ref": "etat-services-publics/formation-agents",
+   "position": "Former professionnels de santé, enseignants et agents du service public à repérer et orienter les personnes en situation de solitude."
+  }
+ ]
+}

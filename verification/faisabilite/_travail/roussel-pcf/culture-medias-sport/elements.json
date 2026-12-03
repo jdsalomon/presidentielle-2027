@@ -1,0 +1,29 @@
+{
+ "unite": "roussel-pcf/culture-medias-sport",
+ "a_examiner": [
+  {
+   "ref": "culture-medias-sport/fin-culture",
+   "position": "Sécuriser des financements publics pérennes de la culture et les équipes techniques et de création des établissements culturels."
+  },
+  {
+   "ref": "culture-medias-sport/concentration-medias",
+   "position": "Garantir l'indépendance des médias et rédactions face à la concentration et défendre les droits des journalistes."
+  },
+  {
+   "ref": "culture-medias-sport/journalistes",
+   "position": "Garantir l'indépendance des médias et rédactions et défendre les droits des journalistes."
+  },
+  {
+   "ref": "culture-medias-sport/orientation-culturelle",
+   "position": "Protéger la culture, les médias et nos libertés."
+  },
+  {
+   "ref": "culture-medias-sport/statut-artistes",
+   "position": "Garantir aux artistes, autrices et auteurs une continuité de revenus quelle que soit leur discipline, avec protection de la liberté de création."
+  },
+  {
+   "ref": "culture-medias-sport/vie-associative",
+   "position": "Encourager l'ESS non lucrative, les associations et l'éducation populaire, réinvestir dans les associations de quartier et combattre toute baisse de leurs ressources et la mise en concurrence par appels d'offres."
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "unite": "le-pen-rn/travail-salaires",
+ "a_examiner": [
+  {
+   "ref": "travail-salaires/emplois",
+   "position": "Appliquer la priorité nationale, à compétence égale, pour tous les postes à pourvoir, sans interdire le recrutement d'étrangers aux compétences rares."
+  },
+  {
+   "ref": "travail-salaires/apprentissage-jeunes",
+   "position": "Pérenniser le financement de l'apprentissage avec un chèque partagé entre jeune et entreprise, recentrer les aides sur les filières à forts besoins, réserver les chèques aux étudiants avant licence, complément de revenu de 20 % du salaire pour les étudiants salariés."
+  },
+  {
+   "ref": "travail-salaires/cotisations",
+   "position": "Exonérer de l'augmentation des cotisations pendant 3 à 5 ans les entreprises qui augmentent les salaires de 10 % ; conférence sociale pour un nouveau modèle de cotisations évitant les effets de seuil."
+  },
+  {
+   "ref": "travail-salaires/formation",
+   "position": "Assises de la formation professionnelle pour adapter l'offre initiale et continue aux besoins des branches."
+  },
+  {
+   "ref": "travail-salaires/fp-salaires",
+   "position": "Revaloriser le métier d'enseignant du recrutement à la fin de la carrière."
+  },
+  {
+   "ref": "travail-salaires/hausse-salaires",
+   "position": "Permettre aux entreprises d'augmenter les salaires de 10 % avec exonération de l'augmentation des cotisations pendant 3 à 5 ans (jusqu'à 3 SMIC) ; complément de revenu aux étudiants salariés ; conférence sociale sur les salaires ; supprimer la taxe sur les avantages sociaux."
+  },
+  {
+   "ref": "travail-salaires/duree",
+   "position": "Stabiliser la législation sur le temps de travail et les heures supplémentaires défiscalisées ; appliquer strictement les 35 heures dans la fonction publique."
+  },
+  {
+   "ref": "travail-salaires/smic",
+   "position": "Interdire la fixation de salaires minimum par branche inférieurs au SMIC."
+  },
+  {
+   "ref": "travail-salaires/code-travail",
+   "position": "Étendre à toutes les mesures le délai de carence de 5 ans lors du dépassement d'un seuil social (34 règles sur 199 y échappent encore)."
+  },
+  {
+   "ref": "travail-salaires/democratie-entreprise",
+   "position": "Faciliter la création de syndicats et autoriser les candidatures libres ; soumettre les syndicats au contrôle financier des partis politiques."
+  },
+  {
+   "ref": "travail-salaires/sante-securite",
+   "position": "Convoquer une conférence sociale sur les accidents du travail pour trouver des solutions et améliorer le bien-être au travail."
+  },
+  {
+   "ref": "travail-salaires/chomage",
+   "position": "Annuler la réforme de l'assurance chômage de juillet 2024."
+  },
+  {
+   "ref": "travail-salaires/immigration",
+   "position": "Priorité nationale à compétence égale pour tous les postes ; poursuite pénale systématique de l'emploi de clandestins, fin des régularisations de complaisance, simplicité pour l'embauche d'étrangers réguliers aux compétences utiles."
+  },
+  {
+   "ref": "travail-salaires/penibilite-retraite",
+   "position": "Départ à 60 ans avec 160 trimestres pour ceux ayant commencé avant 20 ans ; retraite progressive indexée sur l'âge d'entrée dans l'emploi (62 ans et 168 trimestres pour une entrée à 25 ans)."
+  },
+  {
+   "ref": "travail-salaires/licenciements",
+   "position": "Supprimer la hausse de la taxe sur les indemnités de rupture conventionnelle et de mise à la retraite (0,26 Md€, 2026)."
+  },
+  {
+   "ref": "travail-salaires/prix",
+   "position": "Supprimer la TVA sur 100 produits de première nécessité (3,5 Md€), baisser immédiatement l'électricité de 30 %, baisser la TVA sur les énergies (10,96 Md€)."
+  },
+  {
+   "ref": "travail-salaires/heures-sup",
+   "position": "Stabiliser la législation, y compris la défiscalisation et la désocialisation des heures supplémentaires."
+  }
+ ]
+}

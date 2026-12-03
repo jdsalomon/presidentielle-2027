@@ -1,0 +1,16 @@
+TERMINÉ 43 affirmations, 2 chiffrages
+
+Les 7 pages de chantiers et la page d'accueil ne livrent presque rien de nouveau : leurs chiffres figuraient déjà dans les affirmations relevées. Les ajouts viennent surtout des pages de mesures.
+
+- **Affirmations (a170 à a212)** : 43 nouvelles, dont une seule de type `prevision` (l'économie « de plusieurs centaines de millions d'euros » attendue de la réduction du nombre de parlementaires).
+- **Chiffrages (2 lignes)** :
+  - une source (France Assureurs) pour la mesure 221 ;
+  - un financement (les moyens libérés par la baisse du nombre d'élèves) pour les mesures 208 et 209.
+
+**Doutes :**
+- **a171** : j'ai attribué la source « ANSSI » à l'affirmation sur les victimes de rançongiciels. Le texte cite l'ANSSI dans la phrase précédente, pas dans celle-là.
+- **a211** : je n'ai rattaché cette affirmation à aucune mesure précise. J'avais d'abord indiqué la mesure 103 (équilibre de la Sécurité sociale), mais elle ne relève pas de cette phrase sur l'impôt sur le revenu, donc le rattachement est approximatif.
+
+Le validateur donne 0 erreur sur les trois fichiers (a01, a02, b01).
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/3-centre/attal-renaissance/ajout-2026-11-24/p1: 43 affirmations, 2 chiffrages, 0 erreur(s)

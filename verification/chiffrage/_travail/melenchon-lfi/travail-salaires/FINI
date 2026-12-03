@@ -1,0 +1,16 @@
+Les 25 mesures sont chiffrées et le validateur ne signale aucune erreur. J'ai d'abord ajouté le champ `operation_financiere` aux 23 lignes de la reprise (e01 à e03). J'ai ensuite chiffré les deux dernières mesures, 008 et 010, dans `e04.jsonl`.
+
+- **008, SMIC à 1 700 € net : 16 à 35 Md€ par an.**
+  - La hausse du SMIC pèse 11 à 23 Md€ sur les finances publiques. Je m'appuie sur Carbonnier (environ 10 Md€ pour un SMIC à 1 600 € net) et sur l'Institut Montaigne (19 Md€ pour la même mesure), ramenés au niveau de 1 700 €.
+  - Les minima sociaux, relevés avec le SMIC (AAH au niveau du SMIC, minimum vieillesse au seuil de pauvreté), ajoutent 5 à 12 Md€. Les 33,3 Md€ de minima versés en 2024 viennent de la DREES. Le calcul AAH repose sur une hypothèse de 80 % du taux plein, et le montant de l'AAH (1 041,59 €) vient d'un site secondaire, pas d'une source officielle.
+  - Le surcoût pour les employeurs privés n'est pas compté, seulement l'effet sur les finances publiques. Les 37,5 Md€ que le candidat chiffre déjà ne contiennent pas le SMIC, donc il n'y a pas de double compte.
+- **010, indexation des salaires sur l'inflation : 2,4 à 4,8 Md€ par an.**
+  - Le gouvernement chiffre à 2,4 Md€ une hausse de 1 % du point d'indice, d'après Acteurs Publics (novembre 2026). L'Insee donne une inflation de +0,9 % en 2025 et +2,0 % en 2024, et j'ai supposé 1 à 2 % par an.
+  - Le montant est le surcoût de la première année, hors les 10 % de hausse ponctuelle que le candidat chiffre déjà. Il se cumule ensuite d'année en année.
+  - Dans le privé, aucun effet direct sur les finances publiques n'est compté.
+
+Les deux estimations sont de confiance « faible » : elles reposent sur des hypothèses fortes (taux d'inflation, part moyenne de l'AAH).
+
+TERMINÉ 25 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/melenchon-lfi/travail-salaires: 25/25 mesures chiffrées, 0 erreur(s)

@@ -1,0 +1,24 @@
+{
+ "examinees": [
+  "retailleau-les-republicains-042",
+  "retailleau-les-republicains-044",
+  "retailleau-les-republicains-045",
+  "retailleau-les-republicains-046",
+  "retailleau-les-republicains-047",
+  "retailleau-les-republicains-048",
+  "retailleau-les-republicains-050",
+  "retailleau-les-republicains-051",
+  "retailleau-les-republicains-553",
+  "retailleau-les-republicains-554",
+  "retailleau-les-republicains-562",
+  "retailleau-les-republicains-591"
+ ],
+ "partiels": [
+  {
+   "ref": "retailleau-les-republicains-591",
+   "couverture": "partielle",
+   "couvert": "0,9 Md€ d'économies par an en 2032 (c034), qui ne portent que sur l'asile rapide et examiné hors des frontières",
+   "non_couvert": "Le reste de la mesure n'est pas chiffré : hébergement là où l'État le décide, fin du visa asile, réexamen permanent et automatisé des protections, resserrement de la protection subsidiaire, protection temporaire comme régime par défaut."
+  }
+ ]
+}

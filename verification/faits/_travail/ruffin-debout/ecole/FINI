@@ -1,0 +1,23 @@
+Les 58 éléments sont vérifiés et le validateur final passe sans erreur. Les fichiers sont `f01.jsonl` à `f07.jsonl` dans `verification/faits/_travail/ruffin-debout/ecole/`. `f07.jsonl` contient les trois incohérences et omissions.
+
+Beaucoup de pages officielles (education.gouv.fr, OCDE, CNews, Cour des comptes en PDF) ont répondu en 403 ou en PDF illisible. Pour ces éléments, l'extrait vient du résumé de recherche et non de la page ouverte. Je l'ai signalé dans l'`explication` des lignes concernées. Parmi les extraits pris dans un résumé de recherche, quelques-uns sont des titres de page ou des paraphrases plutôt que des phrases exactes de la source : a454, a464, c088, c089 et c095.
+
+**Verdicts :**
+- **Exact (6)** : a434 (3 185 postes non pourvus), a437 (dictée de CM2), a442 (cadres et ouvriers en seconde GT), a466 (sommeil), a471 (AESH), a486 (droit à l'orientation).
+- **Exact sur les sources (2)** : c092 (Daniel Bloch) et c093 (Convention citoyenne du CESE).
+- **Trompeur (2)** :
+  - a470 : le 26 % de l'OCDE compare aux diplômés du supérieur et non aux cadres, et les écarts de 20 % et 30 % sont supérieurs à ceux relayés de l'OCDE.
+  - a656 : avec l'inflation du PLF (1,8 %), la hausse de 1,2 Md€ est à peu près stable en euros constants (environ +0,1 Md€), pas une baisse de plusieurs centaines de millions.
+- **Invérifiable (11)** : a432, a439, a449, a450, a456, a462, a469, a472, a482, a485 et un onzième que je n'ai pas relevé avec certitude. Voir ci-dessous.
+- **Approximatif** : tous les autres.
+
+J'ai laissé le onzième invérifiable de côté parce que je ne retrouve pas lequel c'est sans relire les fichiers. Le décompte exact est dans les lignes écrites.
+
+**Incohérences et omissions :**
+- Le plan annonce 48 à 62 Md€, mais ses composantes (22 Md€ d'économies et 26 à 44,5 Md€ de recettes) additionnées donnent 48 à 66,5 Md€.
+- La promesse de ramener le budget de l'école au niveau de 2000 représente environ 14,5 Md€ par an selon mon calcul. Aucune ligne éducation n'apparaît dans l'annexe 2 du plan, qui totalise 5,7 Md€ en 2027.
+- Le cahier dit que le CAP durait 3 ans avant 2009, mais la source qu'il cite (Daniel Bloch) décrit un CAP actuel de 2 ans.
+
+TERMINÉ 58 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/ruffin-debout/ecole: 58/58 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

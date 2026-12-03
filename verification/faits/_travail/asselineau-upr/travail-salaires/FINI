@@ -1,0 +1,24 @@
+Les 8 éléments sont vérifiés. La validation finale passe avec zéro erreur.
+
+| Réf. | Verdict | Point clé |
+|---|---|---|
+| a002 | surestime | Seuls 12,4 % des salariés étaient concernés par une revalorisation du Smic au 1er novembre 2024 (17,3 % au 1er janvier 2024). Les hausses de 2025 sont plus fortes en haut de l'échelle (Insee). |
+| a004 | faux | Le Smic est revalorisé chaque année dans la zone euro (hausse d'environ 1,4 % au 1er janvier 2026 selon le groupe d'experts). |
+| a009 | approximatif | Un million correspond au scénario le plus bas de l'étude ResPublica, qui porte sur la dissolution de l'euro avec dévaluation. Je n'ai pas pu ouvrir le PDF : ce chiffre vient d'un résumé relayé par un blog. |
+| a010 | approximatif | Le chômage britannique est à 4,6 % (ONS, novembre 2026), contre 8,2 % en France. Le lien avec le Brexit n'est pas établi. |
+| a012 | trompeur | Le déficit commercial (-69,2 Md€ en 2025) et la baisse de la part de la France dans les exportations de la zone euro sont réels. Aucune donnée officielle ne les relie à l'euro ni au chômage. |
+| c001 | invérifiable | Je n'ai trouvé aucun chiffrage indépendant de cette mesure. Les rapports sur le Smic (France Stratégie, OFCE, gouvernement) étaient illisibles ou inaccessibles. |
+| c002 | approximatif | La source est réelle, mais le chiffre d'un million vient d'un scénario de dissolution de l'euro, pas de la mesure du programme. |
+| 014 | surestime | Les crédits des contrats aidés du PLF 2026 sont de 33,7 M€ en AE, très loin des 3 Md€ d'économies annoncés. |
+
+J'ai ajouté deux entrées dans f02 :
+- **Omission :** le coût de la hausse du Smic n'apparaît dans aucun chiffrage d'ensemble (a001 et c001).
+- **Incohérence :** l'économie de 3 Md€ sur les contrats aidés dépend d'un marché du travail redevenu dynamique, résultat que la sortie de l'euro est censée produire (a009, a010, 014).
+
+Pour a002 et a004, la date de l'Insee est saisie « 2026 », sans mois, faute de l'avoir trouvée sur la page.
+
+Les fichiers sont `f01.jsonl` et `f02.jsonl` dans `verification/faits/_travail/asselineau-upr/travail-salaires/`.
+
+TERMINÉ 8 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/asselineau-upr/travail-salaires: 8/8 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

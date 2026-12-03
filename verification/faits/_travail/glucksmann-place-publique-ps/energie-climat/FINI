@@ -1,0 +1,28 @@
+Les 19 éléments sont vérifiés et le validateur final ne renvoie aucune erreur. J'ai écrit trois fichiers (`f01.jsonl` à `f03.jsonl`) dans `verification/faits/_travail/glucksmann-place-publique-ps/energie-climat/`.
+
+**Verdicts :**
+- **Exact (2)** : a004 (GNL russe) et a062 (retard sur les renouvelables).
+- **Approximatif (7)** : a008, a048, a049, a051, a064, c010 et a052 n'en fait pas partie (voir invérifiable).
+- **Trompeur (2)** : a059 et a060.
+- **Faux (1)** : a050.
+- **Invérifiable (7)** : a052, a053, a056, a063, c003, c011, c015. Le 359 (pompes à chaleur) est le huitième.
+
+**Points notables :**
+- **a050 (faux)** : les hydrocarbures importés coûtent environ 53 Md€ en 2025 selon les douanes, et la facture énergétique totale est de 45,8 Md€ selon le SDES. Le chiffre de 60 Md€ n'est donc pas atteint. Une définition brute des importations pourrait donner plus, mais je n'ai rien trouvé dans ce sens.
+- **a059 (trompeur)** : les résultats de TotalEnergies sont publiés en dollars (19,5 G$ de résultat net sur neuf mois), alors que le livret écrit « euros ».
+- **a060 (trompeur)** : l'écart d'empreinte carbone entre les 10 % les plus riches et les 10 % les plus pauvres est de 2,7 fois (OFCE, données 2011), pas de « plusieurs dizaines ». Les multiples de plus de 20 ne valent que pour les 0,1 % les plus riches comparés à la moyenne.
+- **a048** : les « plus de 8000 morts » dépassent les 7 824 décès en excès de Santé publique France, qui sont provisoires et toutes causes confondues. La citation du livret ne mentionne pas non plus les écoles fermées, alors que l'énoncé de l'élément les cite.
+
+**Incohérences et omissions (3) :**
+- Le livret dit que chaque engagement sera financé, mais seuls 50 Md€ sur 200 sont chiffrés.
+- Les pompes à chaleur n'ont aucun chiffrage de coût public.
+- La garantie d'assurance climatique n'a aucun coût chiffré.
+
+**Limites :**
+- **Sources secondaires** : plusieurs extraits viennent de médias ou de synthèses (France 24, Notre-planète.info, AEF, Journal de l'Automobile), parce que les pages officielles n'étaient pas lisibles ou n'ont pas été trouvées.
+- **Rapports RTE et Oxfam** : leurs PDF n'ont pas pu être lus. J'ai donc utilisé la page Oxfam et des pages relayant le bilan RTE.
+- **Écart de procédure** : j'avais d'abord mis 11 éléments dans f01. J'ai retiré a060 et l'ai mis dans f02 pour respecter le maximum de 10.
+
+TERMINÉ 19 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/glucksmann-place-publique-ps/energie-climat: 19/19 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

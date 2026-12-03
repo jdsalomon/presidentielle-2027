@@ -1,0 +1,18 @@
+Les 3 éléments sont vérifiés et le validateur donne zéro erreur. Les lignes sont dans `f01.jsonl`, et les 7 incohérences ou omissions dans `f02.jsonl`.
+
+- **a008 (150 Md€ d'économies) : `surestime`.** Le déficit 2025 est de 152,5 Md€, soit 5,1 % du PIB (INSEE). Le PLF 2027 prévoit 5,4 % en 2026 et 5,0 % en 2027. Passer de ce niveau à 2,5 % représente environ 75 à 87 Md€ au PIB de 2025. Le programme ne donne ni année de départ ni hypothèse de croissance. J'ai marqué le calcul comme `erreur` parce qu'il n'est pas reproductible, ce qui est une lecture un peu forte. Je n'ai pas projeté le PIB 2032.
+- **a009 (50 % / 25 % / 25 %) : `approximatif`.** L'addition est juste. Le dernier quart vient de la croissance, donc de recettes et non d'économies, mais il est compté dans les « 150 milliards d'économies ». Aucune des trois parts n'est chiffrée.
+- **a010 (pas de prélèvements supplémentaires) : `approximatif`.** L'orientation est conforme au programme, avec « aucun nouvel impôt » sur la page Finances publiques. La mesure n°101 prévoit pourtant de « taxer plus fortement » les bureaux vacants non transformés, sans en chiffrer le rendement.
+
+Dans `f02.jsonl`, les incohérences et omissions sont les suivantes :
+- **Taxe sur les bureaux vacants.** Elle contredit l'engagement de ne créer aucun impôt.
+- **Quart « croissance ».** Il est compté parmi les économies alors qu'il s'agit de recettes.
+- **Écart avec le déficit actuel.** Les 150 Md€ ne s'expliquent par aucun écart calculable avec le déficit actuel.
+- **Pacte fiscal de 50 Md€.** Il est neutre pour le déficit, et le texte ne dit pas s'il est compté dans les 150 Md€.
+- **Omissions.** Trois ensembles de mesures coûteuses ne sont pas chiffrés : famille et heures supplémentaires, défense, justice et énergie, et le PER abondé.
+
+Je n'ai pas pu lire l'avis du HCFP, un PDF illisible pour l'outil. Les chiffres du PLF 2027 viennent donc de francebudget.fr, un site privé qui les reprend. Je n'ai pas pu les recouper avec budget.gouv.fr.
+
+TERMINÉ 3 éléments vérifiés, 7 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/philippe-horizons/budget: 3/3 éléments vérifiés, 7 incohérence(s), 0 erreur(s)

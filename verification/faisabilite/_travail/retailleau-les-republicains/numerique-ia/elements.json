@@ -1,0 +1,101 @@
+{
+ "unite": "retailleau-les-republicains/numerique-ia",
+ "a_examiner": [
+  {
+   "ref": "numerique-ia/ia-regulation",
+   "position": "Aucune règle nationale au-delà des textes européens, dérogation expérimentale de trois ans au RGPD et à l'AI Act et loi d'exécution IA autorisant des dérogations ciblées ; refuse de s'interdire les armes autonomes létales."
+  },
+  {
+   "ref": "numerique-ia/ia-strategie",
+   "position": "Crée un ministère de l'IA, dédie un compartiment BPI à l'IA (~1 Md€), vise 1 GW de data centers souverains en 2030 puis 4 GW, un Starter Pack IA et le sur-amortissement de 100 %."
+  },
+  {
+   "ref": "numerique-ia/education-numerique",
+   "position": "Lance un plan « Numérique éducatif » (France à 150 M€ contre 550 en Allemagne), impose la conformité des contenus aux programmes et soutient une filière française par la commande publique."
+  },
+  {
+   "ref": "numerique-ia/industrie-numerique",
+   "position": "Concentre les financements publics sur sept secteurs stratégiques (dont IA, microélectronique, quantique), relance une filière d'onduleurs et demande des exceptions européennes au droit de la concurrence."
+  },
+  {
+   "ref": "numerique-ia/surveillance",
+   "position": "Autorise la vision par ordinateur dans un cadre légal et contrôlé, interdit la reconnaissance faciale en temps réel de surveillance de masse, renforce les moyens technologiques des forces de sécurité et la frontière technologique."
+  },
+  {
+   "ref": "numerique-ia/dematerialisation",
+   "position": "Rend obligatoire l'échange de données entre administrations et crée l'assistant administratif numérique « Marianne » (~1 Md€)."
+  },
+  {
+   "ref": "numerique-ia/souverainete-cloud",
+   "position": "Sanctuarise l'hébergement sensible sur SecNumCloud sous juridiction européenne, en trois cercles de souveraineté, avec espaces de données EuroDatas (0,8 Md€), co-investissement BPI/CDC (1 Md€) et plan Vauban numérique (2,3 Md€ sur le quinquennat)."
+  },
+  {
+   "ref": "numerique-ia/ia-services-publics",
+   "position": "Gagne l'équivalent de 250 000 emplois publics d'ici 2032 (125 000 redéployés, 125 000 départs non remplacés) et ~15 Md€/an d'économies, avec assistants IA pour agents, assistant « Marianne » et IA anti-fraude."
+  },
+  {
+   "ref": "numerique-ia/cyber",
+   "position": "Plan Vauban numérique sous pilotage de l'ANSSI (2,3 Md€ sur le quinquennat), stress tests, inspection générale du numérique, NIS 2, recrutement cyber, coupure maîtrisée des opérateurs vitaux et neutralisation des onduleurs chinois."
+  },
+  {
+   "ref": "numerique-ia/defense-numerique",
+   "position": "Multiplie par cinq les moyens de l'IA de défense (de ~0,13 à ~0,65 Md€/an), commande en priorité aux entreprises européennes, renforce l'ANSSI et l'AMIAD, et refuse tout désarmement unilatéral sur les armes autonomes."
+  },
+  {
+   "ref": "numerique-ia/logiciels-libres",
+   "position": "Soutient des standards ouverts et la maîtrise des données par les agriculteurs pour éviter la dépendance aux plateformes fermées."
+  },
+  {
+   "ref": "numerique-ia/ecrans-mineurs",
+   "position": "Zéro écran à l'école primaire et interdiction du téléphone dans les établissements jusqu'à la fin du lycée."
+  },
+  {
+   "ref": "numerique-ia/sante-numerique",
+   "position": "Développe des IA médicales françaises sur données de santé françaises, équipe la sécurité sociale (dossier unique, prescription dématérialisée, contrôle par IA) et fusionne carte Vitale biométrique et titre de séjour."
+  },
+  {
+   "ref": "numerique-ia/criminalite-en-ligne",
+   "position": "Interdit constitutionnellement la consultation de contenus djihadistes et retire les annonces de passeurs en ligne sous 24h."
+  },
+  {
+   "ref": "numerique-ia/dependance-gafam",
+   "position": "Publie dès le début du mandat la liste des solutions critiques extra-européennes à remplacer en priorité dans le régalien, avec calendrier de substitution."
+  },
+  {
+   "ref": "numerique-ia/ia-travail",
+   "position": "Triple l'effort de formation des actifs en transition sur le quinquennat (~1 Md€ nouveau) et crée un Observatoire de l'emploi face à l'IA."
+  },
+  {
+   "ref": "numerique-ia/ia-formation",
+   "position": "Forme plusieurs millions d'actifs en deux ans (socle de 20 heures, ~1,5 Md€), double le nombre d'ingénieurs, intègre l'IA aux cursus du supérieur, visa Talents Tech et programme « Retour au pays »."
+  },
+  {
+   "ref": "numerique-ia/ia-education",
+   "position": "Pas d'IA avant le lycée, formation des professeurs et IA au service des enseignants pour leur rendre jusqu'à treize heures par semaine."
+  },
+  {
+   "ref": "numerique-ia/reg-plateformes",
+   "position": "Triple effectifs et budget de VIGINUM, s'appuie sur le DSA pour imposer le retrait accéléré des manipulations coordonnées et assume une riposte informationnelle fondée sur les faits."
+  },
+  {
+   "ref": "numerique-ia/datacenters",
+   "position": "Vise 1 GW de data centers souverains en 2030 puis 4 GW, raccordement en dix-huit mois via guichet unique, foncier public près des parcs nucléaires et récupération systématique de la chaleur."
+  },
+  {
+   "ref": "numerique-ia/donnees-perso",
+   "position": "Recentre la CNIL sur les mineurs et abus manifestes des plateformes après audit, et instaure une dérogation expérimentale de trois ans au RGPD et à l'AI Act."
+  },
+  {
+   "ref": "numerique-ia/gouvernance-etat",
+   "position": "Crée un ministère de l'IA de plein exercice, un directeur technologique de l'État, un budget de transformation centralisé, rationalise les DSI et crée une inspection générale du numérique."
+  },
+  {
+   "ref": "numerique-ia/preference-souveraine",
+   "position": "Applique « Buy European First » aux fonctions régaliennes et couches critiques, avec pourcentage de souveraineté dans la loi, score public, liste de solutions à remplacer, achat public modernisé et trois cercles de souveraineté."
+  },
+  {
+   "ref": "numerique-ia/agriculture-numerique",
+   "position": "Réoriente les financements vers équipements de précision et robotisation, autorise les drones agricoles et soutient standards ouverts et maîtrise des données par les agriculteurs."
+  }
+ ]
+}

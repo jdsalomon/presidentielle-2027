@@ -1,0 +1,420 @@
+{
+ "positions": [
+  {
+   "sujet": "assurance-chomage",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Protéger les transitions professionnelles",
+   "position": "Propose de protéger les transitions professionnelles à la manière scandinave, sans préciser les règles d'indemnisation.",
+   "mesures": [
+    "cazeneuve-la-convention-096"
+   ]
+  },
+  {
+   "sujet": "assurance-chomage",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Sécurité sociale professionnelle",
+   "position": "Met en œuvre une sécurité sociale professionnelle incluant l'assurance chômage et le service public de l'emploi, avec un revenu de transition garanti jusqu'à deux ans et un droit à la requalification adossé au CPF.",
+   "mesures": [
+    "villepin-la-france-humaniste-182"
+   ]
+  },
+  {
+   "sujet": "simplification-aides",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Simplifier et automatiser les aides",
+   "position": "Veut simplifier, unifier et automatiser les aides fondamentales, et rationaliser l'empilement des aides à la jeunesse (bourses, logement, contrat d'engagement, prestations familiales).",
+   "mesures": [
+    "cazeneuve-la-convention-027",
+    "cazeneuve-la-convention-093"
+   ]
+  },
+  {
+   "sujet": "jeunes-revenu",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Avance jeunesse de 3 000 €",
+   "position": "Ouvre une avance jeunesse de 3 000 € aux 18-24 ans sans diplôme ni emploi, sous conditions de ressources, complétable par les collectivités, présentée comme un droit. Simplifie aussi les aides à la jeunesse.",
+   "mesures": [
+    "cazeneuve-la-convention-095",
+    "cazeneuve-la-convention-093"
+   ]
+  },
+  {
+   "sujet": "garantie-emploi",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Insertion et reconversion accompagnées",
+   "position": "Propose de protéger les transitions professionnelles à la manière scandinave.",
+   "mesures": [
+    "cazeneuve-la-convention-096"
+   ]
+  },
+  {
+   "sujet": "garantie-emploi",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Insertion et reconversion accompagnées",
+   "position": "Rétablit dès 2028 les crédits de l'insertion par l'activité économique et instaure un revenu de transition garanti jusqu'à deux ans, avec droit à la requalification adossé au CPF.",
+   "mesures": [
+    "villepin-la-france-humaniste-154",
+    "villepin-la-france-humaniste-182"
+   ]
+  },
+  {
+   "sujet": "acces-droits",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Automatiser le versement des prestations",
+   "position": "Veut simplifier, unifier et automatiser les aides fondamentales.",
+   "mesures": [
+    "cazeneuve-la-convention-027"
+   ]
+  },
+  {
+   "sujet": "acces-droits",
+   "candidat": "philippe-horizons",
+   "valeur": "Aller vers et délais de réponse",
+   "position": "Apporte le service public à domicile des Français seuls, fragiles ou isolés via postiers et travailleurs sociaux, et exige de la MDPH une première réponse sous 2 mois et une décision sous 3 mois.",
+   "mesures": [
+    "philippe-horizons-101",
+    "philippe-horizons-261"
+   ]
+  },
+  {
+   "sujet": "acces-droits",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Référent personnel et accompagnement global",
+   "position": "Désigne un référent permanent pour les personnes à besoins spécifiques, adopte une loi-cadre contre la pauvreté avec accompagnement global décloisonné, et garantit l'accès effectif aux droits des personnes handicapées.",
+   "mesures": [
+    "villepin-la-france-humaniste-149",
+    "villepin-la-france-humaniste-153",
+    "villepin-la-france-humaniste-220"
+   ]
+  },
+  {
+   "sujet": "minimum-vieillesse",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Étage de solidarité garantissant un minimum",
+   "position": "Institue une retraite à trois étages obligatoires dont un étage de solidarité d'État garantissant une retraite minimum.",
+   "mesures": [
+    "villepin-la-france-humaniste-186"
+   ]
+  },
+  {
+   "sujet": "financement-secu",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Règle d'or sociale",
+   "position": "Rétablit la loi Veil : toute exonération compensée à l'euro près et indexée sur les salaires, y compris rétroactivement depuis 2019. Équilibre apprécié sur cinq ans, retour sous dix ans au plus en cas de crise majeure, sur les branches assurantielles.",
+   "mesures": [
+    "cazeneuve-la-convention-033",
+    "cazeneuve-la-convention-034",
+    "cazeneuve-la-convention-035"
+   ]
+  },
+  {
+   "sujet": "financement-secu",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Bascule des cotisations vers la CSG",
+   "position": "Bascule plus de 200 milliards d'euros de cotisations non contributives vers la CSG sur dix ans (+200 € nets mensuels en moyenne), assujettit les tokens d'IA des entreprises à la CSG et conditionne les exonérations à la qualité au travail.",
+   "mesures": [
+    "villepin-la-france-humaniste-117",
+    "villepin-la-france-humaniste-183",
+    "villepin-la-france-humaniste-216"
+   ]
+  },
+  {
+   "sujet": "gouvernance-secu",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Contrôle parlementaire des comptes sociaux",
+   "position": "Limite la règle d'or aux branches assurantielles, impose un rapport au Parlement dès dégradation avec avis du Haut Conseil des finances publiques, et une loi annuelle d'approbation des comptes sociaux.",
+   "mesures": [
+    "cazeneuve-la-convention-035",
+    "cazeneuve-la-convention-036",
+    "cazeneuve-la-convention-037"
+   ]
+  },
+  {
+   "sujet": "gouvernance-secu",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Pilotage unique de la lutte contre la pauvreté",
+   "position": "Crée des équipes territoriales de mission pour la lutte contre la pauvreté, autour d'un pilotage unique, dans l'action communale et départementale.",
+   "mesures": [
+    "villepin-la-france-humaniste-151"
+   ]
+  },
+  {
+   "sujet": "remboursement-soins",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Plafonner le reste à charge",
+   "position": "Plafonne le reste à charge annuel selon le revenu et clarifie les rôles de l'assurance maladie et des complémentaires ; accompagne les malades chroniques (référent ALD) et rembourse l'activité physique adaptée prescrite.",
+   "mesures": [
+    "villepin-la-france-humaniste-143",
+    "villepin-la-france-humaniste-138",
+    "villepin-la-france-humaniste-206"
+   ]
+  },
+  {
+   "sujet": "politique-familiale",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Renforcer le statut du parent isolé",
+   "position": "Renforce le statut du parent isolé pour lutter contre la vulnérabilisation du parent et de l'enfant.",
+   "mesures": [
+    "villepin-la-france-humaniste-249"
+   ]
+  },
+  {
+   "sujet": "logement-aides",
+   "candidat": "philippe-horizons",
+   "valeur": "Habitat partagé et inclusif",
+   "position": "Crée 100 000 logements en habitat partagé et inclusif d'ici 2035, priorité aux centres-villes et centres-bourgs.",
+   "mesures": [
+    "philippe-horizons-263"
+   ]
+  },
+  {
+   "sujet": "logement-aides",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Banque publique du logement et logement d'abord",
+   "position": "Crée une Banque publique du logement (prêts viagers hypothécaires, prêts sur nue-propriété pour primo-accédants) et 30 000 places d'hébergement en logement d'abord, avec habitat partagé et intergénérationnel.",
+   "mesures": [
+    "villepin-la-france-humaniste-122",
+    "villepin-la-france-humaniste-152"
+   ]
+  },
+  {
+   "sujet": "hebergement-urgence",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Logement d'abord",
+   "position": "Crée 30 000 places d'hébergement dans une stratégie « logement d'abord », avec habitat partagé et logement intergénérationnel à grande échelle.",
+   "mesures": [
+    "villepin-la-france-humaniste-152"
+   ]
+  },
+  {
+   "sujet": "dependance-organisation",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Prise en charge du grand âge",
+   "position": "Veut assurer la prise en charge du grand âge, de la dépendance et le soutien aux aidants, et garantir sa soutenabilité financière pour les familles les plus modestes.",
+   "mesures": [
+    "cazeneuve-la-convention-017",
+    "cazeneuve-la-convention-018"
+   ]
+  },
+  {
+   "sujet": "dependance-organisation",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Référent personnel et prestation de compensation refondue",
+   "position": "Désigne un référent personnel permanent pour les plus de 75 ans et autres personnes à besoins spécifiques, et refond la prestation de compensation du handicap en supprimant la barrière d'âge de 60 ans.",
+   "mesures": [
+    "villepin-la-france-humaniste-149",
+    "villepin-la-france-humaniste-158"
+   ]
+  },
+  {
+   "sujet": "hebergement-aines",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "100 000 places d'EHPAD et logements intermédiaires",
+   "position": "Construit 100 000 places d'EHPAD et de logements intermédiaires sur dix ans et forme les professionnels à l'accompagnement de la fin de vie.",
+   "mesures": [
+    "villepin-la-france-humaniste-173"
+   ]
+  },
+  {
+   "sujet": "maintien-domicile",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Prévention de la perte d'autonomie",
+   "position": "Formalise un parcours de prévention pour vieillir en autonomie (activité physique adaptée, alimentation, autonomie cognitive, lien social) et rembourse l'activité physique adaptée prescrite.",
+   "mesures": [
+    "villepin-la-france-humaniste-172",
+    "villepin-la-france-humaniste-206"
+   ]
+  },
+  {
+   "sujet": "aidants",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Renforcer le soutien aux aidants",
+   "position": "Inclut le soutien aux aidants familiaux dans le chantier de prise en charge du grand âge et de la dépendance.",
+   "mesures": [
+    "cazeneuve-la-convention-017"
+   ]
+  },
+  {
+   "sujet": "aidants",
+   "candidat": "philippe-horizons",
+   "valeur": "Garantie de répit",
+   "position": "Crée une garantie nationale de 15 jours de répit par an pour les proches aidants les plus mobilisés (relais à domicile, accueil temporaire, séjour ou remplacement nuit et week-end).",
+   "mesures": [
+    "philippe-horizons-259"
+   ]
+  },
+  {
+   "sujet": "aidants",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Créer un statut de l'aidant",
+   "position": "Plan de reconnaissance des 11 millions d'aidants : définition dans le code du travail, case « aidant familial », reconnaissance de qualité de travailleur aidant (RQTA) et dispositif pour le demi-million de jeunes aidants.",
+   "mesures": [
+    "villepin-la-france-humaniste-150"
+   ]
+  },
+  {
+   "sujet": "isolement",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Entraide de quartier et prévention",
+   "position": "Combat la solitude par l'entraide de quartier, double les médiateurs sociaux en quartiers prioritaires, intègre les associations aux plans de résilience avec cartographie des vulnérabilités relationnelles, et prévoit un parcours de prévention incluant le lien social.",
+   "mesures": [
+    "villepin-la-france-humaniste-081",
+    "villepin-la-france-humaniste-172",
+    "villepin-la-france-humaniste-201",
+    "villepin-la-france-humaniste-221"
+   ]
+  },
+  {
+   "sujet": "aah",
+   "candidat": "philippe-horizons",
+   "valeur": "Cumul AAH-revenus pendant un an",
+   "position": "Permet le cumul intégral de l'AAH et des revenus du travail pendant un an après la reprise d'un emploi, contre 6 mois aujourd'hui.",
+   "mesures": [
+    "philippe-horizons-260"
+   ]
+  },
+  {
+   "sujet": "accessibilite",
+   "candidat": "philippe-horizons",
+   "valeur": "Accessibilité des centres-villes et centres-bourgs",
+   "position": "Rend accessibles les centres-villes et centres-bourgs avec les collectivités, via un plan d'action par bassin de vie (cheminements, transports, commerces, santé, services publics, logement).",
+   "mesures": [
+    "philippe-horizons-262"
+   ]
+  },
+  {
+   "sujet": "accessibilite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Accessibilité des bâtiments publics avec échéances",
+   "position": "Garantit l'accessibilité des services publics essentiels d'ici 2029 et de tous les bâtiments publics d'ici 2035, et un plan pour tous les équipements publics d'ici 2032, avec mobilité intégrée aux schémas d'aménagement et à la commande publique.",
+   "mesures": [
+    "villepin-la-france-humaniste-159",
+    "villepin-la-france-humaniste-205"
+   ]
+  },
+  {
+   "sujet": "scolarite-handicap",
+   "candidat": "attal-renaissance",
+   "valeur": "Statut et revalorisation des AESH",
+   "position": "Crée un corps professionnel pour les AESH avec carrière, formation et promotions, et poursuit leur revalorisation (déjà +100 € nets par mois), financée par la baisse démographique.",
+   "mesures": [
+    "attal-renaissance-011",
+    "attal-renaissance-208",
+    "attal-renaissance-209"
+   ]
+  },
+  {
+   "sujet": "scolarite-handicap",
+   "candidat": "philippe-horizons",
+   "valeur": "Loi sur l'école inclusive",
+   "position": "Adopte une loi sur l'école inclusive pour la continuité avec le médico-social, systématise l'intervention des professionnels du handicap, reconnaît le métier d'AESH et met fin aux listes d'attente en IME.",
+   "mesures": [
+    "philippe-horizons-119",
+    "philippe-horizons-120",
+    "philippe-horizons-257",
+    "philippe-horizons-258"
+   ]
+  },
+  {
+   "sujet": "scolarite-handicap",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Enseignants référents et personnels pérennes",
+   "position": "Renforce l'école inclusive avec un enseignant référent formé pilotant l'inclusion et le déploiement des AESH, et des enseignants spécialisés et personnels pérennes, formés et reconnus.",
+   "mesures": [
+    "villepin-la-france-humaniste-160",
+    "villepin-la-france-humaniste-274"
+   ]
+  },
+  {
+   "sujet": "emploi-handicap",
+   "candidat": "philippe-horizons",
+   "valeur": "Cumul AAH-revenus pendant un an",
+   "position": "Permet le cumul intégral de l'AAH et des revenus du travail pendant un an après la reprise d'un emploi, contre 6 mois aujourd'hui.",
+   "mesures": [
+    "philippe-horizons-260"
+   ]
+  },
+  {
+   "sujet": "handicap-droits",
+   "candidat": "philippe-horizons",
+   "valeur": "Solution d'accompagnement garantie pour chacun",
+   "position": "Garantit une solution d'accompagnement à chaque enfant et adulte handicapé, met fin aux listes d'attente en IME, exige une réponse MDPH sous 2 mois et une décision sous 3 mois, et crée 100 000 logements en habitat partagé et inclusif d'ici 2035.",
+   "mesures": [
+    "philippe-horizons-256",
+    "philippe-horizons-257",
+    "philippe-horizons-261",
+    "philippe-horizons-263"
+   ]
+  },
+  {
+   "sujet": "handicap-droits",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Accès effectif aux droits",
+   "position": "Garantit un accès effectif aux droits des personnes handicapées, avec un référent personnel permanent et une prestation de compensation refondue sans barrière d'âge de 60 ans.",
+   "mesures": [
+    "villepin-la-france-humaniste-220",
+    "villepin-la-france-humaniste-149",
+    "villepin-la-france-humaniste-158"
+   ]
+  },
+  {
+   "sujet": "climat",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Résilience sociale avec associations",
+   "position": "Articule les associations d'aide aux personnes vulnérables aux plans de résilience civique et sociale, avec cartographie des vulnérabilités relationnelles ; les crédits d'adaptation au changement climatique financent les réseaux de voisinage dans les territoires exposés.",
+   "mesures": [
+    "villepin-la-france-humaniste-201"
+   ]
+  },
+  {
+   "sujet": "protection-enfance",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Accompagnement jusqu'à 25 ans",
+   "position": "Crée une allocation d'autonomie pour les jeunes de l'ASE de 18 à 25 ans, fléchée vers logement et formation, avec référent durable, et renforce l'ASE via le recrutement et la certification des familles d'accueil.",
+   "mesures": [
+    "villepin-la-france-humaniste-156",
+    "villepin-la-france-humaniste-155"
+   ]
+  },
+  {
+   "sujet": "fin-de-vie",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Développer les soins palliatifs",
+   "position": "Plan national de soins palliatifs avec au moins une unité de soins palliatifs et une maison d'accompagnement par département d'ici 2030, formation des professionnels, et 100 000 places d'EHPAD et logements intermédiaires sur dix ans.",
+   "mesures": [
+    "villepin-la-france-humaniste-174",
+    "villepin-la-france-humaniste-173"
+   ]
+  },
+  {
+   "sujet": "statuts-protection",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Statut des artistes avec revenu garanti",
+   "position": "Crée un statut des artistes garantissant 1 000 € par mois et des droits, dans le cadre de chambres des artistes départementales, régionales et nationales élues.",
+   "mesures": [
+    "villepin-la-france-humaniste-315"
+   ]
+  },
+  {
+   "sujet": "modele-social",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Chantiers présidentiels et loi-cadre contre la pauvreté",
+   "position": "Installe cinq chantiers présidentiels dont la lutte contre la grande pauvreté, avec équipes territoriales et loi-cadre contre la pauvreté, et une sécurité sociale professionnelle avec revenu de transition jusqu'à deux ans.",
+   "mesures": [
+    "villepin-la-france-humaniste-015",
+    "villepin-la-france-humaniste-151",
+    "villepin-la-france-humaniste-153",
+    "villepin-la-france-humaniste-182"
+   ]
+  },
+  {
+   "sujet": "participation",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Associer les personnes concernées",
+   "position": "Adopte une loi-cadre contre la pauvreté avec accompagnement global construit avec les personnes concernées, et évalue chaque politique selon ses effets sur les 10 % les plus pauvres.",
+   "mesures": [
+    "villepin-la-france-humaniste-153"
+   ]
+  }
+ ]
+}

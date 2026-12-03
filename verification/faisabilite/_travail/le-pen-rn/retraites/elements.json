@@ -1,0 +1,29 @@
+{
+ "unite": "le-pen-rn/retraites",
+ "a_examiner": [
+  {
+   "ref": "retraites/age-legal",
+   "position": "Système progressif où âge d'ouverture des droits et durée de cotisation dépendent de l'âge d'entrée dans un emploi stable, jusqu'à 62 ans et 168 trimestres pour une entrée à 25 ans. Départ à 60 ans avec 160 trimestres pour ceux qui ont commencé avant 20 ans."
+  },
+  {
+   "ref": "retraites/penibilite-carrieres-longues",
+   "position": "Système progressif prenant en compte la pénibilité réelle des emplois faiblement qualifiés, par indexation de l'âge et de la durée sur l'âge d'entrée dans l'emploi (62 ans et 168 trimestres pour une entrée à 25 ans)."
+  },
+  {
+   "ref": "retraites/indexation-revalorisation",
+   "position": "Indexer les retraites et dégeler les prestations (3,61 Md€, 2026)."
+  },
+  {
+   "ref": "retraites/emploi-seniors-cumul",
+   "position": "Alléger les dispositifs de cumul emploi-retraite pour les médecins et les infirmiers."
+  },
+  {
+   "ref": "retraites/duree-cotisation",
+   "position": "Durée de cotisation indexée sur l'âge d'entrée dans l'emploi, jusqu'à 168 trimestres pour une entrée à 25 ans ; 160 trimestres pour un départ à 60 ans après un début avant 20 ans."
+  },
+  {
+   "ref": "retraites/hautes-pensions-fiscalite",
+   "position": "Suppression de l'abattement forfaitaire des retraités (1,2 Md€, contre-budget 2026), tout en gardant l'abattement de 10 %."
+  }
+ ]
+}

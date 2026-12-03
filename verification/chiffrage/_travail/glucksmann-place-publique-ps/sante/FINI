@@ -1,0 +1,28 @@
+Les 12 mesures sont couvertes (`e01.jsonl` : 10 lignes, `e02.jsonl` : 2 lignes). Le validateur final passe sans erreur. Seules 10 mesures ont un montant, car deux sont `inestimable`, et toutes les estimations sont de confiance `faible`.
+
+| Mesure | Sens | Estimation (Md€/an) | Méthode |
+|---|---|---|---|
+| 185 Solutions locales (maisons de santé, dispensaires…) | coût | 0,25 – 0,8 | calcul à partir du dispositif gouvernemental France Santé |
+| 186 Rémunération des soignants | coût | 2 – 5 | calcul, 0,7 Md€ par point d'indice pour les administrations sociales (Fipeco) |
+| 187 Installation et exercice mixte | coût | – | inestimable (ni dispositif ni montant) |
+| 189 Mutualisation des systèmes d'information AMO/AMC | économie | 0,4 – 1,3 | calcul sur les 8,8 Md€ de frais de gestion des complémentaires (DREES) |
+| 190 Plan de prévention hors ONDAM | coût | 0,4 – 1,3 | calcul sur 8,7 Md€ de dépenses de prévention (DREES) |
+| 191 Fonds territorial de prévention | coût | 0,1 – 0,3 | doublon de 190 |
+| 193 Reconversions et formation continue | coût | – | inestimable |
+| 194 Prévention des maladies chroniques | coût | 0,4 – 1,3 | doublon de 190 |
+| 195 Santé mentale des jeunes | coût | 0,2 – 0,5 | calcul sur 1,8 Md€ de pédopsychiatrie (Cour des comptes) |
+| 196 Spécialistes et places en santé mentale | coût | 0,5 – 1,0 | calcul sur 10,4 Md€ de psychiatrie en établissements |
+| 292 Pass'Sport Santé généralisé | coût | 0,25 – 0,7 | calcul sur le Pass'Sport actuel (Sénat) |
+| 298 Contraception gratuite et protections périodiques | coût | 0,5 – 1,2 | calcul sur 6,7 millions de femmes menstruées (Assurance Maladie) |
+
+Les taux d'augmentation et les nombres de bénéficiaires sont mes hypothèses, écrites dans le champ `hypotheses` de chaque ligne. Les programmes ne donnent aucun montant. Les mesures 191 et 194 se rattachent au plan de prévention de la mesure 190 et ne doivent pas s'y ajouter.
+
+Quelques sources sont plus fragiles que les autres :
+- **Mesure 185 :** l'extrait sur les 50 000 € par structure vient d'un site de presse spécialisée. La page ameli ne donne que la valeur du point (1 point = 7 €).
+- **Mesures 190, 191 et 194 :** l'extrait recopié de la page DREES est « +0,9 % ». Le chiffre de 8,7 Md€ vient d'un résumé de recherche, pas d'une phrase recopiée.
+- **Mesure 196 :** le chiffre de 10,4 Md€ vient aussi d'un résumé de recherche sur le rapport de la Cour des comptes, et la ligne le signale.
+- **Pages non lues :** les PDF de la DREES (fiches CNS 23 et 24) étaient illisibles, et la page de La Gazette des communes a renvoyé une erreur 403.
+
+TERMINÉ 10 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/glucksmann-place-publique-ps/sante: 12/12 mesures chiffrées, 0 erreur(s)

@@ -1,0 +1,69 @@
+{
+ "unite": "branco-les-ruches/transports",
+ "a_examiner": [
+  {
+   "ref": "transports/autoroutes",
+   "position": "Exproprier les compagnies d'autoroutes."
+  },
+  {
+   "ref": "transports/reseau-ferroviaire",
+   "position": "Grand plan d'investissement dans les lignes secondaires, dont 4000 km de lignes menacées d'effondrement, et électrification des motrices diesel."
+  },
+  {
+   "ref": "transports/fret-report-modal",
+   "position": "Grand plan d'investissement dans le ferroutage et le cabotage, financé par une conversion des dettes immobilières en titres d'investissement."
+  },
+  {
+   "ref": "transports/transports-locaux",
+   "position": "Lancer un grand plan de financement des transports en commun."
+  },
+  {
+   "ref": "transports/gratuite-tarification",
+   "position": "Créer un crédit citoyen du transport."
+  },
+  {
+   "ref": "transports/secteur-public",
+   "position": "Exproprier la CMA CGM en récupérant les actifs portuaires cédés à MSC, et exproprier les compagnies d'autoroutes."
+  },
+  {
+   "ref": "transports/maritime-ports",
+   "position": "Exproprier la CMA CGM et récupérer les actifs portuaires cédés à MSC, interdire progressivement les pavillons de complaisance, adopter un plan mer et un plan portuaire pour retrouver une suprématie maritime européenne."
+  },
+  {
+   "ref": "transports/fiscalite-aerien",
+   "position": "Mettre fin à l'exemption de TICPE sur les vols intérieurs."
+  },
+  {
+   "ref": "transports/securite-routiere",
+   "position": "Limiter la répression des excès de vitesse par radars mobiles à l'accidentologie, supprimer les limitations sur les tronçons non accidentogènes et limiter le contrôle technique aux points essentiels."
+  },
+  {
+   "ref": "transports/motorisations-alternatives",
+   "position": "Plan d'électrification des derniers usages fossiles et des motrices diesel."
+  },
+  {
+   "ref": "transports/organisation-ferroviaire",
+   "position": "Mettre fin à la concurrence dans le ferroviaire, avec un grand plan d'investissement dans les lignes secondaires."
+  },
+  {
+   "ref": "transports/poids-lourds",
+   "position": "Mettre en place une redevance poids lourds internationaux."
+  },
+  {
+   "ref": "transports/zfe",
+   "position": "Abolir les zones à faibles émissions."
+  },
+  {
+   "ref": "transports/permis",
+   "position": "Intégrer l'apprentissage du permis de conduire dans les critères du secondaire."
+  },
+  {
+   "ref": "transports/prix-billets-train",
+   "position": "Renforcer le pass rail."
+  },
+  {
+   "ref": "transports/mobilite-solidaire",
+   "position": "Créer un service public du transport de malades."
+  }
+ ]
+}

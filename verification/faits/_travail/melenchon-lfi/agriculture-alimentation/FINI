@@ -1,0 +1,14 @@
+Les trois éléments sont vérifiés et le validateur final ne signale aucune erreur. Les lignes sont dans `f01.jsonl` (trois éléments) et `f02.jsonl` (une omission).
+
+- **a060, déficit agricole : approximatif.** Le Sénat (rapport du 28 janvier 2026) donne un solde commercial agricole et agroalimentaire de -515 M€ de décembre 2024 à novembre 2025. Ce serait la première balance négative depuis 1978. Le solde dépend du périmètre et reste proche de zéro. Il mesure les échanges, pas la souveraineté sur la production, et je n'ai pas cherché de taux d'autosuffisance par filière. Les chiffres des Douanes que je cite ne viennent que de la presse.
+- **a097, forêt : approximatif.**
+  - **Hexagone :** « un tiers » est juste (32 % selon l'IGN).
+  - **Puits de carbone :** la baisse est confirmée.
+  - **Mortalité :** l'IGN 2024 parle d'un doublement en dix ans. Le chiffre de +125 % vient d'un article de presse qui cite l'IGN 2025, que je n'ai pas consulté directement.
+  - **Outre-mer :** je n'ai trouvé aucun taux d'ensemble de 85 %. Les taux vont de 38 % (Mayotte) à 97 % (Guyane).
+- **a229, emplois : approximatif.** « Des milliers d'emplois » est une prévision sans chiffre. L'étude CNRS/CIRED sur Afterres2050 (2015) donne environ 140 000 emplois nets, mais tous secteurs confondus. Elle ne montre pas de créations dans l'agriculture seule.
+- **Incohérences : une omission.** Le document de chiffrage d'ensemble ne contient aucune ligne sur l'agriculture, les paysans ou l'alimentation. Le coût de la relocalisation agricole n'apparaît donc pas dans le budget. Les totaux de a009 et a010 sont cohérents entre eux : 106,4 − 81,7 = 24,7 Md€.
+
+TERMINÉ 3 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/melenchon-lfi/agriculture-alimentation: 3/3 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

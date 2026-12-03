@@ -1,0 +1,13 @@
+Les 3 éléments sont vérifiés et le validateur final ne signale aucune erreur. Il reste une limite : je n'ai pas pu consulter de chiffre national officiel de fin 2025 pour les demandeurs de logement social.
+
+- **a070 (3 millions de demandeurs de logement social) : approximatif.** L'USH, relayée par Maire-info en septembre 2025, donne plus de 2,87 millions de personnes en attente. Le chiffre de 3 millions arrondit donc à la hausse. Je n'ai eu accès qu'à une source de presse relayant l'USH, car les pages ministérielles du SNE (le fichier national des demandes) étaient inaccessibles. Le candidat parle aussi de « familles et foyers », alors que la source parle de « personnes ».
+- **a071 (parc de logements insuffisant et inadapté) : approximatif.** La taille moyenne des ménages est de 2,14 personnes en 2023 selon l'Insee, en baisse, ce qui confirme cette partie. Pour le reste, l'Insee compte 3,0 millions de logements vacants (7,7 % du parc) au 1er janvier 2025, ce qui nuance l'idée d'un manque global. Je n'ai pas chiffré « pas isolée », « pas au bon endroit » ni « pas de la bonne taille ».
+- **c014 (conversion des aides à la pierre) : invérifiable.** Le texte ne donne aucun montant. Même l'ordre de grandeur est impossible à établir, et je n'ai trouvé aucun document officiel confirmant un montant pour ces aides.
+
+J'ai ajouté deux lignes dans `f02.jsonl` :
+- **Incohérence :** les propositions 107 et 109 partent des mêmes aides à la pierre, pour 100 000 logements sociaux par an d'un côté et pour des bailleurs privés de l'autre. Le texte ne dit pas quelle part va à chacun.
+- **Omission :** les autres mesures du chapitre (statut du bailleur privé, Banque publique du logement, Garantie Locative Universelle) n'ont aucun chiffrage.
+
+TERMINÉ 3 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste/logement: 3/3 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

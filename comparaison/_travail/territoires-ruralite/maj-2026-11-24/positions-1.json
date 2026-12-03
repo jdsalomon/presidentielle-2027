@@ -1,0 +1,531 @@
+{
+ "positions": [
+  {
+   "sujet": "echelons",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Nouvelle loi de décentralisation",
+   "position": "Refonder la territorialité de la République : clarifier qui fait quoi et confier aux territoires une part significative des décisions qui les concernent.",
+   "mesures": [
+    "cazeneuve-la-convention-051"
+   ]
+  },
+  {
+   "sujet": "echelons",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Régions pour l'aménagement, départements pour l'intégration",
+   "position": "Confier l'aménagement du territoire et les permis d'installation d'activités aux régions, appuyées par une DATAR régionale, et décentraliser la politique d'intégration au niveau des départements.",
+   "mesures": [
+    "villepin-la-france-humaniste-089",
+    "villepin-la-france-humaniste-061"
+   ]
+  },
+  {
+   "sujet": "maires",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Concertation des maires sur les réformes",
+   "position": "Créer un Conseil des communes mensuel avec l'Élysée et une Assemblée générale annuelle des Maires consultée sur les enjeux législatifs et budgétaires. Passer d'un contrôle ex ante à une responsabilité ex post pour l'action des maires, ouvrir le corps préfectoral aux élus locaux et rendre obligatoire un Contrat local de sécurité sous la responsabilité conjointe du maire et du préfet.",
+   "mesures": [
+    "villepin-la-france-humaniste-088",
+    "villepin-la-france-humaniste-087",
+    "villepin-la-france-humaniste-078"
+   ]
+  },
+  {
+   "sujet": "fiscalite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Taxe sur le foncier nu affectée aux collectivités",
+   "position": "Réformer la taxe foncière en taxe sur le foncier nu, entièrement affectée aux collectivités avec capacité de modulation des taux, et avec une péréquation forte entre communes.",
+   "mesures": [
+    "villepin-la-france-humaniste-085",
+    "villepin-la-france-humaniste-120"
+   ]
+  },
+  {
+   "sujet": "etat",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "DATAR du climat auprès du Premier ministre",
+   "position": "Créer une DATAR du climat rattachée au Premier ministre, chargée de cartographier les vulnérabilités de chaque région et d'ordonner dans la durée l'effort public, coordonné avec l'investissement privé.",
+   "mesures": [
+    "cazeneuve-la-convention-082"
+   ]
+  },
+  {
+   "sujet": "etat",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Sous-préfectures et DDE renforcées, DATAR régionales",
+   "position": "Doter chaque commune d'un « sous-préfet aux champs », recréer les DDE, valoriser les sous-préfectures avec budgets pluriannuels et délégués territoriaux, et créer des DATAR régionales. Ouvrir le corps préfectoral aux élus locaux et nommer des préfets de massifs dans le cadre d'un Plan Montagne 2050.",
+   "mesures": [
+    "villepin-la-france-humaniste-086",
+    "villepin-la-france-humaniste-087",
+    "villepin-la-france-humaniste-318",
+    "villepin-la-france-humaniste-323",
+    "villepin-la-france-humaniste-327"
+   ]
+  },
+  {
+   "sujet": "sp",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Maisons du lien et sous-préfecture de proximité",
+   "position": "Mettre un délégué déconcentré (« sous-préfet aux champs ») au service de chaque commune et valoriser la sous-préfecture comme bouquet de services. Créer des Maisons du lien, des arts, des sciences et du sport par bassin de vie, pour des services publics et citoyens essentiels dans un rayon de vingt minutes.",
+   "mesures": [
+    "villepin-la-france-humaniste-086",
+    "villepin-la-france-humaniste-190",
+    "villepin-la-france-humaniste-271",
+    "villepin-la-france-humaniste-323",
+    "villepin-la-france-humaniste-324"
+   ]
+  },
+  {
+   "sujet": "medecins",
+   "candidat": "collovati-le-peuple-francais",
+   "valeur": "Études financées contre engagement territorial",
+   "position": "Établir pour les médecins diplômés un classement permettant de choisir son lieu d'exercice selon les places disponibles, notamment dans les déserts médicaux, sous peine de rembourser la totalité de la scolarité.",
+   "mesures": [
+    "collovati-le-peuple-francais-139"
+   ]
+  },
+  {
+   "sujet": "medecins",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Maillage de structures de soins et numérique",
+   "position": "Garantir un accès rapide à un professionnel de santé par un maillage renforcé de structures (maisons de santé pluriprofessionnelles, équipes mobiles) et le recours accru à la téléconsultation, la téléexpertise et l'IA.",
+   "mesures": [
+    "villepin-la-france-humaniste-136"
+   ]
+  },
+  {
+   "sujet": "soins",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Maisons de santé, numérique et hôpital territorial",
+   "position": "Renforcer le maillage de maisons de santé pluriprofessionnelles et d'équipes mobiles avec les nouvelles technologies, déconcentrer au niveau régional les financements hospitaliers et redonner à l'hôpital public son rôle de bouclier sanitaire territorial.",
+   "mesures": [
+    "villepin-la-france-humaniste-136",
+    "villepin-la-france-humaniste-146",
+    "villepin-la-france-humaniste-228"
+   ]
+  },
+  {
+   "sujet": "ecoles",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Rénovation écologique des écoles",
+   "position": "Plan École-Climat-Solidarité sur dix ans pour des établissements rénovés, écologiques et modernes, avec cours désimperméabilisées et plantées, érigé en grands travaux de la prochaine majorité.",
+   "mesures": [
+    "cazeneuve-la-convention-079",
+    "cazeneuve-la-convention-081"
+   ]
+  },
+  {
+   "sujet": "ecoles",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Artistes résidents et reconversion rurale",
+   "position": "S'appuyer sur 5 000 artistes résidents dans des établissements scolaires, prioritairement en zones rurales et quartiers prioritaires, et créer dans les établissements des aires métropolitaines des filières de préparation à la reconversion dans le monde rural et agricole.",
+   "mesures": [
+    "villepin-la-france-humaniste-269",
+    "villepin-la-france-humaniste-301"
+   ]
+  },
+  {
+   "sujet": "carte-scolaire",
+   "candidat": "attal-renaissance",
+   "valeur": "Fermer les 100 collèges les plus en difficulté",
+   "position": "Fermer les 100 collèges concentrant le plus de difficultés scolaires et sociales, leurs élèves étant accueillis ailleurs pour la mixité sociale et la réussite scolaire.",
+   "mesures": [
+    "attal-renaissance-206"
+   ]
+  },
+  {
+   "sujet": "carte-scolaire",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Moyens selon l'indice de position sociale",
+   "position": "Personnaliser les moyens de l'enseignement prioritaire selon les Indices de Position Sociale des élèves plutôt que des zonages rigides, avec des classes plus petites là où la priorité sociale est la plus forte.",
+   "mesures": [
+    "villepin-la-france-humaniste-263"
+   ]
+  },
+  {
+   "sujet": "sup",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Territoires productifs avec écoles de métiers",
+   "position": "Développer des territoires productifs : écoles de métiers, centres de recherche appliquée et zones d'activité décarbonées et connectées, dans les villes moyennes, régions ouvrières sinistrées et campagnes.",
+   "mesures": [
+    "cazeneuve-la-convention-068"
+   ]
+  },
+  {
+   "sujet": "rail",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Desserte universelle à prix unique",
+   "position": "Encadrer une obligation de desserte quotidienne régulière à prix unique par kilomètre entre préfectures et sous-préfectures, capitales régionales et préfectures, et Paris et métropoles, avec une liaison par heure. Déployer une stratégie « Grands réseaux » avec l'Union européenne pour moderniser les principales infrastructures.",
+   "mesures": [
+    "villepin-la-france-humaniste-125",
+    "villepin-la-france-humaniste-319"
+   ]
+  },
+  {
+   "sujet": "mobilite",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Transports collectifs dans les territoires dépourvus",
+   "position": "Développer les transports collectifs dans les territoires qui en manquent.",
+   "mesures": [
+    "cazeneuve-la-convention-076"
+   ]
+  },
+  {
+   "sujet": "mobilite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Cartes-mobilité et voitures communales rurales",
+   "position": "Distribuer par les maires des communes de moins de 3 500 habitants des cartes-mobilité de 100 euros sur critères de ressources, lancer des appels à projets de voitures communales électriques et de taxis collectifs en ruralité, et instaurer une desserte universelle à prix unique avec une liaison par heure. Imposer un volet « mouvement » dans les SCoT et PLU.",
+   "mesures": [
+    "villepin-la-france-humaniste-124",
+    "villepin-la-france-humaniste-127",
+    "villepin-la-france-humaniste-125",
+    "villepin-la-france-humaniste-321"
+   ]
+  },
+  {
+   "sujet": "zan",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Marché intercommunal des droits à artificialiser",
+   "position": "Mettre en œuvre le ZAN en créant un marché intercommunal des droits à artificialiser, avec transfert de droits dans une commune contre renaturalisation dans une autre.",
+   "mesures": [
+    "villepin-la-france-humaniste-292"
+   ]
+  },
+  {
+   "sujet": "sru",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "100 000 logements sociaux par an",
+   "position": "Planifier avec régions et communes, sur le quinquennat, 500 000 logements par an dont 100 000 logements sociaux, en favorisant la densification en zones tendues et en réorientant les aides à la pierre.",
+   "mesures": [
+    "villepin-la-france-humaniste-118"
+   ]
+  },
+  {
+   "sujet": "logement",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "500 000 logements par an, densification",
+   "position": "Produire 500 000 logements par an dont 100 000 sociaux sur le quinquennat, avec densification du bâti. Réformer la taxe foncière en taxe sur le foncier nu, et imposer des espaces communs ouverts et gratuits dans le renouvellement urbain et le logement aidé.",
+   "mesures": [
+    "villepin-la-france-humaniste-118",
+    "villepin-la-france-humaniste-120",
+    "villepin-la-france-humaniste-322"
+   ]
+  },
+  {
+   "sujet": "anru",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Espaces communs dans le renouvellement urbain",
+   "position": "Imposer que les opérations de renouvellement urbain et les programmes de logement aidé prévoient des espaces communs ouverts, accessibles et gratuits (salle partagée, jardin, local associatif), avec un cadre simplifié pour l'habitat partagé.",
+   "mesures": [
+    "villepin-la-france-humaniste-322"
+   ]
+  },
+  {
+   "sujet": "ville",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Doubler les médiateurs sociaux",
+   "position": "Donner aux communes les crédits pour doubler le nombre de médiateurs sociaux dans les quartiers prioritaires, avec recrutement et formation continue renforcée des éducateurs spécialisés.",
+   "mesures": [
+    "villepin-la-france-humaniste-081"
+   ]
+  },
+  {
+   "sujet": "securite",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Police de proximité",
+   "position": "Mettre en place une police de proximité dotée d'effectifs dédiés et formés.",
+   "mesures": [
+    "cazeneuve-la-convention-019"
+   ]
+  },
+  {
+   "sujet": "securite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Polices municipales renforcées par contrats locaux",
+   "position": "Renforcer les polices municipales par des contrats locaux pluriannuels État-collectivités, avec de nouvelles compétences de police judiciaire si les maires le souhaitent, et rendre obligatoire un Contrat local de sécurité. Créer environ 75 brigades spécialisées (1 000 fonctionnaires) contre le narcotrafic.",
+   "mesures": [
+    "villepin-la-france-humaniste-040",
+    "villepin-la-france-humaniste-078",
+    "villepin-la-france-humaniste-071"
+   ]
+  },
+  {
+   "sujet": "justice",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Rapprocher la justice des citoyens",
+   "position": "Rapprocher la justice des citoyens, confrontés à des délais inacceptables et à un accès difficile.",
+   "mesures": [
+    "cazeneuve-la-convention-046"
+   ]
+  },
+  {
+   "sujet": "justice",
+   "candidat": "attal-renaissance",
+   "valeur": "Prisons par loi d'exception, incitations aux communes",
+   "position": "Construire de nouvelles places de prison par une loi d'exception avec opération d'intérêt national, et accorder des incitations renforcées aux communes qui accueillent une prison.",
+   "mesures": [
+    "attal-renaissance-217",
+    "attal-renaissance-218"
+   ]
+  },
+  {
+   "sujet": "justice",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Audiences délocalisées contre le narcotrafic",
+   "position": "Créer des dispositifs policiers et judiciaires spéciaux pour les territoires touchés par le narcotrafic : environ 75 brigades (1 000 fonctionnaires) et audiences délocalisées de comparution immédiate.",
+   "mesures": [
+    "villepin-la-france-humaniste-071"
+   ]
+  },
+  {
+   "sujet": "commerce",
+   "candidat": "philippe-horizons",
+   "valeur": "Centres-villes et centres-bourgs accessibles",
+   "position": "Rendre accessibles les centres-villes et centres-bourgs avec le soutien des collectivités, chaque bassin de vie décidant d'un plan d'action (cheminements, transports, commerces, santé, services publics, logement).",
+   "mesures": [
+    "philippe-horizons-262"
+   ]
+  },
+  {
+   "sujet": "commerce",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Plan 10 000 cafés des territoires",
+   "position": "Politique des cafés ruraux : dotations communales multiservices dans les communes de moins de 3 500 habitants, plan 10 000 cafés des territoires et plus de 1 000 nouveaux cafés sur cinq ans, avec la foncière publique.",
+   "mesures": [
+    "villepin-la-france-humaniste-209"
+   ]
+  },
+  {
+   "sujet": "industrie",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Territoires productifs et financements innovants",
+   "position": "Développer des territoires productifs (écoles de métiers, recherche appliquée, zones d'activité décarbonées) et créer des financements innovants associant les collectivités pour la reconquête industrielle.",
+   "mesures": [
+    "cazeneuve-la-convention-068",
+    "cazeneuve-la-convention-069"
+   ]
+  },
+  {
+   "sujet": "industrie",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Foncières publiques régionales et Fonds France",
+   "position": "Créer des foncières publiques régionales de 10 milliards d'euros pour acheter des terrains industriels pré-autorisés en bail emphytéotique, orienter le Fonds France vers la réindustrialisation et créer des contrats territoriaux par les compétences dans 100 territoires pilotes.",
+   "mesures": [
+    "villepin-la-france-humaniste-303",
+    "villepin-la-france-humaniste-304",
+    "villepin-la-france-humaniste-305"
+   ]
+  },
+  {
+   "sujet": "entreprises",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Territoires productifs et financements innovants",
+   "position": "Développer des territoires productifs (écoles de métiers, recherche appliquée, zones d'activité décarbonées) et créer des financements innovants associant les collectivités pour la reconquête industrielle.",
+   "mesures": [
+    "cazeneuve-la-convention-068",
+    "cazeneuve-la-convention-069"
+   ]
+  },
+  {
+   "sujet": "entreprises",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Fonds France, foncières régionales et contrats territoriaux",
+   "position": "Créer des foncières publiques régionales (10 milliards d'euros), orienter le Fonds France vers la réindustrialisation avec des antennes régionales, et créer des contrats territoriaux dans 100 territoires pilotes. Créer des dotations pour les acteurs de la transition et promouvoir la responsabilité territoriale des entreprises.",
+   "mesures": [
+    "villepin-la-france-humaniste-303",
+    "villepin-la-france-humaniste-304",
+    "villepin-la-france-humaniste-305",
+    "villepin-la-france-humaniste-300",
+    "villepin-la-france-humaniste-311"
+   ]
+  },
+  {
+   "sujet": "agri",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Statut d'exploitations familiales",
+   "position": "Créer un statut d'exploitations familiales pour maintenir 400 000 exploitations à la fin du quinquennat, avec services environnementaux rémunérés, foncière publique, avantages successoraux, circuit court en commande publique et revenu minimum annuel. Créer des filières de reconversion vers le monde rural et agricole dans les établissements métropolitains.",
+   "mesures": [
+    "villepin-la-france-humaniste-294",
+    "villepin-la-france-humaniste-301"
+   ]
+  },
+  {
+   "sujet": "enr",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Versement territorial aux riverains des grands équipements",
+   "position": "Créer un versement territorial rémunérant les résidents des communes d'accueil des grands équipements (énergie, calcul) par une baisse de facture ou des services gratuits.",
+   "mesures": [
+    "villepin-la-france-humaniste-325"
+   ]
+  },
+  {
+   "sujet": "climat",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Désimperméabiliser et créer des îlots de fraîcheur",
+   "position": "Plan École-Climat-Solidarité sur dix ans (cours désimperméabilisées en îlots de fraîcheur ouverts au quartier), grands travaux de la majorité, et DATAR du climat auprès du Premier ministre cartographiant les vulnérabilités de chaque région.",
+   "mesures": [
+    "cazeneuve-la-convention-079",
+    "cazeneuve-la-convention-081",
+    "cazeneuve-la-convention-082"
+   ]
+  },
+  {
+   "sujet": "climat",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Sanctuaires de fraîcheur et contrats d'adaptation",
+   "position": "Plan de sanctuaires de fraîcheur et de calme à moins de 20 minutes dans un Contrat d'adaptation territoriale, contrats État-grandes villes de résilience (végétalisation, réseaux de froid), dotations aux acteurs de la transition, intégration des associations aux plans communaux de sauvegarde et concertation d'un Plan Littoral 2050.",
+   "mesures": [
+    "villepin-la-france-humaniste-288",
+    "villepin-la-france-humaniste-320",
+    "villepin-la-france-humaniste-300",
+    "villepin-la-france-humaniste-201",
+    "villepin-la-france-humaniste-326"
+   ]
+  },
+  {
+   "sujet": "amenagement",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "DATAR du climat et réaménagement écologique",
+   "position": "Faire du plan École-Climat-Solidarité la composante centrale d'un vaste plan de réaménagement écologique des territoires et créer une DATAR du climat auprès du Premier ministre.",
+   "mesures": [
+    "cazeneuve-la-convention-081",
+    "cazeneuve-la-convention-082"
+   ]
+  },
+  {
+   "sujet": "amenagement",
+   "candidat": "philippe-horizons",
+   "valeur": "Centres-villes et centres-bourgs accessibles",
+   "position": "Rendre accessibles les centres-villes et centres-bourgs avec le soutien des collectivités, chaque bassin de vie décidant d'un plan d'action (cheminements, transports, commerces, santé, services publics, logement).",
+   "mesures": [
+    "philippe-horizons-262"
+   ]
+  },
+  {
+   "sujet": "amenagement",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Régions et DATAR régionales, projets de territoire 2040",
+   "position": "Confier l'aménagement aux régions avec DATAR régionales et DDE, et projets de territoire à l'horizon 2040. Créer des jumelages urbain-rural, une stratégie « Grands réseaux » avec l'UE, un versement territorial pour les grands équipements et un plan montagne 2050 avec préfets de massifs.",
+   "mesures": [
+    "villepin-la-france-humaniste-089",
+    "villepin-la-france-humaniste-318",
+    "villepin-la-france-humaniste-090",
+    "villepin-la-france-humaniste-319",
+    "villepin-la-france-humaniste-321",
+    "villepin-la-france-humaniste-325",
+    "villepin-la-france-humaniste-327"
+   ]
+  },
+  {
+   "sujet": "asso",
+   "candidat": "cazeneuve-la-convention",
+   "valeur": "Confiance aux associations de la vie locale",
+   "position": "Refonder la territorialité de la République en faisant confiance aux territoires, aux citoyens et aux associations qui font la vie locale.",
+   "mesures": [
+    "cazeneuve-la-convention-051"
+   ]
+  },
+  {
+   "sujet": "asso",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Maisons du lien dans chaque bassin de vie",
+   "position": "Créer des Maisons du lien par bassin de vie (aide à la parentalité, Réserve citoyenne, associations de solidarité), des Maisons des arts, sciences et sport, un plan 10 000 cafés des territoires, l'entraide de quartier et l'articulation des associations dans les plans de résilience.",
+   "mesures": [
+    "villepin-la-france-humaniste-190",
+    "villepin-la-france-humaniste-171",
+    "villepin-la-france-humaniste-271",
+    "villepin-la-france-humaniste-209",
+    "villepin-la-france-humaniste-221",
+    "villepin-la-france-humaniste-201"
+   ]
+  },
+  {
+   "sujet": "culture",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Maisons des Arts et artistes résidents",
+   "position": "Créer des Maisons des Arts dans chaque bassin de vie pour la diffusion artistique et l'accès à la culture, et s'appuyer sur 5 000 artistes résidents dans les établissements scolaires, prioritairement ruraux et en quartiers prioritaires.",
+   "mesures": [
+    "villepin-la-france-humaniste-316",
+    "villepin-la-france-humaniste-271",
+    "villepin-la-france-humaniste-269"
+   ]
+  },
+  {
+   "sujet": "social",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Équipes territoriales contre la pauvreté",
+   "position": "Créer des équipes territoriales de mission pour la lutte contre la pauvreté, dans le cadre de l'action communale et départementale, autour d'un pilotage unique.",
+   "mesures": [
+    "villepin-la-france-humaniste-151"
+   ]
+  },
+  {
+   "sujet": "autonomie",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Service public territorial de la petite enfance et entraide",
+   "position": "Formaliser un service public territorial de la petite enfance avec planification des places et revalorisation des assistantes maternelles, aide à la parentalité dans chaque Maison du Lien, entraide de quartier contre la solitude et intégration des associations aux plans de résilience.",
+   "mesures": [
+    "villepin-la-france-humaniste-162",
+    "villepin-la-france-humaniste-171",
+    "villepin-la-france-humaniste-201",
+    "villepin-la-france-humaniste-221"
+   ]
+  },
+  {
+   "sujet": "sport",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Maisons des sports par bassin de vie",
+   "position": "Créer des Maisons des sports dans chaque bassin de vie, fédérant les clubs, mutualisant équipements et ressources, avec un directeur des sports et une articulation avec les établissements scolaires.",
+   "mesures": [
+    "villepin-la-france-humaniste-207",
+    "villepin-la-france-humaniste-271"
+   ]
+  },
+  {
+   "sujet": "tourisme",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Plans Littoral 2050 et Montagne 2050",
+   "position": "Lancer la concertation d'un Plan Littoral 2050 (trait de côte, assurances, infrastructures touristiques) et un plan d'aménagement économique des territoires montagnards (Plan Montagne 2050) avec préfets de massifs.",
+   "mesures": [
+    "villepin-la-france-humaniste-326",
+    "villepin-la-france-humaniste-327"
+   ]
+  },
+  {
+   "sujet": "illegal",
+   "candidat": "attal-renaissance",
+   "valeur": "Sanctions et expulsion rapide des occupations illégales",
+   "position": "Multiplier les amendes forfaitaires délictuelles, créer un délit de maintien illicite avec expulsion ordonnée par le préfet, imposer au juge de statuer sous 48 heures et facturer toute occupation au minimum au tarif des campings environnants. Exiger un dossier administratif, un responsable par convoi et un registre national des groupes de plus de 20 caravanes.",
+   "mesures": [
+    "attal-renaissance-042",
+    "attal-renaissance-043",
+    "attal-renaissance-044",
+    "attal-renaissance-085",
+    "attal-renaissance-086",
+    "attal-renaissance-091",
+    "attal-renaissance-105",
+    "attal-renaissance-220"
+   ]
+  },
+  {
+   "sujet": "accessibilite",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Accessibilité des bâtiments publics d'ici 2035",
+   "position": "Garantir l'accessibilité des services publics essentiels d'ici 2029 et de tous les bâtiments publics d'ici 2035, intégrer la mobilité des personnes handicapées dans l'aménagement, les transports et la commande publique, et rendre tous les équipements publics accessibles d'ici 2032 (plan sportif).",
+   "mesures": [
+    "villepin-la-france-humaniste-159",
+    "villepin-la-france-humaniste-205"
+   ]
+  },
+  {
+   "sujet": "integration",
+   "candidat": "villepin-la-france-humaniste",
+   "valeur": "Intégration décentralisée aux départements et communes",
+   "position": "Décentraliser la politique d'intégration au niveau des départements, en renforçant l'apprentissage du français et en s'appuyant sur les Maisons du lien, et construire l'intégration dans les communes.",
+   "mesures": [
+    "villepin-la-france-humaniste-061",
+    "villepin-la-france-humaniste-224"
+   ]
+  }
+ ]
+}

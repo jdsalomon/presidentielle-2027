@@ -1,0 +1,65 @@
+{
+ "unite": "attal-renaissance/travail-salaires",
+ "a_examiner": [
+  {
+   "ref": "travail-salaires/emplois",
+   "position": "Créer un statut Auto-TPE pour faciliter l'embauche du premier salarié dans les plus petites structures."
+  },
+  {
+   "ref": "travail-salaires/apprentissage-jeunes",
+   "position": "Valoriser les métiers manuels, techniques et industriels."
+  },
+  {
+   "ref": "travail-salaires/cotisations",
+   "position": "Droit au brut : +250 € nets par mois au salaire médian par suppression de cotisations dès début 2027, financé par des économies sur l'assurance chômage et les indemnités journalières."
+  },
+  {
+   "ref": "travail-salaires/formation",
+   "position": "Former 20 millions de salariés à l'IA d'ici 2030 ; plan de formation pour une filière géoénergie."
+  },
+  {
+   "ref": "travail-salaires/hausse-salaires",
+   "position": "« Droit au brut » : +250 € nets par mois au salaire médian par suppression de cotisations dès début 2027, sans coût pour l'employeur, financé par des économies sur l'assurance chômage et les indemnités journalières ; investir dans la productivité ; aide carburant sans charges ni impôts."
+  },
+  {
+   "ref": "travail-salaires/duree",
+   "position": "Promouvoir la semaine en quatre jours là où c'est possible, en maintenant le nombre d'heures mensuelles."
+  },
+  {
+   "ref": "travail-salaires/code-travail",
+   "position": "Remplacer le Code du travail (11 000 articles) par une Constitution du travail d'une cinquantaine de pages posant les grands principes ; le reste se négocie en branches et entreprises."
+  },
+  {
+   "ref": "travail-salaires/sante-securite",
+   "position": "Garantir dans tous les espaces de travail des mesures concrètes rendant la journée vivable en cas de fortes chaleurs, plutôt qu'un congé climatique financé par la Sécurité sociale."
+  },
+  {
+   "ref": "travail-salaires/chomage",
+   "position": "Reprendre dès le début du mandat la réforme de l'assurance chômage : 5 Md€ d'économies, au moins 100 000 emplois, économies affectées à la baisse des cotisations."
+  },
+  {
+   "ref": "travail-salaires/immigration",
+   "position": "Quotas migratoires limitatifs votés tous les deux ans par le Parlement, par métier, origine et nationalité, après identification des besoins avec les partenaires sociaux."
+  },
+  {
+   "ref": "travail-salaires/penibilite-retraite",
+   "position": "Remplacer l'âge légal de départ à la retraite par la durée de cotisation."
+  },
+  {
+   "ref": "travail-salaires/numerique-ia",
+   "position": "Former tous les Français à l'IA, du primaire à la reconversion, et 20 millions de salariés d'ici 2030."
+  },
+  {
+   "ref": "travail-salaires/partage-valeur",
+   "position": "Étendre l'intéressement aux petites structures ; flécher obligatoirement 50 % de l'intéressement et de la participation vers des plans d'épargne retraite."
+  },
+  {
+   "ref": "travail-salaires/heures-sup",
+   "position": "Supprimer le plafond d'heures supplémentaires du Code du travail (220 h par an à défaut d'accord) et instaurer un droit au travail."
+  },
+  {
+   "ref": "travail-salaires/horaires",
+   "position": "Mieux adapter les horaires entre employeur et salarié à la situation personnelle (garde alternée, proche dépendant), en maintenant les heures mensuelles."
+  }
+ ]
+}

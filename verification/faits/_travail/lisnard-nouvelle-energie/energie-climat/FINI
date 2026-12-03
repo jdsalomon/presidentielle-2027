@@ -1,0 +1,16 @@
+Les 7 éléments sont vérifiés et le validateur final donne zéro erreur. Les lignes sont dans `f01.jsonl` (7 éléments) et `f02.jsonl` (1 omission).
+
+Verdicts :
+- **a051 (−60 TWh depuis 2005)** : invérifiable. RTE donne 446,1 TWh bruts en 2025, mais aucune source officielle consultée ne publie la valeur de 2005. Un tableau non officiel (Wikipédia, d'après RTE) donne 483 TWh en 2005, soit environ −37 TWh, à confirmer.
+- **a090 (plus de 90 % d'électricité décarbonée)** : exact. RTE indique 95,2 % en 2025.
+- **a147 (panneaux solaires, près d'un an de démarches)** : invérifiable, c'est un témoignage individuel sans nom ni date.
+- **a218 (renouvelables dérogatoires aux prix du marché et à l'urbanisme)** : approximatif. Le soutien hors prix de marché existe : la Cour des comptes le chiffre à 26,3 Md€ cumulés sur 2016-2024 et 7,3 Md€ en 2025 (prévisionnel). La dérogation de 2023 porte surtout sur les espèces protégées, pas sur le code de l'urbanisme. Je n'ai pas pu ouvrir le PDF de la Cour des comptes, donc l'extrait vient d'un cabinet d'avocats (Simon Associés) qui le résume.
+- **a219 (initiatives pollueur-payeur dans de nombreux pays)** : approximatif. La Banque mondiale recense 80 instruments de tarification du carbone, mais « pertinence » reste un jugement non étayé.
+- **a222 (4e du classement MIT)** : approximatif. Le rang est exact, mais il vient de l'édition 2021 du Green Future Index (76 pays), un indice composite dont la méthodologie est critiquée. La France y est 62e en transition énergétique.
+- **c013 (réinvestir les économies dans le nucléaire)** : approximatif. Le candidat ne donne aucun montant. Les contrats déjà signés engagent l'État (87 Md€ estimés fin 2024), donc les économies porteraient surtout sur les projets futurs.
+
+L'omission relevée : les nouvelles technologies nucléaires ne sont pas chiffrées. Les 200 Md€ d'économies annoncés (a252) n'ont pas de détail, donc on ne sait pas si les économies sur les renouvelables y sont comptées.
+
+TERMINÉ 7 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/lisnard-nouvelle-energie/energie-climat: 7/7 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

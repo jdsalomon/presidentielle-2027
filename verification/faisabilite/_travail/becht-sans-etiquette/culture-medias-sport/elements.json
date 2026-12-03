@@ -1,0 +1,133 @@
+{
+ "unite": "becht-sans-etiquette/culture-medias-sport",
+ "a_examiner": [
+  {
+   "ref": "culture-medias-sport/fin-culture",
+   "position": "Encourager la création par les ateliers et résidences d'artistes et les achats publics d'œuvres."
+  },
+  {
+   "ref": "culture-medias-sport/edu-artistique",
+   "position": "Créer un CAPES d'histoire de l'art, soutenir écoles de musique, danse et conservatoires avec bourses, et développer des classes préparatoires avec bourses aux concours artistiques."
+  },
+  {
+   "ref": "culture-medias-sport/sport-ecole",
+   "position": "Semaine de cinq jours, classe finissant à 15 heures, quatre après-midis par semaine d'une heure et demie de sport en clubs scolaires."
+  },
+  {
+   "ref": "culture-medias-sport/patrimoine",
+   "position": "Mener une grande politique de rénovation et de sécurisation des musées."
+  },
+  {
+   "ref": "culture-medias-sport/aides-presse",
+   "position": "Prolonger le fonds d'urgence pour la presse et accompagner la transformation numérique des rédactions."
+  },
+  {
+   "ref": "culture-medias-sport/audiovisuel-financement",
+   "position": "Renforcer l'audiovisuel public pour alimenter une grande plateforme francophone de streaming, sans fusion, sous le regard de l'Arcom et d'une mission parlementaire."
+  },
+  {
+   "ref": "culture-medias-sport/arcom",
+   "position": "Permettre à l'ARCOM de solliciter des médias un meilleur équilibre entre bonnes et mauvaises nouvelles."
+  },
+  {
+   "ref": "culture-medias-sport/ecole-culture-histoire",
+   "position": "Réinvestir dans l'enseignement de l'orthographe tout au long de la scolarité."
+  },
+  {
+   "ref": "culture-medias-sport/cinema-streaming-musique",
+   "position": "Protéger le cinéma français et soutenir ses talents et sa diversité."
+  },
+  {
+   "ref": "culture-medias-sport/concentration-medias",
+   "position": "Prévenir les concentrations dans les médias."
+  },
+  {
+   "ref": "culture-medias-sport/orientation-culturelle",
+   "position": "Valoriser de nouvelles stars porte-étendards de la culture française et favoriser les arts nouveaux comme le digital art."
+  },
+  {
+   "ref": "culture-medias-sport/territoires-culture",
+   "position": "Plan de 10 Md€ sur 5 ans (100 M€ par département) incluant la culture, renforcement des centres socioculturels et Louvre et Orsay itinérants faisant circuler les œuvres des réserves."
+  },
+  {
+   "ref": "culture-medias-sport/ia-droit-auteur",
+   "position": "Obliger les plateformes à rémunérer les contenus en renforçant le droit d'auteur, y compris face à l'IA."
+  },
+  {
+   "ref": "culture-medias-sport/francophonie",
+   "position": "Assurer la promotion de la langue française à l'étranger, particulièrement dans les pays francophones."
+  },
+  {
+   "ref": "culture-medias-sport/equipements-sportifs",
+   "position": "Dotation de 500 M€ par an sur 5 ans à la rénovation des équipements sportifs, et rattrapage en outre-mer."
+  },
+  {
+   "ref": "culture-medias-sport/sport-sante",
+   "position": "Reconnaître l'activité sportive comme thérapeutique à part entière."
+  },
+  {
+   "ref": "culture-medias-sport/vie-associative",
+   "position": "Créer un Ordre national de l'Engagement civil récompensant le bénévolat."
+  },
+  {
+   "ref": "culture-medias-sport/tourisme",
+   "position": "Monter en gamme l'hôtellerie ultramarine en valorisant patrimoine, gastronomie, agrotourisme et écotourisme."
+  },
+  {
+   "ref": "culture-medias-sport/animaux-loisirs",
+   "position": "Donner de nouveaux moyens aux parcs zoologiques pour accueillir les animaux sauvages issus des cirques."
+  },
+  {
+   "ref": "culture-medias-sport/grands-projets",
+   "position": "Charles de Gaulle en musée après retrait, musées numériques par casque 3D, ville nouvelle en 10 ans avec bibliothèque numérique et musée d'histoire de France, et Cité de la Vie dédiée à la Nature."
+  },
+  {
+   "ref": "culture-medias-sport/diplo-culturelle",
+   "position": "Nouveaux vecteurs d'influence (jeu vidéo, animation), soutien aux librairies françaises à l'étranger, médias publics internationaux renforcés et statut de villes amies."
+  },
+  {
+   "ref": "culture-medias-sport/langue-francaise",
+   "position": "Nouvelle politique de valorisation du français pour que chaque personne vivant en France le maîtrise, et réinvestissement dans l'enseignement de l'orthographe."
+  },
+  {
+   "ref": "culture-medias-sport/langues-regionales",
+   "position": "Garantir le maintien et l'enseignement des langues régionales sur le territoire."
+  },
+  {
+   "ref": "culture-medias-sport/fetes-distinctions",
+   "position": "Multiplier les décorations des anciens combattants, créer un Ordre national de l'Engagement civil, une fête nationale des arts de la scène et une fête du livre jeunesse."
+  },
+  {
+   "ref": "culture-medias-sport/desinformation",
+   "position": "Créer une agence de vérification de l'information indépendante, financée par un euro par an et par abonné, contrôlée par un conseil de citoyens tirés au sort."
+  },
+  {
+   "ref": "culture-medias-sport/livre",
+   "position": "Maintenir le prix unique du livre et l'étendre au numérique, créer une fête nationale du livre jeunesse et soutenir les librairies françaises à l'étranger."
+  },
+  {
+   "ref": "culture-medias-sport/financement-sport-amateur",
+   "position": "Dotation de 200 M€ par an aux 170 000 clubs et 17 millions de licenciés via les Régions, conditionnée au respect de la laïcité."
+  },
+  {
+   "ref": "culture-medias-sport/sport-egalite",
+   "position": "Favoriser l'inclusion des personnes handicapées par le sport et le para-sport."
+  },
+  {
+   "ref": "culture-medias-sport/jeu-video",
+   "position": "Bâtir de nouveaux vecteurs d'influence culturelle comme le jeu vidéo (Ubisoft et un tissu de studios) et le film d'animation."
+  },
+  {
+   "ref": "culture-medias-sport/sport-grands-evenements",
+   "position": "Viser 45 médailles dont 15 en or aux Jeux de Los Angeles 2028 et le top 5 mondial dans la plupart des disciplines ; drapeau français dans chaque club."
+  },
+  {
+   "ref": "culture-medias-sport/egalite-culture",
+   "position": "Assurer une meilleure mise en valeur des œuvres artistiques créées par des femmes."
+  },
+  {
+   "ref": "culture-medias-sport/metiers-art",
+   "position": "Protéger les métiers d'art par la propriété intellectuelle et les indications géographiques, et valoriser les métiers d'art ultramarins haut de gamme."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+Les 8 éléments sont vérifiés et le validateur final donne zéro erreur. Les lignes sont dans `f01.jsonl`, et les deux incohérences dans `f02.jsonl`. Le validateur donne « 8/8 éléments vérifiés, 2 incohérences, 0 erreur ».
+
+| Réf. | Verdict | Point clé |
+|---|---|---|
+| a074 | invérifiable | Thèse causale (déshérence sociale, autorité). L'Insee ne relie le faible niveau de vie qu'au sentiment d'insécurité, pas à la délinquance. |
+| a075 | invérifiable | Prévision sans indicateur chiffré. |
+| a076 | trompeur | La Cour des comptes (2023) parle d'« échec de la police de proximité il y a 20 ans » et juge les résultats du dispositif actuel difficiles à évaluer. |
+| a077 | approximatif | +20 % sur environ 39 Md€ (PLF 2026) représente environ 7,8 Md€ par an. Le programme ne chiffre pas ce coût. |
+| a078 | approximatif | Le Sénat juge les contrôles aux frontières efficaces mais insuffisants. Rien n'établit l'effet d'une sortie de Schengen sur les « loups solitaires ». |
+| a079 | approximatif | Le Sénat (2020) documente l'influence financière de plusieurs États, mais pas une promotion systématique d'un islam radical. |
+| a080 | invérifiable | Jugement géopolitique, aucune source officielle ne le tranche. |
+| a081 | approximatif | Europol cite Gaza, l'Ukraine et la Syrie comme facteurs de la menace, mais pas les guerres auxquelles la France participe, ni comme « causes essentielles ». |
+
+**Les deux incohérences :**
+- **Omission (a077 et a001) :** la hausse de 20 % pour la police et la justice, soit environ 7,8 Md€ par an, n'apparaît pas dans les 27 Md€ d'économies annoncées.
+- **Incohérence (a075 et a001) :** le programme promet des services publics « dans tous les quartiers » tout en annonçant des économies « sans dégrader » ces services.
+
+**Limites :**
+- **Extraits Europol :** les PDF Europol n'étaient pas lisibles. Les extraits viennent donc d'eucrim, qui rend compte du rapport, et non du texte d'Europol.
+- **Sénat sur Schengen :** pour a078, l'extrait Sénat sur les 61 000 non-admissions date de 2017.
+- **Cour des comptes :** pour a076, je n'ai pas pu ouvrir le rapport complet. Je m'appuie sur la page de synthèse de la Cour.
+
+TERMINÉ 8 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/asselineau-upr/securite-justice: 8/8 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

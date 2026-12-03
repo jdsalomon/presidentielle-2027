@@ -1,0 +1,21 @@
+Les six mesures sont chiffrées dans `e01.jsonl`, et le validateur ne signale aucune erreur.
+
+Trois réserves sur les sources. Je n'ai pas pu ouvrir la page de la Cour des comptes (connexion refusée) : son extrait vient d'une recherche web, doublé d'un article de la Banque des Territoires que j'ai ouvert. La clé de 16,4 % pour la France vient d'un extrait de recherche web, car le PDF de l'Assemblée n'était pas lisible. Le coût de 220 M€ pour la réserve vient d'un site spécialisé (Opérationnels SLDS), pas d'une source officielle.
+
+| Mesure | Fourchette (Md€ par an) | Méthode | Confiance |
+|---|---|---|---|
+| 001 – Production industrielle de défense | 6,5 à 9,0 | Surmarches de l'actualisation de la loi de programmation militaire (LPM), d'après le Sénat | moyenne |
+| 002 – Drones, espace, IA | 1,0 à 1,5 | Calcul à partir de la répartition de ces 36 Md€ de l'actualisation de la LPM (drones, espace), soit 5,9 Md€ sur cinq ans | faible |
+| 003 – « Cyber sentinelle » | 0,2 à 0,6 | Calcul sur les effectifs de l'ANSSI (agence nationale de la sécurité des systèmes d'information), avec des hypothèses de brigades et de coût par agent | faible |
+| 004 – Réserve opérationnelle | 0,25 à 0,7 | Calcul : 220 M€ pour environ 45 000 réservistes, extrapolé à 105 000–200 000 | faible |
+| 005 – Fonds européen de 500 Md€ | 2,5 à 5,2 | Calcul : part française (16,4 %) du service de la dette commune, avec des hypothèses de taux (3 %) et de durée (30 ans) | faible |
+| 288 – Rite de passage à la majorité | 2,0 à 6,2 | Estimation de la Cour des comptes sur le service national universel (SNU) généralisé | faible |
+
+- **002** est un doublon de 001 : l'enveloppe de 001 l'inclut déjà, donc ne pas additionner.
+- **Hypothèses de l'auteur** : le coût par agent et la taille des brigades en 003, la cible de réservistes en 004, le taux et la durée en 005 ne viennent d'aucune source.
+- **005** : le coût est la quote-part française du remboursement, pas les 500 Md€. Si les 500 Md€ étaient des subventions remboursées sur 10 ans, elle monterait à environ 8 Md€ par an.
+- **288** : le programme ne précise ni la forme ni la durée du dispositif. J'ai retenu un dispositif de type SNU universel. Le haut de la fourchette inclut 6 Md€ d'investissement lissés sur 5 ans.
+
+TERMINÉ 6 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/glucksmann-place-publique-ps/defense: 6/6 mesures chiffrées, 0 erreur(s)

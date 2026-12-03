@@ -1,0 +1,27 @@
+TERMINÉ 247 mesures
+
+Le validateur donne 0 erreur et 0 avertissement sur les 8 fichiers (`p2/01.jsonl` à `p2/08.jsonl`, de `retailleau-les-republicains-001` à `-247`).
+
+**Répartition :**
+- **Livret logement :** 66 mesures (01 et 02).
+- **Livret IA :** 65 mesures (03 et 04).
+- **Livret école :** 82 mesures (05, 06 et 07).
+- **Manifeste et pages « mesures » :** 34 mesures (08).
+
+**Doublons fusionnés :**
+- Le ZAN apparaît dans le livret logement et dans la page « Mesure n° 74 ». Je l'ai gardé en une seule ligne (n° 015), avec les deux sources. La page ajoute une mesure distincte (n° 247) : sortir du ZAN les bâtiments agricoles et les terrains industriels.
+- Le seuil du référendum d'initiative partagée (RIP) apparaît dans le manifeste et dans la page « Mesure n° 12 ». Il tient en une seule ligne (n° 215), avec les trois sources.
+- « Pas d'IA avant le lycée » figure dans le livret IA et dans le livret école. Il tient en une seule ligne (n° 131), avec les deux sources.
+- Les mesures du calendrier référendaire du manifeste (p. 17) sont fusionnées avec les mesures de la « Charte républicaine » (p. 15) quand elles se recoupent. C'est le cas pour le droit du sol, l'expulsion des étrangers condamnés et les prestations sociales.
+
+**Points à relire :**
+- **Numéros officiels :** « Proposition N » dans les livrets, « N°12 » et « N°74 » pour les pages web. La mesure 015 porte « Proposition 3, N°74 ». Le validateur signale comme manquants les numéros 13 à 73, qui relèvent des autres parties. Aucun numéro présent dans mes fichiers ne manque.
+- **Mesures 105 et 164 :** ce sont des intentions plutôt que des actions précises. Je les ai tout de même extraites : « accompagner les territoires dans l'adoption des dispositifs IA » et « mettre l'IA au service des professeurs ».
+- **Mesure 129 :** la « loi d'exécution IA » n'a pas de numéro officiel dans le livret. Les mesures 130 (IA médicales) et 131 (humanités) non plus : elles viennent de la synthèse du livret IA, hors des propositions numérotées.
+- **Textes OCR :** plusieurs passages du livret logement et du livret IA étaient découpés mot par mot par l'OCR. J'ai choisi des citations sur des lignes intactes, et le validateur les retrouve toutes.
+
+Aucun passage illisible n'a nécessité d'ouvrir les PDF.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/4-droite/retailleau-les-republicains/p2: 247 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : ecole 68, logement 60, numerique-ia 24, securite-justice 13, finances-publiques-fiscalite 11, etat-services-publics 10, immigration 10, institutions-democratie 8, enseignement-superieur-recherche 7, travail-salaires 6, defense 6, egalite-droits-libertes 6, protection-sociale 5, famille-enfance 5, europe-international 4, energie-climat 1, entreprises-industrie 1, territoires-ruralite 1, sante 1
+   numéros officiels manquants : [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73]

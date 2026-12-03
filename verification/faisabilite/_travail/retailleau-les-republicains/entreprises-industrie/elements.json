@@ -1,0 +1,105 @@
+{
+ "unite": "retailleau-les-republicains/entreprises-industrie",
+ "a_examiner": [
+  {
+   "ref": "entreprises-industrie/reindustrialisation",
+   "position": "Fonds France Production de 600 M€ par an piloté par les régions, financements concentrés sur sept secteurs stratégiques et relance d'une filière d'onduleurs."
+  },
+  {
+   "ref": "entreprises-industrie/tpe-pme-commerce",
+   "position": "Interface unique d'accès aux appels d'offres européens, outillée par l'IA, pour les PME (0,2 Md€)."
+  },
+  {
+   "ref": "entreprises-industrie/etat-strategue",
+   "position": "Concentre les financements sur sept secteurs stratégiques et confie à un Commissariat au Plan la feuille de route de chacun."
+  },
+  {
+   "ref": "entreprises-industrie/protectionnisme-douanes",
+   "position": "Contrôles prioritairement sur le marché avec au moins 50 % consacrés aux produits importés, clauses de réciprocité, renforcement du MACF et accès au marché européen conditionné à une production sur son sol."
+  },
+  {
+   "ref": "entreprises-industrie/normes-simplification",
+   "position": "Supprime ou recentre dès le lendemain de l'élection les 50 (puis 100) règles les plus pénalisantes, une loi annuelle de simplification, et encadre le flux : évaluation préalable opposable, test PME, « un pour un » en valeur, autorité de veto, interdiction de surtransposition par loi organique, seuil de 50 à 100 salariés, déjudiciarisation et suppression du principe de précaution par référendum."
+  },
+  {
+   "ref": "entreprises-industrie/financement-epargne",
+   "position": "Réforme des produits d'épargne vers les fonds propres des entreprises, compte d'épargne retraite individuel (1 000 Md€ à terme) et compartiment IA de la BPI (1 Md€), co-investissement dans les opérateurs souverains."
+  },
+  {
+   "ref": "entreprises-industrie/aides-publiques",
+   "position": "Sanctuarise le CIR et les aides aux secteurs fragiles, oriente les financements vers des partenariats industriels à résultats mesurables et redéploie des aides agricoles vers l'investissement productif."
+  },
+  {
+   "ref": "entreprises-industrie/cir-recherche",
+   "position": "Sanctuarise le CIR et renforce les contrôles contre ses dérives ; ne finance que la recherche avec débouché industriel, facilite la circulation des talents et redéploie jusqu'à 2 000 emplois de chercheurs vers les sciences et technologies."
+  },
+  {
+   "ref": "entreprises-industrie/souverainete-numerique",
+   "position": "Data Spaces souverains, 1 GW de data centers souverains d'ici 2030 (4 GW à 2035-2038), compartiment IA de la BPI, « Buy European First », dérogations au RGPD et à l'AI Act, Starter Pack IA et aucune règle nationale au-delà de l'Europe."
+  },
+  {
+   "ref": "entreprises-industrie/industrie-defense",
+   "position": "Commande en priorité aux entreprises françaises et européennes les briques critiques de défense fondées sur l'IA."
+  },
+  {
+   "ref": "entreprises-industrie/libre-echange",
+   "position": "Porte au niveau européen des clauses de réciprocité systématiques dans tous les accords commerciaux."
+  },
+  {
+   "ref": "entreprises-industrie/commande-publique",
+   "position": "Mobilise la commande publique comme levier industriel compatible avec le droit européen, « Buy European First » pour le numérique, préférences d'achat européennes (batteries, défense), interface unique pour les PME et marchés alimentaires en lots."
+  },
+  {
+   "ref": "entreprises-industrie/formation-industrie",
+   "position": "Gouvernance partagée de la formation avec les entreprises, lycées professionnels confiés aux régions et entreprises et convergeant vers les CFA, apprentissage sanctuarisé dans l'industrie et financé sur ses résultats, référentiels écrits avec les branches."
+  },
+  {
+   "ref": "entreprises-industrie/cout-travail",
+   "position": "Allège de plus de 25 Md€ le coût du travail : seuil « zéro cotisation » à 1 623 heures par an (10 Md€ autofinancés, -35 % du coût horaire) et baisse directe des cotisations patronales (15 Md€), dans la réduction de 60 % du handicap de 67 Md€."
+  },
+  {
+   "ref": "entreprises-industrie/gouvernance-salaries",
+   "position": "Supprime la contribution patronale sur actions gratuites, BSPCE et stock-options (0,5 Md€) et sécurise l'imposition en plus-value des gains des salariés et dirigeants."
+  },
+  {
+   "ref": "entreprises-industrie/prix-energie-industrie",
+   "position": "Remplace le VNU par un contrat de 15 ans de type Exeltium (jusqu'à 30 TWh), vise jusqu'à 10 % de baisse du prix pour l'industrie, baisse de 5 à 10 % du tarif d'acheminement et réduit l'investissement des réseaux ; régime d'autorisation pour l'hydroélectricité."
+  },
+  {
+   "ref": "entreprises-industrie/transmission-entreprises",
+   "position": "Différer automatiquement les droits de mutation sur les entreprises à activité réelle jusqu'à la cession, nouvelle voie à côté du Dutreil, y compris pour les exploitations agricoles."
+  },
+  {
+   "ref": "entreprises-industrie/foncier-projets",
+   "position": "Sort l'industrie du ZAN, facilite les extensions de sites (environ 10 000 ha), registre national des friches, délai d'instruction opposable de neuf mois, sociétés foncières publiques (1 000 ha disponibles), malus et crédit d'impôt de 30 % pour les friches."
+  },
+  {
+   "ref": "entreprises-industrie/impots-production",
+   "position": "Allège de près de 15 Md€ la fiscalité de production : suppression de la C3S (5,3 Md€) et de la CVAE (4,3 Md€), exonération de la part industrielle de la CFE (1,9 Md€), refonte du forfait social ; stabilité sur le quinquennat."
+  },
+  {
+   "ref": "entreprises-industrie/filiere-automobile",
+   "position": "Applique toute nouvelle norme automobile aux seuls nouveaux modèles et défend un programme européen de batteries avec préférences d'achat."
+  },
+  {
+   "ref": "entreprises-industrie/filieres-agro-bois-textile",
+   "position": "Sur-amortissement pour l'agro-industrie, aides couplées pour réduire la dépendance protéique, réorientation des financements vers l'investissement productif, différé d'imposition à la transmission des exploitations et marchés alimentaires en lots."
+  },
+  {
+   "ref": "entreprises-industrie/prix-marges",
+   "position": "Rémunéra-score, part des matières premières sanctuarisée, centrales d'achat européennes responsabilisées et soumises aux mêmes exigences, marché pertinent revu, suivi des marges par maillon."
+  },
+  {
+   "ref": "entreprises-industrie/investissement-productif",
+   "position": "Sur-amortissement de 100 % sur trois ans des investissements productifs (dont IA et robotique), étendu à l'agro-industrie et aux plateaux techniques des lycées pros, et Fonds France Production de 600 M€ par an."
+  },
+  {
+   "ref": "entreprises-industrie/etiquetage-origine",
+   "position": "Renforcer l'étiquetage d'origine des produits agricoles et agroalimentaires, y compris transformés, pour tout ingrédient d'au moins 10 %, sous peine de 150 000 € d'amende et un an de prison."
+  },
+  {
+   "ref": "entreprises-industrie/droit-du-travail",
+   "position": "Code du travail refondé sur 50 principes et supplétif, accords collectifs prioritaires, seuils relevés (50 à 100 salariés, CSE à 50, BDESE à 250), obligation de sécurité de résultat transformée en obligation de moyens et annualisation du temps de travail."
+  }
+ ]
+}

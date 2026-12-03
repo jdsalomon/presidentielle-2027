@@ -1,0 +1,65 @@
+{
+ "unite": "dupont-aignan-debout-la-france/energie-climat",
+ "a_examiner": [
+  {
+   "ref": "energie-climat/eolien-solaire",
+   "position": "Supprimer les aides à l'éolien et au solaire en annulant le décret PPE3 (10 Md€ économisés) et stopper les projets éoliens."
+  },
+  {
+   "ref": "energie-climat/mix-sortie-fossiles",
+   "position": "Réautoriser les importations de gaz russe, 4 fois moins cher que le GNL américain."
+  },
+  {
+   "ref": "energie-climat/nucleaire-nouveau",
+   "position": "Accélérer la construction des EPR2 et le déploiement des petits réacteurs modulaires, et relancer la recherche sur les réacteurs à neutrons rapides (Astrid)."
+  },
+  {
+   "ref": "energie-climat/prix-electricite-gaz",
+   "position": "Diviser par 2 le prix de l'électricité dès la première année (sortie du marché européen, monopole d'EDF, tarif de 10 à 11 c€/kWh) et baisser le gaz de 20 % via un monopole public et la fin des CEE."
+  },
+  {
+   "ref": "energie-climat/renovation-logements",
+   "position": "Revoir la directive européenne EPBD qui durcit les normes et permettre aux bailleurs de passer au régime réel pour encourager les travaux."
+  },
+  {
+   "ref": "energie-climat/hydro-geo-autres-enr",
+   "position": "Rénover les barrages, améliorer leur puissance et les maintenir dans le giron d'EDF."
+  },
+  {
+   "ref": "energie-climat/controle-public-energie",
+   "position": "Monopole public de distribution du gaz et barrages maintenus dans le giron d'EDF."
+  },
+  {
+   "ref": "energie-climat/vehicules-electriques",
+   "position": "Supprimer l'interdiction des véhicules thermiques en 2035 et supprimer définitivement les ZFE."
+  },
+  {
+   "ref": "energie-climat/fiscalite-carbone-fossiles",
+   "position": "Baisser de 40 centimes le prix des carburants (fin des CEE, TVA sur la taxe, plafonnement des marges de raffinage) et rétablir les avantages du gazole non routier."
+  },
+  {
+   "ref": "energie-climat/fret-rail-mobilites",
+   "position": "Remplacer les trains diesel de la SNCF par des trains Alstom à hydrogène."
+  },
+  {
+   "ref": "energie-climat/datacenters",
+   "position": "Utiliser le refroidissement des centres de données pour le chauffage urbain."
+  },
+  {
+   "ref": "energie-climat/location-passoires-dpe",
+   "position": "Abandonner l'interdiction de location fondée sur le DPE."
+  },
+  {
+   "ref": "energie-climat/diplomatie-climat",
+   "position": "Renforcer les coopérations entre pays francophones, notamment en transition énergétique."
+  },
+  {
+   "ref": "energie-climat/hydrogene-captage",
+   "position": "Remplacer les trains diesel par des trains Alstom à hydrogène pour développer la filière hydrogène."
+  },
+  {
+   "ref": "energie-climat/recherche-energies-futur",
+   "position": "Vaste programme de R&D sur les réacteurs à neutrons rapides et relance d'Astrid avec des moyens."
+  }
+ ]
+}

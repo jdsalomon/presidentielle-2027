@@ -1,0 +1,39 @@
+Les 15 mesures sont chiffrées et le validateur ne signale aucune erreur. Les lignes sont dans `e01.jsonl` (10 mesures) et `e02.jsonl` (5 mesures).
+
+Une seule mesure repose sur une estimation officielle de mesure très proche (236). Les autres sont des calculs d'ordre de grandeur, avec des hypothèses fortes.
+
+**Limites de vérification**
+- La plupart des extraits viennent des résultats de recherche, pas d'une page ouverte. Seuls le compte rendu du Sénat sur le narcotrafic et la page de la Cour des comptes sur le plan 15 000 places ont été ouverts, et les extraits recopiés sont des fragments.
+- Les extraits des mesures 221, 232 et 234 à 237 et 375 n'ont pas été relus sur la page : les pages n'ont pas été ouvertes ou ne se sont pas lues (le PDF OFGL est illisible, la page du FIPD est inaccessible). Le validateur ne vérifie que la présence d'une source et d'un extrait.
+- Pour 221 et 232, la source est le PLF 2025 (62,41 M€), qui est le projet de budget. L'enveloppe effectivement déléguée est de 52,7 M€.
+
+| Mesure | Sens | Fourchette (Md€ par an) | Méthode | Confiance |
+|---|---|---|---|---|
+| 221 | coût | 0,05 – 0,15 | calcul | faible |
+| 222 | coût | 0,3 – 0,8 | calcul | faible |
+| 223 | coût | 0,5 – 1,5 | estimation indépendante | faible |
+| 224 | économie | 0 – 0,05 | calcul | faible |
+| 226 | coût | 0,1 – 0,3 | calcul | faible |
+| 227 | coût | 0,03 – 0,12 | calcul | faible |
+| 228 | coût | 0,05 – 0,25 | calcul | faible |
+| 231 | coût | 0,01 – 0,05 | calcul | faible |
+| 232 | coût | 0,02 – 0,1 | calcul | faible |
+| 233 | coût | 0,1 – 0,4 | calcul | faible |
+| 234 | coût | 0,01 – 0,04 | calcul | faible |
+| 235 | coût | 0,03 – 0,15 | calcul | faible |
+| 236 | coût | 0,4 – 0,8 | estimation officielle | moyenne |
+| 237 | coût | 0,5 – 1,2 | estimation officielle | faible |
+| 375 | coût | 0,2 – 1,0 | calcul | moyenne |
+
+- **236 :** je reprends le chiffrage de la Cour des comptes du plan 15 000 places (5,7 Md€, dont 3,2 Md€ restant à financer) annualisé sur 7 à 8 ans. Il s'agit du coût d'achèvement du plan actuel, pas d'un plan nouveau.
+- **237 :** je m'appuie sur la hausse de budget de la loi de programmation de la justice 2023-2027 (+1,17 Md€). L'ampleur de la nouvelle vague d'emplois est mon hypothèse.
+- **375 :** le candidat donne 1 Md€ sans étalement. Je prends 0,2 Md€ par an sur 5 ans comme borne basse et 1 Md€ la première année comme borne haute.
+- **222 à 235 (hors 236 et 237) :** les effectifs et les coûts unitaires (par exemple 60 000 € par agent pour 222) sont des hypothèses de ma part. Je les ai écrites dans `calcul` et `hypotheses`.
+- **224 :** aucune source ne chiffre le coût de l'échelon zonal. J'ai retenu une économie de structure seulement, en supposant que les agents sont redéployés et non supprimés.
+- **234 :** aucun coût par maison de justice n'est publié. Le montant est donc un calcul à partir d'un coût unitaire supposé.
+- **Recouvrements :** 233, 235 et 237 se recoupent en partie, de même que 221 et 232. J'ai écrit dans `hypotheses` ce qui est compté dans chacune, sans renseigner `doublon_de`.
+- **Chiffrages déjà donnés par le candidat :** aucun ne recoupe ces mesures de sécurité et de justice, donc rien n'est retranché pour cette raison. La mesure 375 est traitée à part dans `hypotheses`, avec l'enveloppe de 200 Md€ de transition écologique.
+
+TERMINÉ 15 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/glucksmann-place-publique-ps/securite-justice: 15/15 mesures chiffrées, 0 erreur(s)

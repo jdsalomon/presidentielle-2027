@@ -1,0 +1,45 @@
+{
+ "unite": "rohou-mei/energie-climat",
+ "a_examiner": [
+  {
+   "ref": "energie-climat/eolien-solaire",
+   "position": "Encadrer l'éolien industriel (mâts de 60 m au plus, distance de 10 fois la hauteur aux habitations), supprimer ses subventions, favoriser thermique de proximité, géothermie et solaire sur surfaces artificialisées."
+  },
+  {
+   "ref": "energie-climat/mix-sortie-fossiles",
+   "position": "Conserver des capacités pilotables décarbonées (nucléaire sous exigence de sûreté absolue) et se doter d'une stratégie lisible sur plusieurs décennies."
+  },
+  {
+   "ref": "energie-climat/nucleaire-nouveau",
+   "position": "Remplacer les grandes centrales, au rythme de leur obsolescence, par de petites centrales au thorium."
+  },
+  {
+   "ref": "energie-climat/renovation-logements",
+   "position": "Faire de l'isolation du parc immobilier le grand chantier de la transition, fixer par la réglementation la performance des constructions neuves, favoriser fiscalement les matériaux économes et amplifier les déductions fiscales."
+  },
+  {
+   "ref": "energie-climat/hydro-geo-autres-enr",
+   "position": "Favoriser les renouvelables thermiques de proximité, la géothermie, le solaire sur surfaces artificialisées et l'hydroélectricité compatible avec l'état écologique des cours d'eau."
+  },
+  {
+   "ref": "energie-climat/financement-transition",
+   "position": "Pistes évoquées : prêt à taux zéro, arbitrage des crédits publics et taxe sur la consommation d'énergie au-delà d'un certain niveau par personne."
+  },
+  {
+   "ref": "energie-climat/planification-trajectoire",
+   "position": "Se doter d'une stratégie énergétique lisible sur plusieurs décennies."
+  },
+  {
+   "ref": "energie-climat/chaleur-batiments-villes",
+   "position": "Faire donner l'exemple aux bâtiments publics avec des matériaux rendant la climatisation inutile et bannir les grandes structures en métal et verre."
+  },
+  {
+   "ref": "energie-climat/nucleaire-existant",
+   "position": "Remplacer les grandes centrales au rythme de leur obsolescence par de petites centrales au thorium ; conserver des capacités pilotables décarbonées, le nucléaire pouvant y contribuer sous exigence de sûreté absolue."
+  },
+  {
+   "ref": "energie-climat/sobriete-efficacite",
+   "position": "Réduire substantiellement la consommation d'énergie (isolation, innovation, investissement, implication personnelle) et orienter les comportements par règlements, taxes et sensibilisation."
+  }
+ ]
+}

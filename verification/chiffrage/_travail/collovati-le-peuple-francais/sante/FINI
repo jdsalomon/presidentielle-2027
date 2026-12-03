@@ -1,0 +1,20 @@
+La mesure 056 (plan Fertilité 2026, PMA) est chiffrée à 0,04–0,13 Md€ par an, avec une confiance faible. Le validateur ne signale aucune erreur.
+
+Aucun budget officiel du plan n'a été trouvé, ni dans les sources officielles ni dans la presse. J'ai donc fait un calcul d'ordre de grandeur sur le surcoût pour l'Assurance maladie :
+
+- **Activité de PMA :** la dépense de base est d'environ 0,29 Md€ (288 M€ en 2014, d'après une question écrite à l'Assemblée nationale). Je suppose une accélération de +10 % à +30 %, soit 0,03 à 0,09 Md€.
+- **Autoconservation ovocytaire non médicale :** en 2024, 15 550 demandes pour 5 127 réalisées, selon Vidal. Satisfaire entre la moitié (environ 5 000) et la totalité (environ 10 400) des demandes non réalisées, à 3 000–4 000 € l'acte, coûterait 0,015 à 0,042 Md€. Ce coût unitaire est une hypothèse, plafonnée par le coût moyen d'une FIV (4 100 €, même source parlementaire).
+- **Total :** 0,045 arrondi à 0,04 pour le bas, 0,132 arrondi à 0,13 pour le haut.
+
+Les chiffres de dépense et de tentatives datent de 2014-2016 et ne sont pas actualisés. Le plan est aussi sans budget connu, donc l'ampleur de l'accélération repose sur mon hypothèse. Les mesures de prévention et d'information du plan ne sont pas comptées. Le fichier est `verification/chiffrage/_travail/collovati-le-peuple-francais/sante/e01.jsonl`.
+
+TERMINÉ 1 mesures chiffrées
+
+Sources :
+- [Question écrite n° 21683, Assemblée nationale](https://www.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE21683)
+- [Vidal, autoconservation ovocytaire non médicale](https://www.vidal.fr/actualites/37713-l-autoconservation-ovocytaire-non-medicale-differer-sans-renoncer.html)
+- [Aleteia, chiffres de la PMA](https://fr.aleteia.org/2019/09/23/les-chiffres-a-avoir-en-tete-quand-on-parle-de-pma/)
+- [sante.fr, chiffres clés de l'AMP](https://www.sante.fr/node/15379907)
+- [LCP, PMA pour toutes, bilan](https://lcp.fr/actualites/pma-pour-toutes-cinq-ans-apres-l-entree-en-vigueur-de-la-loi-un-bilan-en-demi-teinte)
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/collovati-le-peuple-francais/sante: 1/1 mesures chiffrées, 0 erreur(s)

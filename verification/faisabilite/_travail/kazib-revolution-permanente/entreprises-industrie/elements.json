@@ -1,0 +1,37 @@
+{
+ "unite": "kazib-revolution-permanente/entreprises-industrie",
+ "a_examiner": [
+  {
+   "ref": "entreprises-industrie/tpe-pme-commerce",
+   "position": "Priorité des aides et crédits aux petits producteurs, artisans et commerçants, avec crédits à taux zéro."
+  },
+  {
+   "ref": "entreprises-industrie/etat-strategue",
+   "position": "Veut une production planifiée démocratiquement, au service des besoins et de l'environnement."
+  },
+  {
+   "ref": "entreprises-industrie/financement-epargne",
+   "position": "Monopole public du crédit par expropriation des banques et assurances sous contrôle des travailleurs, crédits à taux zéro pour les petits producteurs menacés."
+  },
+  {
+   "ref": "entreprises-industrie/aides-publiques",
+   "position": "Supprime les aides publiques aux grandes entreprises et récupère l'argent versé à celles qui licencient."
+  },
+  {
+   "ref": "entreprises-industrie/fiscalite-societes",
+   "position": "Majore l'impôt sur les sociétés à 50 % minimum."
+  },
+  {
+   "ref": "entreprises-industrie/nationalisations-pole-public",
+   "position": "Exproprie banques et secteurs stratégiques (énergie, transports, santé), renationalise les secteurs privatisés et nationalise sans indemnité les entreprises qui ferment ou licencient, sous contrôle des travailleurs."
+  },
+  {
+   "ref": "entreprises-industrie/transparence-controle",
+   "position": "Ouvrir les livres de comptes des entreprises qui licencient, rendus accessibles et publics."
+  },
+  {
+   "ref": "entreprises-industrie/licenciements-sous-traitance",
+   "position": "Nationalise sans indemnité et sous contrôle des travailleurs les entreprises qui ferment ou licencient, ainsi que l'industrie et les services essentiels."
+  }
+ ]
+}

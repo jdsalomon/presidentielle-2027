@@ -1,0 +1,17 @@
+TERMINÉ 186 mesures
+
+Le validateur donne 0 erreur et 0 avertissement. Les mesures sont dans `mesures/_travail/3-centre/attal-renaissance/p1/`, en cinq fichiers de 01 à 05.
+
+- **Numéros officiels :** Attal ne numérote pas ses mesures, donc `numero_officiel` vaut `null` partout et le contrôle des numéros manquants ne s'applique pas.
+- **Pages :** tous les documents sont des pages web, donc `page` vaut `null` dans les sources.
+- **Doublons :** les 110 fiches de `mesures/` et la liste de `mes-chantiers-capitaux.md` recoupent les pages « chantiers ». Je les ai fusionnées en une ligne par mesure, avec toutes les sources.
+- **Découpage fin :** certaines fiches donnent plusieurs lignes parce que leurs actions pourraient être adoptées séparément. C'est le cas du plan Messmer II, du plan Eau, des mesures sur les gens du voyage et de l'assurance chômage. Les phrases d'orientation des pages « chantiers » sont notées `intention`.
+- **Contenu :** `mes-chantiers-capitaux.md` annonce « Charger plus de mesures », donc la liste publiée sur le site est peut-être incomplète. Je n'ai extrait que ce qui figurait dans les fichiers fournis.
+- **Instrument :** je ne l'ai renseigné que lorsque la source le dit. Deux mesures ont ainsi `constitution` (le délai de deux mois et le « spoil system »).
+- **Corrections :** deux avertissements du validateur (chiffres de type « référence » seulement) ont été corrigés en passant la précision de `chiffree` à `precise`.
+- **Lecture :** je n'ai rencontré aucun passage illisible.
+
+Pendant la préparation, Bash m'a d'abord été refusé. J'ai lu les fichiers avec Read, puis Bash a fonctionné pour lancer le validateur.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/3-centre/attal-renaissance/p1: 186 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : ecole 23, securite-justice 23, finances-publiques-fiscalite 16, energie-climat 16, environnement-biodiversite 11, defense 10, travail-salaires 10, famille-enfance 9, numerique-ia 8, entreprises-industrie 7, institutions-democratie 7, agriculture-alimentation 7, transports 6, europe-international 6, retraites 6, immigration 5, protection-sociale 4, logement 3, enseignement-superieur-recherche 3, etat-services-publics 3, sante 2, territoires-ruralite 1

@@ -1,0 +1,35 @@
+Les 16 mesures sont traitées et la validation passe sans erreur. 13 ont une fourchette chiffrée et 3 sont classées `inestimable`.
+
+Les fichiers sont `e01.jsonl` (mesures 158 à 174) et `e02.jsonl` (mesures 175 à 187), dans `verification/chiffrage/_travail/lisnard-nouvelle-energie/securite-justice/`.
+
+Un seul chiffre est une estimation officielle de la mesure elle-même : les peines planchers (173), d'après l'étude d'impact de 2013. Les autres sont des calculs à partir de données officielles. Un chiffrage plus solide demanderait des hypothèses que le candidat ne donne pas.
+
+| Mesure | Montant (Md€/an) | Confiance | Méthode |
+|---|---|---|---|
+| 158 Présence sur le terrain 37 % → 50 % | 0 à 1,7 | faible | 13 points x 253 000 agents x 52,1 k€ |
+| 159 Bureaucratie et outils | – | – | inestimable : équipements non définis |
+| 162 Cellules anti-stups | 0,1 à 0,2 | faible | un département = une cellule de 20 à 40 agents |
+| 164 Infiltration numérique | 0,01 à 0,05 | faible | 200 à 1 000 ETP cyber |
+| 165 Task forces outre-mer | 0,03 à 0,08 | faible | 5 territoires, 100 à 300 agents chacun |
+| 168 Expulsion des prêcheurs | – | – | inestimable : public visé non défini |
+| 171 Fin des réductions de peine automatiques | 0,47 à 1,46 | faible | 10 000 à 31 000 détenus x 47 205 € |
+| 172 Fin des aménagements de peine | 0,5 à 1,0 | faible | 20 918 personnes aménagées au 1er février 2026 |
+| 173 Peines planchers | 0,11 à 0,19 | moyenne | 2 300 à 4 000 détenus (étude d'impact 2013) |
+| 174 Une infraction, une sanction | – | – | inestimable : nature des sanctions non précisée |
+| 175 Doubler les juridictions correctionnelles | 0,2 à 0,4 | faible | 2 000 à 3 000 ETP à 107–128 k€ |
+| 179 Internats fermés | 0,09 à 0,68 | faible | 500 à 2 000 places, 487 à 925 € par jour (coût d'un centre éducatif fermé) |
+| 181 TIG généralisés | 0,09 à 0,28 | faible | 50 000 à 150 000 TIG x 1 862 € |
+| 182 Plan police sur 10 ans | 2,0 à 4,5 | faible | rythme annuel de la loi LOPMI (+4,5 Md€ par an en 2027) |
+| 186 Budget justice au niveau européen | 2,4 à 3,0 | moyenne | 0,20 % du PIB → 0,28 à 0,30 %, PIB 2025 de 2 991,1 Md€ |
+| 187 Doubler procureurs et JAP | 0,55 à 0,7 | faible | environ 5 300 ETP à 107–128 k€ |
+
+- **Doublons :** 175 et 187 sont marquées comme recoupant 186, car elles en sont des sous-ensembles. Les mesures 171 à 174 se recoupent aussi en partie, ce qui est écrit dans leurs hypothèses.
+- **Réductions de peine (171) :** le coût d'une journée de détention (129,33 € en 2024) est pris comme coût marginal. L'investissement en places (2,7 à 8,4 Md€ une fois) n'est pas annualisé.
+- **Effectifs retenus :**
+  - Les JAP (environ 450) viennent d'une source ancienne que je n'ai pas pu vérifier.
+  - Pour les greffiers, je suppose un greffier par magistrat supplémentaire.
+- **Extraits non vérifiés mot pour mot :** je n'ai pas pu relire sur la page l'extrait de la mesure 171 (11,3 millions de jours), ni celui de la mesure 181 (coût moyen d'un TIG, 1 862 €, repris d'un article de la Banque des Territoires qui cite la Cour des comptes). J'ai gardé l'extrait de la mesure 171 tel que la page le donne, mais j'ai dû en tirer moi-même le chiffre de 31 000 détenus (11,3 M ÷ 365). Le chiffre « 7 milliards pour le numérique » de la LOPMI ne figure pas dans le rapport du Sénat. Je ne l'ai donc pas utilisé.
+
+TERMINÉ 13 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/lisnard-nouvelle-energie/securite-justice: 16/16 mesures chiffrées, 0 erreur(s)

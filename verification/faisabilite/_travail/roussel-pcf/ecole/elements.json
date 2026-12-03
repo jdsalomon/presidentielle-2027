@@ -1,0 +1,85 @@
+{
+ "unite": "roussel-pcf/ecole",
+ "a_examiner": [
+  {
+   "ref": "ecole/enseignements-nouveaux",
+   "position": "Éducation à l'image et au numérique pour l'esprit critique, éducation à l'économie sociale et solidaire."
+  },
+  {
+   "ref": "ecole/numerique",
+   "position": "Éducation à l'image et au numérique pour l'esprit critique face aux réseaux sociaux et IA génératives."
+  },
+  {
+   "ref": "ecole/salaires",
+   "position": "Dégel du point d'indice, rattrapage salarial et revalorisation des grilles tout au long de la carrière."
+  },
+  {
+   "ref": "ecole/voie-pro",
+   "position": "Faire passer le bac pro de trois à quatre ans et former massivement ingénieurs, techniciens et soudeurs."
+  },
+  {
+   "ref": "ecole/sante",
+   "position": "Une équipe de santé dans chaque lycée et un médecin scolaire pour 3 000 élèves du secondaire (contre 13 000) d'ici 2031."
+  },
+  {
+   "ref": "ecole/arts-sport",
+   "position": "Généraliser l'apprentissage du vélo à l'école."
+  },
+  {
+   "ref": "ecole/pilotage",
+   "position": "Proposer un pacte pour l'école autour de cinq exigences (effectifs limités, remplacement en 24 h, rénovation, suppression de Parcoursup, reconnaissance des enseignants), à inscrire au budget 2027."
+  },
+  {
+   "ref": "ecole/pedagogie-notes",
+   "position": "Lancer des assises de l'éducation sur la conception universelle de l'apprentissage."
+  },
+  {
+   "ref": "ecole/handicap",
+   "position": "Un AESH pour chaque enfant qui en a besoin dès la rentrée, statut et plan d'embauche, secteur médico-social intégré à l'Éducation nationale, accès inconditionnel, effectifs réduits."
+  },
+  {
+   "ref": "ecole/recrutement",
+   "position": "Recruter 90 000 enseignants de 2027 à 2031 (18 000 par an), coût 3,5 Md€ en année pleine, financé par un transfert du budget de la défense."
+  },
+  {
+   "ref": "ecole/prive",
+   "position": "Mettre fin au financement public des écoles privées sous contrat, interdire le hors contrat et construire une école commune unifiée."
+  },
+  {
+   "ref": "ecole/lycee-bac",
+   "position": "Supprimer les spécialités et rétablir des filières avec options, premier bac par filières en 2030."
+  },
+  {
+   "ref": "ecole/batiments",
+   "position": "5 Md€ d'urgence pour les lycées, 25 Md€ de prêts à taux zéro sur cinq ans aux régions et départements, financement par 2,4 % des aides aux entreprises."
+  },
+  {
+   "ref": "ecole/superieur",
+   "position": "Supprimer Parcoursup et MonMaster, remplacés par une plateforme publique d'orientation, une place garantie à chaque bachelier sans réduire les places."
+  },
+  {
+   "ref": "ecole/budget",
+   "position": "5 Md€ d'urgence pour les lycées en loi de finances rectificative, 3,5 Md€ transférés de la défense pour 90 000 postes, 5 Md€ par an repris sur les aides aux entreprises pour le bâti ; volet scolaire à 8,5 Md€ par an."
+  },
+  {
+   "ref": "ecole/taille-classes",
+   "position": "Baisser les effectifs de 2 à 4 élèves par classe (aujourd'hui 21, 26 et 30,3), avec une réduction supplémentaire dans les classes accueillant des enfants handicapés."
+  },
+  {
+   "ref": "ecole/rythmes",
+   "position": "32 heures de cours par semaine au lycée assurées par des enseignants, journées finissant à 17 h, pause d'au moins une heure à midi, plus de temps scolaire dans la Base commune."
+  },
+  {
+   "ref": "ecole/obligation-famille",
+   "position": "École obligatoire jusqu'à 18 ans et interdiction de toutes les écoles privées hors contrat."
+  },
+  {
+   "ref": "ecole/democratie-scolaire",
+   "position": "Revaloriser le statut de délégué et repenser CVL et Maison des Lycéens."
+  },
+  {
+   "ref": "ecole/remplacement",
+   "position": "Garantir qu'une heure de cours prévue soit assurée, avec reconstitution des équipes de remplacement par académie, remplacement en 24 heures, éducation prioritaire en premier."
+  }
+ ]
+}

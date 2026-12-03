@@ -1,0 +1,23 @@
+Les 5 éléments sont vérifiés et le validateur final ne donne aucune erreur. Les lignes sont dans `f01.jsonl`, les deux incohérences dans `f02.jsonl`.
+
+| Réf. | Verdict | Résumé |
+|---|---|---|
+| c004 | approximatif | Les 1,2 Md€ correspondent au plafond de crédits 2026 (1 208,3 M€). La dépense réelle d'AME était de 1 387 M€ en 2024, et 1 385 M€ sont prévus pour 2025 (Sénat). |
+| 017 | approximatif | Les 1,3 Md€ sont proches de la dépense brute. Le chiffre de 1 Md€ s'en écarte. Aucun coût de report vers d'autres dispositifs n'est chiffré. |
+| 018 | surestime | Le produit des visas était d'environ 261 M€ en 2024 (Sénat). Une recette de 700 M€ supposerait de multiplier les droits par environ 3,7 à volume constant. |
+| 019 | approximatif | Le coût de cet hébergement est estimé à environ 1 Md€, donc 0,7 Md€ reste cohérent. L'estimation est fragile : la part du parc concernée va de 40 à 60 %. |
+| 020 | surestime | Le contentieux des étrangers représente 24,2 M€ sur 514,9 M€ d'aide juridictionnelle en 2024 (4,7 %). Le ministère n'isole pas les bénéficiaires en situation irrégulière, donc la certitude est limitée. |
+
+**Incohérences relevées :**
+- **AME :** le coût varie selon les documents du candidat : 1,2 Md€, 1,3 Md€ ou 1 Md€ pour la même mesure.
+- **Total de 140 Md€ :** annoncé « au minimum », il ne l'est pas. La somme des bornes basses des 24 lignes fait environ 138,4 Md€, et environ 145 Md€ avec les bornes hautes. La ligne visas est une recette additionnée à des économies.
+
+**Limites à connaître :**
+- **Estimation IFRAP :** pour l'hébergement d'urgence (019), l'extrait recopié vient de l'IFRAP, un think tank. Le PDF du rapport d'information n° 3178 de l'Assemblée n'était pas lisible, donc je n'ai pas pu en recopier l'extrait.
+- **Date des sources :** les dates des sources du Sénat (visas, aide juridictionnelle) sont approximatives, car je n'ai pas pu les relever sur les pages. Le validateur les a acceptées.
+- **Extrait 020 :** il porte sur la part des dépenses des Carpa. Les 24,2 M€ et les 514,9 M€ ne figurent que dans un tableau de la réponse.
+- **Élément a039 (80 Md€) :** je ne l'ai pas vérifié, conformément à la demande.
+
+TERMINÉ 5 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/zemmour-reconquete/immigration: 5/5 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

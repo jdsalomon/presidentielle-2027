@@ -1,0 +1,40 @@
+Les 23 lignes sont écrites dans `e01.jsonl`, `e02.jsonl` et `e03.jsonl`, et le validateur passe sans erreur.
+
+Sur les 23 mesures, 17 ont une fourchette chiffrée et 6 sont marquées `inestimable` (332, 347, 350, 377, 395, 448). Presque toutes les fourchettes sont en confiance « faible » : elles reposent sur des hypothèses que j'ai écrites dans le champ `hypotheses`. Seule la 047 (exonérations au-delà de 2 SMIC) est en confiance « moyenne ».
+
+| Mesure | Fourchette (Md€/an) | Remarque |
+|---|---|---|
+| 047 exonérations au-delà de 2 SMIC | recette 7 à 9,5 | lu sur le graphique de la Cour des comptes (2023, ≈ 9,3) ; risque de double compte avec les 22 Md€ de niches du candidat |
+| 100 contrat de bifurcation | coût 1 à 2,5 | doublon de la 348 |
+| 248 rémunération des apprentis | coût 0,1 à 1,5 | dépend de qui paie la hausse |
+| 249 métiers féminisés | coût 3 à 8 | par analogie avec le Ségur de la santé |
+| 302 garantie d'emploi | coût 4,5 à 12 | base : 28 000 € par emploi dans « Territoire zéro chômeur » |
+| 309 semaine de 32 heures | coût 1,5 à 4 | part des employeurs publics seulement |
+| 325 inspection du travail | coût 0,1 à 0,25 | |
+| 348 maintien du revenu en reconversion | coût 1,5 à 4,5 | |
+| 349 36 heures de formation | coût 2 à 5 | part publique seulement |
+| 376 emploi jeune | coût 6 à 13 | risque de recoupement avec la garantie d'autonomie jeunes (9,5 Md€) |
+| 386 grand âge | coût 2 à 5 | |
+| 396 ESAT | coût 1 à 2,5 | |
+| 522 illettrisme | coût 0,2 à 1 | |
+| 571 Greta | coût 0,1 à 0,3 | |
+| 1146 tiers-lieux | coût 0,05 à 0,15 | |
+| 1154 logement des saisonniers | coût 0,1 à 0,4 | investissement ramené à un coût annuel sur 10 ans |
+| 1207 pénibilité et effectifs à 120 % | coût 4 à 8 | hôpital public seulement ; le volet retraite n'est pas chiffré |
+
+Les six `inestimable` manquent de paramètres que le programme ne donne pas :
+- **332 (pénalité donneurs d'ordres) :** pas de barème.
+- **347 (droits personnels) :** le financement n'est pas précisé.
+- **350 (stages et apprentissage) :** doublon de la 347.
+- **377 (indemnités de stage) :** pas de montant visé.
+- **395 (handicap) :** « financement pérenne » trop général ; l'ordre de grandeur de 0,1 Md€ est noté dans `calcul`, sans source officielle.
+- **448 (petite enfance) :** seule source disponible pour les salaires : un chiffrage syndical, non retenu ; ordre de grandeur indicatif de 1,5 à 3 Md€ noté dans `calcul`.
+
+Quelques limites sur les sources :
+- **Pages inaccessibles :** les pages de la Dares et de la Cnaf étaient bloquées. Pour la Dares, le chiffre repose sur un résumé de recherche (même cas pour les 1 048 800 contrats d'apprentissage de la mesure 248) ; pour la Cnaf, sur Maire-info, qui relaie ses chiffres.
+- **Extraits :** deux sont des fragments, celui de la Cour des comptes pour le Ségur (249) et celui de l'Insee pour la 1207, qui ne porte pas directement le chiffre d'effectifs. Quelques extraits viennent de résumés de recherche plutôt que de la page elle-même.
+- **Coûts moyens :** plusieurs coûts chargés par agent (325, 349, 1207) sont des hypothèses sans source officielle consultée.
+
+TERMINÉ 23 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/melenchon-lfi/travail-salaires: 23/23 mesures chiffrées, 0 erreur(s)

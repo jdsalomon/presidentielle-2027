@@ -1,0 +1,19 @@
+Le validateur passe à zéro erreur sur les 4 lignes, écrites dans `e01.jsonl`. Seules deux mesures sont chiffrées, et avec une confiance faible. Les deux autres sont marquées « inestimable ».
+
+| Mesure | Résultat | Méthode |
+|---|---|---|
+| 124, priorité de l'IA aux usages non marchands | 0,13 à 2,0 Md€ par an (coût) | Estimation indépendante |
+| 126, recours à l'intelligence humaine | Inestimable | Aucune source ne donne le nombre de refus ni le temps d'agent par réexamen. |
+| 128, INESIA devenue autorité | 0,03 à 0,1 Md€ par an (coût) | Calcul |
+| 129, garanties IA dans les services publics | Inestimable | Aucune source ne chiffre cette mise en conformité anticipée, et la liste des garanties visées n'est pas précisée. |
+
+- **Mesure 124 :** la borne haute vient d'une commission qui recommande 10 Md€ sur 5 ans pour déployer l'IA dans l'administration, soit 2 Md€ par an (Acteurs Publics, 14 mars 2024). La borne basse vient des 655 M€ du plan « Notre IA » de juin 2026 (Banque des Territoires), lissés sur 5 ans par hypothèse, car la source ne donne pas la durée.
+- **Mesure 128 :** l'étalon est l'institut britannique de sécurité de l'IA, doté de 240 M£ jusqu'en 2030. Cela donne environ 0,055 Md€ par an avec un taux de change supposé de 1,15 €/£. Une sénatrice cite ce chiffre dans Acteurs Publics, et l'INESIA n'a aujourd'hui aucun budget propre.
+
+La rubrique « ce que le candidat chiffre déjà » était vide dans la consigne, donc je n'ai déduit aucun chiffrage existant.
+
+Pour la mesure 124, la source officielle est une question écrite au Sénat qui ne donne que le contexte (5 Md€ par an recommandés pour l'ensemble de la stratégie IA). Les deux chiffres qui bornent la fourchette viennent de la presse. Pour la mesure 128, la source officielle est la feuille de route de l'INESIA, qui ne donne aucun montant, et le chiffre britannique vient aussi de la presse. Le validateur a accepté ces lignes, mais c'est la partie la plus fragile.
+
+TERMINÉ 2 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/cazeneuve-la-convention/numerique-ia: 4/4 mesures chiffrées, 0 erreur(s)

@@ -1,0 +1,37 @@
+{
+ "unite": "retailleau-les-republicains/entreprises-industrie",
+ "a_chiffrer": [
+  {
+   "ref": "retailleau-les-republicains-070",
+   "texte": "[retailleau-les-republicains-070] Supprimer les impôts de production — Financé par les économies générales. | chiffres donnés : 15,0 Md€ rendus aux entreprises (montant) | incidence estimée : baisse-recettes | où : corpus/4-droite/retailleau-les-republicains/fiches-comptes-publics-2026-10.md, p. 16 (https://www.avecretailleau.fr/api/media/file/20261011_Fiches_presse_comptes_publics_mise_en_page%20(1).pdf) ; corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-02-produire-plus-pour-vivre-mieux.md, p. 20 (https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-121",
+   "texte": "[retailleau-les-republicains-121] Alléger de plus de 25 Md€ le coût du travail, en combinant le seuil « zéro cotisation » et une baisse directe des cotisations patronales non contributives — Handicap de compétitivité estimé à 67 Md€ par an (plus de 4 points de valeur ajoutée) par rapport aux entreprises européennes. | chiffres donnés : plus de 25 Md€ d'allègements (montant) ; 67 Md€ par an (reference) ; 25 milliards d'euros € (montant) ; 40 milliards d'euros € (montant) ; 60 % % (taux) | échéance : sans attendre | incidence estimée : baisse-recettes | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-02-produire-plus-pour-vivre-mieux.md, p. 7 (https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf) ; corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-02-produire-plus-pour-vivre-mieux.md, p. 20 (https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-144",
+   "texte": "[retailleau-les-republicains-144] Créer un Fonds France Production, intégralement financé, doté de 600 M€ par an, dédié à la modernisation de l'outil industriel — Piloté par les régions, cofinancé par l'État et les fonds européens ; soutien prioritaire aux projets concrets de taille modeste (robotisation, automatisation, équipements productifs, technologies de précision) ; évaluation annuelle par les chambres régionales des comptes, qui conditionne la répartition de l'enveloppe de l'État entre régions. | chiffres donnés : 600 M€ par an (montant) ; 600 millions d'euros par an € par an (montant) ; 200 M€ € (montant) | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-02-produire-plus-pour-vivre-mieux.md, p. 7 (https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf) ; corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-02-produire-plus-pour-vivre-mieux.md, p. 26 (https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-145",
+   "texte": "[retailleau-les-republicains-145] Introduire un dispositif distinct de sur-amortissement fiscal pour encourager l'investissement industriel | incidence estimée : baisse-recettes | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-02-produire-plus-pour-vivre-mieux.md, p. 26 (https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf) ; corpus/4-droite/retailleau-les-republicains/mesures/creer-un-fonds-france-production-pour-moderniser-nos-usines.md (https://www.avecretailleau.fr/projet/mesure/creer-un-fonds-france-production-pour-moderniser-nos-usines)"
+  },
+  {
+   "ref": "retailleau-les-republicains-701",
+   "texte": "[retailleau-les-republicains-701] Restaurer le pré-apprentissage, ne laisser aucun jeune hors radar | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/themes-avecretailleau/industrie-entreprises.md (https://www.avecretailleau.fr/projet/theme/industrie-entreprises)"
+  },
+  {
+   "ref": "retailleau-les-republicains-374",
+   "texte": "[retailleau-les-republicains-374] Lancer un programme national d'équipement des ETI et des grandes PME en outils d'IA (« Starter Pack IA »), opéré avec des intégrateurs et ESN français et piloté de proximité par les régions — Financé d'abord par les entreprises elles-mêmes, avec l'appui possible de la BPI et de son Fonds France Production de 600 millions d'euros dédié à la modernisation de l'outil productif. | chiffres donnés : 600 millions d'euros Fonds France Production (BPI) (montant) | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-07-intelligence-artificielle.md, p. 20 (https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf) ; corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-07-intelligence-artificielle.md, p. 4 (https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf) | CHIFFRAGE PARTIEL du candidat : Le Fonds France Production (600 M€ par an, soit 3 Md€ sur 5 ans), déjà financé et mobilisable, et la coordination du Starter Pack IA (~0,2 Md€). — À CHIFFRER ICI, SEULEMENT CETTE PARTIE : Le coût du déploiement des outils d'IA dans les ETI et grandes PME, financé d'abord par les entreprises elles-mêmes, n'est pas chiffré. La part du Fonds qui irait réellement au Starter Pack IA n'est pas précisée."
+  },
+  {
+   "ref": "retailleau-les-republicains-546",
+   "texte": "[retailleau-les-republicains-546] Revaloriser de 10 à 15 % le financement des formations en apprentissage jusqu'à Bac+2 et porter l'aide à l'embauche en TPE-PME de 5 000 à 6 000 euros — Niveau de financement garanti pendant tout le quinquennat. | chiffres donnés : 10 à 15 % % (taux) ; 6 000 euros € (cible) ; 5 000 euros € (reference) | échéance : garanti pendant tout le quinquennat | incidence estimée : depense | où : corpus/4-droite/retailleau-les-republicains/mesures/donner-priorite-a-l-apprentissage-jusqu-a-bac-2-et-a-l.md (https://www.avecretailleau.fr/projet/mesure/donner-priorite-a-l-apprentissage-jusqu-a-bac-2-et-a-l) | CHIFFRAGE PARTIEL du candidat : Les économies de 4 Md€ liées à l'extinction des aides à l'apprentissage dans le supérieur tertiaire, dont 2,6 Md€ réaffectés aux niveaux CAP, Bac Pro et BTS. — À CHIFFRER ICI, SEULEMENT CETTE PARTIE : Le coût de la revalorisation du financement des formations de 10 à 15 % jusqu'à Bac+2 et celui du relèvement de l'aide à l'embauche en TPE-PME de 5 000 à 6 000 € ne sont pas chiffrés. Le chiffrage rattaché porte sur les gains, pas sur ces dépenses."
+  },
+  {
+   "ref": "retailleau-les-republicains-700",
+   "texte": "[retailleau-les-republicains-700] Recentrer l'apprentissage sur les secteurs et les niveaux qui en ont le plus besoin | incidence estimée : economie | où : corpus/4-droite/retailleau-les-republicains/themes-avecretailleau/industrie-entreprises.md (https://www.avecretailleau.fr/projet/theme/industrie-entreprises) | CHIFFRAGE PARTIEL du candidat : Les 4 Md€ de gains tirés de l'extinction des aides à l'apprentissage dans le supérieur tertiaire, dont 2,6 Md€ réaffectés aux niveaux CAP, Bac Pro et BTS. — À CHIFFRER ICI, SEULEMENT CETTE PARTIE : Le recentrage sur les secteurs qui en ont le plus besoin n'est pas chiffré, ni son coût éventuel. Le chiffrage ne porte que sur les niveaux du supérieur tertiaire."
+  }
+ ]
+}

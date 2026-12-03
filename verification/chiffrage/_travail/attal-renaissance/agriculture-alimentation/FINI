@@ -1,0 +1,20 @@
+Les deux mesures sont chiffrées dans `e01.jsonl`. La validation finale passe sans erreur. Les deux chiffrages sont des calculs de confiance « faible », car le candidat ne donne ni montant ni volume.
+
+- **attal-renaissance-127 (PAC renforcée) : 0,4 à 1,4 Md€ par an.**
+  - Calcul : l'enveloppe PAC de l'UE est d'environ 54 Md€ par an en 2026 (Parlement européen). J'ai supposé qu'« moyens renforcés » veut dire +5 à +15 %, soit 2,7 à 8,1 Md€ par an au niveau européen. La France en financerait 15 à 17 % (Sénat), d'où 0,4 à 1,4 Md€, avec un point central d'environ 0,9 Md€.
+  - Limite : si l'objectif est seulement de maintenir le budget actuel, le coût net serait proche de zéro.
+- **attal-renaissance-135 (retenues agricoles) : 0,03 à 0,10 Md€ par an.**
+  - Calcul : le coût de référence est de 12,25 €/m³ (76 M€ pour 6,2 Mm³, Académie d'agriculture). J'ai supposé 20 à 60 Mm³ créés sur le quinquennat et 70 % de financement public. La source officielle citée est le Sénat (Varenne agricole de l'eau), qui ne donne aucun montant propre aux retenues.
+  - Limite : le candidat redéploie 600 M€ de crédits existants pour sept chantiers. Je donne la dépense des retenues à titre indicatif, sans l'additionner à ces 600 M€.
+
+TERMINÉ 2 mesures chiffrées
+
+Sources :
+- [Financement de la PAC : faits et chiffres (Parlement européen)](https://www.europarl.europa.eu/factsheets/fr/sheet/106/financement-de-la-pac-faits-et-chiffres)
+- [PLF 2026, Affaires européennes (Sénat)](https://www.senat.fr/rap/l25-139-22/l25-139-22_mono.html)
+- [La PAC 2023-2027 : montant annuel par pays (ministère de l'Agriculture)](https://agriculture.gouv.fr/infographie-la-politique-agricole-commune-2021-2027-montant-annuel-par-pays)
+- [Les retenues de substitution, Mauzé-sur-le-Mignon (Académie d'agriculture)](https://www.academie-agriculture.fr/system/files_force/publications/avis-recommandations/2023/20231117rapportretenues-de-substitutionnovembre-2023.pdf)
+- [Varenne agricole de l'eau, question écrite (Sénat)](https://www.senat.fr/questions/base/2022/qSEQ220700610.html)
+- [Plan eau : les agences de l'eau obtiennent des moyens supplémentaires (Environnement Magazine)](https://www.environnement-magazine.fr/eau/article/2023/03/30/143636/plan-eau-les-agences-eau-obtiennent-des-moyens-supplementaires)
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/attal-renaissance/agriculture-alimentation: 2/2 mesures chiffrées, 0 erreur(s)

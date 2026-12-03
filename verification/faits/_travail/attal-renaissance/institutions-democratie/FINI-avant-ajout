@@ -1,0 +1,13 @@
+Les trois éléments sont vérifiés et le validateur passe sans erreur sur le dossier complet.
+
+- **a130 (pas de référendum depuis plus de vingt ans) : exact.** Le dernier référendum national date du 29 mai 2005, soit environ 21 ans et demi. La source citée est Wikipédia, faute d'avoir pu lire la page officielle du Conseil constitutionnel (PDF illisible), et l'extrait ne reprend que la date.
+- **a144 (projets bloqués, échec des lois de simplification, Notre-Dame) : invérifiable.** Je n'ai trouvé aucune donnée officielle sur la durée des recours ni sur un classement des « échecs économiques ». Pour Notre-Dame, la reconstruction s'est faite avec un régime dérogatoire et un délai de cinq ans, sans plafond de recours. Le lien avec la mesure proposée n'est donc pas établi.
+- **c013 (réforme territoriale dans les 150 Md€) : invérifiable.** Le candidat ne donne aucun montant propre à cette réforme. Le seul repère trouvé est de 2017 et concerne la fusion des régions : la Cour des comptes jugeait les économies « sans doute faibles ». Je n'ai eu accès à ce rapport que par un article de presse, pas sur ccomptes.fr.
+
+**Incohérence relevée (a071 / c013).** Le candidat dit que les économies remplacent les impôts « ligne par ligne » dans un total de 150 Md€. Or la réforme territoriale n'a pas de montant propre : on ne peut pas reconstituer ce total à partir de ses lignes.
+
+Les fichiers sont `f01.jsonl` (3 éléments) et `f02.jsonl` (l'incohérence) dans `verification/faits/_travail/attal-renaissance/institutions-democratie/`.
+
+TERMINÉ 3 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/institutions-democratie: 3/3 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

@@ -1,0 +1,19 @@
+Les quatre lignes sont dans `e01.jsonl` et le validateur donne zéro erreur. Seules trois mesures sont chiffrées, la 022 étant classée inestimable.
+
+| Mesure | Estimation | Confiance |
+|---|---|---|
+| 018, droit à la requalification adossé au CPF | coût de 0,2 à 0,7 Md€ par an | faible |
+| 021, renforcer la prévention en entreprise | coût de 0,1 à 0,4 Md€ par an | faible |
+| 022, conditionner les exonérations de charges à la qualité au travail | inestimable | faible |
+| 053, bascule de plus de 200 Md€ de cotisations vers une CSG universelle | perte brute de 200 Md€ par an | faible |
+
+- **018 :** le CPF a engagé 11 Md€ de 2019 à fin 2024, soit environ 1,8 Md€ par an. J'ai supposé que la mesure ajoute 10 à 40 % à cette dépense. Cette hypothèse est la mienne : le programme ne donne ni montant ni public visé.
+- **021 :** la prévention de la branche accidents du travail représentait 382 M€ en 2022 (rapport du Sénat). J'ai supposé un renforcement de 25 à 100 %, là encore sans précision du programme.
+- **022 :** les exonérations dépassent 80 Md€ en 2024, mais le programme ne dit ni le critère de « qualité au travail », ni la part visée, ni la sanction. Je ne peux donc pas chiffrer la part qui serait perdue.
+- **053 :** le montant de 200 Md€ est repris du candidat. Avec un point de CSG à environ 18 Md€ (Fipeco, 2025), la compensation demanderait environ 11 points de CSG. L'effet net est nul si la CSG compense exactement, mais le candidat ne le précise pas. Je n'ai pas vérifié le gain annoncé de +200 € nets par mois.
+
+Pour la 022, le chiffre des 80 Md€ vient d'un article de presse (Miroir social), faute d'extrait lisible dans les PDF officiels. Il n'est donc pas cité en source et sert seulement de piste. La ligne n'a aucune source, ce qui est permis pour une mesure inestimable. Pour la 018, le rapport de la Caisse des Dépôts ne m'a donné que le cumul de 11 Md€. Le chiffre de 2,2 Md€ engagés en 2024 vient des résultats de recherche, sans extrait de la page.
+
+TERMINÉ 4 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/villepin-la-france-humaniste-NON-DECLARE/travail-salaires: 4/4 mesures chiffrées, 0 erreur(s)

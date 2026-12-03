@@ -1,0 +1,52 @@
+  18786 mots  1 partie(s)  3-centre/attal-renaissance  18786
+   4828 mots  1 partie(s)  6-divers/collovati-le-peuple-francais  4828
+   3288 mots  1 partie(s)  3-centre/philippe-horizons  3288
+-- 3 candidats, 3 parties
+14:08:50 début attal-renaissance/ajout-2026-11-24-p1 (essai 1, 18786 mots)
+14:08:50 début collovati-le-peuple-francais/ajout-2026-11-24-p1 (essai 1, 4828 mots)
+14:08:50 début philippe-horizons/ajout-2026-11-24-p1 (essai 1, 3288 mots)
+14:09:19 fin collovati-le-peuple-francais/ajout-2026-11-24-p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/collovati-le-peuple-francais/ajout-2026-11-24/p1: 10 mesures, 0 erreur(s), 0 avertissement(s)
+14:09:19 début doublons collovati-le-peuple-francais (ajout : 10 nouvelles lignes)
+14:09:22 FINAL (ajout) collovati-le-peuple-francais : 134 anciennes, 10 lignes nouvelles, 0 fusionnées -> 10 mesures ajoutées ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/6-divers/collovati-le-peuple-francais.jsonl: 144 mesures, 0 erreur(s), 1 avertissement(s)
+14:09:35 fin philippe-horizons/ajout-2026-11-24-p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/3-centre/philippe-horizons/ajout-2026-11-24/p1: 13 mesures, 0 erreur(s), 0 avertissement(s)
+14:09:35 début doublons philippe-horizons (ajout : 13 nouvelles lignes)
+14:09:42 FINAL (ajout) philippe-horizons : 252 anciennes, 13 lignes nouvelles, 0 fusionnées -> 13 mesures ajoutées ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/3-centre/philippe-horizons.jsonl: 265 mesures, 0 erreur(s), 0 avertissement(s)
+14:12:23 fin attal-renaissance/ajout-2026-11-24-p1 essai 1 : ok ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/3-centre/attal-renaissance/ajout-2026-11-24/p1: 47 mesures, 0 erreur(s), 0 avertissement(s)
+14:12:23 début doublons attal-renaissance (ajout : 47 nouvelles lignes)
+14:12:32 FINAL (ajout) attal-renaissance : 186 anciennes, 47 lignes nouvelles, 1 fusionnées -> 46 mesures ajoutées ; == /Users/juliensalomon/Documents/presidentielle-2027/mesures/3-centre/attal-renaissance.jsonl: 232 mesures, 0 erreur(s), 0 avertissement(s)
+14:12:32 bilan : attal-renaissance ok, collovati-le-peuple-francais ok, philippe-horizons ok
+   13 mesures  1-extreme-gauche/arthaud-lutte-ouvriere.md
+  105 mesures  1-extreme-gauche/kazib-revolution-permanente.md
+   12 mesures  1-extreme-gauche/labib-npa-revolutionnaires.md
+ 1233 mesures  1-extreme-gauche/melenchon-lfi.md
+   37 mesures  2-gauche/batho-generation-ecologie.md
+   31 mesures  2-gauche/bouamrane-ps-dissident.md
+  380 mesures  2-gauche/glucksmann-place-publique-ps.md
+  242 mesures  2-gauche/mikolajczak-equinoxe.md
+  447 mesures  2-gauche/roussel-pcf.md
+  544 mesures  2-gauche/ruffin-debout.md
+  906 mesures  2-gauche/tondelier-les-ecologistes.md
+  232 mesures  3-centre/attal-renaissance.md
+  364 mesures  3-centre/becht-sans-etiquette.md
+  265 mesures  3-centre/philippe-horizons.md
+  472 mesures  4-droite/dupont-aignan-debout-la-france.md
+  300 mesures  4-droite/lisnard-nouvelle-energie.md
+  718 mesures  4-droite/retailleau-les-republicains.md
+  205 mesures  5-extreme-droite/le-pen-rn.md
+  170 mesures  5-extreme-droite/philippot-les-patriotes.md
+   54 mesures  5-extreme-droite/zemmour-reconquete.md
+  219 mesures  6-divers/asselineau-upr.md
+  737 mesures  6-divers/branco-les-ruches.md
+   13 mesures  6-divers/cheve-la-france-adulte.md
+  144 mesures  6-divers/collovati-le-peuple-francais.md
+   57 mesures  6-divers/egger-solution-democratique.md
+   30 mesures  6-divers/lalanne-france-libre.md
+  161 mesures  6-divers/lassalle-resistons.md
+   86 mesures  6-divers/legendre-a-nous-maintenant.md
+  569 mesures  6-divers/markovic-parti-animaliste.md
+   11 mesures  6-divers/mathieu-sans-etiquette.md
+   70 mesures  6-divers/mlekuz-trajectoire.md
+   15 mesures  6-divers/polony-nous-sommes-la-france.md
+   99 mesures  6-divers/rohou-mei.md
+  413 mesures  6-divers/tinland-republique-citoyenne.md
+-- 9354 mesures -> mesures/toutes-les-mesures.csv

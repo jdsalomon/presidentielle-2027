@@ -1,0 +1,117 @@
+{
+ "unite": "retailleau-les-republicains/logement",
+ "a_examiner": [
+  {
+   "ref": "logement/renovation-energetique-aides",
+   "position": "Réduire la dépense de MaPrimeRénov' (2 Md€ d'économies), relais et TVA sur les certificats, et sortir l'électricité des CEE pour baisser les factures de 5 %."
+  },
+  {
+   "ref": "logement/logement-social-production",
+   "position": "Plafonner à 30 % les aides et avantages fiscaux pour les territoires déjà très sociaux, supprimer en cinq ans l'exonération d'IS des HLM (350 M€/an) au profit du FNAP, et favoriser la cession d'actifs à des foncières avec investisseurs institutionnels (TSDI)."
+  },
+  {
+   "ref": "logement/fiscalite-immobiliere",
+   "position": "Statut du bailleur privé avec amortissement du bâti à 4 % par an, bonifié pour loyers modérés, option PFU à 30 %, cadre stable dix ans ; déduction des intérêts d'emprunt pour familles, choc de transmission et fin de l'exonération d'IS des HLM."
+  },
+  {
+   "ref": "logement/sans-abrisme-hebergement",
+   "position": "Conditionner l'hébergement d'urgence à la régularité du séjour (fermé aux personnes sous OQTF, 0,5 Md€ d'économies dès 2027) et plafonner sa durée à dix-huit mois."
+  },
+  {
+   "ref": "logement/encadrement-loyers",
+   "position": "Supprimer l'encadrement issu de la loi ELAN et les plafonnements de la loi de 1989 dès le début du quinquennat ; loyer librement fixé à la signature du bail."
+  },
+  {
+   "ref": "logement/normes-materiaux-filiere",
+   "position": "Moratoire normatif de dix ans (RE2020 maintenue sans paliers 2028 et 2031), contrôle a posteriori, levée des freins à la préfabrication hors site, interdiction de la surtransposition du droit européen."
+  },
+  {
+   "ref": "logement/foncier",
+   "position": "Déployer le BRS en mobilisant prioritairement le foncier public confié aux OFS, avec décote d'environ 30 %."
+  },
+  {
+   "ref": "logement/sru",
+   "position": "Supprimer les quotas de 20 et 25 % ; aucun objectif en zone non tendue, objectifs en volume par contrat avec le préfet en zone tendue, et plafond de 30 % pour les aides."
+  },
+  {
+   "ref": "logement/expulsions-squat-impayes",
+   "position": "Expulsion administrative des squatteurs sous dix jours, exécution des décisions d'expulsion sous trente jours avec indemnisation automatique, impayés sanctionnés par une contravention de 5e classe et expulsion en référé, coupure d'eau et d'électricité en cas d'occupation illégale."
+  },
+  {
+   "ref": "logement/zan-etalement-densification",
+   "position": "Supprimer le ZAN (bâtiments agricoles sortis du champ, terrains industriels) dès le début du quinquennat ; densification douce pavillonnaire en zones détendues."
+  },
+  {
+   "ref": "logement/logement-jeunes-etudiants",
+   "position": "Appliquer la suppression des APL pour étudiants étrangers hors UE non boursiers (200 M€/an) et exclure ceux dont les parents sont dans les deux derniers déciles."
+  },
+  {
+   "ref": "logement/meubles-touristiques",
+   "position": "Encourager les maires à utiliser la loi Le Meur : enregistrement, limitation à 90 ou 120 jours, changement d'usage pour résidences secondaires."
+  },
+  {
+   "ref": "logement/adaptation-chaleur",
+   "position": "Maintenir et stabiliser la RE2020 sans paliers 2028 et 2031, en facilitant la prise en compte du confort d'été."
+  },
+  {
+   "ref": "logement/construction-volume",
+   "position": "Produire 1 million de logements supplémentaires en cinq ans (trajectoire de 450 000 par an), par le statut du bailleur privé, la fin des interdictions DPE, la transformation de bureaux et les friches. Loi d'urgence pour ramener les délais de sept à trois ans, TVA de 9 000 € par logement neuf aux communes et contrats État-collectivités."
+  },
+  {
+   "ref": "logement/aides-personnelles-logement",
+   "position": "Conserver l'APL tout en la recentrant : suppression pour les étudiants étrangers hors UE non boursiers (200 M€), exclusion des étudiants des deux derniers déciles (200 à 300 M€)."
+  },
+  {
+   "ref": "logement/passoires-dpe",
+   "position": "Fin des interdictions de louer liées au DPE (diagnostic informatif), coefficient d'énergie primaire abaissé de 1,9 à 1,2 ; environ 450 000 logements concernés."
+  },
+  {
+   "ref": "logement/urbanisme-procedures",
+   "position": "Loi d'urgence pour passer de sept à trois ans (guichet unique, silence valant accord), PLU allégé, contrôle a posteriori, intérêt à agir limité, consignation, procédure prioritaire et purge raccourcie, friches en intérêt public majeur."
+  },
+  {
+   "ref": "logement/etrangers-logement",
+   "position": "Fin de l'accès des étrangers irréguliers ou sous OQTF à l'hébergement d'urgence (0,5 Md€), suppression des APL des étudiants étrangers hors UE non boursiers, regroupement familial soumis à plus de ressources et logement vérifié."
+  },
+  {
+   "ref": "logement/attribution-parc-social",
+   "position": "Attribution prioritaire aux actifs et familles, accès limité aux ménages sous le 5e décile (~25 000 €), avis favorable du maire, réexamen tous les cinq ans avec sortie sous 12 à 18 mois, surloyer dès le premier euro de dépassement, fin progressive du DALO et restitution du contingent aux maires."
+  },
+  {
+   "ref": "logement/accession-propriete",
+   "position": "Refonder le PTZ (primo-accédants, neuf et ancien, sans zonage), déduction d'intérêts d'emprunt selon le nombre d'enfants, BRS sur foncier public (décote ~30 %), PSLA, vente de pavillons HLM, transfert des prêts et choc de transmission des dons à 150 000 € (moins de 30 ans) et 100 000 € (moins de 40 ans)."
+  },
+  {
+   "ref": "logement/financement-epargne-credit",
+   "position": "Recentrer Action Logement et la PEEC sur le logement des salariés, contingent préfectoral à 5 %, 850 M€ réorientés vers les salariés, cession d'actifs HLM à des foncières (TSDI) et transfert des prêts immobiliers."
+  },
+  {
+   "ref": "logement/reconversion-friches-bureaux",
+   "position": "Régime déclaratif en mairie pour transformer bureaux, commerces et locaux vacants (150 000 logements en cinq ans), friches en intérêt public majeur, normes simplifiées et registre national des friches."
+  },
+  {
+   "ref": "logement/renovation-urbaine-quartiers",
+   "position": "Ne pas renouveler le programme après le NPNRU en 2030 (économie de 100 à 150 M€/an), les 850 M€ d'Action Logement étant réorientés vers le logement des salariés."
+  },
+  {
+   "ref": "logement/habitat-indigne-controle",
+   "position": "Permis de diviser obligatoire en zone tendue ou avec quartier prioritaire, substitution du préfet au maire pour interdire de louer en cas d'indignité, pérennisation du refus des colocations indignes."
+  },
+  {
+   "ref": "logement/logement-salaries-agents",
+   "position": "Recentrer Action Logement et la PEEC sur le logement des salariés, ramener le contingent préfectoral à 5 % (40 000 attributions par an rendues aux salariés) et accès prioritaire au logement social pour la petite enfance."
+  },
+  {
+   "ref": "logement/droit-au-logement",
+   "position": "Supprimer progressivement le DALO, exclure définitivement le ménage refusant une solution adaptée, et restituer progressivement aux maires le contingent préfectoral."
+  },
+  {
+   "ref": "logement/vente-deconventionnement-hlm",
+   "position": "Vendre 10 % des pavillons HLM aux locataires après dix ans avec 20 % de décote ; durée de conventionnement fixe avec déconventionnement possible et remplacement par du neuf ; interdiction de la vente à perte en opérations mixtes."
+  },
+  {
+   "ref": "logement/role-maires-incitations",
+   "position": "Fraction forfaitaire de TVA de 9 000 € par logement neuf reversée à la commune, financée par les recettes de la reprise, et contrats État-collectivités fixant une trajectoire de production."
+  }
+ ]
+}

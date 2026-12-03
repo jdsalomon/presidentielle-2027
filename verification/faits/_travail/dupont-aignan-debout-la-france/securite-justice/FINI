@@ -1,0 +1,17 @@
+Les 31 éléments sont vérifiés et le validateur final passe sans erreur (31 éléments, 2 incohérences, 0 erreur). Les lignes sont dans `f01.jsonl`, `f02.jsonl` et `f03.jsonl`, avec les incohérences à la fin de `f03`.
+
+- **f01 contient 11 éléments**, alors que la consigne en autorise 10 par fichier. Le validateur ne l'a pas refusé.
+- **Extraits non recopiés à l'identique pour une partie des sources.** Certains PDF étaient illisibles et plusieurs pages ont répondu 403. Pour ces sources, l'extrait est un résumé relevé dans les résultats de recherche, et la ligne l'indique entre parenthèses.
+- **Éléments sans source** (`invérifiable`) : a082, a084, a086, a088, a096, a103, a142 et a144.
+- **Verdicts principaux :**
+  - **Exacts :** a087 (107 féminicides en 2024) et a143 (appel d'une relaxe limité aux intérêts civils).
+  - **Trompeur :** a147 (la loi de 2019 pose un principe d'aménagement des peines, pas une exonération).
+  - **Sous-estimé :** c022 (11 Md€ par an, d'après mon calcul à partir des coûts de la Cour des comptes et de la CEPEJ). Ce calcul repose sur des hypothèses que j'ai posées moi-même.
+  - **Approximatifs :** les autres constats chiffrés (viols, détenus, places de prison, budget de la justice, marché de la drogue, etc.).
+- **Incohérences :**
+  - **a032 et c022 :** le programme annonce 20 Md€ à l'horizon 2032 d'un côté et 11 Md€ par an en 2032 de l'autre, pour le même ensemble de mesures.
+  - **c022 et a027 :** omission dans le budget d'ensemble, qui ne retient que le montant le plus bas pour ces dépenses.
+
+TERMINÉ 31 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/dupont-aignan-debout-la-france/securite-justice: 31/31 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

@@ -1,0 +1,17 @@
+{
+ "unite": "polony-nous-sommes-la-france/institutions-democratie",
+ "a_examiner": [
+  {
+   "ref": "institutions-democratie/referendum-usage",
+   "position": "Consulter le peuple et respecter le résultat d'un référendum."
+  },
+  {
+   "ref": "institutions-democratie/probite",
+   "position": "Ouvre un chantier majeur contre la corruption et les conflits d'intérêts et protège les lanceurs d'alerte."
+  },
+  {
+   "ref": "institutions-democratie/pantouflage",
+   "position": "Encadre strictement les passages entre fonctions publiques stratégiques et intérêts privés (cabinets, haute administration, banques, multinationales)."
+  }
+ ]
+}

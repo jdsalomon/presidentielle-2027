@@ -1,0 +1,45 @@
+{
+ "unite": "mikolajczak-equinoxe/enseignement-superieur-recherche",
+ "a_examiner": [
+  {
+   "ref": "enseignement-superieur-recherche/formation-sante",
+   "position": "CESP par défaut pour tous les étudiants en médecine avec soutien économique contre engagement d'exercice; nouvelles facultés et antennes en zones sous-dotées; stages d'internat facilités dans ces territoires."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/cir",
+   "position": "Barème progressif dès 2027 : 30 % jusqu'à 2 M€ de dépenses, 20 % de 2 à 10 M€, 5 % de 10 à 100 M€, rien au-delà (3 Md€ de recettes); PME inchangées."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/energie-nucleaire",
+   "position": "0,6 Md€ en 2027 : CEA 0,3, filière et fournisseurs 0,1, formation 0,1, Autorité de sûreté 0,1."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/ia-numerique",
+   "position": "Financer la recherche en IA (0,2 Md€ en 2027)."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/organisation-cursus",
+   "position": "Socle commun sur les transitions (économie circulaire, santé environnementale, IA…) prolongeant France 2030 en France 2050, et « santé partout » dans les formations."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/formation-continue",
+   "position": "Faire réserver par France Compétences une part significative des certifications aux formations ciblant les compétences de demain."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/apprentissage-stages",
+   "position": "Bonifier le financement de l'apprentissage dans les nouvelles formations aux compétences de demain et réserver le solde de la taxe d'apprentissage aux établissements incluant le socle commun."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/ingenieurs-filieres",
+   "position": "Financer la formation aux métiers industriels (0,2 Md€ en 2027) et démultiplier les capacités de formation dans chaque secteur vital ou stratégique."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/maillage-territorial",
+   "position": "D'ici 2040, chaque pays de France dispose d'un pôle universitaire et de formation; nouvelles facultés de médecine et antennes en zones sous-dotées."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/recherche-agri-env",
+   "position": "Financer la recherche d'alternatives aux pesticides (PARSADA, 0,03 Md€ en 2027)."
+  }
+ ]
+}

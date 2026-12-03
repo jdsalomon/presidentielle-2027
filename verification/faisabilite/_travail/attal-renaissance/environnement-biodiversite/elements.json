@@ -1,0 +1,41 @@
+{
+ "unite": "attal-renaissance/environnement-biodiversite",
+ "a_examiner": [
+  {
+   "ref": "environnement-biodiversite/eau-prelevements-stockage",
+   "position": "Réaliser des retenues agricoles et instaurer des sanctions sécheresse, chantiers du plan Eau."
+  },
+  {
+   "ref": "environnement-biodiversite/eau-gouvernance",
+   "position": "Créer un ministère de l'Eau pour coordonner les acteurs et piloter le plan eau."
+  },
+  {
+   "ref": "environnement-biodiversite/eau-reseaux-qualite",
+   "position": "Réparer d'abord les 500 réseaux les plus vétustes pour économiser 1 000 milliards de litres par an d'ici 2035, dépistage automatique des PFAS dans les captages, plan Eau financé à euro constant par 600 M€ redéployés."
+  },
+  {
+   "ref": "environnement-biodiversite/mines",
+   "position": "Viser 30 % des besoins en matières premières couverts par réutilisation et recyclage."
+  },
+  {
+   "ref": "environnement-biodiversite/pfas-chimiques",
+   "position": "Dépistage automatique des PFAS dans tous les captages d'eau potable, avec pollueur-payeur et sanctions dissuasives."
+  },
+  {
+   "ref": "environnement-biodiversite/animaux-compagnie",
+   "position": "Mieux encadrer les ventes en ligne, supprimer les salons du chiot et du chaton, sanctionner les animaleries et créer un fichier national des personnes interdites de détenir un animal."
+  },
+  {
+   "ref": "environnement-biodiversite/statut-institutions-animaux",
+   "position": "Punir d'une amende forfaitaire délictuelle dès le premier acte de maltraitance animale, en complément du fichier national des personnes interdites de détenir un animal."
+  },
+  {
+   "ref": "environnement-biodiversite/eau-tarif-acces",
+   "position": "Bouclier tarifaire garantissant aux familles un prix bas sur l'eau du quotidien, dans le plan eau financé à euro constant."
+  },
+  {
+   "ref": "environnement-biodiversite/eaux-usees-reutilisation",
+   "position": "Développer la réutilisation des eaux usées, chantier du plan Eau."
+  }
+ ]
+}

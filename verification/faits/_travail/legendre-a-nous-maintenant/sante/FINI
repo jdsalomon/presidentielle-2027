@@ -1,0 +1,20 @@
+Les 6 éléments sont vérifiés et le validateur passe à zéro erreur. Les résultats sont dans `f01.jsonl` (6 lignes) et `f02.jsonl` (2 lignes d'incohérence et d'omission).
+
+| Élément | Verdict | Raison |
+|---|---|---|
+| a015 | faux | Le reste à charge des ménages est de 20 Md€ en 2024, soit 292 € par habitant et 7,8 % de la consommation de soins et de biens médicaux (DREES). |
+| a016 | approximatif | La France est parmi les pays de l'UE au plus faible reste à charge, derrière le Luxembourg et la Croatie. La moyenne de l'UE est de 14,8 %. Aucune liste officielle de pays à reste à charge nul n'a été trouvée. |
+| a030 | invérifiable | Aucune série sur dix ans du nombre d'arrêts n'a été trouvée. Les indemnités journalières maladie du régime général passent de 6,8 Md€ en 2014 à 11,3 Md€ en 2025, mais c'est un montant, pas un nombre d'arrêts. |
+| a031 | approximatif | Les indemnités journalières maladie sont de 11,3 Md€ (régime général) à 12,1 Md€ en 2025. Un chiffre de 17,9 Md€ existe sur un périmètre plus large. Aucune source ne donne 14 Md€, et le chiffre de 9 millions d'arrêts en 2025 n'est pas confirmé. |
+| a032 | invérifiable | Les pages de l'OCDE ont renvoyé une erreur 403 ou un PDF illisible, donc aucun extrait n'a pu être recopié. |
+| c004 | faux | Le texte donne un déficit de 10 % sur 680 Md€. Le déficit officiel est d'environ 23 Md€ pour 2025, soit environ 3,4 %. Une baisse de 10 % des prestations représenterait environ 68 Md€, soit environ trois fois le déficit. |
+
+Les deux lignes de `f02.jsonl` sont :
+- **Incohérence (a015 et c004)** : le texte veut préserver un reste à charge de 0 €, puis propose de réduire les remboursements.
+- **Omission (c004)** : la baisse de 10 % des prestations n'est ni chiffrée en euros ni répartie entre les postes.
+
+Plusieurs pages officielles étaient inaccessibles : le dossier de presse du ministère de la Santé, le PDF de la Cour des comptes et le rapport de mai 2026 de la commission des comptes de la Sécurité sociale. Les chiffres qui en viennent (9,1 millions d'arrêts en 2024, 17,9 Md€, déficit de 21,6 Md€, 666 Md€ de dépenses) ne viennent que de résumés de recherche. Je les ai signalés comme non relus et je ne m'en suis servi comme preuve pour aucun verdict.
+
+TERMINÉ 6 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/legendre-a-nous-maintenant/sante: 6/6 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

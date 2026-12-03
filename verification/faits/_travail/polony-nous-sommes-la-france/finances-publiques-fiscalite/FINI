@@ -1,0 +1,11 @@
+L'affirmation « Notre dette est immense » est exacte, et le validateur ne signale aucune erreur.
+
+- **Données :** fin 2025, la dette publique au sens de Maastricht atteint 115,6 % du PIB selon l'Insee, contre 112,6 % fin 2024. Les comptes annuels révisés donnent 115,7 % (3 460,5 Md€).
+- **Comparaison européenne :** d'après Eurostat (avril 2026), la moyenne est de 87,8 % pour la zone euro et de 81,7 % pour l'UE. Ces chiffres viennent d'une recherche web, je n'ai pas rouvert la page Eurostat.
+- **Verdict :** « immense » n'a pas de seuil chiffré. Le montant, le ratio au PIB, la comparaison européenne et la hausse sur un an vont tous dans le même sens, donc rien ne contredit l'énoncé. Le candidat ne cite aucune source (`source_candidat` : absente).
+- **Source de la ligne :** la page Insee « Dette et déficit publics au sens de Maastricht en 2025 ». La date « 2026-08 » dans la ligne est la date de publication relevée sur cette page. Je ne l'ai pas recoupée avec une autre source.
+- **Incohérences :** je n'en ai trouvé aucune, puisqu'il n'y a qu'un seul élément. Je n'ai donc écrit aucun fichier d'incohérences. Le fichier `f01.jsonl` contient la seule ligne.
+
+TERMINÉ 1 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/polony-nous-sommes-la-france/finances-publiques-fiscalite: 1/1 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

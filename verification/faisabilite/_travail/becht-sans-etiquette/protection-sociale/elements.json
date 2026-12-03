@@ -1,0 +1,109 @@
+{
+ "unite": "becht-sans-etiquette/protection-sociale",
+ "a_examiner": [
+  {
+   "ref": "protection-sociale/remboursement-soins",
+   "position": "Accès permanent à la sécurité sociale via la Caisse des Français de l'étranger, sans délai de carence au retour, contre cotisation tout au long de la vie d'expatrié."
+  },
+  {
+   "ref": "protection-sociale/fraude",
+   "position": "Mieux contrôler la CMU, les arrêts maladie et les accidents du travail."
+  },
+  {
+   "ref": "protection-sociale/assurance-chomage",
+   "position": "Instaurer un CDI universel portable garanti par l'État, qui remplacerait l'assurance chômage ; plus de 20 Md€ d'économies sur les 80 Md€ consacrés au chômage et à l'inactivité."
+  },
+  {
+   "ref": "protection-sociale/garantie-emploi",
+   "position": "CDI universel portable garanti par l'État via une Entreprise pour l'Emploi, salaire minimum maintenu avec obligation de formation, plus de 20 Md€ d'économies."
+  },
+  {
+   "ref": "protection-sociale/handicap-droits",
+   "position": "Renforcer les MDPH pour traiter les dossiers plus vite, prolonger la prise en charge des jeunes, favoriser l'inclusion par le sport."
+  },
+  {
+   "ref": "protection-sociale/financement-secu",
+   "position": "Financer la branche dépendance par une dotation montant à plusieurs dizaines de milliards."
+  },
+  {
+   "ref": "protection-sociale/politique-familiale",
+   "position": "Allocations familiales dès le premier enfant, plafonnées au-delà du cinquième."
+  },
+  {
+   "ref": "protection-sociale/hebergement-urgence",
+   "position": "Porter les places d'hébergement d'urgence au niveau des besoins réels, y compris pour les femmes fuyant un conjoint violent."
+  },
+  {
+   "ref": "protection-sociale/scolarite-handicap",
+   "position": "Scolarisation en classe ordinaire ou Ulis avec accompagnants au statut revalorisé, davantage de classes spécialisées, réouverture de places en IME avec passerelles."
+  },
+  {
+   "ref": "protection-sociale/minima-sociaux",
+   "position": "Le CDI universel remplacerait l'assurance chômage, le revenu de solidarité et les aides au logement ; convergence des minima par un panier d'aides."
+  },
+  {
+   "ref": "protection-sociale/jeunes-revenu",
+   "position": "Prêt étudiant garanti d'environ 50 000 € sur cinq ans, remboursable sur 15 ans selon les revenus."
+  },
+  {
+   "ref": "protection-sociale/maintien-domicile",
+   "position": "Maintien à domicile le plus longtemps possible via une filière de la dépendance et revalorisation des métiers d'auxiliaire de vie."
+  },
+  {
+   "ref": "protection-sociale/aah",
+   "position": "Statut adapté, accompagnement vers un emploi sur mesure ou indemnité spéciale pour ceux que santé ou handicap empêche de travailler."
+  },
+  {
+   "ref": "protection-sociale/accessibilite",
+   "position": "Tout lieu accueillant du public accessible, avec pragmatisme sur les moyens ; bus, trains et métros pleinement accessibles en 7 ans."
+  },
+  {
+   "ref": "protection-sociale/contreparties-activite",
+   "position": "Réciprocité : pas de protection sans contribution ; la personne sans poste sous CDI universel doit se former ou consacrer 25 heures par semaine à une collectivité ou association."
+  },
+  {
+   "ref": "protection-sociale/simplification-aides",
+   "position": "Remplacer assurance chômage, revenu de solidarité et aides au logement par le CDI universel ; faire converger les minima par un panier d'aides."
+  },
+  {
+   "ref": "protection-sociale/minimum-vieillesse",
+   "position": "Complément de dignité garantissant au moins 1 200 €/mois pour une carrière complète ou un travail jusqu'à un âge avancé."
+  },
+  {
+   "ref": "protection-sociale/dependance-organisation",
+   "position": "Guichet unique et autorité de coordination, financement de la 5e branche par une dotation de plusieurs dizaines de milliards, pacte intergénérationnel via les Maisons de Vie."
+  },
+  {
+   "ref": "protection-sociale/emploi-handicap",
+   "position": "Statut adapté et accompagnement vers un emploi sur mesure ou une indemnité spéciale."
+  },
+  {
+   "ref": "protection-sociale/modele-social",
+   "position": "Protection de la naissance à la mort pour tout résident régulier (« contrat universel »), réciprocité (pas de protection sans contribution), récapitulatif annuel des prélèvements et prestations."
+  },
+  {
+   "ref": "protection-sociale/arrets-maladie",
+   "position": "Mieux contrôler les arrêts maladie, la CMU et les accidents du travail."
+  },
+  {
+   "ref": "protection-sociale/depenses-sociales",
+   "position": "Près de 20 Md€ d'économies grâce au nouveau modèle social fondé sur la réimplication de chacun."
+  },
+  {
+   "ref": "protection-sociale/isolement",
+   "position": "Maisons de Vie animées par des bénévoles, à moyens constants, avec statut, assurance et points de retraite, et pacte intergénérationnel."
+  },
+  {
+   "ref": "protection-sociale/protection-enfance",
+   "position": "Prolonger l'aide sociale à l'enfance jusqu'à 25 ans au lieu de 18 ans."
+  },
+  {
+   "ref": "protection-sociale/victimes",
+   "position": "Porter les places d'hébergement d'urgence au niveau des besoins, y compris pour les femmes fuyant un conjoint violent."
+  },
+  {
+   "ref": "protection-sociale/aide-juridictionnelle",
+   "position": "Revaloriser l'aide juridictionnelle."
+  }
+ ]
+}

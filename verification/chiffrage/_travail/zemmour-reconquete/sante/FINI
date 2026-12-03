@@ -1,0 +1,17 @@
+Les 5 mesures du thème « santé » sont dans `e01.jsonl`. Le validateur donne 0 erreur. Trois ont un montant et deux sont inestimables.
+
+| Mesure | Estimation | Méthode et confiance |
+|---|---|---|
+| 028, déserts médicaux (mesure d'orientation) | Inestimable | Doublon de 046 : pas de dispositif propre, et les actions concrètes sont chiffrées dans 046, 047 et 048. |
+| 046, 1000 médecins salariés | 0,095 à 0,15 Md€ par an | Calcul, confiance faible. La borne basse vient du centre de santé de Saône-et-Loire (6,67 M€ pour 70 médecins). La borne haute vient du salaire brut des médecins hospitaliers (Insee, 8 207 €/mois) avec un coefficient employeur de 1,5. |
+| 047, réouverture de services de proximité | Inestimable | Le nombre et le type de services à rouvrir ne sont pas précisés. |
+| 048, 40 000 personnels hospitaliers | 2,0 à 2,9 Md€ par an | Calcul, confiance moyenne. Salaire brut moyen de la fonction publique hospitalière en 2023 (3 493 €/mois, Insee), avec un coût employeur de 1,2 à 1,7 fois le brut. |
+| 051, relocalisation des médicaments essentiels | 0,3 à 0,5 Md€ par an, lissé sur 5 ans | Calcul, confiance faible. Le Sénat compte une cinquantaine de médicaments essentiels. Pour le paracétamol à Roussillon, l'aide publique est de 30 à 40 M€ pour environ 100 M€ investis. |
+
+- **Coefficients employeur :** les coefficients de 1,5 (046) et de 1,2 à 1,7 (048) sont mes hypothèses. Je n'ai trouvé que le taux de cotisation retraite employeur (CNRACL, 37,65 % en 2026), pas le taux global.
+- **Marge sur 051 :** la marge de 0,1 Md€ sur la borne haute est aussi une hypothèse sans source.
+- **Mesure 047 :** les repères sourcés (déficit annuel de 537 à 763 k€ pour l'obstétrique de Cognac, investissement de 8 à 10 M€ pour une maternité) ne suffisent pas sans nombre de services. Les effectifs de ces services recoupent en partie les 40 000 postes de la mesure 048.
+
+TERMINÉ 3 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/zemmour-reconquete/sante: 5/5 mesures chiffrées, 0 erreur(s)

@@ -1,0 +1,57 @@
+{
+ "unite": "asselineau-upr/sante",
+ "a_examiner": [
+  {
+   "ref": "sante/couverture-remboursement",
+   "position": "Consolide l'Assurance maladie et met fin aux déremboursements (document antérieur)."
+  },
+  {
+   "ref": "sante/deserts-medicaux",
+   "position": "Cartographie des déserts médicaux où les médecins auraient une majoration de 20 % sur leurs actes, prise en charge par la Sécurité sociale."
+  },
+  {
+   "ref": "sante/hopital-capacites",
+   "position": "+15 % de budget hospitalier dès le premier budget, 30 000 lits rouverts (265 000 au total), plus de 80 % de l'apport budgétaire aux lits et soignants, moratoire sur les fermetures (documents antérieurs)."
+  },
+  {
+   "ref": "sante/prevention",
+   "position": "Encourage la prévention en consolidant l'Assurance maladie et en mettant fin aux déremboursements (document antérieur)."
+  },
+  {
+   "ref": "sante/alimentation",
+   "position": "Renforce le cadre réglementaire des établissements de restauration rapide et la qualité nutritionnelle de leurs produits (document antérieur)."
+  },
+  {
+   "ref": "sante/financement-hopital",
+   "position": "Affecte plus de 80 % de l'apport budgétaire à l'hôpital aux lits et postes de soignants plutôt qu'aux postes administratifs (document antérieur)."
+  },
+  {
+   "ref": "sante/souverainete-medicaments",
+   "position": "Pôle public de recherche et production par regroupement d'institutions publiques et laboratoires privés nationalisés, autosuffisance en dix ans (documents antérieurs)."
+  },
+  {
+   "ref": "sante/dependance-ehpad",
+   "position": "Favorise le maintien à domicile des personnes dépendantes et renforce la surveillance des Ehpad contre la maltraitance (documents antérieurs)."
+  },
+  {
+   "ref": "sante/sante-environnement",
+   "position": "Interdit les pesticides dangereux comme le glyphosate, sans perte de revenus pour les agriculteurs (document antérieur)."
+  },
+  {
+   "ref": "sante/pandemies-crises",
+   "position": "Loi sur l'éthique médicale incluant liberté vaccinale, suppression du passe, interdiction constitutionnelle des confinements non limités, transparence des contrats et des conseils de défense (documents antérieurs)."
+  },
+  {
+   "ref": "sante/recherche-sante",
+   "position": "Déclare « Grande cause nationale » l'amélioration des taux de guérison pour cancer, maladies auto-immunes et Alzheimer (document antérieur)."
+  },
+  {
+   "ref": "sante/regulation-pharma",
+   "position": "Interdit toute rémunération des médecins hospitaliers par les laboratoires et dévoile les contrats de l'État et de l'UE avec les entreprises pharmaceutiques (documents antérieurs)."
+  },
+  {
+   "ref": "sante/discriminations-soins",
+   "position": "Réaffirme par la loi liberté de prescription, secret médical, consentement éclairé et liberté vaccinale (document antérieur)."
+  }
+ ]
+}

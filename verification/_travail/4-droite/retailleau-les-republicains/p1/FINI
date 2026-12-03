@@ -1,0 +1,15 @@
+TERMINÉ 295 affirmations, 119 chiffrages
+
+Le validateur donne 0 erreur sur le dossier `p1`. J'ai lu en entier les sept fichiers de ma liste.
+
+- **Page web `le-projet-avecretailleau.md` :** c'est surtout un sommaire, avec les nombres de mesures par thème. Je n'en ai tiré qu'une affirmation (a295), sur les 133 mesures et les 60 questions de la FAQ.
+- **Incohérences internes relevées :**
+  - Le livret famille donne 1,5 Md€ dans le texte pour la bonification du troisième enfant, mais sa note de bas de page calcule 3 Md€. J'ai relevé les deux (a270, a271 et b07).
+  - Le livret agriculture dit « près de 60 % » des agriculteurs partants d'ici 2030 à la page 2, et « entre 40 % et 60 % » à la page 24 (a137, a138).
+- **Passages illisibles ou à doute :**
+  - Le livret électricité écrit « environ 8 000 d'uranium naturel » : l'unité manque dans l'OCR, et je l'ai laissée telle quelle (a245).
+  - Les graphiques et pyramides des âges n'ont pas été relevés comme affirmations, faute de chiffre lisible dans le texte.
+  - Les notes techniques et documents de travail cités en renvoi (« Les 50 normes », « Trajectoire 80 ans », etc.) ne font pas partie du corpus. Je les ai notés comme sources (type `source`), sans pouvoir vérifier leur contenu.
+- **Doublons à fusionner avec les autres parties :** le règlement de 1 623 heures, la règle d'or, l'ARENH et la fin des CEE reviennent probablement dans les autres fichiers. J'ai déjà fusionné les doublons internes à ma partie en ajoutant les sources supplémentaires à la même ligne.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/4-droite/retailleau-les-republicains/p1: 295 affirmations, 119 chiffrages, 0 erreur(s)

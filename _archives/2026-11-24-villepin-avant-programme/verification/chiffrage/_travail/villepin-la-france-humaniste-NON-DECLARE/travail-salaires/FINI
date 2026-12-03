@@ -1,0 +1,16 @@
+Les quatre mesures ont une ligne et le validateur ne signale aucune erreur.
+
+- **018, droit à la requalification adossé au CPF :** 0,2 à 0,7 Md€ par an, par calcul (confiance faible). Le chiffre repose sur une hypothèse de +10 à +40 % de la dépense actuelle du CPF. Cette ligne et les deux suivantes étaient déjà dans `e01.jsonl`.
+- **021, prévention en entreprise :** 0,1 à 0,4 Md€ par an, par calcul (confiance faible). C'est un renfort de +25 à +100 % des 382 M€ que la branche accidents du travail et maladies professionnelles consacre à la prévention.
+- **022, conditionner les exonérations de charges :** inestimable. Le programme ne précise ni le critère de « qualité au travail », ni les exonérations visées, ni la sanction.
+- **053, bascule de 200 Md€ vers une CSG universelle :** refaite dans `e02.jsonl`, avec un effet net de 0 à 18 Md€ par an, en perte de recettes (confiance faible).
+  - **Calcul :** les 200 Md€ de cotisations correspondent à environ 11 points de CSG, à 17,9 Md€ le point en 2025 (Commission des comptes de la Sécurité sociale).
+  - **Borne basse :** une bascule à rendement égal donne un effet net nul.
+  - **Borne haute :** un écart de compensation d'un point de CSG, soit environ 18 Md€. C'est mon hypothèse, pas un chiffre publié.
+  - **Limite de la source :** le programme ne donne ni le taux, ni l'assiette, ni le sort des cotisations patronales. La source citée donne la valeur du point, mais la page n'a pas pu être relue en entier : l'extrait recopié est la part des revenus d'activité, 67,1 %. Je n'ai pas pu ouvrir la fiche FIPECO, qui a renvoyé une erreur 404.
+
+J'ai aussi ajouté `operation_financiere: false` aux trois lignes de `e01.jsonl`, comme le validateur le demandait.
+
+TERMINÉ 3 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/villepin-la-france-humaniste-NON-DECLARE/travail-salaires: 4/4 mesures chiffrées, 0 erreur(s)

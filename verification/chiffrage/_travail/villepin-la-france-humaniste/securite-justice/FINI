@@ -1,0 +1,14 @@
+Les 13 mesures ont une ligne, et le validateur ne signale plus aucune erreur.
+
+- **Lignes déjà écrites (e01.jsonl) :** le validateur refusait les lignes 073 et 074, dont la seule source était la Fondation des femmes. J'y ai ajouté deux sources officielles ou publiques. La première est l'étude de Santé publique France, qui chiffre le coût des violences conjugales à 3,6 Md€ en 2012. La seconde, pour 074, est le rapport de la commission des finances du Sénat. Je l'ai lu via un article de Public Sénat et non dans le rapport lui-même (le PDF du Sénat était illisible).
+- **Lignes ajoutées (e02.jsonl) :**
+  - **217 (parcours de prévention et de détection) :** 0,03 à 0,15 Md€ par an. La base est le crédit de prévention de 13,3 M€ en 2020, multiplié par 2 à 10. Ce multiplicateur est une hypothèse. La ligne est marquée comme doublon de 073.
+  - **218 (suivi de soins obligatoire des auteurs) :** classée inestimable. Il manque le nombre d'auteurs concernés, la nature du suivi et son coût unitaire.
+
+Presque toutes les estimations sont de confiance faible, car les coûts unitaires de plusieurs lignes sont des hypothèses. Cela concerne par exemple le coût d'un magistrat, la part de l'État dans les polices municipales et le nombre de places de prison. 073 est de confiance moyenne et 080 aussi.
+
+Les mesures 074, 077, 217 et 218 sont rattachées à 073 comme doublons, et 078 à 040. Il ne faut donc pas les additionner à ces deux mesures.
+
+TERMINÉ 12 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/villepin-la-france-humaniste/securite-justice: 13/13 mesures chiffrées, 0 erreur(s)

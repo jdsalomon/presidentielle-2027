@@ -1,0 +1,28 @@
+La position `defense/budget-defense` est examinée et la validation passe sans erreur. La ligne est dans `verification/faisabilite/_travail/lisnard-nouvelle-energie/defense/p01.jsonl`.
+
+- **Juridique :** voie `loi` (loi de finances, éventuellement loi de programmation), verdict `possible`. La procédure de déficit excessif n'interdit pas de réallouer des crédits, mais elle pèse sur toute hausse non compensée.
+- **Politique :** `majorite-suffit`, si le président a une majorité à l'Assemblée. Les votes de 2026 sur la programmation militaire ne disent rien d'un rééquilibrage au détriment d'autres dépenses.
+- **Précédents :** le Royaume-Uni depuis 2025 (défense financée par une baisse de l'aide au développement) et la France de 2019 à 2023. Je n'ai trouvé aucun précédent évalué d'un rééquilibrage d'ensemble vers les quatre fonctions régaliennes.
+
+Limites à connaître :
+
+- La position ne chiffre ni cible ni calendrier pour la défense, et la page du programme consultée ne désigne pas les dépenses à réduire en contrepartie.
+- Les votes sur la programmation militaire viennent d'une source secondaire (Legiwatch), faute d'avoir obtenu les scrutins officiels.
+- Plusieurs PDF et pages officielles n'étaient pas lisibles ou ont refusé l'accès, et je n'en ai tiré aucun extrait.
+- Les extraits viennent d'un outil de lecture qui résume les pages et n'a parfois lu que le début des longs textes. Une relecture sur les pages d'origine reste utile avant publication.
+
+Sources :
+- [Constitution (Conseil constitutionnel)](https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur)
+- [Loi n° 2026-791 (Légifrance)](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054694832)
+- [Procédure de déficit excessif, France (Commission européenne)](https://economy-finance.ec.europa.eu/economic-and-fiscal-governance/stability-and-growth-pact/corrective-arm-excessive-deficit-procedure/excessive-deficit-procedures-overview/france_en)
+- [Votes sur la programmation militaire (Legiwatch)](https://www.legiwatch.fr/loi/actualisant-programmation-militaire-annees-2024-2030-diverses/)
+- [Avis n° 654 (Sénat)](https://www.senat.fr/rap/a25-654/a25-654_mono.html)
+- [Projet de loi de finances 2027 (Sénat)](https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html)
+- [Annonce britannique sur la défense (gov.uk)](https://www.gov.uk/government/news/prime-minister-sets-out-biggest-sustained-increase-in-defence-spending-since-the-cold-war-protecting-british-people-in-new-era-for-national-security)
+- [Aide britannique jusqu'en 2029 (ICAI)](https://icai.independent.gov.uk/html-version/uk-aid-spending-to-2029/)
+- [Insee Première n° 2093](https://www.insee.fr/fr/statistiques/8735252)
+- [Rapport n° 615 sur la programmation militaire (Sénat)](https://www.senat.fr/rap/r24-615/r24-6154.html)
+
+TERMINÉ 1 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/lisnard-nouvelle-energie/defense: 1/1 positions examinées, 0 erreur(s)

@@ -1,0 +1,129 @@
+{
+ "unite": "ruffin-debout/logement",
+ "a_chiffrer": [
+  {
+   "ref": "ruffin-debout-018",
+   "texte": "[ruffin-debout-018] Instaurer une sur-cotisation au fonds du 1 % patronal pour les entreprises qui embauchent des travailleurs essentiels et recourent massivement aux horaires atypiques | incidence estimée : hausse-recettes | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/01-travailleurs-essentiels.md, p. 22 (https://nouspresident.fr/wp-content/uploads/2026/04/Debout-Livret-Campagne_Web.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-162",
+   "texte": "[ruffin-debout-162] Mettre en place des barèmes d'aides plus progressifs, des solutions de financement public pour les restes à charge et des procédures simplifiées pour la rénovation | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/05-travaillisme-ecologique.md, p. 30 (https://nouspresident.fr/wp-content/uploads/2026/09/Livret-Campagne-5-Travaillisme-Ecologique-VDEF.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-163",
+   "texte": "[ruffin-debout-163] Planifier la rénovation à l'échelle des territoires en misant sur les opérations programmées d'amélioration de l'habitat (OPAH) — En s'assurant que les collectivités aient les moyens humains nécessaires (instruction, ingénierie, etc.). | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/05-travaillisme-ecologique.md, p. 34 (https://nouspresident.fr/wp-content/uploads/2026/09/Livret-Campagne-5-Travaillisme-Ecologique-VDEF.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-164",
+   "texte": "[ruffin-debout-164] Étendre les soutiens renforcés à la rénovation aux ménages « intermédiaires » — Barème d'aides, possibilités d'avances de subventions, gratuité de l'accompagnement. | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/05-travaillisme-ecologique.md, p. 34 (https://nouspresident.fr/wp-content/uploads/2026/09/Livret-Campagne-5-Travaillisme-Ecologique-VDEF.pdf) ; corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 51 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-165",
+   "texte": "[ruffin-debout-165] Garantir à tous l'accès aux éco-prêts à taux zéro avec une solution publique — Pour faciliter les investissements des ménages tout en réduisant les besoins de subventions. | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/05-travaillisme-ecologique.md, p. 34 (https://nouspresident.fr/wp-content/uploads/2026/09/Livret-Campagne-5-Travaillisme-Ecologique-VDEF.pdf) ; corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 51 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-166",
+   "texte": "[ruffin-debout-166] Renforcer l'accompagnement humain de la rénovation, en particulier pour les plus fragiles : aller-vers, accompagnement indépendant des entreprises de travaux, auto-rénovation accompagnée — Afin de protéger contre les fraudes et limiter au maximum les devis excessifs. | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/05-travaillisme-ecologique.md, p. 35 (https://nouspresident.fr/wp-content/uploads/2026/09/Livret-Campagne-5-Travaillisme-Ecologique-VDEF.pdf) ; corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 52 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-168",
+   "texte": "[ruffin-debout-168] Intégrer les aides à l'installation de protections solaires et de brasseurs d'air dans les aides à la rénovation « par geste » de MaPrimeRénov' — Aujourd'hui couvertes par une fiche CEE. | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/05-travaillisme-ecologique.md, p. 35 (https://nouspresident.fr/wp-content/uploads/2026/09/Livret-Campagne-5-Travaillisme-Ecologique-VDEF.pdf) ; corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 55 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-169",
+   "texte": "[ruffin-debout-169] Simplifier les « certifications » pour les artisans : prise en charge du temps passé pour obtenir le label RGE et formations plus pratiques — Les jours de formation requis doivent concerner tous les salariés et devenir surtout pratiques, plutôt que fondés sur des QCM. | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/05-travaillisme-ecologique.md, p. 35 (https://nouspresident.fr/wp-content/uploads/2026/09/Livret-Campagne-5-Travaillisme-Ecologique-VDEF.pdf) ; corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 53 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-170",
+   "texte": "[ruffin-debout-170] Diffuser plus largement les travaux d'adaptation du domicile à l'autonomie ou au handicap, dans les rénovations d'ampleur ou de manière spécifique — Aujourd'hui limités à moins de 40 000 logements par an. | chiffres donnés : 40 000 logements par an (reference) | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/05-travaillisme-ecologique.md, p. 31 (https://nouspresident.fr/wp-content/uploads/2026/09/Livret-Campagne-5-Travaillisme-Ecologique-VDEF.pdf) ; corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 51 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-235",
+   "texte": "[ruffin-debout-235] Doubler les montants possibles des prêts à taux zéro (PTZ) pour les accédants — PTZ moyen de 60 000 à 120 000 euros ; gain de pouvoir d'achat de 1 000 à 2 000 euros par an ; nombre de bénéficiaires probablement doublé (d'environ 75 000 à 150 000 par an) ; plus d'1,5 million de ménages bénéficiaires sur 5 ans. | chiffres donnés : 120 000 euros (cible) ; 1,5 million ménages accédants (cible) | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 29 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf) ; corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 25 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-236",
+   "texte": "[ruffin-debout-236] Étendre le doublement du montant des PTZ aux bénéficiaires en cours, notamment ceux ayant subi la hausse des taux d'intérêt depuis 2022 — Pour éviter un effet de seuil entre bénéficiaires avant et après l'entrée en vigueur de la mesure. | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 30 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-237",
+   "texte": "[ruffin-debout-237] Créer une solution publique de prêt à taux réduit « en second ressort » pour les ménages sans accès au crédit uniquement à cause d'un contrat précaire — Après un refus de prêt, une banque publique pourrait proposer un prêt à taux réduit (ex. taux du livret A) en complément du PTZ, pour des revenus réguliers suffisants sur les 48 derniers mois. | chiffres donnés : 48 mois (duree) | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 30 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-239",
+   "texte": "[ruffin-debout-239] Conserver le ciblage social des OFS-BRS tout en renforçant les incitations économiques à leur développement, par exemple par une exonération de taxe foncière pour les OFS compensée par l'État aux collectivités — Les logements en BRS sont 30 % à 50 % moins chers ; l'accès ne doit pas être ouvert à tous mais cibler ménages modestes et classes moyennes. | chiffres donnés : 30 % à 50 % moins chers (reference) | incidence estimée : baisse-recettes | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 32 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-240",
+   "texte": "[ruffin-debout-240] Renforcer le rôle des Établissements publics fonciers (EPF), augmenter fortement leurs moyens financiers et leur faire couvrir l'intégralité du territoire national — Pour lutter contre la spéculation sur le foncier ; avec un meilleur encadrement des plus-values foncières. | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 32 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf) ; corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 49 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-246",
+   "texte": "[ruffin-debout-246] Garantir une véritable police intercommunale du logement : l'État garantit des moyens humains « socles » partout, modulés selon l'habitat indigne, les loyers excessifs et les locations touristiques — Par exemple financement de 75 % du besoin d'ETP « socles », avec formations et accompagnement des référents locaux par les ARS. Environ 800 ETP dédiés à l'habitat indigne aujourd'hui. | chiffres donnés : 75 % du besoin d'ETP socles (taux) ; 800 ETP (reference) | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 36 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf) ; corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 35 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-249",
+   "texte": "[ruffin-debout-249] Réaliser plus systématiquement les « travaux d'office » lorsque les propriétaires ne font pas les travaux d'urgence prescrits, élargir les travaux d'office aux risques liés aux vagues de chaleur (ex. volets) et recouvrer les montants engagés — Les collectivités ou leurs opérateurs réhabilitent puis relouent ou vendent à prix abordable les logements dégradés habités ou vacants, grâce au « plan rénovation ». | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 36 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-254",
+   "texte": "[ruffin-debout-254] Relancer la construction de logements très sociaux (PLAI et PLAI adapté), assortie d'un seuil minimum d'attribution des logements sociaux aux personnes sans-abri ou en hébergement d'urgence | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 38 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-255",
+   "texte": "[ruffin-debout-255] Consolider la gouvernance et le financement du parc de résidences sociales et mieux faire connaître ces structures | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 38 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-257",
+   "texte": "[ruffin-debout-257] Produire chaque année 200 000 logements publics à loyer réglementé, dont 40 000 spécifiquement pour les étudiants et les jeunes travailleurs — Pour répondre aux 3 millions de ménages en attente de logement social et ramener les prix à la baisse. | chiffres donnés : 200 000 logements publics par an (cible) ; 40 000 logements par an (cible) | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 40 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf) ; corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 25 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-258",
+   "texte": "[ruffin-debout-258] Lancer d'urgence un plan pour le logement des jeunes : 200 000 places d'ici 2032 à prix encadrés dans les villes étudiantes (150 000 étudiantes et 50 000 jeunes actifs) — Dont 75 000 en complément du programme AGiLE ; concentrées dans les métropoles les plus exposées, avec davantage de colocations et au plus près des transports et des lieux d'enseignement. | chiffres donnés : 200 000 places (cible) ; 200 000 places (cible) ; 150 000 places (cible) ; 50 000 places (cible) | échéance : d'ici 2032 | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 43 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf) ; corpus/2-gauche/ruffin-debout/cahiers-de-campagne/11-jeunesse.md, p. 44 (https://nouspresident.fr/wp-content/uploads/2026/11/Debout-Livret-Campagne-11-Jeunesses-vWeb.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-261",
+   "texte": "[ruffin-debout-261] Développer les résidences autonomie, l'habitat inclusif et l'habitat partagé à hauteur de 25 000 nouvelles places annuelles pour les seniors en perte d'autonomie légère — Pour recentrer les Ehpad sur les cas les plus lourds (GIR 1 et 2) ; places éligibles à une version adaptée de l'Aide à la vie partagée et gérées par les acteurs de l'ESS. Aujourd'hui 113 000 places en résidences autonomie. | chiffres donnés : 25 000 places par an (cible) ; 113 000 places (reference) | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 44 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-264",
+   "texte": "[ruffin-debout-264] Construire un total d'un million de nouveaux logements à loyer réduit en 5 ans (200 000 logements publics pour les jeunes et résidences séniors inclus) — Ce qui réduirait de 1 000 à 3 000 euros par an le coût du logement pour des jeunes, familles et séniors. | chiffres donnés : 1 million logements à loyer réduit (cible) | échéance : en 5 ans | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 46 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-265",
+   "texte": "[ruffin-debout-265] Ajouter 150 000 logements en accession par an et remobiliser 50 000 logements vacants ou occasionnels pour des locations pérennes — Soit plus de 400 000 nouveaux logements abordables par an sur un total d'environ 500 000 nouveaux logements, dont au moins 100 000 précédemment vacants ou occasionnels et 150 000 neufs construits sur des friches. | chiffres donnés : 150 000 logements en accession par an (cible) ; 50 000 logements par an (cible) ; 500 000 nouveaux logements par an (cible) | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 46 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-266",
+   "texte": "[ruffin-debout-266] Définir clairement dans le droit les formes d'habitat partagé, puis financer l'offre accessible via les bailleurs sociaux et directement vers les publics ciblés | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 46 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-271",
+   "texte": "[ruffin-debout-271] Renforcer et simplifier les aides pour arriver à un million de rénovations par an dont 600 000 d'ampleur — Afin de réduire au maximum les factures, le froid et le chaud, protéger les travailleurs du BTP et remobiliser les logements vacants dégradés. Plus de 5 millions de ménages bénéficiaires sur cinq ans, avec des gains de 1 000 à 3 000 euros dans la plupart des cas. | chiffres donnés : 1 million rénovations par an (cible) ; 600 000 rénovations d'ampleur par an (cible) ; 5 millions ménages (cible) | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 25 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf) ; corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 51 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-272",
+   "texte": "[ruffin-debout-272] Mettre fin aux passoires thermiques d'ici 2032 grâce à un vaste plan d'investissement dans l'adaptation et la rénovation des logements — La puissance publique doit accompagner les locataires et les petits propriétaires. | échéance : d'ici 2032 | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 61 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-273",
+   "texte": "[ruffin-debout-273] Atteindre progressivement 60 000 puis 80 000 réhabilitations de logements vacants dégradés par an, rendues moins coûteuses que le neuf, y compris dans les territoires détendus — Contre moins de 10 000 par an actuellement ; mobilise environ 15 % du plan de 15 Md€ par an. Plus d'un million de logements vacants depuis plus de 2 ans. | chiffres donnés : 60 000 puis 80 000 réhabilitations par an (cible) ; 15 % du plan de 15 Md€ par an (taux) | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 56 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-274",
+   "texte": "[ruffin-debout-274] Rendre plus rapides les procédures de rachat par les collectivités locales des logements laissés à l'abandon, notamment ceux sans héritiers — Les polices locales du logement fourniront les agents pour les visites techniques et retrouver les propriétaires. | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 57 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-275",
+   "texte": "[ruffin-debout-275] Faciliter et accélérer les procédures d'expropriation lorsque des propriétaires refusent de vendre ou de réhabiliter leur bien vacant dégradé, pour que les collectivités le réhabilitent et le remettent sur le marché — Le texte juge qu'une expropriation après un an de vacance serait trop courte, mais que les logements dégradés ne devraient pas rester vacants plus de 2 ans dans la plupart des cas. | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 57 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-512",
+   "texte": "[ruffin-debout-512] Étendre l'accès à un accompagnement indépendant et gratuit pour la rénovation aux ménages aux revenus intermédiaires — Pour les aider à comparer les offres, à éviter les devis excessifs et à réduire les risques de fraude ; mention aussi d'avances aux ménages aux revenus intermédiaires. | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/plans-d-action/2026-10-plan-de-redressement.md, p. 35 (https://nouspresident.fr/wp-content/uploads/2026/10/Plan-de-redressement-2026-mise-en-page.pdf) ; corpus/2-gauche/ruffin-debout/plans-d-action/2026-10-plan-de-redressement.md, p. 36 (https://nouspresident.fr/wp-content/uploads/2026/10/Plan-de-redressement-2026-mise-en-page.pdf)"
+  },
+  {
+   "ref": "ruffin-debout-263",
+   "texte": "[ruffin-debout-263] Doubler les soutiens publics aux bailleurs sociaux pour doubler la production de logements sociaux : retour à la situation d'avant 2018 (+2 à 3 milliards d'euros par an), puis amplification progressive — Financé notamment par la fin des avantages fiscaux aux multipropriétaires, en particulier l'abattement sur les plus-values immobilières ; effort aussi dans les départements d'Outre-mer comme la Guyane. 1,1 million de logements E à G à rénover d'ici 2034. | chiffres donnés : +2 à 3 milliards d’euros par an (cout) | incidence estimée : depense | où : corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 45 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf) ; corpus/2-gauche/ruffin-debout/cahiers-de-campagne/06-logement.md, p. 46 (https://nouspresident.fr/wp-content/uploads/2026/09/CC_Logement.pdf) | CHIFFRAGE PARTIEL du candidat : Le chiffrage porte sur le retour à la situation d'avant 2018, soit +2 à 3 Md€/an de soutiens aux bailleurs sociaux. Il est financé par la suppression de l'abattement sur les plus-values immobilières, soit au moins 3 Md€/an de recettes. — À CHIFFRER ICI, SEULEMENT CETTE PARTIE : L'« amplification progressive » qui doit suivre n'est pas chiffrée. C'est elle qui mène au doublage complet des soutiens et de la production. L'effort dans les départements d'Outre-mer (Guyane) et la rénovation des 1,1 million de logements E à G d'ici 2034 ne sont pas chiffrés non plus."
+  }
+ ]
+}

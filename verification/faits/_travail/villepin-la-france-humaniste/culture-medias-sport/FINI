@@ -1,0 +1,23 @@
+Les 14 éléments sont vérifiés et le validateur final ne signale aucune erreur. Il y a 3 verdicts positifs, 2 approximatifs et 9 invérifiables. Beaucoup de pages n'ont pas pu être ouvertes, d'où ce nombre élevé d'invérifiables.
+
+- **Exacts (3) :** a094 (61 % de pratiquants réguliers en 2025, +7 points depuis 2018), a096 (28 % d'adultes assis plus de 7 h par jour) et a097 (préconisation du CESE de mai 2024 sur 2,5 % du budget de l'État).
+- **Approximatifs (2) :**
+  - a032 : le recul des médias traditionnels est documenté, mais les qualificatifs sur les plateformes ne sont pas mesurables.
+  - a133 : la baisse des crédits Culture en 2026 est documentée, mais pas « dans tous les domaines » ni la multiplication des « attaques politiques ».
+- **Invérifiables (9) :**
+  - a063 (98 Instituts français) : les sources vont de 96 à 100 selon les dates, et la note de 2025 n'a pas pu être ouverte.
+  - a087 (65 % des Français) : aucune enquête retrouvée ne donne ce chiffre. Destin commun (octobre 2026) donne 66 %, 75 % et 81 % selon la question.
+  - a093 (football) : la recherche renvoie environ 12 000 clubs et plus de 30 000 terrains. Pour les salariés, elle donne 7 000 sur la page fédérale « Les clubs », contre 80 000 dans le programme. Cette page n'a pas pu être ouverte (erreur 403).
+  - a095 (handicap, sixième) : les ordres de grandeur concordent avec les résultats de recherche, mais les pages de la DEPP n'ont pas pu être ouvertes.
+  - a134 (revenu garanti de 1 000 €) : aucun chiffrage de son coût n'existe.
+  - c012, c037, c038, c039 : le programme ne donne ni taux, ni assiette, ni montant pour ces financements.
+- **Réserve sur a094 :** l'écart de 18 points selon le diplôme n'a pas pu être vérifié, et le verdict « exact » ne porte que sur le 61 % et les 7 points.
+- **Incohérences et omissions (2) :**
+  - Omission : le revenu garanti de 1 000 € par mois n'a aucun financement. Le seul financement associé (c038) couvre le fonctionnement des chambres des artistes.
+  - Incohérence : le « fonds européen de la création » (chapitre 11) et le « fonds de financement de la création humaine » (chapitre 24) visent des assiettes proches. Le programme ne dit pas s'il s'agit du même fonds, d'où un risque de double comptage.
+
+Les fichiers sont dans `verification/faits/_travail/villepin-la-france-humaniste/culture-medias-sport/` : `f01.jsonl` (éléments 1 à 10), `f02.jsonl` (les 4 chiffrages) et `f03.jsonl` (omission et incohérence).
+
+TERMINÉ 14 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste/culture-medias-sport: 14/14 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

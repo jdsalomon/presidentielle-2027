@@ -1,0 +1,26 @@
+Les 26 éléments sont vérifiés et le validateur final passe sans erreur. Je rends compte du résultat.
+
+**Verdicts**
+- **Exacts (5)** : a296, a297, a298, a322 et a323.
+- **Approximatifs (11)** : a270, a280, a295, a299, a314, a324, a325, a326, a338, a340 et c079.
+- **Faux (2)** :
+  - a276 : les 800 Md€ de « ReArm Europe » viennent surtout de marge budgétaire nationale (environ 650 Md€) et de prêts SAFE (150 Md€), pas d'une ponction sur les fonds structurels.
+  - a339 : le vote de Munich comptait 75 voix contre, donc le PCF n'était pas la seule force à refuser les accords. Le volet sur l'appel sous les drapeaux n'a pas été vérifié.
+- **Invérifiables (8)** : a011, a281, a308, a312, a336, c080, c081 et c082.
+
+**Choix à connaître**
+- **a326** (dépenses de l'Asie supérieures à celles de l'Europe) : le SIPRI donne l'inverse pour 2024 et 2025, avec l'Europe Russie comprise. Je l'ai laissé « approximatif » parce que la validation refuse « trompeur » avec cette seule source. Le découpage régional pourrait expliquer l'écart.
+- **a340** (aucun engagement nouveau depuis 1995) : New START (2010) la contredit, mais je n'ai trouvé qu'une source secondaire. Le verdict est donc adouci en « approximatif ».
+- **a281** (troupes américaines à l'étranger) : je n'ai pas pu ouvrir le relevé officiel du DMDC. Seul l'effectif en Allemagne (36 436) est cohérent avec la citation.
+- **a299** (+233 % d'exportations d'armes américaines vers l'Europe) : le SIPRI de mars 2026 donne +217 % et 38 %. Je n'ai pas retrouvé les chiffres cités par le candidat.
+- **a314** (loi rectificative de la LPM) : l'état d'alerte par décret en conseil des ministres est exact. L'article 35 ne dit rien sur les sociétés militaires privées, mais je n'ai pas lu les autres articles de la loi.
+
+**Incohérences et omissions (2)**
+- L'affirmation a072 finance l'école en partie par « l'armement évité », mais aucune économie de défense (c079 à c082) n'est chiffrée.
+- Le pôle industriel public et le refus des 5 % du PIB (c081, c082) n'ont ni niveau de dépense ni coût dans un chiffrage d'ensemble.
+
+Les fichiers sont dans `verification/faits/_travail/roussel-pcf/defense/` : `f01.jsonl` à `f03.jsonl` pour les éléments, `f04.jsonl` pour les incohérences.
+
+TERMINÉ 26 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/roussel-pcf/defense: 26/26 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

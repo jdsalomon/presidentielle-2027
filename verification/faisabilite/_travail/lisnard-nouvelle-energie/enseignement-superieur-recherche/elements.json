@@ -1,0 +1,41 @@
+{
+ "unite": "lisnard-nouvelle-energie/enseignement-superieur-recherche",
+ "a_examiner": [
+  {
+   "ref": "enseignement-superieur-recherche/selection-parcoursup",
+   "position": "Supprimer Parcoursup et rétablir le libre accès à l'université pour toute filière non contingentée, avec une affectation fondée sur les résultats scolaires; en finir avec la réforme LAS/PASS."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/valorisation",
+   "position": "Consortium national de recherche et d'innovation, clusters biotechnologie et filières d'avenir, investissement en capital dans les entreprises."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/budget-esr",
+   "position": "Instaurer une programmation pluriannuelle de la recherche en santé avec financements dédiés et trajectoire stable."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/recherche-sante",
+   "position": "Programmation pluriannuelle de la recherche en santé, consortium national public-privé et clusters de biotechnologie et médecine génomique."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/formation-sante",
+   "position": "Doubler le nombre d'étudiants en médecine d'ici 2030, adapter le concours classant aux besoins, supprimer Parcoursup et LAS/PASS, exercice supervisé dès la 5e année, stages hors CHU, centres de formation en zones rurales, autonomie des facultés."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/energie-nucleaire",
+   "position": "Développer la R&D sur les technologies laser pour traiter les déchets nucléaires."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/maillage-territorial",
+   "position": "Centres de formation dans les zones rurales pour favoriser l'implantation de professionnels."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/recherche-agri-env",
+   "position": "Autoriser sans délai les nouvelles techniques génomiques et promouvoir les biotechnologies; recentrer INRAE et les instituts techniques sur la recherche appliquée au service des agriculteurs."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/libertes-laicite",
+   "position": "Interdire le voile à l'université."
+  }
+ ]
+}

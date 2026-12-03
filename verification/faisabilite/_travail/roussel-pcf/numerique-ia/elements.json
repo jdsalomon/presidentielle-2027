@@ -1,0 +1,41 @@
+{
+ "unite": "roussel-pcf/numerique-ia",
+ "a_examiner": [
+  {
+   "ref": "numerique-ia/education-numerique",
+   "position": "Met en place une éducation à l'image et au numérique pour former l'esprit critique face aux réseaux et IA génératives."
+  },
+  {
+   "ref": "numerique-ia/dematerialisation",
+   "position": "Met en place un contrôle des obligations d'accessibilité par les préfets, y compris numérique."
+  },
+  {
+   "ref": "numerique-ia/souverainete-cloud",
+   "position": "Investit pour combler les lacunes capacitaires, dont un cloud souverain indépendant des GAFAM."
+  },
+  {
+   "ref": "numerique-ia/defense-numerique",
+   "position": "Comble les lacunes capacitaires (cloud souverain, renseignement numérique, Galileo) et accélère une galaxie de satellites européenne (Iris2) pour ne pas dépendre de Starlink."
+  },
+  {
+   "ref": "numerique-ia/logiciels-libres",
+   "position": "Constitue un pôle public du numérique fondé sur le logiciel libre et l'appropriation sociale des modèles."
+  },
+  {
+   "ref": "numerique-ia/dependance-gafam",
+   "position": "Engage la « décolonisation numérique » par une souveraineté française et européenne, avec un pôle public fondé sur le logiciel libre."
+  },
+  {
+   "ref": "numerique-ia/plateformes-commerce",
+   "position": "Durcit les sanctions des discriminations au logement, contrôle les plateformes en ligne et augmente la fiscalité des meublés touristiques."
+  },
+  {
+   "ref": "numerique-ia/travail-plateformes",
+   "position": "Permet aux livreurs des plateformes d'accéder à un vrai contrat de travail."
+  },
+  {
+   "ref": "numerique-ia/algo-orientation",
+   "position": "Supprime Parcoursup et MonMaster et la sélection à l'entrée de l'université, remplacés par une plateforme publique d'orientation."
+  }
+ ]
+}

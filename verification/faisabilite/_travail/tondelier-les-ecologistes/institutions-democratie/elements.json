@@ -1,0 +1,173 @@
+{
+ "unite": "tondelier-les-ecologistes/institutions-democratie",
+ "a_examiner": [
+  {
+   "ref": "institutions-democratie/ric",
+   "position": "Met en œuvre un RIC propositionnel ou abrogatif, sous condition d'un contrôle de constitutionnalité préalable."
+  },
+  {
+   "ref": "institutions-democratie/referendum-usage",
+   "position": "Prévoit une réelle consultation locale avant toute candidature à de grands événements sportifs."
+  },
+  {
+   "ref": "institutions-democratie/participation",
+   "position": "Convention citoyenne permanente au sein d'un CESE transformé, budgets participatifs, conseils de développement renforcés, commissions régionales du débat public, participation des personnes concernées aux politiques publiques."
+  },
+  {
+   "ref": "institutions-democratie/constitution-droits",
+   "position": "Inscrit le principe d'habitabilité (limites planétaires, biens communs, non-régression, alimentation saine) et le droit à une information intègre et au pluralisme des médias."
+  },
+  {
+   "ref": "institutions-democratie/pouvoirs-parlement",
+   "position": "Maîtrise de l'ordre du jour, assouplissement de l'article 40, commissions et expertise autonome renforcées, audition préalable des ministres, droits des oppositions et fin du vote « boîtier » au Sénat."
+  },
+  {
+   "ref": "institutions-democratie/probite",
+   "position": "Inéligibilité à vie et démission pour les élus condamnés pour détournement ou corruption ; moyens accrus pour HATVP et AFA, registre des déports, soutien aux associations anticorruption."
+  },
+  {
+   "ref": "institutions-democratie/reforme-ue",
+   "position": "Saut fédéral avec majorité qualifiée à la place des vetos, fin d'un commissaire par État, droit d'initiative du Parlement européen, listes transnationales, élargissement graduel, réversibilité de l'adhésion et commandement militaire intégré."
+  },
+  {
+   "ref": "institutions-democratie/transparence",
+   "position": "Publication obligatoire des déclarations d'intérêts et situations patrimoniales des dirigeants de médias, actionnaires, producteurs et chroniqueurs réguliers."
+  },
+  {
+   "ref": "institutions-democratie/echelons",
+   "position": "Fédéralisme différencié reconnaissant les régions historiques, dissolution de la métropole du Grand Paris, référendums locaux pour collectivités uniques en Guadeloupe et à La Réunion."
+  },
+  {
+   "ref": "institutions-democratie/constituante",
+   "position": "Convoque un processus constituant transparent, participatif, pluraliste et indépendant pour abolir la monarchie présidentielle et passer à une Première République écologique et citoyenne."
+  },
+  {
+   "ref": "institutions-democratie/statut-elus",
+   "position": "Représentation effective des personnes handicapées, voix délibérative dans les instances concernées et obstacles à leur candidature levés."
+  },
+  {
+   "ref": "institutions-democratie/justice-independance",
+   "position": "Aligne le parquet sur le siège (nomination, avancement, discipline, avis conforme du CSM) et réforme le Conseil d'État et la nomination des juges administratifs."
+  },
+  {
+   "ref": "institutions-democratie/competences-locales",
+   "position": "Fédéralisme différencié avec pouvoir réglementaire et leviers fiscaux autonomes, compensation intégrale des transferts, nouveau pacte État-collectivités, droit d'expérimentation, préfets rattachés au Premier ministre."
+  },
+  {
+   "ref": "institutions-democratie/social-entreprise",
+   "position": "Postes de droit pour les travailleurs aux conseils (2 postes au-delà de 250 salariés, un tiers au-delà de 1000, la moitié au-delà de 5000) et soutien au droit syndical."
+  },
+  {
+   "ref": "institutions-democratie/nominations",
+   "position": "Audition préalable des ministres par les deux chambres et vote de confirmation, pouvoirs de l'article 13 confiés au Gouvernement, nominations à l'audiovisuel public validées à la majorité qualifiée."
+  },
+  {
+   "ref": "institutions-democratie/scrutin-legislatives",
+   "position": "Proportionnelle intégrale sans prime majoritaire, à partir de circonscriptions régionales."
+  },
+  {
+   "ref": "institutions-democratie/president-pouvoirs",
+   "position": "Abolit la monarchie présidentielle via un processus constituant ; garde un chef de l'État gardien du temps long (veille au respect de la Constitution, nomination du chef de la majorité comme Premier ministre, promulgation) avec septennat unique."
+  },
+  {
+   "ref": "institutions-democratie/vote-blanc",
+   "position": "Attribue le taux équivalent de sièges à des citoyens tirés au sort pour les élections territoriales."
+  },
+  {
+   "ref": "institutions-democratie/modalites-scrutin",
+   "position": "Proportionnelle au scrutin départemental, prime majoritaire municipale abaissée à 25 %, bureaux de vote dans les prisons."
+  },
+  {
+   "ref": "institutions-democratie/lobbying",
+   "position": "Protège la démocratie européenne de l'influence des entreprises fossiles en limitant au strict minimum les contacts, sur le modèle de la convention-cadre de l'OMS sur le tabac."
+  },
+  {
+   "ref": "institutions-democratie/communes-epci",
+   "position": "Élit directement les dirigeants des communautés urbaines, d'agglomération et métropoles, transforme les EPCI en collectivités et impose la parité aux communautés de communes et syndicats."
+  },
+  {
+   "ref": "institutions-democratie/outre-mer-corse",
+   "position": "Congrès général des territoires d'Outre-mer, discussion sur leur autonomie voire indépendance, négociations en Kanaky fondées sur autodétermination et décolonisation, référendums locaux pour collectivité unique en Guadeloupe et à La Réunion."
+  },
+  {
+   "ref": "institutions-democratie/medias-sondages",
+   "position": "Statut d'éditeur pour les grandes plateformes, neutralité des algorithmes en période électorale, audiovisuel public indépendant, ARCOM indépendante aux pouvoirs élargis, droit d'agrément des journalistes, transparence des sondeurs, droit à l'information dans la Constitution."
+  },
+  {
+   "ref": "institutions-democratie/executif-parlement",
+   "position": "Le Parlement contrôle mieux son ordre du jour et n'est plus limité par l'article 49-3 ni l'article 34."
+  },
+  {
+   "ref": "institutions-democratie/senat-parlementaires",
+   "position": "Démocratise le Sénat pour mieux représenter les territoires sur une base régionale et l'ouvre à l'élection dès 18 ans."
+  },
+  {
+   "ref": "institutions-democratie/financement-politique",
+   "position": "Remplace la déduction fiscale des dons par un bon public distribué par chaque citoyen, limite les espèces et étend les pouvoirs de la CNCCFP."
+  },
+  {
+   "ref": "institutions-democratie/cumul-mandats",
+   "position": "Limite le cumul dans le temps à trois mandats par type de mandat."
+  },
+  {
+   "ref": "institutions-democratie/conseil-constitutionnel",
+   "position": "Transforme le Conseil en Cour constitutionnelle, membres approuvés à majorité qualifiée des commissions parlementaires, fin de la nomination de droit des anciens présidents, déclarations d'intérêts et opinions dissidentes."
+  },
+  {
+   "ref": "institutions-democratie/mandat-presidentiel",
+   "position": "Établit un septennat unique."
+  },
+  {
+   "ref": "institutions-democratie/vote-etrangers",
+   "position": "Étend le droit de vote aux étrangers extra-communautaires aux élections locales après cinq années de résidence."
+  },
+  {
+   "ref": "institutions-democratie/pantouflage",
+   "position": "Meilleur contrôle des mobilités public-privé, registre public des déports, prise illégale d'intérêt durcie, exigences éthiques accrues pour pantouflage et rétro-pantouflage."
+  },
+  {
+   "ref": "institutions-democratie/ecole-universite",
+   "position": "Transforme l'Enseignement moral et civique en Enseignement civique, professionnel et politique."
+  },
+  {
+   "ref": "institutions-democratie/defenseurs",
+   "position": "Remplace l'IGPN et l'IGGN par un organisme indépendant rattaché à la Défenseure des droits, compétent pour toutes les forces de sécurité."
+  },
+  {
+   "ref": "institutions-democratie/gouvernance-ecologique",
+   "position": "Change le mode de nomination des comités de bassin et commissions locales de l'eau pour supprimer la mainmise du préfet, avec représentation des écosystèmes et participation des citoyens."
+  },
+  {
+   "ref": "institutions-democratie/redevabilite",
+   "position": "Définit la politique économique selon des indicateurs de prospérité écologique (le PIB n'étant plus un objectif) et rattache le Haut commissariat au Plan au Parlement pour l'évaluation préalable des lois."
+  },
+  {
+   "ref": "institutions-democratie/vote-16-ans",
+   "position": "Ouvre le droit de vote à 16 ans et transforme l'Enseignement moral et civique en Enseignement civique, professionnel et politique."
+  },
+  {
+   "ref": "institutions-democratie/defense-parlement",
+   "position": "Associe le Parlement à la doctrine de dissuasion, crée un Office de contrôle parlementaire validant les exportations d'armes hors UE et OTAN, ouvre les données aux chercheurs, ONG et parlementaires, et renforce le rôle du Parlement en politique étrangère."
+  },
+  {
+   "ref": "institutions-democratie/parite",
+   "position": "Contraint les communautés de communes et syndicats intercommunaux à respecter la parité."
+  },
+  {
+   "ref": "institutions-democratie/petition",
+   "position": "Vote obligatoire à l'Assemblée nationale si 500 000 signatures dans 30 départements ; droit d'interpellation de toutes les assemblées avec un seuil abaissé."
+  },
+  {
+   "ref": "institutions-democratie/article-16",
+   "position": "Abroge les pouvoirs de l'article 16 et confie au Gouvernement les nominations de l'article 13."
+  },
+  {
+   "ref": "institutions-democratie/inscription-listes",
+   "position": "Généralise l'inscription automatique et garantit l'inscription de tous, y compris les gens du voyage via les aires d'accueil."
+  },
+  {
+   "ref": "institutions-democratie/responsabilite-penale",
+   "position": "Supprime la Cour de justice de la République."
+  }
+ ]
+}

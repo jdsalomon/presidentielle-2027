@@ -1,0 +1,29 @@
+{
+ "unite": "retailleau-les-republicains/finances-publiques-fiscalite",
+ "a_chiffrer": [
+  {
+   "ref": "retailleau-les-republicains-122",
+   "texte": "[retailleau-les-republicains-122] Alléger de près de 15 Md€ la fiscalité de production, concentrée sur les impôts les plus pénalisants pour l'industrie — Quatre impôts supprimés ou recentrés en priorité : C3S, CVAE, forfait social, composante industrielle de la CFE. | chiffres donnés : près de 15 Md€ d'allègement (montant) ; 95 Md€ par an (reference) | incidence estimée : baisse-recettes | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-02-produire-plus-pour-vivre-mieux.md, p. 20 (https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-127",
+   "texte": "[retailleau-les-republicains-127] Réduire de 40 Md€ le handicap fiscal des entreprises (évalué à 67 Md€, soit - 60 %) dès l'entame du quinquennat — Les aides réellement contributives à la compétitivité représentent au maximum 40 Md€ ; le financement n'est pas assuré par une réduction massive des aides aux entreprises. | chiffres donnés : 40 Md€ de réduction (cible) ; 67 Md€ handicap fiscal (reference) ; 60 % de baisse (taux) | échéance : dès l'entame du quinquennat | incidence estimée : baisse-recettes | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-02-produire-plus-pour-vivre-mieux.md, p. 21 (https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-165",
+   "texte": "[retailleau-les-republicains-165] Différer automatiquement l'exigibilité des droits de mutation à titre gratuit sur les entreprises individuelles et titres de sociétés à activité économique réelle : tant qu'il n'y a pas de cession, il n'y a pas d'imposition — Droits calculés à la date de la transmission, exigibles à la cession ; réservé aux entreprises à activité productive effective (ni structures patrimoniales ou financières, ni détention passive d'actifs) ; holdings éligibles à proportion de leurs participations opérationnelles ; la trésorerie des holdings destinée à l'investissement n'est pas un fait générateur d'imposition. | chiffres donnés : 45 % taux maximal des droits de mutation (reference) ; 45 % % (reference) | incidence estimée : baisse-recettes | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-02-produire-plus-pour-vivre-mieux.md, p. 7 (https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf) ; corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-02-produire-plus-pour-vivre-mieux.md, p. 34 (https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-283",
+   "texte": "[retailleau-les-republicains-283] Encourager la transmission du patrimoine immobilier aux jeunes générations par un choc de transmission limité à trois ans : relèvement temporaire du plafond des dons familiaux exonérés à 150 000 euros pour les moins de 30 ans et à 100 000 euros pour les moins de 40 ans — Contre 31 865 euros aujourd'hui pour les seuls dons en numéraire ; applicable également aux donations et successions portant sur le patrimoine immobilier. | chiffres donnés : 150 000 euros plafond des dons exonérés (cible) ; 100 000 euros plafond des dons exonérés (cible) ; 31 865 euros plafond actuel (reference) ; 3 ans durée du dispositif (duree) ; 150 000 euros don exonéré par donateur (montant) ; 100 000 euros don exonéré par donateur (montant) ; trois ans durée du dispositif (duree) ; 32 000 euros don exonéré (reference) ; 150 000 euros € (cible) ; 100 000 euros € (cible) ; trois ans ans (duree) ; 31 865 euros € (reference) ; 150 000 euros (montant) ; trois ans (duree) | incidence estimée : baisse-recettes | où : corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-05-famille.md, p. 9 (https://republicains.fr/wp-content/uploads/2026/05/LR_Famille_vFinale.pdf) ; corpus/4-droite/retailleau-les-republicains/livrets-LR/2026-05-famille.md, p. 17 (https://republicains.fr/wp-content/uploads/2026/05/LR_Famille_vFinale.pdf)"
+  },
+  {
+   "ref": "retailleau-les-republicains-698",
+   "texte": "[retailleau-les-republicains-698] Réduire de 60 % le handicap fiscal de 67 milliards d'euros des entreprises face à leurs concurrentes européennes, avec plus de 25 milliards d'allègements sur le coût du travail et près de 15 milliards sur la fiscalité de production — Stabilité garantie pendant tout le quinquennat. | chiffres donnés : 60 % (cible) ; 67 milliards d'euros (reference) ; plus de 25 milliards d'euros (montant) ; près de 15 milliards d'euros (montant) | échéance : pendant tout le quinquennat | incidence estimée : baisse-recettes | où : corpus/4-droite/retailleau-les-republicains/themes-avecretailleau/industrie-entreprises.md (https://www.avecretailleau.fr/projet/theme/industrie-entreprises)"
+  },
+  {
+   "ref": "retailleau-les-republicains-019",
+   "texte": "[retailleau-les-republicains-019] Indexer les amendes de fraude sur le profit ou le chiffre d'affaires | incidence estimée : hausse-recettes | où : corpus/4-droite/retailleau-les-republicains/fiches-comptes-publics-2026-10.md, p. 7 (https://www.avecretailleau.fr/api/media/file/20261011_Fiches_presse_comptes_publics_mise_en_page%20(1).pdf) | CHIFFRAGE PARTIEL du candidat : Seule l'enveloppe globale de 5 Md€ de lutte contre la fraude fiscale et aux aides publiques est rattachée à cette mesure. — À CHIFFRER ICI, SEULEMENT CETTE PARTIE : Aucune ligne détaillée ne chiffre l'indexation des amendes : les lignes données (gel des avoirs 2,7 Md€, IA 1,6 Md€, aides sécurisées 0,7 Md€) n'incluent pas cette mesure."
+  }
+ ]
+}

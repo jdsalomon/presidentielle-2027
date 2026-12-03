@@ -1,0 +1,22 @@
+Les 7 mesures sont écrites dans `e01.jsonl`, et le validateur final donne 0 erreur. Une seule mesure est restée inestimable. Les six autres reposent sur des calculs d'ordre de grandeur de confiance faible, parce que le candidat ne donne aucun volume ni montant unitaire.
+
+| Réf. | Mesure | Estimation (Md€/an) | Méthode |
+|---|---|---|---|
+| 006 | Développer massivement l'électrique | inestimable | Formule d'orientation, qui recouvre les mesures 145 à 148. |
+| 037 | Aide aux professionnels dépendants de leur véhicule | 0,2 – 1,0 | Calcul à partir de l'indemnité carburant de 2023 : 1 à 3 millions de bénéficiaires × 200 à 300 €, soit 0,2 à 0,9 Md€. Le haut est arrondi à 1,0 Md€, le plafond de 2023. |
+| 145 | Leasing social étendu à l'occasion | 0,35 – 1,3 | Le programme actuel est plafonné à 369 M€ pour au moins 50 000 véhicules (7 000 € chacun). Hypothèse : 50 000 à 100 000 véhicules de plus par an, à 7 000 ou 13 000 € chacun. |
+| 146 | Bonus électrique pour l'occasion | 0,15 – 0,5 | 177 886 voitures électriques d'occasion vendues en 2025, dont environ 150 000 à des particuliers. Hypothèse : prime de 1 000 à 2 000 €. |
+| 147 | Électrification des poids lourds | 0,1 – 0,4 | Aide de 15 000 € par camion sur 7 000 à 25 000 camions. Seulement 900 poids lourds électriques ont été immatriculés en 2025. |
+| 148 | Bornes de recharge | 0,1 – 0,4 | Objectif de 400 000 points publics en 2030, contre environ 200 000 fin août 2026. Advenir : 520 M€ pour 250 000 points, soit environ 2 100 € par point. |
+| 193 | Moitié du coût d'un boîtier E85 | 0,02 – 0,15 | Boîtier à 500–1 000 €, donc 250–500 € d'aide, sur 80 000 à 300 000 installations par an. |
+
+- **Sources officielles faibles :** les pages officielles ouvertes ne portent pas les chiffres clés. Les PDF de l'Assemblée et du Sénat étaient illisibles, et le texte de l'arrêté sur le leasing social n'a pas pu être ouvert (403).
+  - Pour le leasing (145), le plafond de 369 M€ vient de la Banque des Territoires. L'extrait service-public.gouv.fr cité ne fait que mentionner le leasing social.
+  - Pour l'E85 (193), aucun volume ni prix officiel n'a été trouvé : les chiffres viennent de l'AFP et de L'argus. L'extrait de l'Assemblée nationale ne montre que l'existence de la pratique.
+- **Mesure 037 :** la page info.gouv.fr de l'indemnité carburant a répondu 403. L'extrait sur le coût maximal d'un milliard d'euros vient du résumé de recherche, et il reste à revérifier.
+- **CEE :** le leasing, les bornes (Advenir) et le bonus du neuf sont financés par les certificats d'économies d'énergie, hors budget de l'État. Je les ai comptés comme coût public pour rester homogène, et c'est écrit dans les hypothèses.
+- **Recouvrement 145 / 146 :** une partie des achats d'occasion par des ménages modestes figure dans les deux lignes. Je ne l'ai pas déduite, c'est noté dans les hypothèses.
+
+TERMINÉ 7 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/attal-renaissance/transports: 7/7 mesures chiffrées, 0 erreur(s)

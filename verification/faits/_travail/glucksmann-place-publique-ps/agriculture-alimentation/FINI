@@ -1,0 +1,16 @@
+J'ai vérifié les 4 éléments. Le validateur final passe sans erreur, avec 1 incohérence relevée.
+
+- **a009, approximatif.** La dépendance aux engrais azotés importés et au soja importé est confirmée par le ministère de l'Agriculture. Je n'ai pas trouvé de source officielle sur le gaz russe ni sur un usage « déraisonné » des pesticides.
+- **a010, approximatif.** « Des millions » est cohérent avec les 5,6 millions de personnes inscrites à l'aide alimentaire (Cour des comptes, juillet 2025). Le taux de pauvreté des exploitants est de 17,7 %, contre 14,4 % pour l'ensemble de la population (Insee, 2020). Rien n'a été trouvé sur les pêcheurs, ni sur l'accès à une alimentation « saine » ou « locale ».
+- **a011, approximatif.** Le référé de la Cour des comptes (janvier 2019, données 2015) montre une répartition inégale des aides à l'hectare. La Cour attribue ces écarts aux références historiques, pas au principe de l'hectare.
+- **a012, exact.** Le mémento IGN 2025 retient 75 % de forêt privée.
+
+La seule incohérence porte sur le financement. Le projet de 2025 ne chiffre aucun total, alors que le livret de 2026 annonce 200 milliards d'euros. Aucune ligne agricole n'est rattachée à ce chiffrage dans les éléments examinés.
+
+Deux sources du ministère et de la Cour des comptes (le PDF de 2019) n'ont pas pu être lues directement. J'ai repris leurs extraits d'articles qui les relaient : Banque des Territoires pour la Cour des comptes, et un article de presse pour l'aide alimentaire. Le premier est l'extrait de a011, le second sert à a010.
+
+Fichiers : `f01.jsonl` (les 4 éléments) et `f02.jsonl` (l'incohérence), dans `verification/faits/_travail/glucksmann-place-publique-ps/agriculture-alimentation/`.
+
+TERMINÉ 4 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/glucksmann-place-publique-ps/agriculture-alimentation: 4/4 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

@@ -1,0 +1,45 @@
+{
+ "unite": "philippe-horizons/protection-sociale",
+ "a_chiffrer": [
+  {
+   "ref": "philippe-horizons-092",
+   "texte": "[philippe-horizons-092] Limiter à 12 mois l'indemnisation chômage sauf pour les demandeurs d'emploi seniors — Passer de 18 à 12 mois, comme en Allemagne ; les pages thématiques précisent que la limite vise les moins de 50 ans. | chiffres donnés : 12 mois durée d'indemnisation (cible) ; 18 mois durée d'indemnisation (reference) | incidence estimée : economie | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 19 ; corpus/3-centre/philippe-horizons/themes/comptes-publics.md (https://www.edouardphilippe.fr/programme/comptes-publics)"
+  },
+  {
+   "ref": "philippe-horizons-093",
+   "texte": "[philippe-horizons-093] Diminuer de 30 % le nombre d'allocataires du RSA — En intensifiant le suivi individuel, en améliorant l'insertion dans les métiers en tension et en luttant contre les abus. | chiffres donnés : 30 % du nombre d'allocataires (cible) | incidence estimée : economie | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 19 ; corpus/3-centre/philippe-horizons/themes/comptes-publics.md (https://www.edouardphilippe.fr/programme/comptes-publics)"
+  },
+  {
+   "ref": "philippe-horizons-094",
+   "texte": "[philippe-horizons-094] Instaurer trois jours de carence pour tous, dans le privé comme dans le public — Pour lutter contre l'open bar des arrêts maladie et préserver la Sécurité sociale. | chiffres donnés : trois jours jours de carence (cible) | incidence estimée : economie | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 19 ; corpus/3-centre/philippe-horizons/themes/comptes-publics.md (https://www.edouardphilippe.fr/programme/comptes-publics)"
+  },
+  {
+   "ref": "philippe-horizons-095",
+   "texte": "[philippe-horizons-095] Renforcer les contrôles contre la fraude aux arrêts maladie | incidence estimée : economie | où : corpus/3-centre/philippe-horizons/2026-11-livret-croire-en-nous-vol1.md, p. 19"
+  },
+  {
+   "ref": "philippe-horizons-256",
+   "texte": "[philippe-horizons-256] Garantir une solution d'accompagnement pour chaque enfant et chaque adulte en situation de handicap — Transformer l'offre existante pour la rendre plus souple et mieux coordonnée, et créer des solutions nouvelles là où les besoins ne sont pas couverts, proches des lieux de vie et ajustées à chaque parcours. | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/themes/handicap.md (https://www.edouardphilippe.fr/programme/handicap) ; corpus/3-centre/philippe-horizons/le-programme-15-themes.md (https://www.edouardphilippe.fr/programme)"
+  },
+  {
+   "ref": "philippe-horizons-257",
+   "texte": "[philippe-horizons-257] Mettre fin aux listes d'attente en IME : une solution adaptée proposée à chacun pendant la période d'attente — Aucun enfant ni aucun adulte ne doit rester sans solution. | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/themes/handicap.md (https://www.edouardphilippe.fr/programme/handicap)"
+  },
+  {
+   "ref": "philippe-horizons-259",
+   "texte": "[philippe-horizons-259] Créer une garantie nationale de 15 jours de répit par an pour les proches aidants les plus mobilisés — Le répit pourra prendre la forme d'heures de relais à domicile, d'un accueil temporaire, d'un séjour de répit ou d'une solution de remplacement la nuit et le week-end. | chiffres donnés : 15 jours de répit par an (cible) | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/themes/handicap.md (https://www.edouardphilippe.fr/programme/handicap) ; corpus/3-centre/philippe-horizons/le-programme-15-themes.md (https://www.edouardphilippe.fr/programme)"
+  },
+  {
+   "ref": "philippe-horizons-260",
+   "texte": "[philippe-horizons-260] Permettre le cumul intégral de l'AAH et des revenus du travail pendant un an après la reprise d'un emploi — Contre 6 mois aujourd'hui, pour laisser aux personnes le temps de s'installer durablement dans l'emploi. | chiffres donnés : 1 an durée du cumul intégral (duree) ; 6 mois durée actuelle (reference) | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/themes/handicap.md (https://www.edouardphilippe.fr/programme/handicap)"
+  },
+  {
+   "ref": "philippe-horizons-261",
+   "texte": "[philippe-horizons-261] Exiger de la MDPH une première réponse sous deux mois et une décision définitive sous trois mois — Sauf situation exceptionnellement complexe et motivée. Dès la première réponse, la personne saura si son dossier est complet, où il en est, les prochaines étapes et quand elle peut attendre une décision ; une solution provisoire d'accompagnement sera recherchée si la situation le justifie. | chiffres donnés : 2 mois délai de première réponse (cible) ; 3 mois délai de décision définitive (cible) ; 4,7 mois enfants, 4,9 mois adultes délai moyen de traitement en 2024 (reference) | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/themes/handicap.md (https://www.edouardphilippe.fr/programme/handicap) ; corpus/3-centre/philippe-horizons/le-programme-15-themes.md (https://www.edouardphilippe.fr/programme)"
+  },
+  {
+   "ref": "philippe-horizons-263",
+   "texte": "[philippe-horizons-263] Créer 100 000 logements en habitat partagé et inclusif — Logements adaptés, inclusifs, partagés ou intergénérationnels (appartement partagé, habitat inclusif, béguinage, accueil familial, projet intergénérationnel), entre le domicile et l'établissement ; centres-villes et centres-bourgs prioritaires. | chiffres donnés : 100 000 logements (cible) | échéance : d'ici 2035 | incidence estimée : depense | où : corpus/3-centre/philippe-horizons/themes/handicap.md (https://www.edouardphilippe.fr/programme/handicap)"
+  }
+ ]
+}

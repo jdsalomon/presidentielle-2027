@@ -1,0 +1,30 @@
+Les 86 éléments sont vérifiés et le validateur final passe sans erreur. Il compte 9 incohérences et omissions, dont 1 omission.
+
+**Limites de la vérification**
+- Plusieurs extraits proviennent de résumés rendus par l'outil de lecture ou des extraits de recherche, pas d'une copie littérale de la page.
+- Cela concerne surtout l'Insee sur l'emploi industriel et les salaires, la Banque mondiale sur les Pays-Bas, le Trésor sur l'Allemagne, la DARES, et France compétences via un site tiers.
+- Plusieurs PDF (Insee, Trésor, Banque mondiale) et la page du Conseil de l'UE étaient illisibles ou en accès refusé.
+
+**Principaux verdicts**
+- **Sous-estimé :** « près d'un million » d'emplois industriels perdus (a088, a645). La DG Trésor donne 1,9 million pour 1980-2007.
+- **Surestimé :** « environ 25 Md€ » de coût complet de l'apprentissage (a117). La Cour des comptes donne 16 à 17 Md€.
+- **Trompeur :** licence et master « majoritaires » parmi les nouveaux contrats d'apprentissage (a123). Ils représentent environ 39 % des entrées 2024 selon la DARES ; c'est l'ensemble du supérieur qui est majoritaire.
+- **Exact :** le salaire industriel supérieur d'environ 300 € (a091), les contrôles et petits colis (a109, a110, a482, a483), et le coût public d'un apprenti de 14 700 € contre 4 700 € en Allemagne (a120).
+- **Invérifiable :** de nombreux chiffrages internes et les notes techniques du candidat, absentes du corpus.
+
+**Incohérences relevées dans les documents du candidat**
+- Choc de 40 Md€ annoncé, alors que les lignes détaillées des fiches n'en totalisent que 30.
+- Le chiffre de 67 Md€ désigne deux grandeurs différentes : surcoût des cotisations patronales d'un côté, handicap fiscal net de l'autre.
+- Compte social unique crédité de 15 Md€ dans une fiche et de 10 Md€ dans une autre.
+- 146 Md€ « répartis » en trois lignes qui n'en totalisent que 96.
+- Écart d'insertion au niveau master donné à 3, 5 ou « moins de 5 » points.
+- Coût de l'apprentissage « quasiment triplé » dans un document, « plus que doublé » dans un autre.
+- 50 règles à supprimer dans un document, 100 dans un autre.
+- Transmission d'entreprises présentée comme sans coût, alors que 3 Md€ y sont inscrits.
+- **Omission :** aucun coût chiffré pour le suramortissement de 100 % sur trois ans.
+
+Fichiers : `verification/faits/_travail/retailleau-les-republicains/entreprises-industrie/f01.jsonl` à `f09.jsonl`.
+
+TERMINÉ 86 éléments vérifiés, 9 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/retailleau-les-republicains/entreprises-industrie: 86/86 éléments vérifiés, 9 incohérence(s), 0 erreur(s)

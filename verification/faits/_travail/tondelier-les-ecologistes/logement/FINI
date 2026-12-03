@@ -1,0 +1,21 @@
+Les six éléments sont vérifiés et le validateur passe sans erreur. Les fichiers sont `f01.jsonl` (a012 à a014), `f02.jsonl` (a015, a016, a064) et `f03.jsonl` (une omission).
+
+| Réf. | Verdict | Résumé |
+|---|---|---|
+| a012 | exact | La Fondation pour le logement évalue à 4,2 millions les personnes mal logées (rapport de février 2026). Cette estimation est associative, pas issue de la statistique publique. |
+| a013 | approximatif | L'Insee donne 32,1 % de taux d'effort net pour le quart le plus modeste début 2024. Un taux supérieur à 45 % n'apparaît que pour les locataires du secteur libre les plus modestes (45,2 % en 2017). |
+| a014 | approximatif | Les 10 % de ménages les mieux dotés détiennent 45 % de l'immobilier en 2024 (44 % en 2021), mais le candidat parle de 10 % de la population. Je n'ai pas pu confirmer « quatre millions » sur une page ouverte. |
+| a015 | exact | Le résidentiel-tertiaire pèse 57,1 Mt sur environ 369 Mt en 2024, soit environ 15 % (Citepa). La part est calculée ici. |
+| a016 | approximatif | 3,1 millions de ménages sont en précarité énergétique en 2023, mais les logements F et G ne font que 12,7 % du parc. Je n'ai pas vérifié « majoritairement ancien ». |
+| a064 | invérifiable | Je n'ai trouvé aucune estimation d'un besoin de 200 000 places. Le parc existant en compte déjà environ 203 000. |
+
+Quelques limites sur les extraits :
+- **Citepa (a015) :** la page ouverte donne le niveau du secteur (57,1 Mt) mais pas la part. Le total de 369 Mt vient des résultats de recherche.
+- **Insee Focus 371 (a014) :** l'extrait copié porte sur 53 % d'immobilier dans le patrimoine des 10 % les mieux dotés. Ce n'est pas le chiffre de 45 %, que la page ne donnait que sous forme paraphrasée.
+- **Ouest-France (a014) :** la page était bloquée (erreur 403), donc le chiffre de 3 millions de propriétaires de 3 à 4 logements reste non confirmé.
+
+J'ai classé comme omission, et non comme incohérence interne, le fait que le programme demande de « créer » des places sans préciser combien s'ajoutent aux 203 000 existantes. Aucun coût n'y est associé dans les éléments examinés.
+
+TERMINÉ 6 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/tondelier-les-ecologistes/logement: 6/6 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

@@ -1,0 +1,12 @@
+L'élément c002 est jugé `invérifiable` : le programme ne donne aucun montant pour le budget de l'Agence industrielle du numérique et de l'I.A. Il n'y a donc rien à comparer à une estimation indépendante, et même l'ordre de grandeur est impossible à établir. La validation finale passe sans erreur.
+
+- **Source du candidat :** aucune n'est citée.
+- **Taxe GAFAM :** elle rapporte environ 890 millions d'euros par an en 2025. Un amendement adopté en commission des finances, en octobre 2026, la porterait de 3 % à 15 %, soit environ 4 milliards d'euros par an. Ce texte n'est pas définitivement adopté. Le programme ne dit pas si « hausse ciblée » porte sur le taux ou sur le périmètre.
+- **Sources de vérification :** l'extrait du Sénat est un chiffre européen (5 milliards d'euros par an pour une taxe de 3 %), pas un chiffre français. L'extrait sur le rendement français vient d'un article de presse (Upside24), qui ne sert que de piste. Je n'ai pas pu relire sur la page de l'Assemblée l'exposé de l'amendement I-655.
+- **Omission signalée :** le coût de l'Agence n'apparaît dans aucun chiffrage d'ensemble. Le document ne chiffre aucun total (a045). On ne sait pas non plus si ses recettes sont déjà comptées dans les 50 milliards de contribution sur les hauts patrimoines ou dans les 200 milliards d'investissement public du livret écologique (a054).
+
+Fichiers écrits dans `verification/faits/_travail/glucksmann-place-publique-ps/numerique-ia/` : `f01.jsonl` (la vérification) et `f02.jsonl` (l'omission).
+
+TERMINÉ 1 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/glucksmann-place-publique-ps/numerique-ia: 1/1 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

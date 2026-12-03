@@ -1,0 +1,15 @@
+TERMINÉ 198 mesures
+
+Les six fichiers `01.jsonl` à `06.jsonl` sont dans `mesures/_travail/2-gauche/roussel-pcf/p3/`. Le validateur donne 0 erreur et 0 avertissement. Les cahiers de Roussel ne numérotent pas leurs mesures, donc `numero_officiel` vaut `null` partout et il n'y a pas de numéro à contrôler.
+
+- **Répartition :** logement dans `01` à `03` (id 001–100), mobilité dans `04` et le début de `05`, sécurité sociale dans `05` et `06`, ESS dans `06`. Deux fichiers sont à 40 lignes, comme demandé.
+- **Doublons fusionnés :** une seule ligne avec toutes les sources pour le moratoire sur les expulsions (p. 15 et 35), le droit de réquisition par les maires (p. 22 et 24) et le bail réel solidaire (p. 24 et 33). Même traitement pour le remboursement à 100 % et la retraite à 60 ans (p. 21 et 43), ainsi que pour la Sécurité d'Emploi ou de Formation (p. 6 et 40).
+- **Mesures sans action précise :** quelques lignes sont marquées `intention` parce que le texte reste vague. C'est le cas de l'abrogation de la réforme des retraites (id 161), du « réinvestir dans les services publics de proximité » (id 050) et de « un autre rôle des banques pour l'ESS » (id 195).
+- **Sur les cahiers sécurité sociale et logement :** ils mêlent propositions et analyse. J'ai écarté les passages de diagnostic, l'annexe de propositions de loi déjà déposées au Parlement et la présentation des outils de la commission ESS. Le texte n'engage pas de mesure sur le contrat d'engagement républicain, donc je n'en ai pas extrait.
+- **Pas d'illisibles :** le texte était exploitable partout, donc je n'ai pas eu à ouvrir les PDF. Les pages 48 à 52 du logement, 22 à 24 de la mobilité et 44 à 46 de la sécurité sociale sont vides.
+- **À vérifier à la fusion :**
+  - l'id 143 (taxe aérienne progressive) et l'id 102 (recettes dédiées aux transports) citent des taxes que d'autres parties peuvent aussi couvrir ;
+  - les mesures logement sur l'hébergement d'urgence et les violences conjugales peuvent recouper le cahier « droits des femmes » traité par un autre agent.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/roussel-pcf/p3: 198 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : logement 69, transports 38, protection-sociale 24, entreprises-industrie 12, finances-publiques-fiscalite 11, travail-salaires 11, retraites 9, famille-enfance 7, egalite-droits-libertes 6, sante 5, immigration 1, territoires-ruralite 1, outre-mer 1, etat-services-publics 1, culture-medias-sport 1, ecole 1

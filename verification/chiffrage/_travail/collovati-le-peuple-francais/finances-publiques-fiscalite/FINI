@@ -1,0 +1,18 @@
+Les cinq mesures sont écrites dans `e01.jsonl`, et le validateur ne signale aucune erreur, en mode partiel comme en mode final. Trois sont marquées `inestimable` faute de précisions, et deux sont chiffrées avec une confiance faible.
+
+| Mesure | Résultat | Méthode | Confiance |
+|---|---|---|---|
+| 001, freiner la dépense sociale | inestimable, objectif global | aucune cible ni trajectoire | faible |
+| 075, baisse des impôts pour tous | inestimable, objectif global | aucun impôt ni taux visé | faible |
+| 076, imposer tout le monde, y compris les allocataires | inestimable | on ne sait pas si l'assiette ou le barème change | faible |
+| 077, succession | perte de recettes de 3 à 7 Md€ par an | estimation indépendante | faible |
+| 080, associations | hausse de recettes de 1,9 à 3,7 Md€ par an | calcul | faible |
+
+- **077 :** la borne basse est le chiffrage de l'Institut Montaigne pour un abattement à 150 000 € (3 Md€ par an). La borne haute est une hypothèse à moi : une baisse d'un tiers des 20,8 Md€ de droits de mutation à titre gratuit en 2024. Le candidat ne donne ni le nouveau plancher ni le nouveau barème.
+- **080 :** seul l'effet fiscal est compté. La borne basse est le coût de la réduction d'impôt pour dons, près de 1,9 Md€ en 2023. La borne haute reprend les 3,7 Md€ du candidat, que je n'ai pas pu vérifier. Je n'ai pas compté les économies de subventions, car le périmètre des associations visées est trop imprécis.
+
+Pour 080, je n'ai pas relevé la valeur 2025 de la dépense fiscale dans le tome 2 des Voies et moyens, faute de pouvoir en extraire la ligne.
+
+TERMINÉ 2 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/collovati-le-peuple-francais/finances-publiques-fiscalite: 5/5 mesures chiffrées, 0 erreur(s)

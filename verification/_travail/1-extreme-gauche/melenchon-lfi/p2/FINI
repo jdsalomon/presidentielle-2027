@@ -1,0 +1,11 @@
+TERMINÉ 159 affirmations, 20 chiffrages
+
+Le validateur donne 0 erreur. J'ai lu les 13 fichiers de ma liste en entier. Il y a 7 fichiers `a` (a01 à a07) et 4 fichiers `b` (b01 à b04).
+
+- **Pas de chiffrage global :** aucun de ces documents ne donne de chiffrage d'ensemble du programme. Je n'ai donc écrit aucune affirmation de type `budget-global`.
+- **Chiffrages rares :** le plan d'investissement et l'index ne contiennent aucun chiffrage de mesure. Les chapitres des parties 5 et 6 non plus. Les lignes `b` viennent surtout des plans ESR, pauvreté, ruralités et santé. Elles portent sur des financements (suppression du crédit d'impôt recherche, transformation des primes de complémentaires en cotisations, par exemple) et sur des sources citées (Santé publique France, Cour des comptes, UFC-Que Choisir, Inserm, ALERTE…).
+- **Pas de lien précis :** le plan d'investissement n'est qu'un sommaire (BTP et logement, automobile, textile). Mes chapitres ne contiennent pas de sources avec un lien précis. Le champ `url` est donc toujours `null`.
+- **Chiffres qui diffèrent :** le nombre de mal-logés est de 4,2 millions dans le livre et de 4 millions dans le plan pauvreté. La part d'étudiants pauvres est « plus d'un quart » dans le plan ESR et « près de 20 % » dans le plan pauvreté. J'ai relevé chaque version séparément.
+- **Texte du corpus :** le texte est du HTML rendu. Je n'ai rencontré aucun passage illisible. Toutes les pages sont des pages web, donc `page` vaut `null` partout.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/1-extreme-gauche/melenchon-lfi/p2: 159 affirmations, 20 chiffrages, 0 erreur(s)

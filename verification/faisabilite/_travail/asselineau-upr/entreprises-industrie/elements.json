@@ -1,0 +1,69 @@
+{
+ "unite": "asselineau-upr/entreprises-industrie",
+ "a_examiner": [
+  {
+   "ref": "entreprises-industrie/reindustrialisation",
+   "position": "Investit dans les composants électroniques et rapatrie la production grâce au contrôle des mouvements de marchandises et de capitaux."
+  },
+  {
+   "ref": "entreprises-industrie/tpe-pme-commerce",
+   "position": "Diminue de 50 % les charges patronales des PME et instaure un moratoire de 5 ans sur les zones commerciales périphériques des villes de moins de 30 000 habitants."
+  },
+  {
+   "ref": "entreprises-industrie/etat-strategue",
+   "position": "Fait reprendre à l'État son rôle d'acteur stratégique dans les investissements d'avenir."
+  },
+  {
+   "ref": "entreprises-industrie/protectionnisme-douanes",
+   "position": "Rétablit le solde commercial en 3 ans grâce à la baisse des charges des PME et à la fin de la surévaluation de la monnaie après l'abandon de l'euro."
+  },
+  {
+   "ref": "entreprises-industrie/normes-simplification",
+   "position": "Mène un choc de simplification en supprimant le plus grand nombre possible de réglementations européennes non pertinentes (environ 40 Md€ d'économies estimées)."
+  },
+  {
+   "ref": "entreprises-industrie/financement-epargne",
+   "position": "Loi de séparation des banques de dépôt et d'affaires."
+  },
+  {
+   "ref": "entreprises-industrie/aides-publiques",
+   "position": "Supprime le CICE pour les très grandes entreprises (10 Md€ d'économies)."
+  },
+  {
+   "ref": "entreprises-industrie/nationalisations-pole-public",
+   "position": "Renationalise ou stoppe la privatisation des grands services publics (énergie, eau, EDF, La Poste, autoroutes, RATP, SNCF) et crée un pôle public pharmaceutique."
+  },
+  {
+   "ref": "entreprises-industrie/investissements-etrangers",
+   "position": "Contrôle les investissements étrangers en France et ceux des entreprises françaises à l'étranger."
+  },
+  {
+   "ref": "entreprises-industrie/souverainete-numerique",
+   "position": "Investit dans les composants électroniques de haut niveau et accompagne l'administration et les entreprises publiques vers des solutions françaises ou libres."
+  },
+  {
+   "ref": "entreprises-industrie/industrie-defense",
+   "position": "Dote la défense des techniques d'armement modernes en revalorisant la filière française, en préservant la rusticité."
+  },
+  {
+   "ref": "entreprises-industrie/cout-travail",
+   "position": "Diminue de 50 % les charges patronales des PME (moins de 50 M€ de CA) et ajoute 5 % d'abattement pour l'égalité salariale."
+  },
+  {
+   "ref": "entreprises-industrie/gouvernance-salaries",
+   "position": "Relance et approfondit les dispositifs de participation des salariés au capital."
+  },
+  {
+   "ref": "entreprises-industrie/medicament",
+   "position": "Pôle public national de recherche et production pharmaceutique par regroupement et nationalisation de laboratoires, et autosuffisance en dix ans."
+  },
+  {
+   "ref": "entreprises-industrie/reprise-salaries-ess",
+   "position": "Favorise les reprises par des coopératives salariales des sites que les multinationales veulent fermer."
+  },
+  {
+   "ref": "entreprises-industrie/monnaie-change",
+   "position": "Abandonner l'euro pour un nouveau franc afin de mettre fin à la surévaluation de la monnaie, et établir immédiatement un contrôle des changes et des capitaux contre l'évasion fiscale et les délocalisations."
+  }
+ ]
+}

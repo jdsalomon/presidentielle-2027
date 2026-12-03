@@ -1,0 +1,73 @@
+{
+ "unite": "glucksmann-place-publique-ps/famille-enfance",
+ "a_examiner": [
+  {
+   "ref": "famille-enfance/service-national",
+   "position": "Veut recréer un rite de passage républicain et universel autour de la majorité pour remplacer le service militaire."
+  },
+  {
+   "ref": "famille-enfance/petite-enfance",
+   "position": "Investit dans le service public de la petite enfance et crée un droit opposable à la garde. Encadre strictement les crèches privées par un statut « sous contrat » et fait appliquer sans délai le socle d'encadrement."
+  },
+  {
+   "ref": "famille-enfance/justice-mineurs",
+   "position": "Lance un programme d'intervention rapide contre la délinquance avec des équipes mobiles (éducateurs, médiateurs) dans les quartiers prioritaires."
+  },
+  {
+   "ref": "famille-enfance/numerique-enfants",
+   "position": "Interdit les réseaux sociaux aux moins de 15 ans et crée une Autorité indépendante de protection des mineurs en ligne (vérification d'âge, classification des contenus)."
+  },
+  {
+   "ref": "famille-enfance/autonomie-financiere-jeunes",
+   "position": "Ouvre une conférence sociale pour aller vers un minimum social unique accessible à tous, y compris aux moins de 25 ans."
+  },
+  {
+   "ref": "famille-enfance/loisirs-vacances-sport-culture",
+   "position": "Crée un passeport pour l'émancipation citoyenne permettant à tous les enfants de partir en séjours au cours de la scolarité (classes découvertes, colonies, séjours dans l'UE)."
+  },
+  {
+   "ref": "famille-enfance/gouvernance-protection-enfance",
+   "position": "Renforce le co-pilotage État-départements (objectifs territorialisés, financements ciblés) et instaure un contrôle indépendant des départements défaillants, avec aides ou sanctions."
+  },
+  {
+   "ref": "famille-enfance/prevention-violences-enfants",
+   "position": "Contrôle et forme mieux les professionnels en contact avec l'enfance, la santé ou l'éducation et simplifie la chaîne de protection pour les signalements."
+  },
+  {
+   "ref": "famille-enfance/controle-honorabilite",
+   "position": "Contrôle et forme mieux les professionnels en contact avec l'enfance, la santé ou l'éducation."
+  },
+  {
+   "ref": "famille-enfance/conge-parental",
+   "position": "Réforme le congé parental pour plus d'égalité entre hommes et femmes et pour mieux concilier vie professionnelle et familiale."
+  },
+  {
+   "ref": "famille-enfance/pma-gpa-filiation",
+   "position": "Aligne les droits de filiation des couples LGBTQIA+ sur ceux des couples hétérosexuels. Veut un règlement européen sur la reconnaissance transfrontalière des filiations et l'harmonisation des législations sur la PMA."
+  },
+  {
+   "ref": "famille-enfance/sante-enfants-jeunes",
+   "position": "Fait de la santé mentale des jeunes une priorité nationale avec dépistage précoce et suivi continu, et forme et recrute plus de spécialistes."
+  },
+  {
+   "ref": "famille-enfance/placement-ase",
+   "position": "Fixe un nombre maximal de mesures par professionnel de l'ASE et revalorise les travailleurs sociaux. Sort la protection de l'enfance de la logique de profit en réservant l'argent public aux structures sans but lucratif."
+  },
+  {
+   "ref": "famille-enfance/pilotage-politique-jeunesse",
+   "position": "Crée des guichets uniques jeunesse dans chaque territoire, avec un accompagnement gratuit et coordonné (emploi, logement, santé, droits)."
+  },
+  {
+   "ref": "famille-enfance/mobilite-jeunes",
+   "position": "Crée un Pass Mobilité Durable Jeunes à 1 € par jour pour les moins de 25 ans et un Ticket climat national à tarif fixe, d'abord réservé aux jeunes et publics précaires."
+  },
+  {
+   "ref": "famille-enfance/conciliation-aidants-deuil",
+   "position": "Renforce les droits et le statut des proches aidants et crée un service de relais et de répit (baluchonnage)."
+  },
+  {
+   "ref": "famille-enfance/citoyennete-jeunes",
+   "position": "Ouvre le droit de vote à 16 ans et refonde la démocratie scolaire par un Acte III de la Vie Lycéenne et Collégienne."
+  }
+ ]
+}

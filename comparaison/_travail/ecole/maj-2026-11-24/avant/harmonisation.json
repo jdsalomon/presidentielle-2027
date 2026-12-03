@@ -1,0 +1,20 @@
+{
+ "fusions": [
+  {
+   "sujet": "handicap",
+   "valeurs": [
+    "Corps de fonctionnaires pour les AESH",
+    "Statut de fonctionnaire pour les AESH"
+   ],
+   "valeur": "Statut de fonctionnaire pour les AESH"
+  },
+  {
+   "sujet": "rythmes",
+   "valeurs": [
+    "Rythmes alignés sur la biologie de l'enfant",
+    "Fondamentaux le matin, sport et culture l'après-midi"
+   ],
+   "valeur": "Fondamentaux le matin, sport et culture l'après-midi"
+  }
+ ]
+}

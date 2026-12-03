@@ -1,0 +1,81 @@
+{
+ "unite": "lisnard-nouvelle-energie/etat-services-publics",
+ "a_examiner": [
+  {
+   "ref": "etat-services-publics/organisation-gouvernement",
+   "position": "Gouvernement de douze ministres, loi d'habilitation sous 30 jours, cité gouvernementale, responsable de la performance publique, fonctions transformation, secrétariat d'État à la Sécurité intérieure."
+  },
+  {
+   "ref": "etat-services-publics/remuneration",
+   "position": "Augmenter de 20 % les rémunérations des enseignants en cinq ans, conditionné à une réorganisation (autonomie, présence, formation, évaluation)."
+  },
+  {
+   "ref": "etat-services-publics/effectifs",
+   "position": "Faire passer les tâches administratives de 33 % à 25 %, faire basculer 450 000 fonctionnaires des bureaux vers le terrain et réduire la masse salariale ; moins de contrôleurs, redéploiement des agents du ministère de l'Agriculture vers l'accompagnement."
+  },
+  {
+   "ref": "etat-services-publics/agences-operateurs",
+   "position": "Supprimer la moitié des 1 200 agences et opérateurs par ordonnances, supprimer ARS, DREAL, MRAe et DREETS au profit du préfet, revue fonctionnelle en 45 jours, agence unique des retraites."
+  },
+  {
+   "ref": "etat-services-publics/simplification-normes",
+   "position": "Diviser par deux les contraintes administratives, règle « une norme créée, deux supprimées », interdire la surtransposition, évaluation d'impact contraignante, moratoire réglementaire le premier jour, recentrage de la loi sur les principes."
+  },
+  {
+   "ref": "etat-services-publics/simplification-demarches",
+   "position": "« Dites-le nous une fois » opposable, coffre-fort numérique, signalement unique actualisant tous les fichiers en 48 heures, suppression de formulaires et de justificatifs redondants, droit acquis pour handicap définitif."
+  },
+  {
+   "ref": "etat-services-publics/evaluation-pilotage",
+   "position": "Indicateurs de résultats, évaluation des agents sur les effets concrets, évaluation indépendante de l'administration, responsable de la performance publique, revue fonctionnelle en 45 jours, audit annuel de la sécurité."
+  },
+  {
+   "ref": "etat-services-publics/decentralisation",
+   "position": "Transférer aux collectivités l'essentiel des compétences hors régalien et un pouvoir normatif, supprimer DREAL, ARS, préfets aux marges accrues, subsidiarité constitutionnelle."
+  },
+  {
+   "ref": "etat-services-publics/proximite",
+   "position": "Supprimer l'obligation de présence en mairie pour les personnes lourdement handicapées : le service se déplace ou la démarche est dématérialisée."
+  },
+  {
+   "ref": "etat-services-publics/depense-publique",
+   "position": "Réduire les dépenses publiques de 8 points de PIB en 10 ans et les maintenir sous 50 % du PIB."
+  },
+  {
+   "ref": "etat-services-publics/statut-contractuels",
+   "position": "Fonction publique de métier avec contrat systématisé dans les fonctions non régaliennes, et corps unique d'enseignants contractuels recrutés sur concours national."
+  },
+  {
+   "ref": "etat-services-publics/ia-administration",
+   "position": "IA pour gérer la complexité normative et guichet de secours IA triant les dossiers urgents."
+  },
+  {
+   "ref": "etat-services-publics/haute-fonction-publique",
+   "position": "Supprimer l'INSP dans les cent jours au profit de voies diversifiées, contrats d'objectifs pour les directeurs, réforme de la formation et DRH de l'État."
+  },
+  {
+   "ref": "etat-services-publics/gestion-hopital-ecole",
+   "position": "Autonomie de recrutement et d'évaluation des enseignants pour les chefs d'établissement, souplesse et contrats locaux pour les directions d'hôpitaux, simplification de la T2A et réduction de la charge administrative des soignants."
+  },
+  {
+   "ref": "etat-services-publics/conseil-externalisation",
+   "position": "Déléguer au privé (entreprises ou associations) tout ce qui peut l'être sans nuire à la qualité du service public, selon la subsidiarité."
+  },
+  {
+   "ref": "etat-services-publics/acces-droits",
+   "position": "Verser automatiquement toute prestation dont l'éligibilité est vérifiable sur données fiscales et sociales, sans demande annuelle."
+  },
+  {
+   "ref": "etat-services-publics/confiance-erreur",
+   "position": "Inversion de la charge de la preuve, droit à l'erreur opposable, silence vaut accord généralisé (suppression des 1 600 exceptions), intérêts moratoires, indemnisation des erreurs administratives, contrôleurs conseillers, médiateur de la simplification."
+  },
+  {
+   "ref": "etat-services-publics/moyens-justice-securite",
+   "position": "Doubler les effectifs des juridictions correctionnelles, renforcer les greffes, dématérialiser le circuit judiciaire et réduire la bureaucratie policière."
+  },
+  {
+   "ref": "etat-services-publics/accessibilite",
+   "position": "Supprimer l'obligation de présence en mairie pour les personnes lourdement handicapées : le service se déplace ou la démarche est dématérialisée."
+  }
+ ]
+}

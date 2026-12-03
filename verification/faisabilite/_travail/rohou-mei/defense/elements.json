@@ -1,0 +1,25 @@
+{
+ "unite": "rohou-mei/defense",
+ "a_examiner": [
+  {
+   "ref": "defense/service-national",
+   "position": "Service civil de proximité de six mois, filles et garçons, entre 16 et 25 ans, dans des institutions publiques."
+  },
+  {
+   "ref": "defense/defense-europeenne",
+   "position": "Plaide pour une défense européenne autonome dont la seule mission est la sécurité du territoire européen, rendant à terme l'OTAN inutile."
+  },
+  {
+   "ref": "defense/posture-strategique",
+   "position": "Désolidariser la France de toute guerre préventive et de tout partage de responsabilité dans les aventures armées américaines, comme pour l'Irak."
+  },
+  {
+   "ref": "defense/interventions-exterieures",
+   "position": "Contribuer par des moyens militaires à l'application du droit international sous l'égide de l'ONU, sans guerre préventive ni aventures américaines."
+  },
+  {
+   "ref": "defense/resilience-nationale",
+   "position": "Dévulnérabiliser le territoire en créant les capacités de vivre en autarcie en cas de conflit."
+  }
+ ]
+}

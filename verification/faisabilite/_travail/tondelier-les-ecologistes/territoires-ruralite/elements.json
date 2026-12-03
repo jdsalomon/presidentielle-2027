@@ -1,0 +1,157 @@
+{
+ "unite": "tondelier-les-ecologistes/territoires-ruralite",
+ "a_examiner": [
+  {
+   "ref": "territoires-ruralite/echelons",
+   "position": "République fortement décentralisée fondée sur le fédéralisme différencié, avec pouvoir réglementaire et leviers fiscaux autonomes, reconnaissance des régions historiques (Alsace, Corse après référendum local) et dissolution de la métropole du Grand Paris au profit de la Région."
+  },
+  {
+   "ref": "territoires-ruralite/finances",
+   "position": "Loi organique garantissant compensation intégrale des transferts et répartition transparente de la DGF, suppression du DILICO, nouvelles ressources pour départements et régions, fin des appels à projets et nouveau pacte avec péréquation renforcée."
+  },
+  {
+   "ref": "territoires-ruralite/amenagement",
+   "position": "Revitalisation de villages et quartiers, soutien aux villes moyennes au détriment des métropoles et états généraux des espaces ruraux."
+  },
+  {
+   "ref": "territoires-ruralite/soins",
+   "position": "2 000 nouveaux centres de santé d'ici 2030, développement des maisons de santé en zones sous-dotées et service public territorial de santé mentale."
+  },
+  {
+   "ref": "territoires-ruralite/agri",
+   "position": "Projets alimentaires territoriaux avec fonds d'innovation alimentaire et soutien aux systèmes pastoraux extensifs."
+  },
+  {
+   "ref": "territoires-ruralite/democratie",
+   "position": "Proportionnelle au scrutin départemental, prime majoritaire municipale abaissée à 25 %, budgets participatifs, élection directe des exécutifs d'agglomération, droits des oppositions et Sénat régional."
+  },
+  {
+   "ref": "territoires-ruralite/sp",
+   "position": "Accueil physique des services publics à 15 minutes partout, agents assermentés dans les Maisons France Services, 500 nouvelles MFS, unités mobiles et aller-vers."
+  },
+  {
+   "ref": "territoires-ruralite/securite",
+   "position": "Créer une police nationale de proximité et des commissariats de proximité en zones sensibles, avec contrôle non discriminatoire."
+  },
+  {
+   "ref": "territoires-ruralite/asso",
+   "position": "Préserver cafés et bistrots, ouvrir les écoles hors temps scolaire, soutenir tiers-lieux et MJC et médias associatifs, et garantir l'accès aux locaux municipaux."
+  },
+  {
+   "ref": "territoires-ruralite/ville",
+   "position": "Emplois jeunes, goûters et petits-déjeuners, classes de 12 élèves en éducation prioritaire, prépas, activités économiques, désenclavement, police de proximité et soutien aux quartiers touchés par le trafic."
+  },
+  {
+   "ref": "territoires-ruralite/industrie",
+   "position": "Diagnostic des ressources avant implantation, plan de remise en état des friches, Grenelle de l'industrie avec loi de programmation et plan de désintoxication des bassins industriels."
+  },
+  {
+   "ref": "territoires-ruralite/entreprises",
+   "position": "Community Reinvestment Act français puis européen et droit de préemption sur machines-outils en cas de fermeture d'usine."
+  },
+  {
+   "ref": "territoires-ruralite/medecins",
+   "position": "Autorisation d'installation délivrée par l'ARS, de droit en zone sous-dotée et liée à une cessation ailleurs ; formation en nombre suffisant et rééquilibrée vers les régions les moins dotées."
+  },
+  {
+   "ref": "territoires-ruralite/zan",
+   "position": "Objectif maximal d'artificialisation pour 2031-2041 avec sanctions, taxes pour préserver terres agricoles (THRS jusqu'à +25 %) et plus-values sur terrains devenus constructibles."
+  },
+  {
+   "ref": "territoires-ruralite/sru",
+   "position": "Sanctions financières et préfectorales renforcées et objectif de 30 % d'ici 2035 dans les marchés les plus tendus."
+  },
+  {
+   "ref": "territoires-ruralite/logement",
+   "position": "Revitalisation de villages et quartiers (réhabilitation, densification douce) et reconnaissance de l'habitat léger permanent comme logement."
+  },
+  {
+   "ref": "territoires-ruralite/climat",
+   "position": "Réviser les PPR sur trajectoire +4°C avec interdiction de construire en zones exposées, accompagner les territoires montagnards et végétaliser les écoles avec le Fonds Vert."
+  },
+  {
+   "ref": "territoires-ruralite/normes",
+   "position": "Fédéralisme différencié avec pouvoir réglementaire et leviers fiscaux autonomes, droit d'expérimentation évalué, nouveau pacte État-collectivités clarifiant et élargissant les compétences."
+  },
+  {
+   "ref": "territoires-ruralite/fiscalite",
+   "position": "Rétablit la CVAE, augmente le pouvoir de taux de la TASCOM, finance les régions par fraction de TVA et d'IS, transfère une part de la contribution climat-énergie et majore la THRS jusqu'à +25 %."
+  },
+  {
+   "ref": "territoires-ruralite/rail",
+   "position": "Loi de programmation à 10 ans pour que 90 % de la population soit à moins de 30 minutes d'une gare fortement desservie ; régénération des petites lignes et personnel en gare."
+  },
+  {
+   "ref": "territoires-ruralite/mobilite",
+   "position": "Parc social de voitures bas carbone, 120 000 km de voies cyclables en 2032, désenclavement des quartiers, transport scolaire sous 30 minutes et alternatives en zone rurale."
+  },
+  {
+   "ref": "territoires-ruralite/enr",
+   "position": "10 000 communautés énergétiques renouvelables et extension des réseaux de chaleur et de froid avec le fonds chaleur."
+  },
+  {
+   "ref": "territoires-ruralite/etat",
+   "position": "Refonde les services déconcentrés en soutien aux collectivités, réinvestit les sous-préfectures, rattache les préfets au Premier ministre et crée une autorité d'aménagement du territoire."
+  },
+  {
+   "ref": "territoires-ruralite/eau",
+   "position": "Régies publiques imposées, gratuité des premiers mètres cubes, tarification progressive, protection des captages, rénovation des canalisations et préservation de la ressource."
+  },
+  {
+   "ref": "territoires-ruralite/culture",
+   "position": "Compétence culturelle partagée État-collectivités, DRAC renforcées, rééquilibrage du budget hors Paris, maillage des médiathèques, tiers-lieux et fonds du petit patrimoine."
+  },
+  {
+   "ref": "territoires-ruralite/commerce",
+   "position": "Acquisition publique du foncier commercial, préservation des cafés via extension de la Tascom, états généraux des espaces ruraux et commerces multiservices."
+  },
+  {
+   "ref": "territoires-ruralite/autonomie",
+   "position": "Démarches d'aller-vers, structures de répit pour les aidants et habitats alternatifs intergénérationnels."
+  },
+  {
+   "ref": "territoires-ruralite/intercom",
+   "position": "Dissout la métropole du Grand Paris, élit directement les dirigeants des grandes intercommunalités transformées en collectivités, et impose la parité aux communautés de communes et syndicats."
+  },
+  {
+   "ref": "territoires-ruralite/statuts",
+   "position": "Fédéralisme différencié reconnaissant les régions historiques et faisant évoluer le statut de l'Alsace ou de la Corse après référendum local."
+  },
+  {
+   "ref": "territoires-ruralite/social",
+   "position": "Moduler les DMTO, dotation action sociale, RSA nationalisé avec accompagnement social aux départements et fonds de péréquation pour la protection de l'enfance."
+  },
+  {
+   "ref": "territoires-ruralite/ecoles",
+   "position": "Réimplanter des écoles publiques (ruralité, Outre-mer), empêcher les fermetures de classes via accès au foncier et logement, et transport collectif sous 30 minutes."
+  },
+  {
+   "ref": "territoires-ruralite/sup",
+   "position": "Financement durable pour universités en villes moyennes, décentralisation d'universités en Outre-mer et ruralités et 15 clusters régionaux."
+  },
+  {
+   "ref": "territoires-ruralite/justice",
+   "position": "Regrouper centres départementaux et Maisons du droit et créer de nouveaux points d'accès en zones isolées."
+  },
+  {
+   "ref": "territoires-ruralite/anru",
+   "position": "Renouveler l'ANRU (ANRU3), soutenir les copropriétés dégradées, refuser la démolition systématique et accélérer la rénovation du parc social."
+  },
+  {
+   "ref": "territoires-ruralite/sport",
+   "position": "Plan d'urgence de création et rénovation thermique des équipements sportifs dans tous les territoires, avec conditions environnementales."
+  },
+  {
+   "ref": "territoires-ruralite/projets",
+   "position": "Moratoire sur les grands projets (canal Seine-Nord, A69, Lyon-Turin, extensions d'aéroport) et sur les nouvelles capacités routières."
+  },
+  {
+   "ref": "territoires-ruralite/tourisme",
+   "position": "Accompagner la transformation des territoires montagnards et inciter au tourisme durable en s'appuyant sur les pouvoirs des maires pour réguler le logement touristique."
+  },
+  {
+   "ref": "territoires-ruralite/illegal",
+   "position": "Plan national contre l'antitsiganisme, amendes accrues en cas de non-respect de la loi Besson et plan sanitaire contre les pollutions."
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+TERMINÉ 173 mesures
+
+Le validateur donne 0 erreur et 0 avertissement sur les six fichiers `01.jsonl` à `06.jsonl`. Il n'a signalé aucun numéro officiel manquant : seules les 10 propositions du Plan Jeunesse sont numérotées (N°1 à N°10, toutes présentes).
+
+- **01 à 04** : 27, 34, 34 et 38 mesures du document `2026-07-communistes-1095-40e-congres.md` (le discours de clôture, puis la Base commune).
+- **05** : 18 mesures du Plan Jeunesse 2027-2032.
+- **06** : 22 mesures du cahier Handicap.
+
+**Fusions entre documents** :
+- AESH, effectifs par classe, 32 heures, Parcoursup et place pour chaque bachelier sont fusionnés avec la Base commune (p. 50) et le cahier Handicap, avec toutes les sources.
+- La Sécurité-Emploi-Formation, les nationalisations, le pôle public de l'énergie, le plan logement et le contrôle des aides aux entreprises le sont aussi.
+
+**Exclusions** :
+- Partie I de la Base commune (diagnostic) : exclue.
+- Partie III (vie du parti, cellules, campagnes internes) : exclue, hors les campagnes thématiques déjà couvertes ailleurs.
+- Les pages 63 à 69 (organisation, formation, finances et médias du parti) : survolées seulement.
+
+**Doutes** :
+- Le calendrier quinquennal du Plan Jeunesse (p. 10) est un tableau dont les colonnes d'années ne sont pas alignées avec les lignes, dans le texte extrait. Je n'ai donc renseigné `echeance` que quand c'était sans ambiguïté (2027, 2030, 2031).
+- Les mesures du discours de clôture sont souvent des intentions (`precision: intention`), car le discours reste général.
+- Un passage OCR en image (p. 59 à 62 du `1095`) n'a pas été vérifié sur le PDF. Il n'y a rien de programmatique dans les passages concernés.
+
+Les fichiers sont dans `mesures/_travail/2-gauche/roussel-pcf/p2/`.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/2-gauche/roussel-pcf/p2: 173 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : ecole 20, europe-international 18, protection-sociale 15, travail-salaires 12, defense 11, finances-publiques-fiscalite 10, entreprises-industrie 9, egalite-droits-libertes 9, energie-climat 8, securite-justice 7, agriculture-alimentation 7, institutions-democratie 6, immigration 6, culture-medias-sport 5, sante 5, famille-enfance 4, transports 4, enseignement-superieur-recherche 4, logement 3, outre-mer 2, territoires-ruralite 2, numerique-ia 2, environnement-biodiversite 2, etat-services-publics 1, retraites 1

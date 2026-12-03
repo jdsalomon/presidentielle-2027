@@ -1,0 +1,15 @@
+TERMINÉ 161 mesures
+
+Le validateur donne 0 erreur et 0 avertissement. Les mesures sont dans 5 fichiers, `01.jsonl` à `05.jsonl`, pour les ids 001 à 161.
+
+- **Statut du document :** le programme est de 2022 (`REFERENCE-pas-2027`). Aucun document 2027 de Lassalle n'est dans le corpus, donc j'ai tout extrait avec `document_statut: "ancien"`.
+- **Pas de numéros officiels :** le programme ne numérote pas ses mesures, donc `numero_officiel` vaut `null` partout et l'option `--numeros` n'a pas servi.
+- **Doublon fusionné :** le Service national universel apparaît aux pages 1 et 2. Il fait une seule ligne (001), avec les deux sources.
+- **Propositions découpées :** les propositions qui regroupaient plusieurs actions sont découpées. C'est le cas du nucléaire, du solaire, de l'apprentissage, de l'ISF et de l'IFI, de la sécurité de proximité et des traités d'investissement.
+- **Mesures floues :** les orientations sans action précise sont marquées `intention`.
+- **Page 1 :** j'ai laissé de côté les listes d'objectifs généraux. Leurs détails sont repris plus loin dans le programme.
+- **Citation raccourcie (mesure 151) :** la citation de la mesure 151 a été raccourcie en « Renforcer les liens avec les territoires ». La version complète était rejetée alors que le texte semble identique. Je suppose un caractère invisible dans le corpus, sans l'avoir confirmé.
+- **Pages OCR :** deux des douze pages sont passées par OCR, mais les passages extraits étaient lisibles. Je n'ai pas eu besoin de consulter le PDF.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/lassalle-resistons/p1: 161 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : ecole 18, sante 15, securite-justice 12, agriculture-alimentation 10, logement 10, europe-international 10, defense 9, protection-sociale 9, institutions-democratie 8, energie-climat 8, entreprises-industrie 7, outre-mer 7, territoires-ruralite 6, enseignement-superieur-recherche 6, retraites 6, culture-medias-sport 6, travail-salaires 5, finances-publiques-fiscalite 4, environnement-biodiversite 2, immigration 2, transports 1

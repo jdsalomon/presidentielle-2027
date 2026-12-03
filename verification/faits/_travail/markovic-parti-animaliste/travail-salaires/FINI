@@ -1,0 +1,13 @@
+J'ai vérifié l'élément `markovic-parti-animaliste-a032` : verdict **approximatif**. La validation finale passe sans erreur.
+
+- **Abattoirs :** l'INRS (page mise à jour le 26/02/2026) indique que la filière viande est « 2 à 3 fois plus exposée aux risques d'accident du travail » que la moyenne nationale. À l'abattage et à la découpe, il compte 150 accidents avec arrêt pour 1 000 salariés en 2008, contre 38 en moyenne. L'affirmation est donc cohérente pour les abattoirs, mais le chiffre le plus précis date de 2008.
+- **Fermes industrielles :** je n'ai trouvé aucune donnée officielle permettant de confirmer ou de contredire l'affirmation.
+- **Source du candidat :** aucune n'est citée, donc `source_candidat` vaut `absente`.
+- **Document ancien :** c'est le programme des européennes de 2024, antérieur à la campagne 2027. La page INRS de 2026 maintient le constat, sans chiffre plus récent.
+- **Limite de la recherche :** l'avis du Conseil national de l'alimentation était un PDF sans texte exploitable, je ne l'ai donc pas retenu. Les chiffres de TMS (« 9 sur 10 ») viennent de sites de vulgarisation, je ne les ai pas utilisés.
+
+Je n'ai trouvé aucune incohérence ni omission sur cet élément unique, donc je n'ai pas créé de fichier d'incohérences. Le seul fichier écrit est `verification/faits/_travail/markovic-parti-animaliste/travail-salaires/f01.jsonl`.
+
+TERMINÉ 1 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/markovic-parti-animaliste/travail-salaires: 1/1 éléments vérifiés, 0 incohérence(s), 0 erreur(s)

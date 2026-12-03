@@ -1,0 +1,23 @@
+Les 7 éléments sont vérifiés et le validateur ne signale aucune erreur. Les fichiers sont `f01.jsonl` (les 7 éléments) et `f02.jsonl` (une omission), dans `verification/faits/_travail/villepin-la-france-humaniste/etat-services-publics/`.
+
+| Réf. | Verdict | Point principal |
+|---|---|---|
+| a008 | invérifiable | La prévision « dix ans » n'est rattachée à aucun indicateur. |
+| a010 | invérifiable | Je n'ai trouvé aucune statistique sur les allers-retours public-privé. |
+| a039 | approximatif | Le chômage (Insee) est passé de 9,8 % en 2012 à 10,4 % en 2015, puis à 9,4 % en 2017. Les objectifs de la PPE ne sont atteints qu'en partie. Le lien avec l'absence d'« outil fiable » n'est démontré par aucune source. |
+| a042 | approximatif | Le droit en vigueur est passé de 22 millions de mots en 2002 à 48,6 millions en 2026. Ce décompte vient d'un conseiller d'État, il porte sur le droit en vigueur et non sur les seuls codes, et c'est un chiffre brut. |
+| a046 | approximatif | Le point d'indice est resté gelé de juillet 2010 à juillet 2016, avec deux hausses de 0,6 % en 2016-2017. Cela fait douze ans de gel environ, pas « deux décennies ». La hausse continue des dépenses sociales n'a pas été vérifiée. |
+| c010 | invérifiable | Réindexer le point coûte environ 2,1 Md€ par point de pourcentage, d'après la fiche d'impact de 2023 (3,2 Md€ pour 1,5 %). Le candidat ne chiffre pas les gains attendus de l'IA, donc la comparaison est impossible. |
+| c042 | invérifiable | La proposition ne donne ni montant ni nombre de délégués, et je n'ai pas trouvé de nombre de sous-préfectures. |
+
+**Omission signalée :** le coût de la réindexation du point d'indice n'apparaît dans aucun chiffrage du corpus du candidat. Le terme n'y figure que deux fois, au chapitre 6.
+
+**Limites de la vérification :**
+- Plusieurs PDF officiels (DILA, DGAFP, Sénat, question écrite de l'Assemblée) n'ont pas pu être lus en texte.
+- Les extraits viennent donc de pages de presse ou de l'Insee, sauf quand j'indique le contraire.
+- Je n'ai pas trouvé de source primaire pour les dépenses sociales, la PPE ni la RGPP.
+- Le chiffre de la DILA (+40 % net depuis 2000) n'est donc signalé que comme « à confirmer ».
+
+TERMINÉ 7 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste/etat-services-publics: 7/7 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

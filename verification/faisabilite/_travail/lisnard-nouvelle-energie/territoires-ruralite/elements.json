@@ -1,0 +1,81 @@
+{
+ "unite": "lisnard-nouvelle-energie/territoires-ruralite",
+ "a_examiner": [
+  {
+   "ref": "territoires-ruralite/amenagement",
+   "position": "Zones rurales à moins de 20 minutes d'une ville moyenne, ville moyenne à moins de 1h30 d'une métropole, et plan routier, ferroviaire et FTTH/satellite."
+  },
+  {
+   "ref": "territoires-ruralite/echelons",
+   "position": "Schéma à trois niveaux (État, Province, bloc communal) avec 40 à 50 provinces remplaçant départements et régions, validé par référendum constitutionnel ; structuration du bloc communal selon aires urbaines et services de proximité."
+  },
+  {
+   "ref": "territoires-ruralite/finances",
+   "position": "Étudier un partage de recettes fiscales nationales pour financer les compétences transférées, afin que les ressources propres redeviennent déterminantes."
+  },
+  {
+   "ref": "territoires-ruralite/agri",
+   "position": "Circuits courts et transformation locale, filières biomasse, bois et fibres, avec industries de 1re et 2e transformation partout."
+  },
+  {
+   "ref": "territoires-ruralite/soins",
+   "position": "Communautés soignantes locales par canton, maisons de santé pluridisciplinaires dans chaque canton, soins de premier recours gradués et maires présidents des conseils d'hôpitaux."
+  },
+  {
+   "ref": "territoires-ruralite/securite",
+   "position": "Armement facultatif des polices municipales, Secrétariat d'État à la Sécurité Intérieure, corps de police territoriale OPJ/APJ décentralisée et officiers du ministère public territoriaux."
+  },
+  {
+   "ref": "territoires-ruralite/industrie",
+   "position": "Maillage territorial d'industries de première et deuxième transformation (meuneries, conserveries, laiteries, scieries)."
+  },
+  {
+   "ref": "territoires-ruralite/medecins",
+   "position": "Liberté d'installation avec conventionnement différencié selon les besoins locaux, exonération de CFE, baisse des prélèvements sociaux pendant cinq ans et centres de formation ruraux."
+  },
+  {
+   "ref": "territoires-ruralite/zan",
+   "position": "Décentraliser l'objectif ZAN aux EPCI, mobiliser 55 000 ha de zones commerciales, supprimer la double peine ZAN/SRU et clarifier l'« extension de l'urbanisation »."
+  },
+  {
+   "ref": "territoires-ruralite/sru",
+   "position": "Supprimer l'article 55, éventuellement remplacé de façon transitoire par un objectif de flux ; sinon quotas négociés par contrat EPCI-État et fin de la reprise préfectorale du droit de préemption."
+  },
+  {
+   "ref": "territoires-ruralite/climat",
+   "position": "Évaluation contradictoire des études hydrologiques des PPRI, distinction risque fort/modéré et révision tous les dix ans."
+  },
+  {
+   "ref": "territoires-ruralite/etat",
+   "position": "Supprime ARS, DREAL, MRAe, DREETS et agences-écrans par ordonnances ; le préfet devient interlocuteur unique contrôlant a posteriori, avec pouvoir réglementaire décentralisé."
+  },
+  {
+   "ref": "territoires-ruralite/enr",
+   "position": "Développer les filières biomasse, bois, fibres et énergie."
+  },
+  {
+   "ref": "territoires-ruralite/normes",
+   "position": "Transfère aux collectivités les compétences non régaliennes et un pouvoir normatif, consacre la subsidiarité ascendante, décentralise le pouvoir réglementaire, crée un rescrit de cohérence, permet des dérogations locales et assouplit l'avis des ABF."
+  },
+  {
+   "ref": "territoires-ruralite/fiscalite",
+   "position": "Concilier compétitivité fiscale et autonomie du bloc communal, par exemple par une part nationale et locale de l'IS."
+  },
+  {
+   "ref": "territoires-ruralite/justice",
+   "position": "Simplifier procédures, publier les statistiques par tribunal et partenariats avec collectivités pour les petites peines."
+  },
+  {
+   "ref": "territoires-ruralite/gouv-educ",
+   "position": "Recentrer l'Éducation nationale sur le tronc commun 6-16 ans et confier l'éveil (1-6 ans) aux communes."
+  },
+  {
+   "ref": "territoires-ruralite/carte-scolaire",
+   "position": "Assouplir puis supprimer la carte scolaire, les familles choisissant sur indicateurs transparents."
+  },
+  {
+   "ref": "territoires-ruralite/numerique",
+   "position": "Plan routier et ferroviaire et déploiement de la FTTH ou internet par satellite."
+  }
+ ]
+}

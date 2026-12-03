@@ -1,0 +1,13 @@
+Les deux mesures sont traitées dans `e01.jsonl` : une est chiffrée, l'autre est déclarée inestimable. Le validateur donne zéro erreur, en mode partiel comme en mode final.
+
+- **philippe-horizons-123, fermer les formations aux faibles taux de diplomation et d'insertion : inestimable.** Le candidat ne donne ni seuil, ni périmètre, ni destination des étudiants concernés. Si les étudiants sont réorientés, l'économie nette est proche de zéro. Pour situer l'assiette, la Cour des comptes chiffre à 534 M€ le coût des redoublements et sorties sans diplôme sur les trois années de licence. Le ministère chiffre 265 M€ pour la seule première année de licence en 2022.
+- **philippe-horizons-202, passer de 40 000 à 100 000 ingénieurs par an : coût de 3,1 à 3,5 Md€ par an en régime de croisière, par calcul, confiance faible.**
+  - Le calcul est : 52 600 à 60 000 diplômés supplémentaires par an, multipliés par 58 909 € de coût complet d'un diplôme d'ingénieur. Ce coût vient du Focus n°74 du Conseil d'analyse économique (2021, euros 2019).
+  - La borne basse part de 47 400 diplômés en 2024, la borne haute de la référence de 40 000 donnée par le candidat.
+  - Le calcul laisse de côté l'immobilier, l'inflation et la part payée par les familles ou les entreprises.
+
+Je n'ai pas pu ouvrir le PDF du Conseil d'analyse économique : WebFetch n'a rien extrait de son texte. L'extrait de 58 909 € est donc recopié depuis le résultat de recherche, qui cite le Focus et sa légende de graphique, et l'URL indiquée est la page de présentation de la note. La page du ministère sur la dépense d'éducation pour le supérieur était indisponible (erreur 503).
+
+TERMINÉ 2 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/philippe-horizons/enseignement-superieur-recherche: 2/2 mesures chiffrées, 0 erreur(s)

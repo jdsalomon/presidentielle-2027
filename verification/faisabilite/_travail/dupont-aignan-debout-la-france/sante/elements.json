@@ -1,0 +1,77 @@
+{
+ "unite": "dupont-aignan-debout-la-france/sante",
+ "a_examiner": [
+  {
+   "ref": "sante/couverture-remboursement",
+   "position": "Supprime le délai de carence de 3 mois pour les Français revenant s'installer en France."
+  },
+  {
+   "ref": "sante/deserts-medicaux",
+   "position": "Bourse aux étudiants en médecine contre 5 ans d'installation en zone sous-dotée, baisse des cotisations des médecins qui s'y installent, revalorisation de la consultation, maisons et camions de santé."
+  },
+  {
+   "ref": "sante/hopital-capacites",
+   "position": "Arrêt immédiat des fermetures de maternités, réouverture de lits dans les départements sacrifiés et un hôpital à moins de 45 min en voiture avec urgences, scanner et IRM."
+  },
+  {
+   "ref": "sante/prevention",
+   "position": "Renforce la prévention : recherche sur le cancer de l'enfant, cours de santé au collège, sensibilisation à la malbouffe et aux drogues."
+  },
+  {
+   "ref": "sante/sante-scolaire-jeunes",
+   "position": "Double le nombre de médecins, infirmières scolaires et assistantes sociales et revalorise de 15 % leurs salaires ; cours de santé au collège."
+  },
+  {
+   "ref": "sante/personnels-soignants",
+   "position": "Crée 30 000 postes d'aides-soignants et assistants."
+  },
+  {
+   "ref": "sante/dependance-ehpad",
+   "position": "Dépendance grande cause nationale financée par le redéploiement de la CRDS (4 Md€ par an) pour le maintien à domicile et les moyens des Ehpad."
+  },
+  {
+   "ref": "sante/acces-delais-urgences",
+   "position": "Chaque Français à moins de 45 minutes en voiture d'un hôpital avec urgences, scanner et IRM."
+  },
+  {
+   "ref": "sante/formation-medecins",
+   "position": "Crée une bourse pour étudiants en médecine en échange d'une installation de 5 ans en zone sous-dotée."
+  },
+  {
+   "ref": "sante/numerique-ia-donnees",
+   "position": "Encadre l'IA comme « Personne Numérique », notamment en interdisant les diagnostics médicaux non supervisés par un médecin français."
+  },
+  {
+   "ref": "sante/recherche-sante",
+   "position": "Renforce la prévention avec recherche notamment sur le cancer de l'enfant."
+  },
+  {
+   "ref": "sante/sante-femmes-reproductive",
+   "position": "Campagnes d'information sur la contraception par le Planning familial, politique de santé des femmes renforcée (gynécologie, maternité, IVG, dépistages) et refus catégorique de la GPA."
+  },
+  {
+   "ref": "sante/agences-administration",
+   "position": "Supprime les ARS et répartit leurs compétences entre directions départementales de la santé et ministère."
+  },
+  {
+   "ref": "sante/aide-medicale-etat",
+   "position": "Un dispensaire d'urgence par département pour les étrangers en situation irrégulière, avant expulsion, en remplacement de l'AME."
+  },
+  {
+   "ref": "sante/handicap",
+   "position": "Fait du handicap une grande cause nationale (3 Md€ par an) : accessibilité, dispositifs fiscaux et reconnaissance des aidants."
+  },
+  {
+   "ref": "sante/violences-enfance",
+   "position": "Formation obligatoire des personnels en contact avec les femmes victimes de violences (magistrats, médecins, forces de l'ordre)."
+  },
+  {
+   "ref": "sante/sante-trans-intersexes",
+   "position": "Interdit définitivement les transitions de genre médicales chez les mineurs, avec accompagnement psychologique."
+  },
+  {
+   "ref": "sante/fin-de-vie",
+   "position": "Développe massivement les unités de soins palliatifs, notamment dans les Ehpad, au nom de la protection de la vie jusqu'à la mort naturelle."
+  }
+ ]
+}

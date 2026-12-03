@@ -1,0 +1,21 @@
+Les 5 éléments sont vérifiés et écrits dans `f01.jsonl`. Le dernier fichier, `f02.jsonl`, contient une omission et une incohérence. Le validateur donne zéro erreur. Deux sources n'ont pas pu être lues : la page Vie-publique et le PDF de France Stratégie. Le rapport du Sénat de 2022 n'a pas été ouvert non plus.
+
+| Réf. | Verdict | Points clés |
+|---|---|---|
+| a020 | approximatif | Santé publique France compte 2 816 décès en excès pendant les canicules 2022, ce qui correspond au « 2 820 » arrondi. Le total « 10 700 depuis 2015 » n'a pas pu être recopié d'une page ouverte. |
+| a066 | approximatif | Le chiffre de « près de 6 millions » date de 2021-2022. La Cour des comptes compte 6,3 millions en 2025. |
+| a067 | approximatif | Les difficultés d'accès sont réelles, mais elles touchent une minorité marquée de la population (environ 9 à 11 %). Le lien avec le numerus clausus n'est pas établi. |
+| c009 | approximatif | Le chiffre est cohérent avec le rapport de 2022. Je n'ai pas ouvert le texte du rapport : sa teneur (11 % des plus de 17 ans) vient de documents du Sénat qui le citent. |
+| c010 | invérifiable | Aucun montant n'est donné pour l'assistant médical IA, et je n'ai trouvé aucune estimation indépendante. |
+
+Dans `f02.jsonl` :
+- **Omission :** le coût de l'assistant IA n'apparaît pas dans le chiffrage d'ensemble (a071).
+- **Incohérence :** le candidat cite un chiffre de 2022 alors qu'un chiffre plus récent existe (6,3 millions en 2025).
+
+Limites détaillées dans `f01.jsonl` :
+- **a020 :** l'extrait de la ligne vient de Santé publique France, pas de France Stratégie.
+- **a066 :** la ligne ne cite que la Cour des comptes.
+
+TERMINÉ 5 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/sante: 5/5 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

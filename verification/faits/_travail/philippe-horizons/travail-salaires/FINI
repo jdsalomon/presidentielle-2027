@@ -1,0 +1,15 @@
+Les trois éléments sont vérifiés et le validateur final ne signale aucune erreur. Les lignes sont dans `f01.jsonl` et les deux incohérences dans `f02.jsonl`.
+
+- **a017 (gain de plus de 1 000 € par an pour deux heures de plus au SMIC) :** approximatif. Au SMIC de 12,31 € brut de l'heure, 104 heures par an valent environ 1 280 € brut, ou environ 1 600 € avec la majoration de 25 %. Ce montant est le supplément de rémunération total, pas le seul effet de l'exonération. Le régime actuel exonère déjà les heures supplémentaires de cotisations salariales d'assurance vieillesse (dans la limite de 11,31 %). Je n'ai pas pu confirmer le régime d'impôt actuel, car la page consultée ne traite que des heures de 2022.
+- **a067 (« plus de 3 millions de Français » enfermés au SMIC par les exonérations) :** trompeur. Je n'ai trouvé aucune source pour « plus de 3 millions ». Le chiffre de la Dares est de 2,2 millions de salariés (12,4 %) bénéficiaires de la revalorisation du SMIC du 1er novembre 2024. Le lien de cause à effet avec les exonérations n'est pas établi : un rapport de l'Assemblée nationale de 2023 indique que les auditions et les travaux scientifiques n'ont pas mis en évidence de trappes à bas salaires.
+- **c007 (hausse du salaire net financée par une partie des économies sociales) :** invérifiable. Le programme ne donne aucun montant et je n'ai trouvé aucun chiffrage indépendant de cette mesure.
+
+Les deux lignes d'incohérence portent sur les points suivants :
+- **a008 et c007 :** une partie des près de 150 milliards d'économies est redistribuée, sans montant, donc l'économie nette est inférieure à l'annonce.
+- **a017 et a010 (omission) :** l'exonération des heures au-delà de 35 heures et la suppression des cotisations patronales au-delà de la 37e heure coûtent des recettes. Aucun coût n'apparaît dans le chiffrage d'ensemble, qui promet un redressement sans prélèvement supplémentaire.
+
+Les extraits de la Dares viennent d'une dépêche d'AEF info, car les pages de la Dares et d'info.gouv.fr ont renvoyé une erreur 403. La page Service-public sur le SMIC ne donne les montants que dans des tableaux, donc l'extrait recopié est le titre de l'arrêté du 22 mai 2026.
+
+TERMINÉ 3 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/philippe-horizons/travail-salaires: 3/3 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

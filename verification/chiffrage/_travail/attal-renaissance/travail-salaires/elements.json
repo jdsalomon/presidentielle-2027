@@ -1,0 +1,21 @@
+{
+ "unite": "attal-renaissance/travail-salaires",
+ "a_chiffrer": [
+  {
+   "ref": "attal-renaissance-031",
+   "texte": "[attal-renaissance-031] Investir dans la productivité et dans l’innovation pour faire monter les salaires | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/chantiers/travail-salaires.md (https://attalpresident.fr/programme/travail-salaires)"
+  },
+  {
+   "ref": "attal-renaissance-038",
+   "texte": "[attal-renaissance-038] Permettre aux entreprises d’aider leurs salariés face au prix du carburant, sans charges ni impôts | incidence estimée : baisse-recettes | où : corpus/3-centre/attal-renaissance/mesures/aide-professionnels-vehicule.md (https://attalpresident.fr/programme/mesures/aide-professionnels-vehicule)"
+  },
+  {
+   "ref": "attal-renaissance-097",
+   "texte": "[attal-renaissance-097] Instaurer le « droit au brut » : 250 € nets de plus par mois au salaire médian, par suppression de cotisations pesant sur le travail, dès le début 2027 — Sans négociation salariale ni coût supplémentaire pour l’employeur ; financé à l’euro près par des économies sur le modèle social, d’abord l’assurance chômage et les indemnités journalières. | chiffres donnés : 250 € nets € par mois (cible) ; 2 200 € nets € par mois (reference) | échéance : dès le début 2027 | incidence estimée : baisse-recettes | où : corpus/3-centre/attal-renaissance/mesures/droit-au-brut.md (https://attalpresident.fr/programme/mesures/droit-au-brut) ; corpus/3-centre/attal-renaissance/chantiers/travail-salaires.md (https://attalpresident.fr/programme/travail-salaires)"
+  },
+  {
+   "ref": "attal-renaissance-117",
+   "texte": "[attal-renaissance-117] Étendre l’intéressement aux petites structures — Fait partie du partenariat proposé aux PME, avec le statut Auto-TPE et le test PME. | incidence estimée : baisse-recettes | où : corpus/3-centre/attal-renaissance/mesures/interessement-petites-structures.md (https://attalpresident.fr/programme/mesures/interessement-petites-structures) ; corpus/3-centre/attal-renaissance/mes-chantiers-capitaux.md (https://attalpresident.fr/programme)"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "unite": "lisnard-nouvelle-energie/travail-salaires",
+ "a_examiner": [
+  {
+   "ref": "travail-salaires/emplois",
+   "position": "Charges patronales négatives pour les embauches de personnes au RSA depuis plus de 2 ans."
+  },
+  {
+   "ref": "travail-salaires/apprentissage-jeunes",
+   "position": "Renforcer lycées professionnels et CFA liés aux entreprises locales, développement massif de l'apprentissage, revoir à la baisse la limite d'âge de l'apprentissage."
+  },
+  {
+   "ref": "travail-salaires/fp-salaires",
+   "position": "+20 % de rémunération des enseignants en cinq ans, conditionné à une réorganisation (autonomie, présence, formation, évaluation) ; revaloriser les soignants grâce aux économies de débureaucratisation."
+  },
+  {
+   "ref": "travail-salaires/formation",
+   "position": "Substituer à Qualiopi une évaluation de résultats, voie simplifiée de financement OPCO pour les petits organismes ; santé comme ascenseur social avec reconversions qualifiantes."
+  },
+  {
+   "ref": "travail-salaires/cotisations",
+   "position": "Transférer les charges non contributives vers la valeur ajoutée, étudier une TVA « Compétitivité / Relocalisation » ; supprimer les charges des employeurs à domicile au SMIC, charges négatives pour embauches de RSA, exonération des nouvelles entreprises 12 mois, exonération des soignants en cumul emploi-retraite."
+  },
+  {
+   "ref": "travail-salaires/duree",
+   "position": "Permettre à tout accord d'entreprise de déroger à la durée légale à la hausse comme à la baisse, dans le respect du repos de onze heures."
+  },
+  {
+   "ref": "travail-salaires/precarite",
+   "position": "Contrat de travail unique pour les nouveaux emplois, fusionnant CDI et CDD, avec indemnités de licenciement progressives."
+  },
+  {
+   "ref": "travail-salaires/conges",
+   "position": "Supprimer l'obligation légale de prendre 12 jours consécutifs de congés avant le 31 octobre ; prise des congés organisée par accord."
+  },
+  {
+   "ref": "travail-salaires/code-travail",
+   "position": "Simplifier et assouplir le Code du travail, permettre aux accords d'entreprise de déroger à la durée légale, allonger la validité du CACES à dix ans."
+  },
+  {
+   "ref": "travail-salaires/sante-securite",
+   "position": "Supprimer la visite médicale d'embauche pour les contrats de moins de trois mois sur postes sans risque particulier et adapter le suivi aux risques réels."
+  },
+  {
+   "ref": "travail-salaires/immigration",
+   "position": "Quotas d'immigration de main-d'œuvre qualifiée selon les stricts besoins des secteurs « sous tension »."
+  },
+  {
+   "ref": "travail-salaires/licenciements",
+   "position": "Contrat de travail unique fusionnant CDI et CDD, avec indemnités de licenciement progressives."
+  },
+  {
+   "ref": "travail-salaires/reprise-coop",
+   "position": "Abroger l'information préalable des salariés avant cession (loi Hamon) et la remplacer par des exonérations de plus-values pour cession à un véhicule de reprise salarié."
+  },
+  {
+   "ref": "travail-salaires/heures-sup",
+   "position": "Majoration des heures supplémentaires à 10 % par défaut sans charges patronales supplémentaires, par accord d'entreprise ; exonération fiscale des heures supplémentaires des soignants."
+  }
+ ]
+}

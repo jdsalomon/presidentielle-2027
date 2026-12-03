@@ -1,0 +1,81 @@
+{
+ "unite": "becht-sans-etiquette/enseignement-superieur-recherche",
+ "a_examiner": [
+  {
+   "ref": "enseignement-superieur-recherche/selection-parcoursup",
+   "position": "Supprimer Parcoursup et le remplacer par une épreuve complémentaire au bac, propre à chaque spécialité, conditionnant l'entrée; places ajustées aux besoins de l'emploi. Multiplier les classes Prépa-Talents dans les quartiers prioritaires."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/budget-esr",
+   "position": "Porter progressivement l'effort de recherche à 3 % de la richesse nationale."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/bourses-revenu",
+   "position": "Généraliser un prêt garanti d'environ 50 000 € sur cinq ans (environ 850 €/mois), à taux très réduit, remboursable sur 15 ans selon les revenus."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/formation-sante",
+   "position": "+20 % de quotas d'étudiants en santé, une faculté de médecine dans presque chaque département, études de médecine générale éventuellement ramenées à 8 ans."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/recherche-sante",
+   "position": "Vaincre le cancer en 10 ans, faire reculer Alzheimer et Parkinson, 20 Md€ d'investissement sur 7 ans dans la recherche en santé et soutien à Pasteur et aux biotechs."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/valorisation",
+   "position": "Statut de chercheur-entrepreneur permettant de fonder une entreprise sans perdre son poste public."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/pilotage-recherche",
+   "position": "Cadre DEF-I-TECH prolongeant France 2030, concentré sur les grandes priorités technologiques, avec appels à projets ambitieux public-privé et fin du saupoudrage."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/carrieres-personnels",
+   "position": "Statut de chercheur-entrepreneur, salaires fixés par les directeurs d'organismes dans des budgets pluriannuels, retour des doctorats d'État avec doctorants salariés."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/apprentissage-stages",
+   "position": "Former par l'apprentissage en entreprise plus de 1,5 million de personnes dans les métiers dont elles ont besoin."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/ingenieurs-filieres",
+   "position": "Plan Ingénieurs : de 45 000 à 90 000 formés par an d'ici 7 ans; plan Techniciens par l'apprentissage (plus de 1,5 million de personnes)."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/voie-pro-cursus-courts",
+   "position": "Équivalence des classes préparatoires avec l'année universitaire pour que les non-reçus poursuivent sans perdre de temps."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/maillage-territorial",
+   "position": "Pôles de recherche outre-mer, la Guyane jouant avec Toulouse un rôle majeur dans l'ambition spatiale."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/immigration-etudiante",
+   "position": "Contingent annuel fixé par le Parlement; titre conservé en cas de réussite, retour en cas d'échec, titre permanent après un cursus réussi."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/espace-mer",
+   "position": "Vaisseau spatial non habité vers d'autres étoiles et pôles de recherche outre-mer, la Guyane jouant avec Toulouse un rôle majeur dans l'ambition spatiale."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/international-francophonie",
+   "position": "Programme « Victor Hugo », sur le modèle d'Erasmus, pour accueillir un ou deux ans des étudiants francophones étrangers."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/gouvernance-universites",
+   "position": "Autonomie réelle des universités sur masse salariale, recrutements et fongibilité des crédits, étendue aux organismes de recherche."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/formation-enseignants",
+   "position": "Former les enseignants dès la première année d'université dans des écoles normales recréées, axées sur la pédagogie et les savoirs."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/libertes-laicite",
+   "position": "Former les ministres du culte dans un établissement public ou sous contrat, avec fonctions soumises à un agrément retirable."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/ecoles-art",
+   "position": "Classes préparatoires avec bourses pour les concours nationaux de danse, théâtre et musique."
+  }
+ ]
+}

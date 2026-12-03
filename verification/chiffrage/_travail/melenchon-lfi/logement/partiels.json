@@ -1,0 +1,16 @@
+{
+ "examinees": [
+  "melenchon-lfi-004",
+  "melenchon-lfi-005",
+  "melenchon-lfi-006",
+  "melenchon-lfi-021"
+ ],
+ "partiels": [
+  {
+   "ref": "melenchon-lfi-005",
+   "couverture": "partielle",
+   "couvert": "Rattachée à l'enveloppe de 37,5 Md€ (c002), dont les lignes détaillées (point d'indice 17 Md€, APL 8 Md€, logements d'urgence 3 Md€, garantie d'autonomie jeunes 9,5 Md€) totalisent 37,5 Md€ sans plan de construction de logements publics.",
+   "non_couvert": "Le plan d'investissement pour la construction de logements publics n'a aucun chiffrage propre : son coût reste à chiffrer."
+  }
+ ]
+}

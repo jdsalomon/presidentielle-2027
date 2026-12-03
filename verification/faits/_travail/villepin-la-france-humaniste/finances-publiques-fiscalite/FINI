@@ -1,0 +1,33 @@
+Les 24 éléments sont vérifiés et le validateur final donne zéro erreur. J'ai relevé 3 incohérences ou omissions. Les lignes sont dans `f01.jsonl`, `f02.jsonl` et `f03.jsonl`, dans `verification/faits/_travail/villepin-la-france-humaniste/finances-publiques-fiscalite/`.
+
+**Verdicts**
+- **Exact (3) :**
+  - a012 : la banqueroute de 1797.
+  - a092 : 60 % de droits de succession entre non-parents, après un abattement de 1 594 €.
+  - a102 : actifs de l'État de 1 326 Md€ en comptabilité générale fin 2025.
+- **Approximatif (17) :** a011, a013, a014, a015, a020, a021, a024, a040, a041, a064, a065, a100, a125, a130, c007, c009, c020 et 049 (soit 18 lignes, les chiffrages inclus).
+  - a011 : la dette de 3 595,5 Md€ est exacte. La moyenne de déficit supérieure à 5 % ne tient que parce qu'elle inclut 2020, et pas pour « chaque année ».
+  - a013 : la valeur de 2,9 % tient avec les hypothèses de croissance du candidat et une inflation de 2 % que j'ai supposée.
+  - a014 : le passage sous 3 % est exact, mais la comparaison de dette avec l'Allemagne dépend de la révision des chiffres.
+  - a065 : le déficit remonte entre 2006 et 2007, de 2,3 % à 2,7 %.
+  - a125 : le 1 % actuel est conforme. Pour 2005-2007, j'ai trouvé environ 2,1 % dans un résultat de recherche que je n'ai pas pu ouvrir, contre 2,5 % annoncés.
+  - a020, a021, a024 : chiffres contestés ou dont je n'ai pas pu retrouver le point de départ.
+  - a041, c009, 049 : les 35 Md€ par an correspondent au coût statique de l'ensemble des niches. Le gain réel de recettes serait plus faible.
+- **Faux (1) :** a099. La France investit plus que la moyenne de ses voisins selon les trois indicateurs retrouvés : investissement privé, financement public et FBCF totale.
+- **Invérifiable (2) :**
+  - a023 : aucune source ne chiffre les 33 Md€ ni ne définit la « dette d'inégalité ».
+  - a128 : le « poids mort » est un jugement. La hausse de la charge de la dette, elle, est exacte.
+
+**Incohérences et omissions**
+1. Les recettes des niches sont affectées par tiers, mais les propositions 168 (chèque fiscal) et 170 (150 000 emplois associatifs) puisent dans la même ressource.
+2. Omission : passer de 5,1 % à 2,9 % de déficit demande environ 66 Md€. Le tiers des recettes de niches affecté au déficit en couvre au plus 58 Md€, et seulement dans la lecture où les paliers s'additionnent. Aucune économie de dépenses n'est chiffrée. Le plafonnement du carburant à 2,50 €/l n'est chiffré nulle part.
+3. Plus de 4 points de PIB d'investissement public par an (environ 120 Md€) annoncés, contre des chiffrages détaillés très inférieurs.
+
+**Limites**
+- Plusieurs extraits viennent de pages ou de résumés que je n'ai pas pu relire en entier. Le montant des niches sociales (88,2 Md€) repose sur une note d'Attac non officielle.
+- L'extrait Fondation Jean-Jaurès (c007) est un simple titre de page, et le rendement de l'impôt sur la fortune rétabli n'a pas été retrouvé.
+- L'extrait Banque de France de a130 est une phrase générale. Les encours sont tirés d'un tableau lu par extraction automatique, avec une incertitude sur l'attribution des colonnes.
+
+TERMINÉ 24 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/villepin-la-france-humaniste/finances-publiques-fiscalite: 24/24 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

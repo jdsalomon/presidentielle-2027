@@ -1,0 +1,22 @@
+Les neuf mesures sont dans `verification/chiffrage/_travail/le-pen-rn/sante/e01.jsonl`. La validation finale passe sans erreur. Sur les neuf, quatre sont `inestimable`, et les cinq autres sont des ordres de grandeur à confiance faible.
+
+| Mesure | Montant (Md€/an) | Méthode |
+|---|---|---|
+| 004 cumul emploi-retraite | inestimable | Le programme ne dit pas quelles cotisations seraient allégées, et le revenu moyen des cumulants manque. |
+| 005 impôt des retraités qui reprennent du service | inestimable | Seul l'effectif des médecins est sourcé (environ 19 000), pas leurs revenus ni le nombre d'infirmiers. |
+| 033 suppression des ARS | 0,2 à 0,82 (économie) | Calcul sur le budget de fonctionnement 2024 : 630,2 M€ de l'État et 186,5 M€ de l'assurance maladie (rapport IGF). Le fonds d'intervention régional (FIR) est exclu. |
+| 034 fin du numerus apertus | 0,03 à 0,3 (coût) | Fourchette bâtie sur 24 à 30 M€ pour la réforme actuelle, puis environ 4 000 places de plus par cohorte à environ 9 000 € par étudiant et par an. |
+| 035 autonomie stratégique en médicaments | 0,15 à 0,6 (coût) | Estimation de l'ordre de grandeur à partir de près de 1,4 Md€ d'aides déjà annoncées, relevé par la commission d'enquête du Sénat en 2023 et étalé sur 5 ans. |
+| 036 proches-aidants | inestimable | Ni la nature du soutien ni le montant unitaire ne sont précisés. |
+| 037 visites médicales scolaires | inestimable | Les effectifs de médecins et d'infirmiers scolaires à recruter ne sont pas sourcés. |
+| 038 endométriose en ALD | 0,1 à 0,7 (coût) | De 100 000 à 400 000 patientes, avec 1 000 à 1 800 € par an de reste à charge. 21 205 patientes sont déjà reconnues en ALD 31 (réponse ministérielle de l'Assemblée nationale, 2024). |
+| 118 ratio de 10 % de postes administratifs | 0,1 à 0,25 (économie) | La part administrative des hôpitaux publics est déjà de 10,6 % (2023). Le coût de 40 000 à 45 000 € par poste est une hypothèse non sourcée. |
+
+Quelques limites à garder en tête :
+- **ARS :** les montants viennent d'un extrait du rapport IGF vu via la recherche. L'outil de lecture n'a pas pu ouvrir le PDF pour confirmer la phrase.
+- **Numerus apertus :** les 24 à 30 M€ viennent d'un résumé de recherche que je n'ai pas pu confirmer sur une page lue. Les sources citées sont une école de préparation et un débat du Sénat, qui ne portent pas ces montants.
+- **Hôpitaux (118) :** le candidat prévoit un transfert des postes vers les services soignants, donc l'économie nette est probablement proche de zéro. Le montant est une économie brute.
+
+TERMINÉ 9 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/le-pen-rn/sante: 9/9 mesures chiffrées, 0 erreur(s)

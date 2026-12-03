@@ -1,0 +1,19 @@
+Le fichier `e01.jsonl` contient les 6 lignes et le validateur ne signale aucune erreur, en mode partiel comme en mode final. Seules 2 mesures sur 6 ont un montant. Les 4 autres sont « inestimable », faute de source ouverte dont j'aie pu recopier un extrait.
+
+| Mesure | Résultat |
+|---|---|
+| 016 (article 16, état d'urgence, couvre-feu) | Inestimable. Je n'ai trouvé aucun chiffre officiel consolidé du coût d'un couvre-feu ou de l'état d'urgence 2015-2017. Il manque le nombre d'agents mobilisés et le périmètre. |
+| 024 (supprimer le juge d'application des peines) | Inestimable. Je n'ai pas trouvé d'effectif récent et officiel de ces juges. Le candidat ne dit pas non plus qui reprendrait leurs missions. Si elles sont transférées, l'économie est proche de zéro. |
+| 037 (nouveau régime en prison) | Inestimable. Les effets vont en sens opposés : la suppression des remises de peine allonge la détention, donc coûte plus cher, alors que le candidat annonce une économie. |
+| 038 (100 € par jour de prison remboursés) | Recette de 0,16 à 0,82 Md€ par an. |
+| 054 (lieux hors prison pour les trafiquants en attente de jugement) | Coût de 0,2 à 1,7 Md€ par an. |
+| 055 (casseurs et pilleurs) | Inestimable. Il manque le nombre de personnes visées et les montants de dégâts. L'effet est probablement très inférieur à 1 Md€ par an, mais je n'ai aucune source pour le chiffrer. |
+
+- **038 :** je pars de 89 500 détenus au 1er juillet 2026 (ministère de la Justice), soit 3,27 Md€ de créance théorique à 100 € par jour. J'y applique un taux de recouvrement de 5 à 25 %, qui est une hypothèse de ma part, sans source.
+- **054 :** je pars de 38 300 € par an et par place pour le fonctionnement et de 236 000 € par place pour la construction, tous deux de l'Institut Montaigne (2022). Le nombre de personnes enfermées en plus (5 000 à 20 000) est une hypothèse de ma part, sans source. Je n'ai compté que celles qui ne sont pas déjà détenues.
+- **Confiance :** elle est « faible » pour les six lignes.
+- **Sources :** je n'ai pas pu lire les PDF de l'Assemblée et du Sénat (texte compressé). Les extraits proviennent donc de l'Institut Montaigne et du ministère de la Justice.
+
+TERMINÉ 2 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/collovati-le-peuple-francais/securite-justice: 6/6 mesures chiffrées, 0 erreur(s)

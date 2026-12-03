@@ -1,0 +1,17 @@
+Les 4 mesures sont dans `e01.jsonl` et le validateur donne 0 erreur. Une seule est classée inestimable. Les trois autres sont des calculs à confiance faible.
+
+| Mesure | Méthode | Fourchette (Md€/an) |
+|---|---|---|
+| le-pen-rn-082, fonds souverain | inestimable | aucune |
+| le-pen-rn-084, suramortissement robotisation | calcul | 0,03 à 0,3 (perte de recettes) |
+| le-pen-rn-094, exonération d'IS 5 ans pour les moins de 30 ans | calcul | 0,5 à 1,5 (perte de recettes) |
+| le-pen-rn-121, contrôles douaniers | calcul | 0,05 à 0,3 (coût) |
+
+- **082 :** le programme ne donne ni l'encours visé, ni le rendement minimum garanti, ni la dotation initiale, donc je ne pouvais pas calculer. J'ai quand même écrit dans `calcul` et `hypotheses` ce qui manque.
+- **084 :** l'estimation s'appuie sur le coût réel du dispositif actuel, qui est très faible (3 M€ en 2019 d'après l'Assemblée nationale). Le chiffre de 161 M€ de l'évaluation préalable du PLF 2027 n'a pas pu être lu dans le PDF officiel. Je l'ai repris de la presse spécialisée, à titre indicatif seulement, et je le dis dans `hypotheses`.
+- **094 :** le calcul part de l'impôt sur les sociétés des microentreprises (12,4 Md€ en 2021, Insee). Les parts de jeunes entreprises et de moins de 30 ans sont mes hypothèses. L'Insee ne donne les 40 % de moins de 30 ans que pour les entreprises individuelles, pas pour les sociétés.
+- **121 :** le nombre de douaniers en plus (1 000 à 3 000) est mon hypothèse. Les 17 000 agents (Cour des comptes) et le salaire net moyen de 2 886 € (Insee) sont sourcés, mais le coefficient de 1,7 à 2,5 entre salaire net et coût employeur ne l'est pas. L'extrait du coût moyen par agent de la Cour des comptes était dans un PDF que l'outil n'a pas pu lire.
+
+TERMINÉ 4 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/le-pen-rn/entreprises-industrie: 4/4 mesures chiffrées, 0 erreur(s)

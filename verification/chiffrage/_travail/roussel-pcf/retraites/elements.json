@@ -1,0 +1,33 @@
+{
+ "unite": "roussel-pcf/retraites",
+ "a_chiffrer": [
+  {
+   "ref": "roussel-pcf-325",
+   "texte": "[roussel-pcf-325] Garantir un taux de remplacement net de 75 % du revenu net d’activité (primes comprises) | chiffres donnés : 75 % du revenu net d’activité (taux) | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-securite-sociale.md, p. 21 (https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf?1766073347)"
+  },
+  {
+   "ref": "roussel-pcf-326",
+   "texte": "[roussel-pcf-326] Calculer la pension sur les 10 meilleures années, avec indexation des pensions sur les salaires et l’inflation | chiffres donnés : 10 meilleures années (autre) | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-securite-sociale.md, p. 21 (https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf?1766073347)"
+  },
+  {
+   "ref": "roussel-pcf-327",
+   "texte": "[roussel-pcf-327] Garantir qu’aucune pension ne soit inférieure au SMIC | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-securite-sociale.md, p. 21 (https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf?1766073347)"
+  },
+  {
+   "ref": "roussel-pcf-328",
+   "texte": "[roussel-pcf-328] Prendre en compte les carrières incomplètes, les années d’études et les années d’implications familiales, ainsi que les périodes de formation à partir de 18 ans et d’inactivité subie (chômage, maternité, maladie, accident du travail, invalidité, handicap) — Le texte parle de prise en charge des cotisations pour les périodes de non-travail (chômage, formation, études, congé parental, maladie, invalidité). | chiffres donnés : 18 ans (autre) | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-securite-sociale.md, p. 21 (https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf?1766073347) ; corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-securite-sociale.md, p. 43 (https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf?1766073347)"
+  },
+  {
+   "ref": "roussel-pcf-329",
+   "texte": "[roussel-pcf-329] Reconnaître la pénibilité et les longues carrières pour des départs à la retraite anticipés | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-securite-sociale.md, p. 21 (https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf?1766073347)"
+  },
+  {
+   "ref": "roussel-pcf-330",
+   "texte": "[roussel-pcf-330] Abroger la réforme des retraites — Le texte évoque l’exigence d’abrogation qui ne faiblit pas et la responsabilité politique des communistes. | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-securite-sociale.md, p. 21 (https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf?1766073347)"
+  },
+  {
+   "ref": "roussel-pcf-332",
+   "texte": "[roussel-pcf-332] Revaloriser les petites retraites | incidence estimée : depense | où : corpus/2-gauche/roussel-pcf/cahiers-des-jours-heureux/2025-12-securite-sociale.md, p. 43 (https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf?1766073347)"
+  }
+ ]
+}

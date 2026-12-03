@@ -1,0 +1,11 @@
+TERMINÉ 24 affirmations, 2 chiffrages
+
+- **Aucun chiffrage global :** le programme ne donne aucun coût, aucune recette ni aucune économie pour ses mesures. Aucune affirmation `budget-global` n'a donc été relevée.
+- **Les deux chiffrages :** un `financement` non chiffré pour la mesure 010 (« chaque euro doit être redéployé »), et une `source` pour la mesure 029 (Haut Conseil pour le Climat, Cour des comptes, Shift Project).
+- **Chiffres sans source :** les chiffres clés (11 millions, 87 %, 86 %, 48 mds €, 61 %, 60 mds €, 450 €) n'ont aucune `source_citee`.
+- **Premier fichier :** `priorites-republique-terrestre.md` est un simple sommaire. Je n'y ai relevé aucune affirmation.
+- **Page :** elle vaut `null` partout, car ce sont des pages web.
+- **Doutes :** les formules d'opinion ont été écartées (« misère agricole » hors du constat chiffré, « profitation ahurissante » en Outre-mer, « instabilité chronique, lobbys, bureaucratie »). J'ai gardé « guerre de l'ombre » de la Russie (a024) comme constat vérifiable, mais c'est discutable. Les passages sur les algues vertes, la ligne à très haute tension en Camargue et les forêts calcinées ne sont pas relevés.
+- **Liens aux mesures :** certains liens `mesures_liees` sont déduits du sujet (par exemple a021 et a022 vers la mesure 033), pas d'un lien explicite dans le texte.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/_travail/2-gauche/batho-generation-ecologie/p1: 24 affirmations, 2 chiffrages, 0 erreur(s)

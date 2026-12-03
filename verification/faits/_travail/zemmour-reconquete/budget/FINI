@@ -1,0 +1,24 @@
+Les deux éléments sont vérifiés, 10 incohérences et omissions sont consignées, et le validateur ne signale aucune erreur.
+
+**[a001] Plan Knafo, « 140 Md€ au minimum » : approximatif.**
+- **Somme des 24 lignes :** elle va de 138,4 Md€ (bornes basses) à 145,4 Md€ (bornes hautes), soit 141,9 Md€ au milieu des fourchettes. « Au minimum » ne tient donc pas avec les bornes basses.
+- **Calendrier :** les 40 Md€ des 800 000 postes ne valent par an qu'en fin de quinquennat, et le plan ne donne ni calendrier ni coûts de transition.
+- **Anah :** elle est chiffrée à 6 Md€, alors que la presse, d'après une annexe du PLF 2026, lui attribue 2 Md€ de crédits de paiement en 2025.
+- **Pas d'avis indépendant :** je n'ai trouvé aucun chiffrage institutionnel du plan.
+
+**[a039] Tract, « 80 Md€ d'économies » : surestimé.**
+- **Addition :** elle tient, avec 75 à 84 Md€ sur les huit lignes.
+- **Écart entre documents :** la ligne « syndicats, presse, associations » est à 16 Md€ dans le tract, contre 1,3 à 2,3 Md€ pour les mêmes mesures dans le plan.
+- **Aides à la presse :** elles s'élèvent à 144,7 M€ en 2025 selon le ministère de la Culture. Sans cette ligne, le total tombe à 59-68 Md€.
+- **Source citée :** le tract renvoie à budget2026.fr, alors que le plan est publié sur budget2027.fr, d'où `deformee`.
+
+**Incohérences et omissions (f02.jsonl) :**
+- **Écarts de chiffres entre le tract et le plan :** aide au développement 14 contre 15 Md€, AME 1,3 contre 1 Md€ (le tract santé donne 1,2 Md€), agences 8-12 contre environ 15,5 Md€, et un périmètre différent pour les énergies renouvelables.
+- **Deux totaux, deux adresses :** 80 Md€ renvoie à budget2026.fr et 140 Md€ à budget2027.fr.
+- **Étalement des 40 Md€ :** ce poste est présenté comme annuel alors qu'il s'étale sur le quinquennat.
+- **Conflit possible :** les 800 000 postes supprimés ne disent pas si les 40 000 recrutements hospitaliers en sont exclus.
+- **Omissions :** aucun chiffrage de coût pour la CSG, les droits de succession, l'ISF, les carburants, les prisons, les recrutements hospitaliers ni la baisse des charges.
+
+TERMINÉ 2 éléments vérifiés, 10 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/zemmour-reconquete/budget: 2/2 éléments vérifiés, 10 incohérence(s), 0 erreur(s)

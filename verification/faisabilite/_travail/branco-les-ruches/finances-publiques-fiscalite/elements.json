@@ -1,0 +1,125 @@
+{
+ "unite": "branco-les-ruches/finances-publiques-fiscalite",
+ "a_examiner": [
+  {
+   "ref": "finances-publiques-fiscalite/sectoriel",
+   "position": "Doubler les budgets de recherche et d'enseignement, +30 % pour la R&D et doublement du CNRS financés par la suppression du CIR, et relancer des commandes publiques discrétionnaires."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/aides-ent",
+   "position": "Lancer des enquêtes et poursuites sur les aides publiques (FSE, PGE), les dispositifs d'exception (CICE, CIR) et le mésusage de fonds publics (BPI, Business France)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/is",
+   "position": "Loi programmatique sur les SCOP réduisant leur taux d'imposition relatif."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cotis",
+   "position": "Supprimer trente cotisations et vingt impôts à faible rendement, cotisations de formation (15 Md€), fonds fusionnés, niches du travail (5 Md€) et exonérations issues du CICE ; baisse des cotisations financée par TVA sociale."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cadre",
+   "position": "Budget quinquennal piloté par un Commissaire du Plan, contrôle par le défenseur des peuples, corps de contrôle, transparence à l'euro près par blockchain, publication des revenus fiscaux, suppression de 267 taxes et du HCFP."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/effectifs",
+   "position": "Fusionner plus de 100 organismes et 500 opérateurs, réinternaliser les missions externalisées, réformer ou abolir les centrales d'achat, réduire l'encadrement administratif hospitalier et abroger les régimes dérogatoires."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/successions",
+   "position": "Fin des DMTG pour 90 % des foyers, seuils relevés au-delà de 40 M€ (confiscatoire dès 100 M€, 5 Md€), assurance-vie au droit commun, réforme du Dutreil, taxation des grandes exploitations."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/banques",
+   "position": "Créer des banques publiques d'investissement par secteur (fusion BPI-CDC), séparer dépôt et affaires, contrôle des changes, escompte public pour TPE-PME, frais bancaires contrôlés, services de base gratuits, régulation des fonds et alternative à SWIFT."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/trajectoire",
+   "position": "Objectif d'excédent, baisse des dépenses et des prélèvements moyens sauf le dernier décile, inflation contrôlée et purge partielle des dettes d'État."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/fortune",
+   "position": "Rétablir l'ISF avec un mécanisme de précompte sur les droits de succession."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/fraude",
+   "position": "Parquets financiers, délit de non-déclaration de comptes étrangers, programme de dénonciation, seuil de signalement à 50 000 €, doublement des douaniers, accès au registre des bénéficiaires effectifs, taxation d'office."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/local",
+   "position": "Prendre en compte les changements d'affectation des sols dans la péréquation."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/invest",
+   "position": "Lancer un grand plan de ferroutage et cabotage financé par conversion de dettes immobilières en titres d'investissement, et un plan de financement des transports en commun."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/niches",
+   "position": "Supprimer 267 taxes et trente cotisations, niches liées au travail (5 Md€), niche des journalistes, niches de mécénat, exemption de TICPE sur vols intérieurs, plafonner les aides au GNR et encadrer la défiscalisation des dons."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ir",
+   "position": "Baisse des prélèvements moyens sauf le dernier décile, intégration des déclarations fiscales et sociales, taxation universelle à l'américaine, suppression de l'abattement de 10 % des retraités."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/capital",
+   "position": "Taux de conversion plus élevé pour les bourgeoisies, assurance-vie au droit commun pour les 10 % les plus aisés, taxe sur les transactions financières."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/subventions",
+   "position": "Supprimer les aides à la presse existantes, réduire les financements des médias d'État, financements citoyens par taxe sur les FAI ou feuille d'impôts, banque publique du financement politique, taxes affectées pour le livre."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/tva",
+   "position": "TVA sociale sur biens non essentiels pour financer la baisse des cotisations, +10 points sur luxe et produits très transformés, circuits courts défiscalisés, TVA intracommunautaire différenciée pour fonds nationaux."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ecotaxe",
+   "position": "Taxe sur le charbon à l'importation (80 Md€), taxe kilométrique aux frontières, fin de l'exemption de TICPE sur les vols intérieurs, redevance poids lourds internationaux."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/agri",
+   "position": "Subventions liées à la main-d'œuvre, plafond de 70 K€ par actif, moratoire et restructuration de la dette, défiscalisation des circuits courts, taxation des grandes exploitations transmises."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/prestations",
+   "position": "Supprimer allocations scolaires, chèque énergie (3 Md€), PPV (5 Md€) et prime d'activité, et tenir compte du patrimoine et des conditions de vie dans l'attribution des aides."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/immo",
+   "position": "Surtaxe sur les 3 % de polypropriétaires, taxe foncière modulée selon le nombre de propriétés, cadastre actualisé tous les trois ans, déclaration des logements inoccupés, plan anti-spéculation."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/sante",
+   "position": "Abolir les complémentaires santé pour les absorber dans une sécurité sociale intégrale, fusionner les fonds hospitaliers en dotation unique, supprimer un quart à la moitié des postes administratifs hospitaliers, centrale d'achats publique et surtaxe des cliniques privées."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/pme",
+   "position": "Moratoire impositif de trois ans pour les nouvelles entreprises, sous responsabilité personnelle et actionnariale (modèle singapourien)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/logement",
+   "position": "Supprimer APL, ALF, ALS, Action logement, Visale, Loca-Pass et autres aides."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/sud",
+   "position": "Réduire les contributions aux instances internationales secondaires et l'aide multilatérale aux chantiers prioritaires, transformer le reste en crédits de coopération et ré-étatiser les flux vers l'Afrique."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cir",
+   "position": "Supprimer le CIR pour financer +30 % de budgets de recherche publique et le doublement du budget du CNRS ; enquêtes sur les dispositifs d'exception dont le CIR."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/bce",
+   "position": "Gouverneur de la Banque de France élu, circuit du Trésor avec droits de tirage directs, contrôle des changes et capitaux, notation écologique du refinancement, taux d'intérêt différenciés."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/dette",
+   "position": "Revenir à des obligations d'État pour les citoyens finançant les grands investissements et relever les objectifs d'inflation pour dégonfler les bulles."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ecole-privee",
+   "position": "Démanteler les petits cours privés et supprimer toute aide publique, défiscalisation et appui d'État ou communal aux institutions privées."
+  }
+ ]
+}

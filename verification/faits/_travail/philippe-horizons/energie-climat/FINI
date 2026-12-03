@@ -1,0 +1,33 @@
+Les 10 éléments sont vérifiés et le validateur ne signale aucune erreur. Il compte 2 incohérences, qui sont en fait des omissions.
+
+Les fichiers sont `f01.jsonl` (les 10 éléments) et `f02.jsonl` (les 2 omissions), dans `verification/faits/_travail/philippe-horizons/energie-climat/`.
+
+| Élément | Verdict |
+|---|---|
+| a025 (6 EPR2 déjà prévus) | exact |
+| a028 (quatre agences d'adaptation) | invérifiable |
+| a056 (réchauffement indéniable) | exact |
+| a057 (« plan le plus complet ») | invérifiable |
+| a058 (électrification sans pollution ni dépendance) | approximatif |
+| a059 (rénovation réduit les émissions et crée de l'activité) | approximatif |
+| c004 (Fonds d'adaptation de 2 Md€ par an) | approximatif |
+| c005 (financement par Barnier + Fonds vert) | approximatif |
+| c011 (financements BEI) | approximatif |
+| c012 (fonds chaleur étendu au froid) | approximatif |
+
+- **a028 :** le candidat ne nomme pas les quatre agences. Selon la liste retenue, les sources en comptent quatre (I4CE) ou davantage (Mission Adaptation, 2024).
+- **a058 :** la France importe 100 % de son uranium, donc « aucun pays étranger » est exagéré. L'idée d'une moindre dépendance aux énergies fossiles reste juste.
+- **a059 :** le Citepa ne permet pas d'attribuer la baisse des émissions des bâtiments à la rénovation. La météo et le changement de chauffage jouent aussi.
+- **c004 et c005 :** les fonds Barnier et vert pèsent déjà environ 0,95 Md€ en autorisations d'engagement ou 1,37 Md€ en crédits de paiement (2026). Ils couvrent donc 48 à 69 % des 2 Md€, et le surcoût net serait de 0,6 à 1 Md€ par an.
+- **c011 :** j'ai marqué la source `deformee`. La BEI finance déjà des interconnexions (1,6 Md€ pour la liaison France-Espagne). Pour le nucléaire, l'éligibilité est sous conditions, et je n'ai trouvé aucun prêt nucléaire français. Cette éligibilité repose sur une source secondaire.
+- **c012 :** le fonds chaleur soutient déjà les réseaux de chaleur et de froid renouvelables. Son budget passe de 800 M€ en 2026 à 500 M€ prévus au projet de loi de finances 2027. Son guichet est fermé aux nouveaux dossiers depuis le 3 novembre 2026.
+
+Les deux omissions :
+- **Réacteurs :** le coût des 8 EPR supplémentaires n'apparaît pas dans le chiffrage d'ensemble. J'ai estimé environ 97 Md€ en prolongeant le coût unitaire d'EDF (72,8 Md€ pour 6).
+- **Fonds d'adaptation :** la part nouvelle des 2 Md€ n'est pas indiquée.
+
+Plusieurs pages officielles (GIEC, Ademe) ont renvoyé une erreur 403. J'ai donc utilisé des sources secondaires pour a056 (Wikipédia) et c012 (Hellio, presse spécialisée), et je l'ai noté dans les explications. Les montants de la loi de finances 2026 viennent d'un rapport du Sénat sur le projet de loi, pas du texte voté.
+
+TERMINÉ 10 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/philippe-horizons/energie-climat: 10/10 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

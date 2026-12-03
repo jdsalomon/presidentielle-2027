@@ -1,0 +1,97 @@
+{
+ "unite": "philippe-horizons/energie-climat",
+ "a_examiner": [
+  {
+   "ref": "energie-climat/eolien-solaire",
+   "position": "Développer les renouvelables là où elles sont efficaces, avec un soutien plus exigeant (obligation de stockage pour le photovoltaïque)."
+  },
+  {
+   "ref": "energie-climat/nucleaire-nouveau",
+   "position": "Lancer 8 réacteurs supplémentaires en plus des 6 prévus, soit 14 nouveaux réacteurs, avec un financement de la BEI pour le nucléaire."
+  },
+  {
+   "ref": "energie-climat/prix-electricite-gaz",
+   "position": "Réserver l'électricité décarbonée aux projets industriels localisés en France, avec accès préférentiel conditionné à des engagements de production, d'emploi et de formation."
+  },
+  {
+   "ref": "energie-climat/renovation-logements",
+   "position": "Concentrer MaPrimeRénov' sur le changement de chauffage, confier aux maires la distribution des aides, suspendre les paliers 2028 et 2031 de la RE2020 ; rénovation parmi trois priorités climat."
+  },
+  {
+   "ref": "energie-climat/hydro-geo-autres-enr",
+   "position": "Engager un plan Messmer des énergies de la Terre : géothermie et biométhane."
+  },
+  {
+   "ref": "energie-climat/financement-transition",
+   "position": "Fonds d'adaptation au changement climatique de 2 Md€ par an réunissant fonds Barnier et Fonds vert."
+  },
+  {
+   "ref": "energie-climat/vehicules-electriques",
+   "position": "Créer une aide pour le véhicule électrique d'occasion au même niveau que pour le neuf."
+  },
+  {
+   "ref": "energie-climat/planification-trajectoire",
+   "position": "Concentrer l'action climatique sur la décarbonation de l'industrie lourde, avec la rénovation et le fret comme priorités."
+  },
+  {
+   "ref": "energie-climat/chaleur-batiments-villes",
+   "position": "Climatiser massivement les lieux accueillant des personnes fragiles, étendre le fonds chaleur aux réseaux de froid, lever les règles d'urbanisme freinant l'adaptation, planter des arbres et lancer un plan baignade."
+  },
+  {
+   "ref": "energie-climat/marche-europeen-energie",
+   "position": "Mobiliser la BEI pour financer le nucléaire et accélérer les interconnexions."
+  },
+  {
+   "ref": "energie-climat/fret-rail-mobilites",
+   "position": "Grand plan fret ferroviaire pour porter le report modal à 20 % à la fin du quinquennat (moins de 10 % aujourd'hui)."
+  },
+  {
+   "ref": "energie-climat/industrie-relocalisation",
+   "position": "Concentrer l'action climatique sur la décarbonation de l'industrie lourde et réserver l'électricité décarbonée aux projets industriels implantés en France."
+  },
+  {
+   "ref": "energie-climat/commerce-carbone-frontieres",
+   "position": "Renforcer le prix du carbone aux frontières européennes pour protéger les industries qui décarbonent."
+  },
+  {
+   "ref": "energie-climat/assurance-indemnisation",
+   "position": "Revoir l'assurance du risque climatique pour mieux couvrir les maisons fissurées par l'argile et les biens menacés par l'érosion."
+  },
+  {
+   "ref": "energie-climat/reseau-stockage",
+   "position": "Imposer une obligation de stockage aux projets photovoltaïques soutenus."
+  },
+  {
+   "ref": "energie-climat/datacenters",
+   "position": "Faire de la France le leader européen du calcul et des data centers, avec des « zones d'accélération de l'IA » aux raccordements et permis simplifiés."
+  },
+  {
+   "ref": "energie-climat/incendies-securite-civile",
+   "position": "Construire en France un Canadair français et créer dans les communes des réserves de citoyens volontaires formés."
+  },
+  {
+   "ref": "energie-climat/eau-agriculture",
+   "position": "Accélérer le stockage de l'eau agricole (« la protection avant la procédure »), réutiliser 10 % des eaux usées traitées, plan baignade, stockage de l'eau en outre-mer."
+  },
+  {
+   "ref": "energie-climat/electrification-chauffage",
+   "position": "Électrifier massivement les usages pour sortir du pétrole et du gaz et concentrer MaPrimeRénov' sur le changement de chauffage."
+  },
+  {
+   "ref": "energie-climat/location-passoires-dpe",
+   "position": "Suspendre l'interdiction de location des passoires thermiques pendant le quinquennat."
+  },
+  {
+   "ref": "energie-climat/adaptation-gouvernance",
+   "position": "Fonds d'adaptation de 2 Md€ par an, opérateur public unique fusionnant quatre agences, volet environnemental du service national et journée nationale d'alerte."
+  },
+  {
+   "ref": "energie-climat/outre-mer",
+   "position": "Développer les renouvelables et l'économie bleue en outre-mer et aider l'adaptation de l'agriculture (stockage de l'eau)."
+  },
+  {
+   "ref": "energie-climat/hydrogene-captage",
+   "position": "Investir massivement dans la capture de carbone."
+  }
+ ]
+}

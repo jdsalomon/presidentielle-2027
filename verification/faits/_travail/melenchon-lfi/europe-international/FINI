@@ -1,0 +1,28 @@
+Les 25 éléments du thème « europe-international » sont vérifiés, et le validateur ne signale aucune erreur sur le dossier complet. J'ai écrit trois fichiers de vérification (`f01` à `f03`) et un fichier d'incohérences (`f04`) dans `verification/faits/_travail/melenchon-lfi/europe-international/`.
+
+**Verdicts (hors incohérences) :**
+- **exact (1)** : a151, sur les menaces d'annexion du Groenland et du Canada.
+- **trompeur (2)** :
+  - a040 : l'article 123 du TFUE est présenté comme ne posant aucun obstacle à l'annulation de la dette détenue par la BCE. Or Christine Lagarde et le gouverneur de la Banque de France jugent le contraire, et aucune décision de la Cour de justice n'a tranché.
+  - a149 : la France est bien deuxième économie, mais « bientôt première population » est contredit par Eurostat, qui maintient l'Allemagne en tête jusqu'en 2100.
+- **invérifiable (3)** : a148 (« complice du génocide »), a152 (le gouvernement français aurait « laissé commettre un génocide ») et a274 (Macron aurait aligné la France sur la Commission). Ce sont des qualifications politiques ou juridiques sans donnée de référence.
+- **approximatif (19)** : tous les autres.
+
+**Points à relever :**
+- **a039 :** la Banque de France publie 546 Md€ fin 2025 et 488 Md€ fin juin 2026, contre 600 Md€ et 18 % dans le programme. La part réelle est d'environ 15 % fin 2025.
+- **a142 :** le démarrage du marché carbone pour les particuliers est reporté de 2027 à 2028.
+- **a145 :** le texte sur les pesticides est une proposition de la Commission, pas une loi adoptée.
+- **a145, a146, a147 :** j'ai laissé « approximatif » faute de source officielle pour appuyer un verdict plus sévère. C'est le validateur qui l'a imposé pour a145.
+
+**Incohérences (2) :**
+- **a039/a040 :** l'arithmétique du document ne tient pas. Une baisse de 80 Md€ ramène 600 Md€ à 520 Md€, soit environ 14,7 % de la dette, pas 13 %.
+- **a150/a010 :** omission. Le programme rejette l'objectif OTAN de 5 % du PIB, mais le bilan budgétaire ne contient aucune ligne de défense.
+
+**Limites de la vérification :**
+- Plusieurs sites officiels (Conseil de l'UE, OHCHR, Commission, NPR) ont renvoyé une erreur 403 ou un délai dépassé. Certains extraits viennent donc de relais de presse (franceinfo, Al Jazeera, TIME, RTS, Financial Afrik) ou d'une synthèse de pages web, et la source est signalée dans le champ `editeur`.
+- La part de la Chine dans la production manufacturière (a156) repose sur un article reprenant la Banque mondiale, pas sur la base primaire.
+- Pour a154, la partie sur la dépendance de l'ONU à des sociétés privées n'a pas été vérifiée.
+
+TERMINÉ 25 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/melenchon-lfi/europe-international: 25/25 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

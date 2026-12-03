@@ -1,0 +1,15 @@
+Je viens de finir : la validation finale passe avec zéro erreur. Il me reste à vous donner le résultat.
+
+**le-pen-rn-157 (suppression des CESER, 0,04 Md€)** : verdict `sous-estime`. Le tableau annexe du contre-budget chiffre la ligne à 0,040 Md€, et cette valeur est cohérente avec le sous-total « dépenses inutiles » (4,115 Md€). L'Ifrap estime les budgets cumulés des CESER entre 50 et 60 M€ par an (juillet 2025). Je n'ai trouvé aucun total officiel. L'écart est de 10 à 20 M€, négligeable au regard des 36 Md€ du contre-budget. Le candidat ne cite pas de source pour ce montant.
+
+**Incohérence relevée** (refs a041, a066 et a068) : le livret entreprise annonce de faire passer les prélèvements obligatoires de 46 à 40 % du PIB. Le contre-budget 2026 ne prévoit qu'une baisse nette de 14 Md€ (45 Md€ de baisses d'impôts contre 31 Md€ de nouvelles recettes).
+
+Les autres éléments de contexte tiennent entre eux : les sous-totaux et les totaux de la page 7 se recoupent (88,274 − 52,674 = 35,6 Md€).
+
+Un point à signaler : la page de la Gazette des communes a renvoyé une erreur 403. L'extrait de vérification vient donc de l'Ifrap.
+
+Fichiers écrits : `f01.jsonl` et `f02.jsonl`, dans `verification/faits/_travail/le-pen-rn/institutions-democratie/`.
+
+TERMINÉ 1 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/le-pen-rn/institutions-democratie: 1/1 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

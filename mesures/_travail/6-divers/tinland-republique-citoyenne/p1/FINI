@@ -1,0 +1,16 @@
+TERMINÉ 413 mesures
+
+Le validateur donne 0 erreur et 0 avertissement. Les 16 fichiers `01.jsonl` à `16.jsonl` sont dans `mesures/_travail/6-divers/tinland-republique-citoyenne/p1/`.
+
+- **Numéros manquants.** Le validateur liste les numéros 42, 45, 54 et 55. Ce sont les articles 42, 45, 54 et 55 de la constitution, des énoncés de principe sans action concrète. Je ne les ai pas extraits.
+- **Numérotation mélangée.** Les « numéros officiels » du texte sont soit des articles (`Art. N`), soit la numérotation interne de `social.md` (1 à 21, saisie sans « Art. »). Le validateur ne les distingue pas.
+- **Valeurs contradictoires.** Le SMIC est à 1500 € net dans `economie.md` (mesure 102) et à 1600 € dans `social.md` et `grands-plans-nationaux.md` (mesure 203). Le nombre de logements à débloquer diffère aussi : 390 000 gratuits dans `grands-plans-nationaux.md` (mesure 201), 350 000 inoccupés dans `logement.md` (mesure 229). J'ai gardé chaque version dans sa propre ligne.
+- **Mesures conditionnelles.** Plusieurs mesures de `politique-europeenne.md` valent seulement si le référendum approuve la sortie de l'UE : mesures 282 à 287, dont le retour au franc avec 20 % de dévaluation (mesure 286). Le mot « (en cas de sortie de l'Europe) » figure dans leur intitulé.
+- **Ordre des constitutions.** Les articles 4, 6 et 14 sont dans le fichier 03 et les articles 36 à 44 dans le fichier 04, hors de l'ordre de lecture, parce que je les avais d'abord oubliés. Les `id` restent cohérents.
+- **Textes sans mesure.** Les passages de `grands-plans-nationaux.md` et de `energie.md` qui sont du diagnostic, des slogans ou des analogies (désert solaire mondial, thèse de la pauvreté et du climat) ne sont pas extraits.
+- **Fusions entre pages.** Les doublons sont fusionnés avec toutes leurs sources : loi Notre, emprunts toxiques des communes, aides de 4 Md€, OGM, compteurs Linky, cannabis, 120 000 lits, SMIC 1600 €, etc.
+- **Aucun passage illisible.** Les pages sont du texte web propre.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/tinland-republique-citoyenne/p1: 413 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : sante 44, finances-publiques-fiscalite 39, transports 27, institutions-democratie 27, protection-sociale 25, environnement-biodiversite 25, agriculture-alimentation 20, entreprises-industrie 18, securite-justice 18, outre-mer 17, ecole 17, travail-salaires 14, famille-enfance 14, energie-climat 12, egalite-droits-libertes 12, territoires-ruralite 11, logement 11, europe-international 11, defense 10, etat-services-publics 8, immigration 7, numerique-ia 7, retraites 7, enseignement-superieur-recherche 7, culture-medias-sport 5
+   numéros officiels manquants : [42, 45, 54, 55]

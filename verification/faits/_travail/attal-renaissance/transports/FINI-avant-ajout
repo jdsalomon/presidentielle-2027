@@ -1,0 +1,13 @@
+Les quatre éléments sont vérifiés et la validation finale passe sans erreur. Je n'ai pas relu les pages du corpus du candidat : je me suis appuyé sur les citations fournies dans la demande.
+
+- **a060 (approximatif)** : le précédent de 2022 confirme le coût élevé, avec près de 7,6 Md€ budgétés pour la remise. Sur la répercussion, l'Insee estime que la remise a réduit les prix de 10,8 % en moyenne, ce qui nuance l'idée que la baisse ne se verrait pas à la pompe.
+- **a061 (approximatif)** : près de 90 % des actifs ruraux vont travailler en voiture (Insee Première 2125, septembre 2026). Je n'ai trouvé aucune donnée sur l'absence totale d'alternative.
+- **a062 (approximatif)** : en montants absolus, la remise a davantage profité aux plus aisés (64 à 115 € contre 29 à 48 € pour les plus modestes, Insee). En part du revenu, c'est l'inverse. Le « toujours payée plus tard » n'est pas démontrable.
+- **c012 (invérifiable)** : le contexte de finances dégradées est confirmé (déficit de 5,1 % du PIB et dette de 115,6 % en 2025, Insee). Le candidat ne donne aucun montant, donc aucun calcul ni comparaison n'est possible.
+- **Omission signalée** : l'aide ciblée n'est pas chiffrée, et rien n'indique si elle entre dans les 150 Md€ d'économies (a071). Cette omission est le seul constat que j'ai pu établir à partir des éléments fournis.
+
+Les fichiers sont `f01.jsonl` (les quatre lignes) et `f02.jsonl` (l'omission), dans `verification/faits/_travail/attal-renaissance/transports/`.
+
+TERMINÉ 4 éléments vérifiés, 1 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/transports: 4/4 éléments vérifiés, 1 incohérence(s), 0 erreur(s)

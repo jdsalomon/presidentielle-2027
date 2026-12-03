@@ -1,0 +1,25 @@
+{
+ "unite": "mikolajczak-equinoxe/famille-enfance",
+ "a_examiner": [
+  {
+   "ref": "famille-enfance/ecole-scolarite",
+   "position": "Intègre la mobilité quotidienne à l'école maternelle et primaire pour que les enfants ne restent plus assis presque toute la journée."
+  },
+  {
+   "ref": "famille-enfance/numerique-enfants",
+   "position": "Soumet à autorisation parentale l'usage des compagnons IA par les moins de 16 ans."
+  },
+  {
+   "ref": "famille-enfance/gouvernance-protection-enfance",
+   "position": "Ajoute 1 Md€ dès 2027 pour les départements : places d'accueil (0,4), éducateurs et assistants familiaux (0,4), accompagnement des jeunes majeurs (0,2)."
+  },
+  {
+   "ref": "famille-enfance/violences-femmes",
+   "position": "Ajoute 1 Md€ en 2027 : hébergement et logements passerelles (0,25), maillage associatif (0,15), justice et police formées (0,3), prévention et éducation (0,3)."
+  },
+  {
+   "ref": "famille-enfance/citoyennete-jeunes",
+   "position": "Soutient le tissu associatif via la valorisation du bénévolat, du service civique et du volontariat."
+  }
+ ]
+}

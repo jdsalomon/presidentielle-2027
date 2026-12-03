@@ -1,0 +1,89 @@
+{
+ "unite": "tinland-republique-citoyenne/ecole",
+ "a_examiner": [
+  {
+   "ref": "ecole/enseignements-nouveaux",
+   "position": "Priorité à la philosophie et au raisonnement socratique, matière de développement personnel, programme de massage, éducation scientifique et spatiale, éducation routière mensuelle."
+  },
+  {
+   "ref": "ecole/numerique",
+   "position": "Doter toutes les écoles d'ordinateurs récents, un par élève, avec connexion haut débit."
+  },
+  {
+   "ref": "ecole/salaires",
+   "position": "Priorité au recrutement par une revalorisation du métier."
+  },
+  {
+   "ref": "ecole/voie-pro",
+   "position": "Grand plan d'investissement pour l'emploi des jeunes par la valorisation de l'apprentissage et de la formation professionnelle."
+  },
+  {
+   "ref": "ecole/sante",
+   "position": "Créer des organisations de parents qui aident, avec l'école, les élèves à résoudre leurs problèmes psychologiques."
+  },
+  {
+   "ref": "ecole/arts-sport",
+   "position": "Programmes de développement gratuit du sport, de l'art, de la culture, de la danse, de la musique et du dessin."
+  },
+  {
+   "ref": "ecole/fondamentaux",
+   "position": "Priorité à la lecture et à l'écriture avant la sixième, et à l'enseignement des langues anciennes et des sciences, dont astronomie."
+  },
+  {
+   "ref": "ecole/formation-ens",
+   "position": "Former tous les enseignants aux outils de communication non-violente dès l'accès à l'IUFM."
+  },
+  {
+   "ref": "ecole/discipline",
+   "position": "Retour à l'uniforme pour une intégration égalitaire."
+  },
+  {
+   "ref": "ecole/pedagogie-notes",
+   "position": "Intégrer dans l'école publique les méthodes alternatives (Montessori, Freinet, Steiner, Waldorf)."
+  },
+  {
+   "ref": "ecole/handicap",
+   "position": "Permettre la présence d'enfants et d'adultes handicapés dans les classes de tout niveau."
+  },
+  {
+   "ref": "ecole/recrutement",
+   "position": "Priorité au recrutement par une revalorisation du métier."
+  },
+  {
+   "ref": "ecole/prive",
+   "position": "Priorité à l'école publique : mettre fin au financement des écoles privées."
+  },
+  {
+   "ref": "ecole/lycee-bac",
+   "position": "Abroger totalement la réforme de l'enseignement secondaire."
+  },
+  {
+   "ref": "ecole/autonomie-gouvernance",
+   "position": "Maintenir les collèges sous la responsabilité des départements."
+  },
+  {
+   "ref": "ecole/batiments",
+   "position": "Grand plan de rénovation des établissements et aménagement végétal avec potager."
+  },
+  {
+   "ref": "ecole/cantine",
+   "position": "Alimentation naturelle, locale, végétale et de saison dans la restauration collective."
+  },
+  {
+   "ref": "ecole/budget",
+   "position": "Assurer une égalité de moyens et d'outils sur tout le territoire."
+  },
+  {
+   "ref": "ecole/gratuite",
+   "position": "Éducation ouverte à tous et totalement gratuite, du primaire à l'université."
+  },
+  {
+   "ref": "ecole/democratie-scolaire",
+   "position": "Créer des organisations de parents qui aident, avec l'école, à résoudre les problèmes psychologiques des élèves."
+  },
+  {
+   "ref": "ecole/decrochage",
+   "position": "Formation permanente concentrée sur les demandeurs d'emploi et ceux qui ont décroché."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+J'ai vérifié les 8 éléments et relevé 3 incohérences. La validation finale passe sans erreur. Les fichiers sont `f01.jsonl` (les 8 éléments) et `f02.jsonl` (les incohérences).
+
+| Élément | Verdict |
+|---|---|
+| a145 (1,4 million de jeunes ni en emploi, ni en études, ni en formation) | approximatif : l'Insee donne 12,9 % des 15-29 ans au T4 2025, soit un ordre de grandeur de 1,4 million. Le document du ministère cité n'a pas été retrouvé. |
+| a147 (conseil national sans pouvoir de décision) | exact |
+| c089 (note de l'IAG sur la chaleur) | invérifiable : la note existe (14 octobre 2026), mais sa page de présentation ne mentionne ni l'activité partielle ni les chantiers. Le texte complet n'a pas été consulté. |
+| c120 (bonification du financement de l'apprentissage) | invérifiable : aucune page consultée ne décrit cette bonification. |
+| c121 (Transitions Pro) | approximatif : le dispositif existe, mais il vise tous les salariés du privé, pas les secteurs en déclin. |
+| 064 (insertion par l'activité économique, + 8 % pour 0,05 Md€) | sous-estime : sur 1,3 Md€ d'aides au poste, + 8 % coûterait environ 0,10 Md€. Les 0,05 Md€ correspondent à environ + 4 %. |
+| 095 (activité partielle en vigilance rouge, 1,2 Md€) | invérifiable : je n'ai trouvé ni estimation indépendante ni les données pour reconstituer le coût. |
+| 096 (activité partielle des parents, 1,2 Md€) | invérifiable, pour la même raison. |
+
+Les trois incohérences :
+- **064 :** le texte annonce + 8 % d'emplois aidés, l'annexe + 4 %, pour le même montant de 0,05 Md€.
+- **095 et 096 :** le 1,2 Md€ est une seule enveloppe commune aux deux mesures, pas 2,4 Md€. Le texte l'affiche à 1,2 Md€, l'annexe à 0,8 Md€ net.
+- **a009 :** les lignes du contre-budget ne donnent pas un déficit de 124 Md€. Depuis 157,6 Md€, le calcul donne 84,6 Md€. Depuis 6,4 % du PIB, il donne environ 128,7 Md€.
+
+Pour a147, je n'ai pas pu recopier mot à mot l'article L. 6123-1 sur Légifrance. L'extrait cité vient du décret d'application du 8 avril 2026, et l'article n'a été lu que sous forme de synthèse.
+
+TERMINÉ 8 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/mikolajczak-equinoxe/travail-salaires: 8/8 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

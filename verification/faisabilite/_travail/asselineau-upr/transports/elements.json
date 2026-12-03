@@ -1,0 +1,45 @@
+{
+ "unite": "asselineau-upr/transports",
+ "a_examiner": [
+  {
+   "ref": "transports/autoroutes",
+   "position": "Imposer une baisse de 10 % des tarifs autoroutiers (mesure antérieure)."
+  },
+  {
+   "ref": "transports/reseau-ferroviaire",
+   "position": "Interdire toute fermeture de petite ligne et réexaminer les lignes fermées pour motifs économiques ces quinze dernières années (mesure antérieure)."
+  },
+  {
+   "ref": "transports/fret-report-modal",
+   "position": "Grand plan d'incitations et d'investissement pour le ferroutage, avec 70 % de part du rail sur les axes prioritaires avant la fin du quinquennat (mesure antérieure)."
+  },
+  {
+   "ref": "transports/fiscalite-carburants",
+   "position": "Mettre fin à la double taxation des carburants (TVA sur des prix augmentés par la TICPE) ; mesure antérieure."
+  },
+  {
+   "ref": "transports/secteur-public",
+   "position": "Renationaliser ou cesser la privatisation de grandes entreprises de service public, dont concessionnaires d'autoroutes, RATP et SNCF (mesure antérieure)."
+  },
+  {
+   "ref": "transports/outre-mer",
+   "position": "Renforcer l'encadrement des liaisons aériennes de continuité territoriale et revoir leurs tarifs à la baisse (mesure antérieure)."
+  },
+  {
+   "ref": "transports/securite-routiere",
+   "position": "Sanctionner sévèrement les délits de très haute vitesse, supprimer la perte de point pour les excès de moins de 10 km/h, et équiper les glissières pour les motards (mesures antérieures)."
+  },
+  {
+   "ref": "transports/accessibilite",
+   "position": "Continuer à rendre la société plus accessible par le déploiement massif de dispositifs adaptés (audiodescription, bandes podotactiles, rampes) ; mesure antérieure."
+  },
+  {
+   "ref": "transports/poids-lourds",
+   "position": "Écotaxe imposée aux poids lourds étrangers, pour financer en partie le transport propre, présentée comme impossible tant que la France reste dans l'UE (mesure antérieure)."
+  },
+  {
+   "ref": "transports/prix-billets-train",
+   "position": "Renforcer l'encadrement des prix des lignes de TGV et Intercités pour l'accès de tous au transport propre (mesure antérieure)."
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "unite": "mikolajczak-equinoxe/sante",
+ "a_examiner": [
+  {
+   "ref": "sante/couverture-remboursement",
+   "position": "Déroncembourse les médicaments à SMR faible, ramène de 30 % à 15 % le remboursement des SMR modérés et met fin à la prise en charge des cures thermales (0,7 Md€ chacun en 2027)."
+  },
+  {
+   "ref": "sante/deserts-medicaux",
+   "position": "Conditionne l'installation des libéraux aux besoins du territoire, avec un nouveau zonage. Systématise le CESP, triple les structures mobiles, ouvre des consultations dans les hôpitaux de proximité et Ehpad et crée des facultés en zones sous-dotées."
+  },
+  {
+   "ref": "sante/hopital-capacites",
+   "position": "Rouvre environ 5 000 lits d'hospitalisation complète dès 2027 (0,5 Md€), lance la rénovation du bâti hospitalier (3,15 Md€ au total avec l'adaptation canicule) et regroupe les achats hospitaliers."
+  },
+  {
+   "ref": "sante/prevention",
+   "position": "Passage d'une logique de soins à une logique de santé : bilan prévention pris en charge, contraintes fiscales et réglementaires sur tabac, alcool et alimentation, prévention des chutes, prescription sociale et sport pour les seniors."
+  },
+  {
+   "ref": "sante/sante-mentale",
+   "position": "Programmes de prescription sociale vers le tissu associatif pour améliorer la santé mentale et réduire l'isolement."
+  },
+  {
+   "ref": "sante/personnels-soignants",
+   "position": "Revalorise infirmiers et aides-soignants des établissements publics et privés non lucratifs de 100 € net par mois dès 2027 (1,1 Md€)."
+  },
+  {
+   "ref": "sante/alimentation",
+   "position": "Nutri-Score obligatoire, taxe santé sur produits gras, salés, sucrés, alcoolisés et ultra-transformés, interdiction de leur publicité, au moins deux repas végétariens par semaine en restauration collective et éducation à l'alimentation."
+  },
+  {
+   "ref": "sante/pilotage-strategie",
+   "position": "Nomme un Défenseur de la santé pouvant suspendre des projets aux répercussions sanitaires insuffisamment évaluées, et organise une convention sectorielle santé."
+  },
+  {
+   "ref": "sante/acces-delais-urgences",
+   "position": "Nouveaux parcours de soins non programmés sur le modèle de SOS Mains et plan garantissant d'ici 2040 un réseau hospitalier et d'urgence dans chaque pays de France."
+  },
+  {
+   "ref": "sante/sante-environnement",
+   "position": "Respecte les recommandations de l'Anses et les interdictions européennes sur les pesticides, met fin aux dérogations d'urgence et fait de l'environnement sain une priorité nationale."
+  },
+  {
+   "ref": "sante/formation-medecins",
+   "position": "Systématise le CESP par défaut pour tous les étudiants en médecine, crée des facultés et antennes en zones sous-dotées, facilite les stages d'internat dans ces territoires et intègre la « santé partout » dans les formations."
+  },
+  {
+   "ref": "sante/arrets-maladie",
+   "position": "Limite les durées de prescription et de renouvellement des arrêts (0,2 Md€) et lutte contre la fraude à l'Assurance maladie (1 Md€ dès 2027)."
+  },
+  {
+   "ref": "sante/regulation-pharma",
+   "position": "Baisse le prix des produits de santé par la négociation, les biosimilaires et les dispositifs médicaux (1,3 Md€ en 2027)."
+  },
+  {
+   "ref": "sante/professions-sante",
+   "position": "Délégations de compétences et coopérations interprofessionnelles (IPA, pharmaciens, kinés), exercice mixte ville-hôpital, passerelles entre professions et fin des demandes abusives de certificats."
+  },
+  {
+   "ref": "sante/economies-assurance-maladie",
+   "position": "Programme chiffré pour 2027 : baisse des prix des produits de santé (1,3 Md€), déremboursements (0,7 Md€ chacun), pertinence des prescriptions (1,4 Md€), baisse des tarifs de secteurs rentables (0,4 Md€), achats hospitaliers (0,6 Md€), fraude (1 Md€)."
+  },
+  {
+   "ref": "sante/tabac-alcool",
+   "position": "Prix minimum de 0,5 € pour 10 g d'alcool pur, marges des distributeurs encadrées, message « L'alcool est dangereux pour la santé » et contraintes fiscales sur les facteurs de risque."
+  },
+  {
+   "ref": "sante/chaleur-climat",
+   "position": "Climatise les lieux sensibles par pompes à chaleur réversibles (2 Md€ en 2027, Ehpad en priorité), plan blanc climatique pour l'hôpital (0,45 Md€) et adaptation du bâti hospitalier (0,2 Md€)."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "unite": "attal-renaissance/numerique-ia",
+ "a_chiffrer": [
+  {
+   "ref": "attal-renaissance-032",
+   "texte": "[attal-renaissance-032] Former l’ensemble des Français à l’IA, du primaire à la reconversion professionnelle — La formation à l’IA doit devenir une nouvelle forme d’alphabétisation : universelle, obligatoire, exigeante. | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/chantiers/intelligence-artificielle.md (https://attalpresident.fr/programme/intelligence-artificielle)"
+  },
+  {
+   "ref": "attal-renaissance-033",
+   "texte": "[attal-renaissance-033] Maîtriser toute la chaîne de l’IA par une stratégie globale : production énergétique, data centers, approvisionnements, infrastructures critiques, préférence européenne dans les marchés publics, soutien aux acteurs souverains comme Mistral | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/chantiers/intelligence-artificielle.md (https://attalpresident.fr/programme/intelligence-artificielle)"
+  },
+  {
+   "ref": "attal-renaissance-137",
+   "texte": "[attal-renaissance-137] Porter l’effort pour l’IA à 200 milliards d’euros, à égalité entre financement public et privé, pour faire de la France la première puissance européenne de l’IA d’ici dix ans — L’argent doit passer par des contrats et des commandes publiques plutôt que par des subventions ; la part privée vient de l’épargne longue (capitalisation, intéressement fléché vers la retraite). | chiffres donnés : 200 milliards d’euros € (cible) ; 655 millions d’euros € (reference) | échéance : d’ici dix ans | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/plan-france-2040.md (https://attalpresident.fr/programme/mesures/plan-france-2040) ; corpus/3-centre/attal-renaissance/mesures/interessement-vers-epargne-retraite.md (https://attalpresident.fr/programme/mesures/interessement-vers-epargne-retraite)"
+  },
+  {
+   "ref": "attal-renaissance-153",
+   "texte": "[attal-renaissance-153] Créer une politique IA commune (PIAC), sur le modèle de la PAC, financée par le budget européen et un endettement commun, pour porter la part de l’Europe dans la puissance de calcul mondiale de 3 % à 20 % — Accompagnée d’une électricité au prix stable pendant cinq ans et d’une indépendance sur les semi-conducteurs. | chiffres donnés : 20 % % de la puissance de calcul mondiale (cible) ; 3 % % de la puissance de calcul mondiale (reference) | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/politique-ia-europeenne-commune.md (https://attalpresident.fr/programme/mesures/politique-ia-europeenne-commune) ; corpus/3-centre/attal-renaissance/mesures/puissance-de-calcul-europeenne.md (https://attalpresident.fr/programme/mesures/puissance-de-calcul-europeenne)"
+  },
+  {
+   "ref": "attal-renaissance-154",
+   "texte": "[attal-renaissance-154] Soutenir massivement Mistral et accompagner les jeunes entreprises françaises de puces électroniques, Sipearl et Arago | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/politique-ia-europeenne-commune.md (https://attalpresident.fr/programme/mesures/politique-ia-europeenne-commune) ; corpus/3-centre/attal-renaissance/mesures/puissance-de-calcul-europeenne.md (https://attalpresident.fr/programme/mesures/puissance-de-calcul-europeenne)"
+  },
+  {
+   "ref": "attal-renaissance-186",
+   "texte": "[attal-renaissance-186] Former 20 millions de salariés à l’IA d’ici 2030, à tous les niveaux de qualification, dans les PME et ETI comme dans les grands groupes | chiffres donnés : 20 millions salariés (cible) | échéance : d’ici 2030 | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/vingt-millions-salaries-ia.md (https://attalpresident.fr/programme/mesures/vingt-millions-salaries-ia) ; corpus/3-centre/attal-renaissance/mesures/plan-france-2040.md (https://attalpresident.fr/programme/mesures/plan-france-2040)"
+  },
+  {
+   "ref": "attal-renaissance-204",
+   "texte": "[attal-renaissance-204] Vérifier l'âge de tous les utilisateurs auprès d'opérateurs tiers sécurisés, sans accès de l'État ni des plateformes aux données d'identité — Outils : France Identité, Docaposte ou une application européenne dédiée ; la plateforme reçoit une réponse et rien d'autre. Les échanges privés (SMS, appels, FaceTime, messageries) restent hors du dispositif. | incidence estimée : depense | où : corpus/3-centre/attal-renaissance/mesures/reseaux-sociaux-moins-de-quinze-ans.md (https://attalpresident.fr/programme/mesures/reseaux-sociaux-moins-de-quinze-ans)"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+Les 32 éléments ont chacun une ligne de vérification, et la validation finale donne zéro erreur.
+
+- **Fichiers repris :** f01 à f03 sont inchangés. Le f04 d'origine contenait les 3 incohérences ; j'y ai mis les trois derniers éléments (a170, a188, a206) et recopié les incohérences à l'identique dans f05, pour qu'elles restent en fin de dossier.
+- **a170 (surmortalité, 16 à 30 milliards d'euros) :** classé invérifiable. Les pages Vie-publique.fr et France Stratégie n'ont pas pu être lues (page vide, PDF illisible), donc aucun extrait n'a pu être recopié. Des résumés de recherche situent ce chiffre sur 2015-2020, ce que le candidat ne précise pas.
+- **a188 (matières premières importées) :** approximatif. Le ministère confirme une dépendance de 100 % pour le cuivre, le cobalt et les terres rares. Je n'ai rien trouvé de comparable pour le lithium, le graphite et le nickel.
+- **a206 (uranium importé et déchets) :** exact. L'importation totale de l'uranium est confirmée par une page du ministère de la Transition écologique. Pour les déchets, je m'appuie sur le projet de stockage profond Cigéo de l'Andra, sans phrase directe sur la page consultée.
+- **Autres fichiers :** `r01.jsonl` et `revision.json` étaient déjà dans le dossier. Je ne les ai ni modifiés ni intégrés, et ils ne bloquent pas la validation.
+
+TERMINÉ 32 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/attal-renaissance/energie-climat: 32/32 éléments vérifiés, 3 incohérence(s), 0 erreur(s)

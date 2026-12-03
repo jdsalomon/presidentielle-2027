@@ -1,0 +1,37 @@
+{
+ "unite": "batho-generation-ecologie/territoires-ruralite",
+ "a_examiner": [
+  {
+   "ref": "territoires-ruralite/echelons",
+   "position": "L'État se concentre sur la défense, la sécurité, les grands services publics et infrastructures ; les collectivités reçoivent les clés de l'adaptation climatique avec des ressources autonomes."
+  },
+  {
+   "ref": "territoires-ruralite/amenagement",
+   "position": "Affirmer le droit au beau partout et embellir villes et quartiers."
+  },
+  {
+   "ref": "territoires-ruralite/soins",
+   "position": "Créer des centres de santé en plus de la régulation de l'installation."
+  },
+  {
+   "ref": "territoires-ruralite/asso",
+   "position": "Doter la vie associative d'un cadre de soutien solide et stable."
+  },
+  {
+   "ref": "territoires-ruralite/medecins",
+   "position": "Réguler l'installation des médecins et créer des centres de santé, via une proposition de loi prête."
+  },
+  {
+   "ref": "territoires-ruralite/climat",
+   "position": "Concevoir les travaux de mise en sécurité climatique comme un plan d'embellissement avec solutions low-tech et bio-sourcées."
+  },
+  {
+   "ref": "territoires-ruralite/normes",
+   "position": "L'État se recentre sur ses fonctions régaliennes et grands services ; le local reçoit les clés de l'adaptation climatique avec des ressources autonomes."
+  },
+  {
+   "ref": "territoires-ruralite/eau",
+   "position": "Plan d'urgence pour retenir l'eau et agir à la source des pollutions, avec conseils citoyens de l'eau."
+  }
+ ]
+}

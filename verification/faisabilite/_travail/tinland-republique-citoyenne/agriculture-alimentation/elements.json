@@ -1,0 +1,77 @@
+{
+ "unite": "tinland-republique-citoyenne/agriculture-alimentation",
+ "a_examiner": [
+  {
+   "ref": "agriculture-alimentation/commerce-international",
+   "position": "Protection des produits régionaux et nationaux."
+  },
+  {
+   "ref": "agriculture-alimentation/pac",
+   "position": "Mettre fin à la PAC pour la France."
+  },
+  {
+   "ref": "agriculture-alimentation/bio-agroecologie",
+   "position": "Développer et subventionner l'agriculture biologique, le maraîchage et la diversification, et éradiquer les exploitations polluantes."
+  },
+  {
+   "ref": "agriculture-alimentation/installation-foncier",
+   "position": "Interdire le rachat de terres par des étrangers, favoriser l'installation de jeunes, relancer l'agriculture familiale et les petites fermes, notamment outre-mer."
+  },
+  {
+   "ref": "agriculture-alimentation/etiquetage-information",
+   "position": "Protection des produits régionaux et nationaux."
+  },
+  {
+   "ref": "agriculture-alimentation/circuits-courts-transformation",
+   "position": "Développement total des circuits courts, fort développement des AMAP et agriculture domestique vivrière."
+  },
+  {
+   "ref": "agriculture-alimentation/pesticides",
+   "position": "Réglementation très stricte des insecticides, abolition des néonicotinoïdes, élimination des exploitations aux méthodes polluantes et protection des abeilles."
+  },
+  {
+   "ref": "agriculture-alimentation/elevage-conditions",
+   "position": "Éradiquer les violences dans l'élevage et l'abattage et combattre l'impact environnemental de la production intensive de viande."
+  },
+  {
+   "ref": "agriculture-alimentation/restauration-collective",
+   "position": "Alimentation naturelle, locale, végétale et de saison dans la restauration des collectivités."
+  },
+  {
+   "ref": "agriculture-alimentation/nutrition-sante",
+   "position": "Sensibiliser la population aux bienfaits d'une nourriture saine et mettre fin au développement des fastfoods US."
+  },
+  {
+   "ref": "agriculture-alimentation/artificialisation",
+   "position": "Mettre fin aux expropriations pour projets incohérents, sensibiliser les collectivités, annuler la LGV Poitiers-Limoges et développer le ferroutage."
+  },
+  {
+   "ref": "agriculture-alimentation/ogm-semences",
+   "position": "Interdire totalement les OGM et libéraliser les semences anciennes pour que chacun puisse replanter ses graines."
+  },
+  {
+   "ref": "agriculture-alimentation/reduction-conso-animale",
+   "position": "Alimentation naturelle, locale, végétale et de saison dans la restauration des collectivités."
+  },
+  {
+   "ref": "agriculture-alimentation/outre-mer",
+   "position": "Relancer l'agriculture familiale, développer les petites fermes pour l'autonomie alimentaire des outre-mer et répartir équitablement les terres."
+  },
+  {
+   "ref": "agriculture-alimentation/peche",
+   "position": "Protection totale des ressources marines sur l'ensemble du littoral."
+  },
+  {
+   "ref": "agriculture-alimentation/gaspillage",
+   "position": "Obliger entreprises et commerces alimentaires à livrer les surplus consommables aux associations caritatives."
+  },
+  {
+   "ref": "agriculture-alimentation/biodiversite-chasse",
+   "position": "Protection totale des abeilles et des bourdons sur l'ensemble du territoire."
+  },
+  {
+   "ref": "agriculture-alimentation/pollution-eau-sols",
+   "position": "Faire payer la dépollution de l'eau par les pollueurs (agriculteurs et industriels) et combattre l'impact de l'élevage intensif."
+  }
+ ]
+}

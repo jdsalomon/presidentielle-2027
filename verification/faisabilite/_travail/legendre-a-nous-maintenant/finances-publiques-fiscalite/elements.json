@@ -1,0 +1,61 @@
+{
+ "unite": "legendre-a-nous-maintenant/finances-publiques-fiscalite",
+ "a_examiner": [
+  {
+   "ref": "finances-publiques-fiscalite/sectoriel",
+   "position": "Prendre à bras le corps la situation financière de l'enseignement universitaire et de la recherche."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/aides-ent",
+   "position": "Réduire les aides aux entreprises et renforcer les contrôles de leur efficacité, aujourd'hui sans étude d'impact."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cotis",
+   "position": "Ajuster équitablement prestations, prélèvements ou montant des retraites, le peuple décidant par référendum."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/cadre",
+   "position": "Pas de taxe supplémentaire ; les efforts budgétaires sont proposés par une Assemblée citoyenne hors partis puis soumis à référendum."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/trajectoire",
+   "position": "Budgets au minimum à l'équilibre (Sécurité sociale, retraites, État), plus de dette de fonctionnement, pas de taxe nouvelle : efforts via réduction des versements de l'État."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/fraude",
+   "position": "Réduire fortement l'optimisation fiscale et l'évasion vers les paradis fiscaux et taxer la finance internationale."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/niches",
+   "position": "Réduire les niches fiscales."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ir",
+   "position": "Réserver les hausses d'impôts aux seuls hauts revenus et prendre en compte la contribution sociale, comme le bénévolat, dans l'impôt."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/capital",
+   "position": "Taxer la finance internationale et limiter les montants disparaissant dans les paradis fiscaux."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/prestations",
+   "position": "Réduire les prestations chômage et sociales, étudier la pertinence d'environ mille dispositifs d'assistance et ajuster prestations, prélèvements ou retraites, par référendum."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/defense",
+   "position": "Ne pas se lancer dans une économie de guerre ; les efforts et économies doivent financer autre chose que des bombes et des chars."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/sante",
+   "position": "Réduire les remboursements pour les actes médicaux et les médicaments."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/pme",
+   "position": "Supprimer les impôts et ne prélever que des charges sociales symboliques pendant les trois premières années d'une entreprise."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/dette",
+   "position": "Emprunter aux Français via des bons du Trésor, simplifier l'achat d'obligations d'État et réduire la part de dette détenue par l'étranger."
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "examinees": [
+  "tinland-republique-citoyenne-298",
+  "tinland-republique-citoyenne-306",
+  "tinland-republique-citoyenne-341"
+ ],
+ "partiels": [
+  {
+   "ref": "tinland-republique-citoyenne-306",
+   "couverture": "partielle",
+   "couvert": "Le chiffrage rattaché (c023) décrit la création de plus de 120 000 lits sur un an et le doublement des salaires minimums des personnels hospitaliers, mais il est explicitement « non chiffré » : aucun montant n'est donné.",
+   "non_couvert": "Le coût de la création des 120 000 lits, du recrutement des personnels spécialisés et du doublement des salaires minimums hospitaliers reste à chiffrer. Aucun montant ni financement dédié n'est associé."
+  }
+ ]
+}

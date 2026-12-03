@@ -1,0 +1,15 @@
+TERMINÉ 219 mesures
+
+Le validateur donne 0 erreur et 0 avertissement. Les numéros officiels N°1 à N°27 sont tous présents, aucun n'est signalé manquant.
+
+- **`01.jsonl` (reprise)** : le fichier existant était valide. J'ai repris l'extraction à la fin de la page 11 (mesure N°7). Les fichiers `02.jsonl` à `07.jsonl` couvrent le reste du programme 2022, jusqu'à l'engagement final de remise en jeu du mandat.
+- **`page-programme-2027-a-venir.md`** : aucune mesure. La page dit seulement que le programme 2027 sera publié prochainement.
+- **`programme-2022-REFERENCE-pas-2027.md`** : tout est extrait avec `document_statut: "ancien"`, puisque rien n'est publié pour 2027.
+- **Doublons** : les sources multiples sont regroupées sur une seule ligne. Par exemple, l'initiative de sanction des États finançant le terrorisme cite les pages 28 et 31.
+- **OCR abîmé** : la phrase de remise en jeu du mandat à mi-mandat (page 32) était illisible. J'ai lu l'image du PDF : le seuil est « au moins 14 de mes 27 engagements ». La citation vient du texte du corpus, le seuil de 14 est tiré de l'image.
+- **Conseil constitutionnel (page 17)** : le texte OCR perd « Conseil » et « Cour ». J'ai reconstitué « Remplacer le Conseil constitutionnel par une véritable Cour constitutionnelle » d'après le sens de la phrase, sans relire l'image.
+- **Maltraitance animale (page 19)** : le mot « peines » manque à l'OCR. Je l'ai déduit du contexte (« encourues par les auteurs ») et je l'ai signalé dans `detail`.
+- **`FINI-incomplet.txt`** : c'était la note laissée par l'exécution précédente. Je l'ai remplacée par une ligne indiquant qu'elle est obsolète, car je ne peux pas la supprimer.
+
+== /Users/juliensalomon/Documents/presidentielle-2027/mesures/_travail/6-divers/asselineau-upr/p1: 219 mesures, 0 erreur(s), 0 avertissement(s)
+   catégories : finances-publiques-fiscalite 22, institutions-democratie 18, securite-justice 16, europe-international 15, ecole 13, immigration 13, sante 11, culture-medias-sport 10, protection-sociale 9, entreprises-industrie 8, defense 8, famille-enfance 8, territoires-ruralite 7, transports 7, travail-salaires 6, enseignement-superieur-recherche 6, numerique-ia 6, egalite-droits-libertes 6, energie-climat 5, logement 5, outre-mer 5, etat-services-publics 4, agriculture-alimentation 4, retraites 4, environnement-biodiversite 3

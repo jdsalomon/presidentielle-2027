@@ -1,0 +1,30 @@
+Les 26 mesures sont écrites dans `e01.jsonl`, `e02.jsonl` et `e03.jsonl`, et le validateur passe sans erreur. Seules 7 mesures ont un montant ; les 19 autres sont classées `inestimable`.
+
+**Mesures avec un montant (7)**
+
+| Mesure | Fourchette (Md€/an) | Source principale | Confiance |
+|---|---|---|---|
+| 004 – doubler les étudiants en médecine | 1,5 à 3,0 | Cour des comptes : 3e cycle à 2,6 Md€ en 2024, coût universitaire moyen de 3 992,5 € par étudiant | faible |
+| 013 – revalorisation salariale des soignants | 4,1 à 8,2 | Ségur de la santé : 8,2 Md€ par an, pris comme point de comparaison | faible |
+| 014 – exonération en cumul emploi-retraite | 0,2 à 0,5 | CARMF : 200 M€ de cotisations de médecins, plus 100 à 150 M€ de départs anticipés | faible |
+| 030 – infirmiers scolaires | 0,18 à 0,26 | Amendement du Sénat : 5 000 postes pour 180 M€ ; effectif actuel de 7 816 ; syndicats : 15 000 | faible |
+| 031 – santé mentale | 0,3 à 0,8 | Cour des comptes : pédopsychiatrie à environ 2,8 Md€, renforcement supposé de +10 à +30 % | faible |
+| 038 – lutte contre la fraude | 0,03 à 0,5 (économie) | Assurance maladie : 723 M€ détectés en 2025, fraude totale d'environ 2 Md€ ; IGAS-IGF : biométrie d'au moins 1,2 Md€ sur 5 ans | faible |
+
+Les montants de 004, 013, 031 et 038 reposent sur des hypothèses du chiffrage, écrites dans le champ `hypotheses` (par exemple +10 à +30 % pour la santé mentale, 40 % des fraudes non détectées pour 038).
+
+Pour 038, le coût d'enrôlement de la Carte Vitale biométrique (au moins 0,24 Md€ par an) n'est pas déduit de l'économie. Pour 014, seules des sources de presse et l'annexe 4 du PLFSS 2026 sont citées.
+
+**Mesures inestimables (19)**
+
+Il s'agit de 001, 002, 009, 010, 012, 018, 025, 028, 032, 033, 034, 035, 039, 040, 042, 046, 048, 049 et 242, plus 050.
+
+- **Précisions manquantes :** pour la plupart, le programme ne donne ni taux, ni volumes, ni enveloppe.
+- **Pas de source officielle :** pour 018 (heures supplémentaires), 050 (maisons de santé) et 242 (fonds MDR), j'ai trouvé un ordre de grandeur, mais seuls des relais de presse ou des sites professionnels le portent. Le validateur refuse un calcul sans source officielle ni d'institut. Je les ai donc classées `inestimable` et j'ai gardé l'ordre de grandeur dans `calcul`, sans montant retenu.
+- **Doublon :** 039 est marquée comme recoupant 038.
+
+**Extraits des sources :** plusieurs extraits viennent des résumés de recherche et non d'une lecture directe de la page. Deux PDF (Cour des comptes, dossier de presse de l'Assurance maladie) n'ont pas pu être lus par l'outil de lecture de pages.
+
+TERMINÉ 26 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/lisnard-nouvelle-energie/sante: 26/26 mesures chiffrées, 0 erreur(s)

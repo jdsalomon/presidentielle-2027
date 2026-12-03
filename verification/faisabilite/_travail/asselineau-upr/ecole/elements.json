@@ -1,0 +1,69 @@
+{
+ "unite": "asselineau-upr/ecole",
+ "a_examiner": [
+  {
+   "ref": "ecole/enseignements-nouveaux",
+   "position": "Développer systématiquement des excursions scolaires dans les grands lieux de l'Histoire de France."
+  },
+  {
+   "ref": "ecole/numerique",
+   "position": "Écrans limités aux cours où ils sont nécessaires et interdiction scrupuleuse des téléphones en cours."
+  },
+  {
+   "ref": "ecole/voie-pro",
+   "position": "Repenser les filières techniques et professionnelles, stages-découverte de l'artisanat en quatrième, rôle des organismes liés aux chambres des métiers."
+  },
+  {
+   "ref": "ecole/arts-sport",
+   "position": "Cours pour enfants et adolescents dans les installations sportives des établissements hors temps d'enseignement."
+  },
+  {
+   "ref": "ecole/fondamentaux",
+   "position": "Consacrer au moins 80 % du temps du primaire aux savoirs fondamentaux."
+  },
+  {
+   "ref": "ecole/orientation",
+   "position": "Permettre à tous les élèves de quatrième de faire des stages-découverte dans l'artisanat avant la fin du quinquennat."
+  },
+  {
+   "ref": "ecole/discipline",
+   "position": "Sanctions immédiates voire poursuites pour toute agression, notation et classement, remise de prix, vêtements neutres, téléphones interdits en cours."
+  },
+  {
+   "ref": "ecole/pedagogie-notes",
+   "position": "Renouer avec la notation et le classement et rétablir la cérémonie de remise de prix."
+  },
+  {
+   "ref": "ecole/handicap",
+   "position": "Faire du budget d'accueil scolaire des enfants handicapés une priorité."
+  },
+  {
+   "ref": "ecole/civique-laicite",
+   "position": "Écoles et collèges sanctuaires du savoir soustraits aux polémiques politiques, sociales et religieuses, sans messages clivants."
+  },
+  {
+   "ref": "ecole/college-brevet",
+   "position": "Repenser le rôle du collège (connaissances diversifiées, langues étrangères) et faire du lycée un lieu d'ouverture et de pensée critique."
+  },
+  {
+   "ref": "ecole/lycee-bac",
+   "position": "Rétablir le cadre de référence national du bac dès la première année du quinquennat et repenser le rôle du lycée."
+  },
+  {
+   "ref": "ecole/budget",
+   "position": "Faire du budget nécessaire à l'accueil scolaire des enfants handicapés une priorité."
+  },
+  {
+   "ref": "ecole/obligation-famille",
+   "position": "Rétablir le régime déclaratif pour l'instruction en famille, avec tous les contrôles nécessaires."
+  },
+  {
+   "ref": "ecole/decrochage",
+   "position": "Redonner leur plein rôle aux organismes de formation professionnelle liés aux chambres des métiers et à la formation d'adultes."
+  },
+  {
+   "ref": "ecole/langues-outremer",
+   "position": "Développer des échanges scolaires entre la métropole et l'Outre-mer."
+  }
+ ]
+}

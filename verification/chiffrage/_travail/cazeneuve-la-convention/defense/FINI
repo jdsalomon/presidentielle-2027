@@ -1,0 +1,19 @@
+Les cinq mesures sont dans `e01.jsonl` et le validateur ne signale aucune erreur. Seules deux mesures ont un montant (102 et 109), toutes deux avec une confiance faible.
+
+| Mesure | Montant (Md€/an) | Méthode |
+|---|---|---|
+| 102, réarmer à proportion de la menace | 3 à 15 | Calcul, confiance faible |
+| 103, rendre aux forces les moyens qui leur manquent | Aucun | Inestimable, doublon de 102 |
+| 104, consolider l'industrie de défense | Aucun | Inestimable, doublon de 102 |
+| 108, protection antimissile du continent | Aucun | Inestimable |
+| 109, réserve citoyenne plus ambitieuse | 0,1 à 0,5 | Calcul, confiance faible |
+
+- **Mesure 102 :** le candidat ne donne aucun niveau cible. J'ai compté l'écart avec la trajectoire déjà votée de la loi de programmation militaire (LPM) actualisée, qui vise 2,5 % du PIB en 2030. La fourchette va de +0,1 point de PIB (environ 3 Md€) à +0,5 point (environ 15 Md€). Le PIB d'environ 3 030 Md€ est déduit de 75,7 Md€ à 2,5 %. Ces deux chiffres viennent d'une recherche sur vie-publique, dont je n'ai pas pu ouvrir la page. La fourchette est arbitraire. Je l'ai marquée comme objectif global, donc elle n'est pas additionnée aux autres mesures.
+- **Mesures 103, 104 et 108 :** elles n'ont ni montant ni liste de capacités ou d'instruments. Les deux premières sont rattachées à la 102 pour ne pas compter deux fois. La 108 est une coordination européenne, sans part française précisée.
+- **Mesure 109 :** le calcul part d'un surcoût d'environ 1 Md€ pour la réserve de la LPM, cité lors d'une audition parlementaire, soit 12 500 € par réserviste. Je l'ai appliqué à 10 000 à 50 000 réservistes de plus que la LPM. Cette hypothèse est la mienne. Le coût serait proche de zéro si la réserve restait bénévole.
+
+Les extraits cités viennent du rapport pour avis de la commission de la défense sur le PLF 2027. Les pages vie-publique, Ifri et Sénat sont revenues vides ou illisibles dans WebFetch. Les chiffres qui en proviennent (trajectoire annuelle, 80 000 réservistes en 2030, 220 M€ de budget 2025) ne sont donc pas appuyés par un extrait recopié.
+
+TERMINÉ 2 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/cazeneuve-la-convention/defense: 5/5 mesures chiffrées, 0 erreur(s)

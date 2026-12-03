@@ -1,0 +1,22 @@
+Les 9 mesures sont dans `e01.jsonl` et le validateur ne signale aucune erreur, en mode partiel comme en mode final. Six sont chiffrées avec une fourchette et trois sont déclarées inestimables.
+
+| Mesure | Sens | Fourchette (Md€/an) | Méthode et confiance |
+|---|---|---|---|
+| 183 OQTF et rétention | économie | inestimable | Renvoie à 761 pour éviter le double compte. |
+| 421 AME | coût | 0,1 – 0,4 | Calcul, confiance faible : seul le surcroît dû à un meilleur accès est compté. |
+| 753 droits des exilés | coût | 0,1 – 0,3 | Calcul, confiance faible : 12 300 places d'hébergement perdues entre 2025 et 2026, remises à niveau. |
+| 761 fin de la rétention | économie | 0,1 – 0,27 | Estimation officielle, confiance moyenne : 602 € par jour (Cour des comptes) et environ 265 M€ par an pour les centres de rétention (rapport de l'Assemblée n° 3178). |
+| 764 ADA | coût | 0,03 – 0,09 | Calcul, confiance faible : hausse de 10 à 30 % sur une dotation de 313,4 M€. |
+| 765 défenseurs des droits | coût | inestimable | Ni le nombre de personnes visées ni l'enveloppe des programmes ne sont donnés. |
+| 767 FLE et OFII | coût | 0,1 – 0,2 | Estimation officielle, confiance moyenne : 100 M€ évalués en 2023 pour la réforme de la formation linguistique, citée par le Sénat. |
+| 768 incitation fiscale et logement | perte de recette | inestimable | Ni le taux de l'avantage ni le volume de logements ne sont précisés. |
+| 769 rémunération des professionnels étrangers | coût | 0,03 – 0,08 | Calcul, confiance faible : seuls les médecins à diplôme hors UE dans les hôpitaux publics sont comptés. |
+
+Limites à connaître :
+- **Hypothèses non sourcées :** les hausses de 10 à 30 % (421 et 764), l'écart de 10 000 € pour les médecins (769) et le surcoût hors hébergement de 753 sont des hypothèses de ma part. Elles sont écrites dans les champs `hypotheses`.
+- **Sources non lues sur la page :** le coût journalier d'hébergement de la Cour des comptes (753) et le non-recours de 51 % de l'Irdes (421) viennent de résultats de recherche. Je n'ai pas pu lire les PDF correspondants, donc je les ai cités en `calcul` ou `hypotheses` sans les mettre dans `sources_verification`. Je n'ai pas non plus pu lire le PDF de l'Assemblée. La phrase sur les 602 € citée à 761 vient d'un résumé de recherche, pas d'un passage lu sur le PDF.
+- **Mesure 761 :** les investissements prévus en 2026 (266,7 M€ en autorisations d'engagement) ne sont pas comptés dans le régime de croisière.
+
+TERMINÉ 6 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/tondelier-les-ecologistes/immigration: 9/9 mesures chiffrées, 0 erreur(s)

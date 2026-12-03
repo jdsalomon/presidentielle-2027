@@ -1,0 +1,161 @@
+{
+ "unite": "melenchon-lfi/territoires-ruralite",
+ "a_examiner": [
+  {
+   "ref": "territoires-ruralite/echelons",
+   "position": "Affirme trois échelons (communes, départements, éco-régions calées sur les bassins-versants), met fin aux métropoles et intercommunalités géantes, supprime les eurorégions et réserve la collectivité unique aux îles et Outre-mer. Les communes sont la base de la planification et le département organise le maillage des services publics."
+  },
+  {
+   "ref": "territoires-ruralite/finances",
+   "position": "Rééquilibre et indexe la DGF sur l'inflation, crée un fonds de soutien aux communes rurales, augmente la dotation d'équipement rurale, rétablit l'ingénierie publique gratuite et module les dotations selon les inégalités ; nouvel impôt sur les entreprises pour les éco-régions."
+  },
+  {
+   "ref": "territoires-ruralite/amenagement",
+   "position": "Stopper l'étalement urbain, rapprocher bassins de vie et d'emploi, préemption communale sur zones stratégiques et états généraux des espaces ruraux et quartiers populaires."
+  },
+  {
+   "ref": "territoires-ruralite/soins",
+   "position": "Rouvrir urgences, maternités et EHPAD publics à moins de 30 minutes, mailler centres de santé publics, maisons pluriprofessionnelles, pharmacies communautaires, IVG, PMA, psychiatrie et CMP."
+  },
+  {
+   "ref": "territoires-ruralite/agri",
+   "position": "Réforme agraire avec préemption pour l'installation, circuits courts et transformation de proximité, marchés ruraux et forêts sanctuarisées."
+  },
+  {
+   "ref": "territoires-ruralite/democratie",
+   "position": "Plus d'implication citoyenne, assemblées citoyennes régionales, données ouvertes, parité dans exécutifs municipaux et communautaires et réforme de la désignation des conseils communautaires."
+  },
+  {
+   "ref": "territoires-ruralite/sp",
+   "position": "Moratoire sur les fermetures de services de proximité, accueils physiques rouverts, services itinérants, présence postale et bancaire partout et services essentiels à 15 à 30 minutes."
+  },
+  {
+   "ref": "territoires-ruralite/securite",
+   "position": "Intègre progressivement les polices municipales dans une police de proximité sans armes létales et relance les brigades de gendarmerie rurales."
+  },
+  {
+   "ref": "territoires-ruralite/asso",
+   "position": "Soutien aux associations locales, lieux intergénérationnels, espaces jeunesse, fêtes populaires, conventions pluriannuelles plutôt qu'appels à projets et espaces de gratuité."
+  },
+  {
+   "ref": "territoires-ruralite/maires",
+   "position": "Aller plus loin que la loi de décembre 2025 (droits sociaux, retraite, formation, protection), rééquilibrer les indemnités selon le temps de travail et valoriser les secrétaires de mairie."
+  },
+  {
+   "ref": "territoires-ruralite/ville",
+   "position": "États généraux des quartiers populaires et des espaces ruraux pour une égalité territoriale, notamment en services publics."
+  },
+  {
+   "ref": "territoires-ruralite/industrie",
+   "position": "Plan de reconstruction industrielle contre la dépendance dans les secteurs stratégiques (semi-conducteurs, médicaments)."
+  },
+  {
+   "ref": "territoires-ruralite/entreprises",
+   "position": "Critères de localisation pour commande publique et aides, marchés publics réservés aux productions locales, aides à l'installation, structures publiques, espaces partagés et filières écologiques."
+  },
+  {
+   "ref": "territoires-ruralite/medecins",
+   "position": "Régulation de l'installation, médecins publics, centres de santé salariés, permanence des soins obligatoire, plus de places en faculté, 10 000 contrats CESP et assises dans chaque écorégion."
+  },
+  {
+   "ref": "territoires-ruralite/zan",
+   "position": "Plan de protection du foncier agricole, forestier et naturel pour mettre en œuvre le ZAN, GMS soumises au ZAN."
+  },
+  {
+   "ref": "territoires-ruralite/sru",
+   "position": "Seuil de 30 % de logements sociaux, calculé par arrondissement dans les grandes métropoles, avec sanctions aggravées."
+  },
+  {
+   "ref": "territoires-ruralite/logement",
+   "position": "Accès digne au logement pour les saisonniers et logements à loyers accessibles pour le personnel hospitalier avec les mairies."
+  },
+  {
+   "ref": "territoires-ruralite/climat",
+   "position": "Adapter zones habitées et cultivées : désimperméabilisation, îlots et corridors de fraîcheur."
+  },
+  {
+   "ref": "territoires-ruralite/fiscalite",
+   "position": "Rétablit une taxe d'habitation progressive selon revenus et valeur du logement (80 % des ménages exonérés) et remplace la CVAE par un impôt progressif sur les entreprises pour les éco-régions."
+  },
+  {
+   "ref": "territoires-ruralite/rail",
+   "position": "Stopper les suppressions de lignes, en rouvrir, augmenter fréquences et guichets, et mailler le pays de transports interconnectés."
+  },
+  {
+   "ref": "territoires-ruralite/mobilite",
+   "position": "Pôle public des transports, transports à la demande, covoiturage et autopartage, mobilité réduite, transports scolaires ouverts, mobilités douces et garages solidaires."
+  },
+  {
+   "ref": "territoires-ruralite/eau",
+   "position": "Rénover tous les réseaux d'eau et d'assainissement, gestion 100 % publique par régies avec voix aux habitants et salariés, fin des coupures et fontaines publiques."
+  },
+  {
+   "ref": "territoires-ruralite/culture",
+   "position": "Grands travaux culturels, lieux physiques (librairies, cinémas, salles), implantation et itinérance des artistes et fonds pour le petit patrimoine rural."
+  },
+  {
+   "ref": "territoires-ruralite/gouv-educ",
+   "position": "Forums métiers itinérants pour jeunes ruraux et moyens renforcés pour les lycées agricoles publics des déserts d'enseignement."
+  },
+  {
+   "ref": "territoires-ruralite/commerce",
+   "position": "Aides à l'installation et subventions, prérogatives CDAC renforcées, commerces ambulants et multiservices, GMS soumises au ZAN et soutien à l'ESS."
+  },
+  {
+   "ref": "territoires-ruralite/autonomie",
+   "position": "Plan contre l'isolement rural des personnes âgées, service public de la dépendance et de la petite enfance, prescription sociale, PMI maillées et écoute des agriculteurs."
+  },
+  {
+   "ref": "territoires-ruralite/intercom",
+   "position": "Supprime les métropoles technocratiques en abrogeant les lois de concentration des pouvoirs et rend aux communes leur libre choix d'association ; réforme la désignation des conseils communautaires pour la parité."
+  },
+  {
+   "ref": "territoires-ruralite/meubles",
+   "position": "Limiter les locations type Airbnb à 60 jours par an, quota en zones tendues, interdiction dans l'hypercentre des grandes métropoles et fin de la niche fiscale."
+  },
+  {
+   "ref": "territoires-ruralite/statuts",
+   "position": "Structure fédérative donnant l'autonomie aux territoires insulaires et éloignés, statut de la Corse dans la Constitution et collectivité unique pour îles et Outre-mer."
+  },
+  {
+   "ref": "territoires-ruralite/social",
+   "position": "Maintenir la mission d'accompagnement social des départements, non obligatoire, pour les bénéficiaires de la garantie d'autonomie."
+  },
+  {
+   "ref": "territoires-ruralite/ecoles",
+   "position": "Maintient les classes uniques, abroge les conventions ruralité, moratoire sur les fermetures et garantit une école publique à moins de 15 minutes."
+  },
+  {
+   "ref": "territoires-ruralite/sup",
+   "position": "Reconstruire une carte cohérente incluant villes moyennes et Outre-mer, avec transports et antennes universitaires."
+  },
+  {
+   "ref": "territoires-ruralite/numerique",
+   "position": "Achever la couverture en fibre et garantir un accès minimal gratuit à Internet."
+  },
+  {
+   "ref": "territoires-ruralite/carte-scolaire",
+   "position": "Nouvelle carte scolaire anti-ségrégation, refonte de l'éducation prioritaire, égal accès aux options et diversité des lycées ruraux."
+  },
+  {
+   "ref": "territoires-ruralite/anru",
+   "position": "Remplace l'ANRU par un office national du logement et de l'amélioration du cadre de vie, avec droit de rester dans son quartier et priorité à la rénovation."
+  },
+  {
+   "ref": "territoires-ruralite/sport",
+   "position": "Plan d'urgence de construction et rénovation des équipements sportifs, notamment de proximité en pratique libre."
+  },
+  {
+   "ref": "territoires-ruralite/zfe",
+   "position": "Moratoire sur les ZFE dans leur conception actuelle, jugée socialement inégalitaire."
+  },
+  {
+   "ref": "territoires-ruralite/projets",
+   "position": "Moratoire sur les grands projets inutiles, imposés et écocidaires, réévalués au regard de la règle verte."
+  },
+  {
+   "ref": "territoires-ruralite/tourisme",
+   "position": "Offices de tourisme mutualisés, logement et droits des saisonniers, mobilités douces et gestion de la surfréquentation."
+  }
+ ]
+}

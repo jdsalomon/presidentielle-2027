@@ -1,0 +1,69 @@
+{
+ "unite": "markovic-parti-animaliste/institutions-democratie",
+ "a_examiner": [
+  {
+   "ref": "institutions-democratie/ric",
+   "position": "RIC législatif et abrogatoire en toutes matières, avec un seuil d'un million de signatures."
+  },
+  {
+   "ref": "institutions-democratie/referendum-usage",
+   "position": "Référendum local sur l'implantation d'antennes relais ou d'éoliennes à 5 km des habitations, et débat national puis référendum sur les grands choix énergétiques."
+  },
+  {
+   "ref": "institutions-democratie/constitution-droits",
+   "position": "Adosse à la Constitution une Charte de la protection animale et élargit le principe de précaution à la protection des animaux."
+  },
+  {
+   "ref": "institutions-democratie/pouvoirs-parlement",
+   "position": "Porte un droit de visite inopinée des parlementaires dans abattoirs, élevages, cirques, zoos et lieux de détention d'animaux à des fins commerciales."
+  },
+  {
+   "ref": "institutions-democratie/probite",
+   "position": "Porte le renforcement de la protection des lanceurs d'alerte et un organe indépendant remplaçant le comité sur la conduite des députés européens."
+  },
+  {
+   "ref": "institutions-democratie/reforme-ue",
+   "position": "Initiative législative du Parlement européen, inscription à l'ordre du jour sur proposition d'un million de citoyens, proportionnelle intégrale, harmonisation des règles électorales, commission d'enquête sur le lobbying, et protection animale dans les traités et institutions."
+  },
+  {
+   "ref": "institutions-democratie/transparence",
+   "position": "Facilite l'accès aux données administratives et donne un pouvoir de sanction et d'astreinte à la CADA."
+  },
+  {
+   "ref": "institutions-democratie/nominations",
+   "position": "Crée un ministre d'État à la Protection animale, indépendant des autres ministères et doté de moyens suffisants."
+  },
+  {
+   "ref": "institutions-democratie/scrutin-legislatives",
+   "position": "Instaure un scrutin proportionnel pour les législatives."
+  },
+  {
+   "ref": "institutions-democratie/vote-blanc",
+   "position": "Reconnaît le vote blanc comme suffrage exprimé."
+  },
+  {
+   "ref": "institutions-democratie/modalites-scrutin",
+   "position": "Harmonise les règles électorales européennes, supprime le seuil électoral pour une proportionnelle intégrale et instaure le bulletin unique."
+  },
+  {
+   "ref": "institutions-democratie/lobbying",
+   "position": "Au niveau européen : commission d'enquête sur le lobbying, open data des rencontres, interdiction des cadeaux, indépendance vis-à-vis des lobbys ; déclaration de liens d'intérêt des chercheurs avec l'agroalimentaire."
+  },
+  {
+   "ref": "institutions-democratie/financement-politique",
+   "position": "Abaisse à 2 % le seuil de remboursement des frais de campagne pour les européennes."
+  },
+  {
+   "ref": "institutions-democratie/pantouflage",
+   "position": "Instaure un délai de carence pour le passage d'un secteur public de l'UE au privé."
+  },
+  {
+   "ref": "institutions-democratie/ecole-universite",
+   "position": "Enseignement de la citoyenneté et des institutions dès la 6e, avec épreuve diplômante à fort coefficient."
+  },
+  {
+   "ref": "institutions-democratie/petition",
+   "position": "Porte l'inscription à l'ordre du jour du Parlement européen d'une proposition législative soutenue par 1/10e des eurodéputés ou un million de citoyens européens."
+  }
+ ]
+}

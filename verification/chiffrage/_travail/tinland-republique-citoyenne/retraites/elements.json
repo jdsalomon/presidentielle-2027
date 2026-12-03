@@ -1,0 +1,29 @@
+{
+ "unite": "tinland-republique-citoyenne/retraites",
+ "a_chiffrer": [
+  {
+   "ref": "tinland-republique-citoyenne-202",
+   "texte": "[tinland-republique-citoyenne-202] Relever de suite les minima sociaux : pas de retraite à moins de 1500 € net | chiffres donnés : 1500 € net (cible) | échéance : de suite | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/grands-plans-nationaux.md (https://www.sergetinland2027.fr/grands-plans-nationaux/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-374",
+   "texte": "[tinland-republique-citoyenne-374] Retraite à taux plein à 55 ans et départ à 60 ans maximum, avec des aménagements pour celles et ceux qui travaillent dans les secteurs les plus pénibles | chiffres donnés : 55 ans (cible) ; 60 ans maximum (cible) | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/social.md (https://www.sergetinland2027.fr/social/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-375",
+   "texte": "[tinland-republique-citoyenne-375] Suppression des 1,86 % de CSG sur les pensions | chiffres donnés : 1,86 % de CSG (taux) | incidence estimée : baisse-recettes | où : corpus/6-divers/tinland-republique-citoyenne/pages/social.md (https://www.sergetinland2027.fr/social/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-376",
+   "texte": "[tinland-republique-citoyenne-376] Indexation totale des pensions sur l'indice du coût de la vie | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/social.md (https://www.sergetinland2027.fr/social/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-377",
+   "texte": "[tinland-republique-citoyenne-377] Garantir le maintien dans les règles actuelles des pensions de réversion et rétablir la part de 0,5 point pour les veuves ou veufs | chiffres donnés : 0,5 point (cible) | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/social.md (https://www.sergetinland2027.fr/social/)"
+  },
+  {
+   "ref": "tinland-republique-citoyenne-378",
+   "texte": "[tinland-republique-citoyenne-378] Rattrapage de 5 % des pensions compte tenu des pertes passées | chiffres donnés : 5 % (taux) | incidence estimée : depense | où : corpus/6-divers/tinland-republique-citoyenne/pages/social.md (https://www.sergetinland2027.fr/social/)"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+J'ai chiffré les trois mesures dans `e01.jsonl`. Le validateur ne signale aucune erreur, en mode partiel comme à la fin. Les trois estimations sont des calculs à confiance faible, parce que le candidat ne donne ni nombre, ni calendrier, ni budget.
+
+| Mesure | Estimation (Md€/an) | Méthode |
+|---|---|---|
+| 046 – Canadair | 0,13 à 0,30 | Le Sénat estime un DHC-515 à environ 91 M€ TTC. Je compte de 8 à 12 appareils sur 5 ans, avec une marge pour une ligne de fabrication en France. |
+| 058 – Protection des sites sensibles | 0,1 à 0,5 | Je pars du surcoût de l'opération Sentinelle en 2015, de 170,6 M€ selon iFRAP. Je suppose un renfort de 0,6 à 3 fois ce niveau. |
+| 059 – Drones | 0,4 à 1,2 | Je pars du complément de 2 Md€ pour les drones dans l'actualisation de la loi de programmation militaire (LPM). Je suppose un programme supplémentaire de 1 à 3 fois ce complément, lissé sur 5 ans. |
+
+Trois points fragilisent ces chiffres :
+- **Canadair (046) :** la borne haute inclut environ 0,4 Md€ pour une ligne de fabrication française. Je n'ai trouvé aucune source sur ce coût, c'est une hypothèse indicative.
+- **Sites sensibles (058) :** le chiffre de référence date de 2015 et je ne l'ai pas actualisé.
+- **Drones (059) :** le chiffre de 2 Md€ vient surtout de LCP, un média. Le compte rendu du Sénat que j'ai cité ne contient que la phrase sur la « dronisation ». J'ai donc gardé les deux sources. L'hypothèse d'un programme en plus de la LPM reste à vérifier.
+
+TERMINÉ 3 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/collovati-le-peuple-francais/defense: 3/3 mesures chiffrées, 0 erreur(s)

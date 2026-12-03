@@ -1,0 +1,20 @@
+Les six éléments sont vérifiés dans `f01.jsonl`, et les deux incohérences figurent dans `f02.jsonl`. La validation finale passe sans erreur.
+
+| Réf. | Verdict | Résumé |
+|---|---|---|
+| a017 | exact | Huit années sans hausse de la valeur du point sur 2017-2026. Il y a eu deux hausses : +3,5 % en 2022 et +1,5 % en 2023. |
+| a195 | faux | « Gelé depuis 10 ans » est contredit par ces deux hausses. Le gel en cours date de juillet 2023. |
+| a208 | trompeur | La Poste maintient 17 000 points de contact, dont environ 6 500 bureaux de poste. Le chiffre de 1980 n'est pas établi par une source officielle. La « dégradation massive » due à France services n'est pas étayée : la Cour des comptes relève une satisfaction élevée des usagers. |
+| c002 | sous-estime | L'addition est juste : 17 + 8 + 3 + 9,5 = 37,5 Md€. La ligne du point d'indice (17 Md€) reste sous l'estimation de l'OFCE (environ 23 Md€). |
+| 002 | sous-estime | Même écart sur le point d'indice : 17 Md€ contre environ 23 Md€ pour l'OFCE. |
+| 020 | approximatif | Les baisses du projet de loi de finances 2026 sur travail, aide au développement, sport et culture font environ 3,7 Md€. Logement et diplomatie ne sont pas chiffrés, et je n'ai pas trouvé d'estimation indépendante des 7 Md€. |
+
+Les deux incohérences relevées :
+- **Gel du point d'indice :** le programme le décrit de trois façons différentes (« huit années sur dix », « depuis 10 ans », « depuis 2010 »).
+- **Omission :** le SMIC à 1 700 € net et le blocage du prix du carburant sont annoncés mais ne figurent dans aucun bilan chiffré.
+
+Sur a208 et 020, les chiffres reposent sur des sources secondaires ou sur le projet de loi, pas sur le texte promulgué.
+
+TERMINÉ 6 éléments vérifiés, 2 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/melenchon-lfi/etat-services-publics: 6/6 éléments vérifiés, 2 incohérence(s), 0 erreur(s)

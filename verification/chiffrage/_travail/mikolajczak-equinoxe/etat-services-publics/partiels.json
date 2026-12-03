@@ -1,0 +1,15 @@
+{
+ "examinees": [
+  "mikolajczak-equinoxe-005",
+  "mikolajczak-equinoxe-006",
+  "mikolajczak-equinoxe-007"
+ ],
+ "partiels": [
+  {
+   "ref": "mikolajczak-equinoxe-007",
+   "couverture": "partielle",
+   "couvert": "Le chiffrage rattaché (c009) ne porte que sur la mutualisation des fonctions support des opérateurs : 540 M€ en 2 à 3 ans (gain maximal chiffré par le Sénat), dont 0,3 Md€ retenu en 2027.",
+   "non_couvert": "Le volet « réduire les achats de l'État » (objectif de gains porté d'environ 360 à 460 M€, soit environ 100 M€ de plus) n'a pas de chiffrage rattaché détaillé. Le lien entre cet objectif et l'enveloppe de 0,5 Md€ de la mesure n'est pas établi."
+  }
+ ]
+}

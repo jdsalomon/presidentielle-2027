@@ -1,0 +1,44 @@
+J'ai vérifié les 35 éléments du thème « finances-publiques-fiscalite » pour Fabien Roussel, et la validation finale passe sans erreur. Les lignes sont dans `f01.jsonl` à `f04.jsonl`. Les 7 incohérences et omissions sont à la fin de `f04.jsonl`. Pour 8 éléments, je n'ai pas pu trancher. Une partie des extraits est reprise des résultats de recherche plutôt que d'une page ouverte.
+
+**Verdicts les plus nets**
+- **Faux :**
+  - **a073** : les 211 Md€ d'aides ne sont pas des « prêts à taux 0 ». Le Sénat y compte des subventions, des aides Bpifrance, des dépenses fiscales et des allègements de cotisations.
+  - **a335** : la conversion de 32 000 Md$ en 36 000 Md€ est fausse (environ 29 100 Md€ au taux BCE du 19 novembre 2026). Le ratio de 133 % du PIB dépasse aussi les 123,9 % publiés par le FMI pour 2025.
+  - **c028** : l'achat de titres publics par la Banque de France à taux privilégié est interdit par l'article 123 du traité. Le passage du cahier logement ne mentionne aucune réforme du traité.
+- **Trompeur :**
+  - **a022** : les 375 Md€ des trois fortunes sont une valeur de patrimoine (Challenges 2025, 330 Md€ en 2026), comparée au seul budget de l'État.
+  - **a238** : l'OFCE retient des multiplicateurs de 0,7 à 0,8, donc le déficit baisse quand même. Une « efficacité négative » n'est pas démontrée.
+  - **a247** : les évaluations (Fipeco, CAE, France Stratégie) concluent à un effet positif sur l'emploi des bas salaires, pas à une absence de démonstration.
+- **Sous-estimé :**
+  - **153** : le coût de 38 700 € par poste exclut la cotisation employeur de pension (78,28 % en 2025, 82,28 % en 2026). Avec elle, les 90 000 postes coûtent environ 6,2 à 6,35 Md€ par an, contre 3,5 Md€.
+- **Exacts ou approximatifs :**
+  - **a016** et **c005** : les 211 Md€ et le calcul de 2,4 % sont justes, mais le chiffre est celui de 2023 et d'un périmètre large (108 Md€ au sens strict).
+  - **a048** : la part de 47 % est exacte, mais la hausse depuis 2010 n'est pas confirmée par la série Insee (stable depuis 2015).
+  - **a237** : le 31,5 % du PIB est exact.
+  - **a278** : la croissance mondiale actuelle de 3 % est correcte, mais la moyenne des années 1960 est de 5,3 % selon la Banque mondiale, pas 6,2 %.
+  - **348** : les montants de 183 Md€ et 59 Md€ sont justes arithmétiquement.
+
+**Invérifiables (8)**
+- **a038** : une appréciation sans chiffre.
+- **a242, a245, c057** : je n'ai pas retrouvé les montants de revenus financiers 2024 (592 Md€), car ils sont dans des tableaux Insee xlsx que je n'ai pas ouverts. Le calcul 592,1 × 30,955 % = 183,3 est juste.
+- **a244** : une anticipation de comportement des entreprises.
+- **c007, c051, c054** : aucun taux, assiette ou recette n'est donné.
+- **c042, 276** : les 8 Md€ de recettes dédiées aux transports ne sont pas détaillés par taxe, et je n'ai trouvé de rendement chiffré que pour la taxe sur les bureaux.
+
+**Incohérences et omissions (7)**
+- Les 5 Md€ du bâti scolaire sont décrits à la fois comme des prêts à taux zéro et comme une dépense financée par une reprise sur les aides.
+- Un document admet que taxer les riches « ne suffira pas », alors que d'autres déclarent les programmes « financés ».
+- La contribution de 183 Md€ est présentée comme statique alors que le cahier dit que son rendement baissera.
+- Les aides (200 Md€) et les exonérations (80 Md€) sont additionnées alors que les secondes sont déjà dans les 211 Md€.
+- Le plan dénonce l'effet récessif de la baisse des dépenses tout en finançant des postes par une baisse du budget de la défense.
+- Omission : le tableau de financement du plan jeunesse ne couvre que le volet scolaire.
+- Omission : le coût des intérêts du fonds d'avenir de 500 Md€ n'est pas chiffré.
+
+**Limites**
+- Pour **c042**, l'extrait de la ligne renvoie au titre de l'avis du CESER Île-de-France, pas à une phrase du budget.
+- Pour **a278**, l'extrait Banque mondiale vient d'une réponse d'API reformatée par l'outil de lecture, pas d'une page éditoriale.
+- Les montants issus de la presse (106 Md€ strict ailleurs que le Sénat, dividendes Janus Henderson) sont signalés comme tels.
+
+TERMINÉ 35 éléments vérifiés, 7 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/roussel-pcf/finances-publiques-fiscalite: 35/35 éléments vérifiés, 7 incohérence(s), 0 erreur(s)

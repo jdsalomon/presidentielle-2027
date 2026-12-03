@@ -1,0 +1,21 @@
+Les 6 mesures sont dans `e01.jsonl`, et le validateur final ne signale aucune erreur. Cinq mesures sont chiffrées et une (010) est classée inestimable.
+
+| Mesure | Montant (Md€/an) | Méthode et confiance |
+|---|---|---|
+| 006, pas de rémunération du Président | 0,0002 à 0,0003 | Calcul, confiance moyenne : 16 038 € brut par mois, soit environ 192 000 € par an. |
+| 008, baisse des indemnités parlementaires | 0,008 à 0,025 | Calcul, confiance faible : 925 élus × 7 637,39 € × 12, soit 84,8 M€, avec une baisse de 10 % à 30 %. |
+| 009, dissolution en novembre 2027 | 0,02 à 0,04 | Calcul, confiance moyenne : un scrutin coûtant 100 à 200 M€, lissé sur 5 ans. |
+| 010, fin du renouvellement par tiers du Sénat | non chiffrée | Inestimable : le quota cible n'est pas donné, et la mesure recoupe la mesure 007 du candidat (500 M€). |
+| 011, gouvernement non rémunéré | 0,004 à 0,007 | Calcul, confiance moyenne : un gouvernement de 30 à 40 membres. |
+| 105, fin des avantages de retraite des parlementaires | 0,01 à 0,08 | Calcul, confiance faible : le haut vient de 69,69 M€ pour les députés et de 9,6 M€ pour les sénateurs. |
+
+- **Taux de baisse (008) :** le candidat n'en donne aucun, la fourchette de 10 % à 30 % est donc mon hypothèse.
+- **Retraites (105) :** le candidat ne dit pas si les pensions déjà liquidées sont touchées. Le bas de la fourchette suppose que seuls les futurs droits sont supprimés, le haut que tout l'est.
+- **Source de 010 :** la ligne n'a aucune source, ce qui est admis pour une mesure inestimable. Le validateur refusait `doublon_de` vers la mesure 007, absente de ma liste, donc je l'ai mis à `null` et le recoupement est écrit dans `hypotheses`.
+- **Sources officielles :** plusieurs PDF de l'Assemblée et du Sénat étaient illisibles par l'outil de lecture. Les extraits de 009 (la phrase de la Cour des comptes sur les 414 M€) et de 011 viennent donc de résumés de recherche ou de sites secondaires, pas d'une lecture directe du document officiel.
+- **Sources de presse ou secondaires :** les montants de 006 et 011 viennent de Public Sénat, et celui de 105 en partie de Cleerly, un site non officiel qui cite le rapport financier de l'Assemblée.
+- **Effectif de 577 députés :** il vient de l'article 24 de la Constitution, sans extrait recopié.
+
+TERMINÉ 5 mesures chiffrées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/chiffrage/_travail/collovati-le-peuple-francais/institutions-democratie: 6/6 mesures chiffrées, 0 erreur(s)

@@ -1,0 +1,57 @@
+{
+ "unite": "roussel-pcf/etat-services-publics",
+ "a_examiner": [
+  {
+   "ref": "etat-services-publics/organisation-gouvernement",
+   "position": "Institution indépendante de recours contre les abus des forces de sécurité, conseil de la réserve militaire sous le Premier ministre et réforme de la DGA."
+  },
+  {
+   "ref": "etat-services-publics/effectifs",
+   "position": "Recruter 90 000 enseignants de 2027 à 2031 (18 000 par an, 3,5 Md€ en année pleine) et reconstituer les équipes de remplacement pour que chaque heure prévue soit assurée."
+  },
+  {
+   "ref": "etat-services-publics/remuneration",
+   "position": "Dégel du point d'indice, rattrapage salarial et revalorisation des grilles des enseignants ; objectifs de logement des agents de l'État et des hospitaliers à proximité de leur lieu d'exercice."
+  },
+  {
+   "ref": "etat-services-publics/nationalisations",
+   "position": "Entreprise ferroviaire publique unique, pôles publics (transport, médicament, numérique, défense), arrêt de l'ouverture à la concurrence, aéroports 100 % publics, EHPAD hors privatisation."
+  },
+  {
+   "ref": "etat-services-publics/decentralisation",
+   "position": "Doter les collectivités de 50 Md€ pour les services de proximité, planifier territorialement et redéployer les services de l'État."
+  },
+  {
+   "ref": "etat-services-publics/proximite",
+   "position": "Planifier territorialement, renforcer les collectivités et redéployer les services de l'État contre l'isolement, avec accessibilité physique et numérique."
+  },
+  {
+   "ref": "etat-services-publics/transparence",
+   "position": "Nouveaux pouvoirs aux citoyens et travailleurs, commissions et assemblées locales contrôlant l'argent public versé aux entreprises, comités d'usagers."
+  },
+  {
+   "ref": "etat-services-publics/souverainete-numerique",
+   "position": "Pôle public du numérique fondé sur le logiciel libre et le contrôle démocratique de l'IA."
+  },
+  {
+   "ref": "etat-services-publics/investissement-services",
+   "position": "50 Md€ pour les collectivités, développement massif des services publics financé à hauteur des besoins, moyens humains pour la Sécurité sociale, fonds européen des services publics, sans financer la défense au détriment des services publics."
+  },
+  {
+   "ref": "etat-services-publics/statut-contractuels",
+   "position": "Renforcer le statut de la fonction publique."
+  },
+  {
+   "ref": "etat-services-publics/outre-mer-international",
+   "position": "Faire de la construction des États (état-civil, cadastre, services fiscaux et douaniers) la première priorité de l'aide, et créer un fonds européen des services publics."
+  },
+  {
+   "ref": "etat-services-publics/nouveaux-services",
+   "position": "Services publics unifié de la protection de l'enfance, de la vie autonome, du logement, de la petite enfance gratuit, du vélo, et de la prévention et de la tranquillité."
+  },
+  {
+   "ref": "etat-services-publics/accessibilite",
+   "position": "Abroger l'ordonnance de 2014 et en finir avec les reports des obligations d'accessibilité."
+  }
+ ]
+}
