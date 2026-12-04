@@ -2,7 +2,7 @@
 
 ## Analyses et données produites : CC BY 4.0
 
-Les fichiers de `mesures/`, `comparaison/`, `verification/`, `candidats/`, `site/` et `docs/`, ainsi que `README.md`, `AGENTS.md` et `candidats.csv`, sont mis à disposition sous la licence Creative Commons Attribution 4.0 International (CC BY 4.0) : https://creativecommons.org/licenses/by/4.0/legalcode.fr
+Les fichiers de `mesures/`, `comparaison/`, `verification/`, `candidats/` et `docs/`, le site public qui en est tiré, ainsi que `README.md`, `AGENTS.md` et `candidats.csv`, sont mis à disposition sous la licence Creative Commons Attribution 4.0 International (CC BY 4.0) : https://creativecommons.org/licenses/by/4.0/legalcode.fr
 
 Vous pouvez les copier, les redistribuer, les transformer et les utiliser à toutes fins, y compris commerciales, à condition de citer la source (« Présidentielle 2027 : les programmes au crible, https://github.com/jdsalomon/presidentielle-2027 ») et d'indiquer si des modifications ont été faites.
 

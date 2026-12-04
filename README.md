@@ -49,7 +49,7 @@ Ouvrir une [issue](https://github.com/jdsalomon/presidentielle-2027/issues) avec
 
 ## Licence
 
-- **Analyses et données produites** (`mesures/`, `comparaison/`, `verification/`, `candidats/`, `site/`, `docs/`) : [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr). Réutilisation libre, en citant la source.
+- **Analyses et données produites** (`mesures/`, `comparaison/`, `verification/`, `candidats/`, `docs/`, et le site public) : [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr). Réutilisation libre, en citant la source.
 - **Code** (`outils/`) : licence MIT.
 - **Textes des programmes** (`programmes/`, `corpus/`) : ils appartiennent à leurs auteurs. Le dépôt n'en garde que le texte extrait, pour l'analyse et la citation ; il ne les place pas sous licence ouverte. Les originaux (PDF, pages web) se retéléchargent avec `outils/telecharger.sh`.
 

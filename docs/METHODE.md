@@ -70,7 +70,7 @@ verification/
   faits/                    confrontation à la réalité : README.md (bilan), <bloc>/<candidat>.md, CONSIGNES.md
   chiffrage/                ce que les programmes ne chiffrent pas : estimations sourcées et budget complété par candidat
 candidats/                  une fiche par candidat, tableau d'ensemble (README.md) et index.json pour les agents (outils/fiches.py)
-site/                       page web (index.html + data/*.json), publiée sur https://claude.ai/artifact/QTsPhXPMCZP4bq6XAEzoeL
+site/                       site public généré par outils/publier_site.py (non suivi par git)
 outils/
   manifest.tsv              liste de tout ce qui est téléchargé (dossier, nom, type, URL)
   telecharger.sh            télécharge ce qui manque dans le manifeste
@@ -90,7 +90,8 @@ outils/
   sources.py                niveau de preuve d'une source (officielle, institut, presse) d'après son URL
   chiffrer_manques.py       chiffre avec des sources les mesures non chiffrées ; budget complété par candidat
   valider_chiffrage.py      vérifie ces estimations (montants, méthode, sources officielles ou d'institut)
-  exporter_site.py          exporte les données pour la page web (site/data/)
+  publier_site.py           génère le site public (site/) : une page par thème, question, candidat et candidat x thème, plus l'index de recherche
+  gabarit_site/             feuille de style et script du site (recherche, choix des candidats comparés)
   fiches.py                 fiches par candidat, tableau d'ensemble et index.json (candidats/), sans agent
 ```
 
@@ -191,9 +192,9 @@ Le rendu met côte à côte, pour chaque candidat, le budget annoncé et ce qui 
 
 Les précédents trouvés pour un sujet sont proposés aux autres candidats sur le même sujet. La file part de celle des faits, complétée des couples candidat x thème qui ont des positions dans la comparaison sans élément à vérifier (même calcul de priorité) : toutes les positions de la comparaison sont donc couvertes. Rendu : `verification/faisabilite/<bloc>/<candidat>.md`, `README.md`, `bilan.csv`.
 
-## Page web
+## Site public
 
-Après chaque étape : `python3 -I outils/exporter_site.py`, puis republier `site/index.html` avec ses fichiers `data/*.json`. Le lien reste le même.
+`python3 -I outils/publier_site.py` régénère tout le site dans `site/` à partir des fichiers du dépôt, sans agent (quelques secondes). Chaque thème, question, candidat et couple candidat x thème a sa page, lisible sans JavaScript ; le script ajoute la recherche (index `site/data/recherche.json`) et le choix des candidats comparés. Aucune ressource tierce : polices du système, ni cookie ni mesure d'audience. Déploiement sur Cloudflare Pages : `npx wrangler pages deploy site --project-name presidentielle-2027`.
 
 ## Points à surveiller
 
