@@ -10,6 +10,10 @@ Ce dépôt documente les programmes des candidats à la présidentielle françai
 4. **Ne pas surinterpréter les absences.** Un candidat dans `sans_mesure` d'un sujet n'a rien publié dessus, ce qui ne veut pas dire qu'il s'y oppose. Vérifier le statut de son programme (`statut_programme` : COMPLET, PARTIEL, ANCIEN, AUCUN) et la couverture des vérifications ([candidats/README.md](candidats/README.md)) avant de comparer.
 5. **Ignorer les dossiers `_travail/`** : ce sont les sorties intermédiaires des agents, avec des chemins locaux. Les fichiers finaux sont à côté.
 
+## Site
+
+Le site https://presidentielle-2027-7vp.pages.dev présente les mêmes données en pages HTML lisibles sans JavaScript : `/t/<thème>/` (tableau questions × candidats), `/s/<thème>/<slug>/` (une question, réponses groupées, mesures, coûts, faisabilité), `/c/<dossier>/` (un candidat), `/c/<dossier>/<thème>/` (ses positions, vérifications, coûts et mesures du thème ; ancres `#<id de mesure>` et `#v-<ref>`). Liste complète : `/sitemap.xml`. Pour des calculs, préférer les fichiers du dépôt.
+
 ## Trouver
 
 | Question | Fichier |

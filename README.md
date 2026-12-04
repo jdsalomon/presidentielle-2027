@@ -2,6 +2,8 @@
 
 Les programmes de tous les candidats à l'élection présidentielle française de 2027, découpés en mesures, comparés question par question, puis examinés : ce qu'ils affirment est-il vrai, combien coûte ce qu'ils ne chiffrent pas, est-ce faisable en droit et en politique, qui l'a déjà fait ailleurs et avec quel résultat.
 
+**Site : https://presidentielle-2027-7vp.pages.dev** (recherche, tableaux de comparaison par thème, une page par question et par candidat).
+
 Le dépôt sert de référence à toute personne ou tout agent qui veut se renseigner. Chaque élément renvoie au document du candidat (fichier et page) et, pour les vérifications, aux sources consultées (adresse et extrait recopié).
 
 **État au 4 décembre 2026** : 41 personnes suivies, dont 36 ont publié quelque chose.
@@ -30,6 +32,7 @@ L'ordre de priorité suit les sondages et les sujets qui comptent le plus pour l
 | Lire le programme lui-même | `corpus/<bloc>/<candidat>/` (texte, avec marqueurs de page et adresse de l'original) |
 | Toutes les données d'un coup | [mesures/toutes-les-mesures.csv](mesures/toutes-les-mesures.csv), [comparaison/positions.csv](comparaison/positions.csv), [candidats/index.json](candidats/index.json) |
 | Interroger le dépôt avec un agent | [AGENTS.md](AGENTS.md) |
+| Régénérer et publier le site | `python3 -I outils/publier_site.py`, puis `npx wrangler pages deploy site --project-name presidentielle-2027` |
 | Comprendre comment c'est fait | [docs/METHODE.md](docs/METHODE.md) et les `CONSIGNES.md` de chaque étape |
 
 Les blocs (`1-extreme-gauche`, `2-gauche`, `3-centre`, `4-droite`, `5-extreme-droite`, `6-divers`) suivent le classement de franceinfo. Le nom de dossier d'un candidat est `<nom>-<parti>`, par exemple `glucksmann-place-publique-ps`.

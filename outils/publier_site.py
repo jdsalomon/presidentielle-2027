@@ -5,7 +5,7 @@ recherche et les agents ; le JavaScript (outils/gabarit_site/app.js) ajoute la r
 Aucune ressource tierce : polices du système, ni cookie ni mesure d'audience.
 
 Sortie : site/ (effacé puis régénéré entièrement, non suivi par git).
-Usage : python3 -I outils/publier_site.py [--base https://adresse-du-site]
+Usage : python3 -I outils/publier_site.py --base https://presidentielle-2027-7vp.pages.dev
 Déploiement (Cloudflare Pages) : npx wrangler pages deploy site --project-name presidentielle-2027
 """
 import collections, csv, datetime, glob, hashlib, html, json, os, re, shutil, sys
@@ -470,7 +470,9 @@ for d in ORDRE:
         cout_html += (f"<p>Sur {pluriel(int(rv['a_incidence_budgetaire']), 'mesure')} qui pèsent sur le budget, "
                       f"{nb(int(rv['non_chiffrees']))} ne sont pas chiffrées dans le programme.</p>")
     if bc and bc.get("creuse_bas") not in (None, ""):
-        cout_html += (f"<p>Estimées par le dépôt ({nb(int(bc['mesures_chiffrees']))} sur {nb(int(bc['mesures_non_chiffrees_total']))}), elles "
+        part = int(bc.get("dont_partielles") or 0)
+        cout_html += (f"<p>Estimées par le dépôt ({nb(int(bc['mesures_chiffrees']))} sur {nb(int(bc['mesures_non_chiffrees_total']))}"
+                      + (f", en comptant {pluriel(part, 'mesure chiffrée', 'mesures chiffrées')} en partie seulement" if part else "") + "), elles "
                       f"<strong>creusent le déficit de {nb(float(bc['creuse_bas']))} à {nb(float(bc['creuse_haut']))} Md€ par an</strong> "
                       f"et le réduisent de {nb(float(bc['comble_bas']))} à {nb(float(bc['comble_haut']))} Md€ par an.</p>")
     elif rv:
