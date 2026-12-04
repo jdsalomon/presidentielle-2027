@@ -202,6 +202,37 @@ details[open] > summary { margin-bottom: .5rem }
 :target { scroll-margin-top: 1rem; animation: repere 2.4s ease-out }
 @keyframes repere { from { background: var(--trait) } to { background: transparent } }
 
+/* Poser une question (/assistant/) */
+.cle { margin: 1.5rem 0; padding: .9rem 1.1rem; border: 1px solid var(--filet); border-radius: 10px; max-width: 46rem }
+.cle summary { cursor: pointer; font-weight: 600 }
+.cle ul { padding-left: 1.1rem; margin: .6rem 0 0 }
+.cle li { margin: .3rem 0 }
+.ligne-cle { display: flex; flex-wrap: wrap; gap: .5rem; align-items: end; margin-top: .8rem }
+.ligne-cle label { flex-basis: 100%; font-size: .95rem; color: var(--gris) }
+.ligne-cle input { flex: 1 1 18rem; font: inherit; padding: .55rem .8rem; border: 1px solid var(--gris); border-radius: 8px; background: var(--papier); color: var(--encre) }
+.page-assistant button:not(.lien) { font: inherit; font-size: .95rem; padding: .55rem 1.1rem; border-radius: 8px; border: 2px solid var(--encre); background: var(--encre); color: var(--papier); cursor: pointer }
+.page-assistant button:not(.lien):disabled { opacity: .45; cursor: wait }
+#arreter { background: none !important; color: var(--encre) !important }
+button.lien { font: inherit; background: none; border: 0; padding: 0; color: inherit; text-decoration: underline; text-underline-offset: .18em; cursor: pointer }
+.conversation { max-width: 46rem; margin-top: 1rem }
+.demande textarea { display: block; width: 100%; font: inherit; font-size: 1.1rem; padding: .8rem 1rem; border: 2px solid var(--encre); border-radius: 10px; background: var(--papier); color: var(--encre); resize: vertical }
+.demande textarea:focus-visible, .ligne-cle input:focus-visible { outline: none; box-shadow: 0 0 0 4px var(--surligneur) }
+.demande .actions { display: flex; gap: .8rem; align-items: center; margin-top: .6rem }
+.page-assistant .exemples button { display: block; margin: .35rem 0; text-align: left; font-size: .95rem }
+.tour { padding: 1rem 0; border-bottom: 1px solid var(--filet) }
+.tour.moi p { margin: 0; font-weight: 600 }
+.tour.moi p::before { content: ""; display: inline-block; width: .55rem; height: .55rem; margin-right: .5rem; background: var(--surligneur); border-radius: 2px }
+.tour.claude .texte > div > :first-child { margin-top: 0 }
+.tour.claude table { font-size: .95rem }
+.etapes { font-size: .875rem; color: var(--gris); margin: 0 0 .6rem }
+.etapes:empty { display: none }
+.etape + .etape::before { content: ", " }
+.etape.echec { text-decoration: line-through }
+.conso:empty { display: none }
+.page-assistant main > section { max-width: 46rem }
+.page-assistant code { overflow-wrap: anywhere }
+.adresse code { font-size: 1.1rem; padding: .35rem .6rem; background: var(--fond); border-radius: 6px; user-select: all }
+
 @media (max-width: 40rem) {
   body { font-size: 1rem }
   .cherche-mini { margin-left: 0; width: 100% }

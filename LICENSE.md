@@ -14,7 +14,7 @@ Les fichiers de `programmes/` et `corpus/` sont le texte extrait des documents p
 
 ## Code : MIT
 
-Les fichiers de `outils/` sont sous licence MIT.
+Les fichiers de `outils/` sont sous licence MIT, sauf `outils/gabarit_site/vendor/anthropic-sdk.js`, copie de la bibliothèque `@anthropic-ai/sdk` d'Anthropic sous licence Apache 2.0 (texte : `outils/gabarit_site/vendor/anthropic-sdk.LICENSE`).
 
 ```
 MIT License

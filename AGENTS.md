@@ -14,6 +14,11 @@ Ce dépôt documente les programmes des candidats à la présidentielle françai
 
 Le site https://presidentielle-2027-7vp.pages.dev présente les mêmes données en pages HTML lisibles sans JavaScript : `/t/<thème>/` (tableau questions × candidats), `/s/<thème>/<slug>/` (une question, réponses groupées, mesures, coûts, faisabilité), `/c/<dossier>/` (un candidat), `/c/<dossier>/<thème>/` (ses positions, vérifications, coûts et mesures du thème ; ancres `#<id de mesure>` et `#v-<ref>`). Liste complète : `/sitemap.xml`. Pour des calculs, préférer les fichiers du dépôt.
 
+Sans cloner le dépôt :
+- **Serveur MCP** `https://presidentielle-2027-7vp.pages.dev/mcp` (HTTP « streamable », sans état ni authentification, lecture seule). Outils : `search` (candidats, thèmes, questions), `get_question` (réponses de chaque candidat ; `details=true` pour citations, coûts, faisabilité et sources), `get_theme`, `get_candidate`, `get_candidate_theme` (`positions`, `verifications` ou `mesures`), `search_measures`, `get_measure`, `get_overview`. Les candidats et thèmes se désignent par identifiant ou par nom (« Le Pen », « retraite »).
+- **API JSON** `https://presidentielle-2027-7vp.pages.dev/api/index.json`, décrite par `https://presidentielle-2027-7vp.pages.dev/api/openapi.json` : `/api/recherche?q=`, `/api/questions/<thème>/<slug>.json` (`?candidats=a,b`, `?court=1`), `/api/themes/<thème>.json`, `/api/candidats/<id>.json`, `/api/candidats/<id>/<thème>/<positions|verifications|mesures>.json`, `/api/mesures?q=&candidat=&theme=`, `/api/mesures/<id>`. CORS ouvert. Une réponse trop longue est découpée : reprendre à `pagination.suivant` avec `?debut=` (ou `offset` côté MCP).
+- **`https://presidentielle-2027-7vp.pages.dev/llms.txt`** : résumé du site, des thèmes et des candidats.
+
 ## Trouver
 
 | Question | Fichier |

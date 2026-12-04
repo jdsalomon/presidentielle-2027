@@ -194,7 +194,13 @@ Les précédents trouvés pour un sujet sont proposés aux autres candidats sur 
 
 ## Site public
 
-`python3 -I outils/publier_site.py` régénère tout le site dans `site/` à partir des fichiers du dépôt, sans agent (quelques secondes). Chaque thème, question, candidat et couple candidat x thème a sa page, lisible sans JavaScript ; le script ajoute la recherche (index `site/data/recherche.json`) et le choix des candidats comparés. Aucune ressource tierce : polices du système, ni cookie ni mesure d'audience. Déploiement sur Cloudflare Pages : `npx wrangler pages deploy site --project-name presidentielle-2027`.
+`python3 -I outils/publier_site.py` régénère tout le site dans `site/` à partir des fichiers du dépôt, sans agent (quelques secondes). Chaque thème, question, candidat et couple candidat x thème a sa page, lisible sans JavaScript ; le script ajoute la recherche (index `site/data/recherche.json`) et le choix des candidats comparés. Aucune ressource tierce : polices du système, ni cookie ni mesure d'audience. Déploiement sur Cloudflare Pages : `npx wrangler pages deploy site --project-name presidentielle-2027`, lancé hors du dépôt (wrangler écrit ses fichiers de travail dans le dossier courant).
+
+Le générateur écrit aussi :
+- `site/api/` : les données en JSON (une question, un thème, un candidat, un candidat x thème en trois sections), `openapi.json`, et deux index pour la recherche côté serveur (`index-recherche.json`, `mesures-liste.json`) ;
+- `site/_worker.js` (copie de `outils/gabarit_site/_worker.js`) : la seule partie dynamique, appelée pour `/mcp` et `/api/*` d'après `_routes.json`. Elle sert le serveur MCP (HTTP « streamable », sans état, réponses JSON), la recherche, les noms approchés de candidats et de thèmes, et découpe les réponses longues (80 000 caractères pour l'API, 40 000 pour un outil MCP). Elle lit les fichiers JSON publiés, sans stockage ni clé ;
+- `site/assistant/` et `assistant.js` : la page « Poser une question ». Le navigateur appelle l'API d'Anthropic avec la clé du visiteur, gardée dans le `sessionStorage` de l'onglet, et Claude (Opus 5.5, réflexion adaptative, effort moyen) lit les données par le serveur MCP du site (connecteur MCP de l'API). La bibliothèque d'Anthropic (`@anthropic-ai/sdk`, Apache 2.0) est copiée dans `outils/gabarit_site/vendor/`, regroupée avec esbuild (commande en tête du fichier) ;
+- `site/llms.txt` et `site/confidentialite/`.
 
 ## Points à surveiller
 

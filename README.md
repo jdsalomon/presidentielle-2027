@@ -4,6 +4,8 @@ Les programmes de tous les candidats à l'élection présidentielle française d
 
 **Site : https://presidentielle-2027-7vp.pages.dev** (recherche, tableaux de comparaison par thème, une page par question et par candidat).
 
+**Avec une IA** : le site est aussi un serveur MCP, `https://presidentielle-2027-7vp.pages.dev/mcp` (sans clé). Ajouté à Claude (Paramètres, Connecteurs) ou à ChatGPT (connecteurs, mode développeur), il permet de poser ses questions à l'assistant, qui répond avec ces données et leurs liens. On peut aussi [poser une question sur le site](https://presidentielle-2027-7vp.pages.dev/assistant/) avec sa propre clé d'API Anthropic, ou interroger l'[API JSON](https://presidentielle-2027-7vp.pages.dev/api/index.json) ([OpenAPI](https://presidentielle-2027-7vp.pages.dev/api/openapi.json), [llms.txt](https://presidentielle-2027-7vp.pages.dev/llms.txt)).
+
 Le dépôt sert de référence à toute personne ou tout agent qui veut se renseigner. Chaque élément renvoie au document du candidat (fichier et page) et, pour les vérifications, aux sources consultées (adresse et extrait recopié).
 
 **État au 4 décembre 2026** : 41 personnes suivies, dont 36 ont publié quelque chose.
@@ -31,8 +33,9 @@ L'ordre de priorité suit les sondages et les sujets qui comptent le plus pour l
 | Si c'est faisable, et ce qu'ont donné les précédents à l'étranger | `verification/faisabilite/<bloc>/<candidat>.md` |
 | Lire le programme lui-même | `corpus/<bloc>/<candidat>/` (texte, avec marqueurs de page et adresse de l'original) |
 | Toutes les données d'un coup | [mesures/toutes-les-mesures.csv](mesures/toutes-les-mesures.csv), [comparaison/positions.csv](comparaison/positions.csv), [candidats/index.json](candidats/index.json) |
-| Interroger le dépôt avec un agent | [AGENTS.md](AGENTS.md) |
-| Régénérer et publier le site | `python3 -I outils/publier_site.py`, puis `npx wrangler pages deploy site --project-name presidentielle-2027` |
+| Interroger le dépôt avec un agent | [AGENTS.md](AGENTS.md) ; sans cloner : le serveur MCP `https://presidentielle-2027-7vp.pages.dev/mcp` ou l'API `https://presidentielle-2027-7vp.pages.dev/api/` |
+| Publier un GPT personnalisé qui lit ces données | [docs/GPT.md](docs/GPT.md) |
+| Régénérer et publier le site (pages, API, serveur MCP) | `python3 -I outils/publier_site.py --base https://presidentielle-2027-7vp.pages.dev`, puis `npx wrangler pages deploy site --project-name presidentielle-2027` |
 | Comprendre comment c'est fait | [docs/METHODE.md](docs/METHODE.md) et les `CONSIGNES.md` de chaque étape |
 
 Les blocs (`1-extreme-gauche`, `2-gauche`, `3-centre`, `4-droite`, `5-extreme-droite`, `6-divers`) suivent le classement de franceinfo. Le nom de dossier d'un candidat est `<nom>-<parti>`, par exemple `glucksmann-place-publique-ps`.
@@ -53,7 +56,7 @@ Ouvrir une [issue](https://github.com/jdsalomon/presidentielle-2027/issues) avec
 ## Licence
 
 - **Analyses et données produites** (`mesures/`, `comparaison/`, `verification/`, `candidats/`, `docs/`, et le site public) : [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr). Réutilisation libre, en citant la source.
-- **Code** (`outils/`) : licence MIT.
+- **Code** (`outils/`) : licence MIT, sauf la bibliothèque d'Anthropic copiée dans `outils/gabarit_site/vendor/` (Apache 2.0).
 - **Textes des programmes** (`programmes/`, `corpus/`) : ils appartiennent à leurs auteurs. Le dépôt n'en garde que le texte extrait, pour l'analyse et la citation ; il ne les place pas sous licence ouverte. Les originaux (PDF, pages web) se retéléchargent avec `outils/telecharger.sh`.
 
 Détail : [LICENSE.md](LICENSE.md).

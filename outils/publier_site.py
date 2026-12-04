@@ -18,6 +18,7 @@ OUT = os.path.join(R, "site")
 GABARIT = os.path.join(R, "outils", "gabarit_site")
 DEPOT = "https://github.com/jdsalomon/presidentielle-2027"
 BASE = sys.argv[sys.argv.index("--base") + 1].rstrip("/") if "--base" in sys.argv else ""
+SITE = BASE or "https://presidentielle-2027-7vp.pages.dev"
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
 
 NOMS_THEMES = {
@@ -284,7 +285,7 @@ pages_ecrites = []
 shutil.rmtree(OUT, ignore_errors=True)
 os.makedirs(OUT)
 
-def ecrire(chemin, titre, corps, desc="", classe="", fil=None):
+def ecrire(chemin, titre, corps, desc="", classe="", fil=None, script=""):
     fil_html = ""
     if fil:
         fil_html = '<nav class="fil" aria-label="Fil d\'Ariane"><ol>' + "".join(
@@ -296,18 +297,18 @@ def ecrire(chemin, titre, corps, desc="", classe="", fil=None):
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(titre)}</title><meta name="description" content="{e(desc[:300])}">{canon}
 <meta name="color-scheme" content="light dark">
-<link rel="stylesheet" href="/style.css?v={V}"><script src="/app.js?v={V}" defer></script>
+<link rel="stylesheet" href="/style.css?v={V}"><script src="/app.js?v={V}" defer></script>{script}
 </head><body class="{classe}" data-top="{','.join(TOP)}">
 <a class="saut" href="#contenu">Aller au contenu</a>
 <header class="tete"><div class="cadre">
 <a class="nom-site" href="/">Programmes 2027</a>
-<nav class="menu" aria-label="Sections"><a href="/#themes">Thèmes</a><a href="/#candidats">Candidats</a><a href="/methode/">Méthode</a></nav>
+<nav class="menu" aria-label="Sections"><a href="/#themes">Thèmes</a><a href="/#candidats">Candidats</a><a href="/assistant/">Poser une question</a><a href="/methode/">Méthode</a></nav>
 <form class="cherche-mini" action="/" role="search"><label class="vh" for="q-mini">Chercher dans les programmes</label><input id="q-mini" name="q" type="search" placeholder="Chercher" autocomplete="off"></form>
 </div></header>
 <main id="contenu" class="cadre">{fil_html}{corps}</main>
 <footer class="pied"><div class="cadre">
 <p>Données au {AUJ}. Les analyses sont produites par des agents (Claude) avec recherche web, selon des consignes identiques pour tous les candidats, et citent leurs sources : vérifiez-les avant de reprendre un élément. Ce site n'est lié à aucun candidat ni parti.</p>
-<p><a href="/methode/">Méthode</a> <a href="{DEPOT}">Données et code sur GitHub</a> <a href="{DEPOT}/issues">Signaler une erreur</a> <a href="{DEPOT}/blob/main/LICENSE.md">Licence CC BY 4.0</a></p>
+<p><a href="/methode/">Méthode</a> <a href="/assistant/#api">API et serveur MCP</a> <a href="{DEPOT}">Données et code sur GitHub</a> <a href="{DEPOT}/issues">Signaler une erreur</a> <a href="/confidentialite/">Confidentialité</a> <a href="{DEPOT}/blob/main/LICENSE.md">Licence CC BY 4.0</a></p>
 </div></footer>
 </body></html>
 """
@@ -349,6 +350,7 @@ corps = f"""<section class="une">
 <form class="cherche" action="/" role="search"><label for="q">Chercher une mesure, une question ou un candidat</label>
 <input id="q" name="q" type="search" placeholder="Retraite à 60 ans, SMIC, nucléaire, Lisnard…" autocomplete="off" spellcheck="false"></form>
 <p class="exemples">Par exemple : {" ".join(f'<a href="/?q={e(q)}">{e(q)}</a>' for q in exemples)}</p>
+<p class="meta">Ou <a href="/assistant/">posez votre question à Claude ou à ChatGPT</a>, qui lisent ces données.</p>
 </section>
 <div id="resultats" aria-live="polite"></div>
 <section id="themes" class="bloc-accueil"><h2>Comparer par thème</h2>
@@ -623,6 +625,307 @@ corps = f"""<h1>Méthode</h1>
 ecrire("/methode/", "Méthode : Présidentielle 2027, les programmes au crible", corps,
        "Comment les programmes de la présidentielle 2027 sont découpés, comparés et vérifiés.", fil=[("Accueil", "/"), ("Méthode", None)])
 
+# ---------------------------------------------------------------- API publique (JSON statique)
+# Fichiers servis tels quels sous /api/ ; /api/recherche et /mcp sont calculés par _worker.js à partir de ces fichiers.
+DATE_ISO = datetime.date.today().isoformat()
+
+def ecrire_json(chemin, obj):
+    cible = os.path.join(OUT, chemin.lstrip("/"))
+    os.makedirs(os.path.dirname(cible), exist_ok=True)
+    json.dump(obj, open(cible, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    return os.path.getsize(cible)
+
+def a_q(sid): return f"/api/questions/{sid}.json"
+def a_t(t): return f"/api/themes/{t}.json"
+def a_c(d): return f"/api/candidats/{d}.json"
+def a_ct(d, t, sec): return f"/api/candidats/{d}/{t}/{sec}.json"
+
+def j_src(L, extrait=False):
+    out = []
+    for s in L or []:
+        x = {"titre": s.get("titre") or s.get("editeur") or "", "editeur": s.get("editeur") or "", "url": s.get("url"), "date": s.get("date") or None}
+        if extrait and s.get("extrait"):
+            x["extrait"] = s["extrait"]
+        out.append(x)
+    return out
+
+def j_faisa(x):
+    if not x:
+        return None
+    j, po = x["juridique"], x["politique"]
+    return {"juridique": {"verdict": j.get("verdict"), "voie": j.get("voie"), "explication": j.get("explication"), "sources": j_src(j.get("sources"))},
+            "politique": {"verdict": po.get("verdict"), "accords_necessaires": po.get("accords", []), "explication": po.get("explication"),
+                          "sources": j_src(po.get("sources"))},
+            "precedents": [{"pays": q.get("pays"), "periode": q.get("periode"), "mesure": q.get("mesure"), "resultat": q.get("resultat"),
+                            "sources": j_src(q.get("sources"))} for q in x.get("precedents") or []],
+            "precedents_bilan": x.get("precedents_bilan")}
+
+def j_est(x):
+    if not x:
+        return None
+    return {"resume": resume_estim(x), "sens": x.get("sens"), "montant_bas_md_eur_par_an": x.get("montant_bas"),
+            "montant_haut_md_eur_par_an": x.get("montant_haut"), "methode": x.get("methode"), "confiance": x.get("confiance"),
+            "horizon": x.get("horizon"), "deja_compte_avec": x.get("doublon_de"), "objectif_global": bool(x.get("objectif_global")),
+            "operation_financiere": bool(x.get("operation_financiere")), "calcul": x.get("calcul"), "hypotheses": x.get("hypotheses"),
+            "sources": j_src(x.get("sources_verification"))}
+
+def j_sources_mesure(m):
+    return [{"document": os.path.basename(s["fichier"]), "page": s.get("page"), "url": url_doc(s["fichier"], s.get("page"))}
+            for s in m.get("sources", [])[:3]]
+
+def j_mesure(mid, complet=True):
+    m = mes[mid]
+    x = {"id": mid, "intitule": m["intitule"], "citation": m.get("citation"), "sources": j_sources_mesure(m),
+         "document_anterieur_2027": m.get("document_statut") == "ancien", "url": SITE + u_mes(mid)}
+    if complet:
+        dr = drap.get(mid, {})
+        x.update({"theme": m["categorie"], "detail": m.get("detail"), "chiffres": m.get("chiffres", []), "echeance": m.get("echeance"),
+                  "incidence_budgetaire": dr.get("incidence"), "chiffrage_par_le_programme": dr.get("chiffrage"),
+                  "signalements": dr.get("drapeaux", []), "cout_estime": j_est(est.get(mid))})
+    else:
+        x["cout_estime"] = resume_estim(est[mid]) if mid in est else None
+    return x
+
+def j_cand_court(d):
+    c = cands[d]
+    return {"id": d, "nom": c["nom"], "parti": c["parti"], "sondage_pct": c["pct"]}
+
+AVERTISSEMENT = ("Les positions et mesures viennent des documents des candidats (citation et page). Les vérifications, coûts estimés et la "
+                 "faisabilité sont des analyses produites par des agents (Claude) avec recherche web, sourcées mais non relues par des journalistes. "
+                 "« sans_mesure » : le candidat n'a rien publié sur la question, ce qui ne veut pas dire qu'il s'y oppose.")
+tailles = []
+idx_api = {"titre": "Présidentielle 2027 : les programmes au crible", "site": SITE, "depot": DEPOT, "licence": "CC BY 4.0",
+           "donnees_au": DATE_ISO, "sondages_au": date_sondages, "avertissement": AVERTISSEMENT,
+           "candidats": [], "themes": [],
+           "adresses": {"recherche": "/api/recherche?q=", "mesures": "/api/mesures?q=&candidat=&theme=", "question": "/api/questions/{theme}/{slug}.json", "theme": "/api/themes/{theme}.json",
+                        "candidat": "/api/candidats/{candidat}.json",
+                        "candidat_theme": "/api/candidats/{candidat}/{theme}/{positions|verifications|mesures}.json",
+                        "mcp": "/mcp", "openapi": "/api/openapi.json"}}
+for d in ORDRE:
+    c = cands[d]
+    idx_api["candidats"].append({"id": d, "nom": c["nom"], "parti": c["parti"], "bloc": c["bloc"], "sondage_pct": c["pct"],
+                                 "statut_programme": c["statut"], "retire": c["retire"], "mesures": sum(len(v) for v in mes_par[d].values()),
+                                 "questions": len(pos_par[d]), "url": SITE + u_cand(d), "api": a_c(d)})
+for t, n, desc in THEMES:
+    if sujets_par.get(t):
+        idx_api["themes"].append({"id": t, "nom": n, "description": desc, "questions": len(sujets_par[t]), "url": SITE + u_theme(t), "api": a_t(t)})
+tailles.append(("/api/index.json", ecrire_json("/api/index.json", idx_api)))
+
+for t, nom_t, desc_t in THEMES:
+    S = sujets_par.get(t)
+    if not S:
+        continue
+    tailles.append((a_t(t), ecrire_json(a_t(t), {
+        "theme": t, "nom": nom_t, "description": desc_t, "url": SITE + u_theme(t), "donnees_au": DATE_ISO,
+        "candidats": [j_cand_court(d) for d in ORDRE if any(x["dossier"] == d for s in S for x in s["positions"])],
+        "questions": [{"id": s["id"], "question": s["question"], "url": SITE + u_sujet(s["id"]), "api": a_q(s["id"]),
+                       "reponses": {x["dossier"]: x["valeur"] for x in s["positions"]}} for s in S],
+        "note": "reponses : réponse courte de chaque candidat (clé = id du candidat) ; un candidat absent n'a rien publié sur la question."})))
+    ecrire_json(f"/api/themes/{t}/mesures-liste.json", [[m["id"], m["intitule"], d] for d in ORDRE for m in mes_par[d].get(t, [])])
+    for s in S:
+        groupes = collections.defaultdict(list)
+        for x in s["positions"]:
+            groupes[x["valeur"]].append(x)
+        ordre_g = sorted(groupes.items(), key=lambda kv: (-sum(cands[x["dossier"]]["pct"] or 0 for x in kv[1]), -len(kv[1]), kv[0]))
+        sans = sorted([par_nom[n] for n in s.get("sans_mesure", []) if n in par_nom and par_nom[n]["d"] in cands], key=rang)
+        tailles.append((a_q(s["id"]), ecrire_json(a_q(s["id"]), {
+            "id": s["id"], "theme": t, "theme_nom": nom_t, "question": s["question"], "description": s.get("description"),
+            "url": SITE + u_sujet(s["id"]), "donnees_au": DATE_ISO,
+            "reponses": [{"valeur": v, "candidats": [dict(j_cand_court(x["dossier"]), position=x["position"], document_anterieur_2027=bool(x.get("ancien")),
+                                                          url=SITE + u_sujet(s["id"]) + "#" + x["dossier"],
+                                                          mesures=[j_mesure(m, False) for m in x["mesures"] if m in mes],
+                                                          faisabilite=j_faisa(fz.get((x["dossier"], s["id"]))))
+                                                     for x in sorted(L, key=lambda x: rang(cands[x["dossier"]]))]} for v, L in ordre_g],
+            "sans_mesure": [{"id": x["d"], "nom": x["nom"]} for x in sans],
+            "avertissement": AVERTISSEMENT})))
+
+for d in ORDRE:
+    c = cands[d]
+    V_ = [v for L in verifs[d].values() for v in L]
+    F_ = [x for (dd, _), x in fz.items() if dd == d]
+    bc, rv = bil_chif.get(d), bil_releve.get(c["nom"])
+    themes_c = []
+    for t, nom_t, _ in THEMES:
+        M = mes_par[d].get(t, [])
+        P = sorted([(s, x) for s, x in pos_par[d] if s["theme"] == t], key=lambda sx: (-sx[0]["_poids"], sx[0]["question"]))
+        if not (M or P):
+            continue
+        VT = sorted(verifs[d].get(t, []), key=lambda v: (ORDRE_V.index(v["verdict"]) if v["verdict"] in ORDRE_V else 9, v["ref"]))
+        tete = {"candidat": j_cand_court(d), "theme": t, "theme_nom": nom_t, "url": SITE + u_ct(d, t), "donnees_au": DATE_ISO}
+        tailles.append((a_ct(d, t, "positions"), ecrire_json(a_ct(d, t, "positions"), dict(tete, positions=[
+            {"question_id": s["id"], "question": s["question"], "valeur": x["valeur"], "position": x["position"],
+             "document_anterieur_2027": bool(x.get("ancien")), "url": SITE + u_sujet(s["id"]) + "#" + d, "api_question": a_q(s["id"]),
+             "mesures": [m for m in x["mesures"] if m in mes], "faisabilite": j_faisa(fz.get((d, s["id"])))} for s, x in P]))))
+        tailles.append((a_ct(d, t, "verifications"), ecrire_json(a_ct(d, t, "verifications"), dict(tete, verifications=[
+            {"ref": v["ref"], "verdict": v["verdict"], "enonce": v["enonce"], "realite": v.get("realite"), "explication": v.get("explication"),
+             "calcul": v.get("calcul"), "source_citee_par_le_programme": v.get("source_candidat"),
+             "niveau_de_preuve": sources.preuve(v.get("sources_verification")), "sources": j_src(v.get("sources_verification"), True),
+             "url": SITE + u_ct(d, t) + "#v-" + v["ref"]} for v in VT],
+            incoherences=[{"type": x["type"], "explication": x["explication"], "refs": x.get("refs", [])} for x in incoh[d].get(t, [])]))))
+        tailles.append((a_ct(d, t, "mesures"), ecrire_json(a_ct(d, t, "mesures"), dict(tete, mesures=[j_mesure(m["id"]) for m in M]))))
+        themes_c.append({"id": t, "nom": nom_t, "mesures": len(M), "questions": len(P), "verifications": len(VT), "url": SITE + u_ct(d, t),
+                         "api": {k: a_ct(d, t, k) for k in ("positions", "verifications", "mesures")}})
+    ecrire_json(f"/api/candidats/{d}/mesures-liste.json", [[m["id"], m["intitule"], m["categorie"]] for L in mes_par[d].values() for m in L])
+    st_nom, st_def = STATUTS.get(c["statut"], (c["statut"], ""))
+    tailles.append((a_c(d), ecrire_json(a_c(d), {
+        "id": d, "nom": c["nom"], "parti": c["parti"], "bloc": c["bloc"], "declaration": c["declaration"], "retire": c["retire"],
+        "statut_programme": c["statut"], "statut_explication": st_def, "documents_resume": c["resume"],
+        "sondage": {"pct": c["pct"], "enquetes": c["enquetes"], "date": date_sondages, "source": "france-vote.fr (moyenne sur 120 jours)"},
+        "url": SITE + u_cand(d), "donnees_au": DATE_ISO,
+        "mesures": sum(len(L) for L in mes_par[d].values()), "questions": len(pos_par[d]),
+        "faits_verifies": dict(collections.Counter(v["verdict"] for v in V_), total=len(V_)),
+        "chiffrage": ({"mesures_a_incidence_budgetaire": int(rv["a_incidence_budgetaire"]), "non_chiffrees_par_le_programme": int(rv["non_chiffrees"])} if rv else {})
+                     | ({"estimees": int(bc["mesures_chiffrees"]), "a_estimer": int(bc["mesures_non_chiffrees_total"]),
+                         "creusent_le_deficit_md_eur_par_an": [float(bc["creuse_bas"]), float(bc["creuse_haut"])],
+                         "reduisent_le_deficit_md_eur_par_an": [float(bc["comble_bas"]), float(bc["comble_haut"])]}
+                        if bc and bc.get("creuse_bas") not in (None, "") else {}),
+        "budget_annonce": [a["affirmation"] for a in budget_annonce.get(d, [])[:8]],
+        "faisabilite": dict(collections.Counter(x["juridique"].get("verdict") for x in F_), positions_examinees=len(F_),
+                            majorite_suffit=sum(1 for x in F_ if x["politique"].get("verdict") == "majorite-suffit"),
+                            opposition_declaree=sum(1 for x in F_ if x["politique"].get("verdict") == "opposition-declaree"),
+                            avec_precedent=sum(1 for x in F_ if x.get("precedents"))),
+        "themes": themes_c,
+        "documents": [{"fichier": os.path.basename(r["chemin"]), "url": r["url"], "telecharge_le": r["date"]} for r in docs.get(d, [])],
+        "avertissement": AVERTISSEMENT})))
+
+# index de la recherche côté serveur (questions, candidats, thèmes ; les mesures se cherchent par candidat ou par thème)
+idx_srv = []
+for d in ORDRE:
+    c = cands[d]
+    idx_srv.append(["c", c["nom"], d, f"{c['parti']} {NOMS_BLOCS.get(c['bloc'], '')}", c["pct"] or 0])
+for t, n, desc in THEMES:
+    if sujets_par.get(t):
+        idx_srv.append(["t", n, t, f"{t} {desc}", 0])
+for s in sujets.values():
+    vals = " ; ".join(sorted({x["valeur"] for x in s["positions"]}))
+    idx_srv.append(["q", s["question"], s["id"], f"{TH[s['theme']][0]} | {s.get('description') or ''} | {vals}", s["_poids"] / 10])
+ecrire_json("/api/index-recherche.json", {"donnees_au": DATE_ISO, "site": SITE, "e": idx_srv})
+grands = sorted(tailles, key=lambda x: -x[1])[:3]
+print("API : " + ", ".join(f"{c} {t / 1e3:.0f} ko" for c, t in grands))
+
+# ---------------------------------------------------------------- assistant, MCP, API, llms.txt
+EXEMPLES_Q = ["Quel âge de départ à la retraite proposent les candidats en tête des sondages ?",
+              "Que proposent les candidats sur le nucléaire ?",
+              "Quelles mesures des candidats en tête seraient bloquées par la Constitution ?"]
+corps = f"""<h1>Poser une question</h1>
+<p class="chapo">Claude, l'assistant d'Anthropic, lit les données de ce site pour vous répondre, avec les liens vers les pages d'où viennent ses réponses. Il fonctionne avec votre propre clé d'API Anthropic.</p>
+<details id="zone-cle" class="cle" open><summary>Votre clé d'API Anthropic</summary>
+<form id="form-cle" class="ligne-cle"><label for="cle">Clé (elle commence par sk-ant-)</label>
+<input id="cle" type="password" autocomplete="off" spellcheck="false" placeholder="sk-ant-…"><button type="submit">Enregistrer pour cet onglet</button></form>
+<p class="meta"><span id="etat-cle"></span> <button type="button" id="oublier" class="lien" hidden>Oublier la clé</button></p>
+<ul class="meta">
+<li>La clé reste dans ce navigateur, le temps de l'onglet, et n'est envoyée qu'à api.anthropic.com. Ce site n'a pas de serveur qui la reçoive ; <a href="{DEPOT}/blob/main/outils/gabarit_site/assistant.js">son code est public</a>.</li>
+<li>Chaque question est facturée sur votre compte Anthropic, en général quelques centimes ; le coût estimé s'affiche sous chaque réponse.</li>
+<li>Par prudence, créez une clé réservée à cet usage, avec une limite de dépense, et supprimez-la ensuite. Ne collez jamais une clé sur un site en qui vous n'avez pas confiance.</li>
+<li>Pas de clé ? Elle se crée sur <a href="https://platform.claude.com/">platform.claude.com</a>. Sans clé, ajoutez ce site à votre propre assistant (Claude, ChatGPT…), <a href="#mcp">voir plus bas</a>.</li>
+</ul></details>
+<section class="conversation" aria-label="Conversation">
+<div id="fil"></div>
+<form id="form-question" class="demande"><label class="vh" for="question">Votre question</label>
+<textarea id="question" rows="3" placeholder="Votre question sur les programmes"></textarea>
+<div class="actions"><button type="submit" id="envoyer">Envoyer</button><button type="button" id="arreter" hidden>Arrêter</button><button type="button" id="recommencer" class="lien" hidden>Nouvelle conversation</button></div></form>
+<p class="exemples">Par exemple : {" ".join(f'<button type="button" class="lien" data-exemple>{e(q)}</button>' for q in EXEMPLES_Q)}</p>
+<noscript><p class="vide">Cette page a besoin de JavaScript. Les mêmes données se consultent sans lui depuis l'<a href="/">accueil</a>.</p></noscript>
+</section>
+<section id="mcp"><h2>Utiliser ces données depuis votre assistant</h2>
+<p>Ce site est aussi un serveur MCP : Claude, ChatGPT et les autres assistants qui savent l'utiliser y lisent les mêmes données pour répondre à vos questions, sans clé ni compte ici.</p>
+<p class="adresse"><code>{SITE}/mcp</code></p>
+<ul>
+<li><strong>Claude</strong> (claude.ai et applications) : Paramètres, Connecteurs, « Ajouter un connecteur personnalisé », puis collez l'adresse.</li>
+<li><strong>ChatGPT</strong> : dans les connecteurs (mode développeur), ajoutez un serveur MCP avec cette adresse, sans authentification.</li>
+<li><strong>Claude Code</strong> : <code>claude mcp add --transport http programmes-2027 {SITE}/mcp</code></li>
+<li>Tout autre client MCP en HTTP (« streamable HTTP »), sans authentification.</li>
+</ul>
+<p class="meta">Outils proposés : recherche, comparaison des candidats sur une question, questions d'un thème, fiche d'un candidat, ses positions, vérifications et mesures par thème, recherche et détail des mesures. Lecture seule.</p></section>
+<section id="api"><h2>API pour les développeurs</h2>
+<p>Les mêmes données en JSON, sans clé, ouvertes à tous les sites (CORS) :</p>
+<ul>
+<li><a href="/api/index.json">/api/index.json</a> : candidats, thèmes et adresses de l'API</li>
+<li><a href="/api/recherche?q=retraite">/api/recherche?q=retraite</a> : candidats, thèmes et questions</li>
+<li><a href="/api/questions/retraites/age-legal.json">/api/questions/retraites/age-legal.json</a> : une question, la réponse de chaque candidat</li>
+<li><code>/api/candidats/&lt;candidat&gt;.json</code> et <code>/api/candidats/&lt;candidat&gt;/&lt;thème&gt;/positions.json</code> (ou <code>verifications.json</code>, <code>mesures.json</code>)</li>
+<li><a href="/api/openapi.json">/api/openapi.json</a> : description OpenAPI ; <a href="/llms.txt">/llms.txt</a> : résumé pour les agents ; <a href="{DEPOT}">le dépôt GitHub</a> : toutes les données brutes</li>
+</ul>
+<p class="meta">Une réponse de plus de 90 ko est découpée : reprenez à <code>pagination.suivant</code> avec <code>?debut=</code>. Licence CC BY 4.0 : citez « Présidentielle 2027 : les programmes au crible ».</p></section>"""
+ecrire("/assistant/", "Poser une question : Présidentielle 2027", corps,
+       "Interroger les programmes de la présidentielle 2027 avec Claude (votre clé d'API), depuis votre assistant (serveur MCP) ou par l'API JSON.",
+       classe="page-assistant", fil=[("Accueil", "/"), ("Poser une question", None)],
+       script=f'<script type="module" src="/assistant.js?v={V}"></script>')
+
+ecrire("/confidentialite/", "Confidentialité : Présidentielle 2027", f"""<h1>Confidentialité</h1>
+<p>Ce site ne dépose aucun cookie, ne mesure pas l'audience et ne demande ni compte ni donnée personnelle.</p>
+<ul>
+<li><strong>Hébergement.</strong> Le site est servi par Cloudflare (Cloudflare Pages), qui traite les adresses IP et des journaux techniques pour acheminer les pages et protéger le service.</li>
+<li><strong>Recherche.</strong> Elle se fait dans votre navigateur : vos mots ne sont pas envoyés.</li>
+<li><strong>Poser une question.</strong> Votre clé d'API et vos questions partent directement de votre navigateur vers Anthropic (api.anthropic.com), selon les conditions de votre compte Anthropic. Ce site ne les reçoit pas. La clé reste dans le stockage de l'onglet et s'efface à sa fermeture.</li>
+<li><strong>Serveur MCP et API.</strong> Quand un assistant (Claude, ChatGPT…) ou un programme interroge ce site, il reçoit seulement les paramètres de la demande (mots cherchés, identifiants de candidat, de thème ou de question), jamais la conversation. Ces paramètres ne sont pas conservés, en dehors des journaux techniques de Cloudflare.</li>
+</ul>
+<p>Questions ou demandes : <a href="{DEPOT}/issues">ouvrir une issue sur GitHub</a>.</p>""",
+       "Ce que le site fait des données : ni cookie, ni mesure d'audience, ni compte.", fil=[("Accueil", "/"), ("Confidentialité", None)])
+
+# description OpenAPI (actions d'un GPT personnalisé, autres clients)
+def op(oid, resume, params, desc=""):
+    return {"get": {"operationId": oid, "summary": resume, "description": desc or resume, "parameters": params,
+                    "responses": {"200": {"description": "JSON", "content": {"application/json": {"schema": {"type": "object"}}}},
+                                  "404": {"description": "Inconnu", "content": {"application/json": {"schema": {"type": "object"}}}}}}}
+def pp(nom, desc, enum=None):
+    return {"name": nom, "in": "path", "required": True, "description": desc, "schema": {"type": "string", **({"enum": enum} if enum else {})}}
+def pq(nom, desc, typ="string", requis=False):
+    return {"name": nom, "in": "query", "required": requis, "description": desc, "schema": {"type": typ}}
+P_CANDIDATS = pq("candidats", "Limiter à ces candidats : identifiants ou noms séparés par des virgules (le-pen,melenchon)")
+P_DEBUT = pq("debut", "Reprendre une réponse découpée à pagination.suivant", "integer")
+openapi = {
+    "openapi": "3.1.0",
+    "info": {"title": "Présidentielle 2027 : les programmes au crible", "version": "1",
+             "description": "Programmes des candidats à la présidentielle française de 2027 : mesures citées avec leur page, comparaison question par question, "
+                            "vérification des affirmations, coût des mesures non chiffrées, faisabilité juridique et politique. Lecture seule, sans clé. "
+                            "Contenu en français. " + AVERTISSEMENT},
+    "servers": [{"url": SITE}],
+    "paths": {
+        "/api/index.json": op("apercu", "Candidats (identifiants, partis, sondages), thèmes et mode d'emploi", []),
+        "/api/recherche": op("chercher", "Chercher candidats, thèmes et questions comparées", [pq("q", "Mots en français, par exemple retraite, nucléaire, ISF", requis=True), pq("limite", "Nombre de résultats (15 par défaut, 50 au plus)", "integer")],
+                             "Recherche sans accents ni casse. Un résultat de type question a un identifiant <thème>/<question> à passer à comparerQuestion."),
+        "/api/questions/{theme}/{question}.json": op("comparerQuestion", "La réponse de chaque candidat à une question", [pp("theme", "Première partie de l'identifiant de question"), pp("question", "Seconde partie de l'identifiant de question"), P_CANDIDATS, pq("court", "1 pour la vue courte : positions, titres des mesures, verdicts de faisabilité, sans citations ni sources"), P_DEBUT],
+                                                    "Réponses regroupées, chacune avec la position du candidat, les mesures citées (citation, page) et la faisabilité quand elle a été examinée ; sans_mesure liste les candidats qui n'ont rien publié sur la question."),
+        "/api/themes/{theme}.json": op("questionsDuTheme", "Les questions d'un thème et la réponse courte de chaque candidat", [pp("theme", "Identifiant du thème", [t for t, _, _ in THEMES if sujets_par.get(t)]), P_CANDIDATS, P_DEBUT]),
+        "/api/candidats/{candidat}.json": op("ficheCandidat", "Fiche d'un candidat : programme, sondages, vérifications, coût, faisabilité, thèmes", [pp("candidat", "Identifiant (voir apercu) ou nom, par exemple le-pen")]),
+        "/api/candidats/{candidat}/{theme}/{section}.json": op("candidatTheme", "Positions, vérifications ou mesures d'un candidat sur un thème", [pp("candidat", "Identifiant ou nom"), pp("theme", "Identifiant du thème"), pp("section", "positions, verifications ou mesures", ["positions", "verifications", "mesures"]), P_DEBUT]),
+        "/api/mesures": op("chercherMesures", "Chercher les mesures d'un candidat ou d'un thème", [pq("q", "Mots en français"), pq("candidat", "Identifiant ou nom"), pq("theme", "Identifiant du thème"), pq("limite", "Nombre de résultats (25 par défaut)", "integer")],
+                           "Il faut un candidat ou un thème. Les identifiants de mesure renvoyés se passent à mesure."),
+        "/api/mesures/{id}": op("mesure", "Une mesure en détail : citation, page, chiffres, coût annoncé et coût estimé", [pp("id", "Identifiant de mesure, par exemple melenchon-lfi-026")]),
+    },
+}
+ecrire_json("/api/openapi.json", openapi)
+
+llms = [f"# Présidentielle 2027 : les programmes au crible", "",
+        f"> Les programmes des {len(cands)} candidats à l'élection présidentielle française de 2027, découpés en {nb(len(mes))} mesures citées avec leur page, "
+        f"comparés sur {nb(len(sujets))} questions, puis vérifiés : exactitude des affirmations, coût des mesures non chiffrées, faisabilité juridique et politique, précédents à l'étranger. Contenu en français, données au {AUJ}.", "",
+        AVERTISSEMENT, "",
+        "## Pour un agent", "",
+        f"- [Serveur MCP]({SITE}/mcp) : HTTP « streamable », sans authentification, lecture seule ; outils search, get_question, get_theme, get_candidate, get_candidate_theme, search_measures, get_measure, get_overview",
+        f"- [API JSON]({SITE}/api/index.json) : sans clé, CORS ouvert ; recherche : {SITE}/api/recherche?q=retraite",
+        f"- [Description OpenAPI]({SITE}/api/openapi.json)",
+        f"- [Mode d'emploi]({SITE}/assistant/) : MCP, API, et questions posées avec sa propre clé d'API Anthropic",
+        f"- [Dépôt GitHub]({DEPOT}) : toutes les données brutes (JSONL, CSV) ; [AGENTS.md]({DEPOT}/blob/main/AGENTS.md) décrit les fichiers et les identifiants", "",
+        "## Adresses des pages", "",
+        f"- {SITE}/t/<thème>/ : tableau d'un thème, une ligne par question, une colonne par candidat",
+        f"- {SITE}/s/<thème>/<question>/ : une question, la réponse de chaque candidat",
+        f"- {SITE}/c/<candidat>/ et {SITE}/c/<candidat>/<thème>/ : fiche d'un candidat, détail par thème (#<id de mesure>, #v-<ref> pour une vérification)",
+        f"- {SITE}/sitemap.xml : toutes les pages", "",
+        "## Thèmes", ""]
+llms += [f"- [{n}]({SITE}{u_theme(t)}) : {pluriel(len(sujets_par[t]), 'question')} ; {desc}" for t, n, desc in THEMES if sujets_par.get(t)]
+llms += ["", "## Candidats", "", f"Par moyenne des sondages (france-vote.fr, au {date_fr(date_sondages)}).", ""]
+llms += [f"- [{cands[d]['nom']}]({SITE}{u_cand(d)}) : {cands[d]['parti']}, {nb(cands[d]['pct'], 1) + ' %' if cands[d]['pct'] is not None else 'sans sondage'}, "
+         f"{STATUTS.get(cands[d]['statut'], (cands[d]['statut'],))[0].lower()}, identifiant {d}" + (" (retiré)" if cands[d]["retire"] else "") for d in ORDRE]
+llms += ["", "## Optional", "", f"- [Méthode]({SITE}/methode/)", f"- [Confidentialité]({SITE}/confidentialite/)", f"- [Licence CC BY 4.0]({DEPOT}/blob/main/LICENSE.md)", ""]
+open(os.path.join(OUT, "llms.txt"), "w", encoding="utf-8").write("\n".join(llms))
+
+# partie dynamique (Cloudflare Pages, mode avancé) et bibliothèque d'Anthropic pour la page /assistant/
+shutil.copy(os.path.join(GABARIT, "_worker.js"), os.path.join(OUT, "_worker.js"))
+json.dump({"version": 1, "include": ["/mcp", "/mcp/", "/api", "/api/*"], "exclude": []}, open(os.path.join(OUT, "_routes.json"), "w"))
+shutil.copytree(os.path.join(GABARIT, "vendor"), os.path.join(OUT, "vendor"))
+shutil.copy(os.path.join(GABARIT, "assistant.js"), os.path.join(OUT, "assistant.js"))
+
 # ---------------------------------------------------------------- recherche, fichiers fixes
 index = []
 for d in ORDRE:
@@ -655,13 +958,18 @@ open(os.path.join(OUT, "_headers"), "w", encoding="utf-8").write("""/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: interest-cohort=()
-  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://api.anthropic.com; base-uri 'none'; form-action 'self'; frame-ancestors 'none'
 /style.css
   Cache-Control: public, max-age=31536000, immutable
 /app.js
   Cache-Control: public, max-age=31536000, immutable
 /data/*
   Cache-Control: public, max-age=3600
+/vendor/*
+  Cache-Control: public, max-age=86400
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+  Access-Control-Allow-Origin: *
 """)
 open(os.path.join(OUT, "robots.txt"), "w", encoding="utf-8").write(
     "User-agent: *\nAllow: /\n" + (f"Sitemap: {BASE}/sitemap.xml\n" if BASE else ""))
