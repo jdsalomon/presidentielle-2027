@@ -1,0 +1,121 @@
+{
+ "unite": "glucksmann-place-publique-ps/territoires-ruralite",
+ "a_examiner": [
+  {
+   "ref": "territoires-ruralite/amenagement",
+   "position": "Mettre la nature au cœur des villes et villages, relocaliser l'activité sur les friches et inciter à la densification périurbaine."
+  },
+  {
+   "ref": "territoires-ruralite/echelons",
+   "position": "Porter une nouvelle loi de décentralisation et de clarification des compétences, après concertation avec élus et habitants."
+  },
+  {
+   "ref": "territoires-ruralite/finances",
+   "position": "Loi pluriannuelle des finances locales, moyens d'ingénierie, fléchage de l'octroi de mer et livret de souveraineté rémunéré à 2,5 % pour prêter aux collectivités à taux bas."
+  },
+  {
+   "ref": "territoires-ruralite/agri",
+   "position": "Faciliter l'accès au foncier, soutenir la transmission des exploitations et créer des Projets Bois Territoriaux."
+  },
+  {
+   "ref": "territoires-ruralite/soins",
+   "position": "Projet territorial de santé co-construit, et solutions locales : maisons et centres de santé, dispensaires, permanences mobiles, centres de petites urgences, sages-femmes."
+  },
+  {
+   "ref": "territoires-ruralite/securite",
+   "position": "Police municipale centrée sur proximité et prévention, et équipes mobiles de prévention avec médiation dans les quartiers."
+  },
+  {
+   "ref": "territoires-ruralite/sp",
+   "position": "Garantir à chaque citoyen l'accès aux services publics essentiels à proximité de chez lui."
+  },
+  {
+   "ref": "territoires-ruralite/industrie",
+   "position": "Relocaliser l'activité avec reconversion de centaines de milliers d'hectares de friches et soutien aux communes rurales."
+  },
+  {
+   "ref": "territoires-ruralite/entreprises",
+   "position": "Fonds régionaux pour entrer au capital d'entreprises clés, généralisation de Territoires zéro chômeur et comités locaux pour l'emploi."
+  },
+  {
+   "ref": "territoires-ruralite/asso",
+   "position": "Fonds national pérenne et pluriannuel pour l'éducation populaire et la vie associative, MJC, centres sociaux et tiers-lieux renforcés."
+  },
+  {
+   "ref": "territoires-ruralite/democratie",
+   "position": "Conventions citoyennes régionales et assemblées locales pour le climat, et élection des conseils communautaires au suffrage direct par liste paritaire."
+  },
+  {
+   "ref": "territoires-ruralite/ville",
+   "position": "Programme d'intervention rapide avec équipes mobiles et médiation sociale dans les quartiers prioritaires."
+  },
+  {
+   "ref": "territoires-ruralite/zan",
+   "position": "Défendre le ZAN en évaluant mieux les impacts, avec une approche démocratique, hors logique purement comptable."
+  },
+  {
+   "ref": "territoires-ruralite/sru",
+   "position": "Rehausser les objectifs nationaux annuels via des contrats territoriaux adaptés aux besoins et à la mixité."
+  },
+  {
+   "ref": "territoires-ruralite/logement",
+   "position": "Fonds national pour l'acquisition de foncier par les collectivités, densification périurbaine et lutte contre la vacance par accompagnement et préemption élargie."
+  },
+  {
+   "ref": "territoires-ruralite/climat",
+   "position": "Plan avec les collectivités garantissant la fraîcheur en été (ombrage, refuges, toitures fraîches, piscines gratuites), dès les cent premiers jours."
+  },
+  {
+   "ref": "territoires-ruralite/mobilite",
+   "position": "Service public de transport rural, tramways et bus, tarification solidaire, soutien à l'autopartage et 5 000 lignes de covoiturage d'ici 2035."
+  },
+  {
+   "ref": "territoires-ruralite/enr",
+   "position": "Plan d'investissement pluriannuel dans toutes les EnR, contrat avec les régions pour au moins doubler les capacités d'ici 2035, centrales villageoises et autoconsommation."
+  },
+  {
+   "ref": "territoires-ruralite/normes",
+   "position": "Nouveau contrat de souveraineté clarifiant les compétences entre échelons européen, national, régional et local, et nouvelle loi de décentralisation après concertation."
+  },
+  {
+   "ref": "territoires-ruralite/fiscalite",
+   "position": "Renforcer le pouvoir d'imposition des collectivités."
+  },
+  {
+   "ref": "territoires-ruralite/rail",
+   "position": "Plan Rail avec les régions : modernisation, trains légers ruraux, relance des TET et nouvelles liaisons."
+  },
+  {
+   "ref": "territoires-ruralite/commerce",
+   "position": "Interdire les nouvelles méga-surfaces, multiplier épiceries coopératives et soutenir le commerce de proximité rural."
+  },
+  {
+   "ref": "territoires-ruralite/culture",
+   "position": "PACT co-construit avec collectivités et acteurs culturels pour une présence culturelle de proximité, avec déconcentration du ministère."
+  },
+  {
+   "ref": "territoires-ruralite/justice",
+   "position": "Traiter localement délits mineurs (médiation, TIG, sanctions pédagogiques) et doubler les Maisons du droit et de la justice."
+  },
+  {
+   "ref": "territoires-ruralite/eau",
+   "position": "Tarification sociale via les collectivités, aides automatiques si la facture dépasse 3 % des revenus."
+  },
+  {
+   "ref": "territoires-ruralite/ecoles",
+   "position": "Freiner les fermetures d'écoles rurales et réévaluer les regroupements pour en mesurer l'impact."
+  },
+  {
+   "ref": "territoires-ruralite/social",
+   "position": "Copilotage renforcé État-départements avec objectifs territorialisés et contrôle indépendant des départements défaillants, avec aides ou sanctions."
+  },
+  {
+   "ref": "territoires-ruralite/intercom",
+   "position": "Élire les conseils communautaires au suffrage universel direct par scrutin de liste paritaire."
+  },
+  {
+   "ref": "territoires-ruralite/sup",
+   "position": "Aide nationale compensant les frais d'éloignement et formations délocalisées."
+  }
+ ]
+}

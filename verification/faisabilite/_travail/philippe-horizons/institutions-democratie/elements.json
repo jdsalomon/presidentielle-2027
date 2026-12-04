@@ -1,0 +1,29 @@
+{
+ "unite": "philippe-horizons/institutions-democratie",
+ "a_examiner": [
+  {
+   "ref": "institutions-democratie/constitution-droits",
+   "position": "Inscrit le développement agricole dans la Charte de l'environnement."
+  },
+  {
+   "ref": "institutions-democratie/justice-independance",
+   "position": "Abroge la loi Taubira de 2013 pour permettre au garde des Sceaux d'adresser des instructions individuelles écrites et versées au dossier."
+  },
+  {
+   "ref": "institutions-democratie/social-entreprise",
+   "position": "Confie la gestion des retraites aux partenaires sociaux une fois l'équilibre rétabli, avec une règle d'or d'équilibre."
+  },
+  {
+   "ref": "institutions-democratie/immigration-constitution",
+   "position": "Fait voter chaque année par le Parlement la liste des pays sûrs."
+  },
+  {
+   "ref": "institutions-democratie/medias-sondages",
+   "position": "Protège le débat démocratique contre la désinformation et les ingérences étrangères."
+  },
+  {
+   "ref": "institutions-democratie/regle-or",
+   "position": "Inscrit dans la Constitution une règle d'or budgétaire, adoptée par référendum dès le début du quinquennat."
+  }
+ ]
+}

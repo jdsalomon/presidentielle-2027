@@ -26,8 +26,12 @@
    "position": "Conditionne les aides à des contreparties écologiques et sociales avec remboursement en cas de non-respect, rend publiques les aides aux grandes entreprises et crée une commission d'enquête."
   },
   {
-   "ref": "entreprises-industrie/fiscalite-societes",
-   "position": "Réforme l'IS (barème progressif, fin de l'écart PME/grandes entreprises), taxe universelle sur les multinationales (5 Md€), taxe sur les superprofits (5 Md€), hausse de la taxation des rachats d'actions (2,5 Md€) et remplacement de la CVAE."
+   "ref": "entreprises-industrie/commande-publique",
+   "position": "Critères de localisation de l'activité, marchés publics réservés en partie aux productions locales, pactes de commande avec les filières, révision du code des marchés en faveur de l'ESS et critères d'accidents du travail."
+  },
+  {
+   "ref": "entreprises-industrie/industrie-defense",
+   "position": "Pôle public de l'armement et priorité aux « encapacitants » stratégiques (renseignement, communication, logistique)."
   },
   {
    "ref": "entreprises-industrie/cir-recherche",
@@ -42,28 +46,24 @@
    "position": "Notification obligatoire, contrôle y compris a posteriori, actions spécifiques étendues au numérique et à l'IA, dépôt de garantie à la Banque de France et poursuites pour atteinte au patrimoine industriel."
   },
   {
-   "ref": "entreprises-industrie/souverainete-numerique",
-   "position": "Contrôle public des infrastructures numériques, nationalisation des entreprises clés menacées, fonderie nationale de microprocesseurs, hébergement public des données, moratoire sur les data centers non souverains, actions spécifiques et filière quantique."
-  },
-  {
-   "ref": "entreprises-industrie/industrie-defense",
-   "position": "Pôle public de l'armement et priorité aux « encapacitants » stratégiques (renseignement, communication, logistique)."
+   "ref": "entreprises-industrie/fiscalite-societes",
+   "position": "Réforme l'IS (barème progressif, fin de l'écart PME/grandes entreprises), taxe universelle sur les multinationales (5 Md€), taxe sur les superprofits (5 Md€), hausse de la taxation des rachats d'actions (2,5 Md€) et remplacement de la CVAE."
   },
   {
    "ref": "entreprises-industrie/libre-echange",
    "position": "Moratoire sur les accords de libre-échange et la libre circulation des marchandises et capitaux, inventaire des accords, renégociation de l'OMC."
   },
   {
-   "ref": "entreprises-industrie/commande-publique",
-   "position": "Critères de localisation de l'activité, marchés publics réservés en partie aux productions locales, pactes de commande avec les filières, révision du code des marchés en faveur de l'ESS et critères d'accidents du travail."
-  },
-  {
-   "ref": "entreprises-industrie/gouvernance-salaries",
-   "position": "Veto suspensif du comité d'entreprise sur licenciements et cessions, un tiers au moins de représentants des salariés dans les instances des grandes entreprises, vote de défiance, délégué au travail réel."
+   "ref": "entreprises-industrie/souverainete-numerique",
+   "position": "Contrôle public des infrastructures numériques, nationalisation des entreprises clés menacées, fonderie nationale de microprocesseurs, hébergement public des données, moratoire sur les data centers non souverains, actions spécifiques et filière quantique."
   },
   {
    "ref": "entreprises-industrie/prix-energie-industrie",
    "position": "Rétablit des tarifs réglementés calculés sur les coûts de production pour particuliers, entreprises et collectivités, et des prix encadrés pour les entreprises."
+  },
+  {
+   "ref": "entreprises-industrie/gouvernance-salaries",
+   "position": "Veto suspensif du comité d'entreprise sur licenciements et cessions, un tiers au moins de représentants des salariés dans les instances des grandes entreprises, vote de défiance, délégué au travail réel."
   },
   {
    "ref": "entreprises-industrie/medicament",
@@ -82,10 +82,6 @@
    "position": "Rétablit la CVAE sur les plus grandes entreprises (3 Md€)."
   },
   {
-   "ref": "entreprises-industrie/filiere-automobile",
-   "position": "Planifie des voitures électriques légères et abordables, diffusées par la commande publique et le leasing social."
-  },
-  {
    "ref": "entreprises-industrie/filieres-agro-bois-textile",
    "position": "Filière textile autour du lin, reconstitution des capacités du bois près des massifs et relocalisation de la transformation du bois."
   },
@@ -98,12 +94,16 @@
    "position": "Crée un droit de préemption pour reprendre l'entreprise en coopérative et un droit de reprise préférentiel ; généralise l'ESS, favorise SCIC, Scop et CAE et donne priorité aux structures non lucratives sur certaines activités."
   },
   {
-   "ref": "entreprises-industrie/matieres-premieres",
-   "position": "Réserve stratégique nationale d'acier et de minerai et stratégie nationale de sobriété métal."
+   "ref": "entreprises-industrie/filiere-automobile",
+   "position": "Planifie des voitures électriques légères et abordables, diffusées par la commande publique et le leasing social."
   },
   {
    "ref": "entreprises-industrie/prix-marges",
    "position": "Plafonne les prix alimentaires par coefficients multiplicateurs, bloque les prix des produits de première nécessité et interdit la réduflation."
+  },
+  {
+   "ref": "entreprises-industrie/matieres-premieres",
+   "position": "Réserve stratégique nationale d'acier et de minerai et stratégie nationale de sobriété métal."
   },
   {
    "ref": "entreprises-industrie/transparence-controle",

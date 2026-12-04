@@ -1,0 +1,33 @@
+Les 4 positions sont examinées et écrites dans `verification/faisabilite/_travail/attal-renaissance/immigration/p01.jsonl`. La validation finale donne 0 erreur.
+
+| Position | Voie | Verdict juridique | Verdict politique |
+|---|---|---|---|
+| Quotas votés tous les deux ans et système à points | révision constitutionnelle | bloqué en l'état (2023-863 DC) | autres acteurs |
+| « Préférence travail » dans la Constitution | révision constitutionnelle | sous conditions | autres acteurs |
+| Durcissement du regroupement familial | loi | sous conditions | majorité suffit |
+| Refus des centres de retour | aucune | possible | majorité suffit |
+
+Points à vérifier avant publication :
+- **Textes européens non lus à la source :** les pages EUR-Lex revenaient vides. Le règlement « retour » 2026/2280 s'appuie sur Public Sénat et le Club des juristes. Le délai de deux ans de la directive sur le regroupement familial et l'arrêt M.A. c. Danemark s'appuient sur un blog universitaire.
+- **Affirmations sans source directe :** les limites tirées de l'accord franco-algérien de 1968 pour les quotas par nationalité, ainsi que la carte bleue européenne et la libre circulation, n'ont pas de source qui les établisse directement.
+- **Commission Mazeaud (2008) :** son avis est cité d'après un compte rendu de Maire-info, le rapport lui-même n'ayant pas pu être lu.
+- **Positions des acteurs :** je n'ai trouvé aucune position des partenaires sociaux sur ces quotas, ni d'opposition fiable et datée d'un acteur indispensable.
+- **Précédent canadien :** le validateur ne reconnaît pas `canada.ca` comme source officielle. J'ai ajouté une synthèse de recherche de l'IZA (2014), signalée dans le résultat comme portant sur les systèmes à points en général. Vous pourriez ajouter `canada.ca` à la liste dans `outils/sources.py`, que je n'ai pas modifié.
+- **Extraits :** ils viennent des restitutions de l'outil de lecture web, pas d'une copie directe des pages. Un contrôle par sondage est utile.
+
+Sources principales :
+- [Décision 2023-863 DC](https://www.conseil-constitutionnel.fr/decision/2024/2023863DC.htm)
+- [Décision 93-325 DC](https://www.conseil-constitutionnel.fr/decision/1993/93325DC.htm)
+- [Regroupement familial, Service-public](https://www.service-public.gouv.fr/particuliers/vosdroits/F11166?lang=fr)
+- [Évaluation d'Entrée express](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/reports-statistics/evaluations/eval-express-entry-economic-outcomes-system-management.html)
+- [IZA World of Labor](https://wol.iza.org/articles/using-a-point-system-for-selecting-immigrants)
+- [Quotas suisses 2026](https://www.sem.admin.ch/en/newnsb/7HwBjdg5HpBA)
+- [Revue britannique du revenu minimal familial](https://www.gov.uk/government/publications/family-visa-financial-requirements-review/family-visa-financial-requirements-review-accessible)
+- [Coûts de l'accord avec le Rwanda](https://www.gov.uk/government/publications/medp-with-rwanda-and-the-illegal-migration-act-associated-costs/breakdown-of-home-office-costs-associated-with-the-medp-with-rwanda-and-the-illegal-migration-act-2023)
+- [Centres de retour, Public Sénat](https://www.publicsenat.fr/actualites/politique/centres-de-migrants-a-letranger-expulsions-detention-que-contient-le-nouvel-accord-de-lue-sur-le-durcissement-de-sa-politique-migratoire)
+
+Les autres sources sont dans le fichier, avec leurs extraits.
+
+TERMINÉ 4 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/attal-renaissance/immigration: 4/4 positions examinées, 0 erreur(s)

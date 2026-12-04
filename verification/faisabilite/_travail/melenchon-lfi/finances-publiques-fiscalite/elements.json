@@ -26,6 +26,14 @@
    "position": "Augmenter de 10 % le point d'indice (17 Md€) avec compensation aux collectivités et interdire la sous-traitance aux cabinets de conseil privés."
   },
   {
+   "ref": "finances-publiques-fiscalite/ue",
+   "position": "Moratoire sur le semestre européen, suspension de la règle des 3 %, utilisation des leviers du Conseil (veto, contribution conditionnée, désobéissance), nouveaux traités et harmonisation fiscale et sociale par le haut."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/fortune",
+   "position": "ISF renforcé avec volet climatique, garantie d'impôt de 2 % sur le patrimoine des centimillionaires."
+  },
+  {
    "ref": "finances-publiques-fiscalite/successions",
    "position": "Droits accrus sur les plus hauts patrimoines avec héritage maximal de 12 M€ (20 Md€), exonération sous 150 000 €, plafond de 5 logements transmissibles par héritage."
   },
@@ -34,28 +42,20 @@
    "position": "Arrêter les subventions aux énergies fossiles, y compris à l'étranger."
   },
   {
-   "ref": "finances-publiques-fiscalite/ue",
-   "position": "Moratoire sur le semestre européen, suspension de la règle des 3 %, utilisation des leviers du Conseil (veto, contribution conditionnée, désobéissance), nouveaux traités et harmonisation fiscale et sociale par le haut."
-  },
-  {
-   "ref": "finances-publiques-fiscalite/banques",
-   "position": "Construire un pôle public bancaire (CDC, Bpifrance, Banque postale, SFIL), centraliser l'épargne réglementée jusqu'à 80 %, séparer banques d'affaires et de détail, contrôler les capitaux, plafonner les frais bancaires et créer un livret B."
-  },
-  {
    "ref": "finances-publiques-fiscalite/trajectoire",
    "position": "Loi de finances 2027 : plus de 100 Md€ de recettes fiscales sur les plus riches (106,4 Md€) pour plus de 80 Md€ de dépenses d'urgence, ajustement de 24,7 Md€ en 2027 et dette stabilisée en un quinquennat. Refuse les coupes dans les dépenses publiques et sociales."
   },
   {
-   "ref": "finances-publiques-fiscalite/fortune",
-   "position": "ISF renforcé avec volet climatique, garantie d'impôt de 2 % sur le patrimoine des centimillionaires."
-  },
-  {
-   "ref": "finances-publiques-fiscalite/fraude",
-   "position": "Reconstruire les effectifs de contrôle fiscal (2 Md€), exit tax renforcée, fin de la CJIP et du verrou de Bercy, effectifs financiers doublés, sanctions durcies pour les cols blancs."
+   "ref": "finances-publiques-fiscalite/ir",
+   "position": "Barème à 14 tranches (contre 5) au cours du mandat et fin des privilèges fiscaux."
   },
   {
    "ref": "finances-publiques-fiscalite/local",
    "position": "Rééquilibrer et indexer la DGF sur l'inflation, fonds de soutien communal, dotation d'équipement rurale, dotations tenant compte des inégalités."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/banques",
+   "position": "Construire un pôle public bancaire (CDC, Bpifrance, Banque postale, SFIL), centraliser l'épargne réglementée jusqu'à 80 %, séparer banques d'affaires et de détail, contrôler les capitaux, plafonner les frais bancaires et créer un livret B."
   },
   {
    "ref": "finances-publiques-fiscalite/invest",
@@ -66,16 +66,20 @@
    "position": "Raboter et supprimer les niches fiscales et sociales injustes (22 Md€ en 2027), fin des niches sur le kérosène, sur l'épargne investie à l'étranger, la capitalisation et le mécénat culturel."
   },
   {
-   "ref": "finances-publiques-fiscalite/ir",
-   "position": "Barème à 14 tranches (contre 5) au cours du mandat et fin des privilèges fiscaux."
+   "ref": "finances-publiques-fiscalite/fraude",
+   "position": "Reconstruire les effectifs de contrôle fiscal (2 Md€), exit tax renforcée, fin de la CJIP et du verrou de Bercy, effectifs financiers doublés, sanctions durcies pour les cols blancs."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/subventions",
+   "position": "Protéger et financer le secteur associatif (conventions pluriannuelles), financement universel et progressif de l'audiovisuel public, refonte des aides à la presse, taxes pour le sport amateur et la création."
   },
   {
    "ref": "finances-publiques-fiscalite/capital",
    "position": "Supprimer la flat tax (9 Md€), taxe sur les transactions financières (5 Md€), crypto-actifs (1 Md€), fin des avantages sur l'épargne à l'étranger et encadrement des LBO."
   },
   {
-   "ref": "finances-publiques-fiscalite/subventions",
-   "position": "Protéger et financer le secteur associatif (conventions pluriannuelles), financement universel et progressif de l'audiovisuel public, refonte des aides à la presse, taxes pour le sport amateur et la création."
+   "ref": "finances-publiques-fiscalite/agri",
+   "position": "Garantir des prix rémunérateurs par des prix planchers et créer une caisse de défaisance reprenant les dettes des exploitants convertis au 100 % bio."
   },
   {
    "ref": "finances-publiques-fiscalite/tva",
@@ -86,16 +90,8 @@
    "position": "Mettre fin aux niches fiscales sur le kérosène."
   },
   {
-   "ref": "finances-publiques-fiscalite/agri",
-   "position": "Garantir des prix rémunérateurs par des prix planchers et créer une caisse de défaisance reprenant les dettes des exploitants convertis au 100 % bio."
-  },
-  {
    "ref": "finances-publiques-fiscalite/defense",
    "position": "Rejeter le tribut de 5 % du PIB de dépenses de défense exigé par les États-Unis."
-  },
-  {
-   "ref": "finances-publiques-fiscalite/immo",
-   "position": "Taxe d'habitation progressive (80 % exonérés), taxe sur logements vacants, meublés touristiques limités à 60 jours et leur niche supprimée, taxe foncière progressive."
   },
   {
    "ref": "finances-publiques-fiscalite/sante",
@@ -106,12 +102,16 @@
    "position": "Créer une caisse de péréquation interentreprises financée par un barème progressif pour aider les TPE-PME en difficulté de trésorerie."
   },
   {
-   "ref": "finances-publiques-fiscalite/logement",
-   "position": "Rétablir les aides publiques pour les HLM, garantir qualité et entretien du parc social et éviter les hausses de loyers à la relocation."
+   "ref": "finances-publiques-fiscalite/immo",
+   "position": "Taxe d'habitation progressive (80 % exonérés), taxe sur logements vacants, meublés touristiques limités à 60 jours et leur niche supprimée, taxe foncière progressive."
   },
   {
    "ref": "finances-publiques-fiscalite/sud",
    "position": "Consacrer 0,7 % du RNB à l'aide au développement, appuyer la restructuration des dettes souveraines, annuler les dettes « odieuses » de pays africains et œuvrer à un règlement collectif des dettes dans le cadre de la résolution ONU de 2015."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/logement",
+   "position": "Rétablir les aides publiques pour les HLM, garantir qualité et entretien du parc social et éviter les hausses de loyers à la relocation."
   },
   {
    "ref": "finances-publiques-fiscalite/cir",
@@ -126,20 +126,20 @@
    "position": "Mettre fin au quotient conjugal, créer un crédit d'impôt par enfant pour toutes les familles et défiscaliser les pensions alimentaires."
   },
   {
-   "ref": "finances-publiques-fiscalite/bce",
-   "position": "BCE reprenant les rachats de dettes, gelant ou annulant la dette détenue, modification du statut avec découvert des États, circuit du Trésor modernisé, BCE sous contrôle démocratique."
-  },
-  {
    "ref": "finances-publiques-fiscalite/dette",
    "position": "Mettre fin aux titres de dette indexés sur l'inflation et réformer la Cades, qui prive la Sécurité sociale de 19 Md€ par an."
   },
   {
-   "ref": "finances-publiques-fiscalite/ecole-privee",
-   "position": "Conditionner toutes les subventions au privé, malus pour les établissements ségrégatifs, interdire les subventions facultatives des collectivités (abroger la loi Carle) et réserver la taxe d'apprentissage au public."
+   "ref": "finances-publiques-fiscalite/bce",
+   "position": "BCE reprenant les rachats de dettes, gelant ou annulant la dette détenue, modification du statut avec découvert des États, circuit du Trésor modernisé, BCE sous contrôle démocratique."
   },
   {
    "ref": "finances-publiques-fiscalite/autoroutes",
    "position": "Renationaliser les autoroutes en revenant sur les hausses de prix passées, ainsi que les aéroports stratégiques."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ecole-privee",
+   "position": "Conditionner toutes les subventions au privé, malus pour les établissements ségrégatifs, interdire les subventions facultatives des collectivités (abroger la loi Carle) et réserver la taxe d'apprentissage au public."
   }
  ]
 }

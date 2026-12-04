@@ -1,0 +1,29 @@
+Les six positions sur les institutions et la démocratie sont examinées, dans `p01.jsonl` à `p03.jsonl` du dossier `verification/faisabilite/_travail/philippe-horizons/institutions-democratie/`. La validation complète donne 0 erreur.
+
+| Position | Voie | Verdict juridique | Verdict politique |
+|---|---|---|---|
+| Agriculture dans la Charte de l'environnement | révision constitutionnelle | possible | autres acteurs |
+| Instructions individuelles au parquet | loi | sous conditions | majorité suffit |
+| Retraites confiées aux partenaires sociaux | loi | sous conditions | autres acteurs |
+| Liste des pays sûrs votée chaque année | loi | sous conditions | majorité suffit |
+| Désinformation et ingérences | sans objet | sans objet | sans objet |
+| Règle d'or par référendum | révision constitutionnelle | possible | autres acteurs |
+
+**Deux points à surveiller**
+- **Règle d'or :** fin novembre 2026, Emmanuel Macron a dit envisager de reprendre le texte de 2011, et un Congrès en janvier est évoqué. La fiche devra être mise à jour si cela avance.
+- **Instructions au parquet :** la Cour de justice de l'UE a admis en 2019 que le parquet français émette des mandats d'arrêt européens en relevant l'absence d'instructions individuelles. Les rétablir remettrait probablement cette compétence en cause.
+
+**Limites à relire avant publication**
+- **Sources secondaires :** faute d'accès aux textes officiels, certains points reposent sur la presse (AFP, Public Sénat, Reporterre) ou sur des reproductions, notamment l'arrêt européen de 2019 sur le parquet français.
+- **Extraits :** l'outil de lecture des pages résume souvent au lieu de recopier. Certains extraits sont très courts (par exemple « manifeste[ment] » ou « respectueux de la santé ») ou viennent de ces restitutions. Il faudrait les comparer aux pages d'origine.
+- **Raisonnements sans décision à l'appui :**
+  - la limite à ce que la loi peut déléguer aux partenaires sociaux ;
+  - le besoin éventuel d'une loi organique pour les retraites ;
+  - le caractère contesté du recours à l'article 11 pour réviser la Constitution, repris des consignes ;
+  - la remarque sur la suspension d'un pays entre deux votes annuels.
+- **Positions d'acteurs :** je n'ai trouvé aucune réaction aux propositions précises sur la Charte, le parquet, les retraites ou les pays sûrs. Aucune position de LFI sur la règle d'or non plus.
+- **Précédents :** certains précédents « déjà trouvés » de la liste ne correspondaient pas à ces positions et n'ont pas été repris.
+
+TERMINÉ 6 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/philippe-horizons/institutions-democratie: 6/6 positions examinées, 0 erreur(s)

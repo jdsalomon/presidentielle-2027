@@ -1,0 +1,26 @@
+Les 8 positions sont examinées et écrites dans `verification/faisabilite/_travail/le-pen-rn/defense/p01.jsonl`. Le validateur donne 0 erreur.
+
+| Position | Voie | Verdict juridique | Verdict politique |
+|---|---|---|---|
+| Budget de défense | loi | possible | une majorité suffit |
+| Investissements étrangers et filières | loi | sous conditions | une majorité suffit |
+| Service volontaire du patrimoine | loi | possible | une majorité suffit |
+| Refus de transferts à l'UE | aucune | possible | une majorité suffit |
+| Modèle d'armée complet | loi | possible | une majorité suffit |
+| Dissuasion | loi | possible | une majorité suffit |
+| Trajectoire de la loi de programmation militaire (LPM) | loi | possible | une majorité suffit |
+| Préférence européenne dans les achats | droit européen | sous conditions | d'autres acteurs sont nécessaires |
+
+**À relire avant publication :**
+- **« Sanctuariser » la LPM :** on peut tenir la trajectoire, mais une loi de programmation ne peut pas la rendre intangible. Le document du candidat date de 2024, avant l'actualisation d'août 2026, et ne dit pas quelle version il vise.
+- **Sources plus faibles :**
+  - l'article L. 151-3 du code monétaire et financier vient d'une traduction sur un site privé ;
+  - l'article L. 120-1 du code du service national a été consulté dans sa version de 2014, pas dans la version en vigueur ;
+  - la position de l'Allemagne sur la préférence européenne repose sur un site de presse peu établi (Archynewsy).
+- **Extraits :** plusieurs ont été recopiés à partir des réponses de l'outil de lecture web, qui résume les pages. Une vérification mot à mot sur les pages d'origine reste utile.
+- **Précédent britannique (modèle d'armée) :** le validateur ne reconnaît pas `nao.org.uk` comme source officielle. J'ai donc écrit « pas d'évaluation trouvée des effets », suivi du constat de l'office d'audit sur le financement. Je n'ai pas modifié l'outil ; vous pouvez ajouter ce domaine dans `outils/sources.py` si vous le souhaitez.
+- **Manques :** je n'ai trouvé aucun précédent d'arbitrage public entre entreprises d'une filière de défense, ni de position datée sur le service du patrimoine.
+
+TERMINÉ 8 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/le-pen-rn/defense: 8/8 positions examinées, 0 erreur(s)

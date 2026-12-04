@@ -14,7 +14,7 @@
 | Chiffrages et sources fournis | 133/137 mesures à incidence budgétaire non chiffrées ; 0/92 affirmations sourcées ; budget d'ensemble : oui | [fiche](../verification/3-centre/philippe-horizons.md) · [affirmations](../verification/3-centre/philippe-horizons.affirmations.jsonl) · [chiffrages](../verification/3-centre/philippe-horizons.chiffrages.jsonl) |
 | Faits vérifiés | 107 éléments (22/22 thèmes, 100 % de la priorité) : 0 faux, 2 trompeurs, 58 approximatifs, 21 exacts, 24 invérifiables | [fiche](../verification/faits/3-centre/philippe-horizons.md) · [jsonl](../verification/faits/3-centre/philippe-horizons.jsonl) |
 | Mesures non chiffrées, estimées | 131/133 estimées : creusent le déficit de 46 à 116 Md€/an, le réduisent de 27 à 42 | [fiche](../verification/chiffrage/3-centre/philippe-horizons.md) · [jsonl](../verification/chiffrage/3-centre/philippe-horizons.jsonl) |
-| Faisabilité | pas encore | |
+| Faisabilité | 347/347 positions : 112 possibles, 180 sous conditions, 15 bloquées en l'état, 14 incertaines ; 199 passent avec une majorité | [fiche](../verification/faisabilite/3-centre/philippe-horizons.md) · [jsonl](../verification/faisabilite/3-centre/philippe-horizons.jsonl) |
 
 ## Documents sources
 

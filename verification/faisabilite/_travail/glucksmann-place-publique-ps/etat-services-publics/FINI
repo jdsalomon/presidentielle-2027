@@ -1,0 +1,17 @@
+J'ai examiné les 18 positions, dans `p01.jsonl` à `p03.jsonl`, et le validateur passe avec zéro erreur. Il contrôle le format et le type de source, pas l'exactitude du contenu.
+
+**Points saillants**
+- **Commande publique** : c'est la seule position classée « bloquée en l'état », et seulement pour la préférence « Fabriqué en France ». La préférence européenne pour les véhicules dépend d'un règlement proposé en mars 2026, pas encore adopté.
+- **Déontologie** : le Gouvernement a déposé au Sénat, le 10 novembre 2026, un projet de loi qui assouplit en partie la définition du délit de pantouflage. Le point de départ peut donc changer.
+
+**À relire avant publication**
+- **Sources reprises** : plusieurs extraits viennent des fichiers d'autres candidats, et je n'ai pas rouvert ces pages pendant ce travail. C'est notamment le cas des articles de la Constitution, de France services, des décisions et réponses sur la commande publique et de plusieurs précédents.
+- **Extraits obtenus par WebFetch** : l'outil restitue la page à travers un petit modèle, donc les citations méritent un contrôle par sondage.
+- **Sources de presse** : certains faits reposent sur la presse ou la presse spécialisée, par exemple le gel du point d'indice, le Fonds vert, la circulaire sur le train et le rapport de la Cour des comptes sur les transports ruraux.
+- **Japon (sûreté nucléaire)** : la page officielle de l'AIEA n'a pas pu être ouverte. Le précédent est marqué « pas d'évaluation trouvée », avec les conclusions rapportées par la presse spécialisée.
+- **Sources fragiles** : la délibération de la CNIL est lue sur une copie du Journal officiel hébergée par un site tiers. Pour l'échelon zonal de la police, l'extrait recopié se limite à deux mots (« guichets uniques ») et gagnerait à être complété.
+- **Précédents absents** : décentralisation, observatoire de l'intégrité et déontologie n'en ont aucun.
+
+TERMINÉ 18 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/glucksmann-place-publique-ps/etat-services-publics: 18/18 positions examinées, 0 erreur(s)

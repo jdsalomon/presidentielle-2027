@@ -10,52 +10,44 @@
    "position": "Impose transferts de technologie, quotas et coentreprises face à la Chine, préférence européenne massive dans l'industrie et prix du carbone renforcé aux frontières."
   },
   {
-   "ref": "entreprises-industrie/normes-simplification",
-   "position": "Supprime massivement des normes anciennes (loi annuelle de suppression), s'engage sur « zéro norme nouvelle » pendant le quinquennat, verrouille la surtransposition, passe de l'autorisation à la déclaration, divise par deux les délais des projets, supprime le code des marchés publics et stabilise les normes du logement 5 ans (suspension des paliers RE2020 2028 et 2031)."
-  },
-  {
    "ref": "entreprises-industrie/financement-epargne",
    "position": "Livret capital France, fonds de capitalisation collective, Union des marchés de capitaux et plan Horizon 2050 à un euro public pour un euro privé."
+  },
+  {
+   "ref": "entreprises-industrie/normes-simplification",
+   "position": "Supprime massivement des normes anciennes (loi annuelle de suppression), s'engage sur « zéro norme nouvelle » pendant le quinquennat, verrouille la surtransposition, passe de l'autorisation à la déclaration, divise par deux les délais des projets, supprime le code des marchés publics et stabilise les normes du logement 5 ans (suspension des paliers RE2020 2028 et 2031)."
   },
   {
    "ref": "entreprises-industrie/aides-publiques",
    "position": "Supprime 50 Md€ d'aides publiques pour baisser d'autant les impôts de production."
   },
   {
-   "ref": "entreprises-industrie/investissements-etrangers",
-   "position": "Impose dans les secteurs stratégiques des transferts de technologie, quotas de production et coentreprises face à la concurrence chinoise."
-  },
-  {
-   "ref": "entreprises-industrie/souverainete-numerique",
-   "position": "Leader européen de la puissance de calcul et des data centers, « Buy European Tech Act » et soutien à Mistral."
+   "ref": "entreprises-industrie/commande-publique",
+   "position": "Préférence européenne dans l'armement et l'industrie, « Buy European Tech Act » et suppression du code français des marchés publics à l'entrée en vigueur du règlement européen."
   },
   {
    "ref": "entreprises-industrie/industrie-defense",
    "position": "Grand plan munitions (de 100 000 à 700 000 obus), drones tactiques en masse et préférence européenne dans l'armement (1 % de la richesse nationale)."
   },
   {
-   "ref": "entreprises-industrie/commande-publique",
-   "position": "Préférence européenne dans l'armement et l'industrie, « Buy European Tech Act » et suppression du code français des marchés publics à l'entrée en vigueur du règlement européen."
+   "ref": "entreprises-industrie/investissements-etrangers",
+   "position": "Impose dans les secteurs stratégiques des transferts de technologie, quotas de production et coentreprises face à la concurrence chinoise."
   },
   {
    "ref": "entreprises-industrie/formation-industrie",
    "position": "Passe de 40 000 à 100 000 ingénieurs formés par an en cinq ans."
   },
   {
-   "ref": "entreprises-industrie/cout-travail",
-   "position": "Supprime les cotisations patronales au-delà de la 37e heure (plus de 1 000 € par an pour un salarié au Smic)."
+   "ref": "entreprises-industrie/souverainete-numerique",
+   "position": "Leader européen de la puissance de calcul et des data centers, « Buy European Tech Act » et soutien à Mistral."
   },
   {
    "ref": "entreprises-industrie/prix-energie-industrie",
-   "position": "Réserve l'électricité décarbonée aux projets industriels localisés en France, avec engagements de production, d'emploi et de formation."
+   "position": "Baisser le prix de l'électricité pour les industriels et réserver l'électricité décarbonée aux projets industriels localisés en France, avec engagements mesurables de production, emploi et formation."
   },
   {
-   "ref": "entreprises-industrie/transmission-entreprises",
-   "position": "Maintient le pacte Dutreil pour la transmission des entreprises familiales."
-  },
-  {
-   "ref": "entreprises-industrie/foncier-projets",
-   "position": "Divise par deux les délais des projets et supprime la Commission nationale du débat public."
+   "ref": "entreprises-industrie/cout-travail",
+   "position": "Supprime les cotisations patronales au-delà de la 37e heure (plus de 1 000 € par an pour un salarié au Smic)."
   },
   {
    "ref": "entreprises-industrie/decarbonation-rse",
@@ -64,6 +56,14 @@
   {
    "ref": "entreprises-industrie/impots-production",
    "position": "Baisse de 50 Md€ les impôts de production sur le quinquennat, en supprimant 50 Md€ d'aides publiques."
+  },
+  {
+   "ref": "entreprises-industrie/transmission-entreprises",
+   "position": "Maintient le pacte Dutreil pour la transmission des entreprises familiales."
+  },
+  {
+   "ref": "entreprises-industrie/foncier-projets",
+   "position": "Divise par deux les délais des projets et supprime la Commission nationale du débat public."
   },
   {
    "ref": "entreprises-industrie/outre-mer",

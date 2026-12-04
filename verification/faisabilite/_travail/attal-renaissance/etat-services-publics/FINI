@@ -1,0 +1,17 @@
+Les 15 positions sont examinées et écrites dans `p01.jsonl` et `p02.jsonl`, sous `verification/faisabilite/_travail/attal-renaissance/etat-services-publics/`. La dernière validation donne 0 erreur ; elle contrôle la forme et le type des sources, pas l'exactitude du contenu.
+
+Points à relire avant publication :
+
+- **Sources de second rang :**
+  - L'arrêt C-230/00 sur l'autorisation tacite n'est appuyé que sur un résumé de presse spécialisée, la page officielle ne s'étant pas chargée.
+  - La conclusion du ministère britannique sur Copilot est citée d'après The Register.
+  - La critique de François Bayrou sur le spoil system vient d'un résumé d'Atlantico, sans citation directe.
+- **Non vérifié :** l'adoption à l'automne 2026 du paquet européen sur les marchés de défense n'a pas été confirmée sur une page officielle. La ligne `commande-publique` le dit.
+- **Phrase sans source :** dans `simplification-normes`, la règle de vote des lois organiques n'est pas accompagnée d'un extrait de la Constitution.
+- **Extraits :** plusieurs ont été recopiés à partir de la restitution de l'outil de lecture web ou de résultats déjà présents dans le dépôt pour d'autres candidats. Un contrôle des citations sur les pages d'origine reste utile.
+- **Classement à revoir :** pour `gestion-hopital-ecole`, la valeur « Autonomie des établissements » correspond mal aux mesures citées, qui portent sur le recrutement et les carrières. La ligne le signale.
+- **Précédents manquants :** `statut-contractuels` et `commande-publique` n'ont aucun précédent, faute d'évaluation comparable trouvée.
+
+TERMINÉ 15 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/attal-renaissance/etat-services-publics: 15/15 positions examinées, 0 erreur(s)

@@ -15,7 +15,11 @@
   },
   {
    "ref": "environnement-biodiversite/mines",
-   "position": "Viser 30 % des besoins en matières premières couverts par réutilisation et recyclage."
+   "position": "Viser 30 % des besoins en matières premières couverts par réutilisation et recyclage, créer une filière européenne de recyclage des métaux critiques et de raffinage des terres rares, et innover pour substituer les matières critiques et réduire les gaspillages."
+  },
+  {
+   "ref": "environnement-biodiversite/eau-tarif-acces",
+   "position": "Bouclier tarifaire garantissant aux familles un prix bas sur l'eau du quotidien, dans le plan eau financé à euro constant."
   },
   {
    "ref": "environnement-biodiversite/pfas-chimiques",
@@ -28,10 +32,6 @@
   {
    "ref": "environnement-biodiversite/statut-institutions-animaux",
    "position": "Punir d'une amende forfaitaire délictuelle dès le premier acte de maltraitance animale, en complément du fichier national des personnes interdites de détenir un animal."
-  },
-  {
-   "ref": "environnement-biodiversite/eau-tarif-acces",
-   "position": "Bouclier tarifaire garantissant aux familles un prix bas sur l'eau du quotidien, dans le plan eau financé à euro constant."
   },
   {
    "ref": "environnement-biodiversite/eaux-usees-reutilisation",

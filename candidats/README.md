@@ -4,12 +4,12 @@ Un candidat par ligne, du plus haut au plus bas dans les sondages (moyenne franc
 
 | Candidat | Parti | Sondages | Programme | Mesures | Faits vérifiés | Non chiffré, estimé (Md€/an qui creusent le déficit) | Faisabilité (positions) |
 |---|---|---:|---|---:|---|---|---|
-| [Marine Le Pen](le-pen-rn.md) | Rassemblement national | 34.0 % | ANCIEN | 205 | 168 (100 %) | 66 à 158 | 61/285 |
-| [Jean-Luc Mélenchon](melenchon-lfi.md) | La France insoumise | 17.3 % | COMPLET | 1233 | 338 (100 %) | 177 à 382 | 44/828 |
-| [Édouard Philippe](philippe-horizons.md) | Horizons | 14.6 % | PARTIEL | 265 | 107 (100 %) | 46 à 116 |  |
-| [Raphaël Glucksmann](glucksmann-place-publique-ps.md) | Place publique / PS | 11.9 % | PARTIEL | 380 | 86 (100 %) | 89 à 171 |  |
-| [Gabriel Attal](attal-renaissance.md) | Renaissance | 8.9 % | PARTIEL | 232 | 252 (100 %) | 133 à 286 |  |
-| [David Lisnard](lisnard-nouvelle-energie.md) | Nouvelle Énergie | 7.9 % | PARTIEL | 300 | 274 (100 %) | 38 à 84 | 296/317 |
+| [Marine Le Pen](le-pen-rn.md) | Rassemblement national | 34.0 % | ANCIEN | 205 | 168 (100 %) | 66 à 158 | 285/285 |
+| [Jean-Luc Mélenchon](melenchon-lfi.md) | La France insoumise | 17.3 % | COMPLET | 1233 | 338 (100 %) | 177 à 382 | 828/828 |
+| [Édouard Philippe](philippe-horizons.md) | Horizons | 14.6 % | PARTIEL | 265 | 107 (100 %) | 46 à 116 | 347/347 |
+| [Raphaël Glucksmann](glucksmann-place-publique-ps.md) | Place publique / PS | 11.9 % | PARTIEL | 380 | 86 (100 %) | 89 à 171 | 534/534 |
+| [Gabriel Attal](attal-renaissance.md) | Renaissance | 8.9 % | PARTIEL | 232 | 252 (100 %) | 133 à 286 | 276/276 |
+| [David Lisnard](lisnard-nouvelle-energie.md) | Nouvelle Énergie | 7.9 % | PARTIEL | 300 | 274 (100 %) | 38 à 84 | 317/317 |
 | [Bruno Retailleau](retailleau-les-republicains.md) | Les Républicains | 7.3 % | PARTIEL | 718 | 1128 (100 %) | 5 à 13 | 12/464 |
 | [Éric Zemmour](zemmour-reconquete.md) | Reconquête | 3.7 % | PARTIEL | 54 | 57 (94 %) | 134 à 158 |  |
 | [Marine Tondelier](tondelier-les-ecologistes.md) | Les Écologistes | 3.0 % | COMPLET | 906 | 95 (95 %) | 34 à 82 |  |

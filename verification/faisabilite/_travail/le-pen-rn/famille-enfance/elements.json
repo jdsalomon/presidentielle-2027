@@ -6,12 +6,16 @@
    "position": "Expérimente un Service national volontaire du patrimoine pour restaurer et protéger le patrimoine bâti et naturel (mesure antérieure)."
   },
   {
+   "ref": "famille-enfance/autonomie-financiere-jeunes",
+   "position": "Verse aux étudiants français qui travaillent un complément de 20 % de leur salaire (30 % pour les boursiers), plafonné à 200 € (300 €), sous réserve de validation des semestres."
+  },
+  {
    "ref": "famille-enfance/justice-mineurs",
    "position": "Abaisse la majorité pénale à 16 ans et ouvre la possibilité de comparution immédiate (programme antérieur)."
   },
   {
-   "ref": "famille-enfance/autonomie-financiere-jeunes",
-   "position": "Verse aux étudiants français qui travaillent un complément de 20 % de leur salaire (30 % pour les boursiers), plafonné à 200 € (300 €), sous réserve de validation des semestres."
+   "ref": "famille-enfance/emploi-formation-jeunes",
+   "position": "Pérennise l'apprentissage avec un chèque (5 700 € ou 8 000 €) partagé entre jeunes et entreprises. Supprime l'impôt sur le revenu des moins de 30 ans et exonère d'IS pendant 5 ans leurs entreprises créées."
   },
   {
    "ref": "famille-enfance/allocations-familiales",
@@ -24,10 +28,6 @@
   {
    "ref": "famille-enfance/immigration-familles-mna",
    "position": "Restreint le regroupement familial par le durcissement des conditions (emploi stable, ressources précisément définies) (programme antérieur)."
-  },
-  {
-   "ref": "famille-enfance/emploi-formation-jeunes",
-   "position": "Pérennise l'apprentissage avec un chèque (5 700 € ou 8 000 €) partagé entre jeunes et entreprises. Supprime l'impôt sur le revenu des moins de 30 ans et exonère d'IS pendant 5 ans leurs entreprises créées."
   },
   {
    "ref": "famille-enfance/transmission-patrimoine",

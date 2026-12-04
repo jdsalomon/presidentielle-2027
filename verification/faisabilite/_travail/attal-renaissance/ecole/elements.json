@@ -6,8 +6,16 @@
    "position": "IA enseignée comme lire, écrire et compter, formation de tous à l'IA, tuteur d'IA gratuit pour chaque élève, interdiction des réseaux sociaux aux moins de 15 ans."
   },
   {
+   "ref": "ecole/voie-pro",
+   "position": "Faire signer à chaque lycéen professionnel, dès la première, un contrat avec une entreprise partenaire garantissant à l'obtention du diplôme une proposition d'emploi, d'alternance ou de poursuite d'études."
+  },
+  {
    "ref": "ecole/salaires",
    "position": "Revaloriser de 200 € nets par mois dès la rentrée 2027, jusqu'à 500 € nets en milieu de carrière, financé notamment par la baisse démographique et des économies sur les dépenses sociales."
+  },
+  {
+   "ref": "ecole/arts-sport",
+   "position": "Concertation sur un temps scolaire où sport, culture, arts plastiques et musique occupent le temps à partir de 15 heures."
   },
   {
    "ref": "ecole/sante",
@@ -22,24 +30,48 @@
    "position": "Former 100 % des enseignants à l'intelligence artificielle."
   },
   {
+   "ref": "ecole/pedagogie-notes",
+   "position": "Différencier un quart du temps scolaire en 4e et 3e : plus de matières professionnelles et technologiques pour certains, approfondissement disciplinaire pour d'autres."
+  },
+  {
    "ref": "ecole/pilotage",
-   "position": "Loi de programmation pour l'École dès 2027, ministre de l'Éducation nommé pour cinq ans (numéro deux du Gouvernement), objectif d'une des premières places au classement PISA en dix ans."
+   "position": "Faire voter dès 2027 une loi de programmation pour l'École reprenant le choc des savoirs, nommer un ministre de l'Éducation pour cinq ans, numéro deux du Gouvernement, viser une des premières places PISA en dix ans et renforcer l'autonomie des chefs de terrain évalués sur résultats."
+  },
+  {
+   "ref": "ecole/carte-mixite",
+   "position": "Fermer les 100 collèges concentrant le plus de difficultés et accueillir leurs élèves ailleurs, pour la mixité sociale et la réussite scolaire."
   },
   {
    "ref": "ecole/discipline",
    "position": "Barème national de sanctions, conseil de discipline dès le primaire, interconnexion des fichiers police, justice et Éducation nationale."
   },
   {
-   "ref": "ecole/college-brevet",
-   "position": "Rétablir le Choc des savoirs dès le début du mandat : groupes de niveau, certificat d'études en CM2 avec année passerelle, brevet obligatoire pour le lycée avec prépa Lycée, redoublement rétabli."
+   "ref": "ecole/handicap",
+   "position": "Créer un véritable corps professionnel pour les AESH (carrière, formation, promotions) et poursuivre leur revalorisation après les 100 € nets par mois déjà obtenus."
+  },
+  {
+   "ref": "ecole/recrutement",
+   "position": "Ouvrir le recrutement des professeurs aux professionnels du privé, avec reprise de leur ancienneté pour ne pas débuter en bas de grille, en accompagnement de la revalorisation (jusqu'à 500 € nets de plus par mois en milieu de carrière)."
+  },
+  {
+   "ref": "ecole/autonomie-gouvernance",
+   "position": "Réduire les niveaux hiérarchiques et renforcer l'autonomie des chefs de terrain (directeurs d'école, etc.), évalués sur leurs résultats, avec des moyens pour que les établissements organisent le remplacement des professeurs absents."
   },
   {
    "ref": "ecole/batiments",
-   "position": "Plan d'urgence de climatisation visant d'abord établissements scolaires et médico-sociaux, sans réchauffer la rue."
+   "position": "Adapter tous les établissements au changement climatique en cinq ans en amplifiant Edurenov (2 milliards d'euros), et lancer un plan d'urgence de climatisation priorisant écoles et établissements médico-sociaux, sans réchauffer la rue."
+  },
+  {
+   "ref": "ecole/college-brevet",
+   "position": "Rétablir dès le début du mandat le choc des savoirs : groupes de niveau dès 2027, certificat d'études en CM2 avec année passerelle, brevet obligatoire pour entrer au lycée avec prépa Lycée en cas d'échec, redoublement rétabli, et un quart du temps différencié en 4e-3e."
   },
   {
    "ref": "ecole/budget",
    "position": "Affecter les moyens dégagés par la baisse démographique à la rémunération, avec une loi de programmation fixant objectifs et moyens."
+  },
+  {
+   "ref": "ecole/soutien-periscolaire",
+   "position": "Concertation sur une réorganisation du temps scolaire : fondamentaux le matin et début d'après-midi, puis sport, culture, arts plastiques et musique à partir de 15 heures."
   },
   {
    "ref": "ecole/taille-classes",
@@ -47,7 +79,11 @@
   },
   {
    "ref": "ecole/rythmes",
-   "position": "Adapter les rythmes de l'école au rythme des jeunes."
+   "position": "Adapter les rythmes de l'école à ceux des jeunes et à leur santé mentale, avec une concertation sur des fondamentaux le matin et début d'après-midi, puis sport et culture à partir de 15 heures."
+  },
+  {
+   "ref": "ecole/personnels-ve",
+   "position": "Créer un véritable corps professionnel pour les AESH (carrière, formation, promotions) et poursuivre leur revalorisation après les 100 € nets par mois obtenus quand il était ministre."
   },
   {
    "ref": "ecole/remplacement",

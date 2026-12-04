@@ -2,12 +2,12 @@
  "unite": "le-pen-rn/energie-climat",
  "a_examiner": [
   {
-   "ref": "energie-climat/eolien-solaire",
-   "position": "Abandonner l'éolien (parcs actuels menés à terme), démanteler certains parcs, limiter le solaire à des zones pertinentes et filières françaises ou européennes, supprimer les tarifs de rachat."
-  },
-  {
    "ref": "energie-climat/mix-sortie-fossiles",
    "position": "Dimensionner le parc électrogène pour une industrie manufacturière à 20 % du PIB entre 2045 et 2050 ; sortie du charbon par conversion en biomasse (document antérieur)."
+  },
+  {
+   "ref": "energie-climat/eolien-solaire",
+   "position": "Abandonner l'éolien (parcs actuels menés à terme), démanteler certains parcs, limiter le solaire à des zones pertinentes et filières françaises ou européennes, supprimer les tarifs de rachat."
   },
   {
    "ref": "energie-climat/nucleaire-nouveau",
@@ -22,36 +22,32 @@
    "position": "Remplacer MaPrimeRénov' par « 100%Renov » et rebudgétiser les CEE."
   },
   {
-   "ref": "energie-climat/hydro-geo-autres-enr",
-   "position": "Renforcer l'hydroélectricité (optimisation des barrages, nouvelles STEP), sanctuariser les barrages au sein d'EDF ; plan incluant aussi hydrogène, biocombustibles et géothermie."
-  },
-  {
    "ref": "energie-climat/financement-transition",
    "position": "Supprimer le fonds vert hors dépenses pour inondations et feux de forêts (0,46 Md€)."
   },
   {
-   "ref": "energie-climat/controle-public-energie",
-   "position": "Reformer EDF en entité unique en réintégrant RTE et Enedis, et abandonner la privatisation des concessions de barrages."
-  },
-  {
-   "ref": "energie-climat/vehicules-electriques",
-   "position": "Renoncer à l'interdiction de vente des voitures thermiques en 2035 et inciter les constructeurs à développer des véhicules propres abordables (document antérieur)."
-  },
-  {
-   "ref": "energie-climat/fiscalite-carbone-fossiles",
-   "position": "Baisser la TVA sur les énergies (gaz, électricité, carburants, bois, fioul)."
+   "ref": "energie-climat/hydro-geo-autres-enr",
+   "position": "Renforcer l'hydroélectricité (optimisation des barrages, nouvelles STEP), sanctuariser les barrages au sein d'EDF ; plan incluant aussi hydrogène, biocombustibles et géothermie."
   },
   {
    "ref": "energie-climat/marche-europeen-energie",
    "position": "Sortir des règles européennes de fixation des prix de l'énergie, contrats de long terme avec les voisins, réactiver Euratom avec une stratégie hydrogène."
   },
   {
-   "ref": "energie-climat/industrie-relocalisation",
-   "position": "Défendre le juste échange et la régionalisation des chaînes de valeur, soutenir les relocalisations et favoriser les acteurs locaux dans la commande publique."
+   "ref": "energie-climat/controle-public-energie",
+   "position": "Reformer EDF en entité unique en réintégrant RTE et Enedis, et abandonner la privatisation des concessions de barrages."
   },
   {
-   "ref": "energie-climat/location-passoires-dpe",
-   "position": "Abroger toutes les interdictions et obligations liées aux DPE (travaux, mise en location), avec accompagnement pragmatique des rénovations (document antérieur)."
+   "ref": "energie-climat/fiscalite-carbone-fossiles",
+   "position": "Baisser la TVA sur les énergies (gaz, électricité, carburants, bois, fioul)."
+  },
+  {
+   "ref": "energie-climat/vehicules-electriques",
+   "position": "Renoncer à l'interdiction de vente des voitures thermiques en 2035 et inciter les constructeurs à développer des véhicules propres abordables (document antérieur)."
+  },
+  {
+   "ref": "energie-climat/industrie-relocalisation",
+   "position": "Défendre le juste échange et la régionalisation des chaînes de valeur, soutenir les relocalisations et favoriser les acteurs locaux dans la commande publique."
   },
   {
    "ref": "energie-climat/adaptation-gouvernance",
@@ -60,6 +56,10 @@
   {
    "ref": "energie-climat/agriculture-biomasse-carbone",
    "position": "Préserver la niche fiscale sur le bio-carburant (0,289 Md€)."
+  },
+  {
+   "ref": "energie-climat/location-passoires-dpe",
+   "position": "Abroger toutes les interdictions et obligations liées aux DPE (travaux, mise en location), avec accompagnement pragmatique des rénovations (document antérieur)."
   },
   {
    "ref": "energie-climat/hydrogene-captage",

@@ -1,0 +1,13 @@
+Les 27 positions sont examinées et écrites dans `verification/faisabilite/_travail/philippe-horizons/securite-justice/` (`p01.jsonl` à `p04.jsonl`). La validation complète donne 0 erreur.
+
+**Limites à connaître avant de réutiliser le travail**
+- **Contrôle automatique :** le validateur vérifie la structure et le type de source, pas que l'extrait prouve toute l'explication. Une relecture des verdicts les plus lourds reste utile.
+- **Extraits :** ils ont été obtenus par un outil qui résume les pages. Certains viennent de passages courts ou d'intertitres, et ne sont pas garantis mot pour mot.
+- **Affirmations moins bien étayées :** plusieurs PDF étaient illisibles. Certaines précisions viennent de résultats de recherche ou de mes connaissances générales sans extrait dédié, par exemple les règles des articles 46 et 89 de la Constitution, ou des points sur la Convention européenne des droits de l'homme.
+- **Sources secondaires :** quelques points reposent sur la presse ou des sites privés, notamment le calendrier au Sénat sur les peines planchers (cabinet d'avocats), la traduction de l'article 11-2 du code de procédure pénale et les projets de bombardiers d'eau.
+- **Source faible :** pour la reconnaissance du principe de « pays d'origine » contre les sites établis ailleurs dans l'Union (C-376/22, position prostitution), aucune page ouverte ne le confirme. La source jointe ne couvre que l'absence d'obligation générale de surveillance du règlement sur les services numériques.
+- **Corpus :** je n'ai pas relu les passages du candidat ; j'ai travaillé à partir des positions et mesures de la liste.
+
+TERMINÉ 27 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/philippe-horizons/securite-justice: 27/27 positions examinées, 0 erreur(s)

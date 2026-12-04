@@ -22,6 +22,10 @@
    "position": "Moratoire sur l'Europe de la défense conçue comme pilier européen de l'OTAN ; préciser la clause de défense mutuelle par de nouveaux traités ; étendre les garanties de sécurité aux territoires associés comme le Groenland."
   },
   {
+   "ref": "defense/reserve-garde-nationale",
+   "position": "Créer une garde nationale et régionale sous commandement civil réunissant les réserves et les jeunes du service citoyen volontaires ; accueillir dans les services de défense des volontaires aux compétences rares, sans envoi à l'étranger."
+  },
+  {
    "ref": "defense/drones-robotique-ia-militaire",
    "position": "Modèle d'armée fondé sur les technologies de rupture (cyber, spatial, cloud, IA) par des programmes souverains."
   },
@@ -32,10 +36,6 @@
   {
    "ref": "defense/posture-strategique",
    "position": "Rompre les dépendances envers les États-Unis et s'affirmer non-alignée ; fonder la diplomatie sur les coopérations plutôt que la domination militaire, tout en gardant les moyens de se défendre seule."
-  },
-  {
-   "ref": "defense/reserve-garde-nationale",
-   "position": "Créer une garde nationale et régionale sous commandement civil réunissant les réserves et les jeunes du service citoyen volontaires ; accueillir dans les services de défense des volontaires aux compétences rares, sans envoi à l'étranger."
   },
   {
    "ref": "defense/condition-militaire",
@@ -58,6 +58,10 @@
    "position": "Plus de moyens de surveillance et de protection du domaine maritime, maîtrise des fonds marins, cartographie, extension du plateau continental, Marine au service du droit de la mer, navires publics dans les chantiers français."
   },
   {
+   "ref": "defense/exportations-armes",
+   "position": "Stopper les exportations d'armes et biens à double usage pour les guerres illégales et instaurer un contrôle parlementaire effectif des exportations."
+  },
+  {
    "ref": "defense/cyberdefense",
    "position": "Programme d'urgence de cryptographie post-quantique et production d'« encapacitants » cyber, spatiaux et de renseignement, par exemple une alternative à Starlink."
   },
@@ -70,12 +74,16 @@
    "position": "Contrôle parlementaire effectif des exportations d'armes."
   },
   {
-   "ref": "defense/exportations-armes",
-   "position": "Stopper les exportations d'armes et biens à double usage pour les guerres illégales et instaurer un contrôle parlementaire effectif des exportations."
-  },
-  {
    "ref": "defense/conflits-regionaux",
    "position": "Cesser tout soutien aux paramilitaires au Soudan, aide humanitaire, cessez-le-feu et jugement des criminels de guerre."
+  },
+  {
+   "ref": "defense/armes-autonomes-regulation",
+   "position": "Porter à l'ONU des initiatives de régulation des nouveaux armements : démilitarisation de l'espace, encadrement des SALA."
+  },
+  {
+   "ref": "defense/securite-europeenne-paneuropeenne",
+   "position": "Reconvoquer la conférence de Paris pour une nouvelle Europe et rétablir l'OSCE comme cadre paneuropéen avec garanties de sécurité aux pays d'Europe centrale et orientale."
   },
   {
    "ref": "defense/desarmement-nucleaire",
@@ -86,20 +94,12 @@
    "position": "Contraindre le gouvernement israélien par sanctions, rupture de l'accord UE-Israël et embargo sur les armes et biens à double usage."
   },
   {
-   "ref": "defense/armes-autonomes-regulation",
-   "position": "Porter à l'ONU des initiatives de régulation des nouveaux armements : démilitarisation de l'espace, encadrement des SALA."
-  },
-  {
-   "ref": "defense/essais-nucleaires-polynesie",
-   "position": "Prendre en charge et indemniser les victimes, y compris indirectes, et reconnaître les dommages environnementaux, en particulier en Polynésie."
-  },
-  {
    "ref": "defense/demilitarisation-espace",
    "position": "Nouveau traité pour la non-appropriation des ressources spatiales et la démilitarisation, basé sur le traité de la Lune ; retrait des accords Artemis ; régulation à l'ONU."
   },
   {
-   "ref": "defense/securite-europeenne-paneuropeenne",
-   "position": "Reconvoquer la conférence de Paris pour une nouvelle Europe et rétablir l'OSCE comme cadre paneuropéen avec garanties de sécurité aux pays d'Europe centrale et orientale."
+   "ref": "defense/essais-nucleaires-polynesie",
+   "position": "Prendre en charge et indemniser les victimes, y compris indirectes, et reconnaître les dommages environnementaux, en particulier en Polynésie."
   },
   {
    "ref": "defense/defense-ecologie",

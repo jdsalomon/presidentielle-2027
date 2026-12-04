@@ -3,7 +3,7 @@
  "a_examiner": [
   {
    "ref": "numerique-ia/ia-regulation",
-   "position": "Demande une révision en profondeur de l'AI Act, jugé déséquilibré au détriment de la liberté d'entreprendre."
+   "position": "Demander une révision en profondeur de l'AI Act jugé déséquilibré, et instaurer une régulation internationale de l'IA sur le modèle du nucléaire, avec des règles communes sans entraver l'innovation."
   },
   {
    "ref": "numerique-ia/ia-strategie",
@@ -26,14 +26,6 @@
    "position": "Recourt massivement à l'IA dans les administrations pour compenser la baisse des effectifs."
   },
   {
-   "ref": "numerique-ia/ecrans-mineurs",
-   "position": "Interdit les réseaux sociaux aux moins de 15 ans."
-  },
-  {
-   "ref": "numerique-ia/sante-numerique",
-   "position": "Donne à chaque Français un assistant médical IA commandé à des entreprises privées."
-  },
-  {
    "ref": "numerique-ia/ia-formation",
    "position": "Forme tous les Français à l'IA, tous les enseignants, 20 millions de salariés d'ici 2030, et attire les meilleurs chercheurs."
   },
@@ -42,20 +34,32 @@
    "position": "Fait de la maîtrise de l'IA un savoir fondamental, forme tous les enseignants et donne à chaque élève un tuteur d'IA sécurisé et souverain."
   },
   {
-   "ref": "numerique-ia/plateformes-commerce",
-   "position": "Encadre mieux les ventes d'animaux sur les plateformes en ligne."
+   "ref": "numerique-ia/ecrans-mineurs",
+   "position": "Interdire les réseaux sociaux aux moins de 15 ans, soumettre cette interdiction à référendum après sa censure par le Conseil constitutionnel, et vérifier l'âge via des opérateurs tiers sécurisés sans accès de l'État ni des plateformes aux données d'identité."
+  },
+  {
+   "ref": "numerique-ia/donnees-perso",
+   "position": "Vérifier l'âge des utilisateurs auprès d'opérateurs tiers sécurisés (France Identité, Docaposte, application européenne), sans accès de l'État ni des plateformes aux données d'identité ; messageries privées hors dispositif."
+  },
+  {
+   "ref": "numerique-ia/sante-numerique",
+   "position": "Donne à chaque Français un assistant médical IA commandé à des entreprises privées."
   },
   {
    "ref": "numerique-ia/europe-numerique",
    "position": "Investissements massifs communs en IA, quantique et énergies propres sans attendre les 27, et politique IA commune financée par budget et dette communs (calcul de 3 à 20 %)."
   },
   {
+   "ref": "numerique-ia/plateformes-commerce",
+   "position": "Encadre mieux les ventes d'animaux sur les plateformes en ligne."
+  },
+  {
    "ref": "numerique-ia/preference-souveraine",
-   "position": "Prévoit une préférence européenne dans les marchés publics de l'IA et le soutien aux acteurs souverains comme Mistral."
+   "position": "Préférence européenne dans les marchés publics et soutien aux acteurs souverains comme Mistral dans une stratégie globale de l'IA, et remplacement de la subvention par la commande publique, y compris sur les 200 milliards d'euros de France 2040."
   },
   {
    "ref": "numerique-ia/justice-numerique",
-   "position": "Fait entrer l'IA à tous les étages du traitement judiciaire pour accélérer les jugements."
+   "position": "Introduire l'IA à tous les étages du traitement judiciaire pour accélérer les délais, moderniser les outils des greffiers et magistrats, et atteindre le zéro papier dans toutes les juridictions."
   }
  ]
 }

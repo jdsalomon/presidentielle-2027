@@ -1,0 +1,37 @@
+{
+ "unite": "le-pen-rn/defense",
+ "a_examiner": [
+  {
+   "ref": "defense/budget-defense",
+   "position": "Veut sanctuariser la trajectoire budgétaire de la loi de programmation militaire."
+  },
+  {
+   "ref": "defense/production-armement-souverain",
+   "position": "Renforcer les contrôles sur les investissements étrangers dans les secteurs stratégiques et arbitrer les relations interentreprises en cas de fragilisation d'un maillon de filière."
+  },
+  {
+   "ref": "defense/service-national",
+   "position": "Expérimenter un Service national volontaire du patrimoine."
+  },
+  {
+   "ref": "defense/defense-europeenne",
+   "position": "Refuse tout transfert de compétences vers l'UE en matière de défense et de diplomatie."
+  },
+  {
+   "ref": "defense/format-armees-equipements",
+   "position": "Garantir le modèle d'armée complet."
+  },
+  {
+   "ref": "defense/dissuasion-maintien",
+   "position": "Préserver la souveraineté pleine et entière sur la dissuasion et garantir le modèle d'armée complet."
+  },
+  {
+   "ref": "defense/livre-blanc-lpm",
+   "position": "Sanctuariser la trajectoire budgétaire de la LPM."
+  },
+  {
+   "ref": "defense/preference-europeenne-achats",
+   "position": "Favoriser une préférence européenne dans les achats militaires des États européens."
+  }
+ ]
+}

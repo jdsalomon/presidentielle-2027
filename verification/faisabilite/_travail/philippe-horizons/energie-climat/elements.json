@@ -11,43 +11,47 @@
   },
   {
    "ref": "energie-climat/prix-electricite-gaz",
-   "position": "Réserver l'électricité décarbonée aux projets industriels localisés en France, avec accès préférentiel conditionné à des engagements de production, d'emploi et de formation."
+   "position": "Il veut baisser le prix de l'électricité pour les industriels et réserver l'électricité décarbonée aux projets industriels localisés en France, avec engagements de production, d'emploi et de formation."
   },
   {
    "ref": "energie-climat/renovation-logements",
-   "position": "Concentrer MaPrimeRénov' sur le changement de chauffage, confier aux maires la distribution des aides, suspendre les paliers 2028 et 2031 de la RE2020 ; rénovation parmi trois priorités climat."
-  },
-  {
-   "ref": "energie-climat/hydro-geo-autres-enr",
-   "position": "Engager un plan Messmer des énergies de la Terre : géothermie et biométhane."
+   "position": "Il suspend les paliers 2028 et 2031 de la RE2020, concentre MaPrimeRénov' sur le changement de chauffage et confie aux maires la distribution des aides. Il fait de la rénovation une des trois priorités de réduction des émissions et rénove les bâtiments publics."
   },
   {
    "ref": "energie-climat/financement-transition",
    "position": "Fonds d'adaptation au changement climatique de 2 Md€ par an réunissant fonds Barnier et Fonds vert."
   },
   {
-   "ref": "energie-climat/vehicules-electriques",
-   "position": "Créer une aide pour le véhicule électrique d'occasion au même niveau que pour le neuf."
-  },
-  {
-   "ref": "energie-climat/planification-trajectoire",
-   "position": "Concentrer l'action climatique sur la décarbonation de l'industrie lourde, avec la rénovation et le fret comme priorités."
+   "ref": "energie-climat/hydro-geo-autres-enr",
+   "position": "Engager un plan Messmer des énergies de la Terre : géothermie et biométhane."
   },
   {
    "ref": "energie-climat/chaleur-batiments-villes",
-   "position": "Climatiser massivement les lieux accueillant des personnes fragiles, étendre le fonds chaleur aux réseaux de froid, lever les règles d'urbanisme freinant l'adaptation, planter des arbres et lancer un plan baignade."
+   "position": "Il veut climatiser massivement les lieux accueillant des personnes fragiles, étendre le fonds chaleur aux réseaux de froid, lever les règles d'urbanisme freinant l'adaptation, planter des arbres, un plan baignade et rénover les bâtiments publics."
   },
   {
    "ref": "energie-climat/marche-europeen-energie",
    "position": "Mobiliser la BEI pour financer le nucléaire et accélérer les interconnexions."
   },
   {
-   "ref": "energie-climat/fret-rail-mobilites",
-   "position": "Grand plan fret ferroviaire pour porter le report modal à 20 % à la fin du quinquennat (moins de 10 % aujourd'hui)."
+   "ref": "energie-climat/planification-trajectoire",
+   "position": "Concentrer l'action climatique sur la décarbonation de l'industrie lourde, avec la rénovation et le fret comme priorités."
+  },
+  {
+   "ref": "energie-climat/vehicules-electriques",
+   "position": "Créer une aide pour le véhicule électrique d'occasion au même niveau que pour le neuf."
   },
   {
    "ref": "energie-climat/industrie-relocalisation",
    "position": "Concentrer l'action climatique sur la décarbonation de l'industrie lourde et réserver l'électricité décarbonée aux projets industriels implantés en France."
+  },
+  {
+   "ref": "energie-climat/fret-rail-mobilites",
+   "position": "Grand plan fret ferroviaire pour porter le report modal à 20 % à la fin du quinquennat (moins de 10 % aujourd'hui)."
+  },
+  {
+   "ref": "energie-climat/reseau-stockage",
+   "position": "Imposer une obligation de stockage aux projets photovoltaïques soutenus."
   },
   {
    "ref": "energie-climat/commerce-carbone-frontieres",
@@ -58,16 +62,16 @@
    "position": "Revoir l'assurance du risque climatique pour mieux couvrir les maisons fissurées par l'argile et les biens menacés par l'érosion."
   },
   {
-   "ref": "energie-climat/reseau-stockage",
-   "position": "Imposer une obligation de stockage aux projets photovoltaïques soutenus."
-  },
-  {
    "ref": "energie-climat/datacenters",
    "position": "Faire de la France le leader européen du calcul et des data centers, avec des « zones d'accélération de l'IA » aux raccordements et permis simplifiés."
   },
   {
    "ref": "energie-climat/incendies-securite-civile",
    "position": "Construire en France un Canadair français et créer dans les communes des réserves de citoyens volontaires formés."
+  },
+  {
+   "ref": "energie-climat/adaptation-gouvernance",
+   "position": "Il crée un Fonds d'adaptation de 2 Md€ par an (fusion Barnier et Fonds vert) et un opérateur public unique fusionnant quatre agences. Il ajoute un volet environnemental au service national, une journée nationale d'alerte et la rénovation des bâtiments publics."
   },
   {
    "ref": "energie-climat/eau-agriculture",
@@ -80,10 +84,6 @@
   {
    "ref": "energie-climat/location-passoires-dpe",
    "position": "Suspendre l'interdiction de location des passoires thermiques pendant le quinquennat."
-  },
-  {
-   "ref": "energie-climat/adaptation-gouvernance",
-   "position": "Fonds d'adaptation de 2 Md€ par an, opérateur public unique fusionnant quatre agences, volet environnemental du service national et journée nationale d'alerte."
   },
   {
    "ref": "energie-climat/outre-mer",

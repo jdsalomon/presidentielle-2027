@@ -1,0 +1,25 @@
+{
+ "unite": "philippe-horizons/egalite-droits-libertes",
+ "a_examiner": [
+  {
+   "ref": "egalite-droits-libertes/nationalite-vote",
+   "position": "Renforcer l'intégration par la langue, le travail et l'adhésion aux valeurs républicaines."
+  },
+  {
+   "ref": "egalite-droits-libertes/lois-securitaires",
+   "position": "Appliquer aux casseurs les mesures de prévention antiterroristes : fichier dédié, visites domiciliaires, contrôle administratif et assignation à résidence."
+  },
+  {
+   "ref": "egalite-droits-libertes/islamisme-cultes",
+   "position": "Interdire les Frères musulmans et dissoudre les organisations affiliées."
+  },
+  {
+   "ref": "egalite-droits-libertes/surveillance-biometrie",
+   "position": "Autoriser la reconnaissance faciale de façon ciblée et strictement encadrée."
+  },
+  {
+   "ref": "egalite-droits-libertes/justice-garanties",
+   "position": "Interdire aux magistrats de se syndiquer au nom de l'impartialité."
+  }
+ ]
+}

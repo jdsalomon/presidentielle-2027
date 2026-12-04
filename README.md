@@ -12,7 +12,7 @@ Le dépôt sert de référence à toute personne ou tout agent qui veut se rense
 | Comparaison | 1 069 questions, 9 826 positions de candidats, 25 thèmes |
 | Faits vérifiés (affirmations, chiffres, budgets) | 4 561 éléments, 33 candidats, dont 10 entièrement |
 | Mesures non chiffrées par le candidat, estimées | 1 386 estimations, 18 candidats |
-| Faisabilité juridique et politique, précédents | en cours pour les 6 candidats en tête des sondages |
+| Faisabilité juridique et politique, précédents | 2 599 positions, 7 candidats, dont les 6 en tête des sondages entièrement |
 
 L'ordre de priorité suit les sondages et les sujets qui comptent le plus pour les Français : les candidats en tête sont vérifiés en premier et le plus complètement. Couverture candidat par candidat : [candidats/README.md](candidats/README.md).
 

@@ -1,0 +1,14 @@
+Les 20 positions sont examinées dans `p01.jsonl`, `p02.jsonl` et `p03.jsonl`, et la validation complète donne 0 erreur. Le validateur ne vérifie pas que les extraits figurent bien sur les pages citées.
+
+À contrôler avant publication :
+
+- **Extraits repris sans réouverture :** une partie des sources vient des fiches logement déjà faites pour d'autres candidats (Le Pen, Lisnard, Mélenchon). Je n'ai pas rouvert toutes ces pages.
+- **Extraits à comparer avec la page :** l'outil de lecture web rend des réponses reformulées par un petit modèle. Certains extraits très courts du Journal de l'Agence (« 274 611 », « la location longue durée », « une première résidence principale ») sont tirés d'une synthèse et ne sont pas garantis mot pour mot.
+- **Programme du candidat :** `edouardphilippe.fr` n'a pas pu être ouvert (erreur de certificat) et je n'ai pas relu les passages du corpus. L'examen repose sur les positions et mesures de la liste, complétées par la presse.
+- **Précédents faibles :** plusieurs reposent sur la presse ou une association et sont signalés « pas d'évaluation trouvée ». La nue-propriété n'a aucun précédent.
+- **Textes en mouvement :** le projet de loi logement (commission mixte paritaire sans accord le 2 décembre), le budget 2027 et la proposition de loi sur les argiles (votée le 3 décembre, selon une reprise de presse) peuvent changer les volets politiques.
+- **Points juridiques non vérifiés :** les obligations européennes d'évaluation environnementale pour les zones d'accélération, et les objectifs légaux qui encadreraient un report des paliers de la RE2020. Les fiches le disent pour ces deux points.
+
+TERMINÉ 20 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/philippe-horizons/logement: 20/20 positions examinées, 0 erreur(s)

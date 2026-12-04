@@ -14,7 +14,7 @@
 | Chiffrages et sources fournis | 547/589 mesures à incidence budgétaire non chiffrées ; 30/274 affirmations sourcées ; budget d'ensemble : oui | [fiche](../verification/1-extreme-gauche/melenchon-lfi.md) · [affirmations](../verification/1-extreme-gauche/melenchon-lfi.affirmations.jsonl) · [chiffrages](../verification/1-extreme-gauche/melenchon-lfi.chiffrages.jsonl) |
 | Faits vérifiés | 338 éléments (26/26 thèmes, 100 % de la priorité) : 10 faux, 21 trompeurs, 192 approximatifs, 51 exacts, 43 invérifiables | [fiche](../verification/faits/1-extreme-gauche/melenchon-lfi.md) · [jsonl](../verification/faits/1-extreme-gauche/melenchon-lfi.jsonl) |
 | Mesures non chiffrées, estimées | 327/553 estimées : creusent le déficit de 177 à 382 Md€/an, le réduisent de 25 à 57 | [fiche](../verification/chiffrage/1-extreme-gauche/melenchon-lfi.md) · [jsonl](../verification/chiffrage/1-extreme-gauche/melenchon-lfi.jsonl) |
-| Faisabilité | 44/828 positions : 6 possibles, 8 sous conditions, 9 bloquées en l'état, 3 incertaines ; 2 passent avec une majorité | [fiche](../verification/faisabilite/1-extreme-gauche/melenchon-lfi.md) · [jsonl](../verification/faisabilite/1-extreme-gauche/melenchon-lfi.jsonl) |
+| Faisabilité | 828/828 positions : 336 possibles, 321 sous conditions, 67 bloquées en l'état, 45 incertaines ; 488 passent avec une majorité | [fiche](../verification/faisabilite/1-extreme-gauche/melenchon-lfi.md) · [jsonl](../verification/faisabilite/1-extreme-gauche/melenchon-lfi.jsonl) |
 
 ## Documents sources
 

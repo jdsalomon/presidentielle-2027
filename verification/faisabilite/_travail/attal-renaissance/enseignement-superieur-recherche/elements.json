@@ -1,0 +1,29 @@
+{
+ "unite": "attal-renaissance/enseignement-superieur-recherche",
+ "a_examiner": [
+  {
+   "ref": "enseignement-superieur-recherche/selection-parcoursup",
+   "position": "Démassifier l'enseignement supérieur pour réduire l'écart de taux d'emploi des jeunes avec l'Allemagne."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/recherche-thematique",
+   "position": "Créer une DARPA européenne pour financer les ruptures technologiques."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/ia-numerique",
+   "position": "Attirer les meilleurs chercheurs en IA."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/energie-nucleaire",
+   "position": "Réunir les meilleurs ingénieurs européens autour de la fusion nucléaire et lancer un grand programme de recherche sur la fermeture du cycle nucléaire, dans le plan Messmer II, pour valoriser les déchets et réduire la dépendance à l'uranium importé."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/accueil-talents",
+   "position": "Attirer les meilleurs chercheurs en IA."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/organisation-cursus",
+   "position": "Démassifier le supérieur et réduire la durée initiale des études."
+  }
+ ]
+}

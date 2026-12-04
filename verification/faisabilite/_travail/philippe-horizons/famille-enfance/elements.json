@@ -2,20 +2,24 @@
  "unite": "philippe-horizons/famille-enfance",
  "a_examiner": [
   {
-   "ref": "famille-enfance/ecole-scolarite",
-   "position": "Interdit strictement le téléphone portable de l'école au lycée et consolide les moyens du 3018 contre le harcèlement et le cyberharcèlement."
+   "ref": "famille-enfance/petite-enfance",
+   "position": "Lance un plan Marshall pour la garde d'enfants afin que chacun ait une solution accessible près de chez lui."
   },
   {
    "ref": "famille-enfance/service-national",
    "position": "Rétablit un service national obligatoire avec choix entre option militaire et plusieurs options civiles."
   },
   {
-   "ref": "famille-enfance/petite-enfance",
-   "position": "Lance un plan Marshall pour la garde d'enfants afin que chacun ait une solution accessible près de chez lui."
+   "ref": "famille-enfance/ecole-scolarite",
+   "position": "Interdit strictement le téléphone portable de l'école au lycée et consolide les moyens du 3018 contre le harcèlement et le cyberharcèlement."
   },
   {
    "ref": "famille-enfance/justice-mineurs",
    "position": "Lève l'excuse de minorité et crée la comparution immédiate des mineurs pour les faits de narcotrafic. Ouvre des établissements de réinsertion et de soin pour les mineurs condamnés."
+  },
+  {
+   "ref": "famille-enfance/gouvernance-protection-enfance",
+   "position": "Crée une Inspection nationale de l'enfance qui contrôle tous les lieux accueillant des mineurs au moins tous les trois ans, avec pouvoir de fermeture."
   },
   {
    "ref": "famille-enfance/numerique-enfants",
@@ -30,14 +34,6 @@
    "position": "Supprime l'impôt sur le revenu des classes moyennes (4e au début du 7e décile) pendant les trois premières années de l'enfant. Accorde aux familles plus aisées qui travaillent une réduction de 3 000 € par an sur la même période."
   },
   {
-   "ref": "famille-enfance/gouvernance-protection-enfance",
-   "position": "Crée une Inspection nationale de l'enfance qui contrôle tous les lieux accueillant des mineurs au moins tous les trois ans, avec pouvoir de fermeture."
-  },
-  {
-   "ref": "famille-enfance/transmission-patrimoine",
-   "position": "Double les plafonds de donation aux enfants et petits-enfants pendant les trois premières années du quinquennat et les aligne. Pérennise la défiscalisation des donations pour un premier achat."
-  },
-  {
    "ref": "famille-enfance/pedocriminalite-penal",
    "position": "Rend imprescriptibles les crimes sur mineurs et déclenche une mesure d'éloignement immédiate dès toute plainte. Durcit la responsabilité pénale des plateformes pour la pédopornographie et fait fermer les sites de proxénétisme en ligne."
   },
@@ -46,12 +42,20 @@
    "position": "Crée un « droit de savoir » pour les parents (sur le modèle de la Sarah's law) et une Inspection nationale de l'enfance. Déploie les certificats d'honorabilité dans le périscolaire, forme les encadrants, impose un responsable formé à chaque temps périscolaire et publie le parcours des éducateurs."
   },
   {
+   "ref": "famille-enfance/transmission-patrimoine",
+   "position": "Double les plafonds de donation aux enfants et petits-enfants pendant les trois premières années du quinquennat et les aligne. Pérennise la défiscalisation des donations pour un premier achat."
+  },
+  {
    "ref": "famille-enfance/conge-parental",
    "position": "Crée un temps partiel parental : le parent qui reprend après un congé parental travaille à 80 % payé 100 % pendant deux mois."
   },
   {
    "ref": "famille-enfance/responsabilite-parents",
    "position": "Crée une amende de responsabilisation scolaire pour les parents d'enfants harceleurs, perturbateurs ou absentéistes et les parents violents, prononcée par le maire sur proposition de l'équipe éducative."
+  },
+  {
+   "ref": "famille-enfance/conciliation-aidants-deuil",
+   "position": "Garantie nationale de 15 jours de répit par an pour les proches aidants les plus mobilisés (relais à domicile, accueil temporaire, séjour de répit ou remplacement nuit et week-end)."
   },
   {
    "ref": "famille-enfance/logement-familles",

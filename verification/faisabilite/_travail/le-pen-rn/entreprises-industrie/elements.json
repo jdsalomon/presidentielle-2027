@@ -18,16 +18,16 @@
    "position": "Contrôle les importations pour éviter la concurrence déloyale (renfort des douanes), responsabilise les distributeurs sur la conformité et supprime la taxe petit colis."
   },
   {
-   "ref": "entreprises-industrie/normes-simplification",
-   "position": "Lance dès les premiers mois une simplification avec État, entreprises et syndicats (400 000 normes), soumise au vote du Parlement, et étend à toutes les règles le délai de carence de 5 ans après un franchissement de seuil social."
-  },
-  {
    "ref": "entreprises-industrie/financement-epargne",
    "position": "Crée un fonds souverain sous l'égide de la CDC pour flécher l'épargne vers les secteurs productifs, avec rendement minimum et garantie en capital."
   },
   {
-   "ref": "entreprises-industrie/fiscalite-societes",
-   "position": "Taxe à 33 % les profits exceptionnels de crise, crée des taxes sur superdividendes (0,75 Md€) et rachats d'actions (8,4 Md€), exempte les ETI du « super-IS » et plaide pour un taux minimal mondial de 25 % au lieu de 15 %."
+   "ref": "entreprises-industrie/normes-simplification",
+   "position": "Lance dès les premiers mois une simplification avec État, entreprises et syndicats (400 000 normes), soumise au vote du Parlement, et étend à toutes les règles le délai de carence de 5 ans après un franchissement de seuil social."
+  },
+  {
+   "ref": "entreprises-industrie/commande-publique",
+   "position": "Intègre la priorité nationale au code des marchés publics (localisation de l'activité comme critère) et simplifie l'accès des TPE, PME et ETI et leur protection en sous-traitance."
   },
   {
    "ref": "entreprises-industrie/cir-recherche",
@@ -42,16 +42,16 @@
    "position": "Renforce les contrôles dans les secteurs stratégiques (fonds souverain mobilisable), lutte contre l'ingérence et le droit extraterritorial, golden share dans ATOS, Arcelor et Opella."
   },
   {
-   "ref": "entreprises-industrie/libre-echange",
-   "position": "Défend le juste échange et la régionalisation des chaînes de valeur et refuse les accords faisant peser un risque sur les filières stratégiques."
-  },
-  {
-   "ref": "entreprises-industrie/commande-publique",
-   "position": "Intègre la priorité nationale au code des marchés publics (localisation de l'activité comme critère) et simplifie l'accès des TPE, PME et ETI et leur protection en sous-traitance."
-  },
-  {
    "ref": "entreprises-industrie/formation-industrie",
    "position": "Recentre les aides à l'apprentissage sur les filières aux besoins les plus forts et lance des assises de la formation professionnelle avec les branches."
+  },
+  {
+   "ref": "entreprises-industrie/fiscalite-societes",
+   "position": "Taxe à 33 % les profits exceptionnels de crise, crée des taxes sur superdividendes (0,75 Md€) et rachats d'actions (8,4 Md€), exempte les ETI du « super-IS » et plaide pour un taux minimal mondial de 25 % au lieu de 15 %."
+  },
+  {
+   "ref": "entreprises-industrie/libre-echange",
+   "position": "Défend le juste échange et la régionalisation des chaînes de valeur et refuse les accords faisant peser un risque sur les filières stratégiques."
   },
   {
    "ref": "entreprises-industrie/cout-travail",
@@ -62,20 +62,20 @@
    "position": "Lance un plan d'autonomie stratégique pour les médicaments."
   },
   {
-   "ref": "entreprises-industrie/transmission-entreprises",
-   "position": "Supprime la fiscalité sur les transmissions de TPE/PME/ETI contre une détention d'au moins 10 ans, sur le modèle du Dutreil élargi."
-  },
-  {
    "ref": "entreprises-industrie/impots-production",
    "position": "Ramène les impôts de production au niveau moyen européen dès le premier quinquennat : suppression de la CFE (8,8 Md€) et de la CVAE (2,6 Md€), suppression de la C3S dans des zones de revitalisation."
   },
   {
-   "ref": "entreprises-industrie/filiere-automobile",
-   "position": "Renonce à l'interdiction de vente des voitures thermiques en 2035 et incite les constructeurs français à développer des véhicules propres abordables."
+   "ref": "entreprises-industrie/transmission-entreprises",
+   "position": "Supprime la fiscalité sur les transmissions de TPE/PME/ETI contre une détention d'au moins 10 ans, sur le modèle du Dutreil élargi."
   },
   {
    "ref": "entreprises-industrie/outre-mer",
    "position": "Pérennise la défiscalisation (évaluée tous les trois ans), préserve les aides à l'investissement productif (0,1 Md€), hausse de 0,7 Md€ de la mission Outre-mer et valorise le potentiel des territoires."
+  },
+  {
+   "ref": "entreprises-industrie/filiere-automobile",
+   "position": "Renonce à l'interdiction de vente des voitures thermiques en 2035 et incite les constructeurs français à développer des véhicules propres abordables."
   },
   {
    "ref": "entreprises-industrie/investissement-productif",

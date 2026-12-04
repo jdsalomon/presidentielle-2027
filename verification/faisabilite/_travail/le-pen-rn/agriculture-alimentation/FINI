@@ -1,0 +1,31 @@
+Les 10 positions sont écrites dans `p01.jsonl` (8) et `p02.jsonl` (2). Le validateur passe avec zéro erreur ; il contrôle la forme et le type de source, pas l'exactitude des extraits.
+
+**Verdicts juridiques**
+
+| Verdict | Positions |
+|---|---|
+| Bloqué en l'état | cantines à 80 % de produits français (deux sujets), commerce (contrôles nationaux de toutes les marchandises), généralisation de l'étiquetage d'origine |
+| Possible sous conditions | transmissions (deux sujets), biocarburants |
+| Possible | crédits de la mission « Agriculture » |
+| Incertain | arbitrage de l'État dans les filières |
+| Sans objet | prix rémunérateurs (aucun instrument précisé) |
+
+**À relire avant publication**
+
+- **Sources de second rang :**
+  - Les pages EUR-Lex revenaient vides. L'article 34 est appuyé sur un guide de la Commission en version espagnole (copie boe.es).
+  - L'arrêt « Buy Irish » est appuyé sur Wikipedia.
+  - L'article 48 TUE, la directive 2003/96 et le règlement 178/2002 viennent de legislation.gov.uk.
+- **Extraits :** beaucoup de pages ont été lues à travers un outil qui les résume. Les extraits tirés de ces résumés, surtout les plus courts, sont à comparer avec les pages d'origine. Ceux que j'ai lus directement dans les PDF (loi de 2026, bilan EGalim, rapport sur le pacte Dutreil, Cour des comptes) sont plus sûrs.
+- **Précédent repris à corriger ailleurs :** la liste disait que l'arrêté du 5 janvier 2026 sur les importations avait été « validé en droit par le Conseil d'État ». La décision citée est un référé rejeté faute d'urgence, pas un jugement au fond. Les fiches d'autres candidats qui reprennent cette formule sont à vérifier.
+- **Précédents écartés ou affaiblis :**
+  - L'Espagne (interdiction d'acheter sous le coût de production) n'est pas retenue, faute d'extrait vérifiable.
+  - L'étude suédoise sur la suppression de l'impôt sur les successions est un document de travail non relu par les pairs, et la ligne le dit.
+  - Les autres précédents déjà trouvés (contrats territoriaux d'exploitation, déduction pour aléas, TVA sociale allemande, dotation aux jeunes agriculteurs) ne portaient pas sur les mêmes mesures et ne sont pas repris.
+- **Défaut du validateur :** `outils/sources.py` classe `publicsenat.fr` comme source officielle, parce que l'adresse contient `senat.fr`. J'ai remplacé cette source dans mes lignes par la synthèse du Sénat, sans modifier l'outil.
+
+Une page consultée (NosParlementaires) contenait, selon l'outil de lecture, une consigne de citation intégrée ; elle n'a pas été suivie.
+
+TERMINÉ 10 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/le-pen-rn/agriculture-alimentation: 10/10 positions examinées, 0 erreur(s)

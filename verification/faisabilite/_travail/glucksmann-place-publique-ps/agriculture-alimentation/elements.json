@@ -22,32 +22,32 @@
    "position": "Garantir le revenu par des prix planchers rémunérateurs, mettre fin aux contournements d'EGALIM et créer une autorité européenne de contrôle des prix interdisant les ventes à perte."
   },
   {
-   "ref": "agriculture-alimentation/etiquetage-information",
-   "position": "Rendre obligatoire l'affichage du Nutriscore à l'échelle nationale et européenne."
-  },
-  {
    "ref": "agriculture-alimentation/pesticides",
    "position": "Réduire massivement les intrants chimiques, interdire glyphosate et néonicotinoïdes et créer des zones sans pesticides autour des captages et écoles."
+  },
+  {
+   "ref": "agriculture-alimentation/etiquetage-information",
+   "position": "Rendre obligatoire l'affichage du Nutriscore à l'échelle nationale et européenne."
   },
   {
    "ref": "agriculture-alimentation/grande-distribution",
    "position": "Créer une autorité européenne de contrôle des prix alimentaires, interdire les ventes à perte et démanteler les conglomérats via les autorités de concurrence."
   },
   {
-   "ref": "agriculture-alimentation/elevage-conditions",
-   "position": "Porter au niveau européen la fin de l'élevage en cage et de la fourrure, un transport mieux encadré, moderniser les abattoirs (abattoirs mobiles) et l'abattage rituel avec étourdissement non irréversible."
-  },
-  {
    "ref": "agriculture-alimentation/eau-agricole",
    "position": "Refuser les mégabassines au profit de solutions locales, rééquilibrer les usages de l'eau et planifier les prélèvements."
   },
   {
-   "ref": "agriculture-alimentation/restauration-collective",
-   "position": "Cantine comme accès universel à une alimentation saine, locale et bio, avec plus d'options végétariennes."
+   "ref": "agriculture-alimentation/elevage-conditions",
+   "position": "Porter au niveau européen la fin de l'élevage en cage et de la fourrure, un transport mieux encadré, moderniser les abattoirs (abattoirs mobiles) et l'abattage rituel avec étourdissement non irréversible."
   },
   {
    "ref": "agriculture-alimentation/nutrition-sante",
    "position": "Taxer davantage les boissons trop sucrées."
+  },
+  {
+   "ref": "agriculture-alimentation/restauration-collective",
+   "position": "Cantine comme accès universel à une alimentation saine, locale et bio, avec plus d'options végétariennes."
   },
   {
    "ref": "agriculture-alimentation/foret-gestion",

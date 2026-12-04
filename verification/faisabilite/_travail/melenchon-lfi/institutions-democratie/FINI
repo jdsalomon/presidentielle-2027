@@ -1,0 +1,14 @@
+Les 38 positions sont examinées et la validation finale donne 0 erreur. Les lignes sont dans `p01.jsonl` à `p05.jsonl`, sous `verification/faisabilite/_travail/melenchon-lfi/institutions-democratie/`.
+
+Le validateur contrôle la forme et le type des sources, pas la justesse du fond. À relire en priorité :
+
+- **Verdicts politiques :** beaucoup s'appuient seulement sur la composition du Sénat ou sur la règle de vote. Je n'y ai pas relevé de position datée des groupes, et les explications le disent généralement. « Autres acteurs » ne signifie donc pas qu'un accord ou une opposition est établi.
+- **Extraits :** une partie vient de la restitution des pages par l'outil de lecture web, ou de résumés de recherche (par exemple l'article de Sud Radio sur les pétitions). Je ne les ai pas tous recontrôlés mot à mot.
+- **Vote à 16 ans :** l'extrait cité pour l'Autriche n'est que le titre de l'article. Le résultat indiqué vient d'un résumé de la page, il faut donc le vérifier dans le texte.
+- **Précédents signalés « pas d'évaluation trouvée » :** pour certains (Suède, Pérou, inscription automatique aux États-Unis), une étude existe et son résultat est rapporté. Son adresse n'est simplement pas dans les domaines reconnus par le validateur.
+- **Sources indirectes :** plusieurs décisions et textes sont cités via la presse ou des sites spécialisés plutôt que par la publication officielle.
+- **Analyses juridiques peu étayées :** certaines explications vont au-delà de l'extrait cité, qui n'est parfois qu'un article général de la Constitution. C'est notamment le cas pour la Nouvelle-Calédonie, le seuil de validité des élections et la limitation des mandats.
+
+TERMINÉ 38 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/melenchon-lfi/institutions-democratie: 38/38 positions examinées, 0 erreur(s)

@@ -1,0 +1,18 @@
+Les 20 positions sont examinées, dans `verification/faisabilite/_travail/attal-renaissance/energie-climat/` (`p01.jsonl` à `p03.jsonl`). La validation complète donne 0 erreur ; elle ne prouve pas que chaque extrait figure bien sur sa page.
+
+**À relire avant publication**
+- **Extraits non rouverts :** une partie des sources et extraits est reprise des fichiers d'autres candidats ou de la liste fournie, notamment des évaluations de la Cour des comptes, du NBER, d'Energy Policy, des directives européennes, de Citepa et de SFEN.
+- **Extraits non vérifiés sur la page :** au moins un, le titre de la loi n° 2026-554 sur l'hydroélectricité (Dalloz), vient d'un résumé de recherche. Les extraits obtenus par WebFetch passent aussi par un modèle intermédiaire et méritent un contrôle par échantillon.
+- **Sources secondaires :** faute de page officielle accessible, certains points reposent sur la presse, des blogs de cabinets ou un site de la filière E85. C'est le cas de la concession de lithium de Beauvoir, des déclarations de Friedrich Merz et du rapport de la Cour des comptes européenne sur les matières critiques.
+- **Analyses sans décision de justice :** le droit à la climatisation face à la copropriété et la portée d'une loi de programmation sur la fiscalité sont signalés comme des analyses.
+- **Textes en cours :** au 4 décembre, la loi sur le logement attend une nouvelle lecture après l'échec de la commission mixte paritaire du 2 décembre. Le résultat du vote du 3 décembre sur le congé climatique n'a pas été trouvé.
+
+**Écarts relevés entre le programme et les sources**
+- La trajectoire sur les fossiles (40 % en 2030, 30 % en 2035) est déjà celle qu'affiche la programmation de l'énergie de février 2026.
+- Le programme vise environ 75 €/MWh pour le nouveau nucléaire. Le prix de référence examiné à Bruxelles pour les six premiers EPR2 est estimé entre 85 et 115 €/MWh.
+- Pour la géothermie, la Cour des comptes juge peu réaliste, en l'état, un triplement de la chaleur produite d'ici 2035 ; le programme vise un quintuplement des capacités.
+- La dette commune européenne est classée « opposition déclarée » : il faut l'unanimité, et le chancelier allemand a écarté les euro-obligations en février 2026. La position sur le marché européen de l'énergie, qui inclut cette dette, a le même verdict.
+
+TERMINÉ 20 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/attal-renaissance/energie-climat: 20/20 positions examinées, 0 erreur(s)

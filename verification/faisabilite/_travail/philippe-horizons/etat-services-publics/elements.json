@@ -6,12 +6,12 @@
    "position": "Créer une Inspection nationale de l'enfance et recréer le corps préfectoral."
   },
   {
-   "ref": "etat-services-publics/effectifs",
-   "position": "Réduire de 250 000 les postes de fonctionnaires sur le quinquennat en ne remplaçant pas un départ à la retraite sur trois dans les fonctions de bureau, grâce à l'IA, sans licenciement."
-  },
-  {
    "ref": "etat-services-publics/remuneration",
    "position": "Ne pas aborder la question de la surrémunération des fonctionnaires outre-mer pendant le quinquennat."
+  },
+  {
+   "ref": "etat-services-publics/effectifs",
+   "position": "Réduire de 250 000 les postes de fonctionnaires sur le quinquennat en ne remplaçant pas un départ à la retraite sur trois dans les fonctions de bureau, grâce à l'IA, sans licenciement."
   },
   {
    "ref": "etat-services-publics/agences-operateurs",
@@ -26,20 +26,24 @@
    "position": "Aller plus loin que France services, avec postiers et travailleurs sociaux faisant les démarches à domicile pour les Français isolés."
   },
   {
-   "ref": "etat-services-publics/ia-administration",
-   "position": "Réponse automatique par agent IA en moins d'une minute pour les démarches du quotidien, avec recours humain possible, et zones d'accélération de l'IA."
-  },
-  {
-   "ref": "etat-services-publics/souverainete-numerique",
-   "position": "Déployer un Bouclier Cyber : centres de protection cyber des administrations publiques."
-  },
-  {
    "ref": "etat-services-publics/statut-contractuels",
    "position": "Recruter sous droit privé les nouveaux embauchés de l'État hors fonctions essentielles, option laissée aux collectivités ; reconnaître le métier d'AESH."
   },
   {
+   "ref": "etat-services-publics/ia-administration",
+   "position": "Réponse automatique par agent IA en moins d'une minute pour les démarches du quotidien, avec recours humain possible, et zones d'accélération de l'IA."
+  },
+  {
+   "ref": "etat-services-publics/investissement-services",
+   "position": "Rénover les bâtiments publics dans le cadre du plan d'adaptation climatique."
+  },
+  {
    "ref": "etat-services-publics/haute-fonction-publique",
    "position": "Recréer le corps préfectoral avec un statut particulier, le préfet devenant chef de toutes les administrations."
+  },
+  {
+   "ref": "etat-services-publics/souverainete-numerique",
+   "position": "Déployer un Bouclier Cyber : centres de protection cyber des administrations publiques."
   },
   {
    "ref": "etat-services-publics/commande-publique",
@@ -50,12 +54,20 @@
    "position": "Permettre au chef d'établissement de participer au recrutement et à l'évaluation de son équipe."
   },
   {
+   "ref": "etat-services-publics/acces-droits",
+   "position": "Exiger de la MDPH une première réponse sous deux mois et une décision définitive sous trois mois (délai moyen 2024 : 4,7 mois pour les enfants, 4,9 pour les adultes), avec solution provisoire si nécessaire."
+  },
+  {
+   "ref": "etat-services-publics/confiance-erreur",
+   "position": "Passer d'un régime d'autorisation à un régime de déclaration pour de nombreuses procédures, et exiger de la MDPH une première réponse sous deux mois et une décision définitive sous trois mois."
+  },
+  {
    "ref": "etat-services-publics/outre-mer-international",
    "position": "Ne pas aborder la surrémunération des fonctionnaires outre-mer pendant le quinquennat."
   },
   {
-   "ref": "etat-services-publics/confiance-erreur",
-   "position": "Passer d'un régime d'autorisation à un régime de déclaration pour de nombreuses procédures."
+   "ref": "etat-services-publics/accessibilite",
+   "position": "Exiger de la MDPH une première réponse sous deux mois et une décision définitive sous trois mois, avec solution d'accompagnement provisoire si la situation le justifie."
   }
  ]
 }

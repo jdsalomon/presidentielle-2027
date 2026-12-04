@@ -1,0 +1,15 @@
+Les 27 positions sont écrites dans `p01.jsonl` à `p04.jsonl`, dans `verification/faisabilite/_travail/melenchon-lfi/famille-enfance/`. Le validateur donne zéro erreur, mais il contrôle surtout la forme et le type des sources, pas leur contenu.
+
+**À vérifier avant publication**
+- **Extraits non recopiés d'une page ouverte :** plusieurs pages étaient bloquées (403, 404, captcha), vides ou en PDF illisible. Certains extraits viennent alors d'un résultat de recherche ou d'un résumé de la page, parfois réduits à un titre. Beaucoup sont signalés par « restitution », mais pas tous, par exemple pour le plan « 60 000 » logements étudiants ou la baisse des pédopsychiatres. La consigne n'est donc pas pleinement respectée sur ce point, et il faut relire les extraits à la source.
+- **Droit non vérifié article par article :**
+  - la portée de la directive sur les services audiovisuels pour l'interdiction de la publicité alimentaire ;
+  - la compatibilité d'une fin totale de la rétention des mineurs avec le futur règlement européen sur les retours ;
+  - l'article 4 de la Convention européenne appliqué au service obligatoire à dominante civile, classé « incertain ».
+- **Presse :** le vote du 15 octobre 2026 sur les pensions alimentaires ne repose que sur un site de presse.
+- **Textes encore en cours :** la commission mixte paritaire sur la protection des enfants s'est accordée le 3 décembre 2026, avant les votes définitifs. Les lignes sur l'honorabilité, la prescription et la prévention des violences seront à actualiser.
+- **Précédents manquants :** certaines positions n'en ont aucun, ou seulement un « pas d'évaluation trouvée ». Pour la participation des enfants et des jeunes, la revue de recherche repérée n'a pas été ouverte : elle est seulement mentionnée dans le bilan.
+
+TERMINÉ 27 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/melenchon-lfi/famille-enfance: 27/27 positions examinées, 0 erreur(s)

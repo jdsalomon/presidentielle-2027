@@ -62,16 +62,16 @@
     "comble_haut": "36.1"
    },
    "faisabilite": {
-    "themes": "4",
-    "positions": "61",
-    "possible": "25",
-    "sous_conditions": "14",
-    "bloque": "2",
-    "incertain": "14",
-    "majorite_suffit": "41",
-    "autres_acteurs": "14",
-    "opposition_declaree": "0",
-    "avec_precedent": "29"
+    "themes": "25",
+    "positions": "285",
+    "possible": "78",
+    "sous_conditions": "112",
+    "bloque": "45",
+    "incertain": "27",
+    "majorite_suffit": "178",
+    "autres_acteurs": "83",
+    "opposition_declaree": "1",
+    "avec_precedent": "220"
    },
    "fichiers": {
     "fiche": "candidats/le-pen-rn.md",
@@ -325,16 +325,16 @@
     "comble_haut": "56.9"
    },
    "faisabilite": {
-    "themes": "1",
-    "positions": "44",
-    "possible": "6",
-    "sous_conditions": "8",
-    "bloque": "9",
-    "incertain": "3",
-    "majorite_suffit": "2",
-    "autres_acteurs": "22",
-    "opposition_declaree": "2",
-    "avec_precedent": "16"
+    "themes": "25",
+    "positions": "828",
+    "possible": "336",
+    "sous_conditions": "321",
+    "bloque": "67",
+    "incertain": "45",
+    "majorite_suffit": "488",
+    "autres_acteurs": "270",
+    "opposition_declaree": "13",
+    "avec_precedent": "593"
    },
    "fichiers": {
     "fiche": "candidats/melenchon-lfi.md",
@@ -502,7 +502,18 @@
     "comble_bas": "27.1",
     "comble_haut": "41.7"
    },
-   "faisabilite": null,
+   "faisabilite": {
+    "themes": "25",
+    "positions": "347",
+    "possible": "112",
+    "sous_conditions": "180",
+    "bloque": "15",
+    "incertain": "14",
+    "majorite_suffit": "199",
+    "autres_acteurs": "117",
+    "opposition_declaree": "5",
+    "avec_precedent": "328"
+   },
    "fichiers": {
     "fiche": "candidats/philippe-horizons.md",
     "documents_texte": "corpus/3-centre/philippe-horizons/",
@@ -514,7 +525,9 @@
     "faits_md": "verification/faits/3-centre/philippe-horizons.md",
     "faits_jsonl": "verification/faits/3-centre/philippe-horizons.jsonl",
     "chiffrage_md": "verification/chiffrage/3-centre/philippe-horizons.md",
-    "chiffrage_jsonl": "verification/chiffrage/3-centre/philippe-horizons.jsonl"
+    "chiffrage_jsonl": "verification/chiffrage/3-centre/philippe-horizons.jsonl",
+    "faisabilite_md": "verification/faisabilite/3-centre/philippe-horizons.md",
+    "faisabilite_jsonl": "verification/faisabilite/3-centre/philippe-horizons.jsonl"
    }
   },
   {
@@ -572,7 +585,18 @@
     "comble_bas": "12.9",
     "comble_haut": "29.7"
    },
-   "faisabilite": null,
+   "faisabilite": {
+    "themes": "25",
+    "positions": "534",
+    "possible": "227",
+    "sous_conditions": "231",
+    "bloque": "16",
+    "incertain": "20",
+    "majorite_suffit": "285",
+    "autres_acteurs": "195",
+    "opposition_declaree": "17",
+    "avec_precedent": "466"
+   },
    "fichiers": {
     "fiche": "candidats/glucksmann-place-publique-ps.md",
     "documents_texte": "corpus/2-gauche/glucksmann-place-publique-ps/",
@@ -584,7 +608,9 @@
     "faits_md": "verification/faits/2-gauche/glucksmann-place-publique-ps.md",
     "faits_jsonl": "verification/faits/2-gauche/glucksmann-place-publique-ps.jsonl",
     "chiffrage_md": "verification/chiffrage/2-gauche/glucksmann-place-publique-ps.md",
-    "chiffrage_jsonl": "verification/chiffrage/2-gauche/glucksmann-place-publique-ps.jsonl"
+    "chiffrage_jsonl": "verification/chiffrage/2-gauche/glucksmann-place-publique-ps.jsonl",
+    "faisabilite_md": "verification/faisabilite/2-gauche/glucksmann-place-publique-ps.md",
+    "faisabilite_jsonl": "verification/faisabilite/2-gauche/glucksmann-place-publique-ps.jsonl"
    }
   },
   {
@@ -1472,7 +1498,18 @@
     "comble_bas": "11.1",
     "comble_haut": "18.4"
    },
-   "faisabilite": null,
+   "faisabilite": {
+    "themes": "23",
+    "positions": "276",
+    "possible": "77",
+    "sous_conditions": "157",
+    "bloque": "14",
+    "incertain": "11",
+    "majorite_suffit": "146",
+    "autres_acteurs": "93",
+    "opposition_declaree": "20",
+    "avec_precedent": "264"
+   },
    "fichiers": {
     "fiche": "candidats/attal-renaissance.md",
     "documents_texte": "corpus/3-centre/attal-renaissance/",
@@ -1484,7 +1521,9 @@
     "faits_md": "verification/faits/3-centre/attal-renaissance.md",
     "faits_jsonl": "verification/faits/3-centre/attal-renaissance.jsonl",
     "chiffrage_md": "verification/chiffrage/3-centre/attal-renaissance.md",
-    "chiffrage_jsonl": "verification/chiffrage/3-centre/attal-renaissance.jsonl"
+    "chiffrage_jsonl": "verification/chiffrage/3-centre/attal-renaissance.jsonl",
+    "faisabilite_md": "verification/faisabilite/3-centre/attal-renaissance.md",
+    "faisabilite_jsonl": "verification/faisabilite/3-centre/attal-renaissance.jsonl"
    }
   },
   {
@@ -1593,16 +1632,16 @@
     "comble_haut": "24.0"
    },
    "faisabilite": {
-    "themes": "22",
-    "positions": "296",
-    "possible": "86",
-    "sous_conditions": "142",
+    "themes": "25",
+    "positions": "317",
+    "possible": "91",
+    "sous_conditions": "154",
     "bloque": "33",
-    "incertain": "9",
-    "majorite_suffit": "180",
-    "autres_acteurs": "89",
+    "incertain": "11",
+    "majorite_suffit": "195",
+    "autres_acteurs": "93",
     "opposition_declaree": "0",
-    "avec_precedent": "247"
+    "avec_precedent": "266"
    },
    "fichiers": {
     "fiche": "candidats/lisnard-nouvelle-energie.md",

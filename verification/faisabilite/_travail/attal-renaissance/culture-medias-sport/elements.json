@@ -1,0 +1,17 @@
+{
+ "unite": "attal-renaissance/culture-medias-sport",
+ "a_examiner": [
+  {
+   "ref": "culture-medias-sport/edu-artistique",
+   "position": "Ouvre une concertation sur une révolution du temps scolaire : fondamentaux le matin et début d'après-midi, sport et culture (arts plastiques, musique) à partir de 15 heures."
+  },
+  {
+   "ref": "culture-medias-sport/sport-ecole",
+   "position": "Ouvre une concertation sur un temps scolaire où le sport et la culture occupent les après-midis à partir de 15 heures, les fondamentaux étant le matin et début d'après-midi."
+  },
+  {
+   "ref": "culture-medias-sport/patrimoine",
+   "position": "Simplifier drastiquement les contraintes des ABF empêchant pose de volets ou isolation des logements anciens."
+  }
+ ]
+}

@@ -26,6 +26,14 @@
    "position": "Mettre fin à la dépendance de l'État aux cabinets de conseil en encadrant strictement l'externalisation des missions stratégiques."
   },
   {
+   "ref": "finances-publiques-fiscalite/ue",
+   "position": "Augmenter massivement le budget de l'UE, lui donner des ressources propres, emprunt commun pour la transition écologique, doubler Europe Créative."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/fortune",
+   "position": "Effort fiscal sur les très hauts patrimoines et contribution exceptionnelle climat de 50 Md€ sur une seule année."
+  },
+  {
    "ref": "finances-publiques-fiscalite/successions",
    "position": "Grand chantier fiscal rééquilibrant la taxation entre travail, capital, héritage et retraites."
   },
@@ -34,28 +42,20 @@
    "position": "Annuler la hausse de taxe sur l'électricité de 2024 et moratoire sur toute nouvelle hausse."
   },
   {
-   "ref": "finances-publiques-fiscalite/ue",
-   "position": "Augmenter massivement le budget de l'UE, lui donner des ressources propres, emprunt commun pour la transition écologique, doubler Europe Créative."
-  },
-  {
-   "ref": "finances-publiques-fiscalite/banques",
-   "position": "Créer un label européen d'épargne finançant l'Europe, et doubler le plafond du livret A fusionné avec le LDDS en un Livret de souveraineté écologique et sociale rémunéré à 2,5 % pour prêter aux collectivités."
-  },
-  {
    "ref": "finances-publiques-fiscalite/trajectoire",
    "position": "Trajectoire crédible de désendettement pour emprunter à de meilleures conditions, avec stabilisation de la dette à l'horizon 2032 et neutralité carbone en 2050, chaque engagement étant financé."
   },
   {
-   "ref": "finances-publiques-fiscalite/fortune",
-   "position": "Effort fiscal sur les très hauts patrimoines et contribution exceptionnelle climat de 50 Md€ sur une seule année."
-  },
-  {
-   "ref": "finances-publiques-fiscalite/fraude",
-   "position": "Renforcer TRACFIN, créer un office national de lutte contre le blanchiment et un parquet financier européen."
+   "ref": "finances-publiques-fiscalite/ir",
+   "position": "Grand chantier fiscal rééquilibrant travail, capital, héritage et retraites."
   },
   {
    "ref": "finances-publiques-fiscalite/local",
    "position": "Loi pluriannuelle des finances locales et renforcement du pouvoir d'imposition des collectivités."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/banques",
+   "position": "Créer un label européen d'épargne finançant l'Europe, et doubler le plafond du livret A fusionné avec le LDDS en un Livret de souveraineté écologique et sociale rémunéré à 2,5 % pour prêter aux collectivités."
   },
   {
    "ref": "finances-publiques-fiscalite/invest",
@@ -66,16 +66,16 @@
    "position": "Supprimer les avantages fiscaux inefficaces, notamment pour grandes entreprises et ultra-riches, les niches polluantes et les exonérations sur le kérosène."
   },
   {
-   "ref": "finances-publiques-fiscalite/ir",
-   "position": "Grand chantier fiscal rééquilibrant travail, capital, héritage et retraites."
-  },
-  {
-   "ref": "finances-publiques-fiscalite/capital",
-   "position": "Grand chantier fiscal rééquilibrant travail, capital, héritage et retraites."
+   "ref": "finances-publiques-fiscalite/fraude",
+   "position": "Renforcer TRACFIN, créer un office national de lutte contre le blanchiment et un parquet financier européen."
   },
   {
    "ref": "finances-publiques-fiscalite/subventions",
    "position": "Fonds pérenne pour éducation populaire et vie associative, financement stable de la presse par taxe sur le numérique, « bon pour la démocratie » pour les partis, contribution sur les transferts sportifs."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/capital",
+   "position": "Grand chantier fiscal rééquilibrant travail, capital, héritage et retraites."
   },
   {
    "ref": "finances-publiques-fiscalite/tva",
@@ -86,20 +86,20 @@
    "position": "Fin des exonérations sur le kérosène, hausse de la taxe sur les billets d'avion, taxe sur jets, yachts et SUV, taxe sur les camions européens en transit, suppression des niches polluantes."
   },
   {
-   "ref": "finances-publiques-fiscalite/immo",
-   "position": "Barèmes progressifs et dissuasifs sur la vacance longue."
-  },
-  {
    "ref": "finances-publiques-fiscalite/sante",
    "position": "Finir avec la tarification à l'acte au profit d'un financement global, territorial et pluriannuel, sortir de l'ONDAM annuel pour la prévention et taxer davantage les boissons sucrées."
   },
   {
-   "ref": "finances-publiques-fiscalite/logement",
-   "position": "Créer un fonds national pour aider les collectivités à acquérir du foncier et développer du logement abordable (plan Marshall pour le logement)."
+   "ref": "finances-publiques-fiscalite/immo",
+   "position": "Barèmes progressifs et dissuasifs sur la vacance longue."
   },
   {
    "ref": "finances-publiques-fiscalite/sud",
    "position": "Atteindre progressivement 0,7 % du RNB pour l'aide au développement via une programmation budgétaire annuelle et tenir les engagements de solidarité financière climatique envers le Sud."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/logement",
+   "position": "Créer un fonds national pour aider les collectivités à acquérir du foncier et développer du logement abordable (plan Marshall pour le logement)."
   },
   {
    "ref": "finances-publiques-fiscalite/cir",

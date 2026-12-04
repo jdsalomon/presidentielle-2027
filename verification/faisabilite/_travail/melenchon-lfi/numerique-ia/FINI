@@ -1,0 +1,17 @@
+Les 34 positions sont examinées et écrites dans `verification/faisabilite/_travail/melenchon-lfi/numerique-ia/`, fichiers `p01.jsonl` à `p05.jsonl`. La validation complète donne zéro erreur. Elle vérifie la structure et le type des sources, pas l'exactitude du fond.
+
+À relire avant publication :
+
+- **Sources non rouvertes :** trois viennent de travaux déjà présents dans le projet (rapport de la Cour des comptes sur la fibre, rejet du budget 2027 par l'Assemblée, note du Parlement européen sur les réseaux numériques).
+- **Extraits :** ils m'ont été restitués par l'outil de lecture web, qui résume les pages. Leur littéralité mérite un contrôle par sondage.
+- **Sources faibles :**
+  - L'article sur les coupures d'internet (L. 115-3) est cité d'après un site privé.
+  - La nouvelle procédure américaine contre la taxe sur les services numériques ne repose que sur un titre de presse.
+  - Plusieurs précédents s'appuient sur la presse et sont alors marqués « pas d'évaluation trouvée ».
+- **Droit non vérifié sur le texte :** certains raisonnements européens (commande publique, interopérabilité, droit d'auteur, service universel) n'ont pas été contrôlés sur les textes eux-mêmes. La plupart des lignes concernées le disent, mais pas forcément toutes.
+- **Affirmations sans source jointe :** quelques points des explications n'ont pas d'extrait propre, par exemple l'article L. 1 du code du travail, la loi du 24 août 2026 sur le téléphone au lycée et la position américaine de 2019 sur la taxe.
+- **Positions politiques :** pour plusieurs mesures, je n'ai pas recherché la position des acteurs concernés, et la ligne l'indique le plus souvent.
+
+TERMINÉ 34 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/melenchon-lfi/numerique-ia: 34/34 positions examinées, 0 erreur(s)

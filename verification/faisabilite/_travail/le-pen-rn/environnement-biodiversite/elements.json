@@ -18,12 +18,12 @@
    "position": "Démanteler certains parcs éoliens mettant en cause le patrimoine naturel ou historique."
   },
   {
-   "ref": "environnement-biodiversite/zfe-air",
-   "position": "Supprimer les zones à faibles émissions."
-  },
-  {
    "ref": "environnement-biodiversite/fiscalite-finance",
    "position": "Supprimer le fonds vert hors dépenses pour inondations et feux de forêts (0,46 Md€, 2026)."
+  },
+  {
+   "ref": "environnement-biodiversite/zfe-air",
+   "position": "Supprimer les zones à faibles émissions."
   },
   {
    "ref": "environnement-biodiversite/transport-mobilite",

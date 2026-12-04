@@ -1,0 +1,21 @@
+Les 43 positions sont examinées et écrites dans `verification/faisabilite/_travail/melenchon-lfi/culture-medias-sport/` (`p01.jsonl` à `p06.jsonl`). La validation complète passe avec zéro erreur. Elle contrôle le format et le type de source, pas l'exactitude du contenu.
+
+À vérifier avant publication :
+
+- **Extraits à recontrôler :** les pages ont été lues via un outil qui les résume. Les extraits sont les citations qu'il a rendues, parfois tirées d'une traduction ou d'une reproduction, et n'ont pas été comparés mot à mot à l'original.
+- **Sources reprises :** certaines viennent de la liste des précédents déjà trouvés ou des fiches d'autres candidats, et je ne les ai pas toutes rouvertes. C'est notamment le cas pour la Cour des comptes sur l'éducation artistique, l'étude finlandaise sur la presse, l'étude du NBER et l'avis du Sénat sur les aides à la presse.
+- **PDF illisibles et pages refusées :** plusieurs rapports officiels n'ont pas pu être lus. Quand un résultat ne reposait que sur la presse, il est marqué « pas d'évaluation trouvée ».
+- **Sources faibles :**
+  - la presse ou des sites privés pour certaines positions d'acteurs et certains points de droit (jeux vidéo, arrêt Diarra, procédures bâillons) ;
+  - des reproductions non officielles pour la décision européenne sur la chasse à courre, le règlement sur l'IA et la directive de 2019 sur le droit d'auteur ;
+  - deux extraits qui prouvent peu : la mention « Rassemblement national » dans le compte rendu sur la concentration des médias, et la fiche Arcom sur le traité Arte.
+- **Affirmations non confirmées par une page ouverte :** quelques-unes viennent seulement d'un résultat de recherche. La plupart le signalent dans le texte, mais pas toutes, par exemple l'annonce ministérielle d'une réforme des aides à la presse.
+- **Points juridiques restés « incertain » :**
+  - la redevance sur le domaine public (positions sur le financement et la fiscalité de la culture) ;
+  - l'élection par le Parlement des présidents de l'audiovisuel public ;
+  - l'interdiction élargie des sondages.
+- **Chiffre manquant :** la part actuelle de la dépense culturelle française dans le PIB n'a pas pu être vérifiée, alors que la position vise 1 %.
+
+TERMINÉ 43 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/melenchon-lfi/culture-medias-sport: 43/43 positions examinées, 0 erreur(s)

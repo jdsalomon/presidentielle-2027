@@ -6,12 +6,12 @@
    "position": "Instaurer une agriculture relocalisée, diversifiée et écologique avec 500 000 emplois agricoles et faciliter l'analyse des sols des jardins créoles pour encourager l'agroécologie."
   },
   {
-   "ref": "environnement-biodiversite/biodiversite-protection",
-   "position": "Plan national de restauration des écosystèmes, diagnostic régulier de leur état dans les comptes publics, au moins 25 % de forêt en libre évolution, protection de la biodiversité ultramarine et accès respectueux à la nature."
-  },
-  {
    "ref": "environnement-biodiversite/pesticides",
    "position": "Interdiction immédiate des plus dangereux (glyphosate, néonicotinoïdes), réduction planifiée des doses, interdiction d'importer des productions en contenant, zones tampons autour des habitations, écoles, crèches et hôpitaux, fin de l'export des pesticides interdits en Europe."
+  },
+  {
+   "ref": "environnement-biodiversite/biodiversite-protection",
+   "position": "Plan national de restauration des écosystèmes, diagnostic régulier de leur état dans les comptes publics, au moins 25 % de forêt en libre évolution, protection de la biodiversité ultramarine et accès respectueux à la nature."
   },
   {
    "ref": "environnement-biodiversite/zan",
@@ -30,14 +30,6 @@
    "position": "Régies locales d'eau et d'assainissement (100 % public) avec habitants et salariés, haut-commissariat à l'eau, éco-régions calées sur les bassins-versants, eau comme commun dans la Constitution et police de l'eau triplée."
   },
   {
-   "ref": "environnement-biodiversite/condition-elevage",
-   "position": "Interdire les fermes-usines, l'élevage en batterie, le broyage des oisillons, les mutilations et la fourrure, et fixer de nouvelles normes (air libre, pâturage, densité, surface)."
-  },
-  {
-   "ref": "environnement-biodiversite/nature-en-ville",
-   "position": "Désimperméabiliser les sols et créer des îlots et corridors de fraîcheur."
-  },
-  {
    "ref": "environnement-biodiversite/commerce-international",
    "position": "Imposer les normes sociales et écologiques aux importations, protectionnisme écologique avec taxe kilométrique aux frontières de l'UE, rupture avec Mercosur, interdiction d'importer des productions avec pesticides interdits et d'exporter les pesticides prohibés."
   },
@@ -46,8 +38,16 @@
    "position": "Donner moyens humains et financiers à l'État et à ses opérateurs (Cerema, ONF, OFB, Météo-France), multiplier au moins par trois la police de l'eau et les inspecteurs, stopper la privatisation de l'ONF, créer un Défenseur des biens communs et des Défenseurs de la nature communaux."
   },
   {
+   "ref": "environnement-biodiversite/condition-elevage",
+   "position": "Interdire les fermes-usines, l'élevage en batterie, le broyage des oisillons, les mutilations et la fourrure, et fixer de nouvelles normes (air libre, pâturage, densité, surface)."
+  },
+  {
    "ref": "environnement-biodiversite/friches-urbanisme",
    "position": "Stopper l'étalement urbain, soumettre les nouvelles grandes et moyennes surfaces au ZAN et créer un droit de préemption communal sur les zones stratégiques de la planification écologique."
+  },
+  {
+   "ref": "environnement-biodiversite/nature-en-ville",
+   "position": "Désimperméabiliser les sols et créer des îlots et corridors de fraîcheur."
   },
   {
    "ref": "environnement-biodiversite/forets",
@@ -58,24 +58,8 @@
    "position": "Plan de dépollution de la Méditerranée et des autres façades, renforcer et créer des aires marines protégées, moratoires sur les forages en Méditerranée et l'extraction en eaux profondes, plan contre les sargasses, interdiction des prélèvements massifs de sable et accueil de la COP Océans 2028."
   },
   {
-   "ref": "environnement-biodiversite/eau-reseaux-qualite",
-   "position": "Rénover l'intégralité des réseaux d'eau et d'assainissement et analyser systématiquement PFAS, pesticides, microplastiques et résidus médicamenteux avec des seuils plus stricts."
-  },
-  {
-   "ref": "environnement-biodiversite/plastique-consigne",
-   "position": "Interdire immédiatement les plastiques à usage unique, restaurer la consigne du verre, dépolluer les mers des déchets plastiques et relancer un traité international contre les plastiques."
-  },
-  {
    "ref": "environnement-biodiversite/reemploi-reparation",
    "position": "Service public du réemploi, maillage de recycleries et d'ateliers de réparation, abolition de l'obsolescence programmée, indice de durabilité généralisé, pièces détachées obligatoires et réemploi obligatoire en priorité."
-  },
-  {
-   "ref": "environnement-biodiversite/eolien",
-   "position": "Déployer l'éolien en mer (au moins 45 GW en 2050) et interdire photovoltaïque et éolien exigeant des coupes rases."
-  },
-  {
-   "ref": "environnement-biodiversite/mines",
-   "position": "Stratégie nationale de sobriété métal, moratoire sur les forages en Méditerranée et l'extraction en eaux profondes et interdiction des prélèvements massifs de sable marin."
   },
   {
    "ref": "environnement-biodiversite/justice-ecocide",
@@ -86,6 +70,30 @@
    "position": "Revenir sur l'affaiblissement des normes environnementales et de la participation publique du précédent quinquennat, dont les décrets permettant aux préfets de déroger."
   },
   {
+   "ref": "environnement-biodiversite/eau-reseaux-qualite",
+   "position": "Rénover l'intégralité des réseaux d'eau et d'assainissement et analyser systématiquement PFAS, pesticides, microplastiques et résidus médicamenteux avec des seuils plus stricts."
+  },
+  {
+   "ref": "environnement-biodiversite/plastique-consigne",
+   "position": "Interdire immédiatement les plastiques à usage unique, restaurer la consigne du verre, dépolluer les mers des déchets plastiques et relancer un traité international contre les plastiques."
+  },
+  {
+   "ref": "environnement-biodiversite/rep-ecoconception",
+   "position": "Imposer l'écoconception, généraliser l'indice de durabilité avec exclusion des produits insuffisants, encadrer le prix des pièces et réorganiser les filières REP en priorité à la réduction des déchets."
+  },
+  {
+   "ref": "environnement-biodiversite/eolien",
+   "position": "Déployer l'éolien en mer (au moins 45 GW en 2050) et interdire photovoltaïque et éolien exigeant des coupes rases."
+  },
+  {
+   "ref": "environnement-biodiversite/mines",
+   "position": "Stratégie nationale de sobriété métal, moratoire sur les forages en Méditerranée et l'extraction en eaux profondes et interdiction des prélèvements massifs de sable marin."
+  },
+  {
+   "ref": "environnement-biodiversite/fiscalite-finance",
+   "position": "Pénaliser la détention et l'usage d'actifs aggravant le changement climatique et renchérir le crédit des entreprises dont la comptabilité carbone contrevient à l'accord de Paris."
+  },
+  {
    "ref": "environnement-biodiversite/ogm-semences",
    "position": "Refuser OGM et nouvelles techniques génomiques et interdire les brevets sur les organismes vivants."
   },
@@ -94,12 +102,12 @@
    "position": "Lutter contre la pêche illégale, empêcher la pêche électrique, en finir avec les engins destructeurs, interdire les navires-usines dans les 12 milles et allouer quotas et subventions selon des critères sociaux et environnementaux."
   },
   {
-   "ref": "environnement-biodiversite/pfas-chimiques",
-   "position": "Planifier la sortie des PFAS (fabrication, importation, vente), réévaluer les substances chimiques, plan « zéro exposition » aux perturbateurs endocriniens, liste d'interdiction par précaution, analyses de l'eau, centre de régénération des charbons actifs, lutte contre le cadmium et moratoire sur les incinérateurs."
+   "ref": "environnement-biodiversite/eau-tarif-acces",
+   "position": "Gratuité des mètres cubes indispensables, suppression de l'abonnement, tarification progressive et différenciée, fin des coupures avec sanctions, fontaines et sanitaires publics gratuits et annulation de dettes en Outre-mer."
   },
   {
-   "ref": "environnement-biodiversite/rep-ecoconception",
-   "position": "Imposer l'écoconception, généraliser l'indice de durabilité avec exclusion des produits insuffisants, encadrer le prix des pièces et réorganiser les filières REP en priorité à la réduction des déchets."
+   "ref": "environnement-biodiversite/pfas-chimiques",
+   "position": "Planifier la sortie des PFAS (fabrication, importation, vente), réévaluer les substances chimiques, plan « zéro exposition » aux perturbateurs endocriniens, liste d'interdiction par précaution, analyses de l'eau, centre de régénération des charbons actifs, lutte contre le cadmium et moratoire sur les incinérateurs."
   },
   {
    "ref": "environnement-biodiversite/zfe-air",
@@ -114,20 +122,20 @@
    "position": "Créer un haut-commissariat dédié à la condition animale."
   },
   {
+   "ref": "environnement-biodiversite/planification-climat",
+   "position": "Communes comme échelon de base de la planification, régions réorganisées en éco-régions calées sur les bassins-versants, avec renforcement de l'ingénierie des territoires."
+  },
+  {
+   "ref": "environnement-biodiversite/education-env",
+   "position": "Intégrer l'enjeu écologique dans les programmes de la maternelle au lycée avec enseignements pratiques et engager la bifurcation écologique de l'enseignement et de la recherche."
+  },
+  {
    "ref": "environnement-biodiversite/reduction-produits-animaux",
    "position": "Réduire de 50 % la consommation moyenne de protéines animales (viande, poisson, produits laitiers, œufs)."
   },
   {
-   "ref": "environnement-biodiversite/eau-tarif-acces",
-   "position": "Gratuité des mètres cubes indispensables, suppression de l'abonnement, tarification progressive et différenciée, fin des coupures avec sanctions, fontaines et sanitaires publics gratuits et annulation de dettes en Outre-mer."
-  },
-  {
    "ref": "environnement-biodiversite/dechets-traitement",
    "position": "Réemploi, compostage et recyclage obligatoires dans cet ordre, moratoire sur les nouveaux incinérateurs avec plan contre leurs pollutions."
-  },
-  {
-   "ref": "environnement-biodiversite/fiscalite-finance",
-   "position": "Pénaliser la détention et l'usage d'actifs aggravant le changement climatique et renchérir le crédit des entreprises dont la comptabilité carbone contrevient à l'accord de Paris."
   },
   {
    "ref": "environnement-biodiversite/experimentation-animale",
@@ -140,14 +148,6 @@
   {
    "ref": "environnement-biodiversite/international-env",
    "position": "Organisation mondiale de l'environnement, tribunal international de justice climatique, traités sur les plastiques, la haute mer et les multinationales, pôles en biens communs, COP Océans 2028 en France, force d'intervention écologique de l'ONU et coopération contre les trafics."
-  },
-  {
-   "ref": "environnement-biodiversite/planification-climat",
-   "position": "Communes comme échelon de base de la planification, régions réorganisées en éco-régions calées sur les bassins-versants, avec renforcement de l'ingénierie des territoires."
-  },
-  {
-   "ref": "environnement-biodiversite/education-env",
-   "position": "Intégrer l'enjeu écologique dans les programmes de la maternelle au lycée avec enseignements pratiques et engager la bifurcation écologique de l'enseignement et de la recherche."
   },
   {
    "ref": "environnement-biodiversite/risques-industriels-icpe",
@@ -170,6 +170,10 @@
    "position": "Faire reculer la publicité dans l'espace public, interdire prospectus et panneaux numériques, proscrire la publicité des produits les plus émetteurs et interdire les mentions mensongères comme « neutre en carbone »."
   },
   {
+   "ref": "environnement-biodiversite/sante-environnement",
+   "position": "Intégrer la santé environnementale à toutes les politiques (évaluation des projets et lois), plan d'éradication des maladies chroniques liées aux pollutions, plans par éco-région, doublement du budget de recherche environnement-santé-travail et formation des professionnels de santé."
+  },
+  {
    "ref": "environnement-biodiversite/dechets-nucleaires",
    "position": "Mettre fin au projet d'enfouissement des déchets nucléaires et poursuivre la recherche d'un traitement à long terme."
   },
@@ -188,10 +192,6 @@
   {
    "ref": "environnement-biodiversite/risques-climat",
    "position": "Adapter les zones habitées et cultivées au changement climatique : désimperméabiliser les sols, créer des îlots et corridors de fraîcheur."
-  },
-  {
-   "ref": "environnement-biodiversite/sante-environnement",
-   "position": "Intégrer la santé environnementale à toutes les politiques (évaluation des projets et lois), plan d'éradication des maladies chroniques liées aux pollutions, plans par éco-région, doublement du budget de recherche environnement-santé-travail et formation des professionnels de santé."
   },
   {
    "ref": "environnement-biodiversite/aquaculture-poissons",

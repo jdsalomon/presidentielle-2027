@@ -1,0 +1,18 @@
+Les 25 positions sont examinées dans `p01.jsonl` à `p04.jsonl`, et le validateur passe avec 0 erreur. Il contrôle surtout la forme et le type de sources, pas l'exactitude des extraits.
+
+**Verdicts à relire en priorité**
+- **Plafond de 5 logements transmissibles** : classé « bloqué en l'état » (article 17 de la Déclaration de 1789), parce que le programme ne prévoit pas d'indemnité. Avec une indemnité juste et préalable, l'analyse changerait.
+- **Encadrement du prix du foncier** : « incertain », l'instrument n'étant pas précisé et aucune décision sur un plafonnement général n'ayant été trouvée.
+- **Quotas de matériaux** : la décision 2013-317 QPC, qui a censuré une obligation de quantité minimale de bois, pose une condition réelle. Je l'ai aussi invoquée pour la sortie du fioul et du gaz, mais ce n'est là qu'une analogie, plus fragile.
+
+**Limites des sources, à vérifier avant publication**
+- **Extraits non rouverts** : plusieurs sources et précédents sont repris des fiches Le Pen et Lisnard du même thème (Green Deal, rapport de la Cour des comptes sur la rénovation, norme minimale anglaise, SRU et Massachusetts, logement d'abord, Destatis, entre autres).
+- **Pages lues à travers un outil de résumé** : les extraits n'ont pas été comparés à la page brute. Celui de l'article L635-1 du code de la construction vient en particulier d'un résumé de recherche, l'outil n'ayant rendu qu'une paraphrase en anglais.
+- **Extraits faibles** : certains sont très courts (« dénaturer », « Anru 3 ») ou n'appuient pas directement l'explication. Pour la décision 2026-901 DC (aides au logement des étudiants étrangers), l'extrait reprend le grief des requérants et non la réponse du Conseil.
+- **PDF illisibles ou pages inaccessibles** : le rapport de la Cour des comptes sur l'encadrement des loyers et le rapport du Sénat sur la rénovation urbaine n'ont pas pu être lus.
+- **Précédents appuyés sur la presse** : quand la source primaire manquait, le résultat est marqué « pas d'évaluation trouvée ».
+- **Chiffres de la position** : les 8 Md€ de revalorisation des aides au logement n'ont pas été vérifiés, et les 3 Md€ pour les logements d'urgence non plus.
+
+TERMINÉ 25 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/melenchon-lfi/logement: 25/25 positions examinées, 0 erreur(s)

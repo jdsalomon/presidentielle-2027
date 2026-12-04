@@ -1,0 +1,25 @@
+{
+ "unite": "attal-renaissance/logement",
+ "a_examiner": [
+  {
+   "ref": "logement/renovation-energetique-aides",
+   "position": "Rénovation thermique massive contre canicules et froid, et assouplissement des contraintes des ABF sur volets et isolation."
+  },
+  {
+   "ref": "logement/construction-volume",
+   "position": "Veut une loi de programmation pour le logement sur cinq ans, avec trois objectifs : relancer la construction, mener une rénovation durable et former les futurs artisans du bâtiment."
+  },
+  {
+   "ref": "logement/adaptation-chaleur",
+   "position": "Droit à la climatisation en neutralisant les blocages de copropriétés dès l'été prochain et rénovation thermique massive."
+  },
+  {
+   "ref": "logement/urbanisme-procedures",
+   "position": "Un seul recours par projet, décision définitive sous dix-huit mois maximum, et simplification des contraintes des ABF."
+  },
+  {
+   "ref": "logement/chauffage-energies",
+   "position": "Développer pompes à chaleur, géothermie et réseaux de chaleur."
+  }
+ ]
+}

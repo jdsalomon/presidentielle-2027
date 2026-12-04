@@ -1,0 +1,38 @@
+Les 6 positions sont examinées et écrites dans `verification/faisabilite/_travail/le-pen-rn/retraites/p01.jsonl`. La validation finale donne 0 erreur, après correction d'un précédent italien qui ne reposait pas sur une évaluation.
+
+| Position | Juridique | Politique | Précédents |
+|---|---|---|---|
+| Âge légal | loi, possible | majorité à l'Assemblée suffit | Allemagne, Pologne, France 2010 |
+| Pénibilité et carrières longues | loi, sous conditions | majorité suffit | Allemagne |
+| Indexation | loi, possible | majorité suffit | aucun |
+| Cumul emploi-retraite (médecins, infirmiers) | loi, sous conditions | majorité suffit | France 2023 |
+| Durée de cotisation | loi, possible | majorité suffit | Italie, Autriche |
+| Fiscalité des pensions | loi, possible | majorité suffit | aucun |
+
+**À savoir sur le fond**
+- **Fiscalité des pensions :** le « forfaitaire » visé semble être le forfait de 2 000 € du projet de budget 2026, que l'Assemblée a rejeté. L'abattement de 10 % est maintenu, donc la position serait déjà satisfaite pour 2026. L'intitulé de la liste, « Baisse des hautes pensions et alignement fiscal », ne correspond pas à ce contenu et mérite d'être revu.
+- **Cumul emploi-retraite :** la position date d'avant la campagne. Des décrets de novembre 2026 prévoient déjà certaines dérogations pour les médecins et les infirmiers.
+- **Indexation 2027 :** le sort de la sous-indexation n'était pas tranché au 4 décembre 2026. Cette ligne sera à mettre à jour après le vote du budget de la Sécurité sociale.
+
+**Solidité des sources, à vérifier avant publication**
+- Les extraits viennent d'un outil qui résume les pages. Ils n'ont pas été comparés au texte brut.
+- L'extrait de Vie publique sur la suspension de la réforme vient du résultat de recherche : la page elle-même s'est ouverte vide.
+- Plusieurs points reposent sur la presse ou des sites spécialisés : réactions du Medef et de la CFDT, décrets sur le cumul, rejet du forfait. Je n'ai pas ouvert les décrets ni la loi de finances sur Légifrance.
+- Le précédent italien est marqué « pas d'évaluation trouvée », faute d'avoir ouvert le rapport de l'INPS.
+- Le coût d'un retour à 62 ans n'est pas chiffré dans les lignes : le PDF de la Cour des comptes était illisible avec l'outil de lecture de pages.
+
+Sources principales :
+- [Décision 2023-849 DC](https://www.conseil-constitutionnel.fr/decision/2023/2023849DC.htm)
+- [Décision 2018-776 DC](https://www.conseil-constitutionnel.fr/decision/2018/2018776DC.htm)
+- [Vie publique, LFSS 2026](https://www.vie-publique.fr/loi/300445-loi-de-financement-de-la-securite-sociale-2026-retraites-lfss)
+- [Public Sénat, vote sur la réforme de 2023](https://www.publicsenat.fr/actualites/politique/le-senat-vote-la-reactivation-de-la-reforme-des-retraites-de-2023-contre-lavis-du-gouvernement)
+- [Public Sénat, indexation 2027](https://www.publicsenat.fr/actualites/politique/retraites-le-senat-vote-lindexation-complete-des-pensions-sur-linflation-en-2027)
+- [Dolls et Krolage (Allemagne)](https://econpapers.repec.org/RePEc:iza:izadps:dp16116)
+- [Egora, décrets sur le cumul](https://www.egora.fr/actus-pro/retraite/cumul-emploi-retraite-des-medecins-les-derogations-enfin-fixees-par-decret)
+- [LégiFiscal, rejet du forfait](https://www.legifiscal.fr/actualites-fiscales/4322-plf-2026-deputes-rejettent-forfait-2000-pensions-retraite.html)
+
+La liste complète des sources figure dans chaque ligne du fichier.
+
+TERMINÉ 6 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/le-pen-rn/retraites: 6/6 positions examinées, 0 erreur(s)

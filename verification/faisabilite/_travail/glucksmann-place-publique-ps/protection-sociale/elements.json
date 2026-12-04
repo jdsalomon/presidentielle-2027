@@ -18,16 +18,20 @@
    "position": "Parcours unifiés avec un référent social unique garant de la continuité des droits, et intégration des personnes concernées aux politiques publiques."
   },
   {
-   "ref": "protection-sociale/acces-droits",
-   "position": "Dossier social unique partagé pour automatiser l'accès aux droits, guichets uniques de sécurité sociale (maisons France Solidarité), guichet territorial emploi-insertion, référent unique pour les personnes handicapées."
-  },
-  {
    "ref": "protection-sociale/logement-aides",
    "position": "Étendre Visale en élargissant les publics éligibles et sa durée."
   },
   {
+   "ref": "protection-sociale/acces-droits",
+   "position": "Dossier social unique partagé pour automatiser l'accès aux droits, guichets uniques de sécurité sociale (maisons France Solidarité), guichet territorial emploi-insertion, référent unique pour les personnes handicapées."
+  },
+  {
    "ref": "protection-sociale/hebergement-urgence",
    "position": "Programme « logement d'abord » pour mettre fin au sans-abrisme, sur le modèle finlandais."
+  },
+  {
+   "ref": "protection-sociale/aidants",
+   "position": "Renforcer droits et statut des aidants, service de relais et de répit (baluchonnage), indemnité d'aidant familial."
   },
   {
    "ref": "protection-sociale/minima-sociaux",
@@ -42,24 +46,20 @@
    "position": "Diversifier les solutions (résidences autonomie, béguinage, colocation médicalisée) et recentrer les EHPAD sur les personnes très dépendantes."
   },
   {
+   "ref": "protection-sociale/accessibilite",
+   "position": "Accessibilité universelle à tous les handicaps, obligation rétablie pour tous les nouveaux logements, priorité aux transports en commun, processus démocratiques accessibles."
+  },
+  {
    "ref": "protection-sociale/jeunes-revenu",
    "position": "Minimum social unique accessible aussi aux moins de 25 ans, via une conférence sociale."
   },
   {
-   "ref": "protection-sociale/alimentation",
-   "position": "Soutenir les expérimentations locales de Sécurité sociale de l'alimentation et lancer un plan national pour l'alimentation solidaire (invendus)."
+   "ref": "protection-sociale/gouvernance-secu",
+   "position": "Chantier vers une Sécurité sociale unique fusionnant tous les régimes, avec guichets uniques dans les maisons France Solidarité."
   },
   {
    "ref": "protection-sociale/maintien-domicile",
    "position": "Repérer les personnes fragiles, coordonner les aides et garantir l'accompagnement et l'aide à domicile."
-  },
-  {
-   "ref": "protection-sociale/aidants",
-   "position": "Renforcer droits et statut des aidants, service de relais et de répit (baluchonnage), indemnité d'aidant familial."
-  },
-  {
-   "ref": "protection-sociale/accessibilite",
-   "position": "Accessibilité universelle à tous les handicaps, obligation rétablie pour tous les nouveaux logements, priorité aux transports en commun, processus démocratiques accessibles."
   },
   {
    "ref": "protection-sociale/statuts-protection",
@@ -70,8 +70,8 @@
    "position": "Conférence sociale pour harmoniser droits, montants et accès vers un minimum social unique sous gestion unifiée."
   },
   {
-   "ref": "protection-sociale/gouvernance-secu",
-   "position": "Chantier vers une Sécurité sociale unique fusionnant tous les régimes, avec guichets uniques dans les maisons France Solidarité."
+   "ref": "protection-sociale/alimentation",
+   "position": "Soutenir les expérimentations locales de Sécurité sociale de l'alimentation et lancer un plan national pour l'alimentation solidaire (invendus)."
   },
   {
    "ref": "protection-sociale/emploi-handicap",

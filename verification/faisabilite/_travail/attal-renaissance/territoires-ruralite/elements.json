@@ -6,12 +6,12 @@
    "position": "Supprime un échelon territorial et les doublons, chaque compétence relevant d'un seul échelon, et fait du maire l'élu le plus puissant de France."
   },
   {
-   "ref": "territoires-ruralite/democratie",
-   "position": "Alléger les seuils et procédures du référendum local pour en faire un outil courant."
-  },
-  {
    "ref": "territoires-ruralite/securite",
    "position": "Faire payer directement aux casseurs ce qu'ils ont détruit."
+  },
+  {
+   "ref": "territoires-ruralite/democratie",
+   "position": "Alléger les seuils et procédures du référendum local pour en faire un outil courant."
   },
   {
    "ref": "territoires-ruralite/maires",
@@ -22,12 +22,20 @@
    "position": "Aide financière directe, temporaire et ciblée aux professionnels dépendants de leur véhicule, d'abord en zone rurale."
   },
   {
+   "ref": "territoires-ruralite/justice",
+   "position": "Construire de nouvelles places de prison par une loi d'exception avec opération d'intérêt national, et accorder des incitations renforcées aux communes qui accueillent une prison."
+  },
+  {
    "ref": "territoires-ruralite/eau",
    "position": "Plan massif de réparation des fuites, en commençant par les 500 réseaux les plus vétustes, pour économiser 1 000 milliards de litres par an d'ici 2035."
   },
   {
+   "ref": "territoires-ruralite/carte-scolaire",
+   "position": "Fermer les 100 collèges concentrant le plus de difficultés scolaires et sociales, leurs élèves étant accueillis ailleurs pour la mixité sociale et la réussite scolaire."
+  },
+  {
    "ref": "territoires-ruralite/illegal",
-   "position": "Amendes forfaitaires délictuelles, délit de maintien illicite avec expulsion par le préfet, juge sous 48 h, dossier strict par convoi, facturation au tarif des campings et responsable civil et pénal par convoi."
+   "position": "Multiplier les amendes forfaitaires délictuelles, créer un délit de maintien illicite avec expulsion ordonnée par le préfet, imposer au juge de statuer sous 48 heures et facturer toute occupation au minimum au tarif des campings environnants. Exiger un dossier administratif, un responsable par convoi et un registre national des groupes de plus de 20 caravanes."
   }
  ]
 }

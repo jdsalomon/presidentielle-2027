@@ -1,0 +1,19 @@
+Les 21 positions sont examinées et écrites dans `p01.jsonl` à `p03.jsonl`, sous `verification/faisabilite/_travail/glucksmann-place-publique-ps/protection-sociale/`. La validation finale donne 0 erreur. Elle contrôle la forme et le type des sources, pas l'exactitude des extraits.
+
+**Faits récents qui pèsent sur l'analyse**
+- La loi n° 2026-1104 du 30 novembre 2026 pérennise Territoires zéro chômeur, sans calendrier ni nombre de territoires pour une généralisation.
+- Un avenant à la convention d'assurance chômage, agréé en juin 2026, réduit la durée d'indemnisation après une rupture conventionnelle.
+- Le projet d'allocation sociale unifiée du gouvernement actuel a été retiré en mai 2026 pour être retravaillé.
+
+**Limites à connaître avant publication**
+- **Extraits non relevés à la source pendant cette session :** ceux de la CAF (le site bloque les robots, que je n'ai pas contourné) viennent des fichiers d'autres candidats déjà présents dans le projet. C'est aussi le cas de la seconde moitié de la citation japonaise sur les aidants, dont je n'ai pu confirmer que le début.
+- **Extraits passés par un outil de lecture :** beaucoup de citations tirées de pages web m'ont été restituées par l'outil qui résume les pages, pas lues dans le texte brut. Une relecture par sondage serait utile.
+- **Précédents sans évaluation reconnue :** pour le Danemark (hébergement des aînés), l'Irlande (artistes-auteurs) et Montpellier (alimentation), le résultat commence par « Pas d'évaluation trouvée », puis dit ce que rapporte la source disponible et son statut.
+- **Positions des acteurs :** pour plusieurs mesures, je n'ai trouvé aucune position publique sur la mesure précise, et les lignes le disent. Aucune n'est classée « opposition déclarée ».
+- **Sources faibles :** certaines lignes politiques s'appuient sur la presse, la Fédération du bâtiment ou une note d'ONG, faute de source primaire consultée.
+- **Sans précédent retenu :** la mutualisation des systèmes d'information, l'emploi des personnes handicapées et l'isolement. La première position sur le handicap n'a pas non plus d'évaluation d'un référent unique.
+- **Chiffrage calculé par moi :** les quelque 5 milliards d'euros des chèques énergie sont le produit des montants et des nombres de familles annoncés, et non un chiffrage publié.
+
+TERMINÉ 21 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/glucksmann-place-publique-ps/protection-sociale: 21/21 positions examinées, 0 erreur(s)

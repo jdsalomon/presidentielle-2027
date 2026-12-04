@@ -1,0 +1,15 @@
+Les 10 positions sont examinées, dans `p01.jsonl` (8) et `p02.jsonl` (2), sous `verification/faisabilite/_travail/attal-renaissance/protection-sociale/`. Le validateur ne signale aucune erreur, mais il contrôle la forme et le type de source, pas l'exactitude des extraits.
+
+Points à relire avant publication :
+
+- **Extraits :** ils viennent des rendus de WebFetch, produits par un petit modèle, et non des pages brutes. Certains peuvent ne pas être mot pour mot, il faut les vérifier à la source.
+- **Non-recours :** l'article L. 114-8 du code des relations entre le public et l'administration n'a pas été lu sur Légifrance, seulement à travers le commentaire d'un cabinet d'avocats.
+- **Articles de loi cités sans avoir été ouverts :** L. 161-25 (revalorisation des prestations) et L. 917-1 (AESH). L. 212-4 (écoles) n'est connu que par la réponse ministérielle qui le cite.
+- **Presse et sites tiers :** plusieurs positions et votes reposent sur eux, notamment les votes de 2025 contre l'année blanche (NosParlementaires) et la position du Sénat sur les AESH.
+- **Précédents non repris :** certains de la liste fournie ont été écartés car trop éloignés, ou n'ont pas été revérifiés. Aucun précédent comparable n'est retenu pour les AESH ni pour le modèle social.
+- **Chiffres du candidat :** rien de ce qui a été consulté ne valide les 5 Md€ d'économies et les 100 000 emplois sur l'assurance chômage.
+- **PDF illisibles :** les rapports en PDF (Cour des comptes, IGAS, Sénat, comité d'évaluation de l'Assemblée) n'ont pas pu être exploités par WebFetch.
+
+TERMINÉ 10 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/attal-renaissance/protection-sociale: 10/10 positions examinées, 0 erreur(s)

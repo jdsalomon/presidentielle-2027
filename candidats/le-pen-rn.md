@@ -14,7 +14,7 @@
 | Chiffrages et sources fournis | 65/137 mesures à incidence budgétaire non chiffrées ; 15/78 affirmations sourcées ; budget d'ensemble : oui | [fiche](../verification/5-extreme-droite/le-pen-rn.md) · [affirmations](../verification/5-extreme-droite/le-pen-rn.affirmations.jsonl) · [chiffrages](../verification/5-extreme-droite/le-pen-rn.chiffrages.jsonl) |
 | Faits vérifiés | 168 éléments (24/24 thèmes, 100 % de la priorité) : 4 faux, 9 trompeurs, 76 approximatifs, 24 exacts, 38 invérifiables | [fiche](../verification/faits/5-extreme-droite/le-pen-rn.md) · [jsonl](../verification/faits/5-extreme-droite/le-pen-rn.jsonl) |
 | Mesures non chiffrées, estimées | 64/66 estimées : creusent le déficit de 66 à 158 Md€/an, le réduisent de 10 à 36 | [fiche](../verification/chiffrage/5-extreme-droite/le-pen-rn.md) · [jsonl](../verification/chiffrage/5-extreme-droite/le-pen-rn.jsonl) |
-| Faisabilité | 61/285 positions : 25 possibles, 14 sous conditions, 2 bloquées en l'état, 14 incertaines ; 41 passent avec une majorité | [fiche](../verification/faisabilite/5-extreme-droite/le-pen-rn.md) · [jsonl](../verification/faisabilite/5-extreme-droite/le-pen-rn.jsonl) |
+| Faisabilité | 285/285 positions : 78 possibles, 112 sous conditions, 45 bloquées en l'état, 27 incertaines ; 178 passent avec une majorité | [fiche](../verification/faisabilite/5-extreme-droite/le-pen-rn.md) · [jsonl](../verification/faisabilite/5-extreme-droite/le-pen-rn.jsonl) |
 
 ## Documents sources
 

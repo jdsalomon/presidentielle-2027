@@ -1,0 +1,19 @@
+Les 19 positions sont examinées et réparties dans `p01.jsonl`, `p02.jsonl` et `p03.jsonl`, sous `verification/faisabilite/_travail/glucksmann-place-publique-ps/transports/`. Le validateur ne signale aucune erreur. Il contrôle la structure et le type des sources, pas l'exactitude des extraits ni du raisonnement.
+
+**À relire avant publication :**
+
+- **Citations passées par un outil intermédiaire :** les pages ont été lues par un outil qui les résume. Certains extraits viennent de résultats de recherche plutôt que d'une page ouverte, par exemple l'article 72 de la Constitution (attribué à Vie publique) et le bilan Cerema des 349 vies épargnées.
+- **Extraits qui ne sont que des titres :** c'est le cas pour l'arrêt A69 (presse), la directive 2022/362, l'ordonnance de 2014 et le décret fret. Ils montrent que le texte existe, pas ce qu'il dit.
+- **Raisonnements juridiques sans source ouverte :**
+  - la compétence exclusive de l'Union en matière commerciale ;
+  - les articles 6 et 13 de la Déclaration de 1789 ;
+  - le principe d'égalité pour les tarifs réservés à certains publics ;
+  - la compensation des charges ou recettes des collectivités ;
+  - l'indemnisation en cas de remise en cause d'un contrat routier.
+- **Textes non consultés à la source :** EUR-Lex n'a pas rendu le texte des directives. J'ai utilisé la copie de legislation.gov.uk, et Lexaris pour la décision sur les vols intérieurs.
+- **Autoroutes :** la voie « loi organique » vaut pour une affectation durable, d'après l'avis du Conseil d'État rapporté par le Sénat. Une affectation année par année en loi de finances serait moins exigeante.
+- **Précédents repris sans relecture complète :** le chiffre du tram-train de La Réunion sur la demande d'indemnisation (169 M€) a été relu. Pour l'étude DGAC sur la taxe sur les billets d'avion, le PDF était illisible et le chiffre sur l'offre de sièges est cité d'après la presse.
+
+TERMINÉ 19 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/glucksmann-place-publique-ps/transports: 19/19 positions examinées, 0 erreur(s)

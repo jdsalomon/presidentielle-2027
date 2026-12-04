@@ -1,0 +1,16 @@
+Les 30 positions de Mélenchon sur « travail-salaires » sont examinées et le validateur ne signale aucune erreur. Les 16 premières venaient de l'exécution précédente (`p01.jsonl`, `p02.jsonl`) ; j'ai ajouté les 14 autres dans `p03.jsonl` et `p04.jsonl`, dans `verification/faisabilite/_travail/melenchon-lfi/travail-salaires/`.
+
+Le validateur vérifie le format et le type de sources, pas l'exactitude des extraits. Avant publication, il faudrait revoir ces points :
+
+- **Extraits obtenus par un résumeur :** la plupart viennent d'un outil qui restitue la page, et je ne les ai pas tous comparés au texte original. Quelques-uns ont été lus directement dans les PDF.
+- **Sources secondaires :** certains textes de droit et positions politiques passent par la presse ou un site juridique, par exemple l'article L410-2, la composition du Sénat et le refus du blocage des prix.
+- **Sources faibles :**
+  - Pour Israël, la notice RePEc n'est citée que par son titre ; le résultat est dans le document de la Banque d'Israël, également cité.
+  - Pour la loi espagnole sur les livreurs, l'extrait recopié n'est que le titre de l'étude. Il ne prouve pas à lui seul le résultat annoncé.
+- **Précédent retiré :** sur le droit à la déconnexion (numérique et IA), la page d'Eurofound n'a pas pu être ouverte.
+- **Positions des acteurs :** pour plusieurs positions, aucune déclaration datée n'a été cherchée ou trouvée ; certaines lignes le disent, pas forcément toutes.
+- **Lignes antérieures :** je les ai relues et validées, sans revérifier leurs sources.
+
+TERMINÉ 30 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/melenchon-lfi/travail-salaires: 30/30 positions examinées, 0 erreur(s)

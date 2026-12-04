@@ -1,0 +1,29 @@
+Les 11 positions sont examinées et écrites dans `verification/faisabilite/_travail/philippe-horizons/defense/` (`p01.jsonl` : 8 lignes, `p02.jsonl` : 3 lignes). Le validateur passe avec 0 erreur ; il contrôle le format et le type de source, pas l'exactitude du contenu.
+
+**Points saillants**
+- **Opposition déclarée :**
+  - Adhésion de l'Ukraine à l'OTAN (positions « OTAN » et « Ukraine ») : les États-Unis l'ont jugée irréaliste comme issue d'un règlement négocié (12 février 2025).
+  - Préférence européenne : douze États contestent les règles strictes défendues par la France, selon la presse. Cela ne vise pas le seuil de 1 % lui-même.
+- **Service national :** la conscription peut être rétablie par la loi (art. L112-2). La compatibilité d'une option civile librement choisie avec la Convention européenne des droits de l'homme reste incertaine.
+- **Réserve :** l'objectif de 250 000 dépasse de plus du double la cible légale de 105 000 en 2035.
+- **Munitions :** le programme cite un objectif actuel de 100 000 obus, alors que la presse rapportait en novembre 2026 un objectif ministériel de 150 000 d'ici 2029.
+
+**Limites à vérifier avant publication**
+- **Chiffre allemand :** je n'ai trouvé aucune source officielle pour les 700 000 obus.
+- **Textes non ouverts :** l'article 88-5 de la Constitution, l'article 346 du traité sur le fonctionnement de l'UE et la directive 2009/81 ne l'ont pas été. Les lignes concernées le signalent.
+- **Canadair :** les règles de marchés publics, d'aides d'État et de certification sont citées sans analyse sourcée. La ligne le dit.
+- **Précédents appuyés sur la presse :** le rapport de l'inspecteur général américain sur les obus n'a pas pu être consulté. Le résultat est donc marqué « pas d'évaluation trouvée ».
+- **Extraits :** la plupart ont été relevés par l'outil de lecture de pages, qui résume avec un petit modèle, ou lus dans les PDF. Quelques-uns sont à recontrôler sur la page d'origine. Celui du sondage Ipsos n'est que le titre de l'article.
+- **Sources indirectes :** pour l'article 49 du traité sur l'UE, j'ai utilisé legislation.gov.uk, et pour la règle des 35 % de SAFE, un cabinet d'avocats (CMS), pas EUR-Lex.
+
+Sources principales :
+- [Loi n° 2026-791 (LPM actualisée)](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054694832)
+- [Code du service national, L112-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006555910)
+- [Audition sur les réserves, Assemblée nationale](https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cion_def/l17cion_def2526022_compte-rendu.pdf)
+- [Cour des comptes européenne, revue 01/2026](https://www.eca.europa.eu/ECAPublications/RV-2026-01/RV-2026-01_EN.pdf)
+- [Sénat, bombardiers d'eau](https://www.senat.fr/rap/r22-838/r22-838_mono.html)
+- [Voice of America, déclaration du 12 février 2025](https://www.voanews.com/a/us-defense-chief-return-to-ukraine-2014-borders-unrealistic/7972400.html)
+
+TERMINÉ 11 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/philippe-horizons/defense: 11/11 positions examinées, 0 erreur(s)

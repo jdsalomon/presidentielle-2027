@@ -10,20 +10,24 @@
    "position": "Grands travaux de rénovation des voies et réouverture des lignes et gares fermées depuis trente ans, arrêt des suppressions de lignes du quotidien, plus de trains et de guichets physiques, moratoire sur les fermetures de gares et services publics."
   },
   {
-   "ref": "transports/fret-report-modal",
-   "position": "Logistique verte, retour sur la liquidation de Fret SNCF, développement massif du fret ferroviaire (wagon isolé, raccordement obligatoire des plateformes), plan ferroutage et report modal (maritime, fluvial, dirigeable) et relance des ports en logique multimodale."
-  },
-  {
    "ref": "transports/transports-locaux",
    "position": "Mailler le pays de transports publics interconnectés, transport à la demande hors zones denses, ouverture des transports scolaires à d'autres usagers, maillage garantissant 15 à 30 minutes des services essentiels, plan pour l'Outre-mer."
+  },
+  {
+   "ref": "transports/fiscalite-carburants",
+   "position": "Décret de blocage des prix du carburant pour ramener le prix à 1,70 € le litre dès le début du mandat."
+  },
+  {
+   "ref": "transports/fret-report-modal",
+   "position": "Logistique verte, retour sur la liquidation de Fret SNCF, développement massif du fret ferroviaire (wagon isolé, raccordement obligatoire des plateformes), plan ferroutage et report modal (maritime, fluvial, dirigeable) et relance des ports en logique multimodale."
   },
   {
    "ref": "transports/gratuite-tarification",
    "position": "Créer un statut « famille monoparentale » ouvrant droit à des réductions de tarifs dans les transports et services publics, et assurer la gratuité réelle de l'éducation publique, transport scolaire compris."
   },
   {
-   "ref": "transports/fiscalite-carburants",
-   "position": "Décret de blocage des prix du carburant pour ramener le prix à 1,70 € le litre dès le début du mandat."
+   "ref": "transports/amenagement",
+   "position": "Maillage garantissant 15 à 30 minutes entre tout domicile et les services essentiels, moratoire sur les fermetures de services publics de proximité, continuité territoriale et rattrapage en Outre-mer."
   },
   {
    "ref": "transports/secteur-public",
@@ -38,16 +42,16 @@
    "position": "Planifier la construction de modèles de voitures électriques légères et abordables."
   },
   {
-   "ref": "transports/amenagement",
-   "position": "Maillage garantissant 15 à 30 minutes entre tout domicile et les services essentiels, moratoire sur les fermetures de services publics de proximité, continuité territoriale et rattrapage en Outre-mer."
-  },
-  {
    "ref": "transports/maritime-ports",
    "position": "Plan de décarbonation de la marine marchande (propulsion vélique), neutralité carbone du maritime en 2050 via l'OMI, normes de la Baltique étendues à la Méditerranée, défense des emplois de marins, réforme de la taxation des armateurs et relance des ports."
   },
   {
    "ref": "transports/outre-mer",
    "position": "Contrôler le prix des billets d'avion Outre-mer-Hexagone et auditer le secteur, assurer la continuité territoriale à tarifs réglementés, plan de rattrapage routier et ferroviaire (La Réunion, Guyane) et plan de transports collectifs."
+  },
+  {
+   "ref": "transports/routes-projets",
+   "position": "Réaliser un diagnostic national des ouvrages d'art (ponts, viaducs, digues, barrages) et les consolider."
   },
   {
    "ref": "transports/fiscalite-vehicules",
@@ -62,12 +66,12 @@
    "position": "Mettre fin aux niches fiscales sur le kérosène."
   },
   {
-   "ref": "transports/routes-projets",
-   "position": "Réaliser un diagnostic national des ouvrages d'art (ponts, viaducs, digues, barrages) et les consolider."
-  },
-  {
    "ref": "transports/accessibilite",
    "position": "Objectif « zéro obstacle » avec plan de mise en accessibilité des transports imposé et pouvoir de substitution des préfets, et transports scolaires et périscolaires accessibles aux élèves handicapés."
+  },
+  {
+   "ref": "transports/covoiturage",
+   "position": "Développer les usages partagés de la voiture (autopartage, covoiturage)."
   },
   {
    "ref": "transports/organisation-ferroviaire",
@@ -78,12 +82,12 @@
    "position": "Moratoire sur les ZFE dans leur conception actuelle, jugée source d'inégalités sociales et trop tolérante envers certains véhicules comme les SUV."
   },
   {
-   "ref": "transports/covoiturage",
-   "position": "Développer les usages partagés de la voiture (autopartage, covoiturage)."
-  },
-  {
    "ref": "transports/permis",
    "position": "Offrir à chaque jeune, dans le service citoyen obligatoire, une formation gratuite à la conduite et le passage du permis, avec bilan de santé et mise à niveau."
+  },
+  {
+   "ref": "transports/prix-billets-train",
+   "position": "Réduire le prix des billets de train, notamment en mettant fin à la gestion algorithmique des prix."
   },
   {
    "ref": "transports/vols-interieurs",
@@ -92,10 +96,6 @@
   {
    "ref": "transports/aerien-regulation",
    "position": "Renationaliser les aéroports stratégiques et revenir sur les privatisations ; interdire les vols de nuit de 23 h à 6 h et réduire les créneaux de décollage."
-  },
-  {
-   "ref": "transports/prix-billets-train",
-   "position": "Réduire le prix des billets de train, notamment en mettant fin à la gestion algorithmique des prix."
   },
   {
    "ref": "transports/mobilite-solidaire",

@@ -1,0 +1,19 @@
+Les 18 positions sont écrites dans `verification/faisabilite/_travail/melenchon-lfi/immigration/` (`p01.jsonl` à `p05.jsonl`). La validation complète donne zéro erreur ; elle contrôle la structure et le type de sources, pas l'exactitude du contenu.
+
+**Principaux blocages ou conditions juridiques**
+- **Liste des pays d'origine sûrs :** bloquée en l'état. La liste de l'Union s'applique depuis juin 2026 et la France ne peut pas l'écarter seule.
+- **Vote des étrangers aux élections locales :** bloqué en l'état, il faut réviser la Constitution.
+- **Procédures d'exception, droits fondamentaux, aide aux migrants :** possibles seulement en partie, à cause du Pacte sur la migration et l'asile et de la directive 2002/90.
+
+**À relire avant publication**
+- **Extraits :** beaucoup de pages (EUR-Lex en particulier) revenaient vides ou illisibles. La plupart des extraits viennent d'un outil qui résume la page, et je n'ai pas vu le texte brut, sauf pour quelques PDF.
+- **Extraits à vérifier en priorité :** ceux qui portent la mention « § » ou « résumé », et celui de la source LSE (asile, accueil), qui n'est que le titre de l'article.
+- **Sources secondaires :** certains points reposent sur la presse, des associations ou des analyses, notamment le règlement retour 2026/2280, le vote du Parlement européen sur les pays sûrs et la suppression en 2021 de la protection suédoise.
+- **Textes non rouverts :** le report à Mayotte de l'interdiction de rétention des mineurs au 1er juillet 2028, la directive 2002/90 elle-même (connue ici par la proposition de la Commission de 2023) et le code des visas.
+- **Verdict politique sur l'asile :** « opposition déclarée » est déduit de l'adoption récente de la liste par le Conseil et le Parlement européen, pas d'une prise de position contre cette proposition précise.
+- **Vote des étrangers :** je n'ai pas trouvé l'issue de la séance de l'Assemblée du 12 février 2026.
+- **Précédents :** aucun n'est retenu pour le codéveloppement, le contentieux, les droits fondamentaux et les aidants. Pour l'AME, la seconde étude espagnole, qui ne trouve pas d'effet robuste, n'a pas été revérifiée.
+
+TERMINÉ 18 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/melenchon-lfi/immigration: 18/18 positions examinées, 0 erreur(s)

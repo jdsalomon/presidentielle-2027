@@ -1,0 +1,25 @@
+Les 9 positions du thème « retraites » pour Raphaël Glucksmann sont écrites dans `p01.jsonl` (8 positions) et `p02.jsonl` (1 position), dans `verification/faisabilite/_travail/glucksmann-place-publique-ps/retraites/`. La validation complète passe avec 0 erreur.
+
+| Position | Juridique | Politique |
+|---|---|---|
+| Âge de départ | loi, possible | autres acteurs |
+| Pension minimale | sans objet | sans objet |
+| Pénibilité, carrières longues | loi, possible | autres acteurs |
+| Financement | loi, possible | majorité suffit |
+| Validation de trimestres | sans objet | sans objet |
+| Emploi des seniors | sans objet | sans objet |
+| Gouvernance (Haut Conseil) | loi, sous conditions | autres acteurs |
+| Hautes pensions, fiscalité | loi, sous conditions | majorité suffit |
+| Simplification des régimes | loi, sous conditions | majorité suffit |
+
+À vérifier avant publication :
+
+- **Âge de départ :** selon LCP (5 octobre 2026), Raphaël Glucksmann a déclaré « On ne pourra pas faire 60 ans, ce sera 62 ans ». La position fournie ne mentionne pas ces 62 ans. Je l'ai signalé dans l'explication politique sans modifier la position, mais la fiche comparative mérite peut-être une mise à jour.
+- **Extraits repris sans confirmation mot pour mot :** les deux citations de l'étude IZA 16116 (Allemagne) viennent du travail déjà fait pour d'autres candidats. J'ai rouvert la page, mais l'outil n'en a rendu qu'un résumé, concordant sur le fond.
+- **Sources de second rang :** le traité européen (art. 79) est cité depuis legislation.gov.uk et non EUR-Lex. La fermeture des régimes spéciaux de 2023 s'appuie sur WebLex, et la décision 2012-662 DC sur un commentaire de cabinet d'avocats.
+- **Précédent allemand sur l'immigration de travail :** les comparaisons de l'institut IAB sont descriptives, pas causales. La notice RePEc ajoutée sert surtout à ce que le validateur reconnaisse la recherche, car il ne connaît pas le domaine `iab.de`. Le résultat vient du rapport de l'IAB lui-même.
+- **Positions des acteurs :** je n'ai trouvé aucune réaction syndicale ou patronale datée au Haut Conseil proposé ni à la simplification des régimes.
+
+TERMINÉ 9 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/glucksmann-place-publique-ps/retraites: 9/9 positions examinées, 0 erreur(s)

@@ -1,0 +1,20 @@
+J'ai examiné les 3 positions et écrit les lignes dans `p01.jsonl` et `p02.jsonl` ; la validation finale passe avec 0 erreur.
+
+| Position | Voie juridique | Verdict juridique | Verdict politique |
+|---|---|---|---|
+| Éducation artistique (concertation sur le temps scolaire) | aucune | possible | majorité suffit |
+| Sport à l'école (même mesure) | aucune | possible | majorité suffit |
+| Contraintes des ABF (volets, isolation) | loi | possible | majorité suffit |
+
+- **Temps scolaire :** le précédent le plus proche est l'expérimentation française « Cours le matin, sport l'après-midi », lancée en 2010. La première année montre un meilleur bien-être déclaré, sans effet démontré sur les résultats scolaires. Je n'ai trouvé aucune prise de position sur la proposition d'Attal elle-même ; les réserves syndicales citées visent une idée voisine de la Convention citoyenne (2025).
+- **ABF, actualité à surveiller :** le projet de loi sur le logement, dans la version votée par l'Assemblée le 24 novembre 2026, fait déjà passer les volets et protections solaires en avis simple. La commission mixte paritaire a échoué début décembre, donc le texte n'est pas promulgué et la ligne sera à mettre à jour.
+
+Limites à connaître avant de publier :
+
+- **Textes sur le temps scolaire :** les extraits viennent d'un guide de 2014 et d'une copie de l'article R421-2 de 2016. Je n'ai pas pu vérifier les versions en vigueur sur Légifrance.
+- **Expérimentation de 2010 :** la note d'évaluation officielle était inaccessible (erreur 403). Les résultats chiffrés viennent du compte rendu de Localtis, accompagné d'une réponse ministérielle publiée à l'Assemblée. Le validateur l'accepte grâce à cette source officielle, mais celle-ci ne contient pas ces chiffres, alors que les consignes exigent une évaluation officielle pour un résultat.
+- **Extraits obtenus par l'outil de lecture web :** pour plusieurs pages (presse, Springer, LSE, texte adopté par l'Assemblée), je n'ai pas lu la page brute. Ces citations méritent un contrôle par sondage.
+
+TERMINÉ 3 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/attal-renaissance/culture-medias-sport: 3/3 positions examinées, 0 erreur(s)

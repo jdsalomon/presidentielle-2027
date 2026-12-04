@@ -6,28 +6,24 @@
    "position": "Abolir Parcoursup et MonMaster pour garantir à tout bachelier l'accès sans sélection à la formation de son choix, et créer 250 000 places à l'université (3,5 Md€). Expérimentation de dossiers anonymes."
   },
   {
-   "ref": "enseignement-superieur-recherche/budget-esr",
-   "position": "Porter l'effort de R&D de 2,2 % à 3 % du PIB d'ici 2032, avec des financements pérennes et une hausse du budget des universités; financement pérenne des STAPS."
-  },
-  {
    "ref": "enseignement-superieur-recherche/bourses-revenu",
    "position": "Hausse des indemnités de stage et garantie d'autonomie de 1 337 € par mois pour les étudiants en médecine jusqu'à la fin de l'internat."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/valorisation",
+   "position": "Mettre fin aux partenariats universitaires avec des entreprises ou institutions impliquées dans des crimes de guerre, génocides ou écocides."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/budget-esr",
+   "position": "Porter l'effort de R&D de 2,2 % à 3 % du PIB d'ici 2032, avec des financements pérennes et une hausse du budget des universités; financement pérenne des STAPS."
   },
   {
    "ref": "enseignement-superieur-recherche/droits-inscription",
    "position": "Gratuité de la licence au doctorat quelle que soit la nationalité, et gratuité réelle fournitures et équipements compris."
   },
   {
-   "ref": "enseignement-superieur-recherche/formation-sante",
-   "position": "Plan massif de formation : plus de places et de moyens en médecine, fin effective du numerus apertus, redoublement rétabli, 10 000 CESP, garantie d'autonomie de 1 337 €, statut d'infirmier junior, écoles normales de la santé."
-  },
-  {
    "ref": "enseignement-superieur-recherche/recherche-sante",
    "position": "Pôle public du médicament avec unité de recherche dédiée, transparence et conditionnalité des aides aux entreprises, recherche publique sur les antibiotiques, doublement du programme environnement-santé-travail, plus de moyens pour l'INCa."
-  },
-  {
-   "ref": "enseignement-superieur-recherche/valorisation",
-   "position": "Mettre fin aux partenariats universitaires avec des entreprises ou institutions impliquées dans des crimes de guerre, génocides ou écocides."
   },
   {
    "ref": "enseignement-superieur-recherche/cir",
@@ -42,8 +38,8 @@
    "position": "Titularisation des personnels sur missions pérennes, plan de 40 000 recrutements statutaires sur 5 ans, plafond de 5 % de non-titulaires, 8 000 contrats doctoraux supplémentaires par an (4 ans), service d'enseignement abaissé à 160 h TD, revalorisation des BIATSS et ATER."
   },
   {
-   "ref": "enseignement-superieur-recherche/energie-nucleaire",
-   "position": "Mettre fin au projet d'enfouissement des déchets nucléaires et poursuivre la recherche d'une solution de traitement à long terme."
+   "ref": "enseignement-superieur-recherche/formation-sante",
+   "position": "Plan massif de formation : plus de places et de moyens en médecine, fin effective du numerus apertus, redoublement rétabli, 10 000 CESP, garantie d'autonomie de 1 337 €, statut d'infirmier junior, écoles normales de la santé."
   },
   {
    "ref": "enseignement-superieur-recherche/recherche-thematique",
@@ -54,6 +50,14 @@
    "position": "IA non marchande tournée vers la recherche et la santé, EPIC dédié à l'IA, mission nationale de maîtrise de l'IA, encadrement de l'IA générative à l'université, investissement en recherche quantique et cryptographie post-quantique."
   },
   {
+   "ref": "enseignement-superieur-recherche/energie-nucleaire",
+   "position": "Mettre fin au projet d'enfouissement des déchets nucléaires et poursuivre la recherche d'une solution de traitement à long terme."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/formation-continue",
+   "position": "Fin de la mise en concurrence des organismes de formation au profit des organismes publics (AFPA, GRETA, CNAM, universités), centres polytechniques professionnels, 36 h de formation par an, Conseil national de la qualification remplaçant Qualiopi."
+  },
+  {
    "ref": "enseignement-superieur-recherche/accueil-talents",
    "position": "Pérenniser et élargir le programme PAUSE d'accueil des étudiants et scientifiques réfugiés."
   },
@@ -62,16 +66,8 @@
    "position": "Réduire les effectifs par groupe de TD, pédagogies de coopération, fin de la généralisation de l'approche par compétences."
   },
   {
-   "ref": "enseignement-superieur-recherche/formation-continue",
-   "position": "Fin de la mise en concurrence des organismes de formation au profit des organismes publics (AFPA, GRETA, CNAM, universités), centres polytechniques professionnels, 36 h de formation par an, Conseil national de la qualification remplaçant Qualiopi."
-  },
-  {
    "ref": "enseignement-superieur-recherche/apprentissage-stages",
    "position": "Cadrer stages, apprentissages et alternances selon leur intérêt pédagogique, augmenter les indemnités de stage et négocier avec le patronat pour en finir avec les CDD déguisés."
-  },
-  {
-   "ref": "enseignement-superieur-recherche/logement-etudiant",
-   "position": "Relancer la construction de logements sociaux pour étudiants et jeunes travailleurs (30 000 par an) et rénover l'existant; égalité d'accès aux aides au logement, y compris pour les étrangers."
   },
   {
    "ref": "enseignement-superieur-recherche/ingenieurs-filieres",
@@ -86,8 +82,16 @@
    "position": "Reconstruire une carte des formations cohérente, y compris villes moyennes et Outre-mer, avec antennes universitaires et transports; pôles régionaux de codéveloppement en Outre-mer."
   },
   {
+   "ref": "enseignement-superieur-recherche/logement-etudiant",
+   "position": "Relancer la construction de logements sociaux pour étudiants et jeunes travailleurs (30 000 par an) et rénover l'existant; égalité d'accès aux aides au logement, y compris pour les étrangers."
+  },
+  {
    "ref": "enseignement-superieur-recherche/espace-mer",
    "position": "Renforcer le CNES, avion spatial souverain, Centre spatial guyanais, observation de la Terre, puissance polaire avec brise-glace et stations antarctiques, institut Océan, universités francophones de l'espace, station sous-marine."
+  },
+  {
+   "ref": "enseignement-superieur-recherche/formation-enseignants",
+   "position": "Créer des écoles universitaires des métiers de l'éducation et renforcer la formation initiale et continue."
   },
   {
    "ref": "enseignement-superieur-recherche/international-francophonie",
@@ -108,10 +112,6 @@
   {
    "ref": "enseignement-superieur-recherche/vie-etudiante-crous",
    "position": "Supprimer la CVEC, financer les CROUS à hauteur des besoins, repas à 1 € réel pour tous avec un restaurant universitaire près de chaque campus, et réformer les instances des CROUS."
-  },
-  {
-   "ref": "enseignement-superieur-recherche/formation-enseignants",
-   "position": "Créer des écoles universitaires des métiers de l'éducation et renforcer la formation initiale et continue."
   },
   {
    "ref": "enseignement-superieur-recherche/science-ouverte-societe",

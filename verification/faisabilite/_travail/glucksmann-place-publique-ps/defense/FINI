@@ -1,0 +1,24 @@
+Les 13 positions sont examinées dans `p01.jsonl` et `p02.jsonl`, sous `verification/faisabilite/_travail/glucksmann-place-publique-ps/defense/`. Le validateur indique 0 erreur, mais il ne garantit pas que chaque extrait soit mot pour mot.
+
+**Ce qui ressort**
+- **Fonds de 500 Md€ (positions 1 et 4)** : il faut des actes de l'Union. L'Allemagne et le ministre des Finances néerlandais se sont déclarés opposés à une dette commune.
+- **Exportations d'armes** : le pilotage national existe déjà. Le volet européen est juridiquement incertain, à cause de l'article 346 TFUE.
+- **Dissuasion** : l'extension à toute l'Union dépend des partenaires. Elle pose un problème particulier pour l'Autriche, l'Irlande et Malte, parties au traité d'interdiction des armes nucléaires.
+
+**À vérifier avant publication**
+- **Extraits non littéraux** : l'outil de lecture des pages rend souvent un résumé. Plusieurs champs `extrait` sont donc des reformulations et non des copies, notamment :
+  - le sondage Ipsos ;
+  - les chiffres de l'audition sur la réserve ;
+  - la loi en clair du Sénat ;
+  - le règlement EDIP (cabinet CMS) ;
+  - la réponse ministérielle sur la commission des exportations (CIEEMG) ;
+  - les dates de ratification du traité d'interdiction.
+- **Extrait tiré d'un titre** : pour le programme de drones américain, l'extrait reprend un titre que j'ai reconstitué à partir de l'adresse de la page.
+- **Dates approximatives** : certaines dates de sources, comme « 2026 » pour la page de l'OTAN, sont des estimations.
+- **Éléments vus seulement dans des résultats de recherche** : l'article L. 321-6 du code de l'énergie et la délibération n° 2026-22 de la CRE (position 13) n'ont pas été ouverts.
+- **Sources de seconde main** : les positions allemande et néerlandaise, le règlement EDIP, le vote sur la loi cyber et plusieurs évaluations viennent de la presse, de cabinets ou de comptes rendus. Plusieurs textes officiels (EUR-Lex, PDF) étaient illisibles avec l'outil.
+- **Lois datées** : la loi « Résilience » (cybersécurité) n'était pas définitivement adoptée d'après les pages consultées.
+
+TERMINÉ 13 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/glucksmann-place-publique-ps/defense: 13/13 positions examinées, 0 erreur(s)

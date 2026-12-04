@@ -1,0 +1,21 @@
+Les 11 positions sur les retraites de Jean-Luc Mélenchon sont examinées et écrites dans `p01.jsonl` (8) et `p02.jsonl` (3), sous `verification/faisabilite/_travail/melenchon-lfi/retraites/`. La validation complète passe avec 0 erreur ; elle ne vérifie pas pour autant que chaque extrait figure bien sur sa page.
+
+**À revérifier avant publication**
+- **Extraits repris sans relecture :** ceux de Vie publique (suspension de la réforme jusqu'en 2028, page revenue vide), de Pagella Politica (Italie), de l'étude sur l'Autriche et la phrase sur le principe d'égalité de la décision 2023-849 DC viennent du fichier déjà rédigé pour un autre candidat.
+- **Extraits des études sur l'Allemagne et la réforme de 2010 :** ils viennent aussi de ce fichier. L'outil de lecture n'a rendu qu'un résumé, concordant.
+- **Extraits vus seulement par le moteur de recherche :** la position de la CFDT (reprise de presse, page inaccessible) et le classement de l'OCDE sur les Pays-Bas.
+- **Sources faibles :**
+  - Le coût de 9 milliards (retour à 62 ans) et la validation des stages reposent sur des sources secondaires ou de presse.
+  - Le texte consulté de l'article L131-7 (compensation des exonérations) est une ancienne version (2004-2011).
+- **Extraits très courts :** « Rejeté » pour l'amendement sur le Fonds de réserve, et quelques mots pour le gel voté au Sénat fin 2025. Ils méritent d'être étoffés.
+- **Affirmations sans source propre :** la gestion de l'Agirc-Arrco par les partenaires sociaux (décote) et les remarques sur la recevabilité des amendements ou le caractère d'usage de la concertation.
+
+**Limites du contenu**
+- Aucun précédent évalué n'a été retenu pour la suppression de la décote.
+- La retraite agricole est classée « sans objet » en droit et en politique, faute de contenu précis.
+- La cible d'effectifs à 120 % (pénibilité) n'a pas été examinée.
+- Le budget de la Sécurité sociale 2027 n'était pas définitivement adopté à la date de l'examen. La partie sur l'indexation sera à mettre à jour après le vote.
+
+TERMINÉ 11 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/melenchon-lfi/retraites: 11/11 positions examinées, 0 erreur(s)

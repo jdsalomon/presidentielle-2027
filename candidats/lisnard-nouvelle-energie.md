@@ -14,7 +14,7 @@
 | Chiffrages et sources fournis | 120/124 mesures à incidence budgétaire non chiffrées ; 15/252 affirmations sourcées ; budget d'ensemble : oui | [fiche](../verification/4-droite/lisnard-nouvelle-energie.md) · [affirmations](../verification/4-droite/lisnard-nouvelle-energie.affirmations.jsonl) · [chiffrages](../verification/4-droite/lisnard-nouvelle-energie.chiffrages.jsonl) |
 | Faits vérifiés | 274 éléments (24/24 thèmes, 100 % de la priorité) : 7 faux, 17 trompeurs, 130 approximatifs, 18 exacts, 102 invérifiables | [fiche](../verification/faits/4-droite/lisnard-nouvelle-energie.md) · [jsonl](../verification/faits/4-droite/lisnard-nouvelle-energie.jsonl) |
 | Mesures non chiffrées, estimées | 118/120 estimées : creusent le déficit de 38 à 84 Md€/an, le réduisent de 6 à 24 | [fiche](../verification/chiffrage/4-droite/lisnard-nouvelle-energie.md) · [jsonl](../verification/chiffrage/4-droite/lisnard-nouvelle-energie.jsonl) |
-| Faisabilité | 296/317 positions : 86 possibles, 142 sous conditions, 33 bloquées en l'état, 9 incertaines ; 180 passent avec une majorité | [fiche](../verification/faisabilite/4-droite/lisnard-nouvelle-energie.md) · [jsonl](../verification/faisabilite/4-droite/lisnard-nouvelle-energie.jsonl) |
+| Faisabilité | 317/317 positions : 91 possibles, 154 sous conditions, 33 bloquées en l'état, 11 incertaines ; 195 passent avec une majorité | [fiche](../verification/faisabilite/4-droite/lisnard-nouvelle-energie.md) · [jsonl](../verification/faisabilite/4-droite/lisnard-nouvelle-energie.jsonl) |
 
 ## Documents sources
 

@@ -2,20 +2,16 @@
  "unite": "glucksmann-place-publique-ps/securite-justice",
  "a_examiner": [
   {
-   "ref": "securite-justice/pol-effectifs",
-   "position": "Alléger les tâches administratives, revaloriser les carrières, améliorer la formation, et supprimer l'échelon zonal de la police nationale pour renforcer les brigades d'enquête."
+   "ref": "securite-justice/protection-enfance",
+   "position": "Mieux contrôler et former les professionnels en contact avec l'enfance, la santé ou l'éducation et simplifier la chaîne de signalement."
   },
   {
    "ref": "securite-justice/justice-moyens",
    "position": "Augmenter et revaloriser les effectifs des services judiciaires et pénitentiaires."
   },
   {
-   "ref": "securite-justice/protection-enfance",
-   "position": "Mieux contrôler et former les professionnels en contact avec l'enfance, la santé ou l'éducation et simplifier la chaîne de signalement."
-  },
-  {
-   "ref": "securite-justice/violences-femmes",
-   "position": "Grand plan d'un milliard d'euros inspiré de l'Espagne (unités spécialisées, ordonnances de protection accélérées, bracelets anti-rapprochement) et définition du viol fondée sur le consentement."
+   "ref": "securite-justice/pol-effectifs",
+   "position": "Alléger les tâches administratives, revaloriser les carrières, améliorer la formation, et supprimer l'échelon zonal de la police nationale pour renforcer les brigades d'enquête."
   },
   {
    "ref": "securite-justice/etrangers-delinquants",
@@ -26,8 +22,8 @@
    "position": "Faire renaître une police de proximité moderne axée sur prévention et médiation, et lancer un programme d'intervention rapide avec équipes mobiles et médiation sociale dans les quartiers prioritaires."
   },
   {
-   "ref": "securite-justice/securite-civile-resilience",
-   "position": "Allouer 1 Md€ d'investissement dès juin 2027 à la sécurité civile face aux canicules et incendies."
+   "ref": "securite-justice/violences-femmes",
+   "position": "Grand plan d'un milliard d'euros inspiré de l'Espagne (unités spécialisées, ordonnances de protection accélérées, bracelets anti-rapprochement) et définition du viol fondée sur le consentement."
   },
   {
    "ref": "securite-justice/narco-enquetes",
@@ -36,6 +32,18 @@
   {
    "ref": "securite-justice/probite-elus",
    "position": "Doter les organismes de lutte contre la corruption de moyens humains et financiers renforcés."
+  },
+  {
+   "ref": "securite-justice/securite-civile-resilience",
+   "position": "Allouer 1 Md€ d'investissement dès juin 2027 à la sécurité civile face aux canicules et incendies."
+  },
+  {
+   "ref": "securite-justice/acces-justice",
+   "position": "Choc de justice de proximité (médiation, TIG, sanctions pédagogiques) et doubler les Maisons du droit et de la justice."
+  },
+  {
+   "ref": "securite-justice/pol-municipales",
+   "position": "Réaffirmer le rôle de la police municipale, centré sur la proximité et la prévention."
   },
   {
    "ref": "securite-justice/terro-strategie",
@@ -50,24 +58,16 @@
    "position": "Adapter les peines aux profils, investir dans des prisons rénovées et des parcours de réinsertion, augmenter et revaloriser les effectifs judiciaires et pénitentiaires."
   },
   {
-   "ref": "securite-justice/acces-justice",
-   "position": "Choc de justice de proximité (médiation, TIG, sanctions pédagogiques) et doubler les Maisons du droit et de la justice."
-  },
-  {
-   "ref": "securite-justice/pol-municipales",
-   "position": "Réaffirmer le rôle de la police municipale, centré sur la proximité et la prévention."
-  },
-  {
-   "ref": "securite-justice/pol-deontologie",
-   "position": "Généraliser les récépissés de contrôle d'identité et rendre obligatoire une formation sur les discriminations pour forces de l'ordre, magistrats et autres professionnels."
+   "ref": "securite-justice/alternatives-peines",
+   "position": "Choc de justice de proximité (médiation, TIG, sanctions pédagogiques) et déploiement massif de la justice restaurative et des TIG."
   },
   {
    "ref": "securite-justice/squat-expulsions",
    "position": "Abroger la loi Kasbarian au profit d'un dispositif combinant indemnisation rapide des bailleurs et accompagnement des locataires."
   },
   {
-   "ref": "securite-justice/alternatives-peines",
-   "position": "Choc de justice de proximité (médiation, TIG, sanctions pédagogiques) et déploiement massif de la justice restaurative et des TIG."
+   "ref": "securite-justice/pol-deontologie",
+   "position": "Généraliser les récépissés de contrôle d'identité et rendre obligatoire une formation sur les discriminations pour forces de l'ordre, magistrats et autres professionnels."
   },
   {
    "ref": "securite-justice/discriminations-haine",
@@ -82,12 +82,12 @@
    "position": "Revoir la doctrine française du maintien de l'ordre."
   },
   {
-   "ref": "securite-justice/securite-routiere",
-   "position": "Plan contre les comportements à risque en cinq priorités : vitesse, alcool, drogues, usagers vulnérables, mobilités."
-  },
-  {
    "ref": "securite-justice/narco-prevention",
    "position": "Programme d'intervention rapide avec équipes mobiles et médiation sociale dans les quartiers prioritaires, avec cellules de veille, éducateurs et médiateurs."
+  },
+  {
+   "ref": "securite-justice/securite-routiere",
+   "position": "Plan contre les comportements à risque en cinq priorités : vitesse, alcool, drogues, usagers vulnérables, mobilités."
   },
   {
    "ref": "securite-justice/cyber",

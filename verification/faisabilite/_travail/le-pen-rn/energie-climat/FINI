@@ -1,0 +1,19 @@
+Les 16 positions sur l'énergie et le climat sont examinées, dans `p01.jsonl` à `p03.jsonl` sous `verification/faisabilite/_travail/le-pen-rn/energie-climat/`. La validation finale donne 0 erreur ; elle contrôle la forme et le type de source, pas l'exactitude des citations.
+
+Points à relire avant publication :
+
+- **Extraits :** ils viennent de pages lues par un outil qui résume. Pour certains PDF illisibles (Cour des comptes sur les certificats d'économies d'énergie), l'extrait n'a pas pu être confirmé dans le document lui-même.
+- **Sources faibles :**
+  - Certains points reposent sur la presse, des cabinets d'avocats ou des reproductions non officielles, dont l'annexe III de la directive TVA.
+  - D'autres ne s'appuient que sur des résultats de recherche : l'article 8 de la directive efficacité énergétique, l'article 20 de la directive 2024/1275 et la critique du biocarburant B100.
+  - Quelques sources ne soutiennent qu'une partie de l'explication, et l'article 113 du traité (unanimité en matière de TVA) n'a pas été ouvert.
+- **Hydrogène :** le verdict « bloqué en l'état » suppose que l'objectif européen de 42 % d'hydrogène renouvelable dans l'industrie exclut de tout convertir au nucléaire. Il repose sur la page d'un observatoire européen ; vérifiez-le dans la directive, notamment la base de calcul et la dérogation.
+- **National Audit Office :** le script de validation ne reconnaît pas ce site comme source d'évaluation. Pour la rénovation, j'ai retiré le précédent britannique. Pour la biomasse, la ligne est conservée et passe parce que son résultat contient « pas d'évaluation trouvée » (sur les émissions), alors qu'elle cite aussi ses conclusions. Vous pourriez ajouter `nao.org.uk` à `outils/sources.py`.
+- **Actualité qui peut changer vite :**
+  - Passoires thermiques : la commission mixte paritaire a échoué le 2 décembre.
+  - Voitures thermiques en 2035 : la révision européenne n'est pas encore adoptée.
+  - EPR2 : aucune décision de la Commission sur l'aide publique n'a été trouvée.
+
+TERMINÉ 16 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/le-pen-rn/energie-climat: 16/16 positions examinées, 0 erreur(s)

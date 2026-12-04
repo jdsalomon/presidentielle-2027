@@ -3,7 +3,15 @@
  "a_examiner": [
   {
    "ref": "institutions-democratie/referendum-usage",
-   "position": "Instaure chaque année à date fixe une journée référendaire à questions à choix multiples, allège les seuils du référendum local et soumet au vote une réforme institutionnelle."
+   "position": "Instaurer chaque année à date fixe une journée référendaire avec plusieurs questions à choix multiples sur les grands choix, alléger les seuils du référendum local, et soumettre à référendum une réforme institutionnelle et l'interdiction des réseaux sociaux aux moins de 15 ans."
+  },
+  {
+   "ref": "institutions-democratie/constitution-droits",
+   "position": "Faire évoluer le cadre constitutionnel pour tenir les deux parents responsables des actes de leurs enfants mineurs."
+  },
+  {
+   "ref": "institutions-democratie/reforme-ue",
+   "position": "Bâtir dès le premier jour les États-Unis d'Europe avec un noyau de pays volontaires, un Parlement des députés européens participants, un président élu au suffrage universel et une Europe des coalitions dépassant l'unanimité."
   },
   {
    "ref": "institutions-democratie/echelons",
@@ -14,12 +22,28 @@
    "position": "Réforme les règles de nomination aux plus hautes fonctions et instaure un « spoil system à la française » par la Constitution."
   },
   {
+   "ref": "institutions-democratie/executif-parlement",
+   "position": "Imposer la démission automatique du Premier ministre et de son gouvernement si la trajectoire budgétaire dérive trois années consécutives, hors crise majeure."
+  },
+  {
    "ref": "institutions-democratie/communes-epci",
    "position": "Fait du maire l'élu le plus puissant de France par une nouvelle organisation territoriale."
   },
   {
    "ref": "institutions-democratie/immigration-constitution",
    "position": "Quotas migratoires limitatifs votés tous les deux ans par métier, origine et nationalité, et « préférence travail » inscrite dans la Constitution."
+  },
+  {
+   "ref": "institutions-democratie/senat-parlementaires",
+   "position": "Ramener les députés de 577 à 350 et les sénateurs de 348 à 200, pour plusieurs centaines de millions d'euros d'économies par an, dans une réforme soumise aux Français."
+  },
+  {
+   "ref": "institutions-democratie/regle-or",
+   "position": "Inscrire dans la Constitution, par référendum, une règle d'or : déficit sous 3 % avant 2032, Sécurité sociale à l'équilibre en 2032, zéro déficit public en 2037 ; démission automatique du gouvernement si dérive trois ans de suite."
+  },
+  {
+   "ref": "institutions-democratie/redevabilite",
+   "position": "Démission automatique du Premier ministre et du gouvernement si la trajectoire budgétaire dérive trois années consécutives, hors crise majeure."
   },
   {
    "ref": "institutions-democratie/simplification",

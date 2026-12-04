@@ -1,0 +1,18 @@
+Les 19 positions sont examinées et réparties dans `p01.jsonl`, `p02.jsonl` et `p03.jsonl`, sous `verification/faisabilite/_travail/attal-renaissance/europe-international/`. La validation complète passe avec 0 erreur ; elle ne garantit pas que chaque extrait figure mot pour mot sur sa page.
+
+**À vérifier avant publication**
+- **Extraits repris sans réouverture :** une partie des sources vient des fichiers déjà produits pour d'autres candidats, ou des « précédents déjà trouvés ». C'est le cas notamment du contentieux OMC sur les hormones, du Mercosur (votes de janvier 2026), de l'instrument SAFE, du discours de l'île Longue, de l'étude NBER et d'Airbus.
+- **Extraits recopiés via un outil intermédiaire :** la plupart des pages web ont été lues à travers un outil qui les résume. Un contrôle des citations directement sur les pages reste utile.
+- **Schengen (institutions) :** le fait que cinq États seulement ont signé en 1985 s'appuie sur Wikipedia, faute d'avoir pu ouvrir Vie publique ou EUR-Lex.
+- **Sources de presse :** plusieurs positions d'acteurs reposent sur la presse, notamment celle de la Belgique sur les avoirs russes, celle du Premier ministre britannique sur une réadhésion et celle de l'Allemagne sur la dette commune.
+- **Puissance de calcul :** le programme part de 3 % pour la part européenne, alors que Bruegel l'estime à près de 5 % en 2026. Les mesures retenues peuvent différer, et la ligne le signale.
+- **Calendrier :** le budget européen 2028-2034 pourrait être arrêté au Conseil européen des 17 et 18 décembre 2026. La ligne sur la PAC serait alors à mettre à jour, ainsi que les passages sur le budget.
+
+**Ce qui n'a pas été trouvé**
+- Aucune réaction datée d'un gouvernement étranger au projet d'« États-Unis d'Europe ».
+- Aucune règle actuelle permettant d'exclure automatiquement dans toute l'Union une entreprise écartée des marchés publics d'un seul pays.
+- Pour plusieurs précédents, aucune évaluation des effets ; les lignes l'indiquent.
+
+TERMINÉ 19 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/attal-renaissance/europe-international: 19/19 positions examinées, 0 erreur(s)

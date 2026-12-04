@@ -1,0 +1,57 @@
+{
+ "unite": "philippe-horizons/territoires-ruralite",
+ "a_examiner": [
+  {
+   "ref": "territoires-ruralite/amenagement",
+   "position": "Rendre accessibles les centres-villes et centres-bourgs avec le soutien des collectivités, chaque bassin de vie décidant d'un plan d'action (cheminements, transports, commerces, santé, services publics, logement)."
+  },
+  {
+   "ref": "territoires-ruralite/finances",
+   "position": "Attribuer aux maires une partie de la TVA sur les logements neufs pour inciter à construire."
+  },
+  {
+   "ref": "territoires-ruralite/agri",
+   "position": "Créer 100 territoires de souveraineté alimentaire."
+  },
+  {
+   "ref": "territoires-ruralite/securite",
+   "position": "Plus de pouvoirs aux polices municipales (drones, vidéoprotection), sanctions des maires contre les incivilités et réserves communales de citoyens."
+  },
+  {
+   "ref": "territoires-ruralite/sp",
+   "position": "Aller plus loin que France Services, en s'appuyant sur postiers et travailleurs sociaux pour les démarches à domicile des personnes isolées."
+  },
+  {
+   "ref": "territoires-ruralite/maires",
+   "position": "Pouvoir de sanction contre les incivilités (amendes, TIG, suspension d'aides) et maires maîtres du logement : encadrement des loyers au choix, attribution des logements sociaux, aides à la rénovation et à la pierre."
+  },
+  {
+   "ref": "territoires-ruralite/sru",
+   "position": "Inciter les communes de plus de 40 % de logements sociaux à construire du logement privé."
+  },
+  {
+   "ref": "territoires-ruralite/logement",
+   "position": "Une vingtaine de zones d'accélération du logement aux normes simplifiées, et maires attribuant logements sociaux et aides avec une part de TVA sur le neuf."
+  },
+  {
+   "ref": "territoires-ruralite/climat",
+   "position": "Lever les règles d'urbanisme freinant l'adaptation et multiplier les plantations d'arbres pour l'ombre."
+  },
+  {
+   "ref": "territoires-ruralite/etat",
+   "position": "Recréer le corps préfectoral avec un statut garantissant l'autorité du préfet, chef de toutes les administrations dans les territoires."
+  },
+  {
+   "ref": "territoires-ruralite/enr",
+   "position": "Plan des énergies de la Terre (géothermie, biométhane) avec collectivités et agriculteurs et investissement dans les réseaux de froid."
+  },
+  {
+   "ref": "territoires-ruralite/commerce",
+   "position": "Rendre accessibles les centres-villes et centres-bourgs avec le soutien des collectivités, chaque bassin de vie décidant d'un plan d'action (cheminements, transports, commerces, santé, services publics, logement)."
+  },
+  {
+   "ref": "territoires-ruralite/meubles",
+   "position": "Laisser aux maires le choix d'encadrer ou non les loyers."
+  }
+ ]
+}

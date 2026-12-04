@@ -1,6 +1,6 @@
 # Bruno Retailleau : faisabilité juridique et politique, précédents
 
-1 thèmes examinés sur 24, dans l'ordre de priorité. Méthode : `verification/faisabilite/CONSIGNES.md`. Examen fait par un modèle (Sonnet) avec recherche web : chaque ligne donne ses sources, à contrôler.
+1 thèmes examinés sur 25, dans l'ordre de priorité. Méthode : `verification/faisabilite/CONSIGNES.md`. Examen fait par un modèle (Sonnet) avec recherche web : chaque ligne donne ses sources, à contrôler.
 
 ## institutions-democratie
 

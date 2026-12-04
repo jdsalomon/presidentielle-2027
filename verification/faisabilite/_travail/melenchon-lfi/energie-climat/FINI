@@ -1,0 +1,17 @@
+Les 37 positions sont examinées et écrites dans `verification/faisabilite/_travail/melenchon-lfi/energie-climat/`, fichiers `p01.jsonl` à `p05.jsonl`. La validation complète donne zéro erreur. Elle contrôle le format et le type de source, pas l'exactitude des extraits.
+
+**À reprendre avant publication**
+- **Extraits non vérifiés sur la page :** certaines pages ont refusé l'accès ou sont revenues vides. Leurs extraits viennent alors des résultats de recherche, et certains ne sont qu'un titre. C'est le cas notamment :
+  - du leasing social (economie.gouv.fr) ;
+  - du mécanisme carbone aux frontières (page de l'OCDE sur son entrée en phase définitive) ;
+  - de la décision européenne 2022/2358 sur les vols courts ;
+  - du service national universel et du rapport sur l'autonomie des Outre-mer (vie-publique.fr).
+- **Extraits passés par l'outil de lecture :** l'outil résume les pages, donc les citations sont à recontrôler sur l'original avant de les afficher comme textuelles.
+- **Textes européens :** ils sont cités d'après les copies de legislation.gov.uk, car EUR-Lex ne renvoyait pas le texte. Ces copies peuvent dater d'avant les dernières modifications.
+- **Sources faibles :** l'état au 2 décembre 2026 de l'interdiction de louer les passoires thermiques repose sur un site immobilier spécialisé. La page se contredit sur la date du vote de l'Assemblée. Il faut le confirmer sur les dossiers de l'Assemblée et du Sénat.
+- **Validateur :** il ne reconnaît pas le National Audit Office britannique comme source officielle. Pour ses deux précédents (biomasse et banque verte), le résultat commence donc par « pas d'évaluation trouvée » sur l'effet précis non mesuré, suivi de ce que l'organisme constate.
+- **Programme du candidat :** je n'ai pas relu les passages dans le corpus ; je suis parti des positions et mesures de votre liste.
+
+TERMINÉ 37 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/melenchon-lfi/energie-climat: 37/37 positions examinées, 0 erreur(s)

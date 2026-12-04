@@ -1,0 +1,13 @@
+Les 49 positions sont examinées et la validation finale ne signale aucune erreur. Les fichiers `p01.jsonl` à `p07.jsonl` sont dans `verification/faisabilite/_travail/melenchon-lfi/environnement-biodiversite/`.
+
+Le validateur contrôle le format, la présence des sources et leur niveau pour les résultats de précédents, pas l'exactitude du fond. Avant publication, je vérifierais ces points, surtout sur les 17 dernières positions :
+
+- **Sources de second rang :** plusieurs s'appuient sur la presse, des cabinets d'avocats ou des blogs juridiques, faute de page officielle lisible. C'est le cas notamment du chlordécone, de l'eau outre-mer, des fermes à saumons et de la directive sur les mentions environnementales.
+- **Extraits :** ils ont été recopiés à partir de ce que renvoie l'outil de lecture des pages, qui résume le texte. Un contrôle sur les pages d'origine est utile.
+- **Analyse sans texte direct :** certains verdicts reposent sur mon raisonnement juridique, et la source citée ne couvre qu'une partie de l'argument. C'est le cas des grands projets, de l'adaptation climatique et des vols de nuit (le règlement européen lui-même n'a pas pu être lu).
+- **Expérimentation animale :** le verdict « bloqué en l'état » repose sur l'article 2 de la directive 2010/63, lu dans la version conservée sur legislation.gov.uk et non sur EUR-Lex.
+- **Précédents :** pour beaucoup, aucune évaluation n'a été trouvée, et les fiches le disent.
+
+TERMINÉ 49 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/melenchon-lfi/environnement-biodiversite: 49/49 positions examinées, 0 erreur(s)

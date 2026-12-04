@@ -6,12 +6,12 @@
    "position": "« 100 % Sécu » intégrant les complémentaires, zéro reste à charge (fin des franchises), fin des dépassements d'honoraires, intégration de l'AME, psychothérapie remboursée pour les moins de 26 ans, soins de transition à 100 %."
   },
   {
-   "ref": "protection-sociale/fraude",
-   "position": "Interdire les pratiques de notation des allocataires, qui engendrent un sur-contrôle discriminatoire."
-  },
-  {
    "ref": "protection-sociale/assurance-chomage",
    "position": "Abroger dès l'année prochaine les réformes Macron (accès, montant, durée, dégressivité), indemniser dès le premier jour (3 Md€), rétablir un régime pour intermittents et intérimaires, abroger la présomption de démission et protéger l'Unédic des prélèvements de l'État."
+  },
+  {
+   "ref": "protection-sociale/fraude",
+   "position": "Interdire les pratiques de notation des allocataires, qui engendrent un sur-contrôle discriminatoire."
   },
   {
    "ref": "protection-sociale/garantie-emploi",
@@ -20,6 +20,10 @@
   {
    "ref": "protection-sociale/handicap-droits",
    "position": "Objectif de désinstitutionnalisation, moyens accrus pour les MDPH, financement du médico-social à la dotation globale, dispositifs médicaux pris en charge par la Sécu."
+  },
+  {
+   "ref": "protection-sociale/logement-aides",
+   "position": "APL +10 % (8 Md€, 2027), garantie universelle des loyers, gel puis encadrement des loyers, résorption du sans-abrisme (3 Md€)."
   },
   {
    "ref": "protection-sociale/acces-droits",
@@ -34,16 +38,16 @@
    "position": "Déconjugaliser et revaloriser l'ASF pour les mères isolées."
   },
   {
-   "ref": "protection-sociale/logement-aides",
-   "position": "APL +10 % (8 Md€, 2027), garantie universelle des loyers, gel puis encadrement des loyers, résorption du sans-abrisme (3 Md€)."
-  },
-  {
    "ref": "protection-sociale/hebergement-urgence",
    "position": "Objectif « zéro sans-abri » en fin de quinquennat par le logement d'abord et plus de places ; logements d'urgence et réquisition de logements vacants (3 Md€)."
   },
   {
    "ref": "protection-sociale/scolarite-handicap",
    "position": "Corps de fonctionnaires pour les AESH et recrutements, fin de la mutualisation, supports pédagogiques adaptés, décloisonnement Éducation nationale/médico-social, accessibilité des locaux et du supérieur."
+  },
+  {
+   "ref": "protection-sociale/aidants",
+   "position": "Statut d'aidant familial avec rémunération réelle, formation et répit, droit à un congé de proche aidant étendu aux liens amicaux, soins palliatifs et soutien aux aidants."
   },
   {
    "ref": "protection-sociale/minima-sociaux",
@@ -62,44 +66,12 @@
    "position": "Réseau public de maisons de retraite à tarifs harmonisés, 10 000 places par an en EHPAD publics pendant cinq ans, collectivisation des EHPAD lucratifs, ratio d'encadrement, revalorisation des métiers, logements intergénérationnels."
   },
   {
-   "ref": "protection-sociale/indexation",
-   "position": "Indexer sur l'inflation toutes les pensions, allocations familiales et APL, dès 2027."
-  },
-  {
-   "ref": "protection-sociale/jeunes-revenu",
-   "position": "Garantie d'autonomie pour les jeunes détachés du foyer fiscal au-dessus du seuil de pauvreté (1 337 €/mois, 9,5 Md€), y compris étudiants en médecine ; repas à 1 € dans les Crous."
-  },
-  {
-   "ref": "protection-sociale/alimentation",
-   "position": "Expérimenter une Sécurité sociale de l'alimentation, bloquer les prix de première nécessité, garantir cinq fruits et légumes de saison à prix bloqués."
-  },
-  {
-   "ref": "protection-sociale/maintien-domicile",
-   "position": "Revaloriser les métiers du grand âge, prise en charge par la Sécu du maintien à domicile, réseau d'équipes soignantes à domicile."
-  },
-  {
-   "ref": "protection-sociale/aidants",
-   "position": "Statut d'aidant familial avec rémunération réelle, formation et répit, droit à un congé de proche aidant étendu aux liens amicaux, soins palliatifs et soutien aux aidants."
-  },
-  {
-   "ref": "protection-sociale/aah",
-   "position": "Revaloriser l'AAH à hauteur du SMIC dès le début du mandat."
-  },
-  {
    "ref": "protection-sociale/accessibilite",
    "position": "100 % de logements neufs accessibles (revenir sur la loi ELAN), « zéro obstacle » avec substitution des préfets aux maires, plan d'accessibilité des transports, autorité de contrôle du numérique, accessibilité des écoles, sports et services publics."
   },
   {
-   "ref": "protection-sociale/statuts-protection",
-   "position": "Sécurité sociale professionnelle aux droits portables, droits sociaux et continuité de revenus pour artistes-auteurs, extension du régime des intermittents, retraite agricole digne, statut d'employeur-salarié."
-  },
-  {
-   "ref": "protection-sociale/contreparties-activite",
-   "position": "Abroger la loi France Travail et les 15 heures d'activité hebdomadaires, cesser les radiations dès la première absence, abroger la présomption de démission."
-  },
-  {
-   "ref": "protection-sociale/minimum-vieillesse",
-   "position": "Porter l'ASPA au seuil de pauvreté (1 337 €/mois)."
+   "ref": "protection-sociale/jeunes-revenu",
+   "position": "Garantie d'autonomie pour les jeunes détachés du foyer fiscal au-dessus du seuil de pauvreté (1 337 €/mois, 9,5 Md€), y compris étudiants en médecine ; repas à 1 € dans les Crous."
   },
   {
    "ref": "protection-sociale/gouvernance-secu",
@@ -108,6 +80,30 @@
   {
    "ref": "protection-sociale/dependance-organisation",
    "position": "Étendre la Sécurité sociale à l'autonomie, créer un service public de la dépendance, prise en charge du maintien à domicile par la Sécu, dotation globale pour le médico-social, priorité aux structures non lucratives."
+  },
+  {
+   "ref": "protection-sociale/maintien-domicile",
+   "position": "Revaloriser les métiers du grand âge, prise en charge par la Sécu du maintien à domicile, réseau d'équipes soignantes à domicile."
+  },
+  {
+   "ref": "protection-sociale/aah",
+   "position": "Revaloriser l'AAH à hauteur du SMIC dès le début du mandat."
+  },
+  {
+   "ref": "protection-sociale/statuts-protection",
+   "position": "Sécurité sociale professionnelle aux droits portables, droits sociaux et continuité de revenus pour artistes-auteurs, extension du régime des intermittents, retraite agricole digne, statut d'employeur-salarié."
+  },
+  {
+   "ref": "protection-sociale/indexation",
+   "position": "Indexer sur l'inflation toutes les pensions, allocations familiales et APL, dès 2027."
+  },
+  {
+   "ref": "protection-sociale/minimum-vieillesse",
+   "position": "Porter l'ASPA au seuil de pauvreté (1 337 €/mois)."
+  },
+  {
+   "ref": "protection-sociale/alimentation",
+   "position": "Expérimenter une Sécurité sociale de l'alimentation, bloquer les prix de première nécessité, garantir cinq fruits et légumes de saison à prix bloqués."
   },
   {
    "ref": "protection-sociale/emploi-handicap",
@@ -122,6 +118,10 @@
    "position": "Dispositif légal d'état d'urgence sociale décrété dès l'arrivée au pouvoir, provisoire et ratifié par le Parlement."
   },
   {
+   "ref": "protection-sociale/contreparties-activite",
+   "position": "Abroger la loi France Travail et les 15 heures d'activité hebdomadaires, cesser les radiations dès la première absence, abroger la présomption de démission."
+  },
+  {
    "ref": "protection-sociale/suspension-comportement",
    "position": "Les collectivités et organismes sociaux ne peuvent plus suspendre des aides sociales ; les aides universelles sont perçues quel que soit le lieu de vie."
   },
@@ -130,12 +130,12 @@
    "position": "Indemnisation à 100 % du salaire, suppression des jours de carence, auto-déclaration pour les arrêts courts, arrêt de la répression des médecins, adaptation pour maladies chroniques."
   },
   {
-   "ref": "protection-sociale/isolement",
-   "position": "Plan national contre l'isolement en zone rurale (visites, veille de voisinage), prescription sociale, formations au repérage, espaces de gratuité, logements intergénérationnels."
-  },
-  {
    "ref": "protection-sociale/protection-enfance",
    "position": "Accompagner socialement et financièrement jusqu'à 25 ans les jeunes sortant de l'ASE."
+  },
+  {
+   "ref": "protection-sociale/isolement",
+   "position": "Plan national contre l'isolement en zone rurale (visites, veille de voisinage), prescription sociale, formations au repérage, espaces de gratuité, logements intergénérationnels."
   },
   {
    "ref": "protection-sociale/salaires",

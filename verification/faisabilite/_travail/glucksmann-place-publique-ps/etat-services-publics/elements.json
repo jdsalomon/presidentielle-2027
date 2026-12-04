@@ -1,0 +1,77 @@
+{
+ "unite": "glucksmann-place-publique-ps/etat-services-publics",
+ "a_examiner": [
+  {
+   "ref": "etat-services-publics/organisation-gouvernement",
+   "position": "Mieux coordonner au sein de l'État le pilotage de la lutte contre les discriminations, co-construit avec les associations."
+  },
+  {
+   "ref": "etat-services-publics/remuneration",
+   "position": "Indexer le point d'indice sur l'inflation et corriger les écarts de rémunération entre ministères ; revaloriser les services judiciaires et pénitentiaires."
+  },
+  {
+   "ref": "etat-services-publics/effectifs",
+   "position": "Recruter là où les besoins sont criants et renforcer l'attractivité par des parcours lisibles, la valorisation des compétences et la promotion interne."
+  },
+  {
+   "ref": "etat-services-publics/agences-operateurs",
+   "position": "Rendre de nouveau indépendant le contrôle de la sûreté et de la sécurité nucléaire."
+  },
+  {
+   "ref": "etat-services-publics/simplification-demarches",
+   "position": "Guichet unique territorial emploi-insertion piloté par France Travail et guichets uniques pour les primo-arrivants."
+  },
+  {
+   "ref": "etat-services-publics/evaluation-pilotage",
+   "position": "Mettre fin aux logiques néo-managériales de concurrence entre administrations, et audit de la dépense avant tout investissement."
+  },
+  {
+   "ref": "etat-services-publics/decentralisation",
+   "position": "Redonner aux collectivités les moyens de leur action, y compris d'ingénierie, pour la transition écologique."
+  },
+  {
+   "ref": "etat-services-publics/proximite",
+   "position": "Garantir l'accès aux services publics essentiels à proximité et créer des guichets uniques de sécurité sociale."
+  },
+  {
+   "ref": "etat-services-publics/depense-publique",
+   "position": "Améliorer l'efficacité de la dépense partout, avec audit anti-gaspillage avant chaque investissement, et ministres privilégiant le train."
+  },
+  {
+   "ref": "etat-services-publics/ia-administration",
+   "position": "Faire de l'IA un levier de transformation des services publics, avec investissements massifs dans la santé, l'éducation et la transition écologique."
+  },
+  {
+   "ref": "etat-services-publics/transparence",
+   "position": "Créer un observatoire de l'intégrité publique pour garantir la transparence."
+  },
+  {
+   "ref": "etat-services-publics/haute-fonction-publique",
+   "position": "Parcours professionnels lisibles, valorisation des compétences et promotion interne."
+  },
+  {
+   "ref": "etat-services-publics/commande-publique",
+   "position": "Orienter la commande publique vers le « Fabriqué en France » avec critères durables et indice d'achat local, et flottes administratives électriques fabriquées en France ou en Europe."
+  },
+  {
+   "ref": "etat-services-publics/conseil-externalisation",
+   "position": "Mettre fin à la dépendance de l'État aux cabinets de conseil en encadrant strictement l'externalisation des missions stratégiques."
+  },
+  {
+   "ref": "etat-services-publics/deontologie",
+   "position": "Agir contre le pantouflage, renforcer les moyens des organismes anticorruption et créer un observatoire de l'intégrité publique."
+  },
+  {
+   "ref": "etat-services-publics/acces-droits",
+   "position": "Automatiser l'accès aux droits avec un dossier social unique partagé et créer des guichets uniques de sécurité sociale dans les maisons France Solidarité."
+  },
+  {
+   "ref": "etat-services-publics/nouveaux-services",
+   "position": "Créer un service public de transport rural unifiant les offres existantes."
+  },
+  {
+   "ref": "etat-services-publics/moyens-justice-securite",
+   "position": "Augmenter et revaloriser les effectifs judiciaires et pénitentiaires, supprimer l'échelon zonal de la police pour renforcer les brigades d'enquête."
+  }
+ ]
+}

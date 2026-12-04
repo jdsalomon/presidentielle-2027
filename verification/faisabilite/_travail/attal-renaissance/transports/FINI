@@ -1,0 +1,21 @@
+Les 4 positions sont écrites dans `verification/faisabilite/_travail/attal-renaissance/transports/p01.jsonl`, et le contrôle final passe sans erreur.
+
+| Position | Texte à adopter | Verdict juridique | Verdict politique |
+|---|---|---|---|
+| Fiscalité des carburants et aides ciblées | loi | sous conditions | une majorité suffit |
+| Voiture électrique | règlement | possible | une majorité suffit |
+| Poids lourds et boîtier E85 | règlement | sous conditions | une majorité suffit |
+| Mobilité solidaire | règlement | sous conditions | une majorité suffit |
+
+Points à vérifier avant publication :
+
+- **Sources secondaires :** les votes de l'Assemblée (NosParlementaires), le vote du Sénat sur la prime carburant (Franceinfo) et l'arrêté sur la prime à l'électrique d'occasion (Tout sur mes finances) ne viennent pas de sources officielles.
+- **Droit de l'Union :** le plafond des aides de minimis vient d'une copie du Journal officiel de l'UE hébergée par Innoviris. Je n'ai pas obtenu le texte sur EUR-Lex pour la directive 2003/96.
+- **Principe d'égalité et aides d'État :** les conditions tirées du principe d'égalité sont mon raisonnement, sans décision du Conseil constitutionnel citée. La référence aux articles 107 et 108 du traité ne s'appuie que sur le règlement de minimis.
+- **Extraits faibles :** certains sont très courts (« ni possible », « 45% by 2030 ») ou ne prouvent pas tout ce que dit la ligne. C'est le cas de celui de l'aide « grands rouleurs » sur impots.gouv.fr.
+- **Domaines non reconnus par le validateur :** pour les précédents néerlandais, allemand et suédois, j'ai ajouté des sources officielles à côté des évaluations. Pour les Pays-Bas, la page Rijksoverheid ne fait que publier le rapport : son extrait donne la période du dispositif, pas les résultats. Ceux-ci viennent des rapports KPMG et Arcadis. Il serait utile d'ajouter `overheid.nl`, `tweedekamer.nl` et `bmv.de` à `outils/sources.py`, que je n'ai pas modifié.
+- **Sans évaluation :** je n'en ai trouvé aucune pour les aides carburant de 2026 ni pour une aide au boîtier E85.
+
+TERMINÉ 4 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/attal-renaissance/transports: 4/4 positions examinées, 0 erreur(s)

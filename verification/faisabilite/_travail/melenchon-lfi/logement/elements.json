@@ -14,12 +14,12 @@
    "position": "Plafond de 5 logements transmissibles par héritage (le surplus réquisitionné) et taxe foncière progressive selon le patrimoine total."
   },
   {
-   "ref": "logement/logements-vacants",
-   "position": "Taxe unique progressive selon le nombre de logements vacants détenus et réquisition de logements vacants (3 Md€ pour les logements d'urgence)."
-  },
-  {
    "ref": "logement/sans-abrisme-hebergement",
    "position": "Objectif zéro sans-abri à l'issue du quinquennat avec logement d'abord, logements d'urgence et réquisitions (3 Md€) ; structures d'accueil pour migrants."
+  },
+  {
+   "ref": "logement/logements-vacants",
+   "position": "Taxe unique progressive selon le nombre de logements vacants détenus et réquisition de logements vacants (3 Md€ pour les logements d'urgence)."
   },
   {
    "ref": "logement/encadrement-loyers",
@@ -30,16 +30,16 @@
    "position": "Planifier les filières de matériaux biosourcés et géosourcés avec quotas dans la commande publique, labels conditionnés à des résultats vérifiés, formations et guichet unique de rénovation."
   },
   {
-   "ref": "logement/foncier",
-   "position": "Encadrer le prix du foncier pour endiguer la spéculation immobilière."
+   "ref": "logement/zan-etalement-densification",
+   "position": "Stopper l'étalement urbain en rapprochant bassins de vie et d'emploi."
   },
   {
    "ref": "logement/sru",
    "position": "Rehausser le seuil à 30 % de logements sociaux, le calculer par arrondissement dans les grandes métropoles et aggraver les sanctions."
   },
   {
-   "ref": "logement/zan-etalement-densification",
-   "position": "Stopper l'étalement urbain en rapprochant bassins de vie et d'emploi."
+   "ref": "logement/foncier",
+   "position": "Encadrer le prix du foncier pour endiguer la spéculation immobilière."
   },
   {
    "ref": "logement/logement-jeunes-etudiants",
@@ -54,6 +54,10 @@
    "position": "Droit opposable obligeant les bailleurs à équiper les logements à risque de surchauffe (volets, stores, brasseurs d'air, films solaires)."
   },
   {
+   "ref": "logement/logement-seniors",
+   "position": "Sécurité sociale finançant le maintien à domicile (soins, aménagements, équipements) et logements publics intergénérationnels à loyer réduit."
+  },
+  {
    "ref": "logement/aides-personnelles-logement",
    "position": "Revaloriser les APL de 10 % (8 Md€) en 2027 et rétablir l'égalité d'accès aux aides pour tous les étudiants, y compris étrangers."
   },
@@ -66,12 +70,12 @@
    "position": "Structures d'accueil et d'hébergement en nombre suffisant sur tout le territoire et guichet unique d'accueil."
   },
   {
-   "ref": "logement/logement-seniors",
-   "position": "Sécurité sociale finançant le maintien à domicile (soins, aménagements, équipements) et logements publics intergénérationnels à loyer réduit."
-  },
-  {
    "ref": "logement/chauffage-energies",
    "position": "Remplacer progressivement tous les chauffages au fioul et au gaz par des systèmes sans GES comme les pompes à chaleur."
+  },
+  {
+   "ref": "logement/renovation-urbaine-quartiers",
+   "position": "Remplacer l'ANRU par un office national du logement et du cadre de vie, garantir le droit de rester dans son quartier, privilégier la rénovation à la démolition."
   },
   {
    "ref": "logement/accessibilite-handicap",
@@ -80,10 +84,6 @@
   {
    "ref": "logement/garantie-loyers",
    "position": "Garantie universelle des loyers, filet de sécurité contre les impayés pour locataires et propriétaires."
-  },
-  {
-   "ref": "logement/renovation-urbaine-quartiers",
-   "position": "Remplacer l'ANRU par un office national du logement et du cadre de vie, garantir le droit de rester dans son quartier, privilégier la rénovation à la démolition."
   },
   {
    "ref": "logement/habitat-indigne-controle",

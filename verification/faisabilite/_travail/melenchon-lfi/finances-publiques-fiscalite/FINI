@@ -1,0 +1,13 @@
+Les 35 positions sont rédigées dans `p01.jsonl` à `p05.jsonl`, et la validation complète donne 0 erreur. Le validateur contrôle la structure et le type des sources, pas l'exactitude des extraits.
+
+**À relire avant publication :**
+
+- **Extraits non recopiés d'une page ouverte :** certaines pages étaient illisibles ou refusaient l'accès. Certains extraits viennent alors d'un résumé de recherche, d'autres se réduisent à un titre ou sont traduits. Beaucoup sont signalés entre parenthèses, mais pas tous.
+- **Sources reprises d'autres fiches du projet :** j'en ai réutilisé beaucoup (Le Pen, Lisnard, et les thèmes Europe, travail et santé de Mélenchon) sans les rouvrir pour la plupart. Une erreur dans ces fiches se retrouverait ici.
+- **Sources secondaires :** quelques points de droit reposent sur la presse, des cabinets ou la doctrine, notamment les prix planchers agricoles (classés « incertain »).
+- **Positions d'acteurs :** pour de nombreuses mesures, aucune position datée n'a été recherchée, et la fiche le dit souvent explicitement.
+- **Verdicts « bloqué en l'état » :** ce sont les plus sensibles à vérifier. Ils concernent notamment les règles budgétaires européennes, la TVA de luxe, le kérosène, le contrôle des capitaux, la BCE et la réquisition au-delà de cinq logements hérités. Plusieurs ne visent qu'un volet de la position, le reste pouvant passer par une loi ; l'explication de chaque fiche le précise.
+
+TERMINÉ 35 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/melenchon-lfi/finances-publiques-fiscalite: 35/35 positions examinées, 0 erreur(s)

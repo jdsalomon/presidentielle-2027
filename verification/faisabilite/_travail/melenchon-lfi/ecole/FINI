@@ -1,0 +1,18 @@
+Les 36 positions sont examinées, dans `p01.jsonl` à `p05.jsonl` du dossier `verification/faisabilite/_travail/melenchon-lfi/ecole/`. La validation complète ne signale aucune erreur ; elle contrôle la forme et le type des sources, pas l'exactitude du contenu.
+
+**Points juridiques à retenir**
+- **Un volet bloqué en l'état** (`ecole/sante`) : les taxes sur le cannabis supposent une vente légale, que l'organe de contrôle de l'ONU juge contraire à la Convention de 1961. La source est un article d'ONU Info, pas le texte de la convention.
+- **Cantine « locale »** : classé « incertain ». Une réponse ministérielle dit que le droit de la commande publique interdit un critère géographique, mais je n'ai pas pu ouvrir le droit européen.
+- **Sous conditions** : le malus et les restrictions visant le privé, la titularisation des contractuels, le périscolaire, le moratoire sur les fermetures et les langues d'Outre-mer.
+
+**À vérifier avant publication**
+- **Pages illisibles** : plusieurs sources officielles ont refusé l'accès ou n'étaient que des PDF illisibles (notes de la DEPP, rapports de la Cour des comptes, EUR-Lex). Certains précédents sont donc notés « pas d'évaluation trouvée » alors qu'une évaluation existe probablement.
+- **Extraits repris sans réouverture** : certains viennent des fiches d'autres candidats déjà présentes dans le projet, ou des précédents fournis avec la liste. C'est le cas notamment de l'OMS, du Café pédagogique, de la santé scolaire, du rapport sur APB, de la Suède, du Chili, de l'Indonésie et du Kenya.
+- **Sources secondaires** : plusieurs points reposent sur la presse spécialisée, un blog juridique ou Wikipédia (le cas de Munich).
+- **Références non ouvertes** : certaines références d'articles dans les explications (par exemple L213-1, L612-3, L912-1-1) n'ont pas toutes été relues sur Légifrance.
+- **Chiffres du programme** : les 500 M€ pour les postes, les 3,6 Md€ pour la cantine et la moyenne européenne de 19 élèves par classe n'ont pas été vérifiés.
+- **Corpus du candidat** : je ne l'ai pas relu ; l'examen s'appuie sur les positions et mesures de ta liste.
+
+TERMINÉ 36 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/melenchon-lfi/ecole: 36/36 positions examinées, 0 erreur(s)

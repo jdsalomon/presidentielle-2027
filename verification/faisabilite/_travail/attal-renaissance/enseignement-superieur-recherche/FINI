@@ -1,0 +1,25 @@
+Les 6 positions sont examinées et écrites dans `verification/faisabilite/_travail/attal-renaissance/enseignement-superieur-recherche/p01.jsonl`. La validation finale donne 0 erreur.
+
+| Position | Juridique | Politique |
+|---|---|---|
+| Démassification | loi, sous conditions | une majorité suffit |
+| DARPA européenne | droit européen, sous conditions | autres acteurs |
+| Chercheurs en IA | sans objet | sans objet |
+| Fusion et fermeture du cycle | aucun texte nouveau, possible | autres acteurs |
+| Accueil des talents | sans objet | sans objet |
+| Démassifier et raccourcir les études | loi, sous conditions | une majorité suffit |
+
+**Points à relire avant publication**
+- **Canada retiré :** l'évaluation fédérale de 2025 de la stratégie canadienne en IA concluait que les chaires avaient aidé à attirer et retenir des chercheurs. Le validateur ne reconnaît pas `canada.ca` comme source officielle. Je l'ai remplacée, pour les deux positions sur les chercheurs, par une étude sur les chaires Humboldt en Allemagne, aux résultats plus mitigés. Si vous ajoutez ce domaine à `outils/sources.py`, le précédent canadien mérite d'être rétabli.
+- **Extraits :** les pages ont été lues avec un outil qui les résume. Les citations sont à recontrôler sur les pages d'origine, en particulier les plus courtes.
+- **Sources de second rang :**
+  - les articles 16, 187, 188 et 312 des traités viennent de legislation.gov.uk et non d'EUR-Lex, dont la version à jour est à vérifier ;
+  - l'alerte de la Cour des comptes européenne sur ITER vient d'un communiqué reproduit par EuropaWire ;
+  - la position du Conseil de l'UE sur Horizon Europe vient d'un site privé.
+- **Extrait trop faible :** pour « Choose France for Science », l'extrait ne reprend que le nom du programme, pas les chiffres (46 lauréats sur 119 candidatures). Ils figurent dans la page citée, mais l'extrait est à compléter.
+- **Précédents minces :** je n'ai trouvé aucune évaluation d'une démassification visant l'emploi des jeunes. La Hongrie ne repose que sur la presse, et l'étude italienne est un document de travail.
+- **Non examiné :** les textes qui fixent la durée de chaque diplôme et les autorisations nécessaires à un réacteur à neutrons rapides.
+
+TERMINÉ 6 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/attal-renaissance/enseignement-superieur-recherche: 6/6 positions examinées, 0 erreur(s)

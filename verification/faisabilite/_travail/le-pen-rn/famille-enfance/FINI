@@ -1,0 +1,32 @@
+Les 10 positions sont examinées, dans `p01.jsonl` et `p02.jsonl` sous `verification/faisabilite/_travail/le-pen-rn/famille-enfance/`. La vérification finale donne 0 erreur ; elle ne garantit pas que chaque extrait est mot pour mot celui de la page.
+
+| Position | Juridique | Politique |
+|---|---|---|
+| Service du patrimoine | possible (loi) | majorité suffit |
+| Complément de revenu aux étudiants français | bloqué (droit de l'UE) | autres acteurs |
+| Majorité pénale à 16 ans | bloqué (révision constitutionnelle) | autres acteurs |
+| Chèque apprentissage et exonérations pour les jeunes | incertain (loi) | majorité suffit |
+| Prestations familiales réservées aux familles françaises | bloqué (Constitution et droit de l'UE) | autres acteurs |
+| Quotient familial et demi-part des veufs | possible (loi) | majorité suffit |
+| Regroupement familial | sous conditions (loi) | majorité suffit |
+| Successions et donations | sous conditions (loi) | majorité suffit |
+| Suspension des allocations familiales | incertain (loi) | majorité suffit |
+| Prêt effacé au 3e enfant | possible (loi) | majorité suffit |
+
+**À relire avant publication**
+- **Extraits :** l'outil de lecture web renvoie un résumé avec des citations, pas la page brute. Les extraits sont donc à recontrôler, surtout les décisions du Conseil constitutionnel.
+- **Extraits peu probants :** pour certaines sources, l'extrait n'est qu'un titre ou un mot-clé (arrêts C-46/12 et C-328/20, étude Insee sur le travail étudiant). Il ne prouve pas à lui seul ce que dit la ligne.
+- **Sources secondaires :** plusieurs textes et arrêts sont cités via des relais (CLEISS, Agence des droits fondamentaux, UCLouvain, legislation.gov.uk). La presse sert pour des déclarations, le Portugal et la Hongrie.
+- **Affirmations sans source dédiée dans la ligne :**
+  - la procédure de déficit excessif ;
+  - l'article 107 du traité européen sur les aides d'État ;
+  - le caractère contesté du recours à l'article 11 pour réviser la Constitution ;
+  - l'alternative du Congrès aux trois cinquièmes.
+- **Précédents sans résultat mesuré :** la Pologne, le Portugal, la Suède et la Hongrie portent « pas d'évaluation trouvée ».
+- **Positions des acteurs :** elles sont peu documentées pour les mesures qui ne demandent qu'une loi ordinaire.
+
+Une commande Bash non autorisée (`python3 -I -`) a été tentée par erreur. Elle a été refusée et n'a rien exécuté.
+
+TERMINÉ 10 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/le-pen-rn/famille-enfance: 10/10 positions examinées, 0 erreur(s)

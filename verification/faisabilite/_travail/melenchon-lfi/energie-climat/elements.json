@@ -2,12 +2,12 @@
  "unite": "melenchon-lfi/energie-climat",
  "a_examiner": [
   {
-   "ref": "energie-climat/eolien-solaire",
-   "position": "Déployer l'éolien en mer (45 GW en 2050) et les énergies marines, renforcer la maîtrise publique de la filière (nationalisations possibles), droit de préemption communal, interdiction des installations exigeant des coupes rases."
-  },
-  {
    "ref": "energie-climat/mix-sortie-fossiles",
    "position": "Planifier le 100 % renouvelable au plus tard en 2060, avec sortie des fossiles avant 2050, moratoire sur les forages en Méditerranée et traité de non-prolifération des fossiles."
+  },
+  {
+   "ref": "energie-climat/eolien-solaire",
+   "position": "Déployer l'éolien en mer (45 GW en 2050) et les énergies marines, renforcer la maîtrise publique de la filière (nationalisations possibles), droit de préemption communal, interdiction des installations exigeant des coupes rases."
   },
   {
    "ref": "energie-climat/nucleaire-nouveau",
@@ -22,20 +22,24 @@
    "position": "700 000 rénovations par an pour résorber les passoires en un mandat, service public de la rénovation, guichet unique, rénovations complètes, plan pour les bâtiments publics, 200 000 logements publics par an."
   },
   {
-   "ref": "energie-climat/hydro-geo-autres-enr",
-   "position": "Faire de l'océan la première source d'énergie renouvelable, investir dans les énergies marines et déployer l'éolien en mer (45 GW en 2050) avec planification maritime intégrée."
-  },
-  {
    "ref": "energie-climat/financement-transition",
    "position": "10 Md€ dès 2026, pôle public bancaire (100 Md€ par an), plans d'investissement public, ISF renforcé avec volet climatique, banques de désinvestissement, BCE mobilisée pour la bifurcation."
   },
   {
-   "ref": "energie-climat/controle-public-energie",
-   "position": "Annuler la libéralisation, stopper la privatisation des barrages, créer un pôle public de l'énergie, renationaliser Engie, nationalisations possibles dans l'éolien maritime."
+   "ref": "energie-climat/hydro-geo-autres-enr",
+   "position": "Faire de l'océan la première source d'énergie renouvelable, investir dans les énergies marines et déployer l'éolien en mer (45 GW en 2050) avec planification maritime intégrée."
   },
   {
-   "ref": "energie-climat/vehicules-electriques",
-   "position": "Utiliser la commande publique et le leasing social pour diffuser des voitures électriques légères et à prix modeste."
+   "ref": "energie-climat/chaleur-batiments-villes",
+   "position": "Plan d'urgence canicule (hôpitaux, Ehpad, écoles, logements), droit opposable à la protection contre la chaleur, rénovation du bâti scolaire, îlots et corridors de fraîcheur, protection des personnes vulnérables."
+  },
+  {
+   "ref": "energie-climat/marche-europeen-energie",
+   "position": "Obtenir la sortie coordonnée du marché européen de l'énergie, annuler la libéralisation et suspendre les règles de concurrence appliquées aux services publics."
+  },
+  {
+   "ref": "energie-climat/controle-public-energie",
+   "position": "Annuler la libéralisation, stopper la privatisation des barrages, créer un pôle public de l'énergie, renationaliser Engie, nationalisations possibles dans l'éolien maritime."
   },
   {
    "ref": "energie-climat/fiscalite-carbone-fossiles",
@@ -46,12 +50,12 @@
    "position": "Baisse de 65 % des GES d'ici 2033, règle verte constitutionnelle, lois-cadres de planification, conseil à la planification écologique, comptabilité carbone obligatoire des entreprises, crime climatique."
   },
   {
-   "ref": "energie-climat/chaleur-batiments-villes",
-   "position": "Plan d'urgence canicule (hôpitaux, Ehpad, écoles, logements), droit opposable à la protection contre la chaleur, rénovation du bâti scolaire, îlots et corridors de fraîcheur, protection des personnes vulnérables."
+   "ref": "energie-climat/vehicules-electriques",
+   "position": "Utiliser la commande publique et le leasing social pour diffuser des voitures électriques légères et à prix modeste."
   },
   {
-   "ref": "energie-climat/marche-europeen-energie",
-   "position": "Obtenir la sortie coordonnée du marché européen de l'énergie, annuler la libéralisation et suspendre les règles de concurrence appliquées aux services publics."
+   "ref": "energie-climat/industrie-relocalisation",
+   "position": "Agence pour les relocalisations, comités stratégiques de filières réformés, acier décarboné produit en France, notamment en nationalisant ArcelorMittal France."
   },
   {
    "ref": "energie-climat/nucleaire-existant",
@@ -66,8 +70,8 @@
    "position": "Développer massivement le fret ferroviaire, le ferroutage et le report modal (maritime, fluvial), rénover et rouvrir lignes et gares, plan Vélo, logistique verte, décarbonation de la marine marchande et des ports."
   },
   {
-   "ref": "energie-climat/industrie-relocalisation",
-   "position": "Agence pour les relocalisations, comités stratégiques de filières réformés, acier décarboné produit en France, notamment en nationalisant ArcelorMittal France."
+   "ref": "energie-climat/reseau-stockage",
+   "position": "Accélérer la modernisation et l'enfouissement des lignes haute tension et planifier le déploiement du stockage."
   },
   {
    "ref": "energie-climat/commerce-carbone-frontieres",
@@ -78,16 +82,16 @@
    "position": "Reconnaître les épidémies et pandémies au titre des catastrophes naturelles."
   },
   {
-   "ref": "energie-climat/reseau-stockage",
-   "position": "Accélérer la modernisation et l'enfouissement des lignes haute tension et planifier le déploiement du stockage."
-  },
-  {
    "ref": "energie-climat/datacenters",
    "position": "Moratoire sur les centres de données non souverains, autorisation de construction, efficacité énergétique, récupération de chaleur, petits modèles d'IA sobres."
   },
   {
    "ref": "energie-climat/incendies-securite-civile",
    "position": "Mettre à niveau équipements anti-incendie et pompiers (bombardiers d'eau, hélicoptères, drones), renforcer les SDIS et créer une force méditerranéenne de sécurité civile."
+  },
+  {
+   "ref": "energie-climat/adaptation-gouvernance",
+   "position": "Renforcer l'ingénierie des territoires, diagnostic national des ouvrages d'art, observation spatiale du climat et conscription citoyenne écologique de neuf mois."
   },
   {
    "ref": "energie-climat/eau-agriculture",
@@ -110,16 +114,16 @@
    "position": "Supprimer les lignes aériennes intérieures quand l'alternative en train dure moins de quatre heures."
   },
   {
-   "ref": "energie-climat/adaptation-gouvernance",
-   "position": "Renforcer l'ingénierie des territoires, diagnostic national des ouvrages d'art, observation spatiale du climat et conscription citoyenne écologique de neuf mois."
+   "ref": "energie-climat/diplomatie-climat",
+   "position": "Soutenir un traité de non-prolifération des fossiles, un tribunal international de justice climatique, une force écologique de l'ONU, un statut de « détresse environnementale », coopération et transferts de technologies."
+  },
+  {
+   "ref": "energie-climat/consommation-publicite",
+   "position": "Proscrire la publicité des produits les plus émetteurs, TVA « grand luxe » et réduction de 50 % de la consommation de protéines animales."
   },
   {
    "ref": "energie-climat/sobriete-efficacite",
    "position": "Investir dans l'efficacité et la sobriété et optimiser les usages dans tous les secteurs (extinction nocturne du tertiaire, LED obligatoires)."
-  },
-  {
-   "ref": "energie-climat/diplomatie-climat",
-   "position": "Soutenir un traité de non-prolifération des fossiles, un tribunal international de justice climatique, une force écologique de l'ONU, un statut de « détresse environnementale », coopération et transferts de technologies."
   },
   {
    "ref": "energie-climat/outre-mer",
@@ -134,20 +138,16 @@
    "position": "Doubler l'inspection du travail avec pouvoir d'interrompre un chantier pour raison climatique, seuils thermiques et pauses obligatoires."
   },
   {
+   "ref": "energie-climat/inondations-littoral",
+   "position": "Réviser les plans de prévention des inondations, créer un fonds d'aide à la relocalisation, renforcer la résilience des Outre-mer et critère d'adaptation pour les établissements de santé."
+  },
+  {
    "ref": "energie-climat/forets-ecosystemes",
    "position": "Intégrer climat et biodiversité aux politiques forestières, conditionner les aides, régénération naturelle, stopper les projets industriels d'énergie bois (bois d'œuvre d'abord), plan de restauration des écosystèmes, interdire photovoltaïque et éolien exigeant des coupes rases."
   },
   {
    "ref": "energie-climat/democratie-referendum",
    "position": "Assemblées citoyennes régionales pour débattre des projets d'aménagement et d'investissement de la planification écologique."
-  },
-  {
-   "ref": "energie-climat/consommation-publicite",
-   "position": "Proscrire la publicité des produits les plus émetteurs, TVA « grand luxe » et réduction de 50 % de la consommation de protéines animales."
-  },
-  {
-   "ref": "energie-climat/inondations-littoral",
-   "position": "Réviser les plans de prévention des inondations, créer un fonds d'aide à la relocalisation, renforcer la résilience des Outre-mer et critère d'adaptation pour les établissements de santé."
   }
  ]
 }

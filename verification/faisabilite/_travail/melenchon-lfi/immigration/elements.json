@@ -18,6 +18,10 @@
    "position": "Veut régulariser les travailleurs, étudiants et parents d'enfants scolarisés sans papiers."
   },
   {
+   "ref": "immigration/asile-accueil-droits",
+   "position": "Accueille dignement les demandeurs d'asile avec structures d'hébergement suffisantes et guichet unique, renforce le HCR, sanctionne les États membres violant les droits humains."
+  },
+  {
    "ref": "immigration/droit-sol",
    "position": "Garantit le droit du sol intégral, le rétablit sur tout le territoire et facilite l'accès à la nationalité."
   },
@@ -30,16 +34,12 @@
    "position": "Instaure la gratuité de l'enseignement supérieur quelle que soit la nationalité et rétablit l'égalité d'accès aux aides au logement, y compris pour les étrangers."
   },
   {
-   "ref": "immigration/asile-accueil-droits",
-   "position": "Accueille dignement les demandeurs d'asile avec structures d'hébergement suffisantes et guichet unique, renforce le HCR, sanctionne les États membres violant les droits humains."
+   "ref": "immigration/retention",
+   "position": "Abolit l'enfermement des mineurs et des familles avec enfants en rétention et fait respecter l'interdiction d'expulsion des enfants."
   },
   {
    "ref": "immigration/titres-sejour",
    "position": "Facilite l'accès aux visas et fait de la carte de séjour de dix ans le titre de référence."
-  },
-  {
-   "ref": "immigration/retention",
-   "position": "Abolit l'enfermement des mineurs et des familles avec enfants en rétention et fait respecter l'interdiction d'expulsion des enfants."
   },
   {
    "ref": "immigration/ame-sante",

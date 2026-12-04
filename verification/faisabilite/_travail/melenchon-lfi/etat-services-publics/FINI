@@ -1,0 +1,21 @@
+Les 28 positions sont examinées et écrites dans `p01.jsonl` à `p04.jsonl`, sous `verification/faisabilite/_travail/melenchon-lfi/etat-services-publics/`. La dernière validation donne 0 erreur.
+
+**Positions qui ne peuvent pas passer par une simple loi**
+- **Autorisation nationale des systèmes d'IA à haut risque :** bloquée en l'état par le règlement européen sur l'IA.
+- **Marchés publics réservés aux productions locales :** bloqués en l'état par le droit de l'Union et le principe d'égalité.
+- **50 % de recrutements locaux outre-mer :** il faudrait réviser la Constitution.
+- **Suspension des règles de concurrence (position sur les renationalisations) :** elle relève des traités ; je l'ai classée « sous conditions », car les renationalisations elles-mêmes peuvent passer par la loi.
+- **Fin du « nouveau management public » :** supprimer les indicateurs du budget de l'État demande une loi organique.
+- **Dix ans d'interdiction après un départ dans le privé :** verdict incertain, faute de jurisprudence trouvée sur une telle durée.
+
+**À relire avant publication**
+- **Extraits :** ils viennent de l'outil de lecture web, qui restitue les pages par l'intermédiaire d'un petit modèle. Je ne les ai pas comparés mot à mot aux pages d'origine.
+- **Presse :** plusieurs sources politiques sont de la presse ou des sites spécialisés. Quand un précédent ne reposait que sur la presse, j'ai écrit « pas d'évaluation trouvée ».
+- **Affirmations moins bien étayées :** certains points de droit n'ont pas de source ouverte qui les appuie directement. C'est le cas notamment de la procédure législative européenne, de l'article 432-13 du code pénal (vu seulement dans un résultat de recherche) et des réserves générales comme les droits de la défense, le RGPD ou les contrats en cours.
+- **Sources génériques :** plusieurs lignes ne citent que l'article 34 ou 45 de la Constitution, qui établit la procédure mais pas le fond.
+- **Chiffre calculé par moi :** les « environ 24 milliards d'euros » pour 10 % de point d'indice sont une extrapolation linéaire du chiffre gouvernemental de 2,4 milliards par point. Le texte le signale ; retirez-le si la règle « aucun chiffre hors source » doit s'appliquer strictement.
+- **Précédents faibles ou absents :** quelques positions n'en ont aucun (transparence, déontologie, planification). D'autres n'ont qu'un précédent éloigné ou en sens inverse, ce que la ligne précise.
+
+TERMINÉ 28 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/melenchon-lfi/etat-services-publics: 28/28 positions examinées, 0 erreur(s)

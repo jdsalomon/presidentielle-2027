@@ -14,8 +14,8 @@
    "position": "Affirme que l'Ukraine a vocation à intégrer l'OTAN et à être arrimée à l'Union européenne."
   },
   {
-   "ref": "defense/dissuasion-maintien",
-   "position": "Préserver et moderniser la dissuasion nucléaire, clé de voûte de la défense."
+   "ref": "defense/reserve-garde-nationale",
+   "position": "Porter les réservistes de 45 000 à 250 000."
   },
   {
    "ref": "defense/drones-robotique-ia-militaire",
@@ -26,12 +26,8 @@
    "position": "Soutenir pleinement l'Ukraine financièrement et opérationnellement ; l'Ukraine a vocation à rejoindre l'OTAN et l'UE."
   },
   {
-   "ref": "defense/reserve-garde-nationale",
-   "position": "Porter les réservistes de 45 000 à 250 000."
-  },
-  {
-   "ref": "defense/marine-espaces-maritimes",
-   "position": "Doubler le nombre de navires aux Antilles, et de même dans le Pacifique et l'océan Indien."
+   "ref": "defense/dissuasion-maintien",
+   "position": "Préserver et moderniser la dissuasion nucléaire, clé de voûte de la défense."
   },
   {
    "ref": "defense/livre-blanc-lpm",
@@ -40,6 +36,10 @@
   {
    "ref": "defense/preference-europeenne-achats",
    "position": "Acheter des armements « made in Europe » ; obtenir qu'au moins 1 % de la richesse nationale des pays de l'UE aille à des équipements européens."
+  },
+  {
+   "ref": "defense/marine-espaces-maritimes",
+   "position": "Doubler le nombre de navires aux Antilles, et de même dans le Pacifique et l'océan Indien."
   },
   {
    "ref": "defense/flotte-bombardiers-eau",

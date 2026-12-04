@@ -1,0 +1,16 @@
+Les 14 positions sont examinées, dans l'ordre, dans `p01.jsonl`, `p02.jsonl` et `p03.jsonl` sous `verification/faisabilite/_travail/philippe-horizons/numerique-ia/`. Le validateur donne zéro erreur : il contrôle la structure et le type des sources, pas l'exactitude des extraits.
+
+**Positions bloquées en l'état du droit (3)**
+- **Amendes aux plateformes :** le DSA les plafonne à 6 % du chiffre d'affaires mondial. Le blocage ne porte pas sur le volet pénal.
+- **Préférence européenne (2 positions, `europe-numerique` et `preference-souveraine`) :** une loi française seule est exclue (arrêt Kolin). La Commission a proposé en septembre 2026, selon les sources consultées, un règlement avec une préférence qui couvre aussi les pays de l'accord OMC sur les marchés publics.
+
+**À relire avant publication**
+- **Sources secondaires :** plusieurs points reposent sur la presse, des cabinets d'avocats ou des comptes rendus, car les pages officielles ne répondaient pas ou refusaient l'accès. C'est le cas de la proposition « EU Kids Act », de la loi de simplification sur les centres de données, de la proposition sur les marchés publics et des positions de la France et de l'Allemagne.
+- **Reproductions de textes officiels :** les articles du DSA viennent de SpringLex, et l'article 6 de la directive électricité de legislation.gov.uk, pas d'EUR-Lex.
+- **Extraits à recontrôler :** la plupart ont été relevés via un outil qui résume les pages. Certains très courts, ou issus d'un résultat de recherche (la formule du communiqué 2026-911 DC), méritent d'être comparés à la page d'origine.
+- **Australie :** le site de l'autorité de sécurité en ligne n'a pas répondu. Le précédent est noté « pas d'évaluation trouvée », à partir d'un article qui cite cette autorité.
+- **Choix de jugement :** pour les services publics, j'ai retenu la voie « loi » par prudence, alors qu'une partie des démarches pourrait être automatisée sans texte nouveau.
+
+TERMINÉ 14 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/philippe-horizons/numerique-ia: 14/14 positions examinées, 0 erreur(s)

@@ -22,36 +22,36 @@
    "position": "Supprime les avantages fiscaux inefficaces ou injustifiés, notamment ceux des grandes entreprises."
   },
   {
-   "ref": "entreprises-industrie/fiscalite-societes",
-   "position": "Instaure un mécanisme automatique de taxation des superprofits des multinationales et supprime les avantages fiscaux inefficaces profitant aux grandes entreprises."
-  },
-  {
-   "ref": "entreprises-industrie/cir-recherche",
-   "position": "Refonde le CIR en le plafonnant pour les grands groupes et en le recentrant sur PME, ETI industrielles et jeunes entreprises innovantes."
-  },
-  {
-   "ref": "entreprises-industrie/souverainete-numerique",
-   "position": "Agence industrielle du numérique et de l'IA, accélérateur de ruptures et fonds souverain européen pour sortir de la dépendance aux GAFAM en 5 ans."
+   "ref": "entreprises-industrie/commande-publique",
+   "position": "Oriente la commande publique vers le « Fabriqué en France » avec indice d'achat local et porte un Buy European Act ; flottes de l'État électriques fabriquées en France ou en Europe."
   },
   {
    "ref": "entreprises-industrie/industrie-defense",
    "position": "Accélère la production industrielle de défense avec des contrats de moyen et long terme pour un conflit de haute intensité."
   },
   {
+   "ref": "entreprises-industrie/cir-recherche",
+   "position": "Refonde le CIR en le plafonnant pour les grands groupes et en le recentrant sur PME, ETI industrielles et jeunes entreprises innovantes."
+  },
+  {
+   "ref": "entreprises-industrie/fiscalite-societes",
+   "position": "Instaure un mécanisme automatique de taxation des superprofits des multinationales et supprime les avantages fiscaux inefficaces profitant aux grandes entreprises."
+  },
+  {
    "ref": "entreprises-industrie/libre-echange",
    "position": "Impose des mesures miroirs dans les accords commerciaux et sort des logiques de libre-échange."
   },
   {
-   "ref": "entreprises-industrie/commande-publique",
-   "position": "Oriente la commande publique vers le « Fabriqué en France » avec indice d'achat local et porte un Buy European Act ; flottes de l'État électriques fabriquées en France ou en Europe."
-  },
-  {
-   "ref": "entreprises-industrie/gouvernance-salaries",
-   "position": "Intègre davantage de représentants des salariés dans les conseils d'administration dès 100 salariés et renforce leur pouvoir pour la transition écologique."
+   "ref": "entreprises-industrie/souverainete-numerique",
+   "position": "Agence industrielle du numérique et de l'IA, accélérateur de ruptures et fonds souverain européen pour sortir de la dépendance aux GAFAM en 5 ans."
   },
   {
    "ref": "entreprises-industrie/prix-energie-industrie",
    "position": "Fixe une partie de la facture d'électricité des ménages, entreprises et industriels sur le coût de production du nucléaire et du renouvelable plutôt que sur le prix de marché."
+  },
+  {
+   "ref": "entreprises-industrie/gouvernance-salaries",
+   "position": "Intègre davantage de représentants des salariés dans les conseils d'administration dès 100 salariés et renforce leur pouvoir pour la transition écologique."
   },
   {
    "ref": "entreprises-industrie/economie-circulaire",
@@ -60,10 +60,6 @@
   {
    "ref": "entreprises-industrie/decarbonation-rse",
    "position": "Score carbone obligatoire sur les produits, et usage de la puissance commerciale de l'UE : bannissement des produits issus du travail forcé ou de la déforestation, devoir de vigilance, mesures miroirs."
-  },
-  {
-   "ref": "entreprises-industrie/filiere-automobile",
-   "position": "Soutient la petite voiture électrique légère et abordable, relocalise les batteries avec protection douanière et électrifie les flottes de l'État avec des véhicules français ou européens."
   },
   {
    "ref": "entreprises-industrie/filieres-agro-bois-textile",
@@ -78,12 +74,16 @@
    "position": "Soutient la reprise d'entreprises par les salariés en Scop et crée une agence de financement de l'ESS."
   },
   {
-   "ref": "entreprises-industrie/matieres-premieres",
-   "position": "Ouvre de nouvelles mines et raffineries de métaux critiques sous normes strictes, en parallèle de la sobriété, du recyclage et de technologies alternatives."
+   "ref": "entreprises-industrie/filiere-automobile",
+   "position": "Soutient la petite voiture électrique légère et abordable, relocalise les batteries avec protection douanière et électrifie les flottes de l'État avec des véhicules français ou européens."
   },
   {
    "ref": "entreprises-industrie/prix-marges",
    "position": "Autorité européenne de contrôle des prix alimentaires, plafonnement des prix de première nécessité en outre-mer et démantèlement des conglomérats."
+  },
+  {
+   "ref": "entreprises-industrie/matieres-premieres",
+   "position": "Ouvre de nouvelles mines et raffineries de métaux critiques sous normes strictes, en parallèle de la sobriété, du recyclage et de technologies alternatives."
   }
  ]
 }

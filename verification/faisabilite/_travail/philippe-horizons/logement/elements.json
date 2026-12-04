@@ -11,7 +11,7 @@
   },
   {
    "ref": "logement/fiscalite-immobiliere",
-   "position": "Flat tax sur les revenus locatifs, fin de l'IFI pour les logements loués longue durée, défiscalisation de la transformation de bureaux vacants pendant trois ans, surtaxe des bureaux restés vacants, donations pour un premier achat."
+   "position": "Applique la flat tax aux revenus locatifs, supprime l'IFI pour les logements loués en longue durée et permet déduction des charges et amortissement accéléré. Défiscalise 3 ans la transformation de bureaux vacants en logements, taxe plus ensuite les bureaux vacants et pérennise la défiscalisation des donations pour un premier achat."
   },
   {
    "ref": "logement/encadrement-loyers",
@@ -22,6 +22,10 @@
    "position": "Suspendre les paliers 2028 et 2031 de la RE2020 et stabiliser les normes du logement pendant cinq ans."
   },
   {
+   "ref": "logement/construction-volume",
+   "position": "Construire 4 millions de logements en dix ans, soit 400 000 par an (contre 274 000 mises en chantier), près des bassins d'emploi, avec une vingtaine de zones d'accélération du logement aux normes simplifiées."
+  },
+  {
    "ref": "logement/sru",
    "position": "Inciter les communes de plus de 40 % de logements sociaux à construire du logement privé, faute de mixité sociale au-delà."
   },
@@ -30,12 +34,16 @@
    "position": "Réduire drastiquement la durée des procédures d'impayés et sanctionner plus durement les mauvais payeurs de mauvaise foi."
   },
   {
+   "ref": "logement/accession-propriete",
+   "position": "Supprime les droits de mutation (« frais de notaire ») sur le premier achat des moins de 35 ans (7 000 € de gain pour 100 000 €), pérennise le PTZ et crée un PTZ « familles » à chaque naissance. Pérennise la défiscalisation des donations pour un premier achat et incite les seniors à vendre la nue-propriété."
+  },
+  {
    "ref": "logement/adaptation-chaleur",
    "position": "Lever les règles d'urbanisme qui freinent l'adaptation des espaces publics et logements au réchauffement."
   },
   {
-   "ref": "logement/construction-volume",
-   "position": "Construire 4 millions de logements en dix ans, soit 400 000 par an (contre 274 000 mises en chantier), près des bassins d'emploi, avec une vingtaine de zones d'accélération du logement aux normes simplifiées."
+   "ref": "logement/logement-seniors",
+   "position": "Inciter les seniors propriétaires à vendre la nue-propriété de leur habitation à des investisseurs privés ou publics."
   },
   {
    "ref": "logement/passoires-dpe",
@@ -46,16 +54,8 @@
    "position": "Une vingtaine de zones d'accélération avec normes simplifiées, délais réduits et contentieux simplifié, et levée des règles freinant l'adaptation au climat."
   },
   {
-   "ref": "logement/logement-seniors",
-   "position": "Inciter les seniors propriétaires à vendre la nue-propriété de leur habitation à des investisseurs privés ou publics."
-  },
-  {
    "ref": "logement/attribution-parc-social",
    "position": "Confier l'attribution aux maires, appliquer des surloyers au-dessus des plafonds, réexaminer chaque année la situation des locataires et retirer le logement aux auteurs de troubles graves."
-  },
-  {
-   "ref": "logement/accession-propriete",
-   "position": "Supprimer les frais de notaire pour le premier achat des moins de 35 ans, PTZ familles à chaque naissance, défiscalisation pérenne des donations pour un premier achat, nue-propriété des seniors."
   },
   {
    "ref": "logement/chauffage-energies",
@@ -64,6 +64,10 @@
   {
    "ref": "logement/reconversion-friches-bureaux",
    "position": "Défiscaliser pendant trois ans la transformation des bureaux vacants (11 millions de m²) et taxer plus fortement ceux qui restent vacants ensuite."
+  },
+  {
+   "ref": "logement/habitat-alternatif-partage",
+   "position": "Crée 100 000 logements en habitat partagé et inclusif d'ici 2035 (appartement partagé, béguinage, intergénérationnel, etc.), centres-villes et centres-bourgs prioritaires."
   },
   {
    "ref": "logement/risques-climatiques",

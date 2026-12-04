@@ -1,0 +1,18 @@
+Les deux positions de Marine Le Pen sur « égalité, droits et libertés » sont examinées, dans `verification/faisabilite/_travail/le-pen-rn/egalite-droits-libertes/p01.jsonl`. Le validateur donne 0 erreur.
+
+| Position | Droit | Politique | Précédents |
+|---|---|---|---|
+| Harceleurs de rue au fichier des délinquants sexuels | Loi, possible sous conditions | Une majorité suffit | Registres aux États-Unis, résultats partagés |
+| Législation spécifique contre l'islamisme | Loi, possible sous conditions | Une majorité suffit | Loi française de 2021, au bilan mitigé selon le Sénat ; interdiction autrichienne du foulard à l'école primaire, annulée |
+
+**Points à garder en tête à la relecture :**
+- **Fichier :** la proposition de loi RN n° 1127 (2025) ne vise que l'outrage sexiste aggravé. Je n'ai trouvé aucune décision sur l'inscription au fichier pour un délit puni d'une simple amende.
+- **Islamisme :** « sous conditions » porte sur le principe d'une loi, pas sur la proposition de loi n° 3844 de 2021. Plusieurs de ses articles se heurteraient très probablement à la Constitution ou à la Convention européenne ; c'est mon appréciation, aucun juge ne l'a examinée. Si vous jugez la position indissociable de ce texte, le verdict serait à revoir.
+- **Précédents déjà trouvés :** je n'ai pas repris l'Espagne ni la Suède, qui portent sur d'autres mesures.
+- **Presse :** les positions sur le référendum et la réaction de Bruno Retailleau reposent sur des articles de presse. Je n'ai pas pu confirmer où en est, à l'automne 2026, le projet de loi du gouvernement sur l'entrisme.
+- **Extraits à contrôler :** ceux tirés des pages web du Conseil constitutionnel, de Légifrance, de NBER, d'Euronews, d'Entrevue, de la Banque des Territoires et du Sénat (proposition n° 491) viennent des réponses de l'outil de lecture web, qui reformule en partie. Je ne les ai pas comparés aux pages d'origine. Les autres ont été lus directement dans les PDF.
+- **Hors du dossier projet :** pour lire ces PDF, j'ai ouvert les copies que l'outil de lecture web avait enregistrées dans le dossier `~/.claude` de la session. Je n'y ai rien écrit.
+
+TERMINÉ 2 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/le-pen-rn/egalite-droits-libertes: 2/2 positions examinées, 0 erreur(s)

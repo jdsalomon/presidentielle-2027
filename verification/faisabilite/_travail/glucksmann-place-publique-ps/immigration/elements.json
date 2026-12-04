@@ -10,10 +10,6 @@
    "position": "Propose d'abroger la loi immigration de 2024."
   },
   {
-   "ref": "immigration/immigration-travail",
-   "position": "Crée des voies légales et sécurisées d'immigration de travail avec accords bilatéraux (visas multi-entrées contre réadmission) et inclut l'immigration légale de travail dans un plan pour accroître le nombre de cotisants."
-  },
-  {
    "ref": "immigration/integration",
    "position": "Programme des cours de français universels jusqu'au niveau A2 et crée des guichets uniques pour les primo-arrivants, sur le modèle portugais."
   },
@@ -26,12 +22,16 @@
    "position": "Veut faciliter les démarches de régularisation des travailleurs sans papiers."
   },
   {
-   "ref": "immigration/asile-lieu-procedure",
-   "position": "Harmonise les procédures d'asile dans l'UE, établit un mécanisme de répartition mettant fin à Dublin et refuse l'externalisation."
+   "ref": "immigration/immigration-travail",
+   "position": "Crée des voies légales et sécurisées d'immigration de travail avec accords bilatéraux (visas multi-entrées contre réadmission) et inclut l'immigration légale de travail dans un plan pour accroître le nombre de cotisants."
   },
   {
    "ref": "immigration/asile-accueil-droits",
    "position": "Ouvre le droit au travail, sans autorisation spécifique, dès l'enregistrement de la demande d'asile."
+  },
+  {
+   "ref": "immigration/asile-lieu-procedure",
+   "position": "Harmonise les procédures d'asile dans l'UE, établit un mécanisme de répartition mettant fin à Dublin et refuse l'externalisation."
   },
   {
    "ref": "immigration/titres-sejour",

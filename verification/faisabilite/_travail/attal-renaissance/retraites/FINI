@@ -1,0 +1,32 @@
+Les 5 positions « retraites » de Gabriel Attal sont examinées et le validateur ne signale aucune erreur. Les résultats sont dans `verification/faisabilite/_travail/attal-renaissance/retraites/p01.jsonl`.
+
+| Position | Juridique | Politique |
+|---|---|---|
+| Âge légal remplacé par la durée de cotisation | loi, sous conditions | une majorité suffit |
+| Petites pensions | sans objet (aucun instrument précisé) | sans objet |
+| Capitalisation, plan à la naissance, fléchage de 50 % | loi, sous conditions | une majorité suffit |
+| Emploi des seniors par la durée de cotisation | loi, sous conditions | une majorité suffit |
+| Durée de cotisation | loi, sous conditions | une majorité suffit |
+
+« Une majorité suffit » veut dire : si le président élu a une majorité à l'Assemblée.
+
+**Points à relire avant publication :**
+- **PER des mineurs :** le plan de 1 000 € à la naissance se heurte à l'interdiction, depuis 2024, des versements volontaires des mineurs sur un plan d'épargne retraite. Je n'ai pas ouvert le texte promulgué sur Légifrance. La source est un article spécialisé et le texte du projet de loi.
+- **Fléchage obligatoire :** je n'ai trouvé aucune décision qui dise si bloquer cette épargne jusqu'à la retraite respecte le droit de propriété.
+- **Pologne (C-271/09) :** l'arrêt est cité d'après un résumé d'un cabinet d'avocats, pas d'après le site de la Cour de justice.
+- **Réactions des acteurs :** je n'ai trouvé aucune réaction syndicale ou patronale précise et datée à la suppression de l'âge légal. Les positions de la CFDT et de la CGT viennent d'un article de presse et portent surtout sur l'âge en général.
+- **Précédents :** je n'en ai trouvé aucun, évalué, d'une durée de cotisation remplaçant entièrement l'âge légal, ni d'un fléchage obligatoire de l'épargne salariale. Les comparaisons proposées (Suède, Norvège, Royaume-Uni, Nouvelle-Zélande) sont partielles, et les différences sont indiquées dans le fichier.
+- **Extraits :** la plupart ont été recopiés via l'outil de lecture de pages, qui résume le contenu. Une vérification des extraits mot à mot reste utile.
+
+**Principales sources** (la liste complète, avec les extraits, est dans le fichier) :
+- [Décision 2023-849 DC](https://www.conseil-constitutionnel.fr/decision/2023/2023849DC.htm)
+- [Suspension de la réforme](https://www.service-public.gouv.fr/particuliers/actualites/A18825)
+- [Vote du Sénat de novembre 2026](https://www.publicsenat.fr/actualites/politique/le-senat-vote-la-reactivation-de-la-reforme-des-retraites-de-2023-contre-lavis-du-gouvernement)
+- [Participation](https://www.service-public.gouv.fr/particuliers/vosdroits/F2141)
+- [Norvège](https://econpapers.repec.org/RePEc:eee:pubeco:v:142:y:2016:i:c:p:39-55)
+- [Suède](https://econpapers.repec.org/RePEc:eee:joecag:v:12:y:2018:i:c:p:250-267)
+- [Évaluation du Child Trust Fund](https://assets.publishing.service.gov.uk/media/5a7ee480e5274a2e8ab48dd6/Report_143.pdf)
+
+TERMINÉ 5 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/attal-renaissance/retraites: 5/5 positions examinées, 0 erreur(s)

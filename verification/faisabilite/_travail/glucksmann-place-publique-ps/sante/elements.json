@@ -2,16 +2,12 @@
  "unite": "glucksmann-place-publique-ps/sante",
  "a_examiner": [
   {
-   "ref": "sante/couverture-remboursement",
-   "position": "Mutualise les systèmes d'information entre assurance maladie et complémentaires et ouvre un chantier vers une Sécurité sociale unique fusionnant tous les régimes."
-  },
-  {
    "ref": "sante/deserts-medicaux",
    "position": "Développe des solutions locales : centres et maisons de santé, dispensaires, permanences mobiles rurales, centres pour petites urgences. Soutient aussi l'installation et les structures de soins regroupés."
   },
   {
-   "ref": "sante/prevention",
-   "position": "Plan de prévention d'ampleur hors ONDAM annuel, fonds territorial de prévention, priorité aux maladies chroniques et Pass'Sport Santé généralisé."
+   "ref": "sante/couverture-remboursement",
+   "position": "Mutualise les systèmes d'information entre assurance maladie et complémentaires et ouvre un chantier vers une Sécurité sociale unique fusionnant tous les régimes."
   },
   {
    "ref": "sante/sante-scolaire-jeunes",
@@ -22,8 +18,16 @@
    "position": "Santé mentale des jeunes priorité nationale avec dépistage précoce et suivi, formation et recrutement de spécialistes et plus de places en établissements spécialisés."
   },
   {
+   "ref": "sante/prevention",
+   "position": "Plan de prévention d'ampleur hors ONDAM annuel, fonds territorial de prévention, priorité aux maladies chroniques et Pass'Sport Santé généralisé."
+  },
+  {
    "ref": "sante/personnels-soignants",
    "position": "Mieux rémunérer les soignants, améliorer leurs conditions, concentrer leurs missions sur le soin et les associer aux décisions ; faciliter les reconversions."
+  },
+  {
+   "ref": "sante/dependance-ehpad",
+   "position": "Repère les personnes fragiles, coordonne les aides, garantit l'aide à domicile et recentre les Ehpad sur les personnes très dépendantes."
   },
   {
    "ref": "sante/alimentation",
@@ -34,8 +38,8 @@
    "position": "Met fin à la T2A au profit d'un financement global, territorial et pluriannuel, sort de l'ONDAM annuel pour la prévention et bâtit un modèle piloté localement."
   },
   {
-   "ref": "sante/dependance-ehpad",
-   "position": "Repère les personnes fragiles, coordonne les aides, garantit l'aide à domicile et recentre les Ehpad sur les personnes très dépendantes."
+   "ref": "sante/sante-environnement",
+   "position": "Interdit glyphosate, néonicotinoïdes et objets du quotidien contenant des PFAS, crée des zones sans pesticides près des captages, écoles et établissements sensibles, règlements européens air et eau."
   },
   {
    "ref": "sante/pilotage-strategie",
@@ -46,16 +50,12 @@
    "position": "Repense la carte sanitaire et développe des solutions locales : centres et maisons de santé, dispensaires, permanences mobiles, centres intermédiaires pour petites urgences."
   },
   {
-   "ref": "sante/sante-environnement",
-   "position": "Interdit glyphosate, néonicotinoïdes et objets du quotidien contenant des PFAS, crée des zones sans pesticides près des captages, écoles et établissements sensibles, règlements européens air et eau."
+   "ref": "sante/formation-medecins",
+   "position": "Intègre hôpitaux non universitaires et centres de soins à la formation, facilite les reconversions vers les métiers de la santé et forme plus de spécialistes de santé mentale."
   },
   {
    "ref": "sante/sante-travail",
    "position": "Stratégie « Zéro mort au travail », congé menstruel avec télétravail et discussions sur l'adaptation aux chaleurs extrêmes dès les cent premiers jours."
-  },
-  {
-   "ref": "sante/formation-medecins",
-   "position": "Intègre hôpitaux non universitaires et centres de soins à la formation, facilite les reconversions vers les métiers de la santé et forme plus de spécialistes de santé mentale."
   },
   {
    "ref": "sante/recherche-sante",

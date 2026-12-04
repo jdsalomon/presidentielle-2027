@@ -2,12 +2,12 @@
  "unite": "glucksmann-place-publique-ps/energie-climat",
  "a_examiner": [
   {
-   "ref": "energie-climat/eolien-solaire",
-   "position": "Grand plan pluriannuel d'investissement dans toutes les renouvelables, au moins doubler les capacités installées d'ici 2035 (surtout financements privés), centrales villageoises et autoconsommation."
-  },
-  {
    "ref": "energie-climat/mix-sortie-fossiles",
    "position": "Interdire immédiatement toute importation de gaz russe."
+  },
+  {
+   "ref": "energie-climat/eolien-solaire",
+   "position": "Grand plan pluriannuel d'investissement dans toutes les renouvelables, au moins doubler les capacités installées d'ici 2035 (surtout financements privés), centrales villageoises et autoconsommation."
   },
   {
    "ref": "energie-climat/nucleaire-nouveau",
@@ -22,16 +22,16 @@
    "position": "Relancer et simplifier MaPrimeRénov', rénover passoires, écoles (4 000 écoles primaires par an) et campus, simplifier les normes et favoriser les biosourcés."
   },
   {
-   "ref": "energie-climat/hydro-geo-autres-enr",
-   "position": "Grand plan d'investissement régional dans toutes les renouvelables : soleil, vent, rivière, chaleur du sous-sol, bioénergies, hydraulique, marines."
-  },
-  {
    "ref": "energie-climat/financement-transition",
    "position": "200 Md€ d'argent public sur le quinquennat, loi de programmation écologique, contribution exceptionnelle de 50 Md€ sur les hauts patrimoines, Livret de souveraineté écologique à 2,5 %, emprunt européen ; neutralité carbone 2050 et dette stabilisée en 2032."
   },
   {
-   "ref": "energie-climat/vehicules-electriques",
-   "position": "Objectif de flottes 100 % électriques pour grandes entreprises et collectivités et renforcement du réseau de bornes."
+   "ref": "energie-climat/hydro-geo-autres-enr",
+   "position": "Grand plan d'investissement régional dans toutes les renouvelables : soleil, vent, rivière, chaleur du sous-sol, bioénergies, hydraulique, marines."
+  },
+  {
+   "ref": "energie-climat/chaleur-batiments-villes",
+   "position": "Rénover les écoles (4 000 écoles primaires par an) et lancer un plan national d'accès à la fraîcheur (ombrage, refuges climatiques, toitures fraîches, piscines gratuites, climatiseurs d'urgence)."
   },
   {
    "ref": "energie-climat/fiscalite-carbone-fossiles",
@@ -42,8 +42,8 @@
    "position": "Grande loi Climat avec −90 % en 2040 et neutralité en 2050, état d'urgence écologique inscrit dans la Constitution, loi de programmation écologique, dette stabilisée en 2032."
   },
   {
-   "ref": "energie-climat/chaleur-batiments-villes",
-   "position": "Rénover les écoles (4 000 écoles primaires par an) et lancer un plan national d'accès à la fraîcheur (ombrage, refuges climatiques, toitures fraîches, piscines gratuites, climatiseurs d'urgence)."
+   "ref": "energie-climat/vehicules-electriques",
+   "position": "Objectif de flottes 100 % électriques pour grandes entreprises et collectivités et renforcement du réseau de bornes."
   },
   {
    "ref": "energie-climat/nucleaire-existant",
@@ -54,16 +54,16 @@
    "position": "Chèque énergie de 500 € à six millions de familles et de 200 € à dix millions de familles des classes moyennes, dès les 100 premiers jours."
   },
   {
+   "ref": "energie-climat/reseau-stockage",
+   "position": "Investir dans le réseau et de nouvelles capacités de stockage, face aux menaces climatiques et aux attaques ; multiplier les heures creuses en journée."
+  },
+  {
    "ref": "energie-climat/commerce-carbone-frontieres",
    "position": "Renforcer le mécanisme d'ajustement carbone aux frontières et le devoir de vigilance contre le dumping."
   },
   {
    "ref": "energie-climat/assurance-indemnisation",
    "position": "Garantie Universelle d'Assurance Climatique financée par les assurances et fonds d'indemnisation permettant d'avancer le paiement des dommages dès les cent premiers jours."
-  },
-  {
-   "ref": "energie-climat/reseau-stockage",
-   "position": "Investir dans le réseau et de nouvelles capacités de stockage, face aux menaces climatiques et aux attaques ; multiplier les heures creuses en journée."
   },
   {
    "ref": "energie-climat/datacenters",
@@ -74,8 +74,16 @@
    "position": "Allouer 1 Md€ d'investissement à la sécurité civile dès juin 2027."
   },
   {
+   "ref": "energie-climat/adaptation-gouvernance",
+   "position": "Redonner aux collectivités les moyens d'action, y compris en ingénierie, pour la transition écologique."
+  },
+  {
    "ref": "energie-climat/eau-agriculture",
    "position": "Rééquilibrer les usages de l'eau (agriculture, industrie, énergie), planifier les prélèvements et moderniser les infrastructures."
+  },
+  {
+   "ref": "energie-climat/agriculture-biomasse-carbone",
+   "position": "Protéger les zones de pastoralisme et soutenir le stockage de carbone et l'agroécologie."
   },
   {
    "ref": "energie-climat/nucleaire-surete-dechets",
@@ -94,24 +102,24 @@
    "position": "Supprimer les exonérations de TVA et de taxe sur le kérosène, augmenter la taxe sur les billets dès les 100 premiers jours et étendre l'interdiction des vols intérieurs avec alternative ferroviaire."
   },
   {
-   "ref": "energie-climat/adaptation-gouvernance",
-   "position": "Redonner aux collectivités les moyens d'action, y compris en ingénierie, pour la transition écologique."
+   "ref": "energie-climat/diplomatie-climat",
+   "position": "Tenir les engagements internationaux de solidarité financière envers les pays du Sud."
   },
   {
-   "ref": "energie-climat/agriculture-biomasse-carbone",
-   "position": "Protéger les zones de pastoralisme et soutenir le stockage de carbone et l'agroécologie."
+   "ref": "energie-climat/consommation-publicite",
+   "position": "Instaurer un score carbone obligatoire sur les produits et éteindre les publicités lumineuses la nuit."
   },
   {
    "ref": "energie-climat/sobriete-efficacite",
    "position": "Bâtir une politique de sobriété énergétique et investir dans l'efficacité (industrie, familles, collectivités)."
   },
   {
-   "ref": "energie-climat/diplomatie-climat",
-   "position": "Tenir les engagements internationaux de solidarité financière envers les pays du Sud."
-  },
-  {
    "ref": "energie-climat/chaleur-travail",
    "position": "Ouvrir dès les cent premiers jours des discussions avec les partenaires sociaux pour adapter les conditions de travail aux chaleurs extrêmes."
+  },
+  {
+   "ref": "energie-climat/inondations-littoral",
+   "position": "Réhabiliter les milieux naturels dégradés et renforcer la résilience aux catastrophes naturelles."
   },
   {
    "ref": "energie-climat/forets-ecosystemes",
@@ -120,14 +128,6 @@
   {
    "ref": "energie-climat/democratie-referendum",
    "position": "Assemblée citoyenne du futur tirée au sort, conventions citoyennes régionales et assemblées locales pour le climat avec budgets participatifs verts."
-  },
-  {
-   "ref": "energie-climat/consommation-publicite",
-   "position": "Instaurer un score carbone obligatoire sur les produits et éteindre les publicités lumineuses la nuit."
-  },
-  {
-   "ref": "energie-climat/inondations-littoral",
-   "position": "Réhabiliter les milieux naturels dégradés et renforcer la résilience aux catastrophes naturelles."
   }
  ]
 }

@@ -1,0 +1,27 @@
+Les neuf positions sont examinées, et le validateur complet renvoie zéro erreur. Les lignes sont dans `p01.jsonl` (8 positions) et `p02.jsonl` (1 position), sous `verification/faisabilite/_travail/le-pen-rn/transports/`.
+
+| Sujet | Juridique | Politique |
+|---|---|---|
+| Crédit d'impôt péages (`autoroutes` et `poids-lourds`) | loi, sous conditions (aides d'État, non-discrimination) | majorité suffit |
+| Aménagement, sorties autoroutières | loi, sous conditions | majorité suffit |
+| Fin de l'interdiction 2035 (`industrie-auto` et `thermique-2035`) | droit européen, bloqué en l'état | autres acteurs |
+| Hausse du malus | loi, possible | majorité suffit |
+| Plan vélo | loi, possible | majorité suffit |
+| Taxes aériennes | loi, possible | majorité suffit |
+| ZFE | loi, sous conditions (qualité de l'air) | majorité suffit |
+
+Points à vérifier à la relecture :
+
+- **Dossiers en mouvement :** le budget 2027 et la révision européenne de l'objectif 2035 ne sont pas adoptés. Les verdicts et votes cités sont à actualiser.
+- **Positions 2026 :** les mesures sur le malus et l'aérien visent le budget 2026, qui est déjà passé.
+- **Sources moins solides :**
+  - La presse ou des sites commerciaux appuient l'accord franco-allemand, le vote de novembre au Parlement européen, le vote du 8 octobre sur les ZFE et l'état du budget 2027.
+  - La décision italienne de 1996 est citée d'après une reproduction (Lexaris), la page EUR-Lex n'ayant pas été lue.
+  - La directive Eurovignette et l'article 92 du traité viennent de legislation.gov.uk. La version de l'article 7 consultée peut être antérieure à la révision de 2022.
+  - L'article L122-4 du code de la voirie routière est cité dans sa version 2016-2019, modifiée depuis.
+- **Précédents sans effet mesuré :** pour le report britannique de 2035, je n'ai qu'un avis prévisionnel. La ligne porte donc « pas d'évaluation trouvée », suivi de cet avis.
+- **Précédent écarté :** pour l'aménagement, je n'ai pas repris la loi Marcellin, qui porte sur les fusions de communes et non sur les transports.
+
+TERMINÉ 9 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/le-pen-rn/transports: 9/9 positions examinées, 0 erreur(s)

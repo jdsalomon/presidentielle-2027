@@ -1,0 +1,18 @@
+Les 20 positions « école » d'Édouard Philippe sont écrites dans `p01.jsonl`, `p02.jsonl` et `p03.jsonl`, sous `verification/faisabilite/_travail/philippe-horizons/ecole/`. Le validateur passe avec 0 erreur, mais il vérifie la forme et le type de source, pas l'exactitude du contenu.
+
+**À relire avant publication**
+- **Textes officiels non ouverts :** education.gouv.fr et plusieurs autres pages ont refusé l'accès, et aucune version en vigueur des articles de Légifrance n'a été lue. Plusieurs points juridiques reposent donc sur Service-Public, le Sénat ou la presse spécialisée.
+- **Affirmations sans extrait à l'appui :** certaines vont au-delà des sources citées, contrairement à la consigne « jamais de mémoire ». C'est le cas des grilles de salaires fixées par décret, des articles 40, 72 et 72-2 de la Constitution et de l'article 6 de la Déclaration de 1789. C'est aussi le cas d'une partie des conditions sur l'autonomie des établissements et de la natation (art. D. 312-47-2 et note de 2022, signalés dans la ligne).
+- **Extraits :** ils viennent de l'outil de lecture des pages, qui restitue parfois des fragments. Il faut les comparer aux pages avant de les citer mot pour mot.
+- **Dates de sources :** certaines sont vides, et d'autres approximatives ou déduites (par exemple « 2020-05 » ou « 2024-11 »).
+- **Sources faibles :**
+  - le règlement européen sur l'IA est cité d'après une reproduction non officielle ;
+  - la proposition de loi de novembre 2026 sur l'amende aux parents ne vient que d'un site secondaire, et ses auteurs ne sont pas identifiés ;
+  - les stages de réussite de fin août sont cités d'après un site pour parents.
+- **Positions des acteurs :** je n'ai trouvé aucune réaction datée de syndicats au projet du candidat. Aucune position n'est donc classée « opposition déclarée ».
+
+Trois positions sont en `sans-objet` pour le droit et la politique, parce qu'elles sont trop générales : santé scolaire, renforcement du 3018 et carrières des enseignants.
+
+TERMINÉ 20 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/philippe-horizons/ecole: 20/20 positions examinées, 0 erreur(s)

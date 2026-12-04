@@ -1,0 +1,17 @@
+Les 24 positions sont examinées et réparties dans `p01.jsonl`, `p02.jsonl` et `p03.jsonl`, sous `verification/faisabilite/_travail/glucksmann-place-publique-ps/ecole/`. La validation complète donne 0 erreur ; elle contrôle le format et le type des sources, pas l'exactitude du contenu.
+
+**À relire en priorité**
+- **Privé dans la carte scolaire** (`carte-mixite` et `prive`) : verdict juridique « incertain ». La liberté de l'enseignement est protégée, mais je n'ai trouvé aucune décision sur une sectorisation du privé.
+- **Cantine locale** : la commande publique interdit de privilégier l'origine géographique. La source ouverte est la Banque des Territoires, pas le texte juridique lui-même.
+- **Régimes dérogatoires** : le raisonnement porte sur l'Alsace-Moselle. Les régimes d'outre-mer et d'éventuels engagements internationaux n'ont pas été vérifiés.
+
+**Limites des sources**
+- **Extraits repris sans réouverture :** une partie vient des fiches d'autres candidats du projet, notamment les études sur les bâtiments scolaires, l'Indonésie, la revue Cochrane sur la prévention des abus et le rapport sur l'éducation artistique. Pour ce dernier, la page était trop lourde, et les chiffres de 57 % et 39 % viennent de la liste fournie, pas de l'extrait cité.
+- **Références non ouvertes :** certaines mentions dans les explications, comme l'article L612-3 sur Parcoursup, n'ont pas été vérifiées sur le texte.
+- **Estonie :** le cours « Médias et Influence » n'est documenté que par un article de presse, et les sources divergent sur sa date de création. Je n'ai trouvé aucune évaluation de ses effets.
+- **Tutorat en Angleterre :** l'évaluation officielle existe, mais je n'ai pas pu lire ses résultats sur la page ouverte. La fiche l'indique avec la formule « pas d'évaluation trouvée en accès direct ».
+- **Recherche publiée :** quand le validateur ne reconnaissait pas le domaine d'une étude, le résultat commence par « pas d'évaluation trouvée de source officielle », suivi de ce que dit l'étude.
+
+TERMINÉ 24 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/glucksmann-place-publique-ps/ecole: 24/24 positions examinées, 0 erreur(s)

@@ -1,0 +1,14 @@
+Les 23 positions sont examinées et écrites dans `p01.jsonl`, `p02.jsonl` et `p03.jsonl`, sous `verification/faisabilite/_travail/glucksmann-place-publique-ps/sante/`. La validation finale donne zéro erreur ; elle contrôle la forme et le type des sources, pas l'exactitude du contenu.
+
+Points à relire avant publication :
+
+- **Extraits** : la plupart viennent de pages passées par l'outil de lecture web, qui reformule ou tronque. Seuls certains PDF ont été lus directement, il faudrait donc recontrôler les citations par sondage.
+- **Sources de second rang** : plusieurs points reposent sur la presse ou des sites privés (Public Sénat, Banque des Territoires, LCP, La Banque Postale, Previssima). Certains textes de l'Union sont cités via legislation.gov.uk, faute d'accès à EUR-Lex.
+- **Affirmations moins étayées** : quelques références dans les explications n'ont pas de source propre sur leur ligne, ou n'ont été vues que dans des résultats de recherche. C'est le cas, par exemple, de la directive air 2024/2881 et de la loi du 18 novembre 2016.
+- **Seul verdict « bloqué en l'état »** : il porte sur le Nutri-Score obligatoire (ligne alimentation). Il s'appuie sur un rapport de l'Assemblée nationale, et non sur le texte du règlement 1169/2011, que je n'ai pas pu ouvrir.
+- **Sécu unique** : les complémentaires ont rejeté en 2021 un projet voisin, la « Grande Sécu ». J'ai retenu « autres acteurs » plutôt qu'« opposition déclarée », car leur accord n'est pas juridiquement requis.
+- **Précédents** : certaines positions n'en ont aucun de vérifié, notamment le pilotage territorial, les violences faites aux enfants et l'autodétermination de genre.
+
+TERMINÉ 23 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/glucksmann-place-publique-ps/sante: 23/23 positions examinées, 0 erreur(s)

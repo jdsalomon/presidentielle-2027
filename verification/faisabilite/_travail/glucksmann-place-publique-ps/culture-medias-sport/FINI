@@ -1,0 +1,14 @@
+Les 24 positions sont examinées et écrites dans `p01.jsonl`, `p02.jsonl` et `p03.jsonl` du dossier `verification/faisabilite/_travail/glucksmann-place-publique-ps/culture-medias-sport/`. Le validateur renvoie 0 erreur. Il contrôle la forme et le type de sources, pas l'exactitude des extraits.
+
+**À savoir avant de reprendre ces lignes**
+
+- **Extraits :** beaucoup viennent de pages résumées par l'outil de lecture, et je ne les ai pas tous comparés au texte d'origine. Une relecture des citations est à prévoir.
+- **Sources de second rang :** plusieurs points reposent sur la presse, des organisations (Scam, Communia, Culture Action Europe) ou des copies de textes officiels (loi du sport professionnel de 2026, règlement sur les services numériques).
+- **Évaluations non ouvertes :** le rapport irlandais sur le revenu des artistes et celui de la Cour des comptes sur le pass Culture sont signalés comme tels dans les lignes.
+- **Précédents déjà trouvés non repris :** j'ai écarté ceux qui s'appliquaient mal ou que je n'avais pas rouverts. Pour la natation gratuite anglaise, j'ai remplacé l'étude locale, dont les chiffres n'étaient pas accessibles, par l'évaluation nationale de la première année.
+- **Positions vagues :** le plan « Sport pour tous » (accès) et le « pacte culturel » de redistribution sont classés « sans-objet » en droit et en politique.
+- **Pass'Sport Santé :** je n'ai trouvé aucun dispositif national de ce nom, et la ligne le dit.
+
+TERMINÉ 24 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/glucksmann-place-publique-ps/culture-medias-sport: 24/24 positions examinées, 0 erreur(s)

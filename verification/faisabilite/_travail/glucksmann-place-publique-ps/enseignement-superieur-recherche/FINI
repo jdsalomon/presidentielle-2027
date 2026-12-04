@@ -1,0 +1,15 @@
+Les 19 positions de Raphaël Glucksmann sur l'enseignement supérieur et la recherche sont examinées, dans `p01.jsonl`, `p02.jsonl` et `p03.jsonl`. La validation complète passe avec 0 erreur.
+
+Le validateur ne vérifie pas que les extraits sont fidèles aux pages, d'où ces points à relire :
+
+- **Extraits :** ils viennent des réponses de l'outil de lecture web, qui résume les pages, et non d'une lecture directe du texte brut. Je n'ai pas revérifié chacun d'eux, et certains sont très courts (un titre ou quelques mots).
+- **Sources non primaires :** plusieurs PDF officiels étaient illisibles et quelques pages inaccessibles. J'ai alors cité la presse, des cabinets privés ou des résumés, notamment sur le PLF 2027, les 3IA, l'Opération Campus, les classes de proximité (note de l'IPP) et les stages ruraux. Pour les précédents concernés, le résultat est en général marqué « pas d'évaluation trouvée ».
+- **Raisonnements juridiques non sourcés :** les références aux aides d'État et à l'égalité devant l'impôt (crédit d'impôt recherche), à certaines décisions sur la liberté académique et au décret tertiaire ne sont pas toutes appuyées par une page citée.
+- **Actualité à suivre :**
+  - l'Assemblée devait examiner le projet de loi sur le supérieur privé le 15 décembre 2026 ;
+  - le budget 2027 était encore au Sénat ;
+  - le budget du programme européen de recherche 2028-2034 restait en négociation.
+
+TERMINÉ 19 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/glucksmann-place-publique-ps/enseignement-superieur-recherche: 19/19 positions examinées, 0 erreur(s)

@@ -10,36 +10,36 @@
    "position": "Sortir du tout numérique, droit à la déconnexion des élèves et personnels, logiciels libres dans l'Éducation nationale."
   },
   {
-   "ref": "ecole/salaires",
-   "position": "Rattraper le gel du point d'indice depuis 2010 et revaloriser les grilles par une négociation avec les syndicats ; mettre fin au « pacte enseignant »."
-  },
-  {
    "ref": "ecole/voie-pro",
    "position": "Bac pro en quatre ans, abrogation des contre-réformes, plus de lycées professionnels et agricoles publics, centres polytechniques professionnels, encadrement public des CFA, interdiction des diplômes privés, revalorisation des apprentis."
   },
   {
-   "ref": "ecole/sante",
-   "position": "Renforcer médecins, infirmières, psychologues et assistantes sociales, repérage précoce des troubles psychiques, interrogatoire allergique, taxes cannabis affectées à la prévention."
+   "ref": "ecole/salaires",
+   "position": "Rattraper le gel du point d'indice depuis 2010 et revaloriser les grilles par une négociation avec les syndicats ; mettre fin au « pacte enseignant »."
   },
   {
    "ref": "ecole/arts-sport",
    "position": "Plan national d'éducation artistique et culturelle réorientant le pass Culture vers l'école, quatre heures d'EPS par semaine, natation obligatoire, associations sportives et culturelles dans le premier degré."
   },
   {
+   "ref": "ecole/sante",
+   "position": "Renforcer médecins, infirmières, psychologues et assistantes sociales, repérage précoce des troubles psychiques, interrogatoire allergique, taxes cannabis affectées à la prévention."
+  },
+  {
    "ref": "ecole/formation-ens",
    "position": "Créer des écoles universitaires des métiers de l'éducation, renforcer formation initiale et continue, structurer une filière du CAP à bac+5 et former à la détection des violences et du harcèlement."
   },
   {
-   "ref": "ecole/orientation",
-   "position": "Réinstaurer un service public national de l'orientation, droit à la seconde chance, suppression des stages obligatoires en troisième et seconde, forums métiers itinérants."
+   "ref": "ecole/pedagogie-notes",
+   "position": "Mettre fin au nouveau management public et réaffirmer la liberté pédagogique."
+  },
+  {
+   "ref": "ecole/carte-mixite",
+   "position": "Nouvelle carte scolaire contre la ségrégation, refonte de l'éducation prioritaire selon les besoins, malus pour le privé ségrégatif, égal accès aux options et langues."
   },
   {
    "ref": "ecole/discipline",
    "position": "Mettre fin à l'expérimentation de l'uniforme."
-  },
-  {
-   "ref": "ecole/pedagogie-notes",
-   "position": "Mettre fin au nouveau management public et réaffirmer la liberté pédagogique."
   },
   {
    "ref": "ecole/handicap",
@@ -58,12 +58,8 @@
    "position": "Renforcer le contrôle public, interdire les subventions facultatives d'investissement, abroger la loi Carle, malus de financement pour les établissements ségrégatifs, taxe d'apprentissage réservée au public."
   },
   {
-   "ref": "ecole/carte-mixite",
-   "position": "Nouvelle carte scolaire contre la ségrégation, refonte de l'éducation prioritaire selon les besoins, malus pour le privé ségrégatif, égal accès aux options et langues."
-  },
-  {
-   "ref": "ecole/college-brevet",
-   "position": "Abroger le « choc des savoirs » et les contre-réformes du collège, du lycée et de la voie professionnelle, rétablir le bac national."
+   "ref": "ecole/orientation",
+   "position": "Réinstaurer un service public national de l'orientation, droit à la seconde chance, suppression des stages obligatoires en troisième et seconde, forums métiers itinérants."
   },
   {
    "ref": "ecole/lycee-bac",
@@ -74,6 +70,10 @@
    "position": "Plan de rénovation des bâtiments publics priorisant écoles et hôpitaux, rénovation du bâti scolaire (désamiantage, végétalisation) et plan d'urgence canicule."
   },
   {
+   "ref": "ecole/college-brevet",
+   "position": "Abroger le « choc des savoirs » et les contre-réformes du collège, du lycée et de la voie professionnelle, rétablir le bac national."
+  },
+  {
    "ref": "ecole/superieur",
    "position": "Abolir Parcoursup et MonMaster, accès sans sélection à la formation de son choix, droit à la poursuite d'études en master, protéger les cursus courts."
   },
@@ -82,32 +82,32 @@
    "position": "Séances d'information sur l'enfance maltraitée, attestation d'honorabilité pour tous les personnels, renforcement de la vie scolaire et du personnel social et de santé, formation à la détection."
   },
   {
-   "ref": "ecole/cantine",
-   "position": "Gratuité de la cantine (3,6 Md€), alimentation 100 % bio et locale avec option végétarienne quotidienne."
+   "ref": "ecole/metier-conditions",
+   "position": "Titulariser tous les contractuels, mettre fin au nouveau management public et au « pacte enseignant », réaffirmer la liberté pédagogique."
   },
   {
    "ref": "ecole/budget",
    "position": "Ouvrir 10 000 postes en 2027 (500 M€), annulant les suppressions depuis 2017."
   },
   {
-   "ref": "ecole/taille-classes",
-   "position": "Réduire les effectifs pour se rapprocher, voire faire mieux, de la moyenne européenne de 19 élèves par classe en un mandat, priorité aux maternelles et à l'éducation prioritaire."
+   "ref": "ecole/ecoles-proximite",
+   "position": "Moratoire sur les fermetures de services publics, maintien des classes uniques, abrogation des conventions ruralité, école publique à moins de 15 minutes du domicile."
   },
   {
    "ref": "ecole/soutien-periscolaire",
    "position": "Service public national du périscolaire gratuit avec personnels titulaires, devoirs faits gratuits, associations sportives et culturelles dans le premier degré."
   },
   {
+   "ref": "ecole/cantine",
+   "position": "Gratuité de la cantine (3,6 Md€), alimentation 100 % bio et locale avec option végétarienne quotidienne."
+  },
+  {
+   "ref": "ecole/taille-classes",
+   "position": "Réduire les effectifs pour se rapprocher, voire faire mieux, de la moyenne européenne de 19 élèves par classe en un mandat, priorité aux maternelles et à l'éducation prioritaire."
+  },
+  {
    "ref": "ecole/obligation-famille",
    "position": "Étendre la scolarité obligatoire à 18 ans."
-  },
-  {
-   "ref": "ecole/metier-conditions",
-   "position": "Titulariser tous les contractuels, mettre fin au nouveau management public et au « pacte enseignant », réaffirmer la liberté pédagogique."
-  },
-  {
-   "ref": "ecole/ecoles-proximite",
-   "position": "Moratoire sur les fermetures de services publics, maintien des classes uniques, abrogation des conventions ruralité, école publique à moins de 15 minutes du domicile."
   },
   {
    "ref": "ecole/egalite-genre",
@@ -118,12 +118,16 @@
    "position": "Gratuité de la cantine (3,6 Md€), du transport, du périscolaire, des manuels et fournitures, et de « devoirs faits »."
   },
   {
+   "ref": "ecole/decrochage",
+   "position": "Démarchandiser la formation continue et renforcer le rôle des Greta dans un réseau public."
+  },
+  {
    "ref": "ecole/democratie-scolaire",
    "position": "Démocratie pratiquée dans les établissements, participation dès le primaire, droit de réunion et d'association des lycéens, statut de parent d'élèves délégué."
   },
   {
-   "ref": "ecole/decrochage",
-   "position": "Démarchandiser la formation continue et renforcer le rôle des Greta dans un réseau public."
+   "ref": "ecole/personnels-ve",
+   "position": "Renforcer partout les effectifs de vie scolaire, sociaux et de santé, et créer un corps de fonctionnaires pour les AESH."
   },
   {
    "ref": "ecole/langues-outremer",
@@ -132,10 +136,6 @@
   {
    "ref": "ecole/remplacement",
    "position": "Reconstituer les viviers de remplaçants pour mettre fin aux 15 millions d'heures de cours non assurées par an."
-  },
-  {
-   "ref": "ecole/personnels-ve",
-   "position": "Renforcer partout les effectifs de vie scolaire, sociaux et de santé, et créer un corps de fonctionnaires pour les AESH."
   },
   {
    "ref": "ecole/influence-privee",

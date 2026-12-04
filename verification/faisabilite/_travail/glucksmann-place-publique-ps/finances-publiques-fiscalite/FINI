@@ -1,0 +1,21 @@
+Les 28 positions sont examinées et écrites dans `p01.jsonl` à `p04.jsonl` ; le validateur termine avec 0 erreur. Il contrôle le format et le type de source, pas l'exactitude du contenu.
+
+**À relire avant de publier**
+
+- **Extraits :** la plupart viennent de pages que `WebFetch` a restituées à travers un modèle, ou de PDF que j'ai lus. Je ne les ai pas tous recontrôlés mot à mot.
+- **Affirmations sans extrait dédié :** certaines explications s'appuient sur des résultats de recherche ou sur mes connaissances juridiques générales (articles de la Constitution et des traités, règles de vote). La source citée à côté ne couvre alors qu'une partie du paragraphe.
+- **Sources secondaires :** là où la source primaire n'était pas accessible, j'ai utilisé la presse, la presse spécialisée ou des reproductions (legislation.gov.uk pour les directives européennes, qui peuvent ne pas être à jour).
+- **Précédents repris de la liste :** je n'en ai gardé qu'une partie, et en ai cherché d'autres quand ils ne s'appliquaient pas ou que je ne pouvais pas les vérifier.
+- **Boissons sucrées :** j'ai remplacé la taxe britannique par une étude sur quatre villes américaines. L'article d'origine du BMJ est rétracté et je n'ai pas pu rattacher les chiffres corrigés à une source acceptée par le validateur.
+- **Arrêt italien sur les superprofits :** je l'ai retiré, car le site de la Cour renvoyait vers un contrôle anti-robot que je n'ai pas suivi.
+- **Points non examinés :** les lignes le disent, par exemple le droit des aides d'État pour le livret et le logement, ou l'égalité devant la loi pour l'exonération réservée aux sportives.
+
+**Verdicts les plus tranchés**
+
+- **Bloqué en l'état :** une loi de programmation écologique qui s'imposerait aux lois de finances demanderait une révision constitutionnelle.
+- **Opposition déclarée :** le budget européen accru et l'emprunt commun se heurtent à des positions allemandes datées de 2026.
+- **Camions en transit :** une taxe visant les seuls camions étrangers serait discriminatoire. La ligne est classée « sous conditions », car une redevance appliquée à tous les camions reste envisageable.
+
+TERMINÉ 28 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/glucksmann-place-publique-ps/finances-publiques-fiscalite: 28/28 positions examinées, 0 erreur(s)

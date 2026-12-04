@@ -30,20 +30,20 @@
    "position": "Lance de grands programmes de drones et de modernisation spatiale et intègre l'IA dans la défense."
   },
   {
-   "ref": "numerique-ia/acces-internet",
-   "position": "Veut assurer une égalité des tarifs de télécommunication (et des livres) avec l'Hexagone."
+   "ref": "numerique-ia/ia-formation",
+   "position": "Ouvre un campus international de l'IA pour former codeurs, juristes et scientifiques."
   },
   {
    "ref": "numerique-ia/ecrans-mineurs",
    "position": "Interdit les réseaux sociaux aux moins de 15 ans, bannit TikTok, crée une autorité indépendante de protection des mineurs en ligne et combat les algorithmes toxiques."
   },
   {
-   "ref": "numerique-ia/dependance-gafam",
-   "position": "Sort de la dépendance aux GAFAM en 5 ans via un fonds souverain européen pour des alternatives libres et européennes, avec régulation renforcée et sanctions."
+   "ref": "numerique-ia/acces-internet",
+   "position": "Veut assurer une égalité des tarifs de télécommunication (et des livres) avec l'Hexagone."
   },
   {
-   "ref": "numerique-ia/ia-formation",
-   "position": "Ouvre un campus international de l'IA pour former codeurs, juristes et scientifiques."
+   "ref": "numerique-ia/dependance-gafam",
+   "position": "Sort de la dépendance aux GAFAM en 5 ans via un fonds souverain européen pour des alternatives libres et européennes, avec régulation renforcée et sanctions."
   },
   {
    "ref": "numerique-ia/reg-plateformes",
@@ -54,16 +54,16 @@
    "position": "Maîtrise les installations (impact environnemental, partage local de la valeur) et impose la récupération de la chaleur fatale."
   },
   {
-   "ref": "numerique-ia/plateformes-commerce",
-   "position": "Travaille à une « taxe Amazon » pour le commerce de proximité et régule davantage les meublés touristiques."
-  },
-  {
    "ref": "numerique-ia/europe-numerique",
    "position": "Crée un fonds souverain européen pour des alternatives numériques libres et un régulation renforcée contre les abus de position dominante, pour sortir des GAFAM en 5 ans."
   },
   {
    "ref": "numerique-ia/ia-droit-auteur",
    "position": "Renforce la protection du droit d'auteur face aux plateformes d'IA générative."
+  },
+  {
+   "ref": "numerique-ia/plateformes-commerce",
+   "position": "Travaille à une « taxe Amazon » pour le commerce de proximité et régule davantage les meublés touristiques."
   },
   {
    "ref": "numerique-ia/culture-numerique",

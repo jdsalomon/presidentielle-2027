@@ -1,0 +1,17 @@
+J'ai examiné les 36 positions dans `verification/faisabilite/_travail/melenchon-lfi/sante/` (`p01.jsonl` à `p05.jsonl`). La validation complète passe avec 0 erreur, mais elle contrôle la forme et le type de source, pas l'exactitude des extraits. Une relecture reste nécessaire.
+
+**À vérifier avant publication**
+- **Extraits repris sans réouverture :** certains viennent des fichiers santé déjà produits pour d'autres candidats (`le-pen-rn`, `lisnard-nouvelle-energie`), notamment Nuffield, LSE, l'Agence européenne des médicaments, l'Espagne, la kinésithérapie et la santé scolaire.
+- **Extraits indirects :** les extraits viennent de l'outil de lecture de pages, qui restitue le texte via un modèle intermédiaire. Quelques-uns viennent seulement de résumés de recherche (par exemple le rapport autrichien sur les pharmacies suédoises).
+- **Cour des comptes, études de santé :** la phrase sur les +18 % est attribuée au rapport, mais je ne l'ai lue que citée par la Banque des Territoires, le PDF étant illisible.
+- **Extraits faibles :** pour la loi chlordécone, l'extrait n'est que l'en-tête du Journal officiel. D'autres sources, comme l'article 34 de la Constitution, établissent la compétence de la loi sans prouver tout le raisonnement.
+- **Droit non ouvert :** les pages EUR-Lex et plusieurs PDF étaient inaccessibles. C'est le cas pour la convention de 1961 et la décision-cadre sur les stupéfiants, d'où un verdict « incertain » sur le cannabis. La décision 81-132 DC (nationalisations) et l'article 48 du traité sur l'Union européenne sont signalés comme non ouverts.
+- **Précédents notés « pas d'évaluation trouvée » :** pour le Queensland, l'Uruguay, le Canada et le Chili, des résultats chiffrés figurent quand même après cette mention. Le validateur ne reconnaît pas ces domaines comme officiels ou de recherche, et la formulation précise ce qui n'a pas été évalué.
+
+**Verdicts juridiques « bloqué en l'état » (3)**
+- **Nutri-Score obligatoire :** le règlement européen 1169/2011 s'y oppose.
+- **Interdiction des brevets sur les produits d'urgence sanitaire :** l'article 27 de l'accord de l'OMC sur la propriété intellectuelle s'y oppose. Cela touche deux positions, pandémies et régulation pharmaceutique.
+
+TERMINÉ 36 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/melenchon-lfi/sante: 36/36 positions examinées, 0 erreur(s)

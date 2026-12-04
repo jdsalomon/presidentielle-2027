@@ -1,0 +1,14 @@
+Les 31 positions sont examinées et le validateur ne signale aucune erreur. Les lignes sont dans `p01.jsonl` à `p04.jsonl`, sous `verification/faisabilite/_travail/melenchon-lfi/entreprises-industrie/`.
+
+Le validateur contrôle le format et le type de source, pas l'exactitude des extraits. À relire avant publication :
+
+- **Extraits :** les pages sont passées par un outil qui résume. Plusieurs extraits sont de courts fragments, et quelques-uns viennent seulement du résumé de recherche parce que la page était vide ou refusée. C'est le cas notamment de l'arrêt C-557/23 (SPAR), décisif pour le verdict « bloqué » sur les prix, et du prêt à l'aciérie italienne.
+- **Textes européens :** les articles des traités et la directive électricité sont cités en anglais, d'après la copie de legislation.gov.uk, faute d'accès à EUR-Lex. Cette copie est à remplacer par la version officielle en français.
+- **Sources secondaires :** certains points reposent sur la presse ou des cabinets d'avocats (votes au Sénat, directive sur les allégations environnementales, règles de prix du code de commerce).
+- **Raisonnements sans source ouverte :** plusieurs explications juridiques s'appuient sur des textes que je n'ai pas ouverts. C'est le cas par exemple des conventions fiscales, de la consultation des partenaires sociaux (art. L1 du code du travail), de la non-rétroactivité et des règles d'aides d'État.
+- **Recherche politique limitée :** pour plusieurs positions, je n'ai pas cherché les prises de position des acteurs concernés. La plupart des lignes concernées le disent.
+- **Précédents :** beaucoup portent « pas d'évaluation trouvée », et quelques positions n'en ont aucun. L'étude de Cambridge sur le plafonnement ibérique est signalée comme non officielle, son domaine n'étant pas reconnu par le validateur.
+
+TERMINÉ 31 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/melenchon-lfi/entreprises-industrie: 31/31 positions examinées, 0 erreur(s)

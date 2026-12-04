@@ -1,0 +1,25 @@
+J'ai examiné les huit positions « retraites » d'Édouard Philippe ; le validateur passe avec 0 erreur. Les lignes sont dans `verification/faisabilite/_travail/philippe-horizons/retraites/p01.jsonl`.
+
+| Position | Texte le plus exigeant | Verdict juridique | Verdict politique |
+|---|---|---|---|
+| Âge à 65 ans | loi | possible | majorité suffit |
+| Pénibilité, carrières longues | loi | possible | autres acteurs (négociation) |
+| Convergence de Mayotte | loi | possible | majorité suffit |
+| Capitalisation et 500 € | loi | sous conditions | majorité suffit |
+| Règle d'or d'équilibre | loi organique | sous conditions | autres acteurs |
+| Emploi des seniors, cumul | sans objet | sans objet | sans objet |
+| 45 ans de cotisation | loi | possible | majorité suffit |
+| Gestion par les partenaires sociaux | loi organique | sous conditions | autres acteurs |
+
+Points à relire avant publication :
+
+- **Règle d'or :** d'après l'avis du Conseil d'État de 2020, une règle qui s'imposerait de façon contraignante et permanente aux lois de financement supposerait une révision de la Constitution. La « règle démographique » du programme n'est pas assez précise pour trancher.
+- **Mayotte :** la convergence est déjà programmée (SMIC en 2031, convergence complète en 2036). La position consiste donc à accélérer ce calendrier.
+- **Extraits :** beaucoup ont été relevés par l'outil de lecture web, qui résume les pages, et n'ont pas tous été comparés au texte brut.
+- **Sources faibles :** les extraits de l'ordonnance sur Mayotte et de la notice RePEc sur la Suède ne reprennent que le titre ou une partie du titre. Pour la Suède, le contenu vient de la note du Center for Retirement Research, que j'ai lue.
+- **Presse :** les réactions de la CGT et de la CFDT et les positions sur la capitalisation reposent sur des articles. Le seul sondage cité sur les 65 ans date de décembre 2022.
+- **Non vérifié :** l'objectif « un Français sur trois avant 65 ans » est le chiffre du candidat. Je n'ai pas non plus vérifié si une partie de l'accélération à Mayotte pourrait passer par décret.
+
+TERMINÉ 8 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/philippe-horizons/retraites: 8/8 positions examinées, 0 erreur(s)

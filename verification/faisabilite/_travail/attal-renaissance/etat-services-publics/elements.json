@@ -3,15 +3,35 @@
  "a_examiner": [
   {
    "ref": "etat-services-publics/organisation-gouvernement",
-   "position": "Créer un ministère de l'Eau pour piloter le plan eau."
+   "position": "Créer un ministère de l'Eau pour piloter le plan eau (500 réseaux vétustes à réparer) et réduire les niveaux hiérarchiques en renforçant l'autonomie des chefs de terrain évalués sur leurs résultats."
+  },
+  {
+   "ref": "etat-services-publics/remuneration",
+   "position": "Ouvrir le recrutement des professeurs aux professionnels du privé avec reprise d'ancienneté, en accompagnement d'une revalorisation allant jusqu'à 500 euros nets de plus par mois en milieu de carrière."
   },
   {
    "ref": "etat-services-publics/effectifs",
-   "position": "Supprimer 100 000 postes dans l'État et les collectivités sans licenciement, par départs volontaires avec prime et non-remplacement partiel des retraites, en épargnant Éducation, Armées, Justice et Intérieur."
+   "position": "Supprimer 100 000 postes dans l'État et les collectivités, sans licenciement, via plan de départs volontaires avec prime et non-remplacement d'une partie des départs à la retraite. Éducation nationale, Armées, Justice et Intérieur sont épargnés ; il propose aussi un corps professionnel pour les AESH."
   },
   {
    "ref": "etat-services-publics/simplification-normes",
    "position": "Remplacer le Code du travail par une Constitution du travail d'une cinquantaine de pages, test PME avant chaque loi, alléger les règles de géothermie."
+  },
+  {
+   "ref": "etat-services-publics/simplification-demarches",
+   "position": "Atteindre le zéro papier dans l'ensemble des juridictions, avec circulation des dossiers entre services sans transport et remplacement des systèmes d'antécédents obsolètes."
+  },
+  {
+   "ref": "etat-services-publics/evaluation-pilotage",
+   "position": "Départ immédiat de tout ministre ou directeur d'administration centrale incapable de tenir son enveloppe budgétaire, et moins de niveaux hiérarchiques avec chefs de terrain autonomes évalués sur leurs résultats."
+  },
+  {
+   "ref": "etat-services-publics/depense-publique",
+   "position": "Baisse des effectifs hors Éducation nationale, Armées, Justice et Intérieur, l'effort portant sur les administrations où l'IA donne des gains de productivité ; départ immédiat de tout ministre ou directeur d'administration centrale incapable de tenir son enveloppe."
+  },
+  {
+   "ref": "etat-services-publics/statut-contractuels",
+   "position": "Ouvrir le recrutement des professeurs aux professionnels du privé avec reprise de leur ancienneté, et créer un véritable corps professionnel pour les AESH avec perspectives de carrière."
   },
   {
    "ref": "etat-services-publics/ia-administration",
@@ -26,6 +46,10 @@
    "position": "Simplifier drastiquement les règles de la commande publique pour les TPE et PME de la défense dès les premiers mois."
   },
   {
+   "ref": "etat-services-publics/gestion-hopital-ecole",
+   "position": "Créer un corps professionnel pour les AESH et ouvrir le recrutement des professeurs aux professionnels du privé avec reprise d'ancienneté, en accompagnement d'une revalorisation jusqu'à 500 euros nets par mois en milieu de carrière."
+  },
+  {
    "ref": "etat-services-publics/acces-droits",
    "position": "Écrire à chaque Français éligible à une aide pour qu'aucun ne passe à côté de ses droits."
   },
@@ -35,7 +59,7 @@
   },
   {
    "ref": "etat-services-publics/moyens-justice-securite",
-   "position": "Recruter 3 000 magistrats et greffiers supplémentaires, d'abord dans les juridictions les plus chargées."
+   "position": "Recruter 3 000 magistrats et greffiers supplémentaires, d'abord dans les juridictions les plus chargées, sanctuariser les effectifs du régalien (Justice, Intérieur, Armées) et atteindre le zéro papier dans les juridictions."
   }
  ]
 }

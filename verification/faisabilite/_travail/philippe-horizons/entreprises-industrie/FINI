@@ -1,0 +1,23 @@
+Les 18 positions sont examinées et le contrôle passe sans erreur. Les lignes sont dans `verification/faisabilite/_travail/philippe-horizons/entreprises-industrie/` (`p01.jsonl` à `p03.jsonl`).
+
+Le contrôle ne garantit pas que chaque extrait est exact. À relire avant publication :
+
+- **Extrait non vérifié sur la page :** pour les outre-mer, la citation du rapport de l'IGF vient d'un résumé de recherche, le PDF étant illisible avec l'outil. Elle est à confirmer en priorité.
+- **Extraits repris d'autres fiches :** beaucoup viennent de fichiers déjà produits dans le projet, et je n'ai pas rouvert ces pages.
+- **Extraits obtenus par l'outil de lecture web :** il résume les pages, donc les citations sont à recontrôler sur l'original.
+- **Sources secondaires :** plusieurs points reposent sur la presse ou des cabinets d'avocats, notamment :
+  - l'Industrial Accelerator Act ;
+  - le bilan de la Cour des comptes sur France 2030 ;
+  - l'arrêt Hidroelectrica (C-648/18) ;
+  - les désaccords entre la France et l'Allemagne sur la préférence européenne.
+- **Points d'analyse sans source ouverte :**
+  - le critère de l'investisseur en économie de marché ;
+  - l'effet direct de la Convention d'Aarhus ;
+  - les directives 2009/31/CE et 2011/92/UE ;
+  - la loi du 26 mai 2026 sur les procédures accélérées.
+- **RE2020 :** la suspension des paliers 2028 et 2031 n'est traitée que globalement, comme une suspension réglementaire. Une recherche signale un décret de mars 2026 qui fixe ces seuils ; il n'est pas cité dans la fiche.
+- **Ingénieurs :** la mesure part de 40 000 diplômés par an, alors qu'un site privé citant la CDEFI en compte environ 46 500. La fiche signale cet écart.
+
+TERMINÉ 18 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/philippe-horizons/entreprises-industrie: 18/18 positions examinées, 0 erreur(s)

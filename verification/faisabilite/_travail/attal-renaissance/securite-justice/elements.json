@@ -2,48 +2,60 @@
  "unite": "attal-renaissance/securite-justice",
  "a_examiner": [
   {
-   "ref": "securite-justice/justice-moyens",
-   "position": "Recruter 3 000 magistrats et greffiers et déployer l'IA à tous les étages du traitement judiciaire."
-  },
-  {
    "ref": "securite-justice/protection-enfance",
    "position": "Imprescriptibilité, parquet national de lutte contre la pédocriminalité, attestation d'honorabilité obligatoire, surveillance renforcée des prédateurs, plaintes traitées sous 48 heures, service de renseignement spécialisé, prison ferme requise."
+  },
+  {
+   "ref": "securite-justice/justice-moyens",
+   "position": "Recrute 3 000 magistrats et greffiers supplémentaires, d'abord là où le manque est criant. Il généralise l'IA dans le traitement judiciaire, vise le zéro papier dans les juridictions et sanctuarise les effectifs de la Justice."
+  },
+  {
+   "ref": "securite-justice/pol-effectifs",
+   "position": "Exclut l'Intérieur, la Justice, l'Éducation nationale et les Armées de la baisse des effectifs de l'État, l'effort portant sur les administrations où l'IA apporte des gains de productivité. Il veut aussi réduire les niveaux hiérarchiques et renforcer l'autonomie des chefs de terrain, évalués sur leurs résultats."
   },
   {
    "ref": "securite-justice/peines-severite",
    "position": "Instaurer la perpétuité réelle pour les violeurs en série et prédateurs sexuels dangereux, et faire requérir systématiquement la prison ferme pour la pédocriminalité en série."
   },
   {
+   "ref": "securite-justice/procedure-penale",
+   "position": "Réécrit entièrement le Code de procédure pénale pour simplifier les procédures et réduire les délais, avec moins d'annulations pour nullité et des enquêteurs et magistrats recentrés sur l'enquête et le jugement."
+  },
+  {
    "ref": "securite-justice/justice-mineurs",
-   "position": "Comparution immédiate pour les mineurs récidivistes, traitement des procédures en moins de trois mois, TIG et sanctions éducatives."
+   "position": "Instaure la comparution immédiate pour les mineurs récidivistes et atténue l'excuse de minorité pour les actes les plus graves et les récidives, quitte à modifier la Constitution. Il impose un traitement en moins de trois mois et développe TIG et sanctions éducatives pour les mineurs."
   },
   {
    "ref": "securite-justice/amenagements-peines",
-   "position": "Supprimer le JAP, dont les postes s'ajoutent aux recrutements de magistrats et greffiers."
+   "position": "Supprime le juge de l'application des peines, dont les postes s'ajoutent aux recrutements de magistrats et greffiers. Il supprime aussi les remises de peine et aménagements automatiques, à commencer par la libération sous contrainte."
   },
   {
-   "ref": "securite-justice/squat-expulsions",
-   "position": "Amendes forfaitaires délictuelles, délit de maintien illicite avec expulsion par le préfet, juge statuant sous 48 heures, responsable de convoi, dossier administratif préalable, facturation au tarif des campings."
-  },
-  {
-   "ref": "securite-justice/incivilites-amendes",
-   "position": "Multiplier les AFD lors des occupations illégales de terrains avec saisies renforcées, et faire payer aux casseurs ce qu'ils ont détruit."
-  },
-  {
-   "ref": "securite-justice/surveillance-techno",
-   "position": "Interconnecter complètement les fichiers de la police, gendarmerie, justice et Éducation nationale."
+   "ref": "securite-justice/places-prison",
+   "position": "Fait construire de nouvelles places de prison par une loi d'exception sur le modèle de Notre-Dame : délais contraints, procédures allégées, opérations d'intérêt national. Il accorde des incitations renforcées aux communes qui accueillent une prison."
   },
   {
    "ref": "securite-justice/alternatives-peines",
    "position": "Développer pour les mineurs les TIG et sanctions éducatives de réparation."
   },
   {
+   "ref": "securite-justice/squat-expulsions",
+   "position": "Crée un délit de maintien illicite avec expulsion ordonnée par le préfet et impose au juge de statuer sous 48 heures. Amendes forfaitaires et saisies, facturation de l'occupation, constat des raccordements sauvages, responsable par convoi, dossier administratif strict et registre national des groupes de plus de 20 caravanes."
+  },
+  {
+   "ref": "securite-justice/incivilites-amendes",
+   "position": "Multiplier les AFD lors des occupations illégales de terrains avec saisies renforcées, et faire payer aux casseurs ce qu'ils ont détruit."
+  },
+  {
    "ref": "securite-justice/renseignement",
    "position": "Créer un service de renseignement spécialisé adossé à l'OFMIN pour identifier prédateurs et réseaux criminels."
   },
   {
+   "ref": "securite-justice/surveillance-techno",
+   "position": "Interconnecter complètement les fichiers de la police, gendarmerie, justice et Éducation nationale."
+  },
+  {
    "ref": "securite-justice/parents-responsabilite",
-   "position": "Faire assumer aux parents les dégradations commises par leurs enfants, y compris le parent sans la garde."
+   "position": "Fait assumer aux parents les dégradations de leurs enfants, y compris le parent sans la garde, solidaire financièrement. Il veut tenir les deux parents responsables des actes de leurs enfants mineurs en faisant évoluer le cadre constitutionnel."
   },
   {
    "ref": "securite-justice/dangerosite",
@@ -52,6 +64,10 @@
   {
    "ref": "securite-justice/maltraitance-animale",
    "position": "Amende forfaitaire délictuelle dès le premier acte de maltraitance et fichier national des personnes interdites de détenir un animal."
+  },
+  {
+   "ref": "securite-justice/constitution-securite",
+   "position": "Veut tenir les deux parents responsables des actes de leurs enfants mineurs en faisant évoluer le cadre constitutionnel, des dispositions adoptées sous son gouvernement ayant été censurées."
   }
  ]
 }

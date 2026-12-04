@@ -1,0 +1,13 @@
+Les 12 positions sont examinées et le validateur ne signale plus d'erreur. Les deux fichiers, `p01.jsonl` (8 positions) et `p02.jsonl` (4), sont dans `verification/faisabilite/_travail/philippe-horizons/agriculture-alimentation/`.
+
+À vérifier avant publication, car le validateur contrôle la forme et le type de source, pas le contenu des extraits :
+
+- **Extraits repris sans réouverture :** une partie vient des fichiers déjà produits pour Lisnard et Le Pen, sur le même thème. C'est le cas notamment de l'étude IPP sur le pacte Dutreil, des décisions 2003-477 DC et 2025-891 DC, du suivi EGalim du Sénat, du BOFiP, de la MSA et de l'étude sur les réservoirs.
+- **Source non ouverte :** pour la robotisation, l'extrait « Art 73 - Investissements » de la fiche FEADER de La Réunion vient d'un résultat de recherche, pas du PDF.
+- **Sources de seconde main :** certaines citations passent par la presse, des cabinets ou des reproductions de textes. Les extraits viennent aussi d'un outil qui résume les pages, donc un contrôle mot à mot reste utile.
+- **Droit de l'Union non intégré :** la recherche indique qu'un règlement de 2026 généraliserait les contrats écrits agricoles. Je n'ai pas pu en lire le texte et je ne l'ai pas mentionné. Il peut compter pour la position sur les accords-cadres pluriannuels.
+- **Précédents faibles :** aucune évaluation trouvée d'une aide publique à la robotisation (le précédent américain porte sur les effets de la technologie), ni d'un remplacement des négociations annuelles par du pluriannuel.
+
+TERMINÉ 12 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/philippe-horizons/agriculture-alimentation: 12/12 positions examinées, 0 erreur(s)

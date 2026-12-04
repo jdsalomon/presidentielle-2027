@@ -3,7 +3,7 @@
  "a_examiner": [
   {
    "ref": "defense/budget-defense",
-   "position": "Fait de la défense l'une des trois priorités du mandat et veut poursuivre et amplifier le réarmement en augmentant les moyens de la défense."
+   "position": "Attal fait de la défense l'une des trois priorités du mandat, veut poursuivre et amplifier le réarmement en augmentant les moyens, et exclut les Armées de la baisse des effectifs de l'État."
   },
   {
    "ref": "defense/production-armement-souverain",
@@ -14,16 +14,20 @@
    "position": "Construire un dôme de fer européen avec une coalition de pays volontaires (Italie, Espagne, Pologne, Royaume-Uni), sans attendre les Vingt-Sept."
   },
   {
-   "ref": "defense/dissuasion-maintien",
-   "position": "Faire de la dissuasion un outil de puissance, notamment via la dissuasion nucléaire avancée."
+   "ref": "defense/format-armees-equipements",
+   "position": "Attal veut adapter la défense aux guerres d'aujourd'hui et la préparer aux guerres de demain."
   },
   {
    "ref": "defense/drones-robotique-ia-militaire",
-   "position": "Créer une DARPA européenne pour financer les ruptures technologiques."
+   "position": "Attal veut créer une DARPA européenne pour financer les ruptures technologiques et adapter la défense aux guerres d'aujourd'hui et de demain."
   },
   {
    "ref": "defense/ukraine",
-   "position": "Continuer sans relâche à soutenir l'Ukraine."
+   "position": "Attal veut continuer sans relâche à soutenir l'Ukraine et saisir les avoirs russes gelés (210 milliards d'euros) pour financer ce soutien et la reconstruction."
+  },
+  {
+   "ref": "defense/dissuasion-maintien",
+   "position": "Faire de la dissuasion un outil de puissance, notamment via la dissuasion nucléaire avancée."
   },
   {
    "ref": "defense/livre-blanc-lpm",
@@ -31,7 +35,7 @@
   },
   {
    "ref": "defense/dissuasion-europe",
-   "position": "Fait de la dissuasion un outil de puissance via la dissuasion nucléaire avancée."
+   "position": "Attal veut faire de la dissuasion un outil de puissance via la dissuasion avancée et étendre le parapluie nucléaire français pour protéger l'Europe, la dissuasion restant exclusivement française et couvrant ce que la France décide de couvrir."
   },
   {
    "ref": "defense/preference-europeenne-achats",

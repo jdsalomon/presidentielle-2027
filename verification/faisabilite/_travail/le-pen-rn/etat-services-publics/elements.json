@@ -6,12 +6,12 @@
    "position": "Créer un ministère dédié à la lutte contre les fraudes."
   },
   {
-   "ref": "etat-services-publics/effectifs",
-   "position": "Réduire les postes administratifs au profit des postes « métiers » dans tous les ministères : 10 % de postes administratifs à l'hôpital, part de non-enseignants de 23 % à 18 % à l'Éducation nationale."
-  },
-  {
    "ref": "etat-services-publics/remuneration",
    "position": "Mettre en place dès 2026 la protection sociale complémentaire des agents de la fonction publique hospitalière (0,46 Md€)."
+  },
+  {
+   "ref": "etat-services-publics/effectifs",
+   "position": "Réduire les postes administratifs au profit des postes « métiers » dans tous les ministères : 10 % de postes administratifs à l'hôpital, part de non-enseignants de 23 % à 18 % à l'Éducation nationale."
   },
   {
    "ref": "etat-services-publics/agences-operateurs",
@@ -22,16 +22,16 @@
    "position": "Lancer une simplification législative et réglementaire avec l'ensemble des acteurs, dès les premiers mois, soumise au vote du Parlement (400 000 normes)."
   },
   {
-   "ref": "etat-services-publics/nationalisations",
-   "position": "Privatiser l'audiovisuel public."
+   "ref": "etat-services-publics/evaluation-pilotage",
+   "position": "Construire des processus d'évaluation adaptés au monde scientifique, à rebours des appels à projets bureaucratiques."
   },
   {
    "ref": "etat-services-publics/depense-publique",
    "position": "Plan de réduction de la dépense pour ramener les prélèvements de 46 à 40 % du PIB, baisse de 20 % des subventions aux agences (7,7 Md€), train de vie de l'État (0,513 Md€) et subventions aux associations (3,2 Md€)."
   },
   {
-   "ref": "etat-services-publics/evaluation-pilotage",
-   "position": "Construire des processus d'évaluation adaptés au monde scientifique, à rebours des appels à projets bureaucratiques."
+   "ref": "etat-services-publics/nationalisations",
+   "position": "Privatiser l'audiovisuel public."
   },
   {
    "ref": "etat-services-publics/commande-publique",

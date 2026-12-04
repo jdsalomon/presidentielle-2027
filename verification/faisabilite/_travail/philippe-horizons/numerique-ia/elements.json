@@ -22,18 +22,6 @@
    "position": "Déploie un Bouclier Cyber : centres de protection cyber des administrations publiques."
   },
   {
-   "ref": "numerique-ia/ecrans-mineurs",
-   "position": "Réécrit la loi d'interdiction des réseaux sociaux aux moins de 15 ans, interdit strictement le portable de l'école au lycée et défend une régulation européenne de l'IA protégeant les enfants."
-  },
-  {
-   "ref": "numerique-ia/criminalite-en-ligne",
-   "position": "Durcit la responsabilité pénale des plateformes pour la pédopornographie et ferme les sites de proxénétisme en ligne."
-  },
-  {
-   "ref": "numerique-ia/ia-travail",
-   "position": "Instaure un droit à la reconversion pour les salariés dont le métier est menacé par l'IA."
-  },
-  {
    "ref": "numerique-ia/ia-formation",
    "position": "Passe de 40 000 à 100 000 ingénieurs formés par an en cinq ans et adapte enseignement, recrutement et formation continue à l'IA."
   },
@@ -42,12 +30,24 @@
    "position": "Aucune IA avant le collège, sensibilisation au collège, intégration progressive au lycée."
   },
   {
+   "ref": "numerique-ia/ecrans-mineurs",
+   "position": "Réécrit la loi d'interdiction des réseaux sociaux aux moins de 15 ans, interdit strictement le portable de l'école au lycée et défend une régulation européenne de l'IA protégeant les enfants."
+  },
+  {
+   "ref": "numerique-ia/ia-travail",
+   "position": "Instaure un droit à la reconversion pour les salariés dont le métier est menacé par l'IA."
+  },
+  {
    "ref": "numerique-ia/reg-plateformes",
    "position": "Durcit la responsabilité pénale des plateformes pour la pédopornographie, augmente massivement les amendes pour modération insuffisante et lutte contre la désinformation et les ingérences."
   },
   {
    "ref": "numerique-ia/datacenters",
    "position": "Fait de la France le leader européen du calcul, crée des zones d'accélération IA avec procédure unique et réserve l'électricité décarbonée aux projets industriels locaux."
+  },
+  {
+   "ref": "numerique-ia/criminalite-en-ligne",
+   "position": "Durcit la responsabilité pénale des plateformes pour la pédopornographie et ferme les sites de proxénétisme en ligne."
   },
   {
    "ref": "numerique-ia/europe-numerique",

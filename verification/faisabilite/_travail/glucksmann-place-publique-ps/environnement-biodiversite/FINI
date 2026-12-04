@@ -1,0 +1,13 @@
+Les 33 positions sont examinées et écrites dans `p01.jsonl` à `p05.jsonl`. La validation finale passe avec 0 erreur. Elle contrôle la structure et le type des sources, pas l'exactitude des extraits.
+
+À vérifier avant publication :
+
+- **Extraits pas toujours littéraux :** les pages ont été lues par un outil qui résume. Au moins un extrait est une traduction, signalée comme telle : NosParlementaires, sur les votes de la loi d'urgence agricole (`p01.jsonl`). D'autres viennent d'un résultat de recherche plutôt que de la page elle-même, par exemple celui de la décision du Conseil d'État n° 512989.
+- **PDF et pages illisibles :** EUR-Lex revenait vide et plusieurs PDF étaient illisibles. J'ai alors utilisé des sources de remplacement (presse, cabinets d'avocats, legislation.gov.uk pour la version d'origine de textes européens). Le référé de la Cour des comptes sur Écophyto est cité d'après la Banque des Territoires.
+- **Affirmations sans source jointe :** une partie des explications repose sur des résultats de recherche non ouverts ou sur le raisonnement juridique. C'est le cas du renouvellement du glyphosate jusqu'en 2033, de l'arrêt Visser (C-31/16), de l'arrêt C-336/19 et de la demande autrichienne sur la fourrure. Plusieurs blocs « politique » n'ont aucune source.
+- **Précédents non évalués :** quand je n'avais ni évaluation officielle ni recherche reconnue par le validateur, le résultat commence par « pas d'évaluation trouvée », même si une étude ou la presse rapporte un chiffre.
+- **Information qui peut vite changer :** la proposition de la Commission sur les cages des volailles est annoncée pour le 9 décembre 2026. La ligne sur les conditions d'élevage devra être mise à jour après cette date.
+
+TERMINÉ 33 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/glucksmann-place-publique-ps/environnement-biodiversite: 33/33 positions examinées, 0 erreur(s)

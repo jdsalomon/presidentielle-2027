@@ -1,0 +1,20 @@
+Les 35 positions sont examinées et écrites dans `p01.jsonl` à `p05.jsonl`, sous `verification/faisabilite/_travail/melenchon-lfi/enseignement-superieur-recherche/`. La validation finale donne 0 erreur. Elle contrôle les règles des fiches, pas l'exactitude de chaque extrait.
+
+Avant de valider `p03`, j'ai corrigé des défauts de mon premier jet :
+- une source de remplissage pour la Cour des comptes (logement étudiant), remplacée par le rapport lui-même ;
+- le résultat associé, car le taux d'équipement s'est « maintenu » à 8,2 places pour 100 étudiants ;
+- un extrait sur les licences accès santé qui ne soutenait pas l'affirmation ;
+- des extraits tronqués ou approximatifs.
+
+Je n'ai pas rouvert de la même façon toutes les citations des autres fichiers.
+
+À garder en tête à la relecture :
+- **Sources juridiques générales :** beaucoup de fiches s'appuient seulement sur les articles 34 et 45 de la Constitution, qui fondent la compétence et la procédure, pas la mesure elle-même.
+- **Points de droit non vérifiés dans le texte :** certains sont signalés « non rouverts » ou « non examinés », par exemple l'indépendance des enseignants-chercheurs ou le règlement européen sur l'IA. Les remarques sur la commande publique (logiciels libres) et sur la liberté d'établissement (écoles privées) n'ont pas non plus de source propre.
+- **Sources secondaires :** quelques fiches reposent sur la presse, un syndicat (SNESUP) ou Wikipédia (migration de Munich).
+- **Extrait mince :** pour l'enseignement agricole, le bilan « contrasté » vient d'un titre du sommaire du rapport de l'Assemblée, dont je n'ai pas lu l'analyse détaillée.
+- **Précédents :** plusieurs fiches n'en ont aucun, parfois faute de recherche approfondie.
+
+TERMINÉ 35 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/melenchon-lfi/enseignement-superieur-recherche: 35/35 positions examinées, 0 erreur(s)

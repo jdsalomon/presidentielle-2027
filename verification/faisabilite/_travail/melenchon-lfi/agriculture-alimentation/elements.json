@@ -2,12 +2,12 @@
  "unite": "melenchon-lfi/agriculture-alimentation",
  "a_examiner": [
   {
-   "ref": "agriculture-alimentation/commerce-international",
-   "position": "Protectionnisme écologique avec clause de sauvegarde et prix minimum d'entrée, rupture avec le Mercosur, interdiction d'importer des produits contenant pesticides interdits, refus des OGM et interdiction d'exporter les pesticides interdits en Europe."
-  },
-  {
    "ref": "agriculture-alimentation/souverainete-alimentaire",
    "position": "Soutenir les circuits courts et l'autonomie alimentaire des bassins de vie, faire des Outre-mer des territoires pilotes de planification écologique avec autosuffisance alimentaire, et réformer la FAO."
+  },
+  {
+   "ref": "agriculture-alimentation/commerce-international",
+   "position": "Protectionnisme écologique avec clause de sauvegarde et prix minimum d'entrée, rupture avec le Mercosur, interdiction d'importer des produits contenant pesticides interdits, refus des OGM et interdiction d'exporter les pesticides interdits en Europe."
   },
   {
    "ref": "agriculture-alimentation/pac",
@@ -26,16 +26,16 @@
    "position": "Garantir des prix rémunérateurs par des prix planchers et créer une caisse de défaisance reprenant les dettes des exploitants convertis au 100 % bio."
   },
   {
-   "ref": "agriculture-alimentation/etiquetage-information",
-   "position": "Nutri-Score obligatoire et sanctuarisation des moyens de l'INAO pour protéger AOP et IGP."
+   "ref": "agriculture-alimentation/pesticides",
+   "position": "Réduction progressive des doses, interdiction immédiate des plus dangereux (glyphosate, néonicotinoïdes), des importations de produits en contenant et de l'export de pesticides interdits, zone tampon autour des habitations et écoles."
   },
   {
    "ref": "agriculture-alimentation/circuits-courts-transformation",
    "position": "Appuyer circuits courts, coopératives à taille humaine, marchés ruraux et petites structures de transformation, et structurer les filières lin, chanvre et miscanthus."
   },
   {
-   "ref": "agriculture-alimentation/pesticides",
-   "position": "Réduction progressive des doses, interdiction immédiate des plus dangereux (glyphosate, néonicotinoïdes), des importations de produits en contenant et de l'export de pesticides interdits, zone tampon autour des habitations et écoles."
+   "ref": "agriculture-alimentation/etiquetage-information",
+   "position": "Nutri-Score obligatoire et sanctuarisation des moyens de l'INAO pour protéger AOP et IGP."
   },
   {
    "ref": "agriculture-alimentation/grande-distribution",
@@ -46,10 +46,6 @@
    "position": "Caisse de défaisance reprenant les dettes agricoles des exploitants convertis au 100 % bio."
   },
   {
-   "ref": "agriculture-alimentation/elevage-conditions",
-   "position": "Interdire les fermes-usines et pratiques cruelles, fixer de nouvelles normes d'élevage, limiter le transport d'animaux vivants puis en finir avec les exportations."
-  },
-  {
    "ref": "agriculture-alimentation/formation-recherche",
    "position": "Augmenter le nombre de lycées professionnels et agricoles publics, leurs moyens (priorité aux déserts d'enseignement) et la formation aux métiers de l'écologie et de la pêche durable."
   },
@@ -58,36 +54,44 @@
    "position": "Moratoire immédiat sur les mégabassines et fin de l'accaparement de l'eau."
   },
   {
-   "ref": "agriculture-alimentation/restauration-collective",
-   "position": "Restauration collective et scolaire à 100 % bio et locale, avec plus de protéines végétales et option végétarienne quotidienne."
+   "ref": "agriculture-alimentation/elevage-conditions",
+   "position": "Interdire les fermes-usines et pratiques cruelles, fixer de nouvelles normes d'élevage, limiter le transport d'animaux vivants puis en finir avec les exportations."
   },
   {
    "ref": "agriculture-alimentation/nutrition-sante",
    "position": "Interdire d'urgence les additifs dangereux, fixer des taux maximaux de sel, sucre et acides gras saturés et créer une heure hebdomadaire d'éducation à la nutrition."
   },
   {
-   "ref": "agriculture-alimentation/foret-gestion",
-   "position": "Interdire les coupes rases sauf impasse sanitaire, gestion à couvert continu, 25 % de forêt en libre évolution, aides conditionnées au climat et renforcement de la lutte contre les feux."
+   "ref": "agriculture-alimentation/restauration-collective",
+   "position": "Restauration collective et scolaire à 100 % bio et locale, avec plus de protéines végétales et option végétarienne quotidienne."
   },
   {
    "ref": "agriculture-alimentation/artificialisation",
    "position": "Plan de protection généralisée du foncier agricole, forestier et naturel pour le zéro artificialisation nette."
   },
   {
-   "ref": "agriculture-alimentation/ogm-semences",
-   "position": "Refuser les OGM et les nouvelles techniques génomiques."
+   "ref": "agriculture-alimentation/foret-gestion",
+   "position": "Interdire les coupes rases sauf impasse sanitaire, gestion à couvert continu, 25 % de forêt en libre évolution, aides conditionnées au climat et renforcement de la lutte contre les feux."
   },
   {
-   "ref": "agriculture-alimentation/gouvernance-agricole",
-   "position": "Créer un ministère de la Production alimentaire."
+   "ref": "agriculture-alimentation/ogm-semences",
+   "position": "Refuser les OGM et les nouvelles techniques génomiques."
   },
   {
    "ref": "agriculture-alimentation/aleas-climatiques",
    "position": "Mieux adapter les exploitations agricoles face aux sécheresses."
   },
   {
+   "ref": "agriculture-alimentation/gouvernance-agricole",
+   "position": "Créer un ministère de la Production alimentaire."
+  },
+  {
    "ref": "agriculture-alimentation/reduction-conso-animale",
    "position": "Réduire de 50 % la consommation moyenne de protéines animales et porter la restauration collective à 100 % bio et local avec option végétarienne quotidienne."
+  },
+  {
+   "ref": "agriculture-alimentation/pollution-eau-sols",
+   "position": "Lutter contre le cadmium dans les engrais et l'alimentation avec suivi médical, et faciliter les analyses de sols des jardins créoles."
   },
   {
    "ref": "agriculture-alimentation/protection-sociale-agri",
@@ -108,10 +112,6 @@
   {
    "ref": "agriculture-alimentation/filiere-bois",
    "position": "Reconstituer les capacités productives près des massifs, relocaliser la transformation, hiérarchiser les usages (bois d'œuvre d'abord), stopper les projets d'énergie bois et améliorer les conditions de travail."
-  },
-  {
-   "ref": "agriculture-alimentation/pollution-eau-sols",
-   "position": "Lutter contre le cadmium dans les engrais et l'alimentation avec suivi médical, et faciliter les analyses de sols des jardins créoles."
   },
   {
    "ref": "agriculture-alimentation/aquaculture",

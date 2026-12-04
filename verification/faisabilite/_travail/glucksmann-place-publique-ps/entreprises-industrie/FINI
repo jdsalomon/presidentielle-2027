@@ -1,0 +1,18 @@
+Les 21 positions sont examinées dans `p01.jsonl`, `p02.jsonl` et `p03.jsonl`, et la validation complète donne zéro erreur. Le validateur contrôle le format et le type des sources, pas l'exactitude du fond.
+
+À relire avant publication :
+
+- **Sources reprises :** une partie des sources vient de fiches déjà rédigées pour Glucksmann sur d'autres thèmes (prix de l'électricité, mines, carbone aux frontières, superprofits, niches, codétermination). Je n'ai pas rouvert ces pages.
+- **Extraits :** les pages sont lues par un outil qui les restitue à travers un modèle intermédiaire. Un contrôle des citations mot à mot reste utile, surtout les plus courtes.
+- **Sources de second rang :** certains points reposent sur la presse ou des cabinets d'avocats (marchés publics, lignes directrices sur les concentrations, Mercosur, fast-fashion, CIR).
+- **Points juridiques non vérifiés :**
+  - la base juridique d'une révision du règlement sur les concentrations ;
+  - la version en vigueur de l'article L. 410-2 pour les prix outre-mer ;
+  - le texte officiel de l'article L. 752-27, cité via une traduction anglaise privée.
+- **Manque sur l'outre-mer :** une loi contre la vie chère aurait été adoptée le 19 novembre 2026 et promulguée le 27. La page ouverte pour le vérifier a été refusée, donc la fiche n'en parle pas. Il faut le vérifier en priorité.
+- **Verdict de blocage :** « commande publique » est classée `bloque-en-l-etat` à cause de la préférence nationale et de l'achat local. La préférence européenne, elle, fait l'objet de propositions non encore adoptées, comme l'explique la fiche.
+- **Précédents :** pour plusieurs positions, aucune évaluation comparable n'a été trouvée, et les fiches le disent.
+
+TERMINÉ 21 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/glucksmann-place-publique-ps/entreprises-industrie: 21/21 positions examinées, 0 erreur(s)

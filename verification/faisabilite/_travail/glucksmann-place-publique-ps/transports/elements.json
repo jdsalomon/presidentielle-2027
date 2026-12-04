@@ -10,16 +10,20 @@
    "position": "Plan Rail national avec les régions et aides démultipliées à SNCF Réseau ; trains légers en zones rurales, relance des TET, nouvelles liaisons, plan d'accessibilité des gares et trains."
   },
   {
-   "ref": "transports/fret-report-modal",
-   "position": "Soutenir le fret ferroviaire (modernisation des lignes, autoroutes ferroviaires connectées aux ports, multimodal) et créer des incitations au report modal, y compris pour les marchandises."
-  },
-  {
    "ref": "transports/transports-locaux",
    "position": "Développer tramways, voies réservées aux bus, services express métropolitains et pistes cyclables, et créer un service public de transport rural unifiant les offres existantes."
   },
   {
+   "ref": "transports/fret-report-modal",
+   "position": "Soutenir le fret ferroviaire (modernisation des lignes, autoroutes ferroviaires connectées aux ports, multimodal) et créer des incitations au report modal, y compris pour les marchandises."
+  },
+  {
    "ref": "transports/gratuite-tarification",
    "position": "Créer un « Ticket climat », titre de transport unique à tarif fixe valable à l'échelle nationale, d'abord réservé aux jeunes et publics précaires, avec un Pass Mobilité Durable Jeunes à 1 euro par jour pour les moins de 25 ans et une tarification solidaire pour jeunes et ménages modestes."
+  },
+  {
+   "ref": "transports/amenagement",
+   "position": "Créer un service public de transport rural unifiant les offres, adapté aux besoins et accessible aux personnes âgées ou handicapées."
   },
   {
    "ref": "transports/voiture-electrique",
@@ -30,12 +34,12 @@
    "position": "Soutenir la filière de la petite voiture électrique légère et réparable, relocaliser les batteries avec barrières douanières face à la Chine, commande publique privilégiant les véhicules français ou européens."
   },
   {
-   "ref": "transports/amenagement",
-   "position": "Créer un service public de transport rural unifiant les offres, adapté aux besoins et accessible aux personnes âgées ou handicapées."
-  },
-  {
    "ref": "transports/outre-mer",
    "position": "Adapter les transports aux spécificités ultramarines : vélo, bus, téléphériques urbains et liaisons maritimes."
+  },
+  {
+   "ref": "transports/routes-projets",
+   "position": "Moratoire sur les grands projets autoroutiers et routiers d'État pour les réexaminer."
   },
   {
    "ref": "transports/fiscalite-vehicules",
@@ -50,20 +54,12 @@
    "position": "Supprimer les exonérations de TVA et de taxe sur le kérosène dès les 100 premiers jours, augmenter la taxe sur les billets d'avion et taxer jets privés, yachts et SUV."
   },
   {
-   "ref": "transports/securite-routiere",
-   "position": "Plan national contre les comportements à risque, axé sur cinq priorités : vitesse, alcool, drogues, usagers vulnérables, mobilités."
-  },
-  {
-   "ref": "transports/routes-projets",
-   "position": "Moratoire sur les grands projets autoroutiers et routiers d'État pour les réexaminer."
-  },
-  {
    "ref": "transports/accessibilite",
    "position": "Prioriser l'accessibilité des transports en commun pour garantir mobilité, emploi, soins et autonomie, et réduire les coûts des solutions spécialisées."
   },
   {
-   "ref": "transports/poids-lourds",
-   "position": "Taxer les camions européens qui traversent le territoire sans payer de taxe aujourd'hui."
+   "ref": "transports/securite-routiere",
+   "position": "Plan national contre les comportements à risque, axé sur cinq priorités : vitesse, alcool, drogues, usagers vulnérables, mobilités."
   },
   {
    "ref": "transports/covoiturage",
@@ -72,6 +68,10 @@
   {
    "ref": "transports/grande-vitesse-intercites",
    "position": "Relancer les trains de nuit, accélérer les LGV et les liaisons prioritaires pour « l'Europe du Rail »."
+  },
+  {
+   "ref": "transports/poids-lourds",
+   "position": "Taxer les camions européens qui traversent le territoire sans payer de taxe aujourd'hui."
   },
   {
    "ref": "transports/vols-interieurs",

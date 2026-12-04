@@ -3,7 +3,7 @@
  "a_examiner": [
   {
    "ref": "finances-publiques-fiscalite/sectoriel",
-   "position": "Trois priorités (éducation, écologie, défense), revalorisation des professeurs de 200 à 500 € nets par mois dès la rentrée 2027 financée par des économies sociales, et loi de programmation pour l'École dès 2027."
+   "position": "Fixer trois priorités : éducation, écologie, défense. Revaloriser les professeurs de 200 à 500 € nets par mois dès la rentrée 2027, loi de programmation pour l'École et sanctuarisation des budgets du régalien et de l'éducation."
   },
   {
    "ref": "finances-publiques-fiscalite/aides-ent",
@@ -19,11 +19,15 @@
   },
   {
    "ref": "finances-publiques-fiscalite/cadre",
-   "position": "Aucune hausse d'impôt pendant le quinquennat, retour sur des taxes post-dissolution, loi de programmation de dix ans dès 2027 (CIR, Dutreil, énergie) et loi de programmation pour l'École."
+   "position": "Inscrire dans la Constitution, par référendum, une règle d'or d'équilibre budgétaire (déficit sous 3 % avant 2032, Sécu équilibrée en 2032, zéro déficit en 2037), avec démission automatique du gouvernement si la trajectoire dérive trois ans de suite. Aucun impôt augmenté pendant le quinquennat, retour sur des taxes post-dissolution, loi de programmation de dix ans dès 2027 et sanction des responsables dépassant leur enveloppe."
   },
   {
    "ref": "finances-publiques-fiscalite/effectifs",
-   "position": "Supprimer 100 000 postes dans l'État et les collectivités sans licenciement (départs volontaires, non-remplacement ; Éducation, Armées, Justice, Intérieur épargnés) et un échelon de collectivité."
+   "position": "Supprimer 100 000 postes dans l'État et les collectivités sans licenciement (départs volontaires, non-remplacement partiel), en épargnant Éducation, Armées, Justice et Intérieur. Supprimer un échelon de collectivité et les doublons, et réduire les parlementaires à 350 députés et 200 sénateurs (plusieurs centaines de millions d'euros d'économie par an)."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ue",
+   "position": "Politique IA commune financée par le budget européen et un endettement commun, dette commune pour l'adaptation climatique, union bancaire et des marchés de capitaux, rapprochement des impôts entre pays volontaires et saisie des avoirs russes gelés (210 Md€)."
   },
   {
    "ref": "finances-publiques-fiscalite/successions",
@@ -34,24 +38,24 @@
    "position": "Privilégier des soutiens directs ciblés pour ceux qui travaillent et ont besoin de leur voiture plutôt qu'une baisse générale de taxe."
   },
   {
-   "ref": "finances-publiques-fiscalite/ue",
-   "position": "Créer une politique IA commune financée par le budget européen et un endettement commun, pour porter la part européenne de la puissance de calcul de 3 % à 20 %."
+   "ref": "finances-publiques-fiscalite/trajectoire",
+   "position": "Ramener le déficit sous 3 % du PIB avant 2032 (5,4 % attendu en 2026), équilibrer la Sécurité sociale en 2032 et atteindre le zéro déficit en 10 ans maximum (2037). Prévoit 150 Md€ d'économies sur le mandat, dont deux tiers sur le modèle social, avec un frein d'urgence de 20 Md€ dès 2027 et une loi de finances rectificative dans les premières semaines."
   },
   {
    "ref": "finances-publiques-fiscalite/banques",
-   "position": "Créer un livret d'épargne garde d'enfant sur le modèle du livret A pour financer des places en crèche (3 Md€)."
-  },
-  {
-   "ref": "finances-publiques-fiscalite/trajectoire",
-   "position": "Déficit sous 3 % du PIB avant 2032 (5,4 % en 2026), zéro déficit en 10 ans maximum, 150 Md€ d'économies sur le mandat dont deux tiers sur le modèle social, frein d'urgence de 20 Md€ dès 2027, Sécurité sociale à l'équilibre en 2032."
+   "position": "Créer un livret d'épargne garde d'enfant sur le modèle du livret A pour financer des places en crèche (3 Md€), et construire une union bancaire, des marchés de capitaux et un produit d'épargne européens."
   },
   {
    "ref": "finances-publiques-fiscalite/invest",
-   "position": "Porter l'effort IA à 200 Md€ à parts égales public/privé en dix ans, la part publique financée par des économies sur arrêts maladie et gel de prestations ; plan Eau financé à euro constant (600 M€ redéployés)."
+   "position": "Porter l'effort IA à 200 Md€ à parité public-privé d'ici dix ans, via commandes publiques, financé côté public par des économies sur arrêts maladie et prestations. Plan Eau à euro constant (600 M€ redéployés) et dette commune européenne pour l'adaptation climatique."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/subventions",
+   "position": "Remplacer la tradition de subvention par une commande publique, notamment pour les 200 Md€ du plan France 2040 et pour la défense, avec des règles simplifiées pour les TPE et PME."
   },
   {
    "ref": "finances-publiques-fiscalite/capital",
-   "position": "Ne pas augmenter la fiscalité de l'assurance-vie."
+   "position": "Ne pas augmenter la fiscalité de l'assurance-vie ni les droits de succession, et faciliter l'orientation de l'assurance-vie vers les PME françaises (500 000 PME changeront de mains en dix ans)."
   },
   {
    "ref": "finances-publiques-fiscalite/agri",
@@ -63,7 +67,11 @@
   },
   {
    "ref": "finances-publiques-fiscalite/defense",
-   "position": "Lancer dès les premiers mois une revue exhaustive de tous les programmes d'armement pour traquer coûts et délais, avant Livre blanc puis loi de programmation militaire."
+   "position": "Lancer dès les premiers mois une revue exhaustive de tous les programmes d'armement, et sanctuariser les budgets et effectifs des Armées avec Éducation, Justice et Intérieur."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/pme",
+   "position": "Faciliter l'orientation de l'assurance-vie vers les PME françaises, face à la transmission de 500 000 PME en dix ans."
   },
   {
    "ref": "finances-publiques-fiscalite/cir",

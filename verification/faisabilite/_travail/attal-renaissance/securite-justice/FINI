@@ -1,0 +1,18 @@
+Les 17 positions sont examinées et écrites dans `p01.jsonl`, `p02.jsonl` et `p03.jsonl`. Le validateur ne signale aucune erreur ; il ne vérifie pas que les extraits correspondent aux pages.
+
+**À signaler avant intégration**
+- **Responsabilité des parents (mesure 219)** : d'après la page de la décision 2025-886 DC, aucune disposition visant directement les parents n'a été censurée. La solidarité civile des deux parents est déjà en vigueur depuis la loi du 23 juin 2025. L'affirmation du programme mérite une relecture humaine sur le texte officiel.
+- **Justice des mineurs** : c'est la seule position classée « bloqué en l'état ». La comparution immédiate élargie et l'atténuation de peine écartée en cas de récidive ont été censurées.
+- **Imprescriptibilité** : un accord en commission mixte paritaire date d'hier, 3 décembre, et porte sur les seuls crimes sexuels. Il n'est connu que par la presse et reste à adopter définitivement.
+
+**Limites des sources**
+- **Extraits repris** : une partie vient des fichiers déjà produits pour d'autres candidats dans ce dépôt (Cour des comptes, rapports du Sénat, études étrangères), et je n'ai pas rouvert ces pages.
+- **Extraits obtenus par l'outil de lecture web** : il passe par un petit modèle qui restitue des citations courtes. Un contrôle des extraits sur les pages d'origine reste utile.
+- **Extraits faibles** : quelques-uns ne sont que le titre de la page ou quelques mots, par exemple « la loi fixe », le dossier sur les animaux ou celui du code de procédure pénale.
+- **Renseignement** : les articles L. 811-3 et L. 811-4 sont cités d'après le projet de loi de 2015, pas d'après le code en vigueur.
+- **Affirmations sans source dédiée** : la Convention européenne (art. 6), la directive 2016/680, l'avis de la CNIL, la non-rétroactivité des peines et le concours des collectivités aux TIG reposent sur mon analyse juridique. Elles sont à vérifier.
+- **Date d'une source** : l'étude américaine sur les registres de délinquants sexuels est citée dans sa version NBER de 2008, alors que l'article publié date de 2011.
+
+TERMINÉ 17 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/attal-renaissance/securite-justice: 17/17 positions examinées, 0 erreur(s)

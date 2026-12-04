@@ -1,0 +1,16 @@
+Les 43 positions sont examinées dans `p01.jsonl` à `p06.jsonl`, et la validation finale ne signale aucune erreur. Le validateur ne garantit pas la solidité de chaque source, d'où ces points à relire avant publication :
+
+- **Extraits :** ils viennent de WebFetch, qui restitue les pages par l'intermédiaire d'un petit modèle. Les citations n'ont donc pas été comparées à l'original.
+- **Sources faibles :** quelques lignes reposent sur la presse ou des sites spécialisés. Certains extraits sont très génériques, surtout la phrase de l'article 34 de la Constitution reprise sur plusieurs lignes, et appuient peu le raisonnement propre à la position.
+- **Raisonnement non sourcé :** plusieurs réserves juridiques sont mon analyse, sans décision consultée à l'appui. C'est le cas, par exemple, de la liberté éditoriale pour la parité de retransmission, de la séparation des pouvoirs pour la commission « Vérité et Justice » et de la liberté d'association pour la parité.
+- **Positions des acteurs :** elles n'ont souvent pas été recherchées, et le texte le dit. Un verdict « majorite-suffit » ne signifie alors pas qu'il n'y a pas d'opposition.
+- **Précédents :** beaucoup de lignes n'en ont aucun, ou aucun avec une évaluation.
+- **Suites non vérifiées :**
+  - le vote en séance de février 2026 sur le droit de vote des étrangers ;
+  - la proposition de loi intégrale contre les violences sexuelles ;
+  - la résolution sur Thiaroye ;
+  - le recours contre l'algorithme de la CNAF.
+
+TERMINÉ 43 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/melenchon-lfi/egalite-droits-libertes: 43/43 positions examinées, 0 erreur(s)

@@ -1,0 +1,25 @@
+Les 17 positions sont examinées, dans `p01.jsonl` à `p03.jsonl` sous `verification/faisabilite/_travail/philippe-horizons/immigration/`. La validation complète donne zéro erreur ; elle contrôle la forme et le type des sources, pas l'exactitude du fond. Je n'ai pas lancé la validation partielle après `p02` et `p03`, seulement après `p01`, puis la validation complète.
+
+| Verdict juridique | Positions |
+|---|---|
+| Bloqué en l'état (4) | critères d'asile, regroupement familial, étrangers délinquants, outre-mer |
+| Sous conditions (7) | éloignement, volume des flux, immigration de travail, étudiants, prestations sociales, centres de retour, Algérie |
+| Incertain (3) | Schengen, régularisation, droit du sol |
+| Possible (2) | naturalisation, passeurs |
+| Sans objet (1) | intégration |
+
+Certains verdicts globaux tiennent à une seule composante :
+- **Critères d'asile :** le blocage vient surtout de la suspension des demandes à Mayotte et en Guyane.
+- **Schengen :** la position est classée « incertain », mais le régime d'urgence permettant de suspendre les demandes d'asile est bloqué en l'état.
+- **Droit du sol :** la fin de l'automaticité paraît possible par la loi ; c'est la suspension totale à Mayotte qui est incertaine.
+
+À vérifier avant publication :
+- **Règlement retour 2026/2280 :** EUR-Lex renvoyait des pages vides. Les conditions des centres de retour (article 14) viennent d'une présentation du site BRIDGES, pas du texte officiel.
+- **Niveau « d'il y a 15 ans » :** je ne l'ai vérifié sur aucune page ouverte. Une recherche donne environ 189 000 premiers titres en 2010, chiffre que je n'ai pas inscrit dans la fiche.
+- **Extraits :** les pages ont été lues par un outil qui les résume. Les citations peuvent donc ne pas être au mot près, et je n'ai pas revérifié tous les extraits repris des fiches d'autres candidats.
+- **Sources secondaires :** certains points de droit reposent sur des blogs juridiques, un cabinet d'avocats, Wikisource ou la presse, indiqués comme tels par le nom de l'éditeur.
+- **Précédents sans évaluation retenue :** l'Albanie, la suspension autrichienne du regroupement familial, le réexamen danois et le dispositif australien sont marqués « pas d'évaluation trouvée ». Les chiffres ou conclusions disponibles n'y figurent qu'à titre d'indication.
+
+TERMINÉ 17 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/philippe-horizons/immigration: 17/17 positions examinées, 0 erreur(s)

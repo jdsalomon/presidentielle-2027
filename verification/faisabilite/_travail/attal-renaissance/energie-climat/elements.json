@@ -2,12 +2,12 @@
  "unite": "attal-renaissance/energie-climat",
  "a_examiner": [
   {
-   "ref": "energie-climat/eolien-solaire",
-   "position": "Accélérer l'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie."
-  },
-  {
    "ref": "energie-climat/mix-sortie-fossiles",
    "position": "Plan Messmer II : réduire les fossiles à 40 % de la consommation d'énergie en 2030, 30 % en 2035, neutralité carbone en 2050."
+  },
+  {
+   "ref": "energie-climat/eolien-solaire",
+   "position": "Accélérer l'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie."
   },
   {
    "ref": "energie-climat/nucleaire-nouveau",
@@ -19,35 +19,59 @@
   },
   {
    "ref": "energie-climat/renovation-logements",
-   "position": "Rénovation thermique massive, simplification des contraintes des ABF et isolation sanctuarisée dans les bâtiments des publics fragiles."
+   "position": "Il veut une rénovation thermique massive, une loi de programmation du logement sur cinq ans, la simplification des contraintes des Architectes des Bâtiments de France et la sanctuarisation de l'isolation dans les bâtiments pour publics fragiles."
+  },
+  {
+   "ref": "energie-climat/financement-transition",
+   "position": "Il veut une dette commune européenne pour financer l'adaptation au dérèglement climatique, dans un « éco-continent »."
   },
   {
    "ref": "energie-climat/hydro-geo-autres-enr",
    "position": "Multiplier par cinq les capacités de géoénergie d'ici 2035, doubler les fonds à 160 M€ par an dès 2027, réponse aux dossiers en 90 jours, alléger les règles de forage, plan de formation ; accélérer l'hydraulique et les réseaux de chaleur."
   },
   {
-   "ref": "energie-climat/vehicules-electriques",
-   "position": "Amplifier le leasing social et l'ouvrir à l'occasion, étendre le bonus à l'occasion, électrifier les poids lourds et multiplier les bornes."
+   "ref": "energie-climat/chaleur-batiments-villes",
+   "position": "Il veut une rénovation thermique massive, un plan d'urgence de climatisation des écoles et établissements médico-sociaux, un droit à la climatisation, l'adaptation des établissements scolaires en cinq ans (2 Md€) et la simplification des règles patrimoniales."
+  },
+  {
+   "ref": "energie-climat/marche-europeen-energie",
+   "position": "Il veut bâtir un « éco-continent » : interconnexions et stockage de l'énergie, sécurité des approvisionnements, économie circulaire et dette commune pour financer l'adaptation."
   },
   {
    "ref": "energie-climat/planification-trajectoire",
    "position": "Tripler le rythme de réduction des émissions d'ici 2030 (de 1,8 % à 5 % par an), neutralité en 2050, loi de programmation décennale incluant l'énergie, écologie parmi trois priorités."
   },
   {
-   "ref": "energie-climat/chaleur-batiments-villes",
-   "position": "Plan d'urgence de climatisation des établissements scolaires et médico-sociaux, droit à la climatisation en copropriété, rénovation thermique massive, assouplissement des contraintes des ABF."
+   "ref": "energie-climat/vehicules-electriques",
+   "position": "Il veut développer massivement l'électrique : amplifier le leasing social et l'ouvrir à l'occasion, étendre le bonus à l'occasion, électrifier les poids lourds et multiplier les bornes. Il finance aussi la moitié d'un boîtier E85."
   },
   {
    "ref": "energie-climat/industrie-relocalisation",
    "position": "Développer une industrie décarbonée créatrice d'emplois sur le territoire."
   },
   {
+   "ref": "energie-climat/reseau-stockage",
+   "position": "Il veut des interconnexions et du stockage de l'énergie dans un « éco-continent » européen."
+  },
+  {
+   "ref": "energie-climat/agriculture-biomasse-carbone",
+   "position": "Il veut faire financer par l'État la moitié du coût d'installation d'un boîtier E85, aide ciblée face à la hausse des prix du carburant."
+  },
+  {
+   "ref": "energie-climat/nucleaire-surete-dechets",
+   "position": "Il veut lancer un grand programme de recherche sur la fermeture du cycle nucléaire pour réutiliser et valoriser les déchets, dans le cadre du plan Messmer II, afin de produire à nouveau de l'électricité et de réduire la dépendance à l'uranium importé."
+  },
+  {
    "ref": "energie-climat/electrification-chauffage",
    "position": "Développer massivement l'électrique, augmenter de 10 % la consommation d'électricité d'ici 2028 en remplaçant pétrole et gaz, développer pompes à chaleur, géothermie et réseaux de chaleur."
   },
   {
+   "ref": "energie-climat/consommation-publicite",
+   "position": "Il veut innover pour substituer les matières critiques et lutter contre les gaspillages : aluminium à la place du cuivre, durée de vie des équipements, ciment et acier plus verts, alternatives aux plastiques."
+  },
+  {
    "ref": "energie-climat/mines-matieres",
-   "position": "Rouvrir le dossier minier en France et en Europe et viser 30 % des besoins couverts par réutilisation et recyclage."
+   "position": "Il veut rouvrir le dossier minier en France et en Europe, accélérer les projets de lithium stratégiques (Massif central, Alsace), viser 30 % des besoins couverts par réutilisation et recyclage, et substituer les matières critiques."
   },
   {
    "ref": "energie-climat/chaleur-travail",
@@ -55,7 +79,7 @@
   },
   {
    "ref": "energie-climat/recherche-energies-futur",
-   "position": "Réunir les meilleurs ingénieurs européens autour de la fusion nucléaire."
+   "position": "Il veut réunir les meilleurs ingénieurs européens autour de la fusion nucléaire, et lancer un programme de recherche sur la fermeture du cycle nucléaire (plan Messmer II)."
   }
  ]
 }

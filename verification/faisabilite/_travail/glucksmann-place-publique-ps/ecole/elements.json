@@ -10,36 +10,36 @@
    "position": "Décryptage des médias et algorithmes dès le primaire et module « Médias et Influence » au lycée."
   },
   {
-   "ref": "ecole/salaires",
-   "position": "Revaloriser le salaire de tous les enseignants de manière continue et planifiée sur 5 ans."
-  },
-  {
    "ref": "ecole/voie-pro",
    "position": "Comité de suivi académique de la réforme des lycées professionnels."
   },
   {
-   "ref": "ecole/sante",
-   "position": "Santé mentale des jeunes priorité nationale, dépistage précoce des troubles psychiques et addictologiques et suivi continu."
+   "ref": "ecole/salaires",
+   "position": "Revaloriser le salaire de tous les enseignants de manière continue et planifiée sur 5 ans."
   },
   {
    "ref": "ecole/arts-sport",
    "position": "Enseignement artistique régulier en primaire avec les conservatoires, suppression de la part individuelle du pass Culture au profit d'artistes en milieu scolaire, passeport pour les séjours des enfants."
   },
   {
+   "ref": "ecole/sante",
+   "position": "Santé mentale des jeunes priorité nationale, dépistage précoce des troubles psychiques et addictologiques et suivi continu."
+  },
+  {
    "ref": "ecole/formation-ens",
    "position": "Allocation de temps dédiée à la formation continue sur le temps scolaire pour tous les personnels, et formation obligatoire sur les discriminations."
+  },
+  {
+   "ref": "ecole/pedagogie-notes",
+   "position": "Développer classes coopératives, projets collectifs et entraide, appuyés par la recherche et la formation."
   },
   {
    "ref": "ecole/pilotage",
    "position": "Lancer une convention citoyenne pour l'École (élèves, parents, enseignants, citoyens) et un comité de suivi de la réforme des lycées professionnels."
   },
   {
-   "ref": "ecole/orientation",
-   "position": "Renforcer l'accompagnement personnalisé à l'orientation en amont."
-  },
-  {
-   "ref": "ecole/pedagogie-notes",
-   "position": "Développer classes coopératives, projets collectifs et entraide, appuyés par la recherche et la formation."
+   "ref": "ecole/carte-mixite",
+   "position": "Intégrer les établissements privés sous contrat à la carte scolaire pour une répartition équitable et la mixité."
   },
   {
    "ref": "ecole/civique-laicite",
@@ -50,8 +50,8 @@
    "position": "Intégrer les établissements privés sous contrat à la carte scolaire, garantir la laïcité et abolir progressivement les régimes dérogatoires."
   },
   {
-   "ref": "ecole/carte-mixite",
-   "position": "Intégrer les établissements privés sous contrat à la carte scolaire pour une répartition équitable et la mixité."
+   "ref": "ecole/orientation",
+   "position": "Renforcer l'accompagnement personnalisé à l'orientation en amont."
   },
   {
    "ref": "ecole/lycee-bac",
@@ -70,20 +70,20 @@
    "position": "Mieux contrôler et former les professionnels en contact avec l'enfance et simplifier la chaîne de signalement."
   },
   {
-   "ref": "ecole/cantine",
-   "position": "Cantine lieu d'accès universel à une alimentation saine, locale et bio, avec plus d'options végétariennes."
-  },
-  {
-   "ref": "ecole/taille-classes",
-   "position": "Réduire le nombre d'élèves par enseignant en primaire et l'expérimenter dans le second degré."
+   "ref": "ecole/ecoles-proximite",
+   "position": "Freiner les fermetures d'écoles rurales et réévaluer l'impact des regroupements."
   },
   {
    "ref": "ecole/soutien-periscolaire",
    "position": "Développer à grande échelle accompagnement et tutorat sur temps scolaire avec des adultes formés et correctement rémunérés."
   },
   {
-   "ref": "ecole/ecoles-proximite",
-   "position": "Freiner les fermetures d'écoles rurales et réévaluer l'impact des regroupements."
+   "ref": "ecole/cantine",
+   "position": "Cantine lieu d'accès universel à une alimentation saine, locale et bio, avec plus d'options végétariennes."
+  },
+  {
+   "ref": "ecole/taille-classes",
+   "position": "Réduire le nombre d'élèves par enseignant en primaire et l'expérimenter dans le second degré."
   },
   {
    "ref": "ecole/egalite-genre",

@@ -1,0 +1,15 @@
+Les 21 positions sont examinées et le validateur ne signale aucune erreur. Les lignes sont dans `p01.jsonl` (8), `p02.jsonl` (8) et `p03.jsonl` (5), dans `verification/faisabilite/_travail/glucksmann-place-publique-ps/agriculture-alimentation/`.
+
+Le validateur contrôle la forme et le type des sources, pas l'exactitude des extraits. À relire avant publication :
+
+- **Extraits à vérifier mot à mot :** les pages ont été lues par un outil qui les résume et en restitue des citations ; je n'ai pas pu les comparer aux originaux.
+- **Extraits faibles :** quelques-uns ne sont qu'un titre de page ou d'article (par exemple l'étude sur les réservoirs ou la commission sur la Sécurité sociale de l'alimentation). Certaines sources n'ont été vues que dans les résultats de recherche, la page n'ayant pas été lue.
+- **Sources de second rang :** plusieurs points reposent sur la presse ou sur des textes repris par legislation.gov.uk, faute d'avoir pu lire EUR-Lex ou certains PDF officiels.
+- **Verdict « bloqué en l'état » :** il ne concerne que le volet « local » des cantines. Il s'appuie sur une réponse ministérielle, pas sur un arrêt ni sur le texte du code. Or les consignes citent le Conseil d'État, la CJUE, Légifrance ou EUR-Lex parmi les sources officielles attendues : à consolider, ou à passer en « incertain ».
+- **Points non établis, signalés dans les lignes concernées :** le sort en séance de la proposition de loi sur les coupes rases (inscrite le 3 décembre 2026), et la position du gouvernement sur la Sécurité sociale de l'alimentation.
+- **Affirmations peu ou pas sourcées :** l'indemnisation possible en cas de remise en cause des retenues d'eau autorisées est mon raisonnement. La règle de majorité pour revenir sur l'approbation du glyphosate n'a pas de source dans la ligne.
+- **Actualité mouvante :** le budget européen et la PAC 2028-2034 (Conseil européen des 17 et 18 décembre) et l'avis de la Cour de justice sur le Mercosur peuvent changer plusieurs lignes.
+
+TERMINÉ 21 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/glucksmann-place-publique-ps/agriculture-alimentation: 21/21 positions examinées, 0 erreur(s)

@@ -18,40 +18,40 @@
    "position": "Réduire de 250 000 postes de fonctionnaires (un départ sur trois non remplacé dans les fonctions de bureau, grâce à l'IA, sans licenciement) et fusionner, supprimer ou privatiser une trentaine d'agences."
   },
   {
-   "ref": "finances-publiques-fiscalite/successions",
-   "position": "Maintenir le Dutreil, « super Dutreil agricole », doubler les plafonds de donation pendant trois ans, aligner enfants et petits-enfants, pérenniser la défiscalisation des donations pour un premier achat."
-  },
-  {
    "ref": "finances-publiques-fiscalite/ue",
    "position": "Achever l'Union des marchés de capitaux et mobiliser la BEI pour le nucléaire et les interconnexions."
-  },
-  {
-   "ref": "finances-publiques-fiscalite/banques",
-   "position": "Créer un livret capital France et un fonds de capitalisation collective, achever l'Union des marchés de capitaux et mobiliser l'épargne pour les infrastructures d'IA."
-  },
-  {
-   "ref": "finances-publiques-fiscalite/trajectoire",
-   "position": "Déficit sous 2,5 % du PIB fin de quinquennat, soit près de 150 Md€ d'économies : moitié sur les dépenses sociales, un quart sur l'État et les collectivités, un quart sur la croissance et l'emploi, sans prélèvements supplémentaires."
   },
   {
    "ref": "finances-publiques-fiscalite/fortune",
    "position": "Supprimer l'IFI pour les logements loués en longue durée."
   },
   {
-   "ref": "finances-publiques-fiscalite/fraude",
-   "position": "Service de renseignement économique et financier à Bercy et « fiche S financière » pour saisir biens et avoirs des trafiquants."
+   "ref": "finances-publiques-fiscalite/successions",
+   "position": "Maintenir le Dutreil, « super Dutreil agricole », doubler les plafonds de donation pendant trois ans, aligner enfants et petits-enfants, pérenniser la défiscalisation des donations pour un premier achat."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/trajectoire",
+   "position": "Déficit sous 2,5 % du PIB fin de quinquennat, soit près de 150 Md€ d'économies : moitié sur les dépenses sociales, un quart sur l'État et les collectivités, un quart sur la croissance et l'emploi, sans prélèvements supplémentaires."
+  },
+  {
+   "ref": "finances-publiques-fiscalite/ir",
+   "position": "Exonérer d'impôt et cotisations les heures au-delà de 35 h, supprimer l'IR des classes moyennes les trois premières années de l'enfant, réduction de 3 000 € par an pour familles plus aisées."
   },
   {
    "ref": "finances-publiques-fiscalite/local",
    "position": "Attribuer aux maires une partie de la TVA sur les logements neufs."
   },
   {
+   "ref": "finances-publiques-fiscalite/banques",
+   "position": "Créer un livret capital France et un fonds de capitalisation collective, achever l'Union des marchés de capitaux et mobiliser l'épargne pour les infrastructures d'IA."
+  },
+  {
    "ref": "finances-publiques-fiscalite/invest",
    "position": "Lancer Horizon 2050 pour succéder à France 2030 (un euro public pour un euro privé), un Fonds d'adaptation de 2 Md€ par an et mobiliser la BEI pour le nucléaire et les interconnexions."
   },
   {
-   "ref": "finances-publiques-fiscalite/ir",
-   "position": "Exonérer d'impôt et cotisations les heures au-delà de 35 h, supprimer l'IR des classes moyennes les trois premières années de l'enfant, réduction de 3 000 € par an pour familles plus aisées."
+   "ref": "finances-publiques-fiscalite/fraude",
+   "position": "Service de renseignement économique et financier à Bercy et « fiche S financière » pour saisir biens et avoirs des trafiquants."
   },
   {
    "ref": "finances-publiques-fiscalite/capital",
@@ -62,16 +62,16 @@
    "position": "Plan de transmission et modernisation avec un « super Dutreil agricole » défiscalisant les transmissions."
   },
   {
-   "ref": "finances-publiques-fiscalite/immo",
-   "position": "Supprimer les frais de notaire pour le premier achat des moins de 35 ans, flat tax sur revenus locatifs, défiscaliser trois ans la transformation de bureaux vacants, taxer plus ceux qui restent vacants."
-  },
-  {
    "ref": "finances-publiques-fiscalite/sante",
    "position": "Ne pas diminuer les dépenses de santé mais mieux dépenser, via la prévention et les transformations technologiques."
   },
   {
+   "ref": "finances-publiques-fiscalite/immo",
+   "position": "Supprimer les frais de notaire pour le premier achat des moins de 35 ans, appliquer la flat tax aux revenus locatifs, déduction des charges et amortissement accéléré en location longue durée. Défiscaliser trois ans la transformation de bureaux vacants en logements, puis les taxer plus fortement."
+  },
+  {
    "ref": "finances-publiques-fiscalite/logement",
-   "position": "Attribuer aux maires une part de la TVA sur les logements neufs et supprimer la RLS contre des objectifs de production élevés."
+   "position": "Pérenniser le prêt à taux zéro, attribuer aux maires une partie de la TVA sur les logements neufs, et supprimer la réduction de loyer de solidarité en contrepartie d'objectifs de production élevés."
   },
   {
    "ref": "finances-publiques-fiscalite/impots-production",

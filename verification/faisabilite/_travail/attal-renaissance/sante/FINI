@@ -1,0 +1,26 @@
+Les 6 positions sont examinées et la validation complète passe sans erreur. Les lignes sont dans `verification/faisabilite/_travail/attal-renaissance/sante/` (`p01.jsonl` et `p02.jsonl`).
+
+| Sujet | Voie et verdict juridique | Verdict politique |
+|---|---|---|
+| Santé scolaire et jeunes | règlement, sous conditions | autres acteurs (communes) |
+| Santé mentale | règlement, sous conditions | autres acteurs (communes) |
+| PFAS | loi, sous conditions | une majorité suffit |
+| Assistant médical IA | aucun texte nouveau, sous conditions | une majorité suffit |
+| Arrêts maladie | sans objet (aucun levier précisé) | sans objet |
+| Chaleur | loi, sous conditions | autres acteurs (communes) |
+
+Points à relire avant publication :
+
+- **PFAS :** une partie de la mesure existe déjà. Depuis janvier 2026, le contrôle sanitaire couvre aussi les eaux brutes, avec une fréquence qui varie selon le débit des captages et la population desservie.
+- **Extraits :** la plupart ont été recopiés à partir de la restitution de l'outil de lecture des pages, qui peut déformer un texte. Une vérification à la source est utile pour ceux qui comptent le plus.
+- **Sources de second rang :**
+  - l'article L3 du code de la commande publique vient d'une reproduction privée ;
+  - l'article L. 212-4 du code de l'éducation est cité dans sa version de 2005, la version en vigueur n'a pas été vérifiée ;
+  - le calendrier du règlement IA et la préférence européenne reposent sur des sites spécialisés ou de presse.
+- **Précédents :** j'ai remplacé la revue Cochrane sur les horaires scolaires par une étude californienne (IZA, document de travail), car le validateur ne reconnaît pas l'adresse de Cochrane comme recherche publiée. La revue jugeait les preuves de très faible qualité, ce qui mérite d'être gardé en tête.
+- **Choix de jugement :** pour l'assistant IA (« aucun texte ») et la chaleur (« loi »), le programme ne précise pas assez la mesure pour que la voie soit certaine.
+- **Actualité mouvante :** la négociation sur les arrêts maladie (échéance au 19 décembre 2026) et le budget de la sécurité sociale 2027 sont encore en cours.
+
+TERMINÉ 6 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/attal-renaissance/sante: 6/6 positions examinées, 0 erreur(s)

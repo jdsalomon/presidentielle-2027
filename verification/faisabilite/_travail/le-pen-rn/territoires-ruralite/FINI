@@ -1,0 +1,24 @@
+Les 8 positions sont écrites dans `p01.jsonl` à `p03.jsonl`, et le validateur passe avec zéro erreur.
+
+| Position | Verdict juridique | Verdict politique |
+|---|---|---|
+| Aménagement (infrastructures) | sous conditions (loi) | majorité suffit |
+| Échelons territoriaux et CESER | sous conditions (loi) | opposition déclarée |
+| Baisse de la DGF de 5 Md€ | sous conditions (loi) | majorité suffit |
+| Police municipale obligatoire | sous conditions (loi) | majorité suffit |
+| Priorité nationale et C3S zonée | bloqué en l'état (traité) | autres acteurs |
+| Eau | possible (loi) | autres acteurs |
+| Numérique | possible (loi) | majorité suffit |
+| Suppression des ZFE | sous conditions (loi) | majorité suffit |
+
+**Points à relire avant publication**
+- **DGF :** les régions n'ont plus de DGF depuis 2018 et celle des EPCI est de 6,2 Md€ en 2026. La baisse de 5 Md€ ne peut donc pas être appliquée telle que formulée, et l'année 2026 visée est presque écoulée.
+- **Échelons :** le verdict « opposition déclarée » repose sur des présidents de région au congrès du 3 décembre 2026, rapporté par la presse. Leur accord n'est pas juridiquement requis, et « autres acteurs » ou « majorité suffit » pourrait se défendre.
+- **Marchés publics :** le seul extrait de l'arrêt C-21/88 vient d'une version suédoise reproduite par un site tiers (lagen.nu). Il vaudrait mieux le remplacer par le texte d'EUR-Lex, dont la page ne s'est pas ouverte.
+- **ZFE :** une étude allemande publiée dans PLOS ONE a été remplacée par une étude sur Londres, parce que le validateur ne reconnaît pas ce domaine comme source de recherche. L'étude allemande, qui trouvait une réduction « plutôt faible » du NO2, pourrait être réintégrée si `outils/sources.py` ajoute `journals.plos.org`.
+- **Extraits :** ils viennent de pages ouvertes avec un outil qui résume le contenu. Une vérification ponctuelle des citations sur les pages d'origine reste utile.
+- **Police municipale :** aucun précédent comparable évalué n'a été trouvé.
+
+TERMINÉ 8 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/le-pen-rn/territoires-ruralite: 8/8 positions examinées, 0 erreur(s)

@@ -1,0 +1,14 @@
+Les 25 positions sont écrites dans `p01.jsonl`, `p02.jsonl` et `p03.jsonl`. La validation finale donne 25/25 et 0 erreur. Elle contrôle le format et la présence des sources, pas l'exactitude des extraits.
+
+**À vérifier avant publication**
+- **Sources reprises sans être rouvertes :** une partie vient de la liste des précédents et du travail déjà fait sur Mélenchon. C'est le cas notamment de la Ciivise, de l'Italie, du rapport du Sénat sur le budget de la justice, de la note de la Cour des comptes sur la police, de l'étude IZA sur l'Espagne, de l'Agrasc et de la méta-analyse sur la police de proximité. Les deux extraits sur le travail d'intérêt général viennent du travail sur Lisnard, et celui sur les polices municipales de fichiers d'autres candidats.
+- **Extraits tirés des résultats de recherche :** certaines pages n'ont pas pu être ouvertes, par exemple la communication de la Commission sur les pratiques de conversion (représentation en Belgique) et l'article de CNews sur les lieux de culte.
+- **Extraits faibles :** quelques-uns ne reprennent que le titre du document ou un fragment très court, comme les maisons de justice et du droit, la loi sur le consentement, l'étude NBER ou le budget de la sécurité civile. Ils attestent mal le chiffre ou l'affirmation qu'ils accompagnent. Le nombre de 150 maisons de justice vient d'un résumé de recherche.
+- **Chiffres de la liste non confirmés :** je n'ai pas retrouvé les taux d'occupation des maisons d'arrêt (139 %, 119,3 %, 150,1 %). Je les ai remplacés par le bilan du plan de 15 000 places. Si d'autres fiches reprennent ces taux, il faut les contrôler.
+- **Points non instruits :** la compatibilité d'une légalisation du cannabis avec les conventions internationales et le droit de l'Union n'a pas été examinée. Je n'ai trouvé aucune position des gouvernements européens sur une extension du Parquet européen.
+
+Les liens de toutes les sources sont dans les trois fichiers.
+
+TERMINÉ 25 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/glucksmann-place-publique-ps/securite-justice: 25/25 positions examinées, 0 erreur(s)

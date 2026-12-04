@@ -1,0 +1,25 @@
+Les six positions sont examinées et écrites dans `verification/faisabilite/_travail/philippe-horizons/enseignement-superieur-recherche/p01.jsonl`. La validation finale donne 0 erreur.
+
+| Position | Voie | Verdict juridique | Verdict politique |
+|---|---|---|---|
+| Sélection par les universités | loi | sous conditions | majorité suffit |
+| Droits majorés pour les étudiants étrangers | aucun texte nouveau | sous conditions | majorité suffit |
+| Fermeture des formations peu performantes | règlement | sous conditions | majorité suffit |
+| 100 000 ingénieurs par an | loi (budget) | possible | majorité suffit |
+| Contrôle des ressources et de l'assiduité | loi | sous conditions | majorité suffit |
+| Service public de l'orientation | loi | possible | majorité suffit |
+
+**À relire en priorité**
+- **Incohérence avec un fichier existant :** `philippe-horizons/immigration/p02.jsonl`, ligne 3, présente l'article R422-7 du CESEDA comme le retrait applicable aux étudiants dans ce contexte. Cet article ne vise que le dépassement de la limite de travail, pas l'absentéisme. Je n'ai pas modifié ce fichier, qui est hors de mon dossier.
+- **Orientation :** un « service public de l'orientation » existe déjà dans la loi (article L6111-3 du code du travail).
+- **Ingénieurs :** l'estimation selon laquelle il faudrait environ doubler les entrants est mon ordre de grandeur, pas un chiffre publié.
+
+**Limites des sources**
+- La plupart des extraits de pages web ont été relevés par l'outil de lecture, qui résume les pages. Une vérification des citations mot à mot reste utile.
+- La date de la décision 2018-763 DC (8 mars 2018) ne vient pas d'une page où je l'ai relevée ; elle est à confirmer.
+- Plusieurs positions d'acteurs reposent sur la presse ou sur des sites d'information, signalés comme tels. La directive 2016/801 est citée d'après sa reproduction en anglais sur legislation.gov.uk.
+- Je n'ai trouvé aucun précédent évalué pour une sélection librement fixée par chaque université, ni pour une multiplication du nombre d'ingénieurs de cette ampleur en cinq ans.
+
+TERMINÉ 6 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/philippe-horizons/enseignement-superieur-recherche: 6/6 positions examinées, 0 erreur(s)

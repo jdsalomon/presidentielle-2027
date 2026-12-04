@@ -14,7 +14,7 @@
 | Chiffrages et sources fournis | 123/132 mesures à incidence budgétaire non chiffrées ; 28/211 affirmations sourcées ; budget d'ensemble : oui | [fiche](../verification/3-centre/attal-renaissance.md) · [affirmations](../verification/3-centre/attal-renaissance.affirmations.jsonl) · [chiffrages](../verification/3-centre/attal-renaissance.chiffrages.jsonl) |
 | Faits vérifiés | 252 éléments (22/22 thèmes, 100 % de la priorité) : 5 faux, 9 trompeurs, 140 approximatifs, 42 exacts, 52 invérifiables | [fiche](../verification/faits/3-centre/attal-renaissance.md) · [jsonl](../verification/faits/3-centre/attal-renaissance.jsonl) |
 | Mesures non chiffrées, estimées | 121/124 estimées : creusent le déficit de 133 à 286 Md€/an, le réduisent de 11 à 18 | [fiche](../verification/chiffrage/3-centre/attal-renaissance.md) · [jsonl](../verification/chiffrage/3-centre/attal-renaissance.jsonl) |
-| Faisabilité | pas encore | |
+| Faisabilité | 276/276 positions : 77 possibles, 157 sous conditions, 14 bloquées en l'état, 11 incertaines ; 146 passent avec une majorité | [fiche](../verification/faisabilite/3-centre/attal-renaissance.md) · [jsonl](../verification/faisabilite/3-centre/attal-renaissance.jsonl) |
 
 ## Documents sources
 

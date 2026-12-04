@@ -1,0 +1,21 @@
+Les 5 positions sont rédigées dans `verification/faisabilite/_travail/philippe-horizons/egalite-droits-libertes/p01.jsonl`, et la validation finale donne 0 erreur.
+
+| Position | Juridique | Politique |
+|---|---|---|
+| Intégration par la langue, le travail et les valeurs | sans objet (trop vague) | sans objet |
+| Outils antiterroristes appliqués aux casseurs | incertain (loi) | une majorité suffit |
+| Interdiction des Frères musulmans | possible sous conditions, organisation par organisation | une majorité suffit (décret) |
+| Reconnaissance faciale ciblée | possible sous conditions (loi, règlement européen sur l'IA) | une majorité suffit |
+| Interdiction de se syndiquer pour les magistrats | bloqué en l'état (révision constitutionnelle) | d'autres acteurs (Sénat, puis référendum ou Congrès) |
+
+Points à vérifier à la relecture :
+
+- **Magistrats :** le verdict « bloqué » repose sur le texte du Préambule de 1946. Je n'ai trouvé aucune décision du Conseil constitutionnel ni de la Cour européenne des droits de l'homme qui tranche leur cas précis, et la fiche le dit.
+- **Sources reprises sans réouverture :** certains extraits viennent de la fiche déjà faite pour ce candidat (`verification/faisabilite/3-centre/philippe-horizons.jsonl`). C'est le cas notamment du Conseil d'État sur les dissolutions, de la décision 2023-850 DC, des rapports du Sénat, de la résolution de l'Assemblée et du bilan de l'état d'urgence.
+- **Extraits à contrôler :** les pages ont été lues avec un outil qui les résume, il faut donc comparer les citations à l'original avant publication.
+- **Sources secondaires :** le Hizb ut-Tahrir (site universitaire et presse), les chiffres de la police de Londres (presse) et la position du ministre Nuñez (presse en anglais) ne viennent pas de sources primaires.
+- **Précédents non repris :** ceux de la liste pour la nationalité (Norvège, Allemagne) portent sur le droit de vote et l'accès à la nationalité, pas sur cette position. Je les ai remplacés par l'étude française sur la formation linguistique.
+
+TERMINÉ 5 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/philippe-horizons/egalite-droits-libertes: 5/5 positions examinées, 0 erreur(s)

@@ -1,0 +1,17 @@
+Les 39 positions sont examinées pour Jean-Luc Mélenchon, thème « territoires-ruralite ». La validation finale, sans `--partiel`, donne 0 erreur. Les lignes sont dans `p01.jsonl` à `p05.jsonl`, sous `verification/faisabilite/_travail/melenchon-lfi/territoires-ruralite/`.
+
+Le validateur contrôle la forme et le type des sources, pas l'exactitude des extraits. À relire en priorité :
+
+- **Sources reprises d'autres analyses :** beaucoup d'extraits viennent d'autres dossiers du projet (Le Pen, Lisnard, et d'autres thèmes de Mélenchon). Je ne les ai pas tous rouverts.
+- **Presse et relais :** certaines décisions et certains rapports sont cités via un site intermédiaire (Banque des Territoires, Dalloz, un blog juridique, Public Sénat). Les précédents qui ne reposent que sur la presse sont marqués « pas d'évaluation trouvée ».
+- **Raisonnement sans texte précis :** plusieurs verdicts « possible » ou « majorité suffit » s'appuient seulement sur des articles généraux de la Constitution (34, 45, 72). Cela veut dire qu'aucun obstacle ni aucune opposition n'a été relevé, pas que la recherche a été exhaustive.
+- **Droit non cité par un extrait :** l'interdiction du test économique par la directive services (position « commerce ») est mentionnée sans extrait, la page EUR-Lex n'ayant pas pu être ouverte.
+- **Précédents modifiés ou écartés :**
+  - Le Loto du patrimoine a été retiré de « culture », la page étant inaccessible.
+  - Pour « mobilite », une évaluation officielle anglaise du transport à la demande remplace une étude néerlandaise non reconnue par le validateur.
+  - Pour « climat », un recueil de l'ADEME remplace une revue scientifique pour la même raison. Il ne mesure pas d'effet d'ensemble.
+- **Positions sans précédent :** plusieurs lignes n'en ont aucun, souvent parce que la position est trop générale ou que je n'ai rien retenu d'évalué. La recherche n'a pas été aussi poussée pour toutes.
+
+TERMINÉ 39 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/melenchon-lfi/territoires-ruralite: 39/39 positions examinées, 0 erreur(s)

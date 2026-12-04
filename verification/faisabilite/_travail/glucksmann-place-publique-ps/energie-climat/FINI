@@ -1,0 +1,15 @@
+Les 32 positions de Raphaël Glucksmann sur le thème « energie-climat » sont examinées et écrites dans `p01.jsonl` à `p04.jsonl`. La validation finale passe avec 0 erreur.
+
+À garder en tête avant d'utiliser ces fiches :
+
+- **Ce que contrôle le validateur :** il vérifie la structure et le type des sources, pas que chaque extrait figure mot pour mot sur la page citée. Je n'ai pas recontrôlé tous les extraits un par un, et plusieurs viennent de résumés de pages fournis par l'outil de consultation. Une relecture par échantillon reste utile.
+- **Corrections de dernière minute :**
+  - Un extrait sur le score carbone ne figurait pas sur la page citée ; je l'ai remplacé par le texte réel.
+  - La source de presse sur le coût du soutien aux renouvelables est remplacée par le rapport de la Cour des comptes.
+  - J'ai retiré ou reformulé deux affirmations que je ne pouvais pas confirmer (forêts privées, assemblées en Belgique germanophone).
+- **Limites des sources :** certaines positions politiques ou précédents n'ont ni prise de position datée ni évaluation trouvée. Les fiches concernées le disent en général explicitement.
+- **Points de droit non vérifiés à la source :** l'article L1 du code du travail n'a pas été consulté (la fiche le signale). La version consolidée de l'article sur l'extinction nocturne n'a pas été lue sur Légifrance ; la fiche s'appuie sur Service-public.
+
+TERMINÉ 32 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/glucksmann-place-publique-ps/energie-climat: 32/32 positions examinées, 0 erreur(s)

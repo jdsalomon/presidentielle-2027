@@ -2,6 +2,10 @@
  "unite": "attal-renaissance/europe-international",
  "a_examiner": [
   {
+   "ref": "europe-international/institutions-ue",
+   "position": "Bâtir dès le premier jour les États-Unis d'Europe avec un noyau de pays volontaires, un Parlement issu des députés européens des pays participants et un président élu au suffrage universel ; dépasser l'unanimité par une Europe des coalitions, les compétences régaliennes restant aux États."
+  },
+  {
    "ref": "europe-international/protection-commerciale",
    "position": "Taxes à l'importation ciblées sur les produits chinois vendus à perte (acier, voitures électriques, panneaux solaires) et exclusion européenne d'une entreprise chinoise bannie des marchés publics d'un pays."
   },
@@ -18,24 +22,60 @@
    "position": "Politique IA commune financée par le budget et la dette communs (part de la puissance de calcul de 3 % à 20 %), investissements sans attendre l'unanimité, révision en profondeur de l'AI Act."
   },
   {
+   "ref": "europe-international/budget-ue",
+   "position": "Bâtir un « éco-continent » (interconnexions, stockage, sécurité d'approvisionnement, économie circulaire) financé notamment par une dette commune pour l'adaptation au dérèglement climatique."
+  },
+  {
    "ref": "europe-international/politique-industrielle",
-   "position": "Réduire la dépendance aux approvisionnements chinois par la relocalisation et la diversification à l'échelle européenne, investissements communs dans l'IA, le quantique et les énergies propres sans attendre les 27, DARPA européenne, fusion nucléaire."
+   "position": "Une seule politique industrielle entre pays volontaires (douze grands projets, commande publique), réduction de la dépendance à la Chine, DARPA européenne, investissements communs en IA, quantique et énergies propres, fusion nucléaire, recyclage des métaux critiques."
   },
   {
    "ref": "europe-international/defense-europeenne",
-   "position": "Diviser au moins par deux la dépendance extra-européenne, dôme de fer européen avec une coalition de volontaires, plus d'achats européens, partenariats avec Italie, Espagne, Pologne, Royaume-Uni et Suède."
+   "position": "Diviser au moins par deux la dépendance logistique extra-européenne, dôme de fer européen avec coalition de volontaires, plus d'achats européens dès le premier budget, parapluie nucléaire français étendu à l'Europe."
+  },
+  {
+   "ref": "europe-international/energie-ue",
+   "position": "Interconnexions et stockage de l'énergie, sécurité des approvisionnements, économie circulaire et dette commune dans un « éco-continent »."
+  },
+  {
+   "ref": "europe-international/bce-monnaie",
+   "position": "Construire entre pays volontaires une union bancaire, une union des marchés de capitaux, un régulateur et un produit d'épargne européens."
   },
   {
    "ref": "europe-international/preference-europeenne",
-   "position": "Augmenter la part européenne des achats de défense dès le premier budget, puis défendre cette règle au Conseil européen comme condition des financements communs."
+   "position": "Augmenter la part européenne des achats de défense dès le premier budget et la défendre comme condition des financements communs ; politique industrielle entre pays volontaires avec commande publique massive et préférence européenne assumée."
+  },
+  {
+   "ref": "europe-international/dissuasion-desarmement",
+   "position": "Étendre le parapluie nucléaire français à l'Europe ; la dissuasion reste exclusivement française et couvre ce que la France décide de couvrir."
+  },
+  {
+   "ref": "europe-international/social-ue",
+   "position": "Rapprocher entre pays volontaires impôts, droit du travail, banques et télécoms pour une économie unique."
   },
   {
    "ref": "europe-international/ukraine-soutien",
-   "position": "Continuer sans relâche à soutenir l'Ukraine."
+   "position": "Continuer sans relâche à soutenir l'Ukraine et saisir les avoirs russes gelés (210 Md€) pour financer ce soutien et la reconstruction."
   },
   {
    "ref": "europe-international/investissements-etrangers",
    "position": "Contrôler strictement les investissements chinois dans les infrastructures sensibles (ports, télécoms, centres de données)."
+  },
+  {
+   "ref": "europe-international/environnement-climat-ue",
+   "position": "Bâtir un « éco-continent » : interconnexions, stockage, sécurité d'approvisionnement, économie circulaire et dette commune pour financer l'adaptation climatique."
+  },
+  {
+   "ref": "europe-international/elargissement-ue",
+   "position": "Ouvrir une nouvelle étape UE-Royaume-Uni pour préparer une future réadhésion, voulue par les Britanniques et respectant les règles de l'Union."
+  },
+  {
+   "ref": "europe-international/russie",
+   "position": "Saisir les avoirs russes gelés (210 Md€) pour que la Russie paie le coût de la guerre, finançant soutien à l'Ukraine et reconstruction."
+  },
+  {
+   "ref": "europe-international/regulation-internationale-ia",
+   "position": "Instaurer une régulation internationale de l'IA sur le modèle de la coopération nucléaire, avec des règles communes sans entraver l'innovation."
   }
  ]
 }

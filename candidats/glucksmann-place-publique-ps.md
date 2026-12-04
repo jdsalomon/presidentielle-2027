@@ -14,7 +14,7 @@
 | Chiffrages et sources fournis | 217/224 mesures à incidence budgétaire non chiffrées ; 2/64 affirmations sourcées ; budget d'ensemble : oui | [fiche](../verification/2-gauche/glucksmann-place-publique-ps.md) · [affirmations](../verification/2-gauche/glucksmann-place-publique-ps.affirmations.jsonl) · [chiffrages](../verification/2-gauche/glucksmann-place-publique-ps.chiffrages.jsonl) |
 | Faits vérifiés | 86 éléments (24/24 thèmes, 100 % de la priorité) : 3 faux, 3 trompeurs, 50 approximatifs, 5 exacts, 25 invérifiables | [fiche](../verification/faits/2-gauche/glucksmann-place-publique-ps.md) · [jsonl](../verification/faits/2-gauche/glucksmann-place-publique-ps.jsonl) |
 | Mesures non chiffrées, estimées | 148/217 estimées : creusent le déficit de 89 à 171 Md€/an, le réduisent de 13 à 30 | [fiche](../verification/chiffrage/2-gauche/glucksmann-place-publique-ps.md) · [jsonl](../verification/chiffrage/2-gauche/glucksmann-place-publique-ps.jsonl) |
-| Faisabilité | pas encore | |
+| Faisabilité | 534/534 positions : 227 possibles, 231 sous conditions, 16 bloquées en l'état, 20 incertaines ; 285 passent avec une majorité | [fiche](../verification/faisabilite/2-gauche/glucksmann-place-publique-ps.md) · [jsonl](../verification/faisabilite/2-gauche/glucksmann-place-publique-ps.jsonl) |
 
 ## Documents sources
 

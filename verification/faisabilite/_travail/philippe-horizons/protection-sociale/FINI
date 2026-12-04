@@ -1,0 +1,15 @@
+Les 20 positions sont écrites dans `verification/faisabilite/_travail/philippe-horizons/protection-sociale/` (`p01.jsonl` à `p05.jsonl`). La validation finale passe avec 0 erreur. Elle vérifie le format et le type d'adresse des sources, pas l'exactitude des extraits.
+
+**Points à relire avant publication**
+
+- **Extraits :** ils viennent de pages ouvertes avec un outil qui résume et tronque. Certains sont très courts (un chiffre, un titre, un début de phrase) et méritent un contrôle sur la page d'origine.
+- **Sources de second rang :** plusieurs points reposent sur la presse ou un site privé faute d'accès au texte officiel. C'est le cas de la carence privée (art. R323-1, lu sur LégiSocial), du retrait des trois jours de carence dans la fonction publique et du vote du Sénat sur le projet « casseurs-payeurs ».
+- **Texte non officiel :** la directive 2003/109 est citée depuis legislation.gov.uk, la page EUR-Lex étant revenue vide.
+- **Arrêt non ouvert :** celui de la Cour de cassation sur la rupture conventionnelle pendant un arrêt maladie est cité d'après des commentaires, ce que la ligne précise.
+- **Affirmations non rattachées à un extrait :** quelques éléments de contexte, comme la loi ELAN ou la période de certains précédents étrangers, n'ont pas de citation propre.
+- **Précédents manquants :** aucun pour l'école inclusive. Pour l'accompagnement des étrangers, je n'ai gardé que le Danemark ; l'arrêt italien déjà repéré n'était pas lisible.
+- **Positions des acteurs :** pour beaucoup de mesures, aucune prise de position datée n'a été trouvée. Les lignes le disent le plus souvent, et « majorité suffit » n'y signifie pas que les acteurs sont favorables.
+
+TERMINÉ 20 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/philippe-horizons/protection-sociale: 20/20 positions examinées, 0 erreur(s)

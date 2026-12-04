@@ -14,10 +14,6 @@
    "position": "Supprime l'asile à vie par une révision régulière de la protection, fait voter chaque année la liste des pays sûrs, met fin à la protection des étrangers délinquants, crée un régime européen d'urgence contre le chantage migratoire et suspend les demandes à Mayotte et en Guyane pendant le quinquennat."
   },
   {
-   "ref": "immigration/immigration-travail",
-   "position": "Fixe des quotas pour choisir l'immigration de travail, notamment dans les métiers en tension."
-  },
-  {
    "ref": "immigration/integration",
    "position": "Renforce l'intégration par la langue, le travail et l'adhésion aux valeurs républicaines, notamment laïcité et égalité femmes-hommes."
   },
@@ -28,6 +24,10 @@
   {
    "ref": "immigration/regularisation",
    "position": "Instaure un verrou Schengen empêchant tout État européen d'engager seul une régularisation massive au-delà d'un seuil défini en commun."
+  },
+  {
+   "ref": "immigration/immigration-travail",
+   "position": "Fixe des quotas pour choisir l'immigration de travail, notamment dans les métiers en tension."
   },
   {
    "ref": "immigration/regroupement-familial",
@@ -54,12 +54,12 @@
    "position": "Aligne les aides sociales versées aux étrangers sur la moyenne européenne."
   },
   {
-   "ref": "immigration/centres-retour",
-   "position": "Utilise les centres de retour du règlement européen pour exécuter les éloignements, avec un centre français en Afrique de l'Est pour Mayotte."
-  },
-  {
    "ref": "immigration/passeurs",
    "position": "Sanctionne les passeurs à l'échelle européenne : gel des avoirs, interdiction du territoire, réseaux frappés."
+  },
+  {
+   "ref": "immigration/centres-retour",
+   "position": "Utilise les centres de retour du règlement européen pour exécuter les éloignements, avec un centre français en Afrique de l'Est pour Mayotte."
   },
   {
    "ref": "immigration/algerie",

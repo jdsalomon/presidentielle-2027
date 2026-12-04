@@ -1,0 +1,15 @@
+J'ai examiné les 27 positions du thème « transports » et écrit les résultats dans `verification/faisabilite/_travail/melenchon-lfi/transports/` (`p01.jsonl` à `p04.jsonl`). La validation complète donne 27/27 positions et 0 erreur. Le validateur ne garantit pas pour autant que chaque extrait dise bien ce que la ligne en tire.
+
+Points à vérifier avant publication :
+
+- **Sources non officielles :** certaines lignes s'appuient sur la presse ou un site privé, notamment Guichet Carte Grise pour le vote du 8 octobre 2026 sur les ZFE.
+- **Extraits faibles :**
+  - Pour le permis de conduire, l'extrait RePEc n'est que le titre de l'étude.
+  - Pour le couvre-feu de Francfort, l'extrait décrit seulement l'étude. Les lignes indiquent « Pas d'évaluation trouvée ».
+  - Plusieurs extraits sur les règles de vote reprennent l'article 72 de la Constitution et ne montrent pas la position d'un acteur sur la mesure.
+- **Hôpitaux écossais :** la ligne sur le stationnement dit que certains contrats privés ont demandé un traitement particulier. La page confirme le rachat des contrats à Glasgow et Dundee, mais l'extrait cité ne porte que sur la fin du stationnement payant en 2008.
+- **Vols intérieurs et couvre-feux :** l'examen par la Commission européenne ou la procédure européenne n'a pas de catégorie propre dans les accords. Il est donc mentionné dans l'explication.
+
+TERMINÉ 27 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/melenchon-lfi/transports: 27/27 positions examinées, 0 erreur(s)

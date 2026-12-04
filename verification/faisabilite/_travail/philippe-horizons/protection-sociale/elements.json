@@ -2,20 +2,28 @@
  "unite": "philippe-horizons/protection-sociale",
  "a_examiner": [
   {
-   "ref": "protection-sociale/fraude",
-   "position": "Renforcer les contrôles contre la fraude aux arrêts maladie."
-  },
-  {
    "ref": "protection-sociale/assurance-chomage",
    "position": "Limiter l'indemnisation à 12 mois au lieu de 18, comme en Allemagne, sauf pour les seniors (moins de 50 ans visés)."
+  },
+  {
+   "ref": "protection-sociale/fraude",
+   "position": "Renforcer les contrôles contre la fraude aux arrêts maladie."
   },
   {
    "ref": "protection-sociale/garantie-emploi",
    "position": "Droit à la reconversion pour les salariés dont le métier est menacé par l'IA."
   },
   {
+   "ref": "protection-sociale/handicap-droits",
+   "position": "Garantit une solution d'accompagnement à chaque enfant et adulte handicapé, met fin aux listes d'attente en IME, exige une réponse MDPH sous 2 mois et une décision sous 3 mois, et crée 100 000 logements en habitat partagé et inclusif d'ici 2035."
+  },
+  {
+   "ref": "protection-sociale/logement-aides",
+   "position": "Crée 100 000 logements en habitat partagé et inclusif d'ici 2035, priorité aux centres-villes et centres-bourgs."
+  },
+  {
    "ref": "protection-sociale/acces-droits",
-   "position": "Aller au-delà des maisons France services en s'appuyant sur postiers et travailleurs sociaux pour faire les démarches à domicile des personnes isolées ou fragiles."
+   "position": "Apporte le service public à domicile des Français seuls, fragiles ou isolés via postiers et travailleurs sociaux, et exige de la MDPH une première réponse sous 2 mois et une décision sous 3 mois."
   },
   {
    "ref": "protection-sociale/politique-familiale",
@@ -23,7 +31,11 @@
   },
   {
    "ref": "protection-sociale/scolarite-handicap",
-   "position": "Systématiser l'intervention des professionnels du handicap à l'école et reconnaître le métier d'AESH."
+   "position": "Adopte une loi sur l'école inclusive pour la continuité avec le médico-social, systématise l'intervention des professionnels du handicap, reconnaît le métier d'AESH et met fin aux listes d'attente en IME."
+  },
+  {
+   "ref": "protection-sociale/aidants",
+   "position": "Crée une garantie nationale de 15 jours de répit par an pour les proches aidants les plus mobilisés (relais à domicile, accueil temporaire, séjour ou remplacement nuit et week-end)."
   },
   {
    "ref": "protection-sociale/minima-sociaux",
@@ -34,16 +46,28 @@
    "position": "Aligner les aides sociales versées aux étrangers sur la moyenne européenne."
   },
   {
-   "ref": "protection-sociale/contreparties-activite",
-   "position": "Diminuer de 30 % le nombre d'allocataires du RSA par un suivi individuel intensifié, l'insertion dans les métiers en tension et la lutte contre les abus."
+   "ref": "protection-sociale/accessibilite",
+   "position": "Rend accessibles les centres-villes et centres-bourgs avec les collectivités, via un plan d'action par bassin de vie (cheminements, transports, commerces, santé, services publics, logement)."
+  },
+  {
+   "ref": "protection-sociale/aah",
+   "position": "Permet le cumul intégral de l'AAH et des revenus du travail pendant un an après la reprise d'un emploi, contre 6 mois aujourd'hui."
   },
   {
    "ref": "protection-sociale/simplification-aides",
    "position": "Fusionner les aides en une allocation unique dégressive avec le revenu."
   },
   {
+   "ref": "protection-sociale/emploi-handicap",
+   "position": "Permet le cumul intégral de l'AAH et des revenus du travail pendant un an après la reprise d'un emploi, contre 6 mois aujourd'hui."
+  },
+  {
    "ref": "protection-sociale/climat",
    "position": "Climatiser massivement crèches, écoles, EHPAD et logements sociaux."
+  },
+  {
+   "ref": "protection-sociale/contreparties-activite",
+   "position": "Diminuer de 30 % le nombre d'allocataires du RSA par un suivi individuel intensifié, l'insertion dans les métiers en tension et la lutte contre les abus."
   },
   {
    "ref": "protection-sociale/suspension-comportement",

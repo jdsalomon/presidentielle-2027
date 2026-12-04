@@ -1,0 +1,25 @@
+{
+ "unite": "lisnard-nouvelle-energie/egalite-droits-libertes",
+ "a_examiner": [
+  {
+   "ref": "egalite-droits-libertes/expression-presse",
+   "position": "Envisager un délit spécifique de recel de violation du secret de l'instruction."
+  },
+  {
+   "ref": "egalite-droits-libertes/nationalite-vote",
+   "position": "Mettre fin à l'automaticité du droit du sol."
+  },
+  {
+   "ref": "egalite-droits-libertes/islamisme-cultes",
+   "position": "Interdire les Frères musulmans, expulser les prêcheurs radicaux et mener une campagne de contre-discours républicain."
+  },
+  {
+   "ref": "egalite-droits-libertes/signes-religieux",
+   "position": "Interdire le voile à l'université."
+  },
+  {
+   "ref": "egalite-droits-libertes/instruction-ecole-liberte",
+   "position": "Contrôler les écoles hors contrat."
+  }
+ ]
+}

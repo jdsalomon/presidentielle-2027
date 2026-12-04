@@ -2,36 +2,20 @@
  "unite": "melenchon-lfi/egalite-droits-libertes",
  "a_examiner": [
   {
-   "ref": "egalite-droits-libertes/laicite-principes",
-   "position": "Abroger le concordat d'Alsace-Moselle et les statuts spécifiques des Outre-mer, rétablir l'Observatoire de la laïcité, interdire aux élus et préfets d'assister aux cérémonies religieuses en fonction, statut légal du baptême civil."
-  },
-  {
    "ref": "egalite-droits-libertes/expression-presse",
    "position": "Lutter contre les procédures bâillons et empêcher que le droit de la presse soit jugé par les tribunaux de commerce, organisme indépendant contre les haines en ligne sous l'Arcom, renfort de PHAROS, libertés académiques."
   },
   {
-   "ref": "egalite-droits-libertes/nationalite-vote",
-   "position": "Droit du sol intégral rétabli sur tout le territoire, accès facilité à la nationalité, droit de vote des étrangers aux élections locales."
-  },
-  {
-   "ref": "egalite-droits-libertes/vss-justice-protection",
-   "position": "Créer un service public d'accueil et d'accompagnement avec statut de victime indépendant de la procédure pénale et soins pris en charge à 100 % ; combattre l'impunité et la correctionnalisation des viols ; former gendarmes et fonctionnaires ; soutenir les permanences associatives, rembourser les tests de soumission chimique, créer un fonds pour les enfants de victimes de féminicides, rétablir les brigades de gendarmerie rurales."
-  },
-  {
-   "ref": "egalite-droits-libertes/lois-securitaires",
-   "position": "Abroger les mesures liberticides de la loi séparatisme et le CER, évaluer les lois antiterroristes et abroger l'état d'urgence permanent, contrôle du juge judiciaire, nouvelle stratégie fondée sur le renseignement humain, libertés académiques."
+   "ref": "egalite-droits-libertes/laicite-principes",
+   "position": "Abroger le concordat d'Alsace-Moselle et les statuts spécifiques des Outre-mer, rétablir l'Observatoire de la laïcité, interdire aux élus et préfets d'assister aux cérémonies religieuses en fonction, statut légal du baptême civil."
   },
   {
    "ref": "egalite-droits-libertes/donnees-numerique",
    "position": "Constitutionnaliser le droit au chiffrement, lutter contre les fuites de données avec plus de moyens pour la CNIL, neutralité du Net, interlocuteur humain garanti, domaine public des données."
   },
   {
-   "ref": "egalite-droits-libertes/egalite-salariale",
-   "position": "Sanctions financières et pénales (amendes, refus de marchés publics) en cas d'inégalité, commission salariée de contrôle, revalorisation des métiers féminisés et de leur pénibilité, fin du quotient conjugal, égalité de recrutement dans l'ESR."
-  },
-  {
-   "ref": "egalite-droits-libertes/lgbt-droits",
-   "position": "Plan d'éradication des violences contre les personnes LGBTI avec application de l'interdiction des thérapies de conversion, financement des associations, EVARS effective, prise en compte des identités dans l'asile et suppression de la liste des pays d'origine sûrs."
+   "ref": "egalite-droits-libertes/nationalite-vote",
+   "position": "Droit du sol intégral rétabli sur tout le territoire, accès facilité à la nationalité, droit de vote des étrangers aux élections locales."
   },
   {
    "ref": "egalite-droits-libertes/ecole-laicite",
@@ -42,12 +26,24 @@
    "position": "Nouvelle version de la carte scolaire contre la ségrégation socio-scolaire."
   },
   {
-   "ref": "egalite-droits-libertes/discriminations-outils",
-   "position": "Commissariat à l'égalité avec observatoire, testing généralisé sanctionnable, CV anonymes expérimentés, sanctions financières et pénales jusqu'au refus de marchés publics, plus de moyens pour le Défenseur des droits, formations des fonctionnaires, lutte contre les discriminations dans les soins et recrutements diversifiés."
+   "ref": "egalite-droits-libertes/vss-justice-protection",
+   "position": "Créer un service public d'accueil et d'accompagnement avec statut de victime indépendant de la procédure pénale et soins pris en charge à 100 % ; combattre l'impunité et la correctionnalisation des viols ; former gendarmes et fonctionnaires ; soutenir les permanences associatives, rembourser les tests de soumission chimique, créer un fonds pour les enfants de victimes de féminicides, rétablir les brigades de gendarmerie rurales."
   },
   {
-   "ref": "egalite-droits-libertes/islamisme-cultes",
-   "position": "Combattre tous les communautarismes et l'usage politique des religions, rétablir et renforcer la Miviludes."
+   "ref": "egalite-droits-libertes/egalite-salariale",
+   "position": "Sanctions financières et pénales (amendes, refus de marchés publics) en cas d'inégalité, commission salariée de contrôle, revalorisation des métiers féminisés et de leur pénibilité, fin du quotient conjugal, égalité de recrutement dans l'ESR."
+  },
+  {
+   "ref": "egalite-droits-libertes/lois-securitaires",
+   "position": "Abroger les mesures liberticides de la loi séparatisme et le CER, évaluer les lois antiterroristes et abroger l'état d'urgence permanent, contrôle du juge judiciaire, nouvelle stratégie fondée sur le renseignement humain, libertés académiques."
+  },
+  {
+   "ref": "egalite-droits-libertes/lgbt-droits",
+   "position": "Plan d'éradication des violences contre les personnes LGBTI avec application de l'interdiction des thérapies de conversion, financement des associations, EVARS effective, prise en compte des identités dans l'asile et suppression de la liste des pays d'origine sûrs."
+  },
+  {
+   "ref": "egalite-droits-libertes/racisme-plans-sanctions",
+   "position": "Plan d'action contre islamophobie, antisémitisme et racisme doté d'un milliard d'euros, organisme indépendant sous l'égide de l'Arcom contre les haines en ligne, reconnaissance du traumatisme raciste, renfort de PHAROS."
   },
   {
    "ref": "egalite-droits-libertes/associations",
@@ -58,8 +54,24 @@
    "position": "Abroger les dernières lois asile-immigration et la circulaire Retailleau, supprimer la liste des pays d'origine sûrs, abolir la rétention des mineurs et familles, égalité devant la justice, fin de la chasse aux migrants dans l'accès aux droits."
   },
   {
+   "ref": "egalite-droits-libertes/vss-plan-budget",
+   "position": "Plan d'urgence contre les VSS portant le budget à 3 milliards d'euros, montant demandé par les associations, avec adoption d'une loi de lutte contre les VSS."
+  },
+  {
+   "ref": "egalite-droits-libertes/discriminations-outils",
+   "position": "Commissariat à l'égalité avec observatoire, testing généralisé sanctionnable, CV anonymes expérimentés, sanctions financières et pénales jusqu'au refus de marchés publics, plus de moyens pour le Défenseur des droits, formations des fonctionnaires, lutte contre les discriminations dans les soins et recrutements diversifiés."
+  },
+  {
+   "ref": "egalite-droits-libertes/islamisme-cultes",
+   "position": "Combattre tous les communautarismes et l'usage politique des religions, rétablir et renforcer la Miviludes."
+  },
+  {
    "ref": "egalite-droits-libertes/constitution-egalite",
    "position": "Constitutionnaliser la non-marchandisation du corps et le droit de disposer de soi, et la Convention internationale des droits de l'enfant avec un Code de l'enfance."
+  },
+  {
+   "ref": "egalite-droits-libertes/international-droits",
+   "position": "Clause de l'Européenne la plus favorisée et droit à l'avortement partout dans l'UE par les nouveaux traités."
   },
   {
    "ref": "egalite-droits-libertes/pma-filiation-gpa",
@@ -68,18 +80,6 @@
   {
    "ref": "egalite-droits-libertes/prostitution",
    "position": "Abolir la prostitution et renforcer sans condition l'accompagnement social, sanitaire, juridique et professionnel des personnes concernées."
-  },
-  {
-   "ref": "egalite-droits-libertes/racisme-plans-sanctions",
-   "position": "Plan d'action contre islamophobie, antisémitisme et racisme doté d'un milliard d'euros, organisme indépendant sous l'égide de l'Arcom contre les haines en ligne, reconnaissance du traumatisme raciste, renfort de PHAROS."
-  },
-  {
-   "ref": "egalite-droits-libertes/international-droits",
-   "position": "Clause de l'Européenne la plus favorisée et droit à l'avortement partout dans l'UE par les nouveaux traités."
-  },
-  {
-   "ref": "egalite-droits-libertes/vss-plan-budget",
-   "position": "Plan d'urgence contre les VSS portant le budget à 3 milliards d'euros, montant demandé par les associations, avec adoption d'une loi de lutte contre les VSS."
   },
   {
    "ref": "egalite-droits-libertes/conges-famille",
@@ -106,16 +106,20 @@
    "position": "Interdire la reconnaissance faciale et la technopolice biométrique dans l'espace public, ainsi que certains usages de l'IA (identification biométrique, police prédictive)."
   },
   {
+   "ref": "egalite-droits-libertes/justice-garanties",
+   "position": "Abroger les amendes forfaitaires délictuelles et abolir les procédures d'exception pour garantir l'égalité de traitement des étrangers."
+  },
+  {
+   "ref": "egalite-droits-libertes/parite",
+   "position": "Imposer la parité dans les institutions politiques et économiques, administrations, syndicats et associations, y compris les exécutifs municipaux et communautaires (binôme maire-premier adjoint), et une budgétisation sensible au genre."
+  },
+  {
    "ref": "egalite-droits-libertes/ivg-contraception",
    "position": "Accès effectif à l'IVG près du domicile (consultations itinérantes), choix de la méthode, suppression de la double clause de conscience, financement des CPEF et du Planning familial, droit à l'IVG et à la contraception dans la Charte européenne."
   },
   {
    "ref": "egalite-droits-libertes/trans-intersexes",
    "position": "Changement de sexe à l'état civil libre et gratuit devant un officier d'état civil (mineurs avec accord d'un parent), soins de transition remboursés à 100 % sans ALD, interdiction des interventions non consenties sur enfants intersexes, formation des soignants, PMA accessible aux personnes trans."
-  },
-  {
-   "ref": "egalite-droits-libertes/justice-garanties",
-   "position": "Abroger les amendes forfaitaires délictuelles et abolir les procédures d'exception pour garantir l'égalité de traitement des étrangers."
   },
   {
    "ref": "egalite-droits-libertes/libertes-medicales",
@@ -138,24 +142,24 @@
    "position": "Port du RIO obligatoire en manifestation, commission « Vérité et Justice » sur les violences policières mortelles ou mutilantes, plan contre les dérives racistes dans la police."
   },
   {
+   "ref": "egalite-droits-libertes/ia-biais",
+   "position": "Obliger les fournisseurs d'IA à détecter et corriger les biais, règles sur les données d'entraînement, interdiction de la notation des allocataires et de certains usages (identification biométrique, police prédictive)."
+  },
+  {
    "ref": "egalite-droits-libertes/memoire-histoire",
    "position": "Jour férié le 4 février pour les victimes de l'esclavage, reconnaissance du 17 octobre 1961 comme crime d'État, commémoration du génocide des Roms le 2 août, commission d'enquête sur Thiaroye, ouverture des archives, enseignement renforcé de l'histoire coloniale."
+  },
+  {
+   "ref": "egalite-droits-libertes/droits-enfants",
+   "position": "Constitutionnaliser la CIDE et créer un Code de l'enfance, combattre les logiques « no kids », mettre fin à l'enfermement et à l'expulsion des enfants étrangers."
   },
   {
    "ref": "egalite-droits-libertes/sport-culture-egalite",
    "position": "Lutte contre discriminations et violences dans les arts et la culture, développement du sport féminin avec parité de retransmission, plan de formation contre les violences sexistes, racistes et LGBTIphobes dans le sport, refus des tests de féminité."
   },
   {
-   "ref": "egalite-droits-libertes/parite",
-   "position": "Imposer la parité dans les institutions politiques et économiques, administrations, syndicats et associations, y compris les exécutifs municipaux et communautaires (binôme maire-premier adjoint), et une budgétisation sensible au genre."
-  },
-  {
    "ref": "egalite-droits-libertes/securite-lieux-culte",
    "position": "Renforcer si nécessaire la protection policière des lieux cultuels et culturels face aux attaques contre mosquées et synagogues."
-  },
-  {
-   "ref": "egalite-droits-libertes/ia-biais",
-   "position": "Obliger les fournisseurs d'IA à détecter et corriger les biais, règles sur les données d'entraînement, interdiction de la notation des allocataires et de certains usages (identification biométrique, police prédictive)."
   },
   {
    "ref": "egalite-droits-libertes/amnistie",
@@ -164,10 +168,6 @@
   {
    "ref": "egalite-droits-libertes/fin-de-vie",
    "position": "Inscrire dans la Constitution le droit de mourir dans la dignité, y compris avec assistance, et l'accès garanti aux soins palliatifs."
-  },
-  {
-   "ref": "egalite-droits-libertes/droits-enfants",
-   "position": "Constitutionnaliser la CIDE et créer un Code de l'enfance, combattre les logiques « no kids », mettre fin à l'enfermement et à l'expulsion des enfants étrangers."
   },
   {
    "ref": "egalite-droits-libertes/funeraire",

@@ -1,0 +1,113 @@
+{
+ "unite": "glucksmann-place-publique-ps/institutions-democratie",
+ "a_examiner": [
+  {
+   "ref": "institutions-democratie/ric",
+   "position": "Instaure un droit d'initiative citoyenne déclenchant des séquences démocratiques avec référendums locaux et nationaux."
+  },
+  {
+   "ref": "institutions-democratie/participation",
+   "position": "Crée une Assemblée citoyenne du futur tirée au sort, généralise les conventions citoyennes (constituante, climat régional, drogues, École) et les assemblées locales."
+  },
+  {
+   "ref": "institutions-democratie/constitution-droits",
+   "position": "Déclare l'état d'urgence écologique et l'inscrit dans la Constitution : la France devient une République écologique."
+  },
+  {
+   "ref": "institutions-democratie/reforme-ue",
+   "position": "Grand traité de refondation institutionnelle d'ici 2030 : majorité qualifiée au Conseil européen, initiative législative du Parlement européen, Initiatives Citoyennes facilitées ; nouveau contrat de souveraineté clarifiant les compétences."
+  },
+  {
+   "ref": "institutions-democratie/pouvoirs-parlement",
+   "position": "Renforce le contrôle du gouvernement (décrets d'application, évaluation du budget, droit d'enquête) et l'initiative et l'amendement (fin de l'article 40)."
+  },
+  {
+   "ref": "institutions-democratie/probite",
+   "position": "Agit contre le pantouflage, renforce transparence et moyens des organismes anticorruption, crée un observatoire de l'intégrité publique."
+  },
+  {
+   "ref": "institutions-democratie/competences-locales",
+   "position": "Nouvelle loi de décentralisation et de clarification des compétences après concertation, loi pluriannuelle des finances locales, pouvoir d'imposition renforcé, « pacte girondin »."
+  },
+  {
+   "ref": "institutions-democratie/social-entreprise",
+   "position": "Crée un Haut Conseil du Pilotage des Retraites où les partenaires sociaux sont majoritaires."
+  },
+  {
+   "ref": "institutions-democratie/constituante",
+   "position": "Lance une grande convention citoyenne qui jettera les bases d'une assemblée constituante pour changer la Constitution."
+  },
+  {
+   "ref": "institutions-democratie/executif-parlement",
+   "position": "Investiture du Premier ministre par vote de confiance de l'Assemblée et motion de censure constructive, ce qui met fin au 49.3."
+  },
+  {
+   "ref": "institutions-democratie/scrutin-legislatives",
+   "position": "Instaure immédiatement la proportionnelle, de préférence par circonscriptions régionales avec fléchage départemental."
+  },
+  {
+   "ref": "institutions-democratie/statut-elus",
+   "position": "Adapte les institutions aux élus en situation de handicap et intègre les personnes concernées à l'élaboration des politiques."
+  },
+  {
+   "ref": "institutions-democratie/communes-epci",
+   "position": "Élit les conseils communautaires au suffrage universel direct par scrutin de liste paritaire."
+  },
+  {
+   "ref": "institutions-democratie/outre-mer-corse",
+   "position": "En Nouvelle-Calédonie, renoue avec l'esprit des accords de Nouméa, un dialogue respectueux et une co-construction politique."
+  },
+  {
+   "ref": "institutions-democratie/modalites-scrutin",
+   "position": "Rend accessibles tous les processus démocratiques (bureaux de vote, sites, documents électoraux)."
+  },
+  {
+   "ref": "institutions-democratie/lobbying",
+   "position": "Crée un observatoire de l'intégrité publique pour garantir la transparence et prévenir la capture privée de la décision publique."
+  },
+  {
+   "ref": "institutions-democratie/financement-politique",
+   "position": "Crée un « bon pour la démocratie » : chaque citoyen flèche une part du financement public vers le parti de son choix lors de sa déclaration d'impôts."
+  },
+  {
+   "ref": "institutions-democratie/pantouflage",
+   "position": "Agit contre le pantouflage et renforce la transparence."
+  },
+  {
+   "ref": "institutions-democratie/conseil-constitutionnel",
+   "position": "Réforme le Conseil pour renforcer son impartialité et ses moyens."
+  },
+  {
+   "ref": "institutions-democratie/defenseurs",
+   "position": "Renforce pouvoirs, moyens et indépendance du Défenseur des droits : injonctions contraignantes, accès aux données sensibles, sanctions sur le modèle de la CNIL."
+  },
+  {
+   "ref": "institutions-democratie/vote-etrangers",
+   "position": "Ouvre le droit de vote aux étrangers extra-communautaires aux élections locales."
+  },
+  {
+   "ref": "institutions-democratie/ecole-universite",
+   "position": "Refonde la démocratie scolaire avec un Acte III de la Vie Lycéenne et Collégienne et lance une convention citoyenne pour l'École."
+  },
+  {
+   "ref": "institutions-democratie/gouvernance-ecologique",
+   "position": "Transforme les comités de bassin en véritables « Parlements de l'eau »."
+  },
+  {
+   "ref": "institutions-democratie/vote-16-ans",
+   "position": "Ouvre le droit de vote à 16 ans."
+  },
+  {
+   "ref": "institutions-democratie/parite",
+   "position": "Élit les conseils communautaires au suffrage universel direct par scrutin de liste paritaire."
+  },
+  {
+   "ref": "institutions-democratie/article-16",
+   "position": "Supprime l'article 16 de la Constitution."
+  },
+  {
+   "ref": "institutions-democratie/inscription-listes",
+   "position": "Généralise l'inscription automatique sur les listes électorales."
+  }
+ ]
+}

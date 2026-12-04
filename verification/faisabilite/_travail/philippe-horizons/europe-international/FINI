@@ -1,0 +1,32 @@
+Les 16 positions sont examinées et la validation complète passe avec 0 erreur. Les lignes sont dans `verification/faisabilite/_travail/philippe-horizons/europe-international/` (`p01.jsonl` et `p02.jsonl`).
+
+| Position | Juridique | Politique |
+|---|---|---|
+| Protection commerciale | sous conditions (droit européen) | autres acteurs |
+| Numérique et IA | sous conditions (droit européen) | autres acteurs |
+| Asile | **bloqué en l'état** (suspension de l'asile) | autres acteurs |
+| Politique industrielle | sous conditions (droit européen) | autres acteurs |
+| Défense européenne | sous conditions (aucun texte pour un simple engagement) | autres acteurs |
+| Surtransposition | sous conditions (loi) | autres acteurs |
+| Énergie | possible | autres acteurs |
+| Pays d'origine | sous conditions (traité) | autres acteurs |
+| OTAN | sous conditions (traité) | **opposition déclarée** |
+| Préférence européenne | sous conditions (droit européen) | autres acteurs |
+| Soutien à l'Ukraine | possible (loi) | majorité suffit |
+| Criminalité (liste noire) | sous conditions (droit européen) | autres acteurs |
+| Paix en Ukraine | sous conditions (traité) | **opposition déclarée** |
+| Outre-mer | sous conditions (aucun texte nouveau) | autres acteurs |
+| Élargissement | sous conditions (traité) | autres acteurs |
+| Ingérences | sans objet | sans objet |
+
+**À vérifier à la relecture**
+- **Pages non ouvertes :** plusieurs pages officielles ont refusé l'accès (surtout `consilium.europa.eu`) ou sont revenues vides ou illisibles (EUR-Lex, certains PDF). Une partie des points repose donc sur la presse, des cabinets d'avocats ou des centres de recherche.
+- **Extraits :** l'outil de lecture des pages résume et tronque. Les extraits recopiés méritent un contrôle par sondage avant publication.
+- **Sources reprises :** quelques sources ou formulations viennent du fichier déjà fait pour un autre candidat (Attal), et je ne les ai pas toutes rouvertes. C'est notamment le cas de la décision sur l'élargissement de la notion d'origine et de certains textes des traités.
+- **Asile :** le verdict « bloqué » s'appuie sur l'article 18 de la Charte et l'article 78 du traité sur le fonctionnement de l'UE. Que le règlement de crise de 2024 interdise de refuser l'enregistrement des demandes ne vient que d'un article de presse.
+- **OTAN :** l'opposition américaine est datée de juillet 2026. En novembre, selon Zelensky, des négociateurs américains ont de nouveau évoqué l'adhésion, liée à un retrait du Donbass. La ligne le signale, mais ce verdict peut vite changer.
+- **Chiffre calculé :** les « environ 0,6 % du PIB » en équipements de défense sont mon calcul à partir des chiffres de l'Agence européenne de défense. Ils couvrent toutes les origines, pas seulement le matériel européen.
+
+TERMINÉ 16 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/philippe-horizons/europe-international: 16/16 positions examinées, 0 erreur(s)

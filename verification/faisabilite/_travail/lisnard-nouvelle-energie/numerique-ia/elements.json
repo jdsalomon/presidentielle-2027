@@ -1,0 +1,65 @@
+{
+ "unite": "lisnard-nouvelle-energie/numerique-ia",
+ "a_examiner": [
+  {
+   "ref": "numerique-ia/ia-regulation",
+   "position": "Met en place un cadre réglementaire souple pour les innovations médicales (IA, robotique), avec procédures accélérées et évaluation a posteriori."
+  },
+  {
+   "ref": "numerique-ia/industrie-numerique",
+   "position": "Met en place des clusters et filières d'avenir autour des pépites françaises (robotique, cybersécurité, IA, data sciences)."
+  },
+  {
+   "ref": "numerique-ia/surveillance",
+   "position": "Modernise les outils policiers (vidéoprotection, radios numériques, IA de prévention) et réduit la bureaucratie."
+  },
+  {
+   "ref": "numerique-ia/dematerialisation",
+   "position": "Instaure le « Dites-le nous une fois » opposable, un coffre-fort numérique, la transmission dématérialisée unique et une mise à jour des fichiers sous 48 heures."
+  },
+  {
+   "ref": "numerique-ia/ia-services-publics",
+   "position": "Utilise l'IA pour gérer la complexité normative et crée un guichet de secours IA triant les dossiers urgents."
+  },
+  {
+   "ref": "numerique-ia/souverainete-cloud",
+   "position": "Protège les données de santé par un cadre souverain d'hébergement, de cybersécurité et de gouvernance."
+  },
+  {
+   "ref": "numerique-ia/acces-internet",
+   "position": "Lance un plan d'investissement dans les infrastructures routières, ferroviaires et le déploiement du FTTH ou de l'internet par satellite contre l'enclavement."
+  },
+  {
+   "ref": "numerique-ia/sante-numerique",
+   "position": "Généralise télémédecine, DMP obligatoire et prescription électronique, carte Vitale biométrique, contrôle IA, certificats numériques et cadre souple pour les innovations médicales."
+  },
+  {
+   "ref": "numerique-ia/criminalite-en-ligne",
+   "position": "Infiltre numériquement les réseaux sociaux de narcotrafic et renforce la coopération internationale."
+  },
+  {
+   "ref": "numerique-ia/open-data",
+   "position": "Rend accessibles en ligne les statistiques d'activité et de résultats par tribunal."
+  },
+  {
+   "ref": "numerique-ia/europe-numerique",
+   "position": "Renforce la coopération européenne de projets à l'initiative des États volontaires (spatial, data, énergie, technologies de rupture)."
+  },
+  {
+   "ref": "numerique-ia/gouvernance-etat",
+   "position": "Passe d'un système nerveux de l'État basé sur la norme à un système basé sur la donnée, avec acteurs privés et société civile."
+  },
+  {
+   "ref": "numerique-ia/prestations-algos",
+   "position": "Verse automatiquement toute prestation vérifiable sur données fiscales et sociales, sans demande annuelle (non-recours de 30 à 50 %)."
+  },
+  {
+   "ref": "numerique-ia/justice-numerique",
+   "position": "Dématérialise l'ensemble du circuit judiciaire, double les effectifs correctionnels et publie en ligne les statistiques par tribunal."
+  },
+  {
+   "ref": "numerique-ia/agriculture-numerique",
+   "position": "Soutient agriculture de précision, capteurs, robotisation et IA pour la gestion des cultures."
+  }
+ ]
+}

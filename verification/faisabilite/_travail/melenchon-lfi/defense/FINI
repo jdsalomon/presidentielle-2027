@@ -1,0 +1,19 @@
+Les 26 positions sont rédigées et la validation finale passe sans erreur. Les lignes sont dans `verification/faisabilite/_travail/melenchon-lfi/defense/`, fichiers `p01.jsonl` à `p04.jsonl`.
+
+La validation contrôle la forme des lignes, pas l'exactitude des extraits. Points à relire avant publication :
+
+- **Sources faibles :** certains faits reposent sur la presse, un blog juridique, Wikipédia (accords Artemis) ou un compte rendu de presse (rapport sur Galileo).
+- **Extraits courts :** quelques extraits sont de simples titres ou des fragments qui étayent peu l'affirmation, notamment sur l'OTAN (presse) et l'Accord sur la Lune.
+- **Extraits lus par un outil intermédiaire :** les pages ont été lues par un outil qui résume et peut reformuler. Les extraits sont donc à comparer aux pages d'origine.
+- **Points juridiques non vérifiés sur texte**, signalés dans les lignes concernées :
+  - la compatibilité d'un service civil obligatoire avec l'article 4 de la Convention européenne des droits de l'homme ;
+  - les règles européennes sur les chantiers navals, les aides d'État et les biens à double usage ;
+  - la dénonciation d'un traité sans vote du Parlement.
+- **Références non relues sur la source :** la loi n° 2015-917 sur le service militaire volontaire vient d'un résultat de recherche. Les articles L. 2335-2 et L. 2335-4 du code de la défense sont cités d'après un texte parlementaire de 2011, pas la version en vigueur.
+- **Actualité à revérifier :**
+  - La loi sur les victimes des essais nucléaires vient d'être adoptée et n'est pas encore promulguée. Les sources donnent le 1er ou le 2 décembre 2026.
+  - L'embargo de l'ONU sur le Darfour expire le 11 décembre 2026.
+
+TERMINÉ 26 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/melenchon-lfi/defense: 26/26 positions examinées, 0 erreur(s)

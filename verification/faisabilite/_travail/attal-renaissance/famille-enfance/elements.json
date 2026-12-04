@@ -2,28 +2,28 @@
  "unite": "attal-renaissance/famille-enfance",
  "a_examiner": [
   {
-   "ref": "famille-enfance/ecole-scolarite",
-   "position": "Adapte les rythmes de l'école au rythme des jeunes et se soucie de la santé mentale de chacun."
-  },
-  {
    "ref": "famille-enfance/petite-enfance",
    "position": "Crée un livret d'épargne garde d'enfant sur le modèle du livret A pour financer des places en crèche (3 milliards d'euros). Forme 200 000 professionnels de la petite enfance d'ici 2030."
   },
   {
+   "ref": "famille-enfance/ecole-scolarite",
+   "position": "Adapter les rythmes de l'école au rythme des jeunes et à leur santé mentale, avec une concertation sur le temps scolaire : fondamentaux le matin, sport et culture dès 15 heures."
+  },
+  {
    "ref": "famille-enfance/justice-mineurs",
-   "position": "Instaure la comparution immédiate pour les mineurs récidivistes, quitte à faire évoluer la Constitution. Impose le traitement des procédures en moins de trois mois et développe TIG et sanctions éducatives."
+   "position": "Comparution immédiate des mineurs récidivistes, traitement en moins de trois mois, TIG et sanctions éducatives, atténuation de l'excuse de minorité pour les actes les plus graves et récidives ; prêt à modifier la Constitution si nécessaire."
+  },
+  {
+   "ref": "famille-enfance/loisirs-vacances-sport-culture",
+   "position": "Concertation sur une révolution du temps scolaire : fondamentaux le matin et début d'après-midi, sport, culture, arts plastiques et musique à partir de 15 heures."
   },
   {
    "ref": "famille-enfance/numerique-enfants",
-   "position": "Interdit les réseaux sociaux aux moins de 15 ans."
+   "position": "Interdire les réseaux sociaux aux moins de 15 ans, par référendum après la censure du Conseil constitutionnel, avec vérification d'âge par des opérateurs tiers sécurisés sans accès de l'État ni des plateformes aux données d'identité."
   },
   {
    "ref": "famille-enfance/fiscalite-familles",
    "position": "Sort les pensions alimentaires reçues pour les enfants du revenu imposable du parent qui en a la charge, ce qui abaisse le revenu fiscal de référence."
-  },
-  {
-   "ref": "famille-enfance/transmission-patrimoine",
-   "position": "Permet aux grands-parents de transmettre à leurs petits-enfants comme à leurs enfants. Ouvre à chaque naissance un plan d'épargne retraite de 1 000 €, abondable jusqu'aux 18 ans de l'enfant avec avantage fiscal."
   },
   {
    "ref": "famille-enfance/pedocriminalite-penal",
@@ -34,8 +34,12 @@
    "position": "Rend l'attestation d'honorabilité obligatoire pour tous les employeurs publics et privés au contact de mineurs, avant l'embauche, et permet aux parents de l'exiger pour une baby-sitter."
   },
   {
+   "ref": "famille-enfance/transmission-patrimoine",
+   "position": "Permet aux grands-parents de transmettre à leurs petits-enfants comme à leurs enfants. Ouvre à chaque naissance un plan d'épargne retraite de 1 000 €, abondable jusqu'aux 18 ans de l'enfant avec avantage fiscal."
+  },
+  {
    "ref": "famille-enfance/responsabilite-parents",
-   "position": "Fait assumer aux parents les dégradations commises par leurs enfants, y compris le parent qui n'a pas la garde."
+   "position": "Faire assumer aux parents les dégradations commises par leurs enfants, y compris le parent sans la garde, et tenir les deux parents responsables en faisant évoluer le cadre constitutionnel."
   },
   {
    "ref": "famille-enfance/conciliation-aidants-deuil",
