@@ -1,6 +1,7 @@
 """Faisabilité juridique et politique des positions des candidats, et précédents à l'étranger, dans l'ordre de priorité.
 
-Pour chaque unité (un candidat x un thème de verification/priorites/file.csv), les positions du candidat sur les sujets
+Pour chaque unité (un candidat x un thème : la file de verification/priorites/file.csv, complétée des couples qui ont
+des positions dans la comparaison sans élément à vérifier, voir file_faisabilite), les positions du candidat sur les sujets
 du thème (comparaison/<thème>.jsonl) sont examinées par un agent `claude -p` avec recherche web, selon
 verification/faisabilite/CONSIGNES.md : quel texte faut-il adopter et qu'est-ce qui bloque en droit, qui doit dire oui,
 quels pays l'ont fait et avec quel résultat. Lignes dans verification/faisabilite/_travail/<candidat>/<thème>/p01.jsonl…,
@@ -139,8 +140,33 @@ LIB_P = {"majorite-suffit": "une majorité à l'Assemblée suffit", "autres-acte
 def liens(L):
     return " ; ".join(vf.lien_source(s) for s in L)
 
+def file_faisabilite():
+    """La file des faits ne contient que les couples candidat x thème qui ont des éléments à vérifier ; un candidat peut
+    avoir des positions dans la comparaison sur d'autres thèmes. On les ajoute, avec le même calcul de priorité (poids du
+    candidat x poids du thème, repris de la file), puis on retrie et on recalcule la part cumulée."""
+    file_ = [dict(u) for u in vf.file_priorite() if u["theme"] != "budget"]
+    vus = {(u["dossier"], u["theme"]) for u in file_}
+    cand = {u["dossier"]: (u["candidat"], u["bloc"], float(u["poids_candidat"])) for u in file_}
+    poids_t = {u["theme"]: float(u["poids_theme"]) for u in file_}
+    for t in poids_t:
+        for s in sujets(t):
+            for p in s["positions"]:
+                d = p["dossier"]
+                if (d, t) in vus or d not in cand:
+                    continue
+                vus.add((d, t))
+                nom, bloc, wc = cand[d]
+                file_.append({"unite": f"{d}/{t}", "candidat": nom, "bloc": bloc, "dossier": d, "theme": t,
+                              "poids_candidat": wc, "poids_theme": poids_t[t], "priorite": round(wc * poids_t[t], 1)})
+    file_.sort(key=lambda u: (-float(u["priorite"]), u["unite"]))
+    total, cumul = sum(float(u["priorite"]) for u in file_), 0.0
+    for u in file_:
+        cumul += float(u["priorite"])
+        u["part_cumulee_pct"] = round(100 * cumul / total, 1)
+    return file_
+
 def unites_faites():
-    file_ = [u for u in vf.file_priorite() if u["theme"] != "budget"]
+    file_ = file_faisabilite()
     return file_, [u for u in file_ if os.path.exists(os.path.join(T, u["dossier"], u["theme"], "FINI"))]
 
 def rendre():
@@ -214,7 +240,7 @@ if __name__ == "__main__":
     a = ap.parse_args()
     if not a.rendre:
         ag = Agents(T, "verifier_faisabilite.log", a.jobs, a.modele)
-        file_ = [u for u in vf.file_priorite() if u["theme"] != "budget"]
+        file_ = file_faisabilite()
         liste = ([u for u in file_ if u["unite"] in a.unites] if a.unites else
                  [u for u in file_ if float(u["part_cumulee_pct"]) <= a.part])
         liste = [u for u in liste if positions(u)]

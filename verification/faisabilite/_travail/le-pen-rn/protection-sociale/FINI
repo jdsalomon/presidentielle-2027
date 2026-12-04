@@ -1,0 +1,25 @@
+Les 11 positions sont examinées et le validateur ne signale aucune erreur. Les résultats sont dans `p01.jsonl` (8 positions) et `p02.jsonl` (3 positions), sous `verification/faisabilite/_travail/le-pen-rn/protection-sociale/`.
+
+| Position | Verdict juridique | Verdict politique |
+|---|---|---|
+| Taxe OCAM et complémentaire des hospitaliers | possible | majorité suffit |
+| Annulation de la réforme chômage de 2024 | sans objet | sans objet |
+| Fraude | sous conditions | majorité suffit |
+| Financement de la Sécu | possible | majorité suffit |
+| Prestations familiales réservées | bloqué en l'état | autres acteurs |
+| Proches aidants | sans objet | sans objet |
+| RSA après cinq ans d'activité (deux positions) | bloqué en l'état | autres acteurs |
+| Étrangers (prestations et renvois) | bloqué en l'état | autres acteurs |
+| Indexation | possible | majorité suffit |
+| Suspension des allocations | incertain | majorité suffit |
+
+**À savoir avant publication**
+- **Positions dépassées :** la réforme chômage de juillet 2024 a été suspendue avant la parution de son décret, donc il n'y a rien à annuler. La complémentaire des hospitaliers « dès 2026 » n'est plus tenable.
+- **Budget 2027 en cours :** il n'est pas voté. La nouvelle lecture à l'Assemblée est annoncée pour le 7 décembre. Les lignes sur la taxe OCAM, les pensions et le délai d'un an pour les étrangers seront à revoir ensuite.
+- **Sources de presse ou privées :** plusieurs votes de 2026 reposent sur la presse ou des sites privés (Legiwatch, Selectra, Echos Plus, Public Sénat), pas sur les comptes rendus officiels.
+- **Extraits à recontrôler :** l'outil de lecture résume ou tronque souvent les pages. Certains extraits sont repris de lignes déjà présentes dans le projet, sans réouverture de la page, notamment la page « la loi en clair » du Sénat et la citation de la décision 89-269 DC. Quelques autres sont très courts ou se limitent à un titre, comme le communiqué de la Cour de justice sur l'Italie.
+- **Points non vérifiés :** les montants du programme (3,5 Md€, 6,1 Md€, 1,11 Md€, etc.) n'ont pas été contrôlés. Les règles européennes de vote pour modifier les directives ne l'ont pas été non plus.
+
+TERMINÉ 11 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/le-pen-rn/protection-sociale: 11/11 positions examinées, 0 erreur(s)

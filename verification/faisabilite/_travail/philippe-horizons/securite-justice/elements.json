@@ -2,16 +2,16 @@
  "unite": "philippe-horizons/securite-justice",
  "a_examiner": [
   {
-   "ref": "securite-justice/pol-effectifs",
-   "position": "Renforcer la coordination police-gendarmerie-justice, alléger le formalisme procédural et faire communiquer les systèmes d'information."
+   "ref": "securite-justice/protection-enfance",
+   "position": "Imprescriptibilité, « droit de savoir » des parents sur le modèle de la loi de Sarah, mesure d'éloignement immédiate dès une plainte, responsabilité pénale des plateformes."
   },
   {
    "ref": "securite-justice/justice-moyens",
    "position": "Déployer massivement l'intelligence artificielle pour accélérer l'instruction des dossiers."
   },
   {
-   "ref": "securite-justice/protection-enfance",
-   "position": "Imprescriptibilité, « droit de savoir » des parents sur le modèle de la loi de Sarah, mesure d'éloignement immédiate dès une plainte, responsabilité pénale des plateformes."
+   "ref": "securite-justice/pol-effectifs",
+   "position": "Renforcer la coordination police-gendarmerie-justice, alléger le formalisme procédural et faire communiquer les systèmes d'information."
   },
   {
    "ref": "securite-justice/etrangers-delinquants",
@@ -30,28 +30,24 @@
    "position": "Abroger la loi Taubira pour permettre des instructions individuelles écrites, interdire le syndicalisme des magistrats, saisine directe du CSM, pouvoir disciplinaire des chefs de juridiction."
   },
   {
-   "ref": "securite-justice/justice-mineurs",
-   "position": "Lever l'excuse de minorité et créer la comparution immédiate pour les faits liés au narcotrafic, ouvrir des établissements de réinsertion et de soin."
-  },
-  {
    "ref": "securite-justice/procedure-penale",
    "position": "Comité de simplification chargé de refondre le code de procédure pénale en 100 jours."
+  },
+  {
+   "ref": "securite-justice/narco-enquetes",
+   "position": "Mobilise la DGSI contre les narcotrafiquants, crée un service de renseignement économique et financier à Bercy, une « fiche S financière » et la saisie des biens et avoirs. Il publie une liste noire européenne des pays non coopératifs, crible les fonctions sensibles contre la corruption, aligne l'exécution des peines des grands narcotrafiquants sur celle des terroristes et lutte contre le narcotrafic en outre-mer."
+  },
+  {
+   "ref": "securite-justice/justice-mineurs",
+   "position": "Lever l'excuse de minorité et créer la comparution immédiate pour les faits liés au narcotrafic, ouvrir des établissements de réinsertion et de soin."
   },
   {
    "ref": "securite-justice/securite-civile-resilience",
    "position": "Créer des réserves communales de citoyens volontaires, journée nationale d'alerte annuelle, former tous les Français aux premiers secours."
   },
   {
-   "ref": "securite-justice/narco-enquetes",
-   "position": "Créer une « fiche S financière » pour saisir biens et avoirs, service de renseignement économique à Bercy, mobiliser la DGSI, liste noire européenne de pays non coopératifs, criblage anticorruption des fonctions sensibles, exécution des peines alignée sur les terroristes."
-  },
-  {
    "ref": "securite-justice/amenagements-peines",
    "position": "Supprimer le JAP et confier le suivi de la peine à l'administration pénitentiaire."
-  },
-  {
-   "ref": "securite-justice/drogues-politique",
-   "position": "Amende proportionnelle au revenu pour les consommateurs, opérations « place nette » en boîtes et festivals, signalement à l'employeur des agents publics poursuivis."
   },
   {
    "ref": "securite-justice/places-prison",
@@ -62,12 +58,20 @@
    "position": "Recréer les juges de paix pour une justice civile plus rapide et plus proche."
   },
   {
-   "ref": "securite-justice/fraude",
-   "position": "Créer un grand service de renseignement économique et financier à Bercy."
-  },
-  {
    "ref": "securite-justice/pol-municipales",
    "position": "Donner plus de pouvoirs aux policiers municipaux et aux maires, avec amendes rapides, TIG et suspension d'aide sociale contre les incivilités."
+  },
+  {
+   "ref": "securite-justice/drogues-politique",
+   "position": "Amende proportionnelle au revenu pour les consommateurs, opérations « place nette » en boîtes et festivals, signalement à l'employeur des agents publics poursuivis."
+  },
+  {
+   "ref": "securite-justice/magistrats-formation",
+   "position": "Réformer recrutement et formation en ouvrant la profession à ceux qui ont exercé d'autres métiers du droit, comme les avocats."
+  },
+  {
+   "ref": "securite-justice/fraude",
+   "position": "Créer un grand service de renseignement économique et financier à Bercy."
   },
   {
    "ref": "securite-justice/squat-expulsions",
@@ -86,10 +90,6 @@
    "position": "Vidéoprotection avec IA contre casseurs et criminels, et reconnaissance faciale ciblée et strictement encadrée."
   },
   {
-   "ref": "securite-justice/magistrats-formation",
-   "position": "Réformer recrutement et formation en ouvrant la profession à ceux qui ont exercé d'autres métiers du droit, comme les avocats."
-  },
-  {
    "ref": "securite-justice/prostitution",
    "position": "S'attaquer au proxénétisme en ligne en faisant fermer les sites qui le laissent prospérer."
   },
@@ -98,16 +98,16 @@
    "position": "Construire en France le Canadair français, nos propres bombardiers d'eau."
   },
   {
-   "ref": "securite-justice/maintien-ordre",
-   "position": "Appliquer aux casseurs les mesures de prévention antiterroristes : fichier dédié, visites domiciliaires, mesures individuelles de contrôle, assignation à résidence."
-  },
-  {
    "ref": "securite-justice/passeurs",
    "position": "Sanctionner les passeurs à l'échelle européenne : gel des avoirs, interdiction du territoire, réseaux frappés."
   },
   {
+   "ref": "securite-justice/maintien-ordre",
+   "position": "Appliquer aux casseurs les mesures de prévention antiterroristes : fichier dédié, visites domiciliaires, mesures individuelles de contrôle, assignation à résidence."
+  },
+  {
    "ref": "securite-justice/narco-exception",
-   "position": "Instaurer un « état d'urgence narco » limité dans le temps et l'espace : interpellations de nuit, assignation à résidence, gardes à vue étendues, reconnaissance faciale ciblée, sous contrôle du juge."
+   "position": "Instaure un « état d'urgence narco » limité dans le temps et l'espace : interpellations de nuit à domicile, assignation à résidence, gardes à vue étendues, reconnaissance faciale ciblée, sous contrôle du juge. Il prévoit aussi une action contre le narcotrafic en outre-mer."
   }
  ]
 }

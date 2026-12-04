@@ -2,32 +2,36 @@
  "unite": "melenchon-lfi/sante",
  "a_examiner": [
   {
-   "ref": "sante/couverture-remboursement",
-   "position": "« 100 % Sécu » en intégrant les complémentaires à la Sécurité sociale (près de 10 Md€ de frais de gestion économisés), zéro reste à charge sans franchises, fin des dépassements d'honoraires et prix renégociés."
-  },
-  {
    "ref": "sante/deserts-medicaux",
    "position": "Combat les déserts médicaux par la régulation de l'installation, le recrutement de médecins publics et un maillage de centres de santé salariés et de maisons pluriprofessionnelles. Prévoit une permanence de soins obligatoire (4 à 12 h/mois en zone sous-dotée), 10 000 contrats CESP et des services itinérants."
   },
   {
-   "ref": "sante/hopital-capacites",
-   "position": "+3 Md€ pour les hôpitaux et 10 000 postes, suspension des fermetures de services et lits, réouverture progressive d'urgences, maternités et Ehpad à moins de 30 min, lits de psychiatrie, plan de rénovation du parc hospitalier."
-  },
-  {
-   "ref": "sante/prevention",
-   "position": "Service public de prévention périnatale, prescription sociale, plan VIH, plan troubles alimentaires, 4 h d'EPS hebdomadaires et formations contre l'isolement."
+   "ref": "sante/couverture-remboursement",
+   "position": "« 100 % Sécu » en intégrant les complémentaires à la Sécurité sociale (près de 10 Md€ de frais de gestion économisés), zéro reste à charge sans franchises, fin des dépassements d'honoraires et prix renégociés."
   },
   {
    "ref": "sante/sante-scolaire-jeunes",
    "position": "Renforce les personnels sociaux et de santé scolaires, trois séances annuelles d'EVARS, service de santé universitaire gratuit avec plus de psychologues, bilan de santé dans le service citoyen et rénovation du bâti scolaire."
   },
   {
+   "ref": "sante/hopital-capacites",
+   "position": "+3 Md€ pour les hôpitaux et 10 000 postes, suspension des fermetures de services et lits, réouverture progressive d'urgences, maternités et Ehpad à moins de 30 min, lits de psychiatrie, plan de rénovation du parc hospitalier."
+  },
+  {
    "ref": "sante/sante-mentale",
    "position": "Recrute psychiatres et soignants et crée 2 500 postes de psychologues en CMP, ouvre 360 lits de pédopsychiatrie, rouvre des lits publics, renforce équipes mobiles et centres de crise, rembourse la psychothérapie des moins de 26 ans et vise l'abolition de la contention."
   },
   {
+   "ref": "sante/prevention",
+   "position": "Service public de prévention périnatale, prescription sociale, plan VIH, plan troubles alimentaires, 4 h d'EPS hebdomadaires et formations contre l'isolement."
+  },
+  {
    "ref": "sante/personnels-soignants",
    "position": "Au moins 10 000 postes et +3 Md€ pour les hôpitaux, plan de recrutement (100 000 soignants), hausse de 10 % du point d'indice, titularisation des contractuels, logements accessibles, pénibilité reconnue et effectifs à 120 % de la cible."
+  },
+  {
+   "ref": "sante/dependance-ehpad",
+   "position": "Service public de la dépendance, 10 000 places par an en Ehpad publics pendant cinq ans, collectivisation des Ehpad privés lucratifs, ratio d'encadrement minimal, maintien à domicile pris en charge par la Sécu et soutien aux aidants."
   },
   {
    "ref": "sante/alimentation",
@@ -42,8 +46,12 @@
    "position": "Pôle public du médicament pour relocaliser la production (80 principes actifs en 5 ans), réserve stratégique, production publique de biomédicaments, nationalisation de filiales critiques et réquisition en cas de pandémie."
   },
   {
-   "ref": "sante/dependance-ehpad",
-   "position": "Service public de la dépendance, 10 000 places par an en Ehpad publics pendant cinq ans, collectivisation des Ehpad privés lucratifs, ratio d'encadrement minimal, maintien à domicile pris en charge par la Sécu et soutien aux aidants."
+   "ref": "sante/sante-environnement",
+   "position": "Interdit immédiatement glyphosate et néonicotinoïdes, planifie la sortie des PFAS, vise « zéro exposition » aux perturbateurs endocriniens, zones tampons pesticides, fonds d'indemnisation des victimes, plan chlordécone et doublement du budget de recherche environnement-santé-travail."
+  },
+  {
+   "ref": "sante/numerique-ia-donnees",
+   "position": "Développe une IA non marchande tournée vers la recherche et la santé, de petits modèles spécialisés sobres, des règles contre les biais discriminatoires des IA médicales et des filières de robotique en santé."
   },
   {
    "ref": "sante/pilotage-strategie",
@@ -54,20 +62,12 @@
    "position": "Rouvre progressivement urgences, maternités et Ehpad publics pour un service de santé à moins de 30 minutes de chaque Français, avec dispositifs mobiles, permanences d'accès aux soins et soins courants de proximité pérennes."
   },
   {
-   "ref": "sante/sante-environnement",
-   "position": "Interdit immédiatement glyphosate et néonicotinoïdes, planifie la sortie des PFAS, vise « zéro exposition » aux perturbateurs endocriniens, zones tampons pesticides, fonds d'indemnisation des victimes, plan chlordécone et doublement du budget de recherche environnement-santé-travail."
-  },
-  {
-   "ref": "sante/sante-travail",
-   "position": "Objectif zéro mort au travail, médecine du travail renforcée et élargie aux chômeurs, burn-out maladie professionnelle, pénibilité reconnue, 32 heures dans les métiers pénibles, seuils thermiques et traçabilité des expositions."
-  },
-  {
    "ref": "sante/formation-medecins",
    "position": "Plan de formation massif : plus de moyens pour les facultés, fin effective du numerus apertus, retour du redoublement, écoles normales de la santé, 10 000 CESP, garantie d'autonomie de 1 337 € pour les étudiants et statut d'infirmier junior."
   },
   {
-   "ref": "sante/numerique-ia-donnees",
-   "position": "Développe une IA non marchande tournée vers la recherche et la santé, de petits modèles spécialisés sobres, des règles contre les biais discriminatoires des IA médicales et des filières de robotique en santé."
+   "ref": "sante/sante-travail",
+   "position": "Objectif zéro mort au travail, médecine du travail renforcée et élargie aux chômeurs, burn-out maladie professionnelle, pénibilité reconnue, 32 heures dans les métiers pénibles, seuils thermiques et traçabilité des expositions."
   },
   {
    "ref": "sante/pandemies-crises",
@@ -90,6 +90,10 @@
    "position": "IVG à proximité (y compris itinérante), suppression de la double clause de conscience, droit à l'IVG dans la Charte européenne, renforcement du Planning familial et des CPEF, PMA élargie, protections périodiques gratuites et remboursement du traitement de la ménopause."
   },
   {
+   "ref": "sante/handicap",
+   "position": "Objectif de désinstitutionnalisation, décloisonnement de l'Éducation nationale et du médico-social et prise en charge par la Sécu de tous les dispositifs médicaux du quotidien."
+  },
+  {
    "ref": "sante/aide-medicale-etat",
    "position": "Maintient l'accès aux soins des sans-papiers, intègre l'AME au régime général, abroge les restrictions de 2026 et renforce sa couverture."
   },
@@ -100,10 +104,6 @@
   {
    "ref": "sante/professions-sante",
    "position": "Postes salariés d'infirmier de pratique avancée, sages-femmes intégrées aux soins primaires, statut d'infirmier junior, indexation des tarifs infirmiers, réforme des ordres et exercice des praticiens hors UE."
-  },
-  {
-   "ref": "sante/handicap",
-   "position": "Objectif de désinstitutionnalisation, décloisonnement de l'Éducation nationale et du médico-social et prise en charge par la Sécu de tous les dispositifs médicaux du quotidien."
   },
   {
    "ref": "sante/secteur-prive-financiarisation",

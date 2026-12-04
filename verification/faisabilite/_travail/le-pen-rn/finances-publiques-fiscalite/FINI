@@ -1,0 +1,26 @@
+Les 33 positions sont examinées, dans cinq fichiers (`p01.jsonl` à `p05.jsonl`) sous `verification/faisabilite/_travail/le-pen-rn/finances-publiques-fiscalite/`. Le validateur donne zéro erreur, mais il contrôle la forme et le type de source, pas l'exactitude des extraits.
+
+**Blocages juridiques relevés**
+- **Union européenne :**
+  - la baisse unilatérale de la contribution ;
+  - la TVA réduite sur les carburants (positions énergie et TVA) ;
+  - le timbre sur les visas touristiques Schengen ;
+  - le nouveau mandat de la BCE, qui demande de réviser le traité.
+- **Constitution :** la condition de cinq ans d'activité pour les prestations non contributives versées aux étrangers (décision 2024-6 RIP).
+
+**Points qui touchent la formulation des positions**
+- La DGF des régions est remplacée par une fraction de TVA depuis 2018 : on ne peut plus la baisser telle quelle.
+- La taxe nationale sur les petits colis a déjà été abrogée au 1er juillet 2026.
+- La taxe sur les transactions intrajournalières avait été votée et jugée conforme, puis supprimée avant son application.
+
+**À relire avant publication**
+- **Extraits non vérifiés sur la page :** une partie vient des résumés de recherche, parce que la page n'a pas été ouverte ou ne s'est pas ouverte (erreur 403 ou 404, PDF illisible). C'est notamment le cas du FMI sur le Portugal, de la page de Bercy sur les petits colis et de plusieurs PDF de l'Assemblée et du Sénat.
+- **Extraits trop faibles :** certains ne reprennent que le titre de la page. Ils prouvent que le document existe, pas l'affirmation qui l'accompagne.
+- **Sources secondaires :** plusieurs points reposent sur la presse ou des cabinets d'avocats, par exemple la validation des tarifs photovoltaïques (2020-813 DC) et la censure de la disposition sur les CESER.
+- **Droit non vérifié :** les aides d'État (péages, C3S par zones, crédit d'impôt recherche) et la liberté d'établissement sont signalés comme tels dans les explications.
+- **Visa pour soins :** les deux recherches ont échoué. La catégorie de visa visée et l'économie annoncée de 1 Md€ n'ont pas été examinées.
+- **Gestion des bons du Trésor (BTF) :** classée « sans-objet », car la mesure ne dit pas ce qui changerait.
+
+TERMINÉ 33 positions examinées
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faisabilite/_travail/le-pen-rn/finances-publiques-fiscalite: 33/33 positions examinées, 0 erreur(s)
