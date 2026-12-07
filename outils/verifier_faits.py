@@ -11,6 +11,9 @@ Usage : python3 -I outils/verifier_faits.py [--part 50] [--unites cand/theme ...
   --unites   traite seulement ces unités (ex. le-pen-rn/travail-salaires le-pen-rn/budget)
   --resourcer reprend, pour les unités finies, les verdicts appuyés seulement sur la presse (source primaire, r*.jsonl)
   --rendre   refait seulement le dédoublonnage des incohérences, le contrôle des extraits, les fiches et le bilan
+  --sans-agent  avec --rendre : sans le dédoublonnage (agent) et en ne contrôlant que les extraits nouveaux (publication automatique)
+Contributions (outils/contribuer.py) : un verdict « faux » ou « trompeur » venu d'une contribution, ou un verdict qu'une
+seconde vérification indépendante contredit, est rendu « a-confirmer » (voir a_confirmer).
 Reprise : relancer la même commande ; une unité finie (FINI) n'est pas refaite, sauf si des éléments nouveaux sont apparus depuis (documents ajoutés) : elle est rouverte et seuls ceux-ci sont vérifiés ; une unité interrompue reprend.
 """
 import argparse, collections, concurrent.futures as cf, csv, json, os, re, subprocess, sys
@@ -22,7 +25,7 @@ import sources   # noqa: E402
 F = os.path.join(R, "verification", "faits")
 T = os.path.join(F, "_travail")
 ESSAIS_MAX = 3
-GRAVITE = ["faux", "trompeur", "sous-estime", "surestime", "approximatif", "exact", "invérifiable"]
+GRAVITE = ["faux", "trompeur", "sous-estime", "surestime", "approximatif", "exact", "invérifiable", "a-confirmer"]
 
 def charger(chemin):
     return [json.loads(l) for l in open(chemin, encoding="utf-8") if l.strip()] if os.path.exists(chemin) else []
@@ -113,11 +116,15 @@ Si un outil est refusé, continue avec ce qui est permis. Personne ne peut te r�
 Termine par une ligne « TERMINÉ <nombre> éléments vérifiés, <nombre> incohérences ».
 """
 
-def faire_unite(ag, u):
-    travail_rel = f"verification/faits/_travail/{u['dossier']}/{u['theme']}"
+def faire_unite(ag, u, travail_rel=None, refs=None):
+    """Vérifie une unité. travail_rel et refs servent à la seconde vérification d'une contribution : un autre dossier,
+    et seulement les éléments choisis."""
+    travail_rel = travail_rel or f"verification/faits/_travail/{u['dossier']}/{u['theme']}"
     travail = os.path.join(R, travail_rel)
     os.makedirs(travail, exist_ok=True)
     el = elements(u)
+    if refs is not None:
+        el["a_verifier"] = [e for e in el["a_verifier"] if e["ref"] in refs]
     if os.path.exists(os.path.join(travail, "FINI")):
         # unité finie : rouverte seulement si des éléments nouveaux sont apparus (documents ajoutés depuis) ;
         # l'agent reprend alors après les lignes existantes (voir « Reprise » dans construire)
@@ -152,7 +159,7 @@ def faire_unite(ag, u):
 
     for essai in range(1, ESSAIS_MAX + 1):
         ag.log(f"début {u['unite']} (rang {u['rang']}, essai {essai}, {len(el['a_verifier'])} éléments)")
-        journal = os.path.join(T, "journaux", f"{u['dossier']}-{u['theme']}-{essai}")
+        journal = os.path.join(T, "journaux", f"{u['dossier']}-{u['theme']}{'-confirmation' if refs is not None else ''}-{essai}")
         fin = ag.lancer(args, construire(), journal + ".jsonl")
         while ag.limite(fin):
             ag.conso(u["unite"], fin, "limite")
@@ -292,10 +299,17 @@ def sans_doublons(dossier, inc):
     if not os.path.exists(chemin):
         return inc
     d = json.load(open(chemin, encoding="utf-8"))
-    if d["cle"] != [f"{x['unite']}|{x['explication'][:80]}" for x in inc]:
-        return inc
+    cles = [f"{x['unite']}|{x['explication'][:80]}" for x in inc]
+    groupes = d["groupes"]
+    if d["cle"] != cles:
+        # liste changée depuis le dédoublonnage (unité ajoutée, par exemple par une contribution) : les groupes connus
+        # sont reportés par leur clé, les incohérences nouvelles restent seules jusqu'au prochain dédoublonnage
+        pos = {}
+        for i, k in enumerate(cles, 1):
+            pos.setdefault(k, i)
+        groupes = [[pos[d["cle"][n - 1]] for n in g if 1 <= n <= len(d["cle"]) and d["cle"][n - 1] in pos] for g in groupes]
     absorbe = set()
-    for g in d["groupes"]:
+    for g in groupes:
         g = sorted(n for n in set(g) if 1 <= n <= len(inc) and n not in absorbe)
         for n in g[1:]:
             inc[g[0] - 1]["refs"] = list(dict.fromkeys(inc[g[0] - 1]["refs"] + inc[n - 1]["refs"]))
@@ -321,6 +335,50 @@ def lien_source(s):
     st = extraits().get((s.get("url"), s.get("extrait", "")))
     return f"[{s.get('editeur') or s.get('titre') or 'source'}{', ' + s['date'] if s.get('date') else ''}]({s['url']}){MARQUE.get(st, '')}"
 
+# ---------- contributions : verdicts à confirmer ----------
+MAINTENEURS = {l.strip() for l in open(os.path.join(R, "outils", "mainteneurs.txt"), encoding="utf-8") if l.strip() and not l.startswith("#")}
+CLASSE = {"faux": "severe", "trompeur": "severe", "sous-estime": "nuance", "surestime": "nuance", "approximatif": "nuance",
+          "exact": "exact", "invérifiable": "inverifiable"}
+NOTE_A_CONFIRMER = ("Verdict sévère proposé par une contribution, ou contredit par une seconde vérification : il sera publié quand "
+                    "une seconde vérification, faite par une autre personne, l'aura confirmé.")
+
+def lire_json(chemin):
+    return json.load(open(chemin, encoding="utf-8")) if os.path.exists(chemin) else None
+
+def verdicts_confirmation(d, p):
+    """Verdicts de la seconde vérification d'une unité (dossier confirmation/, fini), si elle vient d'une autre personne
+    que la contribution. Lus dans les lignes de l'agent, pas dans le résumé confirmation.json."""
+    c, dc = lire_json(os.path.join(d, "confirmation.json")), os.path.join(d, "confirmation")
+    if not c or c.get("contributeur") == p.get("contributeur") or not os.path.exists(os.path.join(dc, "FINI")):
+        return {}
+    revues = {x["ref"]: x for x in lignes_unite(dc, "r") if x.get("ref")}
+    return {x["ref"]: revues.get(x["ref"], x)["verdict"] for x in lignes_unite(dc, "f")
+            if x.get("ref") and x.get("type") not in ("incoherence", "omission")}
+
+def a_confirmer(d, v):
+    """Un verdict d'une unité faite par une contribution (provenance.json, hors mainteneurs) est publié tel quel, sauf :
+    un verdict faux ou trompeur sans seconde vérification concordante, ou un verdict qu'une seconde vérification (faite par
+    une autre personne, confirmation.json) classe autrement (sévère, nuancé, exact, invérifiable). Il devient alors
+    « a-confirmer », sans explication publiée ; le verdict proposé reste dans les fichiers de travail."""
+    p = lire_json(os.path.join(d, "provenance.json"))
+    if not p or p.get("contributeur") in MAINTENEURS:
+        return v
+    second = verdicts_confirmation(d, p).get(v["ref"])
+    if second is None and CLASSE.get(v["verdict"]) != "severe":
+        return v
+    if second is not None and CLASSE.get(second) == CLASSE.get(v["verdict"]):
+        if v["verdict"] != second and CLASSE.get(second) == "severe":
+            return {**v, "verdict": "trompeur"}     # faux d'un côté, trompeur de l'autre : on publie le moins sévère
+        return v
+    return {**v, "verdict": "a-confirmer", "realite": "", "explication": NOTE_A_CONFIRMER, "calcul": "non-applicable"}
+
+def contribution(d):
+    """Qui a fait tourner l'unité, pour l'afficher : None pour le travail des mainteneurs."""
+    p = lire_json(os.path.join(d, "provenance.json"))
+    if not p or p.get("contributeur") in MAINTENEURS:
+        return None
+    return {"par": p.get("contributeur"), "date": (p.get("fin") or "")[:10], "modele": p.get("modele")}
+
 def rendre():
     file_ = file_priorite()
     prio_totale = collections.Counter()
@@ -341,8 +399,10 @@ def rendre():
             revues = {v["ref"]: v for v in lignes_unite(d, "r") if v.get("ref")}
             for v in lignes_unite(d, "f"):
                 if v.get("type") not in ("incoherence", "omission"):
-                    v = revues.get(v["ref"], v)
+                    v = a_confirmer(d, revues.get(v["ref"], v))
                     v["unite"] = u["unite"]
+                    if contribution(d):
+                        v["contribution"] = contribution(d)
                     verifs.append(v)
         incoh = sans_doublons(dossier, incoherences(dossier, faites))
         os.makedirs(os.path.join(F, bloc), exist_ok=True)
@@ -398,8 +458,11 @@ def rendre():
             for v in L:
                 o = origine.get(v["ref"], {})
                 ou_ = " ; ".join(ou(s) for s in o.get("sources", [])[:2])
-                out += [f"- **{v['enonce']}** (`{v['ref']}`, {v['unite'].split('/')[1]} ; preuve : {preuve(v)})",
-                        f"  - Réalité : {v['realite']}", f"  - {v['explication']}"]
+                out += [f"- **{v['enonce']}** (`{v['ref']}`, {v['unite'].split('/')[1]} ; preuve : {preuve(v)})"]
+                out += [f"  - Réalité : {v['realite']}"] if v["realite"] else []
+                out += [f"  - {v['explication']}"]
+                if v.get("contribution"):
+                    out.append(f"  - Contribution de @{v['contribution']['par']} ({v['contribution']['date']})")
                 if v["source_candidat"] in ("deformee", "introuvable"):
                     out.append(f"  - Source citée par le candidat : **{v['source_candidat']}**")
                 if v["calcul"] == "erreur":
@@ -413,6 +476,7 @@ def rendre():
     if not lignes_bilan:
         return
     lignes_bilan.sort(key=lambda x: -prio_totale[x["dossier"]])
+    ac = any(x["a-confirmer"] for x in lignes_bilan)   # colonne « À confirmer » seulement s'il y en a
     with open(os.path.join(F, "bilan.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(lignes_bilan[0].keys()))
         w.writeheader(); w.writerows(lignes_bilan)
@@ -424,12 +488,13 @@ def rendre():
            "Parlement, INSEE, Cour des comptes, Eurostat, OCDE…) ; les autres reposent sur des instituts et think tanks, la presse "
            "ou des sites spécialisés, ce qui est une preuve plus faible. « Extraits » : extraits de sources retrouvés dans la page "
            "(✓ mot pour mot ou avec tous leurs chiffres), absents (✗), non contrôlables (?).", "",
-           "| Candidat | Couverture (priorité) | Vérifiés | Exact | Approx. | Trompeur | Faux | Sous/surestimé | Invérifiable | Sources citées déformées ou introuvables | Erreurs de calcul | Incohérences | Omissions | Preuve officielle | Extraits ✓ / ✗ / ? |",
-           "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
+           "| Candidat | Couverture (priorité) | Vérifiés | Exact | Approx. | Trompeur | Faux | Sous/surestimé | Invérifiable | "
+           + ("À confirmer | " if ac else "") + "Sources citées déformées ou introuvables | Erreurs de calcul | Incohérences | Omissions | Preuve officielle | Extraits ✓ / ✗ / ? |",
+           "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|" + ("---|" if ac else "")]
     for x in lignes_bilan:
         out.append(f"| [{x['candidat']}]({x['bloc']}/{x['dossier']}.md) | {x['couverture_priorite_pct']} % | {x['elements_verifies']} | "
                    f"{x['exact']} | {x['approximatif']} | {x['trompeur']} | {x['faux']} | {x['sous-estime'] + x['surestime']} | "
-                   f"{x['invérifiable']} | {x['sources_deformees_ou_introuvables']} sur {x['sources_citees_verifiees']} | {x['erreurs_de_calcul']} | {x['incoherences']} | {x['omissions']} | "
+                   f"{x['invérifiable']} | " + (f"{x['a-confirmer']} | " if ac else "") + f"{x['sources_deformees_ou_introuvables']} sur {x['sources_citees_verifiees']} | {x['erreurs_de_calcul']} | {x['incoherences']} | {x['omissions']} | "
                    f"{x['verdicts_preuve_officielle_pct']} % | {x['extraits_retrouves']} / {x['extraits_absents']} / {x['extraits_non_controles']} |")
     open(os.path.join(F, "README.md"), "w", encoding="utf-8").write("\n".join(out) + "\n")
     print(f"rendu : {len(lignes_bilan)} candidats -> verification/faits/README.md")
@@ -442,7 +507,10 @@ if __name__ == "__main__":
     ap.add_argument("--modele", default="sonnet")
     ap.add_argument("--rendre", action="store_true")
     ap.add_argument("--resourcer", action="store_true", help="reprend les sources des verdicts appuyés seulement sur la presse")
+    ap.add_argument("--sans-agent", action="store_true", help="avec --rendre : ni dédoublonnage, ni contrôle des extraits déjà contrôlés")
     a = ap.parse_args()
+    if a.sans_agent and not a.rendre:
+        ap.error("--sans-agent va avec --rendre")
     ag = Agents(T, "verifier_faits.log", a.jobs, a.modele)
     if a.resourcer:
         file_ = file_priorite()
@@ -461,9 +529,9 @@ if __name__ == "__main__":
             bilan = dict(zip([u["unite"] for u in liste], ex.map(lambda u: faire_unite(ag, u), liste)))
         ag.log("bilan : " + ", ".join(f"{k} {'ok' if v else 'ÉCHEC'}" for k, v in bilan.items()))
     file_ = file_priorite()
-    for dossier in sorted({u["dossier"] for u in file_}):
+    for dossier in sorted({u["dossier"] for u in file_}) if not a.sans_agent else []:
         faites = [u for u in file_ if u["dossier"] == dossier and os.path.exists(os.path.join(T, dossier, u["theme"], "FINI"))]
         if faites:
             dedoublonner(ag, dossier, faites[0]["candidat"], faites)
-    subprocess.run([sys.executable, "-I", os.path.join(R, "outils", "controler_extraits.py")], cwd=R)
+    subprocess.run([sys.executable, "-I", os.path.join(R, "outils", "controler_extraits.py")] + (["--incremental"] if a.sans_agent else []), cwd=R)
     rendre()

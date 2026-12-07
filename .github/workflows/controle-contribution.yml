@@ -1,0 +1,34 @@
+# Contrôle automatique d'une pull request de contribution (outils/contribuer.py).
+# Sans secret : le code qui contrôle vient du dépôt principal (base/), les données de la pull request (pr/) ne sont jamais exécutées.
+name: Contrôle des contributions
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+    paths: ["verification/*/_travail/**"]
+permissions:
+  contents: read
+jobs:
+  controle:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Code du dépôt principal
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+          persist-credentials: false
+      - name: Contenu de la pull request
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: pr
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Outils
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - name: Contrôle (format, auteur, unité, extraits des sources)
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          AUTEUR: ${{ github.event.pull_request.user.login }}
+        run: python3 -I base/outils/verifier_contribution.py --pr pr --base-sha "$BASE_SHA" --auteur "$AUTEUR"

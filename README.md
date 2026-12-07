@@ -35,7 +35,8 @@ L'ordre de priorité suit les sondages et les sujets qui comptent le plus pour l
 | Toutes les données d'un coup | [mesures/toutes-les-mesures.csv](mesures/toutes-les-mesures.csv), [comparaison/positions.csv](comparaison/positions.csv), [candidats/index.json](candidats/index.json) |
 | Interroger le dépôt avec un agent | [AGENTS.md](AGENTS.md) ; sans cloner : le serveur MCP `https://presidentielle-2027-7vp.pages.dev/mcp` ou l'API `https://presidentielle-2027-7vp.pages.dev/api/` |
 | Publier un GPT personnalisé qui lit ces données | [docs/GPT.md](docs/GPT.md) |
-| Régénérer et publier le site (pages, API, serveur MCP) | `python3 -I outils/publier_site.py --base https://presidentielle-2027-7vp.pages.dev`, puis `npx wrangler pages deploy site --project-name presidentielle-2027` |
+| Régénérer et publier le site (pages, API, serveur MCP) | automatique à chaque mise à jour de `main` (`.github/workflows/publier.yml`) ; à la main : `python3 -I outils/publier_site.py --base https://presidentielle-2027-7vp.pages.dev`, puis `npx wrangler pages deploy site --project-name presidentielle-2027` |
+| Faire avancer les vérifications avec mes jetons Claude | [CONTRIBUTING.md](CONTRIBUTING.md) |
 | Comprendre comment c'est fait | [docs/METHODE.md](docs/METHODE.md) et les `CONSIGNES.md` de chaque étape |
 
 Les blocs (`1-extreme-gauche`, `2-gauche`, `3-centre`, `4-droite`, `5-extreme-droite`, `6-divers`) suivent le classement de franceinfo. Le nom de dossier d'un candidat est `<nom>-<parti>`, par exemple `glucksmann-place-publique-ps`.
@@ -48,6 +49,10 @@ Les blocs (`1-extreme-gauche`, `2-gauche`, `3-centre`, `4-droite`, `5-extreme-dr
 - **Les estimations de coût sont des fourchettes**, souvent de confiance faible, avec leur méthode et leurs sources. Elles s'ajoutent au budget annoncé par le candidat seulement si les horizons coïncident (voir chaque ligne).
 - **La faisabilité ne juge pas le fond** : elle dit quel texte il faudrait changer, qui doit dire oui et ce qui s'est passé ailleurs.
 - **Les données ont une date.** Les programmes évoluent : chaque document porte sa date de téléchargement (`programmes/telechargements.tsv`), et les anciennes versions sont gardées dans `programmes/<candidat>/_versions/`.
+
+## Contribuer
+
+Le projet avance au rythme des agents qui tournent. Vous pouvez donner des jetons sans rien nous confier : `python3 -I outils/contribuer.py` prend la prochaine unité utile (un candidat x un thème), la fait tourner sur votre abonnement Claude ou votre clé d'API, et propose le résultat en pull request. On peut aussi le faire depuis GitHub Actions dans un fork, sans rien installer. Chaque contribution est contrôlée automatiquement puis relue ; un verdict « faux » ou « trompeur » attend la seconde vérification d'une autre personne avant d'être publié. Mode d'emploi : [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Signaler une erreur
 

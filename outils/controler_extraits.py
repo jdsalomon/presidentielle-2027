@@ -8,7 +8,11 @@ Statuts : `retrouve` (extrait entier), `approchant` (au moins 80 % de ses suites
 `page-inaccessible` (erreur, page vide, page de blocage des robots ou rendue en JavaScript : rien ne peut être conclu).
 Sortie : verification/faits/_travail/extraits.csv ; le rendu (outils/verifier_faits.py) l'utilise.
 
-Usage : python3 -I outils/controler_extraits.py [--jobs 4]
+Usage : python3 -I outils/controler_extraits.py [--jobs 4] [--incremental] [--unites cand/theme ... --sortie f.csv]
+  --incremental  garde le statut des extraits déjà dans extraits.csv et ne télécharge que les pages des extraits nouveaux
+                 (publication automatique, sans le cache des pages)
+  --unites       contrôle seulement ces unités et écrit le résultat dans --sortie, sans toucher à extraits.csv
+                 (vérification d'une contribution)
 Les pages téléchargées sont des données : elles ne sont jamais exécutées.
 """
 import argparse, concurrent.futures as cf, csv, glob, hashlib, html, json, os, re, subprocess, unicodedata
@@ -34,12 +38,16 @@ def recuperer(url):
         t = open(cache, encoding="utf-8").read()
         return t or None
     brut = os.path.join(PAGES, h + ".brut")
-    p = subprocess.run(["curl", "-sL", "--max-time", "40", "--max-filesize", "60000000", "-A", "Mozilla/5.0 (verification)",
-                        "-o", brut, "-w", "%{content_type}", url], capture_output=True, text=True)
+    p = subprocess.run(["curl", "-sL", "--compressed", "--max-time", "40", "--max-filesize", "60000000", "-A", "Mozilla/5.0 (verification)",
+                        "-o", brut, "-w", "%{http_code} %{content_type}", "--", url], capture_output=True, text=True)
+    code, _, type_ = p.stdout.partition(" ")
     t = ""
-    if p.returncode == 0 and os.path.exists(brut):
+    # 401, 403, 407, 429 : accès refusé ou robots bloqués ; 5xx : site en panne. Rien ne peut être conclu sur l'extrait.
+    # 404 et 410 restent lisibles : une page qui n'existe pas ne contient pas l'extrait.
+    refus = code in ("401", "403", "407", "429") or code.startswith("5")
+    if p.returncode == 0 and os.path.exists(brut) and not refus:
         debut = open(brut, "rb").read(5)
-        if debut.startswith(b"%PDF") or "pdf" in p.stdout.lower():
+        if debut.startswith(b"%PDF") or "pdf" in type_.lower():
             q = subprocess.run(["pdftotext", "-q", brut, "-"], capture_output=True, text=True)
             t = q.stdout
         else:
@@ -51,7 +59,8 @@ def recuperer(url):
     return t or None
 
 BLOCAGE = re.compile(r"access denied|permission to access|captcha|enable javascript|activez javascript|just a moment|"
-                     r"checking your browser|are you a robot|êtes vous un robot|request blocked|forbidden")
+                     r"checking your browser|are you a robot|êtes vous un robot|request blocked|forbidden|"
+                     r"you have been blocked|attention required|not a bot|site web indisponible|service unavailable")
 
 def statut(extrait, page):
     if page is None or len(page) < 500 or (len(page) < 3000 and BLOCAGE.search(page)):
@@ -75,11 +84,21 @@ def statut(extrait, page):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--jobs", type=int, default=4)
+    ap.add_argument("--incremental", action="store_true")
+    ap.add_argument("--unites", nargs="*")
+    ap.add_argument("--sortie")
     a = ap.parse_args()
+    if bool(a.unites) != bool(a.sortie):
+        ap.error("--unites et --sortie vont ensemble")
     os.makedirs(PAGES, exist_ok=True)
+    connus = {}
+    if a.incremental and os.path.exists(os.path.join(T, "extraits.csv")):
+        connus = {(x["url"], x["extrait"]): x["statut"] for x in csv.DictReader(open(os.path.join(T, "extraits.csv"), encoding="utf-8"))}
     lignes = []
     for f in sorted(glob.glob(os.path.join(T, "*", "*", "[fr][0-9]*.jsonl"))):
         unite = "/".join(f.split(os.sep)[-3:-1])
+        if a.unites and unite not in a.unites:
+            continue
         for l in open(f, encoding="utf-8"):
             if not l.strip():
                 continue
@@ -88,12 +107,12 @@ if __name__ == "__main__":
                 if str(s.get("url", "")).startswith("http"):
                     lignes.append({"unite": unite, "ref": v.get("ref") or "+".join(v.get("refs", [])),
                                    "url": s["url"], "extrait": s.get("extrait", "")})
-    urls = sorted({x["url"] for x in lignes})
+    urls = sorted({x["url"] for x in lignes if (x["url"], x["extrait"]) not in connus})
     with cf.ThreadPoolExecutor(a.jobs) as ex:
         pages = dict(zip(urls, ex.map(recuperer, urls)))
     for x in lignes:
-        x["statut"] = statut(x["extrait"], pages[x["url"]])
-    with open(os.path.join(T, "extraits.csv"), "w", newline="", encoding="utf-8") as f:
+        x["statut"] = connus.get((x["url"], x["extrait"])) or statut(x["extrait"], pages[x["url"]])
+    with open(a.sortie or os.path.join(T, "extraits.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=["unite", "ref", "url", "statut", "extrait"])
         w.writeheader(); w.writerows(lignes)
     from collections import Counter

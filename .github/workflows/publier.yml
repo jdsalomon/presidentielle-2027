@@ -1,0 +1,55 @@
+# À chaque mise à jour de main (fusion d'une contribution comprise) : refait les fichiers rendus sans agent,
+# les enregistre s'ils ont changé, génère le site et le déploie sur Cloudflare Pages.
+# Secrets du dépôt : CLOUDFLARE_API_TOKEN (jeton limité à Cloudflare Pages, modification) et CLOUDFLARE_ACCOUNT_ID.
+# Sans ces secrets, tout tourne sauf le déploiement.
+name: Publier le site
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publier
+  cancel-in-progress: false
+jobs:
+  publier:
+    if: github.repository == 'jdsalomon/presidentielle-2027'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Outils
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - name: Rendu sans agent (fiches, bilans, extraits nouveaux)
+        run: |
+          python3 -I outils/verifier_faits.py --rendre --sans-agent
+          python3 -I outils/chiffrer_manques.py --rendre
+          python3 -I outils/verifier_faisabilite.py --rendre
+          python3 -I outils/fiches.py
+      - name: Enregistrer le rendu
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -qm "Rendu automatique après mise à jour"
+            git pull -q --rebase origin main
+            git push -q origin HEAD:main
+          fi
+      - name: Site
+        run: python3 -I outils/publier_site.py --base https://presidentielle-2027-7vp.pages.dev
+      - uses: actions/setup-node@v4
+        if: env.CLOUDFLARE_API_TOKEN != ''
+        with:
+          node-version: 22
+      - name: Déploiement sur Cloudflare Pages
+        if: env.CLOUDFLARE_API_TOKEN != ''
+        run: |
+          cd "$RUNNER_TEMP"
+          npx --yes wrangler@4 pages deploy "$GITHUB_WORKSPACE/site" --project-name presidentielle-2027 --branch main --commit-dirty=true

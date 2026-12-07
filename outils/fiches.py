@@ -78,7 +78,7 @@ for c in lire("candidats.csv"):
          "releve": {k: rv[k] for k in ("a_incidence_budgetaire", "non_chiffrees", "budget_global", "affirmations",
                                        "affirmations_sourcees")} if rv else None,
          "faits": {k: fa[k] for k in ("unites_verifiees", "unites", "couverture_priorite_pct", "elements_verifies", "faux",
-                                      "trompeur", "sous-estime", "surestime", "approximatif", "exact", "invérifiable",
+                                      "trompeur", "sous-estime", "surestime", "approximatif", "exact", "invérifiable", "a-confirmer",
                                       "sources_deformees_ou_introuvables", "erreurs_de_calcul")} if fa else None,
          "chiffrage": {k: ch[k] for k in ("mesures_chiffrees", "mesures_non_chiffrees_total", "creuse_bas", "creuse_haut",
                                           "comble_bas", "comble_haut")} if ch else None,
@@ -106,7 +106,8 @@ for c in lire("candidats.csv"):
                  f"{lien('releve_md', 'fiche')} · {lien('affirmations_jsonl', 'affirmations')} · {lien('chiffrages_jsonl', 'chiffrages')} |")
     if fa:
         L.append(f"| Faits vérifiés | {fa['elements_verifies']} éléments ({fa['unites_verifiees']}/{fa['unites']} thèmes, {fa['couverture_priorite_pct']} % de la priorité) : "
-                 f"{fa['faux']} faux, {fa['trompeur']} trompeurs, {fa['approximatif']} approximatifs, {fa['exact']} exacts, {fa['invérifiable']} invérifiables | "
+                 f"{fa['faux']} faux, {fa['trompeur']} trompeurs, {fa['approximatif']} approximatifs, {fa['exact']} exacts, {fa['invérifiable']} invérifiables"
+                 + (f", {fa['a-confirmer']} à confirmer" if int(fa.get('a-confirmer') or 0) else "") + " | "
                  f"{lien('faits_md', 'fiche')} · {lien('faits_jsonl', 'jsonl')} |")
     else:
         L.append("| Faits vérifiés | pas encore | |")

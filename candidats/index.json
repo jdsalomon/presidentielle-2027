@@ -50,6 +50,7 @@
     "approximatif": "76",
     "exact": "24",
     "invérifiable": "38",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "9",
     "erreurs_de_calcul": "4"
    },
@@ -313,6 +314,7 @@
     "approximatif": "192",
     "exact": "51",
     "invérifiable": "43",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "23",
     "erreurs_de_calcul": "1"
    },
@@ -491,6 +493,7 @@
     "approximatif": "58",
     "exact": "21",
     "invérifiable": "24",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "1",
     "erreurs_de_calcul": "1"
    },
@@ -574,6 +577,7 @@
     "approximatif": "50",
     "exact": "5",
     "invérifiable": "25",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "4",
     "erreurs_de_calcul": "0"
    },
@@ -1487,6 +1491,7 @@
     "approximatif": "140",
     "exact": "42",
     "invérifiable": "52",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "16",
     "erreurs_de_calcul": "1"
    },
@@ -1620,6 +1625,7 @@
     "approximatif": "130",
     "exact": "18",
     "invérifiable": "102",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "11",
     "erreurs_de_calcul": "1"
    },
@@ -2473,6 +2479,7 @@
     "approximatif": "558",
     "exact": "103",
     "invérifiable": "358",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "144",
     "erreurs_de_calcul": "42"
    },
@@ -2581,6 +2588,7 @@
     "approximatif": "30",
     "exact": "3",
     "invérifiable": "10",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "1",
     "erreurs_de_calcul": "2"
    },
@@ -2651,6 +2659,7 @@
     "approximatif": "47",
     "exact": "11",
     "invérifiable": "26",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "6",
     "erreurs_de_calcul": "0"
    },
@@ -2756,6 +2765,7 @@
     "approximatif": "168",
     "exact": "31",
     "invérifiable": "81",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "34",
     "erreurs_de_calcul": "1"
    },
@@ -2911,6 +2921,7 @@
     "approximatif": "93",
     "exact": "14",
     "invérifiable": "29",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "7",
     "erreurs_de_calcul": "5"
    },
@@ -3114,6 +3125,7 @@
     "approximatif": "90",
     "exact": "19",
     "invérifiable": "65",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "5",
     "erreurs_de_calcul": "0"
    },
@@ -3179,6 +3191,7 @@
     "approximatif": "7",
     "exact": "2",
     "invérifiable": "3",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "0",
     "erreurs_de_calcul": "0"
    },
@@ -3249,6 +3262,7 @@
     "approximatif": "16",
     "exact": "2",
     "invérifiable": "12",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "1",
     "erreurs_de_calcul": "0"
    },
@@ -3314,6 +3328,7 @@
     "approximatif": "1",
     "exact": "2",
     "invérifiable": "0",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "0",
     "erreurs_de_calcul": "0"
    },
@@ -3380,6 +3395,7 @@
     "approximatif": "16",
     "exact": "2",
     "invérifiable": "7",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "4",
     "erreurs_de_calcul": "0"
    },
@@ -3446,6 +3462,7 @@
     "approximatif": "58",
     "exact": "21",
     "invérifiable": "12",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "27",
     "erreurs_de_calcul": "3"
    },
@@ -3522,6 +3539,7 @@
     "approximatif": "2",
     "exact": "0",
     "invérifiable": "0",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "1",
     "erreurs_de_calcul": "0"
    },
@@ -3583,6 +3601,7 @@
     "approximatif": "43",
     "exact": "6",
     "invérifiable": "11",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "1",
     "erreurs_de_calcul": "0"
    },
@@ -3653,6 +3672,7 @@
     "approximatif": "22",
     "exact": "3",
     "invérifiable": "9",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "0",
     "erreurs_de_calcul": "0"
    },
@@ -3718,6 +3738,7 @@
     "approximatif": "2",
     "exact": "1",
     "invérifiable": "0",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "0",
     "erreurs_de_calcul": "0"
    },
@@ -3794,6 +3815,7 @@
     "approximatif": "4",
     "exact": "0",
     "invérifiable": "0",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "0",
     "erreurs_de_calcul": "0"
    },
@@ -3855,6 +3877,7 @@
     "approximatif": "1",
     "exact": "0",
     "invérifiable": "2",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "0",
     "erreurs_de_calcul": "0"
    },
@@ -3920,6 +3943,7 @@
     "approximatif": "6",
     "exact": "0",
     "invérifiable": "1",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "0",
     "erreurs_de_calcul": "1"
    },
@@ -4021,6 +4045,7 @@
     "approximatif": "16",
     "exact": "1",
     "invérifiable": "13",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "2",
     "erreurs_de_calcul": "0"
    },
@@ -4147,6 +4172,7 @@
     "approximatif": "445",
     "exact": "119",
     "invérifiable": "251",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "185",
     "erreurs_de_calcul": "14"
    },
@@ -4232,6 +4258,7 @@
     "approximatif": "10",
     "exact": "1",
     "invérifiable": "6",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "0",
     "erreurs_de_calcul": "0"
    },
@@ -4288,6 +4315,7 @@
     "approximatif": "14",
     "exact": "4",
     "invérifiable": "9",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "2",
     "erreurs_de_calcul": "1"
    },
@@ -4389,6 +4417,7 @@
     "approximatif": "14",
     "exact": "0",
     "invérifiable": "2",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "0",
     "erreurs_de_calcul": "0"
    },
@@ -4500,6 +4529,7 @@
     "approximatif": "17",
     "exact": "9",
     "invérifiable": "11",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "8",
     "erreurs_de_calcul": "0"
    },
@@ -4616,6 +4646,7 @@
     "approximatif": "23",
     "exact": "1",
     "invérifiable": "14",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "1",
     "erreurs_de_calcul": "1"
    },
@@ -4677,6 +4708,7 @@
     "approximatif": "4",
     "exact": "1",
     "invérifiable": "4",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "0",
     "erreurs_de_calcul": "0"
    },
@@ -4867,6 +4899,7 @@
     "approximatif": "8",
     "exact": "2",
     "invérifiable": "17",
+    "a-confirmer": "0",
     "sources_deformees_ou_introuvables": "4",
     "erreurs_de_calcul": "0"
    },

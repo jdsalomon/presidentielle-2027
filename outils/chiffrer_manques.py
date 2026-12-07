@@ -64,15 +64,24 @@ Tous les chiffrages du candidat, pour retrouver le détail des enveloppes :
 {chiffrages}
 """
 
+def a_examiner(u):
+    """Mesures chiffrées par le candidat à examiner pour le repérage des chiffrages partiels ; [] si c'est déjà fait."""
+    mesures, _, chi, bil = vf.donnees(u["dossier"], u["bloc"])
+    cand = [mesures[i] for i, x in bil.items() if x["incidence"] in BUDGETAIRES and x["chiffrage"] != "non-chiffree"
+            and mesures[i]["categorie"] == u["theme"]]
+    chemin = os.path.join(T, u["dossier"], u["theme"], "partiels.json")
+    if os.path.exists(chemin) and json.load(open(chemin, encoding="utf-8"))["examinees"] == [m["id"] for m in cand]:
+        return []
+    return cand
+
 def partiels(ag, u):
     """Repère les mesures dont le chiffrage du candidat ne couvre qu'une partie ; résultat gardé dans partiels.json."""
     travail = os.path.join(T, u["dossier"], u["theme"])
     mesures, _, chi, bil = vf.donnees(u["dossier"], u["bloc"])
-    cand = [mesures[i] for i, x in bil.items() if x["incidence"] in BUDGETAIRES and x["chiffrage"] != "non-chiffree"
-            and mesures[i]["categorie"] == u["theme"]]
+    cand = a_examiner(u)
     refs = [m["id"] for m in cand]
     chemin = os.path.join(travail, "partiels.json")
-    if not cand or (os.path.exists(chemin) and json.load(open(chemin, encoding="utf-8"))["examinees"] == refs):
+    if not cand:
         return True
     os.makedirs(travail, exist_ok=True)
     def decrire(m):
@@ -281,8 +290,9 @@ def rendre():
         est = []
         for u in faites:
             d = os.path.join(T, dossier, u["theme"])
+            c = vf.contribution(d)
             for f in sorted(x for x in os.listdir(d) if re.fullmatch(r"e\d+\.jsonl", x)):
-                est += vf.charger(os.path.join(d, f))
+                est += [x | {"contribution": c} if c else x for x in vf.charger(os.path.join(d, f))]
         P = {}
         for u in faites:
             P |= lire_partiels(u)

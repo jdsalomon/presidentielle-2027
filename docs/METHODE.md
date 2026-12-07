@@ -93,6 +93,9 @@ outils/
   publier_site.py           génère le site public (site/) : une page par thème, question, candidat et candidat x thème, plus l'index de recherche
   gabarit_site/             feuille de style et script du site (recherche, choix des candidats comparés)
   fiches.py                 fiches par candidat, tableau d'ensemble et index.json (candidats/), sans agent
+  contribuer.py             contributions bénévoles : prend une unité libre, la fait tourner, la propose en pull request
+  verifier_contribution.py  contrôle automatique d'une pull request de contribution (.github/workflows/controle-contribution.yml)
+  mainteneurs.txt           comptes GitHub dont le travail est publié sans seconde vérification
 ```
 
 Texte du corpus : pdftotext en ordre de lecture (qui suit les colonnes), auquel s'ajoutent, sous `[texte en image, OCR]`, les lignes OCR dont la majorité des mots manquent au texte intégré (infographies, pages scannées). Une page sans texte intégré est donc entièrement en OCR.
@@ -162,7 +165,7 @@ Les valeurs courtes servent à regrouper les candidats (ligne « En bref ») ; c
    - les incohérences et omissions du candidat.
 3. Contrôles :
    - format validé ;
-   - extraits des sources retrouvés automatiquement dans les pages (`controler_extraits.py`) ;
+   - extraits des sources retrouvés automatiquement dans les pages (`controler_extraits.py`). Une page refusée (codes HTTP 401, 403, 407, 429), un site en panne (5xx) ou une page de blocage des robots comptent comme « page illisible », pas comme « extrait absent » ; une page introuvable (404) compte comme absente. Correction du 7/12/2026 : 52 pages de blocage Cloudflare et des pages compressées mal décodées comptaient à tort comme absentes ; après retéléchargement, 269 extraits absents sur 6 284 au lieu de 354 ;
    - niveau de preuve de chaque verdict : officielle, institut ou presse.
 4. Pour couvrir davantage, relancer avec `--part 90` ou `--part 100`. Ce qui est fait n'est pas refait.
 
@@ -201,6 +204,17 @@ Le générateur écrit aussi :
 - `site/_worker.js` (copie de `outils/gabarit_site/_worker.js`) : la seule partie dynamique, appelée pour `/mcp` et `/api/*` d'après `_routes.json`. Elle sert le serveur MCP (HTTP « streamable », sans état, réponses JSON), la recherche, les noms approchés de candidats et de thèmes, et découpe les réponses longues (80 000 caractères pour l'API, 40 000 pour un outil MCP). Elle lit les fichiers JSON publiés, sans stockage ni clé ;
 - `site/assistant/` et `assistant.js` : la page « Poser une question ». Le navigateur appelle l'API d'Anthropic avec la clé du visiteur, gardée dans le `sessionStorage` de l'onglet, et Claude (Opus 5.5, réflexion adaptative, effort moyen) lit les données par le serveur MCP du site (connecteur MCP de l'API). La bibliothèque d'Anthropic (`@anthropic-ai/sdk`, Apache 2.0) est copiée dans `outils/gabarit_site/vendor/`, regroupée avec esbuild (commande en tête du fichier) ;
 - `site/llms.txt` et `site/confidentialite/`.
+
+## Contributions bénévoles et publication automatique
+
+Des bénévoles peuvent faire tourner des unités avec leurs propres jetons ([CONTRIBUTING.md](../CONTRIBUTING.md)) :
+
+- `outils/contribuer.py` prend l'unité libre la plus prioritaire, toutes étapes confondues (une unité déjà prise par une pull request ouverte est sautée). Il la réserve en ouvrant une pull request en brouillon, puis fait tourner les mêmes fonctions que les scripts de chaque étape. Il écrit `provenance.json` dans le dossier de l'unité (compte GitHub, modèle, version de Claude Code, coût au prix de l'API, commit de départ) et propose ce seul dossier.
+- Paiement : sur l'abonnement de la personne par défaut ; `--payer cle-api` (variable `P27_PAYER`) fait payer sa clé `ANTHROPIC_API_KEY`. Dans les deux cas, `agents.py` arrête tout si un agent ne paie pas comme prévu.
+- Contrôle de la pull request (`verifier_contribution.py`, sans secret, code du dépôt principal) : une seule unité, rien de supprimé, auteur conforme à `provenance.json`, validateur de l'étape. Pour les faits, s'y ajoute le contrôle des extraits : échec si le nombre d'extraits absents a moins d'une chance sur mille d'arriver au taux habituel du projet (loi binomiale sur `extraits.csv`). La fusion reste manuelle.
+- Verdicts sévères : un `faux` ou `trompeur` venu d'une contribution (hors `outils/mainteneurs.txt`) est publié `a-confirmer`, sans explication, jusqu'à une seconde vérification par une autre personne (`contribuer.py --confirmer`). Celle-ci refait les verdicts sévères et, en témoin, autant d'autres verdicts tirés au hasard, dans le sous-dossier `confirmation/`. Même classe de verdict (sévère, nuancé, exact, invérifiable) : publié, au moins sévère des deux en cas de `faux` contre `trompeur`. Sinon : `a-confirmer`, à trancher par un mainteneur.
+- Le dédoublonnage des incohérences, commun à tout un candidat, n'est pas fait par les contributions : les groupes déjà connus restent appliqués, et les incohérences de l'unité ajoutée restent seules tant qu'un mainteneur n'a pas relancé `verifier_faits.py --rendre` (avec agent).
+- Publication (`.github/workflows/publier.yml`, à chaque mise à jour de `main`) : rendu sans agent (`verifier_faits.py --rendre --sans-agent`, qui ne contrôle que les extraits nouveaux ; `chiffrer_manques.py --rendre` ; `verifier_faisabilite.py --rendre` ; `fiches.py`), enregistrement du rendu s'il a changé, génération du site et déploiement sur Cloudflare Pages. Secrets du dépôt : `CLOUDFLARE_API_TOKEN` (jeton limité à Cloudflare Pages) et `CLOUDFLARE_ACCOUNT_ID`.
 
 ## Points à surveiller
 

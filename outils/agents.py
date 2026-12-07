@@ -1,6 +1,9 @@
-"""Lancement d'agents `claude -p` sur l'abonnement, partagé par les scripts qui en ont besoin.
+"""Lancement d'agents `claude -p`, partagé par les scripts qui en ont besoin.
 
-- ANTHROPIC_API_KEY est retirée de l'environnement des agents (sinon l'API serait facturée) ;
+- par défaut, les agents tournent sur l'abonnement Claude de la personne connectée à Claude Code : ANTHROPIC_API_KEY est
+  retirée de leur environnement, et tout s'arrête si un agent utilise malgré tout une clé API ;
+- P27_PAYER=cle-api (choix explicite, voir outils/contribuer.py --payer) : les agents utilisent ANTHROPIC_API_KEY, facturée
+  à son titulaire, et tout s'arrête si elle manque ;
 - le shell des agents revient à la racine du projet après chaque commande ;
 - au plus `jobs` agents en même temps ; pause commune quand la limite d'usage est atteinte ;
 - journal de chaque agent, journal général et consommation (prix public de l'API, pour information).
@@ -8,6 +11,9 @@
 import datetime, json, os, re, subprocess, threading, time
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PAYER = os.environ.get("P27_PAYER", "abonnement")
+if PAYER not in ("abonnement", "cle-api"):
+    raise SystemExit(f"P27_PAYER : abonnement ou cle-api, pas « {PAYER} »")
 ATTENTE_LIMITE = 20 * 60
 DUREE_MAX = 2 * 3600
 
@@ -30,7 +36,12 @@ class Agents:
     def lancer(self, args_claude, prompt, journal):
         """Lance claude -p, enregistre le flux dans `journal`, renvoie l'événement final."""
         env = dict(os.environ)
-        env.pop("ANTHROPIC_API_KEY", None)   # ne suffit pas seul : voir --setting-sources plus bas
+        if PAYER == "cle-api":
+            if not env.get("ANTHROPIC_API_KEY"):
+                print("ARRÊT : P27_PAYER=cle-api, mais ANTHROPIC_API_KEY n'est pas définie", flush=True)
+                os._exit(3)
+        else:
+            env.pop("ANTHROPIC_API_KEY", None)   # ne suffit pas seul : voir --setting-sources plus bas
         env["CLAUDE_BASH_MAINTAIN_PROJECT_WORKING_DIR"] = "1"
         while time.time() < self.reprise_apres:
             time.sleep(30)
@@ -48,10 +59,12 @@ class Agents:
                 ev = json.loads(l)
             except json.JSONDecodeError:
                 continue
-            if isinstance(ev, dict) and ev.get("type") == "system" and ev.get("apiKeySource") not in (None, "none"):
-                # garde-fou : un agent qui ne tourne pas sur l'abonnement arrête tout (voir --setting-sources ci-dessus)
-                print(f"ARRÊT : un agent a utilisé une clé API ({ev.get('apiKeySource')}) au lieu de l'abonnement", flush=True)
-                os._exit(3)
+            if isinstance(ev, dict) and ev.get("type") == "system" and "apiKeySource" in ev:
+                # garde-fou : l'agent doit payer comme prévu (voir --setting-sources ci-dessus)
+                source = ev.get("apiKeySource") or "none"
+                if source != ("ANTHROPIC_API_KEY" if PAYER == "cle-api" else "none"):
+                    print(f"ARRÊT : un agent a payé par « {source} » au lieu de « {PAYER} »", flush=True)
+                    os._exit(3)
             if isinstance(ev, dict) and ev.get("type") == "result":
                 fin = ev
         return fin or {"is_error": True, "result": open(journal, encoding="utf-8").read()[-500:]}

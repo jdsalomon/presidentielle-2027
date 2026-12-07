@@ -43,7 +43,7 @@ STATUTS = {"COMPLET": ("Programme complet", "un programme 2027 qui couvre la plu
            "AUCUN": ("Rien de publié", "seulement des déclarations, des interviews ou des vidéos")}
 VERDICTS = {"faux": ("Faux", "rouge"), "trompeur": ("Trompeur", "orange"), "sous-estime": ("Sous-estimé", "violet"),
             "surestime": ("Surestimé", "violet"), "approximatif": ("Approximatif", "ocre"),
-            "invérifiable": ("Invérifiable", "neutre"), "exact": ("Exact", "vert")}
+            "invérifiable": ("Invérifiable", "neutre"), "a-confirmer": ("À confirmer", "neutre"), "exact": ("Exact", "vert")}
 SOURCE_CANDIDAT = {"conforme": "la source citée dans le programme dit bien cela", "deformee": "la source citée dans le programme est déformée",
                    "introuvable": "la source citée dans le programme est introuvable", "absente": "aucune source citée dans le programme"}
 EXTRAITS = {"retrouve": ("✓", "extrait retrouvé dans la page"), "chiffres-retrouves": ("≈", "chiffres retrouvés dans la page"),
@@ -204,6 +204,19 @@ def liste_sources(L, avec_controle=False):
         items.append("<li>" + " ".join(bits) + "</li>")
     return '<ul class="sources">' + "".join(items) + "</ul>"
 
+def contribution(x):
+    """Ligne « contribution de @… » pour un résultat produit par un bénévole avec outils/contribuer.py."""
+    c = (x or {}).get("contribution")
+    if not c or not re.fullmatch(r"[A-Za-z0-9-]{1,39}", str(c.get("par", ""))):
+        return ""
+    return (f'<p class="meta">Contribution bénévole de <a href="https://github.com/{c["par"]}">@{c["par"]}</a>'
+            + (f", {date_fr(c['date'])}" if re.fullmatch(r"\d{4}-\d\d-\d\d", str(c.get("date", ""))) else "") + (f", modèle {e(c['modele'])}" if c.get("modele") else "")
+            + f' (<a href="{DEPOT}/blob/main/CONTRIBUTING.md">comment contribuer</a>).</p>')
+
+def j_contribution(x):
+    c = (x or {}).get("contribution")
+    return {"par": c.get("par"), "date": c.get("date"), "modele": c.get("modele")} if c else None
+
 def badges_faisa(x):
     if not x:
         return ""
@@ -230,6 +243,7 @@ def detail_faisa(x):
         if qui:
             L.append(f'<p class="meta">Qui doit dire oui : {e(", ".join(qui))}.</p>')
         L.append(f"<p>{e(po.get('explication', ''))}</p>" + liste_sources(po.get("sources")))
+    L.append(contribution(x))
     pr = x.get("precedents") or []
     if pr or x.get("precedents_bilan"):
         L.append("<h4>Ailleurs</h4>")
@@ -308,7 +322,7 @@ def ecrire(chemin, titre, corps, desc="", classe="", fil=None, script=""):
 <main id="contenu" class="cadre">{fil_html}{corps}</main>
 <footer class="pied"><div class="cadre">
 <p>Données au {AUJ}. Les analyses sont produites par des agents (Claude) avec recherche web, selon des consignes identiques pour tous les candidats, et citent leurs sources : vérifiez-les avant de reprendre un élément. Ce site n'est lié à aucun candidat ni parti.</p>
-<p><a href="/methode/">Méthode</a> <a href="/assistant/#api">API et serveur MCP</a> <a href="{DEPOT}">Données et code sur GitHub</a> <a href="{DEPOT}/issues">Signaler une erreur</a> <a href="/confidentialite/">Confidentialité</a> <a href="{DEPOT}/blob/main/LICENSE.md">Licence CC BY 4.0</a></p>
+<p><a href="/methode/">Méthode</a> <a href="/assistant/#api">API et serveur MCP</a> <a href="{DEPOT}">Données et code sur GitHub</a> <a href="{DEPOT}/issues">Signaler une erreur</a> <a href="{DEPOT}/blob/main/CONTRIBUTING.md">Contribuer</a> <a href="/confidentialite/">Confidentialité</a> <a href="{DEPOT}/blob/main/LICENSE.md">Licence CC BY 4.0</a></p>
 </div></footer>
 </body></html>
 """
@@ -444,7 +458,7 @@ for t, nom_t, _ in THEMES:
                classe="page-question", fil=[("Accueil", "/"), (nom_t, u_theme(t)), ("Question", None)])
 
 # ---------------------------------------------------------------- candidats
-ORDRE_V = ["faux", "trompeur", "sous-estime", "surestime", "approximatif", "invérifiable", "exact"]
+ORDRE_V = ["faux", "trompeur", "sous-estime", "surestime", "approximatif", "invérifiable", "a-confirmer", "exact"]
 
 def barre(comptes, etiquettes):
     total = sum(comptes.values())
@@ -546,9 +560,12 @@ for d in ORDRE:
                 lib, coul = VERDICTS.get(v["verdict"], (v["verdict"], "neutre"))
                 sc = SOURCE_CANDIDAT.get(v.get("source_candidat"), "")
                 det = (f"<p>{e(v.get('explication', ''))}</p>" + (f"<p class=\"meta\">Calcul : {e(v['calcul'])}</p>" if v.get("calcul") else "")
-                       + (f"<p class=\"meta\">Source : {e(sc)}.</p>" if sc else "") + liste_sources(v.get("sources_verification"), True))
+                       + (f"<p class=\"meta\">Source : {e(sc)}.</p>" if sc else "") + liste_sources(v.get("sources_verification"), True)
+                       + contribution(v))
+                reel = (f"<p><strong>En réalité :</strong> {e(v['realite'])}</p>" if v.get("realite")
+                        else f"<p>{e(v.get('explication', ''))}</p>")
                 arts.append(f"""<article class="verif" id="v-{e(v['ref'])}"><p class="badges">{marque(lib, coul)} <span class="meta">preuve : {e(sources.preuve(v.get('sources_verification')))}</span></p>
-<blockquote>{e(v['enonce'])}</blockquote><p><strong>En réalité :</strong> {e(v.get('realite', ''))}</p>
+<blockquote>{e(v['enonce'])}</blockquote>{reel}
 <details><summary>Explication et sources</summary>{det}</details></article>""")
             parts.append(f'<section id="verifications"><h2>Affirmations vérifiées</h2><p class="meta">Du plus grave au plus exact. Le niveau de preuve dit si la meilleure source est officielle, un institut ou la presse ; les symboles disent si l\'extrait cité a été retrouvé dans la page (✓), approché (≈), pas retrouvé (✗) ou pas contrôlable (?).</p>{"".join(arts)}</section>')
         if IT:
@@ -561,7 +578,7 @@ for d in ORDRE:
             arts = []
             for x in sorted(CT, key=lambda x: -(abs(x.get("montant_haut") or 0))):
                 det = (f"<p>{e(x.get('calcul', ''))}</p>" + (f"<p class=\"meta\">Hypothèses : {e(x['hypotheses'])}</p>" if x.get("hypotheses") else "")
-                       + liste_sources(x.get("sources_verification")))
+                       + liste_sources(x.get("sources_verification")) + contribution(x))
                 arts.append(f"""<article class="cout"><h3><a href="#{e(x['ref'])}">{e(mes[x['ref']]['intitule'] if x['ref'] in mes else x['intitule'])}</a></h3>
 <p>{e(resume_estim(x))}.</p><details><summary>Calcul et sources</summary>{det}</details></article>""")
             parts.append(f'<section id="couts"><h2>Coût estimé des mesures non chiffrées</h2><p class="meta">Estimations du dépôt pour les mesures que le programme ne chiffre pas, en milliards d\'euros par an.</p>{"".join(arts)}</section>')
@@ -658,7 +675,7 @@ def j_faisa(x):
                           "sources": j_src(po.get("sources"))},
             "precedents": [{"pays": q.get("pays"), "periode": q.get("periode"), "mesure": q.get("mesure"), "resultat": q.get("resultat"),
                             "sources": j_src(q.get("sources"))} for q in x.get("precedents") or []],
-            "precedents_bilan": x.get("precedents_bilan")}
+            "precedents_bilan": x.get("precedents_bilan"), "contribution": j_contribution(x)}
 
 def j_est(x):
     if not x:
@@ -667,7 +684,7 @@ def j_est(x):
             "montant_haut_md_eur_par_an": x.get("montant_haut"), "methode": x.get("methode"), "confiance": x.get("confiance"),
             "horizon": x.get("horizon"), "deja_compte_avec": x.get("doublon_de"), "objectif_global": bool(x.get("objectif_global")),
             "operation_financiere": bool(x.get("operation_financiere")), "calcul": x.get("calcul"), "hypotheses": x.get("hypotheses"),
-            "sources": j_src(x.get("sources_verification"))}
+            "sources": j_src(x.get("sources_verification")), "contribution": j_contribution(x)}
 
 def j_sources_mesure(m):
     return [{"document": os.path.basename(s["fichier"]), "page": s.get("page"), "url": url_doc(s["fichier"], s.get("page"))}
@@ -760,7 +777,7 @@ for d in ORDRE:
             {"ref": v["ref"], "verdict": v["verdict"], "enonce": v["enonce"], "realite": v.get("realite"), "explication": v.get("explication"),
              "calcul": v.get("calcul"), "source_citee_par_le_programme": v.get("source_candidat"),
              "niveau_de_preuve": sources.preuve(v.get("sources_verification")), "sources": j_src(v.get("sources_verification"), True),
-             "url": SITE + u_ct(d, t) + "#v-" + v["ref"]} for v in VT],
+             "contribution": j_contribution(v), "url": SITE + u_ct(d, t) + "#v-" + v["ref"]} for v in VT],
             incoherences=[{"type": x["type"], "explication": x["explication"], "refs": x.get("refs", [])} for x in incoh[d].get(t, [])]))))
         tailles.append((a_ct(d, t, "mesures"), ecrire_json(a_ct(d, t, "mesures"), dict(tete, mesures=[j_mesure(m["id"]) for m in M]))))
         themes_c.append({"id": t, "nom": nom_t, "mesures": len(M), "questions": len(P), "verifications": len(VT), "url": SITE + u_ct(d, t),
@@ -859,6 +876,7 @@ ecrire("/confidentialite/", "Confidentialité : Présidentielle 2027", f"""<h1>C
 <li><strong>Recherche.</strong> Elle se fait dans votre navigateur : vos mots ne sont pas envoyés.</li>
 <li><strong>Poser une question.</strong> Votre clé d'API et vos questions partent directement de votre navigateur vers Anthropic (api.anthropic.com), selon les conditions de votre compte Anthropic. Ce site ne les reçoit pas. La clé reste dans le stockage de l'onglet et s'efface à sa fermeture.</li>
 <li><strong>Serveur MCP et API.</strong> Quand un assistant (Claude, ChatGPT…) ou un programme interroge ce site, il reçoit seulement les paramètres de la demande (mots cherchés, identifiants de candidat, de thème ou de question), jamais la conversation. Ces paramètres ne sont pas conservés, en dehors des journaux techniques de Cloudflare.</li>
+<li><strong>Contributions.</strong> Les vérifications faites par des bénévoles affichent le nom de leur compte GitHub, la date et le modèle utilisé, comme dans l'historique public du dépôt.</li>
 </ul>
 <p>Questions ou demandes : <a href="{DEPOT}/issues">ouvrir une issue sur GitHub</a>.</p>""",
        "Ce que le site fait des données : ni cookie, ni mesure d'audience, ni compte.", fil=[("Accueil", "/"), ("Confidentialité", None)])

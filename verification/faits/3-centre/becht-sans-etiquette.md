@@ -120,7 +120,7 @@
 - **Les morts liées au narcotrafic se comptent par dizaines chaque année, des jeunes enrôlés dès 10 ans** (`becht-sans-etiquette-a033`, securite-justice ; preuve : presse ou autre)
   - Réalité : Ministère de l'Intérieur : 110 morts et 341 blessés dans des violences liées au narcotrafic en 2024 (139 morts en 2023). Parmi les 176 personnes écrouées pour assassinat ou tentative liés au trafic, environ un quart avaient moins de 20 ans, dont 16 mineurs. Aucun chiffre trouvé sur l'âge de 10 ans.
   - Le bilan dépasse la centaine par an : « des dizaines » est un ordre de grandeur bas mais cohérent. L'âge de 10 ans repose sur des cas rapportés, sans statistique officielle retrouvée.
-  - Sources : [Europe 1 / AFP (chiffres du ministère de l'Intérieur), 2025-02-06](https://www.europe1.fr/politique/110-morts-et-341-blesses-dans-des-violences-liees-au-narcotrafic-en-france-en-2024-296683) ✗
+  - Sources : [Europe 1 / AFP (chiffres du ministère de l'Intérieur), 2025-02-06](https://www.europe1.fr/politique/110-morts-et-341-blesses-dans-des-violences-liees-au-narcotrafic-en-france-en-2024-296683) ?
   - Programme : corpus/3-centre/becht-sans-etiquette/livre-projet-france/partie-02-regarde-la-france-tomber.md, p. 9 (https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-2-522c7f44c2f5db04.pdf)
 - **Près de 60 % de récidive, 86 000 incarcérés et 275 000 personnes sous main de justice** (`becht-sans-etiquette-a093`, securite-justice ; preuve : officielle)
   - Réalité : Détenus : 87 126 au 1er mars 2026 pour 63 353 places. Au 1er janvier 2025 : 95 376 écroués (dont 79 337 détenus) et 168 591 personnes suivies en milieu ouvert, soit environ 264 000 sous main de justice. Récidive à 5 ans : 62,9 % (sortants 2016).

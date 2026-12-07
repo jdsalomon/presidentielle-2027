@@ -182,7 +182,8 @@ def rendre():
                "chaque ligne donne ses sources, à contrôler.", ""]
         for u in F:
             q = {s["id"]: s["question"] for s in sujets(u["theme"])}
-            X = lignes_unite(os.path.join(T, dossier, u["theme"]))
+            c = vf.contribution(os.path.join(T, dossier, u["theme"]))
+            X = [x | {"contribution": c} if c else x for x in lignes_unite(os.path.join(T, dossier, u["theme"]))]
             if not X:
                 continue
             L += X
