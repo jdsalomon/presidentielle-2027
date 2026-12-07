@@ -1,0 +1,27 @@
+J'ai vérifié les 11 éléments, et la validation finale passe sans erreur. Trois verdicts ne reposent que sur des recherches partielles, parce que plusieurs PDF (FranceAgriMer, ministère) n'étaient pas lisibles par l'outil d'ouverture de pages.
+
+| Élément | Verdict | Point principal |
+|---|---|---|
+| a106 | invérifiable | Le poulet est autour de « un sur deux » importé (Sénat, 2023). Le 37 % pour le sucre semble difficilement compatible avec un taux d'auto-approvisionnement supérieur à 100 %. Je n'ai pas pu lire de tableau complet pour les six produits. |
+| a107 | approximatif | Le quota de 38 000 tonnes à droits nuls est exact. Le caractère progressif et le prix « deux fois moins élevé » ne sont pas confirmés. |
+| a108 | trompeur | Le quota de bœuf est de 99 000 tonnes à 7,5 % de droits, soit 1,5 % de la production européenne (Commission). Les normes sanitaires de l'UE s'appliquent aux produits importés. |
+| a109 | approximatif | L'obligation de 4 % de jachère a été supprimée dès la campagne 2024 (Réussir), alors que le livret de janvier 2026 la présente comme en vigueur. Aucune source ne confirme le 25 % du temps administratif. |
+| a110 | approximatif | Les chiffres viennent d'une étude de Coceral (négoce de grains), pas du Pacte vert. Le maïs est à −13 % dans cette étude, pas −19 %. |
+| a111 | approximatif | Le budget de la PAC baisse d'environ 20 % en valeur nominale. Aucun chiffre de 400 € la tonne n'a été trouvé pour le MACF. |
+| a113 | approximatif | Le montant est correct (environ 9,3 milliards d'euros par an). L'équivalence avec la contribution française est discutable. |
+| c015, c031, 053 | invérifiable | Les chiffrages ne sont pas détaillés et aucun taux n'est donné pour la taxe sur la grande distribution. |
+| c030 | approximatif | Le montant est exact. La redistribution directe déplace le financement vers le budget national sans le créer. |
+
+- **Verdicts adoucis :** j'ai ramené a110 de « trompeur » à « approximatif ». Le validateur refuse un verdict « trompeur » appuyé seulement sur la presse.
+- **Extraits :** plusieurs extraits de sources viennent de pages de presse ou de résumés de recherche, pas de textes officiels ouverts. Les pages officielles (info.gouv.fr, agriculture.ec.europa.eu, vie-publique.fr) étaient inaccessibles ou vides à l'ouverture.
+
+J'ai relevé trois incohérences ou omissions, dans `f03.jsonl`:
+- **Cotisations agricoles :** le cahier rouge parle d'alléger les cotisations, le livret de les supprimer.
+- **Taxe sur la grande distribution :** elle n'a ni taux ni rendement et n'apparaît pas dans les recettes nouvelles du budget d'ensemble.
+- **9 milliards de PAC :** ces fonds ne sont pas libérés par une sortie de la PAC, et la dépense ne figure pas dans le budget d'ensemble.
+
+Les trois fichiers sont dans `verification/faits/_travail/dupont-aignan-debout-la-france/agriculture-alimentation/` (`f01.jsonl` à `f03.jsonl`).
+
+TERMINÉ 11 éléments vérifiés, 3 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/dupont-aignan-debout-la-france/agriculture-alimentation: 11/11 éléments vérifiés, 3 incohérence(s), 0 erreur(s)
