@@ -1,0 +1,12 @@
+{
+ "etape": "faits",
+ "unite": "roussel-pcf/agriculture-alimentation",
+ "contributeur": "jdsalomon",
+ "payer": "abonnement",
+ "modele": "claude-sonnet-5-5",
+ "claude_code": "2.1.336",
+ "debut": "2026-12-07T17:23:24+01:00",
+ "fin": "2026-12-07T17:24:56+01:00",
+ "depot_commit": "cbb3d6b93a9dfe55d5f1f57b82db9bc0ade4d5c0",
+ "cout_prix_liste_usd": 0.23
+}

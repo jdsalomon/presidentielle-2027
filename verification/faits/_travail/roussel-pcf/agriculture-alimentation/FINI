@@ -1,0 +1,8 @@
+Les deux éléments sont vérifiés et écrits dans `f01.jsonl`. La validation finale passe sans erreur. Je n'ai relevé aucune incohérence ni omission entre ces éléments et le chiffrage d'ensemble. L'élément a072 (volet scolaire) n'a aucun rapport avec le thème agriculture, et je ne l'ai pas vérifié, comme demandé.
+
+- **roussel-pcf-a036 (importateur et déficitaire) : approximatif.** Le recul est réel. En 2025, le solde agricole et agroalimentaire n'est plus que de +200 M€, selon les douanes, le plus bas depuis au moins 2000. Les produits agricoles bruts sont en déficit (−300 M€, d'après Terre-net, une source de presse). Mais l'ensemble n'est pas déficitaire, et la France reste exportatrice nette de céréales (6,7 Md€ en 2024, contre un record de 11,3 Md€ en 2022). Je n'ai pas trouvé de chiffre céréalier complet pour 2025 dans une source officielle. Le chiffre céréalier vient d'un article de Pleinchamp qui rapporte les propos d'un économiste des Chambres d'agriculture.
+- **roussel-pcf-c012 (résolution 73/165) : invérifiable.** La résolution existe et sa date est exacte. Elle adopte la Déclaration de l'ONU sur les droits des paysans. Le site de l'ONU a refusé l'accès (HTTP 403) au texte officiel, donc je n'ai pas pu vérifier si elle définit la souveraineté alimentaire. Une note du Geneva Academy dit seulement qu'elle reconnaît un droit à la souveraineté alimentaire (article 15). J'ai mis `source_candidat` à `introuvable` faute de texte lisible, et `sources_verification` est vide. Ce point reste à confirmer dans l'annexe de A/RES/73/165.
+
+TERMINÉ 2 éléments vérifiés, 0 incohérences
+
+== /Users/juliensalomon/Documents/presidentielle-2027/verification/faits/_travail/roussel-pcf/agriculture-alimentation: 2/2 éléments vérifiés, 0 incohérence(s), 0 erreur(s)
