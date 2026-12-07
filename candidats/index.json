@@ -1635,7 +1635,7 @@
     "creuse_bas": "37.7",
     "creuse_haut": "84.0",
     "comble_bas": "6.5",
-    "comble_haut": "24.0"
+    "comble_haut": "23.9"
    },
    "faisabilite": {
     "themes": "25",
@@ -4715,7 +4715,7 @@
    "chiffrage": {
     "mesures_chiffrees": "5",
     "mesures_non_chiffrees_total": "9",
-    "creuse_bas": "153.1",
+    "creuse_bas": "153.2",
     "creuse_haut": "214.2",
     "comble_bas": "0",
     "comble_haut": "0"

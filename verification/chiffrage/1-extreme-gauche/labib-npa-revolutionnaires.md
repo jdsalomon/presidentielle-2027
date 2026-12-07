@@ -10,11 +10,11 @@
 
 | | Bas | Haut |
 |---|---|---|
-| dépenses en plus | 153.1 | 214.2 |
+| dépenses en plus | 153.2 | 214.2 |
 | recettes en moins | 0.0 | 0.0 |
 | dépenses en moins | 0.0 | 0.0 |
 | recettes en plus | 0.0 | 0.0 |
-| **creuse le déficit** (dépenses + pertes de recettes) | **153.1** | **214.2** |
+| **creuse le déficit** (dépenses + pertes de recettes) | **153.2** | **214.2** |
 | **le réduit** (économies + recettes) | **0.0** | **0.0** |
 
 Méthodes : 0 estimations officielles, 0 indépendantes, 5 calculs, 0 mesures inestimables (trop vagues). Les mesures marquées comme doublon d'une autre ne sont comptées qu'une fois. Les montants s'ajoutent à ceux du chiffrage annoncé ci-dessus, sous réserve que les horizons coïncident (voir chaque ligne).
