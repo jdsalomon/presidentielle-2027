@@ -178,6 +178,24 @@ def lancer(etape, u, modele, confirmation_refs=None):
     return fz.faire_unite(ag, u)
 
 # ------------------------------------------------ git et GitHub
+# Les pull requests sont modifiées par l'API de GitHub (gh api), pas par « gh pr edit / ready / close » : dans les
+# versions de gh d'avant 2025, ces commandes interrogent les « Projects (classic) », supprimés, et échouent.
+def pr_numero(url):
+    return url.rstrip("/").rsplit("/", 1)[1]
+
+def pr_corps(url, corps):
+    sh("gh", "api", "-X", "PATCH", f"repos/{DEPOT}/pulls/{pr_numero(url)}", "-f", f"body={corps}", "--silent")
+
+def pr_prete(url):
+    """Sort la pull request du brouillon (seulement possible en GraphQL)."""
+    noeud = sh("gh", "api", f"repos/{DEPOT}/pulls/{pr_numero(url)}", "--jq", ".node_id")
+    sh("gh", "api", "graphql", "-f", "query=mutation($id: ID!) { markPullRequestReadyForReview(input: {pullRequestId: $id}) "
+       "{ pullRequest { isDraft } } }", "-f", f"id={noeud}", "--silent")
+
+def pr_fermer(url, commentaire):
+    sh("gh", "api", f"repos/{DEPOT}/issues/{pr_numero(url)}/comments", "-f", f"body={commentaire}", "--silent", ok=False)
+    sh("gh", "api", "-X", "PATCH", f"repos/{DEPOT}/pulls/{pr_numero(url)}", "-f", "state=closed", "--silent", ok=False)
+
 def remotes():
     """(dépôt principal, copie où pousser) : noms des remotes git."""
     R_ = {}
@@ -258,112 +276,116 @@ def main():
         sh("git", "fetch", "-q", principal, "main")
         depart = sh("git", "rev-parse", "--abbrev-ref", "HEAD")
 
-    for _ in range(a.nombre):
-        if github:
-            sh("git", "switch", "-q", "--detach", f"{principal}/main")   # l'état à jour du dépôt principal décide de ce qui reste
-        depart_commit = sh("git", "rev-parse", "HEAD")
-        # choix de l'unité
-        confirmation = a.confirmer
-        if a.unite:
-            etape = "faits" if confirmation else (a.etape if a.etape != "auto" else "faits")
-            u = next((x for x in file_etape(etape) if x["unite"] == a.unite), None)
-            if not u:
-                raise SystemExit(f"Unité inconnue pour {etape} : {a.unite}")
-        else:
-            conf = a_confirmer(moi, deja) if a.etape in ("auto", "faits") else []
-            if confirmation or (a.etape == "auto" and conf):
-                if not conf:
-                    raise SystemExit("Aucune seconde vérification en attente.")
-                etape, u, confirmation = "faits", conf[0], True
+    ok = True
+    try:   # en cas d'arrêt, on revient quand même sur la branche de départ
+        for _ in range(a.nombre):
+            if github:
+                sh("git", "switch", "-q", "--detach", f"{principal}/main")   # l'état à jour du dépôt principal décide de ce qui reste
+            depart_commit = sh("git", "rev-parse", "HEAD")
+            # choix de l'unité
+            confirmation = a.confirmer
+            if a.unite:
+                etape = "faits" if confirmation else (a.etape if a.etape != "auto" else "faits")
+                u = next((x for x in file_etape(etape) if x["unite"] == a.unite), None)
+                if not u:
+                    raise SystemExit(f"Unité inconnue pour {etape} : {a.unite}")
             else:
-                choix = [(float(x["priorite"]), -ETAPES.index(e), e, x) for e in (ETAPES if a.etape == "auto" else [a.etape])
-                         for x in libres(e, deja, 1)]
-                if not choix:
-                    raise SystemExit("Plus rien à faire pour cette étape : merci !")
-                _, _, etape, u = max(choix, key=lambda c: c[:2])
-        nom_branche = branche(etape, u, confirmation)
-        print(f"{'Seconde vérification' if confirmation else 'Unité'} : {etape} {u['unite']} ({u['candidat']}), payée par : {a.payer}")
-        c = cout_habituel(etape)
-        if c:
-            print(f"Coût habituel : environ {c:.2f} $ au prix de l'API (sur un abonnement, il compte dans ses limites d'usage).")
+                conf = a_confirmer(moi, deja) if a.etape in ("auto", "faits") else []
+                if confirmation or (a.etape == "auto" and conf):
+                    if not conf:
+                        raise SystemExit("Aucune seconde vérification en attente.")
+                    etape, u, confirmation = "faits", conf[0], True
+                else:
+                    choix = [(float(x["priorite"]), -ETAPES.index(e), e, x) for e in (ETAPES if a.etape == "auto" else [a.etape])
+                             for x in libres(e, deja, 1)]
+                    if not choix:
+                        raise SystemExit("Plus rien à faire pour cette étape : merci !")
+                    _, _, etape, u = max(choix, key=lambda c: c[:2])
+            nom_branche = branche(etape, u, confirmation)
+            print(f"{'Seconde vérification' if confirmation else 'Unité'} : {etape} {u['unite']} ({u['candidat']}), payée par : {a.payer}")
+            c = cout_habituel(etape)
+            if c:
+                print(f"Coût habituel : environ {c:.2f} $ au prix de l'API (sur un abonnement, il compte dans ses limites d'usage).")
 
-        # réservation
-        pr = None
-        if github:
-            sh("git", "switch", "-q", "-C", nom_branche)
-            if not a.dans_action:
-                sh("git", "commit", "-q", "--allow-empty", "-m", f"Je prends {etape} {u['unite']}")
-                sh("git", "push", "-q", "-u", copie, nom_branche)
-                tete = nom_branche if copie == principal else f"{proprietaire}:{nom_branche}"
-                corps = (f"{'Seconde vérification' if confirmation else 'Contribution'} en cours : **{etape}**, {u['candidat']}, "
-                         f"thème `{u['theme']}`, avec `outils/contribuer.py`. Payée par : {a.payer}.\n\n"
-                         "Cette pull request réserve l'unité ; elle passera en « prête » à la fin du travail.")
-                pr = sh("gh", "pr", "create", "--repo", DEPOT, "--draft", "--head", tete, "--base", "main",
-                        "--title", f"{'Confirmation' if confirmation else 'Contribution'} : {etape}, {u['unite']}", "--body", corps)
-                print(f"Réservée : {pr}")
+            # réservation
+            pr = None
+            if github:
+                sh("git", "switch", "-q", "-C", nom_branche)
+                if not a.dans_action:
+                    sh("git", "commit", "-q", "--allow-empty", "-m", f"Je prends {etape} {u['unite']}")
+                    sh("git", "push", "-q", "-u", copie, nom_branche)
+                    tete = nom_branche if copie == principal else f"{proprietaire}:{nom_branche}"
+                    corps = (f"{'Seconde vérification' if confirmation else 'Contribution'} en cours : **{etape}**, {u['candidat']}, "
+                             f"thème `{u['theme']}`, avec `outils/contribuer.py`. Payée par : {a.payer}.\n\n"
+                             "Cette pull request réserve l'unité ; elle passera en « prête » à la fin du travail.")
+                    pr = sh("gh", "pr", "create", "--repo", DEPOT, "--draft", "--head", tete, "--base", "main",
+                            "--title", f"{'Confirmation' if confirmation else 'Contribution'} : {etape}, {u['unite']}", "--body", corps)
+                    print(f"Réservée : {pr}")
 
-        # travail
-        debut = datetime.datetime.now()
-        d = os.path.join(R, DOSSIER[etape], u["dossier"], u["theme"])
-        refs = None
-        if confirmation:
-            V = verdicts(d)
-            vf, _, _ = modules()
-            severes = sorted(r for r, v in V.items() if vf.CLASSE.get(v) == "severe")
-            autres = sorted(r for r in V if r not in severes)
-            random.shuffle(autres)
-            refs = set(severes + autres[:max(1, len(severes))])   # autant de verdicts non sévères, tirés au hasard, en témoin
-        ok = lancer(etape, u, a.modele, refs)
-        journaux = journaux_recents(etape, u, debut.timestamp())
-        modele, version = modele_utilise(journaux)
-        cout = cout_depuis(etape, u, debut)
-        if github:
-            restaurer_hors_unite()
-        if confirmation and ok:
-            V2 = verdicts(os.path.join(d, "confirmation"))
-            vf, _, _ = modules()
-            json.dump({"contributeur": moi, "payer": a.payer, "modele": modele, "claude_code": version, "date": maintenant(),
-                       "cout_prix_liste_usd": cout, "refs": sorted(refs), "verdicts": V2,
-                       "accords": {r: vf.CLASSE.get(V2.get(r)) == vf.CLASSE.get(V.get(r)) for r in sorted(refs)}},
-                      open(os.path.join(d, "confirmation.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-        elif ok:
-            json.dump({"etape": etape, "unite": u["unite"], "contributeur": moi, "payer": a.payer, "modele": modele,
-                       "claude_code": version, "debut": debut.astimezone().isoformat(timespec="seconds"), "fin": maintenant(),
-                       "depot_commit": depart_commit, "cout_prix_liste_usd": cout},
-                      open(os.path.join(d, "provenance.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-        resume = resume_unite(etape, u, confirmation) if ok else "Échec : l'agent n'a pas fini l'unité (voir le journal local)."
-        print(f"{'Fini' if ok else 'ÉCHEC'} : {etape} {u['unite']}, environ {cout:.2f} $ au prix de l'API. {resume}")
+            # travail
+            debut = datetime.datetime.now()
+            d = os.path.join(R, DOSSIER[etape], u["dossier"], u["theme"])
+            refs = None
+            if confirmation:
+                V = verdicts(d)
+                vf, _, _ = modules()
+                severes = sorted(r for r, v in V.items() if vf.CLASSE.get(v) == "severe")
+                autres = sorted(r for r in V if r not in severes)
+                random.shuffle(autres)
+                refs = set(severes + autres[:max(1, len(severes))])   # autant de verdicts non sévères, tirés au hasard, en témoin
+            ok = lancer(etape, u, a.modele, refs)
+            journaux = journaux_recents(etape, u, debut.timestamp())
+            modele, version = modele_utilise(journaux)
+            cout = cout_depuis(etape, u, debut)
+            if github:
+                restaurer_hors_unite()
+            if confirmation and ok:
+                V2 = verdicts(os.path.join(d, "confirmation"))
+                vf, _, _ = modules()
+                json.dump({"contributeur": moi, "payer": a.payer, "modele": modele, "claude_code": version, "date": maintenant(),
+                           "cout_prix_liste_usd": cout, "refs": sorted(refs), "verdicts": V2,
+                           "accords": {r: vf.CLASSE.get(V2.get(r)) == vf.CLASSE.get(V.get(r)) for r in sorted(refs)}},
+                          open(os.path.join(d, "confirmation.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            elif ok:
+                json.dump({"etape": etape, "unite": u["unite"], "contributeur": moi, "payer": a.payer, "modele": modele,
+                           "claude_code": version, "debut": debut.astimezone().isoformat(timespec="seconds"), "fin": maintenant(),
+                           "depot_commit": depart_commit, "cout_prix_liste_usd": cout},
+                          open(os.path.join(d, "provenance.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            resume = resume_unite(etape, u, confirmation) if ok else "Échec : l'agent n'a pas fini l'unité (voir le journal local)."
+            print(f"{'Fini' if ok else 'ÉCHEC'} : {etape} {u['unite']}, environ {cout:.2f} $ au prix de l'API. {resume}")
 
-        # proposition
-        if github:
-            if ok:
-                sh("git", "add", "--", *fichiers_unite(etape, u))
-                sh("git", "commit", "-q", "-m", f"{'Confirmation' if confirmation else 'Contribution'} : {etape}, {u['unite']}\n\n{resume}")
-                sh("git", "push", "-q", "-u", copie, nom_branche)
-                if pr:
-                    sh("gh", "pr", "edit", pr, "--body",
-                       f"{'Seconde vérification' if confirmation else 'Contribution'} : **{etape}**, {u['candidat']}, thème `{u['theme']}`.\n\n"
-                       f"{resume}\n\nPayée par : {a.payer} ; modèle : {modele or 'inconnu'} ; environ {cout:.2f} $ au prix de l'API.\n\n"
-                       "Les contrôles automatiques (format, citations, extraits des sources) tournent sur cette pull request.")
-                    sh("gh", "pr", "ready", pr)
-                    print(f"Proposée : {pr}")
-                elif a.dans_action:
-                    lien = f"https://github.com/{DEPOT}/compare/main...{proprietaire}:{nom_branche}?expand=1"
-                    print(f"Branche poussée. Ouvrir la pull request : {lien}")
-                    if os.environ.get("GITHUB_STEP_SUMMARY"):
-                        open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8").write(
-                            f"## {etape} : {u['unite']}\n\n{resume}\n\nEnviron {cout:.2f} $ au prix de l'API.\n\n"
-                            f"**[Ouvrir la pull request]({lien})**\n")
-            else:
-                sh("git", "checkout", "--", ".", ok=False)
-                if pr:
-                    sh("gh", "pr", "close", pr, "--delete-branch", "--comment", "Échec de l'agent : l'unité est libérée.", ok=False)
-            deja.add(nom_branche)
-        if not ok:
-            break
-        a.unite = None
-    if github and not a.dans_action:
-        sh("git", "switch", "-q", depart)
+            # proposition
+            if github:
+                if ok:
+                    sh("git", "add", "--", *fichiers_unite(etape, u))
+                    sh("git", "commit", "-q", "-m", f"{'Confirmation' if confirmation else 'Contribution'} : {etape}, {u['unite']}\n\n{resume}")
+                    sh("git", "push", "-q", "-u", copie, nom_branche)
+                    if pr:
+                        pr_corps(pr,
+                           f"{'Seconde vérification' if confirmation else 'Contribution'} : **{etape}**, {u['candidat']}, thème `{u['theme']}`.\n\n"
+                           f"{resume}\n\nPayée par : {a.payer} ; modèle : {modele or 'inconnu'} ; environ {cout:.2f} $ au prix de l'API.\n\n"
+                           "Les contrôles automatiques (format, citations, extraits des sources) tournent sur cette pull request.")
+                        pr_prete(pr)
+                        print(f"Proposée : {pr}")
+                    elif a.dans_action:
+                        lien = f"https://github.com/{DEPOT}/compare/main...{proprietaire}:{nom_branche}?expand=1"
+                        print(f"Branche poussée. Ouvrir la pull request : {lien}")
+                        if os.environ.get("GITHUB_STEP_SUMMARY"):
+                            open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8").write(
+                                f"## {etape} : {u['unite']}\n\n{resume}\n\nEnviron {cout:.2f} $ au prix de l'API.\n\n"
+                                f"**[Ouvrir la pull request]({lien})**\n")
+                else:
+                    sh("git", "checkout", "--", ".", ok=False)
+                    if pr:
+                        pr_fermer(pr, "Échec de l'agent : l'unité est libérée.")
+                        sh("git", "push", "-q", copie, "--delete", nom_branche, ok=False)
+                deja.add(nom_branche)
+            if not ok:
+                break
+            a.unite = None
+    finally:
+        if github and not a.dans_action:
+            sh("git", "switch", "-q", depart, ok=False)
     if not ok:
         raise SystemExit(1)
 
