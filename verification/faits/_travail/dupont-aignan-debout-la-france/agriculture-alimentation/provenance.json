@@ -1,0 +1,12 @@
+{
+ "etape": "faits",
+ "unite": "dupont-aignan-debout-la-france/agriculture-alimentation",
+ "contributeur": "jdsalomon",
+ "payer": "abonnement",
+ "modele": "claude-sonnet-5-5",
+ "claude_code": "2.1.336",
+ "debut": "2026-12-07T17:27:09+01:00",
+ "fin": "2026-12-07T17:30:23+01:00",
+ "depot_commit": "5a5acc2138d0dcf06ee8cfebd1df41a1134e2e58",
+ "cout_prix_liste_usd": 0.66
+}
