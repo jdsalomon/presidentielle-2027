@@ -16,7 +16,7 @@ Contributions (outils/contribuer.py) : un verdict « faux » ou « trompeur » v
 seconde vérification indépendante contredit, est rendu « a-confirmer » (voir a_confirmer).
 Reprise : relancer la même commande ; une unité finie (FINI) n'est pas refaite, sauf si des éléments nouveaux sont apparus depuis (documents ajoutés) : elle est rouverte et seuls ceux-ci sont vérifiés ; une unité interrompue reprend.
 """
-import argparse, collections, concurrent.futures as cf, csv, json, os, re, subprocess, sys
+import math, argparse, collections, concurrent.futures as cf, csv, json, os, re, subprocess, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from agents import Agents, R   # noqa: E402
@@ -420,7 +420,7 @@ def rendre():
                 v["source_candidat"] = "absente"
         src = collections.Counter(v["source_candidat"] for v in verifs)
         nb_citees = src["conforme"] + src["deformee"] + src["introuvable"]
-        couverture = sum(float(u["priorite"]) for u in faites) / prio_totale[dossier]
+        couverture = math.fsum(float(u["priorite"]) for u in faites) / prio_totale[dossier]
         st = collections.Counter(extraits().get((x.get("url"), x.get("extrait", ""))) for v in verifs for x in v["sources_verification"])
         lignes_bilan.append({"candidat": nom, "bloc": bloc, "dossier": dossier, "unites_verifiees": len(faites),
                              "unites": len(unites), "couverture_priorite_pct": round(100 * couverture),

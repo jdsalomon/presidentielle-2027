@@ -11,7 +11,7 @@ Rendu : verification/faisabilite/<bloc>/<candidat>.md, README.md et bilan.csv.
 Usage : python3 -I outils/verifier_faisabilite.py [--part 50] [--unites cand/theme ...] [--jobs 3] [--rendre]
 Reprise : relancer la même commande ; une unité finie (FINI) n'est pas refaite, une unité interrompue reprend.
 """
-import argparse, collections, concurrent.futures as cf, json, os, re, subprocess, sys
+import math, argparse, collections, concurrent.futures as cf, json, os, re, subprocess, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from agents import Agents, R   # noqa: E402
@@ -159,7 +159,7 @@ def file_faisabilite():
                 file_.append({"unite": f"{d}/{t}", "candidat": nom, "bloc": bloc, "dossier": d, "theme": t,
                               "poids_candidat": wc, "poids_theme": poids_t[t], "priorite": round(wc * poids_t[t], 1)})
     file_.sort(key=lambda u: (-float(u["priorite"]), u["unite"]))
-    total, cumul = sum(float(u["priorite"]) for u in file_), 0.0
+    total, cumul = math.fsum(float(u["priorite"]) for u in file_), 0.0
     for u in file_:
         cumul += float(u["priorite"])
         u["part_cumulee_pct"] = round(100 * cumul / total, 1)

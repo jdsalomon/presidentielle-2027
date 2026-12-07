@@ -8,7 +8,7 @@ Sortie : site/ (effacé puis régénéré entièrement, non suivi par git).
 Usage : python3 -I outils/publier_site.py --base https://presidentielle-2027-7vp.pages.dev
 Déploiement (Cloudflare Pages) : npx wrangler pages deploy site --project-name presidentielle-2027
 """
-import collections, csv, datetime, glob, hashlib, html, json, os, re, shutil, sys
+import math, collections, csv, datetime, glob, hashlib, html, json, os, re, shutil, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sources  # noqa: E402
@@ -144,7 +144,7 @@ pos_par = collections.defaultdict(list)
 for t, _, _ in THEMES:
     for s in jl(p("comparaison", t + ".jsonl")):
         s["positions"] = [x for x in s["positions"] if x["dossier"] in cands]
-        s["_poids"] = sum(cands[x["dossier"]]["pct"] or 0 for x in s["positions"])
+        s["_poids"] = math.fsum(cands[x["dossier"]]["pct"] or 0 for x in s["positions"])
         sujets[s["id"]] = s
         sujets_par[t].append(s)
         for x in s["positions"]:
@@ -409,7 +409,7 @@ for t, nom_t, _ in THEMES:
         groupes = collections.defaultdict(list)
         for x in s["positions"]:
             groupes[x["valeur"]].append(x)
-        ordre_g = sorted(groupes.items(), key=lambda kv: (-sum(cands[x["dossier"]]["pct"] or 0 for x in kv[1]), -len(kv[1]), kv[0]))
+        ordre_g = sorted(groupes.items(), key=lambda kv: (-math.fsum(cands[x["dossier"]]["pct"] or 0 for x in kv[1]), -len(kv[1]), kv[0]))
         blocs = []
         for valeur, L in ordre_g:
             L.sort(key=lambda x: rang(cands[x["dossier"]]))
@@ -743,7 +743,7 @@ for t, nom_t, desc_t in THEMES:
         groupes = collections.defaultdict(list)
         for x in s["positions"]:
             groupes[x["valeur"]].append(x)
-        ordre_g = sorted(groupes.items(), key=lambda kv: (-sum(cands[x["dossier"]]["pct"] or 0 for x in kv[1]), -len(kv[1]), kv[0]))
+        ordre_g = sorted(groupes.items(), key=lambda kv: (-math.fsum(cands[x["dossier"]]["pct"] or 0 for x in kv[1]), -len(kv[1]), kv[0]))
         sans = sorted([par_nom[n] for n in s.get("sans_mesure", []) if n in par_nom and par_nom[n]["d"] in cands], key=rang)
         tailles.append((a_q(s["id"]), ecrire_json(a_q(s["id"]), {
             "id": s["id"], "theme": t, "theme_nom": nom_t, "question": s["question"], "description": s.get("description"),

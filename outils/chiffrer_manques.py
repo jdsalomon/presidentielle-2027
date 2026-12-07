@@ -17,7 +17,7 @@ elles sont ajoutées à la liste, pour la seule partie non couverte. Une unité 
 « effet net », « dépense ponctuelle » et « opération financière » des consignes ; ces lignes sont retirées et l'unité
 reprend pour les refaire (une seule relecture par unité : marqueur REVU).
 """
-import argparse, collections, concurrent.futures as cf, csv, json, os, re, subprocess, sys
+import math, argparse, collections, concurrent.futures as cf, csv, json, os, re, subprocess, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from agents import Agents, R   # noqa: E402
@@ -299,7 +299,10 @@ def rendre():
         total_a_chiffrer = sum(1 for x in bil.values() if "non chiffrée" in x["drapeaux"]) + len(P)
         comptes = [e for e in est if e["methode"] != "inestimable" and not e["doublon_de"] and not e.get("objectif_global")
                    and not e.get("operation_financiere")]
-        somme = {s: (sum(e["montant_bas"] for e in comptes if e["sens"] == s), sum(e["montant_haut"] for e in comptes if e["sens"] == s)) for s in SIGNE}
+        # math.fsum : somme exacte, la même quelle que soit la version de Python (sum change d'algorithme en 3.12)
+        # (« or 0 » : une somme vide reste l'entier 0, comme avant, pour un rendu identique)
+        somme = {s: (math.fsum(e["montant_bas"] for e in comptes if e["sens"] == s) or 0,
+                     math.fsum(e["montant_haut"] for e in comptes if e["sens"] == s) or 0) for s in SIGNE}
         creuse = (somme["cout"][0] + somme["perte-recette"][0], somme["cout"][1] + somme["perte-recette"][1])
         comble = (somme["economie"][0] + somme["recette"][0], somme["economie"][1] + somme["recette"][1])
         os.makedirs(os.path.join(C, bloc), exist_ok=True)
